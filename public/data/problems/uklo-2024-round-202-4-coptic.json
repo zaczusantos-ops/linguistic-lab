@@ -5,11 +5,9 @@
   "year": 2024,
   "language": "Coptic",
   "type": "rosetta",
-  "difficulty": "Intermediate",
-  "source_url": "https://olimpicos.net/uklo/#2024",
-  "round": "Problems",
-  "problem_number": "4",
-  "intro": "Problem 4. Coptic (20 marks) Coptic is the ancestral language of the Copts and the last descendant of Ancient Egyptian. It was used as a spoken language until the 18th century, but now is only used as the liturgical (religious) language of the Coptic Orthodox Church. However, the earliest Coptic writings date to before Christianisation. Below are some phrases in Coptic along with their English translations. Note that ē and ō are vowels. š = sh in ship, c = ch in chip.\n\nQ 4.3 Explain your solution.",
+  "difficulty": "Olympiad",
+  "source_url": "https://www.uklo.org/past-exam-papers/",
+  "intro": "Problem 4. Coptic (20 marks) Coptic is the ancestral language of the Copts and the last descendant of Ancient Egyptian. It was used as a spoken language until the 18th century, but now is only used as the liturgical (religious) language of the Coptic Orthodox Church. However, the earliest Coptic writings date to before Christianisation. Below are some phrases in Coptic along with their English translations. Note that ē and ō are vowels. š = sh in ship, c = ch in chip.\n\nLanguage family: Afro-Asiatic | Author: Brendan Bethlehem | UKLO official level/mean score: Round 2 [12%]",
   "corpus": {
     "sourceLabel": "Coptic",
     "targetLabel": "English / Gloss",
@@ -93,41 +91,67 @@
         "id": "r-16",
         "source": "nehbēue nouhafleele nte praše",
         "target": "the things of a joyful lizard"
-      },
-      {
-        "id": "r-17",
-        "source": "Q 4.1 Translate into English:",
-        "target": "Q 4.2 Translate into Coptic:"
-      },
-      {
-        "id": "r-18",
-        "source": "1. peftoou mma",
-        "target": "5. the oath of some things of your thing"
-      },
-      {
-        "id": "r-19",
-        "source": "2. praše mpeutbnē",
-        "target": "6. the villages of his five mothers"
-      },
-      {
-        "id": "r-20",
-        "source": "3. phōb nteshome",
-        "target": "7. the cup of a sister of my two lizards"
-      },
-      {
-        "id": "r-21",
-        "source": "4. henanauš nte tamētoua nsōne",
-        "target": "8. some women of their joyful place"
       }
     ]
   },
   "tasks": [
     {
       "id": "t1",
-      "label": "1",
-      "prompt": "Solve the tasks in the Official Problem PDF and record your rules and translations here."
+      "label": "Q4.1",
+      "prompt": "Translate into English: Q 4.2 Translate into Coptic:"
+    },
+    {
+      "id": "t2",
+      "label": "Q4.1.1",
+      "prompt": "peftoou mma"
+    },
+    {
+      "id": "t3",
+      "label": "Q4.1.5",
+      "prompt": "the oath of some things of your thing"
+    },
+    {
+      "id": "t4",
+      "label": "Q4.1.2",
+      "prompt": "praše mpeutbnē"
+    },
+    {
+      "id": "t5",
+      "label": "Q4.1.6",
+      "prompt": "the villages of his five mothers"
+    },
+    {
+      "id": "t6",
+      "label": "Q4.1.3",
+      "prompt": "phōb nteshome"
+    },
+    {
+      "id": "t7",
+      "label": "Q4.1.7",
+      "prompt": "the cup of a sister of my two lizards"
+    },
+    {
+      "id": "t8",
+      "label": "Q4.1.4",
+      "prompt": "henanauš nte tamētoua nsōne"
+    },
+    {
+      "id": "t9",
+      "label": "Q4.1.8",
+      "prompt": "some women of their joyful place"
+    },
+    {
+      "id": "t10",
+      "label": "Q4.3",
+      "prompt": "Explain your solution."
     }
   ],
-  "pdf_url": "https://olimpicos.net/files/uklo/UKLO_2024_2_Q4.pdf",
-  "solution_pdf_url": "https://olimpicos.net/files/uklo/UKLO_2024_2_S4.pdf"
+  "round": "R2 · Round 2",
+  "problem_number": "4",
+  "pdf_url": "https://www.uklo.org/wp-content/uploads/2024/03/2024-R2_4-Coptic.pdf",
+  "solution_pdf_url": "https://olimpicos.net/files/uklo/UKLO_2024_2_S4.pdf",
+  "solution": {
+    "notes": "2024 – Round 2\n\n Problem 4. Coptic Answers\n\n  4.1   1. the four places                            3. the thing of her cup\n\n\n        2. the joy of their beast                     4. some oaths of my eleven sisters\n\n\n\n  4.2   5. panaš n+henhbēue nte + petnhōb [3]         7. thome n+ousōne nte + tahafleele snau [3]\n\n\n        6. netme n+teftie + mmaau [3]                 8. henhiome nte + peuma m+praše [3]\n\n\n\n\nQ 4.1 Max 8. 2p if correct; 1p with one mistake (e.g. wrong number / possessor, misattributed\n      adjective, etc).\n\nQ 4.2 Max 12. 1p per region separated by +. If two correct sections are misordered, award 1/2p.\n\nQ 4.3 Max 27. 14p for nominal morphology, 7p for possessive constructions, and 6p for numeral\n      constructions.\n\n2024 – Round 2\n\nProblem 4. Coptic Explanations\n\n 1. Possession:\n\n      • Possessed nte Possessor                                            if Possessed is indefinite\n      • Possessed n— Possessor                                             if Possessed is      definite\n\n 2. Numerals:\n\n      • 2 Xs = X snau;\n      • k Xs = k n—Xfor k = {4; 5; 11};\n      • All nouns are treated as singular when they appear with a numeral.\n\n 3. Nominal morphology:\n\n      • Plurals are irregular, every noun has a gender (masc / fem) that is usually unpredictable;\n      • Indefinite: singular = ou-, plural = hen-;\n      • Definite: masc.sg. = p-, fem.sg. = t-, plural = n-;\n      • Possession: my = -a-, his = -ef-, her = -es-, our = -en-, your = -etn-, their = -eu-;\n      • Insert -e- between definite prefix and root if the root begins with a consonant cluster.\n\n 4. n > m before labials (p, m, also b).",
+    "answers": {}
+  }
 }

@@ -1,0 +1,82 @@
+{
+  "id": "uklo-archive-2012-r1-9-waanyi",
+  "title": "Waanyi",
+  "olympiad": "UKLO",
+  "year": 2012,
+  "language": "Waanyi",
+  "type": "rosetta",
+  "difficulty": "Advanced",
+  "source_url": "https://www.uklo.org/past-exam-papers/",
+  "intro": "UKLO Round 1 2012 Waanyi is an Australian language that used to be spoken south of the Gulf of Carpentaria in country that straddles the border between the states of Queensland and the Northern Territory. Few fluent speakers remain and our knowledge of this language now relies mainly on audio recordings made between the 1960’s and 2008. On the next page you will find a transcribed and translated story told by a Waanyi speaker.\n\nLanguage family: Garrwan | Author: Mary Laughren | UKLO official level/mean score: Advanced_ [42%]",
+  "corpus": {
+    "sourceLabel": "Waanyi",
+    "targetLabel": "Notes",
+    "entries": [
+      {
+        "id": "r-1",
+        "source": "Waanyi (25 marks)",
+        "target": ""
+      }
+    ]
+  },
+  "tasks": [
+    {
+      "id": "t1",
+      "label": "9.",
+      "prompt": "(Write your answers on the separate answer sheet.)"
+    },
+    {
+      "id": "t2",
+      "label": "2",
+      "prompt": "Translate these Waanyi sentences into English:"
+    },
+    {
+      "id": "t3",
+      "label": "9..1",
+      "prompt": "Jungku ngawu rajini."
+    },
+    {
+      "id": "t4",
+      "label": "9..2",
+      "prompt": "Jawikajba barri bula nayi burrurri."
+    },
+    {
+      "id": "t5",
+      "label": "9..3",
+      "prompt": "Budangku ngawu balikajba jalanya. Translate these English sentences into Waanyi:"
+    },
+    {
+      "id": "t6",
+      "label": "9..4",
+      "prompt": "The man and the woman are sitting here."
+    },
+    {
+      "id": "t7",
+      "label": "9..5",
+      "prompt": "That woman eats fish."
+    },
+    {
+      "id": "t8",
+      "label": "9..6",
+      "prompt": "This man cooks that meat standing under a tree. 1."
+    },
+    {
+      "id": "t9",
+      "label": "9..2",
+      "prompt": "@2 3. 4."
+    },
+    {
+      "id": "t10",
+      "label": "9..5",
+      "prompt": "@3 6. 1 Karrinja nyulu kirriya barrawunu. The woman is standing in the house. 2 Jungku nyulu burrurri kundana. The man is sitting under a tree. 3 Jungku bula nawunu rajini. They are here in the camp. 4 Dabarraba nyulu waliji, nangkani burrurrii. This man is cooking meat. 5 Balikajba nyulu, walijiyanyi, nana kirriya. She is hungry for meat, that woman. 6 Nayi burrurri, lalujbu nyulu. This man, he gets up."
+    }
+  ],
+  "round": "R1 · Advanced",
+  "problem_number": "9",
+  "pdf_url": "https://www.uklo.org/wp-content/uploads/2022/09/2012.9-Waanyi.pdf",
+  "solution_pdf_url": "https://www.uklo.org/wp-content/uploads/2022/09/2012.9-Waanyi.pdf",
+  "solution": {
+    "notes": "SOLUTION\n                     How to mark an UKLO script\nTerminology\n    •   target: the correct answer; e.g. ‘A B C d’ (where X, Y and Z are wrong)\n    •   script answer: the answer in the script you’re marking; e.g. ‘A X C D’.\n    •   point: a number that you assign, which the spreadsheet eventually translates\n        into a ‘mark’; e.g. 1 for A\n    •   unit: a part of the target that carries a point; e.g. A, X and C. Typically a unit\n        is a word, a phrase or a word-part.\n    •   sign: a ‘mark’ that you make on each unit in the script.\n             o tick: on a completely right unit; e.g. on A and C\n             o cross: on a completely wrong unit; e.g. on X\n             o half: on a partly right unit; e.g. on D (for d)\n\nExample:\n\n                                                                      ½\nA                       X                      C                      d\n\n    •   score: the number you assign to the entire script, following the directions in\n        the marking scheme.\n\nPrinciples\n    •   Each correct unit or partly right unit in the script answer increases the score.\n    •   Completely wrong units in the script answer are penalised simply by not\n        increasing the score.\n            o e.g. A X C d scores 3 because X scores 0.\n    •   Similarly, units in the target that are missing from the script answer are\n        penalised simply by not increasing the score.\n            o e.g. A C d scores 3 because only A, C and d score anything.\n    •   But if the script answer contains more units than the target, the surplus units\n        should be penalised.\n            o e.g. A B C d X scores 3 because X scores -1, though A B C d score 4.\n    •   No score should be worse than a completely blank answer, so there are no\n        negative scores.\n            o e.g. A B C d X Y Z Z Z scores 0, because althought each X, Y and Z\n                reduces the score by 1, the effect stops when the score reaches 0.\n\nHow to score\n    1. Follow the marking sheet for\n           a. recognising units\n           b. assigning ticks and halves\n           c. assigning points for ticks and halves.\n\n2. Count the units in the script answer and compare this number with the number\n            of units in the target. If the script answer contains more units than the target,\n            go to 4. Otherwise (i.e. in the vast majority of cases) go to 3.\n         3. Add up all the points for ticks and halves. That’s the score.\n         4. As in 3, but then deduct the number of surplus units, i.e. the difference\n            between the numbers of units in the script answer and in the target.\n\n\n9. Waanyi (25 marks, 30 points)\n•        Ignore ‘@2’ and ‘@3’ on the answer sheet.\n•        Units: sections marked off by | .... |\n•        Points per unit:\n            o #1-5: 1 point per unit\n            o #6: ¾ per unit (calculate total, x ¾, then round to nearest .5)\n            o Additional point for #4, 5 (but not 6): Add 1 if bula or nyulu is second\n                 element (as it should be).\n            o (All): ½ for right word but wrong form (e.g. burrurri for burrurrii)\n            o ½ for: at camp, I sit (#1), this, the man, the man here, they (#2), they are\n                 (#3)\n•        Accept:\n            o any position of then (#2), now (3).\n            o #4-6: Accept any order of words.\n\n    1.     I | am/’m | sitting | in the camp.\n    2.     Then | they both | ask(ed) | this man.                                       4\n    3.     (Right) Now | I am/’m | not | hungry.\n    4.     Jungku | bula | nawunu | burrurri, | kirriya.\n…",
+    "answers": {}
+  }
+}

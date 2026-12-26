@@ -7,9 +7,7 @@
   "type": "phonology",
   "difficulty": "Intermediate",
   "source_url": "https://olimpicos.net/naclo/#2010",
-  "round": "Problems",
-  "problem_number": "14",
-  "intro": "(15 points) Vietnamese is now written using a writing system consisting of Roman letters—just like English, but with lots of special markers or “diacritics” to show many distinctions between the sounds of many different vowels and six different tones. That writing system, called Quốc Ngữ, was developed by European missionaries, which is why Vietnamese is written with the same letters as European languages. However, writing first came to Vietnam from China. At first, Vietnamese scholars actually wrote in Chinese, and because of the status of Chinese—as a language of government, literature, and culture—many Chinese words were borrowed into Vietnamese. When Vietnamese scholars started writing their own language, it was easy to see how to write these borrowed words: just use the same character that was used when writing Chinese. The following table gives a number of such characters used to write borrowings from Chinese into Vietnamese, their pronunciations in Vietnamese, and their approximate translation in English: 人 nhân man; human; mankind",
+  "intro": "(15 points)\n\nVietnamese is now written using a writing system consisting of Roman letters—just like English, but with lots of special markers or “diacritics” to show many distinctions between the sounds of many different vowels and six different tones. That writing system, called Quốc Ngữ, was developed by European missionaries, which is why Vietnamese is written with the same letters as European languages.\n\nHowever, writing first came to Vietnam from China. At first, Vietnamese scholars actually wrote in Chinese, and because of the status of Chinese—as a language of government, literature, and culture—many Chinese words were borrowed into Vietnamese. When Vietnamese scholars started writing their own language, it was easy to see how to write these borrowed words: just use the same character that was used when writing Chinese. The following table gives a number of such characters used to write borrowings from Chinese into Vietnamese, their pronunciations in Vietnamese, and their approximate translation in English:",
   "corpus": {
     "formALabel": "Form A",
     "formBLabel": "Form B",
@@ -62,9 +60,31 @@
     {
       "id": "t1",
       "label": "1",
-      "prompt": "Solve the tasks in the Official Problem PDF and record your rules and translations here."
+      "prompt": "writing Chinese. The following table gives a number of such characters used to write borrowings from"
+    },
+    {
+      "id": "t2",
+      "label": "2",
+      "prompt": "In order to write native Vietnamese words, however, these writers had to invent new characters. They did"
+    },
+    {
+      "id": "t3",
+      "label": "3",
+      "prompt": "Chinese characters and components are used to write Vietnamese words is called Chữ Nôm. It was through"
+    },
+    {
+      "id": "t4",
+      "label": "4",
+      "prompt": "5. Is it so strange that losses balance gains?                _____            VI"
+    },
+    {
+      "id": "t5",
+      "label": "5",
+      "prompt": "N2 (4 points). Explain your answer."
     }
   ],
+  "round": "Problems",
+  "problem_number": "14",
   "pdf_url": "https://olimpicos.net/files/naclo/NACLO_2010_2_Q14.pdf",
   "solution_pdf_url": "https://olimpicos.net/files/naclo/NACLO_2010_2_S14.pdf"
 }

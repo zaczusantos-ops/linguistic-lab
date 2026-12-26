@@ -1,0 +1,236 @@
+{
+  "id": "uklo-archive-2027-r1-a4-west-coast-bajau",
+  "title": "West Coast Bajau",
+  "olympiad": "UKLO",
+  "year": 2027,
+  "language": "West Coast",
+  "type": "kibuzi",
+  "difficulty": "Advanced",
+  "source_url": "https://www.uklo.org/past-exam-papers/",
+  "intro": "Problem 4. West Coast Bajau (20 marks) West Coast Bajau is an Austronesian language spoken in Sabah, Malaysia by approximately 60,000 people. Here are some words and phrases in West Coast Bajau with their translations in English:\n\nHere are some more words and phrases in West Coast Bajau (1–9) with their translations in English in an arbitrary order (a–i):\n\nLanguage family: Austronesian, Malayo-Polynesian | Author: Sam Ahmed | UKLO official level/mean score: Advanced [35%]",
+  "corpus": {
+    "sourceLabel": "West Coast",
+    "targetLabel": "Translations (Scrambled)",
+    "sourceItems": [
+      {
+        "id": "s-1",
+        "text": "bua’ atay"
+      },
+      {
+        "id": "s-2",
+        "text": "ensedi suang"
+      },
+      {
+        "id": "s-3",
+        "text": "pelanga"
+      }
+    ],
+    "targetItems": [
+      {
+        "id": "t-1",
+        "label": "A",
+        "text": "dear ones (term of endearment)"
+      },
+      {
+        "id": "t-2",
+        "label": "B",
+        "text": "beside the river"
+      },
+      {
+        "id": "t-3",
+        "label": "C",
+        "text": "to become tall"
+      }
+    ]
+  },
+  "tasks": [
+    {
+      "id": "t1",
+      "label": "Q4.1",
+      "prompt": "Match up the Bajau terms 1–9 with their translations a–i. Here are even more words and phrases in West Coast Bajau (10–22) with their transla- tions in English in an arbitrary order (j–v):"
+    },
+    {
+      "id": "t2",
+      "label": "Q4.1.10",
+      "prompt": "atay"
+    },
+    {
+      "id": "t3",
+      "label": "Q4.1.j",
+      "prompt": "egg"
+    },
+    {
+      "id": "t4",
+      "label": "Q4.1.11",
+      "prompt": "beriu"
+    },
+    {
+      "id": "t5",
+      "label": "Q4.1.k",
+      "prompt": "excrement, faeces"
+    },
+    {
+      "id": "t6",
+      "label": "Q4.1.12",
+      "prompt": "beriu daras"
+    },
+    {
+      "id": "t7",
+      "label": "Q4.1.l",
+      "prompt": "fruit"
+    },
+    {
+      "id": "t8",
+      "label": "Q4.1.13",
+      "prompt": "bua’"
+    },
+    {
+      "id": "t9",
+      "label": "Q4.1.m",
+      "prompt": "happy"
+    },
+    {
+      "id": "t10",
+      "label": "Q4.1.14",
+      "prompt": "bua’ nangka’"
+    },
+    {
+      "id": "t11",
+      "label": "Q4.1.n",
+      "prompt": "hot"
+    },
+    {
+      "id": "t12",
+      "label": "Q4.1.15",
+      "prompt": "bua’ suang"
+    },
+    {
+      "id": "t13",
+      "label": "Q4.1.o",
+      "prompt": "jackfruit (type of fruit)"
+    },
+    {
+      "id": "t14",
+      "label": "Q4.1.16",
+      "prompt": "entelo"
+    },
+    {
+      "id": "t15",
+      "label": "Q4.1.p",
+      "prompt": "lips"
+    },
+    {
+      "id": "t16",
+      "label": "Q4.1.17",
+      "prompt": "ngentelo"
+    },
+    {
+      "id": "t17",
+      "label": "Q4.1.q",
+      "prompt": "liver"
+    },
+    {
+      "id": "t18",
+      "label": "Q4.1.18",
+      "prompt": "panas"
+    },
+    {
+      "id": "t19",
+      "label": "Q4.1.r",
+      "prompt": "river mouth (place where river flows into sea)"
+    },
+    {
+      "id": "t20",
+      "label": "Q4.1.19",
+      "prompt": "pesedi"
+    },
+    {
+      "id": "t21",
+      "label": "Q4.1.s",
+      "prompt": "strong wind"
+    },
+    {
+      "id": "t22",
+      "label": "Q4.1.20",
+      "prompt": "sanang atay"
+    },
+    {
+      "id": "t23",
+      "label": "Q4.1.t",
+      "prompt": "to lay an egg"
+    },
+    {
+      "id": "t24",
+      "label": "Q4.1.21",
+      "prompt": "sedi bua’"
+    },
+    {
+      "id": "t25",
+      "label": "Q4.1.u",
+      "prompt": "to move beside"
+    },
+    {
+      "id": "t26",
+      "label": "Q4.1.22",
+      "prompt": "tai’"
+    },
+    {
+      "id": "t27",
+      "label": "Q4.1.v",
+      "prompt": "wind"
+    },
+    {
+      "id": "t28",
+      "label": "Q4.2",
+      "prompt": "Match up the Bajau terms 10–22 with their translations j–v."
+    },
+    {
+      "id": "t29",
+      "label": "Q4.3",
+      "prompt": "The word bua’ has a second definition, that is not one of the words a–v. What is it?"
+    },
+    {
+      "id": "t30",
+      "label": "Q4.4",
+      "prompt": "Translate into English:"
+    },
+    {
+      "id": "t31",
+      "label": "Q4.4.23",
+      "prompt": "nganak"
+    },
+    {
+      "id": "t32",
+      "label": "Q4.4.24",
+      "prompt": "bue’ suang"
+    },
+    {
+      "id": "t33",
+      "label": "Q4.5",
+      "prompt": "Translate into West Coast Bajau:"
+    },
+    {
+      "id": "t34",
+      "label": "Q4.5.25",
+      "prompt": "king"
+    },
+    {
+      "id": "t35",
+      "label": "Q4.5.26",
+      "prompt": "easy"
+    },
+    {
+      "id": "t36",
+      "label": "Q4.5.27",
+      "prompt": "to become strong"
+    }
+  ],
+  "round": "R1 · Advanced",
+  "problem_number": "A4",
+  "pdf_url": "https://www.uklo.org/wp-content/uploads/2026/12/A4-Bajau.pdf",
+  "solution_pdf_url": "https://www.uklo.org/wp-content/uploads/2026/12/A4-Bajau.pdf",
+  "solution": {
+    "notes": "2027 – Round 1\n\n Problem 4. West Coast Bajau Answers\n    For Q4.1 write the corresponding letter under each item.\n     1.      2.         3.       4.        5.        6.                  7.           8.         9.\n     h.           i.          e.        b.        f.        c.           d.           g.         a.\n\n    For Q4.2 write the corresponding letter under each item.\n   10.   11.   12.    13.    14.   15.     16.   17.    18.              19.     20.       21.    22.\n    q.      v.         s.     l.   o.        r.   j.   t.        n.      u.      m.        p.     k.\n\n\n  4.3     mouth\n\n\n\n  4.4     23. to give birth                            24. river water\n\n\n  4.5     25. rojo                                     27. pedaras\n\n\n          26. sanang                                   28. ensedi anak\n\n\n Maximum 32 pts.\n\nQ 4.1 Max 9. 1 pt each.\n\nQ 4.2 Max 13. 1 pt each.\n\nQ 4.3 Max 2. 2 pts if correct. Do not accept any alternative answers.\n\nQ 4.4 Max 4. 2 pts each if correct. Accept alternative answers with the same meaning (e.g.\n      to have a baby and water of a river, fresh water).\n\nQ 4.5 Max 4. 1 pt each if correct. Do not allow any misspellings.\n\n\n Problem 4. West Coast Bajau Commentary\n    West Coast Bajau compounds follow a HEAD–MODIFIER order. The problem features\n three prefixes: en- forms prepositions; pe- = to become; ng- = to emit/produce.",
+    "answers": {}
+  }
+}

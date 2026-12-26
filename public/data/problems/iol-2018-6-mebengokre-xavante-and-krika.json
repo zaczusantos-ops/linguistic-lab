@@ -7,9 +7,7 @@
   "type": "kibuzi",
   "difficulty": "Olympiad",
   "source_url": "https://olimpicos.net/iol/#2018",
-  "round": "Team Contest",
-  "problem_number": "6",
-  "intro": "en Prague (Czechia), 26–30 July 2018 Team Contest Problem\n\nMẽbêngôkre, Xavante and Krĩkatí are languages of the Jê branch of the Macro-Jê family spoken in Brazil. Although the three of them are related to each other, they are not mutually understandable, and many words are completely diﬀerent between them. For example: (a) Here are some words in Xavante and their Mẽbêngôkre translations in a diﬀerent order: Team Contest Problem Mẽbêngôkre                    22.      kro                43.       nhĩ Determine the correct correspondences. A    B     C    D         E   F        G     H     I                J               K        L    M",
+  "intro": "en Prague (Czechia), 26–30 July 2018 Team Contest Problem\n\nMẽbêngôkre, Xavante and Krĩkatí are languages of the Jê branch of the Macro-Jê family spoken in Brazil. Although the three of them are related to each other, they are not mutually understandable, and many words are completely diﬀerent between them. For example: (a) Here are some words in Xavante and their Mẽbêngôkre translations in a diﬀerent order: Team Contest Problem Mẽbêngôkre                    22.      kro                43.       nhĩ",
   "corpus": {
     "sourceLabel": "Mẽbêngôkre, Xavante and Krĩkatí",
     "targetLabel": "Translations (Scrambled)",
@@ -212,59 +210,186 @@
     {
       "id": "t1",
       "label": "1",
-      "prompt": "Match the questions and the answers. A     B C D E F G H I J K                        L   M   N    O   P   Q   R   S   T"
+      "prompt": "Determine the correct correspondences. A B C D E F G H I J K L M N O P Q R S T U V W X Y Z AA BB CC DD EE FF GG HH II JJ KK LL MM NN OO PP QQ RR SS TT UU VV WW XX YY ZZ AAA BBB CCC DDD EEE FFF Team Contest Problem"
     },
     {
       "id": "t2",
-      "label": "2",
-      "prompt": "Translate as many sentences as you can into English. In order to make your task easier, here are some words in Krĩkatí (c = qu = k): Krĩkatí                                            ẽhmpa        liver caj           kind of basket                        ẽhmpej       good caprẽehre     sad                                   ẽhmpoht      neck caxiire       little star                           ẽhnto        eye caxỳt jẽeh    cotton                                ẽh’quẽhn     to like"
+      "label": "b",
+      "prompt": "Given are some questions and answers in Mẽbêngôkre, adapted from dialogues from a pedagogic book. Note that the questions Q–T and their answers form a single dialogue:"
     },
     {
       "id": "t3",
-      "label": "c",
-      "prompt": "Translate into English: Mẽbêngôkre                                      Krĩkatí"
+      "label": "A",
+      "prompt": "Jãm ne ga tẽ?"
     },
     {
       "id": "t4",
       "label": "1",
-      "prompt": "Nhỹm ne kukôj pa?                            6. cohhyh"
+      "prompt": "Kati. Ikĩnh."
     },
     {
       "id": "t5",
-      "label": "2",
-      "prompt": "Nhỹm ne ngôkõn rẽ?                           7. cupre"
+      "label": "B",
+      "prompt": "Djãm ngô ʼỳr ne ga tẽ?"
     },
     {
       "id": "t6",
-      "label": "3",
-      "prompt": "Aje kukôj bĩn kêt rã’ã.                      8. pohr"
+      "label": "2",
+      "prompt": "Ãã, ngà ʼỳr ne ba tẽ."
     },
     {
       "id": "t7",
-      "label": "4",
-      "prompt": "Djãm arỳm ne aprõ kadjàt kre?                9. xy"
+      "label": "C",
+      "prompt": "Djãm ngà ʼỳr ne ga tẽ?"
     },
     {
       "id": "t8",
-      "label": "5",
-      "prompt": "Wakõ ne krwỳdy kêt, krẽ ne krwỳdy."
+      "label": "3",
+      "prompt": "Ãã, imã tep kĩnh."
     },
     {
       "id": "t9",
-      "label": "d",
-      "prompt": "Translate into Xavante: Krĩkatí"
+      "label": "D",
+      "prompt": "Djãm amã tep kĩnh?"
     },
     {
       "id": "t10",
-      "label": "10",
-      "prompt": "ẽh’tyhc dead"
+      "label": "4",
+      "prompt": "Kati. Ije tep krẽn kêt rã’ã."
     },
     {
       "id": "t11",
+      "label": "E",
+      "prompt": "Djãm amã prãm?"
+    },
+    {
+      "id": "t12",
+      "label": "5",
+      "prompt": "Para kam ne ba bôx."
+    },
+    {
+      "id": "t13",
+      "label": "F",
+      "prompt": "Djãm angryk?"
+    },
+    {
+      "id": "t14",
+      "label": "6",
+      "prompt": "Kati. Inhũrkwã ʼỳr ne ba tẽ."
+    },
+    {
+      "id": "t15",
+      "label": "G",
+      "prompt": "Djãm amex?"
+    },
+    {
+      "id": "t16",
+      "label": "7",
+      "prompt": "Kubẽ ne bôx."
+    },
+    {
+      "id": "t17",
+      "label": "H",
+      "prompt": "Mỳj ne akra krẽn o nhỹ?"
+    },
+    {
+      "id": "t18",
+      "label": "8",
+      "prompt": "Ãã, imã prãm."
+    },
+    {
+      "id": "t19",
+      "label": "I",
+      "prompt": "Djãm kẽn ne ja?"
+    },
+    {
+      "id": "t20",
+      "label": "9",
+      "prompt": "Ngôkõn ne ja."
+    },
+    {
+      "id": "t21",
+      "label": "J",
+      "prompt": "Nhãr anã?"
+    },
+    {
+      "id": "t22",
+      "label": "10",
+      "prompt": "Kwỳr kadjy ne ba pur mã tẽ."
+    },
+    {
+      "id": "t23",
+      "label": "K",
+      "prompt": "Nhỹm ne bôx?"
+    },
+    {
+      "id": "t24",
       "label": "11",
-      "prompt": "ẽhncuu louse ! △    Mẽbêngôkre belongs to the Northern group of the Jê branch. It is spoken by approx. 10,000 people of the Kayapó and Xikrín ethnic groups in the states of Pará and Mato Grosso, Brazil. Krĩkatí, a variety of the Timbira macro-language, also belongs to the Northern group of the Jê branch. It is spoken by approx. 1,000 people in the state of Maranhão, Brazil. Xavante belongs to the Central group of the Jê branch. It is spoken by approx. 15,000"
+      "prompt": "Ikra kanê kam ne ba ikaprĩre."
+    },
+    {
+      "id": "t25",
+      "label": "L",
+      "prompt": "Djãm arỳm ne ga tep krẽ?"
+    },
+    {
+      "id": "t26",
+      "label": "12",
+      "prompt": "Tep ne ikra krẽn o nhỹ. Djãm amã tep kĩnh?"
+    },
+    {
+      "id": "t27",
+      "label": "M",
+      "prompt": "Mỳj kadjy ne ga pur mã tẽ?"
+    },
+    {
+      "id": "t28",
+      "label": "13",
+      "prompt": "Pur mã ne ba tẽ."
+    },
+    {
+      "id": "t29",
+      "label": "N",
+      "prompt": "Mỳj myt kam ne ga bôx?"
+    },
+    {
+      "id": "t30",
+      "label": "14",
+      "prompt": "Inã ne pur mã tẽ."
+    },
+    {
+      "id": "t31",
+      "label": "O",
+      "prompt": "Nhỹm nhõ kax ne wa?"
+    },
+    {
+      "id": "t32",
+      "label": "15",
+      "prompt": "Ikra kadjy ne ba pidjỳ ’ỳr tẽ nhỹm arỳm"
+    },
+    {
+      "id": "t33",
+      "label": "P",
+      "prompt": "Mỳj ne ja? kàjbê mex."
+    },
+    {
+      "id": "t34",
+      "label": "Q",
+      "prompt": "Djãm akaprĩre?"
+    },
+    {
+      "id": "t35",
+      "label": "16",
+      "prompt": "Kati. Ikanê."
+    },
+    {
+      "id": "t36",
+      "label": "R",
+      "prompt": "Mỳkam akaprĩre?"
     }
   ],
+  "round": "Team Contest",
+  "problem_number": "6",
   "pdf_url": "https://olimpicos.net/files/iol/IOL_2018_Q6.pdf",
   "solution_pdf_url": "https://olimpicos.net/files/iol/IOL_2018_S6.pdf"
 }

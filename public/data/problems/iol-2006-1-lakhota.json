@@ -7,9 +7,7 @@
   "type": "rosetta",
   "difficulty": "Olympiad",
   "source_url": "https://olimpicos.net/iol/#2006",
-  "round": "Individual Contest",
-  "problem_number": "1",
-  "intro": "low rating unless accompanied by an explanation. Problem №1 (20 marks) Below you see romanised sentences in the Lakhota1 language and their English translations:",
+  "intro": "IOL 2006 — Lakhota.",
   "corpus": {
     "sourceLabel": "Lakhota",
     "targetLabel": "English / Gloss",
@@ -89,50 +87,27 @@
   "tasks": [
     {
       "id": "t1",
-      "label": "1",
-      "prompt": "Assignment 1. Translate into English:"
+      "label": "1.",
+      "prompt": "Translate into English:"
     },
     {
       "id": "t2",
-      "label": "1",
+      "label": "1..1",
       "prompt": "wahi čha lakhota ki matho ki wičhačhopi"
     },
     {
       "id": "t3",
-      "label": "2",
+      "label": "1..2",
       "prompt": "wičhaša ki nikte ną mačho"
     },
     {
       "id": "t4",
-      "label": "3",
+      "label": "1..3",
       "prompt": "wičhaša ki nikte čha mačho"
-    },
-    {
-      "id": "t5",
-      "label": "4",
-      "prompt": "nikte Assignment 2. Translate into English in all possible ways: tuwa kte he Assignment 3. Translate into Lakhota:"
-    },
-    {
-      "id": "t6",
-      "label": "1",
-      "prompt": "The Indians killed the boy, and the bear came."
-    },
-    {
-      "id": "t7",
-      "label": "2",
-      "prompt": "You came and killed the Indian."
-    },
-    {
-      "id": "t8",
-      "label": "3",
-      "prompt": "Whom did I call?"
-    },
-    {
-      "id": "t9",
-      "label": "4",
-      "prompt": "The people came, and someone killed them. Note. š, č, h, y, w, ą are specific sounds of the Lakhota language. Pyotr Arkadiev 1 The Lakhota (Dakota) language is of the Sioux family.   It is spoken by 6000 people in the Midwest of the USA. Fourth International Olympiad in Linguistics. Problems for the Individual Contest                                 2 Problem №2 (20 marks) The plural of Catalan2 nouns is usually formed by adding the ending -s. But if the noun ends in one"
     }
   ],
+  "round": "Individual Contest",
+  "problem_number": "1",
   "pdf_url": "https://olimpicos.net/files/iol/IOL_2006_Q1-5.pdf",
   "solution_pdf_url": "https://olimpicos.net/files/iol/IOL_2006_S1-5.pdf"
 }

@@ -7,8 +7,6 @@
   "type": "rosetta",
   "difficulty": "Olympiad",
   "source_url": "https://olimpicos.net/iol/#2009",
-  "round": "Individual Contest",
-  "problem_number": "5",
   "intro": "Individual Contest Problems\n\nProblem #5 (20 points). The following are sentences in Nahuatl and their English transla- tions: the carpenter makes the merchant drink he beats somebody for you",
   "corpus": {
     "sourceLabel": "Nahuatl",
@@ -165,9 +163,11 @@
     {
       "id": "t13",
       "label": "28",
-      "prompt": "I fall ! ! Classical Nahuatl was the language of the Aztec Empire in Mexico. The Nahuatl sentences are given in a simplified orthography. ch, hu, ku, tl , tz , uh are consonants. The mark ¯ ␣ denotes vowel length. Atole is a cornstarch-based hot drink.          —Bozhidar Bozhanov, Todor Tchervenkov Editors: Alexander Berdichevsky, Bozhidar Bozhanov, Ivan Derzhanski, Ludmilla Fedorova, Dmitry Gerasimov, Ksenia Gilyarova, Stanislav Gurevich, Adam Hesterberg, Renate Pajusalu,"
+      "prompt": "I fall"
     }
   ],
+  "round": "Individual Contest",
+  "problem_number": "5",
   "pdf_url": "https://olimpicos.net/files/iol/IOL_2009_Q1-5.pdf",
   "solution_pdf_url": "https://olimpicos.net/files/iol/IOL_2009_S1-5.pdf"
 }

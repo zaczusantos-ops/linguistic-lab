@@ -1,0 +1,92 @@
+{
+  "id": "uklo-archive-2018-r1-5-gilbertese",
+  "title": "Gilbertese",
+  "olympiad": "UKLO",
+  "year": 2018,
+  "language": "Gilbertese",
+  "type": "rosetta",
+  "difficulty": "Intermediate",
+  "source_url": "https://www.uklo.org/past-exam-papers/",
+  "intro": "Problem 5. At ease in Gilbertese (15 marks) The Gilbertese language is an Austronesian language spoken in Kiribati, a country consisting of a number of islands lying to the northeast of Australia.\n\nHere are some Gilbertese sentences with their English translations:\n\naei\n\nLanguage family: Austronesian, Oceanic | Author: Michael Salter | UKLO official level/mean score: Foundation / Intermediate [34% // 59%]",
+  "corpus": {
+    "sourceLabel": "Gilbertese",
+    "targetLabel": "English / Gloss",
+    "entries": [
+      {
+        "id": "r-1",
+        "source": "Ko nakonako ŋkoe",
+        "target": "You are walking"
+      },
+      {
+        "id": "r-2",
+        "source": "E nakonako te aiine",
+        "target": "A woman is walking"
+      },
+      {
+        "id": "r-3",
+        "source": "I takaakaro ŋai",
+        "target": "I am playing"
+      },
+      {
+        "id": "r-4",
+        "source": "E nakonako nakon te titooa Meeri",
+        "target": "Mary is walking to the store"
+      },
+      {
+        "id": "r-5",
+        "source": "A tekateka irarikin te auti aiine",
+        "target": "Women are sitting next to the house"
+      },
+      {
+        "id": "r-6",
+        "source": "A tebotebo nakekei n te bong aei",
+        "target": "People are bathing today"
+      },
+      {
+        "id": "r-7",
+        "source": "I tebotebo inanon te auti ŋai",
+        "target": "I am bathing in the house"
+      },
+      {
+        "id": "r-8",
+        "source": "A takaakaro inanon te titooa ataei",
+        "target": "Children are playing in the store"
+      },
+      {
+        "id": "r-9",
+        "source": "Ko tekateka ŋkoe ningaabong",
+        "target": "You will sit tomorrow"
+      },
+      {
+        "id": "r-10",
+        "source": "E takaakaro irarikin te kawai te ataei n te bong",
+        "target": "The child is playing next to the road today"
+      }
+    ]
+  },
+  "tasks": [
+    {
+      "id": "t1",
+      "label": "Q.5.1",
+      "prompt": "Rearrange the sentences below into the correct Gilbertese word order, and translate them into English. One of the sentences contains an error which can’t be fixed by changing the word order. 1 incorrect order Meeri auti e nakon ningaabong te nakonako. correct order translation 2 incorrect order Inanon ŋai kawai i te tekateka. correct order translation 3 incorrect order N ataei a bong te nakon aei kawai nakonako te. correct order"
+    },
+    {
+      "id": "t2",
+      "label": "Q.5.2",
+      "prompt": "As mentioned, one of the three Gilbertese sentences above contains an error. Correct the sentence by changing just one word, without changing the meaning. Correct version:"
+    },
+    {
+      "id": "t3",
+      "label": "Q.5.3",
+      "prompt": "Translate into Gilbertese: Women will play tomorrow. You are sitting next to the store today."
+    }
+  ],
+  "round": "R1 · Foundation, Intermediate",
+  "problem_number": "5",
+  "pdf_url": "https://www.uklo.org/wp-content/uploads/2022/05/2018_5-Gilbertese.pdf",
+  "solution_pdf_url": "https://www.uklo.org/wp-content/uploads/2022/05/2018_5-Gilbertese.pdf",
+  "solution": {
+    "notes": "Your name:\n\nThe UK Linguistics Olympiad 2018\nSolution and marking.\nScoring (max 46)\n\n          General:\n               o Errors in 5.1.3:\n                         The red correction contains three te’s whereas the original contains only\n                             two. Since te always combines with a noun, to make it singular, and the\n                             sentence contains three nouns (kawai=road, ataei=child, bong=day), one\n                             noun must have no te, but which? We can exclude bong, which is always in\n                             the expression n te bong aei, ‘today’, but that leaves two possibilities: kawai\n                             (so ‘roads’) or ataei (so ‘children’). However, ataei is the subject, so it\n                             decides between initial A and E: A ... ataei (‘children are walking’) or E ... te\n                             ataei (‘the/a child is walking’); and we know (from Q. 5.2) that there is an\n                             error involving a single word, so this must be the A/E choice. We therefore\n                             need a singular subject to justify changing A to E, so the subject must be te\n                             ataei, ‘the/a child’. That’s why there’s actually only one acceptable answer\n                             for 5.1.3.\n                         The translation for #3 should also include ‘child’, not ‘woman’ (as in the\n                             original solution file).\n               o Ignore extra or missing word spaces\n          5.1: (max 30)\n               o 1 point for each correct Gilbertese word in the right order (max 24)\n                         allow 1 letter wrong per word\n               o 2 points for each correct English translation (max 6)\n                         1 point for one wrong word\n          5.2: 2 points for correct answer with initial E for A (max 2)\n               o Accept an accurate copy of their answer to 5.1(3), other than initial E, even if wrong.\n               o 1 point for initial E and inaccurate copy of their answer.\n          5.3: 1 point for each correct Gilbertese word in the right order (max 14)\n               o When there is an error of word order, mark so as to maximize the points.\n\nQ.5.1\n\n 1      incorrect order          Meeri auti e nakon ningaabong te nakonako.\n\n        correct order            E nakonako nakon te auti Meeri ningaabong.\n\n        translation              Mary will walk to the house tomorrow.\n\n 2      incorrect order          Inanon ŋai kawai i te tekateka.\n\n        correct order            I tekateka inanon te kawai ŋai.\n\n        translation              I am sitting/sit on/in the road.\n\n 3      incorrect order          N ataei a bong te nakon aei kawai nakonako te. [No te before bong]\n\n        correct order            A nakonako nakon kawai te ataei n te bong aei.\n\n        translation              A/the child is walking/walks to the road today.\n\nYour name:\n\nThe UK Linguistics Olympiad 2018\nQ.5.2. One of the three Gilbertese sentences above contains an error. Correct the sentence by\nchanging just one word, without changing the meaning.\n\nCorrect version: 2: E nakonako nakon kawai te ataei n te bong aei.\n\nQ.5.3. Translate into Gilbertese:\n\n A takaakaro aiine ningaabong.                         Women will play tomorrow.\n\n Ko tekateka irarikin te titooa ŋkoe n te bong aei.    You are sitting next to the store today.\n\n\n\n\nCommentary\nThe order of the words/phrases in a Gilbertese sentence conforms to the following pattern:\n…",
+    "answers": {}
+  }
+}

@@ -1,0 +1,115 @@
+{
+  "id": "uklo-archive-2010-r2-2-cree",
+  "title": "Cree",
+  "olympiad": "UKLO",
+  "year": 2010,
+  "language": "Plains Cree",
+  "type": "kibuzi",
+  "difficulty": "Olympiad",
+  "source_url": "https://www.uklo.org/past-exam-papers/",
+  "intro": "2010 R2\n\nCree is the most widely spoken of the Canadian aboriginal languages, with about 117,000 people speaking one of its many varieties. Here are six words in Plains Cree (Nehiyawewin), a dialect spoken across much of the Western Canadian prairie and in parts of Minnesota, written using the Roman alphabet: 2.1. (1 point) Below are six words, meaning ‘little hat’, ‘little nail’, ‘little door’, ‘little head’, ‘minute’, and ‘little chair’. Which means which? (Use the answer sheet.) Pronunciation note: When writing Cree in the Roman alphabet, the letter <c> represents the [ts] sound. Although Cree can be written in the Roman alphabet, it is more frequently written in a writing system known as “Syllabics”. This writing system has been adopted by speakers of other Canadian aboriginal languages as well; Inuktitut Syllabics are in wide use, and speakers of Ojibwe (Anishinaabemowin), Blackfoot, and Carrier (Dakelh) have also\n\nLanguage family: Algic | Author: Patrick Littell & Julia Workman | UKLO official level/mean score: Round 2 [No Data]",
+  "corpus": {
+    "sourceLabel": "Plains Cree",
+    "targetLabel": "Translations (Scrambled)",
+    "sourceItems": [
+      {
+        "id": "s-1",
+        "text": "tehtapiwin"
+      },
+      {
+        "id": "s-2",
+        "text": "mistikwan"
+      },
+      {
+        "id": "s-3",
+        "text": "iskwahtem"
+      },
+      {
+        "id": "s-4",
+        "text": "tipahikan"
+      },
+      {
+        "id": "s-5",
+        "text": "sakahikan"
+      },
+      {
+        "id": "s-6",
+        "text": "astotin"
+      },
+      {
+        "id": "s-7",
+        "text": "2.1. 1"
+      },
+      {
+        "id": "s-8",
+        "text": "3"
+      },
+      {
+        "id": "s-9",
+        "text": "5"
+      }
+    ],
+    "targetItems": [
+      {
+        "id": "t-1",
+        "label": "A",
+        "text": "‘chair’"
+      },
+      {
+        "id": "t-2",
+        "label": "B",
+        "text": "‘head’"
+      },
+      {
+        "id": "t-3",
+        "label": "C",
+        "text": "‘door’"
+      },
+      {
+        "id": "t-4",
+        "label": "D",
+        "text": "‘hour"
+      },
+      {
+        "id": "t-5",
+        "label": "E",
+        "text": "‘nail’"
+      },
+      {
+        "id": "t-6",
+        "label": "F",
+        "text": "`hat’"
+      },
+      {
+        "id": "t-7",
+        "label": "G",
+        "text": "2"
+      },
+      {
+        "id": "t-8",
+        "label": "H",
+        "text": "4"
+      },
+      {
+        "id": "t-9",
+        "label": "I",
+        "text": "6"
+      }
+    ]
+  },
+  "tasks": [
+    {
+      "id": "t1",
+      "label": "1",
+      "prompt": "2.2 a b c d e f g h i j k l 2.3"
+    }
+  ],
+  "round": "R2 · Round 2",
+  "problem_number": "2",
+  "pdf_url": "https://www.uklo.org/wp-content/uploads/2022/09/2010r2.2-Cree.pdf",
+  "solution_pdf_url": "https://www.uklo.org/wp-content/uploads/2022/09/2010r2.2-Cree.pdf",
+  "solution": {
+    "notes": "2010 R2\n\nSolutions\n\n                                                                     1\n 2.1. 1 minute                       2 little head\n\n 3 little chair                      4 little nail\n\n 5 little hat                        6 little door\n\n\n                                                                     5\n 2.2 a       tipahikan               b ascocinis\n\n c sakahikan                         d mistikwan\n\n e cipahikanis                       f iskwahcemis\n\n g sakahikanis                       h tehtapiwin\n\n i miscikwanis                       j iskwahtem\n\n k astotin                           l cehcapiwinis\n\n\n                                                                     4\n 2.3\n Mention mismatch between syllables and morphological structure.",
+    "answers": {}
+  }
+}

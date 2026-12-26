@@ -1,15 +1,13 @@
 {
   "id": "uklo-2019-round-202-4-cupeno",
-  "title": "Cupeño",
+  "title": "Cupeno",
   "olympiad": "UKLO",
   "year": 2019,
   "language": "Cupeño",
   "type": "rosetta",
-  "difficulty": "Intermediate",
-  "source_url": "https://olimpicos.net/uklo/#2019",
-  "round": "Problems",
-  "problem_number": "4",
-  "intro": "The UK Linguistics Olympiad 2019 Round 2\n\nProblem 4. Cupeño (10 marks) Cupeño is an extinct language of the Uto-Aztecan family, formerly spoken in Southern California. The last native speaker, Roscinda Nolasquez, died in 1987.\n\nHere are some words in Cupeño and their translations in English: Q.4. Translate the following:",
+  "difficulty": "Olympiad",
+  "source_url": "https://www.uklo.org/past-exam-papers/",
+  "intro": "Problem 4. Cupeño (10 marks) Cupeño is an extinct language of the Uto-Aztecan family, formerly spoken in Southern California. The last native speaker, Roscinda Nolasquez, died in 1987.\n\nHere are some words in Cupeño and their translations in English:\n\nLanguage family: Uto-Aztecan | Author: Daniel Lovsted | UKLO official level/mean score: Round 2 [66%]",
   "corpus": {
     "sourceLabel": "Cupeño",
     "targetLabel": "English / Gloss",
@@ -69,10 +67,36 @@
   "tasks": [
     {
       "id": "t1",
-      "label": "1",
-      "prompt": "Solve the tasks in the Official Problem PDF and record your rules and translations here."
+      "label": "Q.4",
+      "prompt": "Translate the following:"
+    },
+    {
+      "id": "t2",
+      "label": "Q.4.1",
+      "prompt": "chungpemyax"
+    },
+    {
+      "id": "t3",
+      "label": "Q.4.2",
+      "prompt": "pichixgal"
+    },
+    {
+      "id": "t4",
+      "label": "Q.4.3",
+      "prompt": "We used to kill them."
+    },
+    {
+      "id": "t5",
+      "label": "Q.4.4",
+      "prompt": "You (plural) stepped on us."
     }
   ],
-  "pdf_url": "https://olimpicos.net/files/uklo/UKLO_2019_2_Q4.pdf",
-  "solution_pdf_url": "https://olimpicos.net/files/uklo/UKLO_2019_2_S4.pdf"
+  "round": "R2 · Round 2",
+  "problem_number": "4",
+  "pdf_url": "https://www.uklo.org/wp-content/uploads/2022/05/2019_R2_4.-Cupeno.pdf",
+  "solution_pdf_url": "https://olimpicos.net/files/uklo/UKLO_2019_2_S4.pdf",
+  "solution": {
+    "notes": "The UK Linguistics Olympiad 2019\n                                  Round 2\n\nSolution and marking.\nScoring (max 8)\n\n   •    2 points for each correct answer; 1 with one error (e.g. one wrong morpheme).\n            o + = morpheme boundary, included for marker’s convenience – not expected in\n                answers.\n\n\n 4.1.   chungpemyax                    They were kissed.\n\n 4.2.   pichixgal                      He used to die.\n\n 4.3    We used to kill them.          pimi+chem+chix+nin+wen.\n\n 4.4.   You (plural) stepped on us.    chimi+wix+em+in\n\nThe UK Linguistics Olympiad 2019\n                                 Round 2\n\nCommentary\n•   Verb templates\n       o template 1 (with in or yax):\n              ▪ [obj] [ROOT] [subj] [in/yax] [“used to”]\n       o template 2 (no in/yax):\n              ▪ [obj] [subj] [ROOT] [“used to”]\n•   Affixes:\n       o no affix = intransitive\n       o in = transitive (“i” drops after vowel: Vin → Vn)\n       o yax = passive\n       o nin = causative (a kind of transitive, means “make X [verb]”)\n       o “used to”: qal with singular subject, wen with plural subject\n•   Pronouns\n       o Subject:\n              ▪ 1s: ne               1p: chem\n              ▪ 2s: e                2p: em\n              ▪ 3s: pe               3p: pem\n       o Object:\n              ▪ 1s: ni               1p: chimi\n              ▪ 2s: i                2p: imi\n              ▪ 3s: pi               3p: pimi (in fact, it is mi, but pimi can be inferred)\n•   Verbs:\n       o wix = step on\n       o pulin = bear a child\n       o hama = feel shame\n       o chung = kiss\n       o chix = die",
+    "answers": {}
+  }
 }

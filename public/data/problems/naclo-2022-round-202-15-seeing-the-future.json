@@ -4,50 +4,132 @@
   "olympiad": "NACLO",
   "year": 2022,
   "language": "Seeing the Future",
-  "type": "rosetta",
+  "type": "phonology",
   "difficulty": "Intermediate",
   "source_url": "https://olimpicos.net/naclo/#2022",
-  "round": "Problems",
-  "problem_number": "15",
-  "intro": "The Chorote Iyo’awujwa’ are a Matacoan people living in the Chaco region of Argentina and Paraguay. A linguist working with one of the varieties of Iyo’awujwa’ obtains the following data from a native speaker (“sg.” and “pl.” mean “singular” and “plural”, respectively): The linguist then starts asking for other tenses. She asks how to say ‘you (sg.) are going to see me’ and gets the form si’wehnayi’ from her consultant. She says to herself, “I got this.” She asks her consultant, “Is ‘you (pl.) are going to see him/her/them’ hi’wehnayiweɬ?” To her surprise, the form she gets is in’wehnayiweɬ. The consultant adds the following explanation: “it can also mean ‘he/she/they are going to see you (pl.)’; and si’wehnayi’ can also mean a few other things, by the way: ‘I am going to see you (sg.)’, ‘I am going to see him/her/them’, and ‘he/she/they are going to see me’.”1 O1. Translate into Iyo’awujwa’: O2. Describe how to form the Iyo’awujwa’ verb meaning “see”. Be sure to reference the present (“see”) and",
+  "intro": "The Chorote Iyo’awujwa’ are a Matacoan people living in the Chaco region of Argentina and Paraguay. A linguist working with one of the varieties of Iyo’awujwa’ obtains the following data from a native speaker (“sg.” and “pl.” mean “singular” and “plural”, respectively): The linguist then starts asking for other tenses. She asks how to say ‘you (sg.) are going to see me’ and gets the form si’wehnayi’ from her consultant. She says to herself, “I got this.” She asks her consultant, “Is ‘you (pl.) are going to see him/her/them’ hi’wehnayiweɬ?” To her surprise, the form she gets is in’wehnayiweɬ. The consultant adds the following explanation: “it can also mean ‘he/she/they are going to see you (pl.)’; and si’wehnayi’ can also mean a few other things, by the way: ‘I am going to see you (sg.)’, ‘I am going to see him/her/them’, and ‘he/she/they are going to see me’.”1",
   "corpus": {
-    "sourceLabel": "Seeing the Future",
-    "targetLabel": "English / Gloss",
+    "formALabel": "Form A",
+    "formBLabel": "Form B",
     "entries": [
       {
-        "id": "r-1",
-        "source": "a.",
-        "target": "you (sg.) are going to see him/her/them"
+        "id": "p-1",
+        "formA": "a.",
+        "formB": "a’wen",
+        "gloss": "I see you (sg.), I see him/her/them"
       },
       {
-        "id": "r-2",
-        "source": "b.",
-        "target": "he/she/they are going to see you (sg.)"
+        "id": "p-2",
+        "formA": "b.",
+        "formB": "a’weneɬ",
+        "gloss": "I see you (pl.)"
       },
       {
-        "id": "r-3",
-        "source": "c.",
-        "target": "you (sg.) are going to see us"
+        "id": "p-3",
+        "formA": "c.",
+        "formB": "si’wen",
+        "gloss": "you (sg.) see me, he/she/they see me"
       },
       {
-        "id": "r-4",
-        "source": "d.",
-        "target": "you (pl.) are going to see us"
+        "id": "p-4",
+        "formA": "d.",
+        "formB": "hi’wen",
+        "gloss": "you (sg.) see him/her/them"
       },
       {
-        "id": "r-5",
-        "source": "e.",
-        "target": "we are going to see you (pl.)"
+        "id": "p-5",
+        "formA": "e.",
+        "formB": "kasi’wen",
+        "gloss": "you (sg.) see us, he/she/they see us"
+      },
+      {
+        "id": "p-6",
+        "formA": "f.",
+        "formB": "in’wen",
+        "gloss": "he/she/they see you (sg.)"
+      },
+      {
+        "id": "p-7",
+        "formA": "g.",
+        "formB": "in’weneɬ",
+        "gloss": "he/she/they see you (pl.)"
+      },
+      {
+        "id": "p-8",
+        "formA": "h.",
+        "formB": "a’wena",
+        "gloss": "we see you (sg.), we see him/her/them"
+      },
+      {
+        "id": "p-9",
+        "formA": "i.",
+        "formB": "a’wenahaɬ",
+        "gloss": "we see you (pl.)"
+      },
+      {
+        "id": "p-10",
+        "formA": "j.",
+        "formB": "si’weneɬ",
+        "gloss": "you (pl.) see me"
+      },
+      {
+        "id": "p-11",
+        "formA": "k.",
+        "formB": "hi’weneɬ",
+        "gloss": "you (pl.) see him/her/them"
+      },
+      {
+        "id": "p-12",
+        "formA": "l.",
+        "formB": "kasi’weneɬ",
+        "gloss": "you (pl.) see us"
       }
     ]
   },
   "tasks": [
     {
       "id": "t1",
-      "label": "1",
-      "prompt": "Solve the tasks in the Official Problem PDF and record your rules and translations here."
+      "label": "O1",
+      "prompt": "Translate into Iyo’awujwa’:"
+    },
+    {
+      "id": "t2",
+      "label": "O1.a",
+      "prompt": "you (sg.) are going to see him/her/them"
+    },
+    {
+      "id": "t3",
+      "label": "O1.b",
+      "prompt": "he/she/they are going to see you (sg.)"
+    },
+    {
+      "id": "t4",
+      "label": "O1.c",
+      "prompt": "you (sg.) are going to see us"
+    },
+    {
+      "id": "t5",
+      "label": "O1.d",
+      "prompt": "you (pl.) are going to see us"
+    },
+    {
+      "id": "t6",
+      "label": "O1.e",
+      "prompt": "we are going to see you (pl.)"
+    },
+    {
+      "id": "t7",
+      "label": "O1.1",
+      "prompt": "You may assume that in all cases, all the possible translations of a certain Iyo’awujwa’ form are given."
+    },
+    {
+      "id": "t8",
+      "label": "O2",
+      "prompt": "Describe how to form the Iyo’awujwa’ verb meaning “see”. Be sure to reference the present (“see”) and future (“going to see”) tenses in your answer."
     }
   ],
+  "round": "Problems",
+  "problem_number": "15",
   "pdf_url": "https://olimpicos.net/files/naclo/NACLO_2022_2_Q15.pdf",
   "solution_pdf_url": "https://olimpicos.net/files/naclo/NACLO_2022_2_S15.pdf"
 }

@@ -1,0 +1,172 @@
+{
+  "id": "uklo-archive-2020-r1-4-ligurian",
+  "title": "Ligurian",
+  "olympiad": "UKLO",
+  "year": 2020,
+  "language": "Ligurian",
+  "type": "phonology",
+  "difficulty": "Intermediate",
+  "source_url": "https://www.uklo.org/past-exam-papers/",
+  "intro": "Problem 4. The long and the short of Ligurian (10 marks) Ligurian is a language spoken by approximately 500,000 people in the Liguria region of Northern Italy. Like Italian and French, it is descended from Latin, but it is significantly different from standard Italian.\n\nExplanation of symbols:\n\nwith a long vowel and includes a double l. A long consonant sounds like two, as with the two t’s in hat-trick (but not in Patrick). vowel. Below are some words written in Ligurian along with their English translations. Unfortunately, two of the words have their stress on the wrong syllable … Q4.1.\n\nLanguage family: Indo-European, Italic | Author: Kevin Liang | UKLO official level/mean score: Foundation / Intermediate [39% // 47%]",
+  "corpus": {
+    "formALabel": "Form A",
+    "formBLabel": "Form B / Gloss",
+    "entries": [
+      {
+        "id": "p-1",
+        "formA": "•",
+        "formB": "[:] This shows that the immediately preceding vowel or consonant is long, so o:xél:o starts"
+      },
+      {
+        "id": "p-2",
+        "formA": "•",
+        "formB": "[´] Stressed (i.e. louder) syllables are marked with an acute accent [´] written over the"
+      },
+      {
+        "id": "p-3",
+        "formA": "•",
+        "formB": "[ç] is pronounced like the letter s in the English word soft."
+      },
+      {
+        "id": "p-4",
+        "formA": "•",
+        "formB": "[x] is a single consonant sound pronounced like the letter s in the English word vision."
+      },
+      {
+        "id": "p-5",
+        "formA": "•",
+        "formB": "[æ] is a vowel pronounced like the letter e in the English word bet."
+      },
+      {
+        "id": "p-6",
+        "formA": "o:xél:o",
+        "formB": "‘bird’"
+      },
+      {
+        "id": "p-7",
+        "formA": "me:xín:a",
+        "formB": "‘medicine’"
+      },
+      {
+        "id": "p-8",
+        "formA": "çitǽ:",
+        "formB": "‘city’"
+      },
+      {
+        "id": "p-9",
+        "formA": "dát:ou",
+        "formB": "‘date’ (fruit)"
+      },
+      {
+        "id": "p-10",
+        "formA": "pásta",
+        "formB": "‘pasta’"
+      },
+      {
+        "id": "p-11",
+        "formA": "sco:xí:",
+        "formB": "‘to insult’"
+      },
+      {
+        "id": "p-12",
+        "formA": "squád:ra",
+        "formB": "‘team’"
+      },
+      {
+        "id": "p-13",
+        "formA": "ba:xó",
+        "formB": "‘kiss’"
+      },
+      {
+        "id": "p-14",
+        "formA": "vió:vet:a",
+        "formB": "‘violet’"
+      },
+      {
+        "id": "p-15",
+        "formA": "poí:a",
+        "formB": "‘fear’"
+      },
+      {
+        "id": "p-16",
+        "formA": "pónte",
+        "formB": "‘bridge’"
+      },
+      {
+        "id": "p-17",
+        "formA": "pú:a",
+        "formB": "‘dust’"
+      },
+      {
+        "id": "p-18",
+        "formA": "nóstro",
+        "formB": "‘our’"
+      },
+      {
+        "id": "p-19",
+        "formA": "rám:o",
+        "formB": "‘copper’"
+      },
+      {
+        "id": "p-20",
+        "formA": "venín",
+        "formB": "‘poison’"
+      },
+      {
+        "id": "p-21",
+        "formA": "teramót:o",
+        "formB": "‘earthquake’"
+      },
+      {
+        "id": "p-22",
+        "formA": "do:çeménte",
+        "formB": "‘sweetly’"
+      },
+      {
+        "id": "p-23",
+        "formA": "agús:o",
+        "formB": "‘sharp’"
+      },
+      {
+        "id": "p-24",
+        "formA": "cotél:o",
+        "formB": "‘knife’"
+      },
+      {
+        "id": "p-25",
+        "formA": "agusá:",
+        "formB": "‘to sharpen’"
+      },
+      {
+        "id": "p-26",
+        "formA": "cóm:e",
+        "formB": "‘how’"
+      },
+      {
+        "id": "p-27",
+        "formA": "béstia",
+        "formB": "‘beast’"
+      }
+    ]
+  },
+  "tasks": [
+    {
+      "id": "t1",
+      "label": "1",
+      "prompt": "Identify the two words from the list above which have their stress on the wrong syllable and write them below with their stress on the correct syllable."
+    },
+    {
+      "id": "t2",
+      "label": "Q4",
+      "prompt": "2. Add accents to the following Ligurian words to show which syllable should be stressed. ‘bucket’ ‘habit’ bolac:o abitud:ine ‘six’ ‘agreement’ se:i acordio ‘lightning’ ‘water’ furmine æ:goa"
+    }
+  ],
+  "round": "R1 · Foundation, Intermediate",
+  "problem_number": "4",
+  "pdf_url": "https://www.uklo.org/wp-content/uploads/2022/05/2020_4.-Ligurian.pdf",
+  "solution_pdf_url": "https://www.uklo.org/wp-content/uploads/2022/05/2020_4.-Ligurian.pdf",
+  "solution": {
+    "notes": "Your name:\n\n             The UK Linguistics Olympiad 2020\n                                    Round 1\n\nSolution and marking.\nScoring: (max 10)\n\n    •   4.1: 2 points for each correct answer. 1 for correct word but wrong accent. (max 4)\n             o It doesn’t matter which box a word is put in.\n             o Condone careless copying errors (e.g. vio:vé:ta for vio:vét:a)\n    •   4.2. 1 point for each correct word. No half marks. (max 6)\n\nQ4.1.\n\n\n\n\n vio:vét:a                                            bá:xo\n\n\n\nQ4.2.\n\n\n bolác:o                   ‘bucket’                   abitúd:ine               ‘habit’\n\n sé:i                      ‘six’                      acórdio                  ‘agreement’\n\n fúrmine                   ‘lightning’                ǽ:goa                    ‘water’\n\n\n\n\nCommentary\nTwo important facts need to be noticed to solve this problem.\n\n1) All stressed syllables must be heavy (they contain a long vowel or end in a consonant).\n\nNote: In Ligurian, a long consonant can be spread out across two syllables. For example, ôˈxel:o\nwould be syllabified as ô-ˈxel-lo.\n\nThis fact explains why ba:xó is incorrect; why the stress on se:i should be on e:; why the stress on\nacordio should be on the first o; why the stress on ægoa should be on æ; and why the stress on\nfurmine should be on u.\n\n2) The stressed syllable is the last heavy syllable in the word.\n\nYou may also notice that long consonants only appear after stressed syllables.\n\nThis explains why vió:vet:a is incorrect; why the stress on abitud:ine should be on u; and why the\nstress on bolac:o should be on a.",
+    "answers": {}
+  }
+}

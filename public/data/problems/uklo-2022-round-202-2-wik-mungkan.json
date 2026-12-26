@@ -5,11 +5,9 @@
   "year": 2022,
   "language": "Wik-Mungkan",
   "type": "kibuzi",
-  "difficulty": "Intermediate",
-  "source_url": "https://olimpicos.net/uklo/#2022",
-  "round": "Problems",
-  "problem_number": "2",
-  "intro": "Your name:\n\nThe UK Linguistics Olympiad 2022 - Round 2\n\nProblem 2. Wik-Mungkan (15 marks) Wik-Mungkan (literally: \"to swallow one's words\") is a Paman language spoken in Queensland, Australia by around 1,650 Wik-Mungkan people. During the dry season, fresh water is often in short supply and is considered valuable.\n\n2.1. Determine the correct correspondences. 2.2. Translate into English: (a) kek, (b) puuy ngangk, (c) way. 2.3. Translate into Wik-Mungkan: (a) shell, (b) hand, (c) worried.",
+  "difficulty": "Olympiad",
+  "source_url": "https://www.uklo.org/past-exam-papers/",
+  "intro": "Problem 2. Wik-Mungkan (15 marks) Wik-Mungkan (literally: \"to swallow one's words\") is a Paman language spoken in Queensland, Australia by around 1,650 Wik-Mungkan people. During the dry season, fresh water is often in short supply and is considered valuable.\n\nLanguage family: Pama-Nyungan | Author: Ryan Chi | UKLO official level/mean score: Round 2 [28%]",
   "corpus": {
     "sourceLabel": "Wik-Mungkan",
     "targetLabel": "Translations (Scrambled)",
@@ -192,10 +190,26 @@
   "tasks": [
     {
       "id": "t1",
-      "label": "1",
-      "prompt": "Solve the tasks in the Official Problem PDF and record your rules and translations here."
+      "label": "2.1",
+      "prompt": "Determine the correct correspondences."
+    },
+    {
+      "id": "t2",
+      "label": "2.2",
+      "prompt": "Translate into English: (a) kek, (b) puuy ngangk, (c) way."
+    },
+    {
+      "id": "t3",
+      "label": "2.3",
+      "prompt": "Translate into Wik-Mungkan: (a) shell, (b) hand, (c) worried."
     }
   ],
-  "pdf_url": "https://olimpicos.net/files/uklo/UKLO_2022_2_Q2.pdf",
-  "solution_pdf_url": "https://olimpicos.net/files/uklo/UKLO_2022_2_S2.pdf"
+  "round": "R2 · Round 2",
+  "problem_number": "2",
+  "pdf_url": "https://www.uklo.org/wp-content/uploads/2022/05/2022_R2_2_Wik-Mungkan.pdf",
+  "solution_pdf_url": "https://olimpicos.net/files/uklo/UKLO_2022_2_S2.pdf",
+  "solution": {
+    "notes": "Your name:\n\n                   The UK Linguistics Olympiad 2022 - Round 2\n\nSolution and marking.\nScoring: (max 33)\n2.1: Max 19 - 1 point each\n2.2: Max 6 - 2 points per correct answer. In (b), award 1 point for crab's innards, middle of the crab etc.\n2.3: Max 8 – 2 points for (a) and (b); 4 points for (c). In (c), award 2 points for way kuchek.\n\n Q 2.1    1Q                        6R                        11 J                        16 C\n\n          2O                        7G                        12 M                        17 D\n\n          3E                        8S                        13 I                        18 N\n\n          4P                        9F                        14 B                        19 K\n\n          5H                        10 A                      15 L\n\n Q 2.2    (a) spear                          (b) crab heart                     (c) bad\n\n                                             [Accept heart of the crab, etc.]\n\n Q 2.3    (a) ek                             (b) ma’                            (c) kuchek way\n\nYour name:\n\n                 The UK Linguistics Olympiad 2022 - Round 2\n\n\nCommentary\n              Wik-Mungkan                      English                               Literal translation\n        1.    kek kuchek                  Q.   top of spear                          spear-head\n        2.    kuchek thayan               O.   stubborn                              head-firm\n        3.    ma' ek                      E.   fingernail                            hand-shell\n        4.    ma' puk pi'an               P.   thumb                                 hand-child-big\n        5.    ma' puuy                    H.   handcuffs                             hand-crab\n        6.    ma' thayan                  R.   trustworthy (with things)             hand-firm\n        7.    min                         G.   good\n        8.    ngak                        S.   water\n        9.    ngak min                    F.   fresh water                           water-good\n       10.    ngak way                    A.   alcohol                               water-bad\n       11.    ngangk                      J.   heart\n       12.    ngangk ek                   M.   shoulder blade                        heart-shell\n       13.    ngangk min                  I.   happy                                 heart-good\n       14.    ngangk thayan               B.   brave                                 heart-firm\n       15.    ngangk way                  L.   sad                                   heart-bad\n       16.    puuy                        C.   crab\n       17.    puuy ek                     D.   crab shell                            crab-shell\n       18.    thayan                      N.   strong, firm\n       19.    wik thayan                  K.   law                                   word-firm\n\n\nIn nominal compounds, the order is modifier + head. Else, the order is noun + adjective.",
+    "answers": {}
+  }
 }

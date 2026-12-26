@@ -1,0 +1,183 @@
+{
+  "id": "uklo-archive-2015-r1-6-japanese",
+  "title": "Japanese",
+  "olympiad": "UKLO",
+  "year": 2015,
+  "language": "Japanese",
+  "type": "kibuzi",
+  "difficulty": "Advanced",
+  "source_url": "https://www.uklo.org/past-exam-papers/",
+  "intro": "Problem 6: Japanese places (15 marks) In many languages, proper nouns often consist of two parts that describe some local geographical feature (e.g. Smallfield, Whitehill, Longridge). The same is true in Japanese. Here are some two-part Japanese proper nouns, including some familiar names.\n\n17 Yamamichi And here are their jumbled up literal translations into English. mountain field volcano) Q Origin of the sun (= Japan) Of course there are one or two difficulties. The order of the elements in the Japanese words and their natural translations are not always the same. Also, when two elements combine, sometimes\n\nLanguage family: Japonic | Author: Harold Somers | UKLO official level/mean score: Intermediate / Advanced [47% // 36%]",
+  "corpus": {
+    "sourceLabel": "Japanese",
+    "targetLabel": "Translations (Scrambled)",
+    "sourceItems": [
+      {
+        "id": "s-1",
+        "text": "1 Ōta"
+      },
+      {
+        "id": "s-2",
+        "text": "3 Kigawa"
+      },
+      {
+        "id": "s-3",
+        "text": "5 Murakami"
+      },
+      {
+        "id": "s-4",
+        "text": "7 Ono"
+      },
+      {
+        "id": "s-5",
+        "text": "9 Nomura"
+      },
+      {
+        "id": "s-6",
+        "text": "11 Sakuragi"
+      },
+      {
+        "id": "s-7",
+        "text": "13 Ōsaka"
+      },
+      {
+        "id": "s-8",
+        "text": "15 Kawakami"
+      },
+      {
+        "id": "s-9",
+        "text": "A Big slope"
+      },
+      {
+        "id": "s-10",
+        "text": "C Slope of the"
+      },
+      {
+        "id": "s-11",
+        "text": "E Upper village"
+      },
+      {
+        "id": "s-12",
+        "text": "G Middle of the rice-"
+      },
+      {
+        "id": "s-13",
+        "text": "I Middle mountain"
+      },
+      {
+        "id": "s-14",
+        "text": "K Mountain road"
+      },
+      {
+        "id": "s-15",
+        "text": "M Fire mount (="
+      },
+      {
+        "id": "s-16",
+        "text": "O Mount Fuji"
+      }
+    ],
+    "targetItems": [
+      {
+        "id": "t-1",
+        "label": "A",
+        "text": "2 Nakayama"
+      },
+      {
+        "id": "t-2",
+        "label": "B",
+        "text": "4 Kazan"
+      },
+      {
+        "id": "t-3",
+        "label": "C",
+        "text": "6 Kagawa"
+      },
+      {
+        "id": "t-4",
+        "label": "D",
+        "text": "8 Fujisan"
+      },
+      {
+        "id": "t-5",
+        "label": "E",
+        "text": "10 Tanaka"
+      },
+      {
+        "id": "t-6",
+        "label": "F",
+        "text": "12 Nihon"
+      },
+      {
+        "id": "t-7",
+        "label": "G",
+        "text": "14 Yamazaka"
+      },
+      {
+        "id": "t-8",
+        "label": "H",
+        "text": "16 Honda"
+      },
+      {
+        "id": "t-9",
+        "label": "I",
+        "text": "B Tree river"
+      },
+      {
+        "id": "t-10",
+        "label": "J",
+        "text": "D Field village"
+      },
+      {
+        "id": "t-11",
+        "label": "K",
+        "text": "F Upper river"
+      },
+      {
+        "id": "t-12",
+        "label": "L",
+        "text": "H Little field"
+      },
+      {
+        "id": "t-13",
+        "label": "M",
+        "text": "J Original rice-field"
+      },
+      {
+        "id": "t-14",
+        "label": "N",
+        "text": "L Cherry tree"
+      },
+      {
+        "id": "t-15",
+        "label": "O",
+        "text": "N Big rice-field"
+      },
+      {
+        "id": "t-16",
+        "label": "P",
+        "text": "P Fire river"
+      }
+    ]
+  },
+  "tasks": [
+    {
+      "id": "t1",
+      "label": "Q.6",
+      "prompt": "All you have to do is match up the names and the translations by putting the letters A-Q in the table on the answer sheet."
+    },
+    {
+      "id": "t2",
+      "label": "Q.6.6",
+      "prompt": "Japanese places (15 marks) 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17"
+    }
+  ],
+  "round": "R1 · Intermediate, Advanced",
+  "problem_number": "6",
+  "pdf_url": "https://www.uklo.org/wp-content/uploads/2022/05/2015_6-Japanese.pdf",
+  "solution_pdf_url": "https://www.uklo.org/wp-content/uploads/2022/05/2015_6-Japanese.pdf",
+  "solution": {
+    "notes": "Your name:\n\nThe UK Linguistics Olympiad 2015\nProblem 6: Japanese places – solution (17 points)\nScoring: 1 point for each correct answer (max 17)\n\n 1        2       3    4     5    6     7    8     9    10      11   12   13   14   15   16   17\n\n  N       I       B     M     E    P    H     O    D        G    L   Q    A    C    F    J    K\n\n\n\nCommentary\n      •       fuji = Fuji\n      •       hon = origin(al)\n      •       ka = fire\n      •       kami = upper\n      •       kawa/gawa = river\n      •       ki/gi = tree\n      •       michi = road\n      •       mura = village\n      •       naka = middle\n      •       ni = sun\n      •       no = field\n      •       ō = big [the macron indicates a long vowel]\n      •       o= little\n      •       saka/zaka = slopeSakura = cherry\n      •       san/zan = mount\n      •       ta/da = rice-field\n      •       yama = mountain",
+    "answers": {}
+  }
+}

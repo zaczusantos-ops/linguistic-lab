@@ -4,140 +4,200 @@
   "olympiad": "NACLO",
   "year": 2020,
   "language": "Cut to the Chase",
-  "type": "kibuzi",
+  "type": "rosetta",
   "difficulty": "Intermediate",
   "source_url": "https://olimpicos.net/naclo/#2020",
-  "round": "Problems",
-  "problem_number": "17",
-  "intro": "One way for computers to understand language is to form structures that show how words in a sentence relate to each other. Unification Grammar is one way to build such structures. The structures of words are combined to make the structures of sentences. Here are the structures for the words she, her, I, me, chases, and chase in Unification Grammar: You can do this problem without knowing words like CASE, NUM(ber), PERS(on), SUBJECT, and OBJECT. In fact, if you know what these words mean, be careful because linguists define them in a special way. Howev- er, the words actor and undergoer are important to this problem; the actor does something, and something happens to the undergoer. How to make a sentence with Unification Grammar Unify (combine) the structures for nouns with the SUBJECT and OBJECT structures of verbs. Visually, this works by placing the structures for the words being unified on top of each other. Unification only works when all of the information is compatible. For example, on the left at the top of the next page, you can see",
+  "intro": "One way for computers to understand language is to form structures that show how words in a sentence relate to each other. Unification Grammar is one way to build such structures. The structures of words are combined to make the structures of sentences. Here are the structures for the words she, her, I, me, chases, and chase in Unification Grammar: You can do this problem without knowing words like CASE, NUM(ber), PERS(on), SUBJECT, and OBJECT. In fact, if you know what these words mean, be careful because linguists define them in a special way. Howev- er, the words actor and undergoer are important to this problem; the actor does something, and something happens to the undergoer. How to make a sentence with Unification Grammar Unify (combine) the structures for nouns with the SUBJECT and OBJECT structures of verbs. Visually, this works by placing the structures for the words being unified on top of each other. Unification only works when all of the information is compatible. For example, on the left at the top of the next page, you can see the unified structure for I chase her, which is a successful unification. However, on the right, you can see that you cannot unify I chases her because the PERS feature for I clashes with the PERS feature for the subject of",
   "corpus": {
     "sourceLabel": "Cut to the Chase",
-    "targetLabel": "Translations (Scrambled)",
-    "sourceItems": [
+    "targetLabel": "English / Notes",
+    "entries": [
       {
-        "id": "s-1",
-        "text": "áa-"
+        "id": "r-1",
+        "source": "(Q) Cut to the Chase (1/6) [10 Points]",
+        "target": ""
       },
       {
-        "id": "s-2",
-        "text": "á-"
+        "id": "r-2",
+        "source": "chases.",
+        "target": ""
       },
       {
-        "id": "s-3",
-        "text": "é-"
+        "id": "r-3",
+        "source": "The unification grammar does two things: (1) when we build a structure, we can see who (actor) chases who",
+        "target": ""
       },
       {
-        "id": "s-4",
-        "text": "*none*"
+        "id": "r-4",
+        "source": "(undergoer) (for example, in the structure on the left above, we can see that the actor is I and the undergoer",
+        "target": ""
       },
       {
-        "id": "s-5",
-        "text": "-okí"
+        "id": "r-5",
+        "source": "is her); and (2) if we cannot build a structure, we know that there is no English sentence that combines those",
+        "target": ""
       },
       {
-        "id": "s-6",
-        "text": "ɔlmʊraní"
+        "id": "r-6",
+        "source": "words in that particular way (as is the case with I chases her on the right above).",
+        "target": ""
       },
       {
-        "id": "s-7",
-        "text": "ɔlmʊráni"
-      }
-    ],
-    "targetItems": [
-      {
-        "id": "t-1",
-        "label": "Q",
-        "text": "Cut to the Chase (1/6) [10 Points]"
+        "id": "r-7",
+        "source": "Unification Grammar for Maasai1 words",
+        "target": ""
       },
       {
-        "id": "t-2",
-        "label": "Q",
-        "text": "Cut to the Chase (2/6)"
+        "id": "r-8",
+        "source": "Now you will work with a unification grammar for the Maasai language. There are three new things in the",
+        "target": ""
       },
       {
-        "id": "t-3",
-        "label": "Q",
-        "text": "Cut to the Chase (3/6)"
+        "id": "r-9",
+        "source": "Maasai grammar, (1) There is a new ROLE, beneficiary, indicating for someone, (2) Some structures have OB-",
+        "target": ""
       },
       {
-        "id": "t-4",
-        "label": "Q",
-        "text": "Cut to the Chase (4/6)"
+        "id": "r-10",
+        "source": "JECT1 and OBJECT2, and (3) There are structures for verb prefixes and suffixes, including a special structure",
+        "target": ""
       },
       {
-        "id": "t-5",
-        "label": "Q",
-        "text": "Cut to the Chase (5/6)"
+        "id": "r-11",
+        "source": "that you use when there is no suffix on the verb.",
+        "target": ""
       },
       {
-        "id": "t-6",
-        "label": "A",
-        "text": "ádúŋ ɔlmʊraní ɔlcɛtá"
+        "id": "r-12",
+        "source": "Maasai, Masai, or Maa language is spoken in southern Kenya and northern Tanzania by about 900,000",
+        "target": ""
       },
       {
-        "id": "t-7",
-        "label": "B",
-        "text": "ádúŋokí ɔlmʊráni ɔlcɛtá"
+        "id": "r-13",
+        "source": "people.",
+        "target": ""
       },
       {
-        "id": "t-8",
-        "label": "C",
-        "text": "ádúŋ ɔlmʊráni"
+        "id": "r-14",
+        "source": "Here are 11 sentences. 9 of them are valid Maasai sentences, but 2 of them are invalid because there is no",
+        "target": ""
       },
       {
-        "id": "t-9",
-        "label": "D",
-        "text": "áaduŋokí ɔlmʊráni"
+        "id": "r-15",
+        "source": "possible way to unify the words:",
+        "target": ""
       },
       {
-        "id": "t-10",
-        "label": "E",
-        "text": "áaduŋokí ɔlcɛtá"
+        "id": "r-16",
+        "source": "A. ádúŋ ɔlmʊraní ɔlcɛtá",
+        "target": ""
       },
       {
-        "id": "t-11",
-        "label": "F",
-        "text": "áadúŋ ɔlmʊráni"
+        "id": "r-17",
+        "source": "B. ádúŋokí ɔlmʊráni ɔlcɛtá",
+        "target": ""
       },
       {
-        "id": "t-12",
-        "label": "G",
-        "text": "áadúŋ ɔlmʊraní"
+        "id": "r-18",
+        "source": "C. ádúŋ ɔlmʊráni",
+        "target": ""
       },
       {
-        "id": "t-13",
-        "label": "H",
-        "text": "édúŋ ɔlmʊraní ɔlcɛtá"
+        "id": "r-19",
+        "source": "D. áaduŋokí ɔlmʊráni",
+        "target": ""
       },
       {
-        "id": "t-14",
-        "label": "I",
-        "text": "édúŋokí ɔlmʊráni ɔlcɛtá"
+        "id": "r-20",
+        "source": "E. áaduŋokí ɔlcɛtá",
+        "target": ""
       },
       {
-        "id": "t-15",
-        "label": "J",
-        "text": "édúŋokí ɔlmʊraní"
+        "id": "r-21",
+        "source": "F. áadúŋ ɔlmʊráni",
+        "target": ""
       },
       {
-        "id": "t-16",
-        "label": "K",
-        "text": "édúŋ ɔlmʊráni"
+        "id": "r-22",
+        "source": "G. áadúŋ ɔlmʊraní",
+        "target": ""
       },
       {
-        "id": "t-17",
-        "label": "Q",
-        "text": "Cut to the Chase (6/6)"
+        "id": "r-23",
+        "source": "H. édúŋ ɔlmʊraní ɔlcɛtá",
+        "target": ""
+      },
+      {
+        "id": "r-24",
+        "source": "I. édúŋokí ɔlmʊráni ɔlcɛtá",
+        "target": ""
+      },
+      {
+        "id": "r-25",
+        "source": "J. édúŋokí ɔlmʊraní",
+        "target": ""
+      },
+      {
+        "id": "r-26",
+        "source": "K. édúŋ ɔlmʊráni",
+        "target": ""
       }
     ]
   },
   "tasks": [
     {
       "id": "t1",
-      "label": "1",
-      "prompt": "Solve the tasks in the Official Problem PDF and record your rules and translations here."
+      "label": "Q1",
+      "prompt": "Match the missing components of the structures above (indicated by letters (a) through (g)) with the Maasai words and word parts below. [HINT: 1, 2, and 3 go with (a), (b), and (c) (not necessarily in that order); 4 and 5 go with (d) and (e) (not necessarily in that order).]"
+    },
+    {
+      "id": "t2",
+      "label": "Q1.1",
+      "prompt": "áa-"
+    },
+    {
+      "id": "t3",
+      "label": "Q1.2",
+      "prompt": "á-"
+    },
+    {
+      "id": "t4",
+      "label": "Q1.3",
+      "prompt": "é-"
+    },
+    {
+      "id": "t5",
+      "label": "Q1.4",
+      "prompt": "*none*"
+    },
+    {
+      "id": "t6",
+      "label": "Q1.5",
+      "prompt": "-okí"
+    },
+    {
+      "id": "t7",
+      "label": "Q1.6",
+      "prompt": "ɔlmʊraní"
+    },
+    {
+      "id": "t8",
+      "label": "Q1.7",
+      "prompt": "ɔlmʊráni"
+    },
+    {
+      "id": "t9",
+      "label": "Q2",
+      "prompt": "Which two sentences (from A through K above) are not valid Maasai sentences? Indicate the letters of those sentences. and"
+    },
+    {
+      "id": "t10",
+      "label": "Q3",
+      "prompt": "Translate the 9 valid sentences. You should leave blank the 2 sentences that were your answer to Ques- tion 2. Notes: • Some sentences may have more than one valid translation; if that is the case, you only need to provide one valid translation. • In some structures, there will be no meaning specified for the subject, object1, or object2. Here are the translations you should use in those cases: Features Translation"
     }
   ],
+  "round": "Problems",
+  "problem_number": "17",
   "pdf_url": "https://olimpicos.net/files/naclo/NACLO_2020_2_Q17.pdf",
   "solution_pdf_url": "https://olimpicos.net/files/naclo/NACLO_2020_2_S17.pdf"
 }

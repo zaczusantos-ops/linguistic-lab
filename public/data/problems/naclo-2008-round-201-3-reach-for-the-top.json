@@ -7,95 +7,85 @@
   "type": "kibuzi",
   "difficulty": "Intermediate",
   "source_url": "https://olimpicos.net/naclo/#2008",
-  "round": "Problems",
-  "problem_number": "3",
-  "intro": "( 20 points ) The Ilocano language is one of the major languages of the Philippines, spoken by more than 8 million people. Today is it written in the Roman alphabet, which was introduced by the Span- ish, but before that Ilocano was written in the Baybayin script. Baybayin (which literally means “spelling”) was used to write many Philippine languages and was in use from the 14th to the 19th centuries. C1 (practical). Below are twelve Ilocano words written in Baybayin. Match them to their Eng- lish translations, listed in scrambled order below. { to look, is skipping for joy, is becoming a skeleton, to buy, various skeletons, various appear- ances, to reach the top, is looking, appearance, summit, happiness, skeleton } C2 (practical). Fill in the missing forms. C3 (theoretical). Explain the reasoning behind your solutions to C1 and C2.",
+  "intro": "( 20 points )\n\nThe Ilocano language is one of the major languages of the Philippines, spoken by more than 8 million people. Today is it written in the Roman alphabet, which was introduced by the Span- ish, but before that Ilocano was written in the Baybayin script. Baybayin (which literally means “spelling”) was used to write many Philippine languages and was in use from the 14th to the 19th centuries. C1 (practical). Below are twelve Ilocano words written in Baybayin. Match them to their Eng- lish translations, listed in scrambled order below. { to look, is skipping for joy, is becoming a skeleton, to buy, various skeletons, various appear- ances, to reach the top, is looking, appearance, summit, happiness, skeleton } C2 (practical). Fill in the missing forms. C3 (theoretical). Explain the reasoning behind your solutions to C1 and C2.",
   "corpus": {
     "sourceLabel": "Reach for the top",
     "targetLabel": "Translations (Scrambled)",
     "sourceItems": [
       {
         "id": "s-1",
-        "text": "YOUR NAME:"
-      },
-      {
-        "id": "s-2",
         "text": "Kit"
       },
       {
-        "id": "s-3",
+        "id": "s-2",
         "text": "kit+kit"
       },
       {
-        "id": "s-4",
+        "id": "s-3",
         "text": "kumit"
       },
       {
-        "id": "s-5",
+        "id": "s-4",
         "text": "kumit+kit"
       },
       {
-        "id": "s-6",
+        "id": "s-5",
         "text": "rg+sk+"
       },
       {
-        "id": "s-7",
+        "id": "s-6",
         "text": "rumg+rg+sk+"
       },
       {
-        "id": "s-8",
+        "id": "s-7",
         "text": "rurug+"
       },
       {
-        "id": "s-9",
+        "id": "s-8",
         "text": "rur+rurug+"
       },
       {
-        "id": "s-10",
+        "id": "s-9",
         "text": "rumur+rurug+"
       },
       {
-        "id": "s-11",
+        "id": "s-10",
         "text": "gumtN+"
       },
       {
-        "id": "s-12",
+        "id": "s-11",
         "text": "spt+"
       },
       {
-        "id": "s-13",
+        "id": "s-12",
         "text": "sumpt+"
       },
       {
-        "id": "s-14",
+        "id": "s-13",
         "text": "rumurog+"
       },
       {
-        "id": "s-15",
+        "id": "s-14",
         "text": "sp+spt+"
       },
       {
-        "id": "s-16",
+        "id": "s-15",
         "text": "sump+spt+"
+      },
+      {
+        "id": "s-16",
+        "text": "____________"
       },
       {
         "id": "s-17",
         "text": "____________"
-      },
-      {
-        "id": "s-18",
-        "text": "____________"
-      },
-      {
-        "id": "s-19",
-        "text": "YOUR NAME:"
       }
     ],
     "targetItems": [
       {
         "id": "t-1",
         "label": "A",
-        "text": "REGISTRATION #:"
+        "text": "____________"
       },
       {
         "id": "t-2",
@@ -170,22 +160,12 @@
       {
         "id": "t-16",
         "label": "P",
-        "text": "____________"
+        "text": "(the/a) purchase"
       },
       {
         "id": "t-17",
         "label": "Q",
-        "text": "(the/a) purchase"
-      },
-      {
-        "id": "t-18",
-        "label": "R",
         "text": "is buying"
-      },
-      {
-        "id": "t-19",
-        "label": "S",
-        "text": "REGISTRATION #:"
       }
     ]
   },
@@ -193,9 +173,26 @@
     {
       "id": "t1",
       "label": "1",
-      "prompt": "Solve the tasks in the Official Problem PDF and record your rules and translations here."
+      "prompt": "means “spelling”) was used to write many Philippine languages and was in use from the 14th to"
+    },
+    {
+      "id": "t2",
+      "label": "2",
+      "prompt": "C1 (practical). Below are twelve Ilocano words written in Baybayin. Match them to their Eng-"
+    },
+    {
+      "id": "t3",
+      "label": "3",
+      "prompt": "C2 (practical). Fill in the missing forms."
+    },
+    {
+      "id": "t4",
+      "label": "4",
+      "prompt": "C3 (theoretical). Explain the reasoning behind your solutions to C1 and C2."
     }
   ],
+  "round": "Problems",
+  "problem_number": "3",
   "pdf_url": "https://olimpicos.net/files/naclo/NACLO_2008_1_Q3.pdf",
   "solution_pdf_url": "https://olimpicos.net/files/naclo/NACLO_2008_1_S3.pdf"
 }

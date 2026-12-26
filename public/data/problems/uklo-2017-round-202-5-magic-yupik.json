@@ -7,9 +7,7 @@
   "type": "rosetta",
   "difficulty": "Intermediate",
   "source_url": "https://olimpicos.net/uklo/#2017",
-  "round": "Problems",
-  "problem_number": "5",
-  "intro": "The UK Linguistics Olympiad 2017 Round 2 Problem 5. Magic Yup’ik Central Alaskan Yup’ik belongs to the Eskimo-Aleut language family. It is spoken in western and southwestern Alaska by around 20,000 speakers. Yup’ik people have an interesting approach to counting: the words for the numbers can be broken down into meaningful parts which may be related to their body parts. For example, the word for five, talliman, means one arm and the word for six, arvinlegen, means cross over, as you need to change hand to go on counting. Another interesting fact about the Yup’ik people is that their parkas often include geometrical patterns such as the 3x3 square shown below.\n\na b",
+  "intro": "Round 2 Problem 5. Magic Yup’ik Central Alaskan Yup’ik belongs to the Eskimo-Aleut language family. It is spoken in western and southwestern Alaska by around 20,000 speakers. Yup’ik people have an interesting approach to counting: the words for the numbers can be broken down into meaningful parts which may be related to their body parts. For example, the word for five, talliman, means one arm and the word for six, arvinlegen, means cross over, as you need to change hand to go on counting. Another interesting fact about the Yup’ik people is that their parkas often include geometrical patterns such as the 3x3 square shown below.\n\na b c This problem is about an imaginary ‘magic square’ based on this pattern. In a magic square with nine cells, like this one, every cell contains one of the digits 1 to 9, every one of these digits is found",
   "corpus": {
     "sourceLabel": "Magic Yup’ik",
     "targetLabel": "English / Gloss",
@@ -64,10 +62,42 @@
   "tasks": [
     {
       "id": "t1",
-      "label": "1",
-      "prompt": "Problem 2.5 Magic Yup’ik (answer blank) Q.5.1 1      2     3 a           9 b c Q.5.2 1a + 2b + 3c = Q.5.3 Explanation (if you need more paper, ask for it – don’t write on the back of this sheet!)"
+      "label": "Q.5.1",
+      "prompt": "Fill in the magic square on your answer sheet."
+    },
+    {
+      "id": "t2",
+      "label": "Q.5.2",
+      "prompt": "Give the Yup’ik number-phrase for the number defined by the diagonal of cells 1a-2b-3c."
+    },
+    {
+      "id": "t3",
+      "label": "Q.5.3",
+      "prompt": "Explain your answers."
+    },
+    {
+      "id": "t4",
+      "label": "2.5",
+      "prompt": "Magic Yup’ik (answer blank)"
+    },
+    {
+      "id": "t5",
+      "label": "Q.5.1",
+      "prompt": "Q.5.1 1 2 3 a 9 b c"
+    },
+    {
+      "id": "t6",
+      "label": "Q.5.2",
+      "prompt": "1a + 2b + 3c ="
+    },
+    {
+      "id": "t7",
+      "label": "Q.5.3",
+      "prompt": "Explanation (if you need more paper, ask for it – don’t write on the back of this sheet!)"
     }
   ],
+  "round": "Problems",
+  "problem_number": "5",
   "pdf_url": "https://olimpicos.net/files/uklo/UKLO_2017_2_Q5.pdf",
   "solution_pdf_url": "https://olimpicos.net/files/uklo/UKLO_2017_2_S5.pdf"
 }

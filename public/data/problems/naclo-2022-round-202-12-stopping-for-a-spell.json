@@ -7,67 +7,92 @@
   "type": "rosetta",
   "difficulty": "Intermediate",
   "source_url": "https://olimpicos.net/naclo/#2022",
-  "round": "Problems",
-  "problem_number": "12",
-  "intro": "Many types of technology have to convert writing to sounds, a process known as text to speech. For example, a GPS needs to read street names to the person driving the car, and virtual assistants (such as Siri or Alexa) may need to read text from a webpage. An important step in this process is grapheme-to-phoneme conversion: changing a sequence of graphemes (the basic units of writing, such as letters) to a sequence of phonemes (the basic units of speech). In this problem, we will study finite-state transducers (FSTs), one type of system that can perform grapheme- to-phoneme conversion. Below is an example of an FST: The FST takes in a sequence of letters (in lowercase, before the colons) and outputs a sequence of sounds (in uppercase, after the colons). The FST starts at the circle labeled “start.” When it reads in some lowercase letter(s), it follows the arrow marked with the letter(s) and also outputs the phoneme(s) associated with the letter(s), until the entire input has been used up. For example, given the input “siding,” the system would produce SAYDIHNG. Ø is a special symbol which means that no output is produced: for the input “side”, the",
+  "intro": "Many types of technology have to convert writing to sounds, a process known as text to speech. For example, a GPS needs to read street names to the person driving the car, and virtual assistants (such as Siri or Alexa) may need to read text from a webpage. An important step in this process is grapheme-to-phoneme conversion: changing a sequence of graphemes (the basic units of writing, such as letters) to a sequence of phonemes (the basic units of speech). In this problem, we will study finite-state transducers (FSTs), one type of system that can perform grapheme- to-phoneme conversion. Below is an example of an FST: The FST takes in a sequence of letters (in lowercase, before the colons) and outputs a sequence of sounds (in uppercase, after the colons). The FST starts at the circle labeled “start.” When it reads in some lowercase letter(s), it follows the arrow marked with the letter(s) and also outputs the phoneme(s) associated with the letter(s), until the entire input has been used up. For example, given the input “siding,” the system would produce SAYDIHNG. Ø is a special symbol which means that no output is produced: for the input “side”, the output is SAYD. We need to represent letters and sounds differently from each other because letters can be pronounced differently in different words. For example, the letters ed can be pronounced D (as in “timed”)",
   "corpus": {
     "sourceLabel": "Stopping for a Spell",
-    "targetLabel": "English / Gloss",
+    "targetLabel": "English / Notes",
     "entries": [
       {
         "id": "r-1",
-        "source": "(a) time",
-        "target": "(b) traded"
+        "source": "(L) Stopping for a Spell (1/3) [5 Points]",
+        "target": ""
       },
       {
         "id": "r-2",
-        "source": "(c) striding",
-        "target": "(d) framing"
-      },
-      {
-        "id": "r-3",
-        "source": "(a) staging",
-        "target": "(b) gaming"
-      },
-      {
-        "id": "r-4",
-        "source": "Spelling",
-        "target": "Pronunciation"
-      },
-      {
-        "id": "r-5",
-        "source": "colonel",
-        "target": "KUHRNUHL"
-      },
-      {
-        "id": "r-6",
-        "source": "he",
-        "target": "HEA"
-      },
-      {
-        "id": "r-7",
-        "source": "people",
-        "target": "PEAPUHL"
-      },
-      {
-        "id": "r-8",
-        "source": "phase",
-        "target": "FEYZ"
-      },
-      {
-        "id": "r-9",
-        "source": "built",
-        "target": "BIHLT"
+        "source": "or UHD (as in “sided”).",
+        "target": ""
       }
     ]
   },
   "tasks": [
     {
       "id": "t1",
-      "label": "1",
-      "prompt": "Solve the tasks in the Official Problem PDF and record your rules and translations here."
+      "label": "L1",
+      "prompt": "What output would the system produce for the following words?"
+    },
+    {
+      "id": "t2",
+      "label": "L1.a",
+      "prompt": "time"
+    },
+    {
+      "id": "t3",
+      "label": "L1.b",
+      "prompt": "traded"
+    },
+    {
+      "id": "t4",
+      "label": "L1.c",
+      "prompt": "striding"
+    },
+    {
+      "id": "t5",
+      "label": "L1.d",
+      "prompt": "framing"
+    },
+    {
+      "id": "t6",
+      "label": "L2",
+      "prompt": "Sometimes, when the system reads in a letter, there are two possible paths that it could follow. In such cases, it tries one path and then, if it gets stuck, it backtracks (goes back) and tries a different path until it finds one that works – somewhat like how you might solve a maze.1 Exactly one of the following three words could potentially force the system to backtrack – which word is it? Circle one word. fading stage name"
+    },
+    {
+      "id": "t7",
+      "label": "L2.1",
+      "prompt": "It is possible to create an FST that gives more than one output for a given input. However, for all cases used in this contest, a given input will have at most one output."
+    },
+    {
+      "id": "t8",
+      "label": "L3",
+      "prompt": "A path is only valid if it ends at a position with a double circle. With this fact in mind, what output would the system on the previous page produce for the following inputs?"
+    },
+    {
+      "id": "t9",
+      "label": "L3.a",
+      "prompt": "staging"
+    },
+    {
+      "id": "t10",
+      "label": "L3.b",
+      "prompt": "gaming"
+    },
+    {
+      "id": "t11",
+      "label": "L4",
+      "prompt": "Many English words are spelled very strangely. For example, “colonel” is pronounced KUHRNUHL (like “kernel”) — there is an R in the pronunciation even though there is no r in the spelling! The FST below is designed to handle some of these exceptions. Match the arrows ((1)-(6)) with their labels ((A)-(F)) so that the system gives the correct outputs for the 5 words listed under the FST."
+    },
+    {
+      "id": "t12",
+      "label": "13",
+      "prompt": "Spelling Pronunciation colonel KUHRNUHL he HEA people PEAPUHL phase FEYZ built BIHLT"
+    },
+    {
+      "id": "t13",
+      "label": "L5",
+      "prompt": "When using an FST, it is possible to swap what counts as the input vs. the output. In our case, this means that we can provide a sequence of sounds (the symbols to the right of the colons) and have the system produce letters (the symbols to the left of the colons). Since the system is converting sounds into spelling, this process is something like having the system compete in a spelling bee. When you are using the previous FST (the one that handles “colonel”), you try asking it what sequence of letters would be pronounced"
     }
   ],
+  "round": "Problems",
+  "problem_number": "12",
   "pdf_url": "https://olimpicos.net/files/naclo/NACLO_2022_2_Q12.pdf",
   "solution_pdf_url": "https://olimpicos.net/files/naclo/NACLO_2022_2_S12.pdf"
 }

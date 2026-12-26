@@ -1,0 +1,93 @@
+{
+  "id": "uklo-archive-2025-r1-8-sencoten",
+  "title": "Sencoten",
+  "olympiad": "UKLO",
+  "year": 2025,
+  "language": "Sencoten",
+  "type": "rosetta",
+  "difficulty": "Advanced",
+  "source_url": "https://www.uklo.org/past-exam-papers/",
+  "intro": "Problem 8. SENĆOTEN SENĆOT̄EN (sənčáθən, also known as Saanich) is a dialect of North Straits Salish, and the native language of the W̱SÁNEĆ people. As of 2014 it had six native speakers on the Saanich Peninsula of Vancouver Island, Canada. Its distinctive all-caps alphabet was developed in 1978 by Dave Elliott, a member of the Saanich community, and is used extensively in writing, teaching and revitalisation efforts. In this problem, a different phonetic alphabet, developed by linguists, is used specifically because it is easier for linguistic analysis. The inventory of possible sounds found in SENĆOT̄EN is very different to that of English. Its inventory of resonants (consonants made with no disturbance of the airflow as it passes through the mouth) is similar: /m n ŋ l y w/ (note that ŋ is the same sound as the n in finger). However, its inventory of obstruents (consonants made with some disturbance of the airflow in the mouth) is significantly larger: /p t č k kʷ q qʷ t̕ᶿ ƛ̕ ʔ θ s ɬ š xʷ x̣ x̣ʷ\n\nLanguage family: Salishan | Author: Eimear McKnight | UKLO official level/mean score: Advanced_ [36%]",
+  "corpus": {
+    "sourceLabel": "Sencoten",
+    "targetLabel": "English / Gloss",
+    "entries": [
+      {
+        "id": "r-1",
+        "source": "¯",
+        "target": "(20 marks)"
+      }
+    ]
+  },
+  "tasks": [
+    {
+      "id": "t1",
+      "label": "Q8.1",
+      "prompt": "Fill in cells (a)-(m). For one answer you should be unsure between two options; give either option."
+    },
+    {
+      "id": "t2",
+      "label": "Q8.1.8.",
+      "prompt": "SENĆOTEN ¯ Answers 8.1 a*. kʷékʷəl̕ h*. q̕ə́pəŋ̕"
+    },
+    {
+      "id": "t3",
+      "label": "Q8.1.b",
+      "prompt": "t̕ᶿɬək̕ʷ"
+    },
+    {
+      "id": "t4",
+      "label": "Q8.1.i",
+      "prompt": "č̕ən̕t"
+    },
+    {
+      "id": "t5",
+      "label": "5",
+      "prompt": "c*. q̕ʷə́l̕əŋ̕ or q̕ʷə́ləŋ̕ j*. šə́təŋ̕"
+    },
+    {
+      "id": "t6",
+      "label": "Q8.1.d",
+      "prompt": "x̣ɬəŋ k*. q̕ʷə́lət"
+    },
+    {
+      "id": "t7",
+      "label": "Q8.1.e",
+      "prompt": "hurt"
+    },
+    {
+      "id": "t8",
+      "label": "Q8.1.l",
+      "prompt": "q̕ʷəl̕t"
+    },
+    {
+      "id": "t9",
+      "label": "Q8.1.f",
+      "prompt": "t̕ᶿək̕ʷ"
+    },
+    {
+      "id": "t10",
+      "label": "Q8.1.m",
+      "prompt": "tqʷət"
+    },
+    {
+      "id": "t11",
+      "label": "Q8.1.g",
+      "prompt": "q̕pəŋ Maximum 38 pts."
+    },
+    {
+      "id": "t12",
+      "label": "Q8.1",
+      "prompt": "Max 38. See marking points below for b,d,f,g,i,l,m (unstarred above); a,c,h,j,k (starred above); and e. For unstarred tasks: Award 3 pts if completely correct. If a single letter has a single incorrect diacritic, award 2 pts. If a single letter is extra, missing, has two or more incorrect diacritics, or is otherwise incorrect, award 1 pt. Otherwise, award 0 pts. E.g. t̕ᶿt̕ᶿək̕ʷ and t̕ᶿek̕ʷ both score 1 pt as an answer to f with one letter wrong; t̕ᶿə́k̕ʷ and t̕ᶿəkʷ both score 2 pts. Two letters in"
+    },
+    {
+      "id": "t13",
+      "label": "Q8.1.8.",
+      "prompt": "SENĆOTEN ¯ Commentary • The data show two methods by which the actual is formed from the non-actual. SENĆOT̄EN verbs can form the actual through many other strategies, but these are two common and fairly regular ones. • Some verb stems form pairs ending in -t and -ŋ. -t denotes transitive verbs (translated here as X it), while -ŋ denotes intransitive ‘middle’ verbs (implying an action relating to or benefiting oneself; translated here as just a bare verb)."
+    }
+  ],
+  "round": "R1 · Advanced",
+  "problem_number": "8",
+  "pdf_url": "https://www.uklo.org/wp-content/uploads/2025/04/2025R1-8-Sencoten.pdf",
+  "solution_pdf_url": "https://www.uklo.org/wp-content/uploads/2025/04/2025R1-8-Sencoten.pdf"
+}

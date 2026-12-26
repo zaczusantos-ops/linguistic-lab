@@ -4,85 +4,79 @@
   "olympiad": "NACLO",
   "year": 2013,
   "language": "Grice's Grifter Gadgets",
-  "type": "rosetta",
+  "type": "phonology",
   "difficulty": "Intermediate",
   "source_url": "https://olimpicos.net/naclo/#2013",
-  "round": "Problems",
-  "problem_number": "17",
-  "intro": "You are employed by a company that makes Grice’s Grifter Gader (GGG), a small flying robot that helps you cheat at card games. The robot flies above your opponent’s shoulder, looks at their cards, and then telepathi- cally sends a message into your brain. (It’s not the most ethical job in the world, but you took it because, hey, you get to work with flying telepathic robots — nobody could say no to that.) These gadgets have to abide by the following maxims: - Relevance (R) What GGG says should be relevant to the player’s needs (winning at the card game); it should give the minimum number of facts necessary for the player to make the best play possible (telepathic communication isn’t cheap!) - Manner (M) In addition to giving the minimum number of facts necessary, those facts should be ex pressed as simply as possible - Quantity (N) GGG should give all needed information, i.e. it should not leave anything out - Quality (L) GGG shouldn’t say things that are wrong (otherwise, what’s the point of cheating)",
+  "intro": "You are employed by a company that makes Grice’s Grifter Gader (GGG), a small flying robot that helps you cheat at card games. The robot flies above your opponent’s shoulder, looks at their cards, and then telepathi- cally sends a message into your brain. (It’s not the most ethical job in the world, but you took it because, hey, you get to work with flying telepathic robots — nobody could say no to that.) These gadgets have to abide by the following maxims: - Relevance (R) What GGG says should be relevant to the player’s needs (winning at the card game); it should give the minimum number of facts necessary for the player to make the best play possible (telepathic communication isn’t cheap!) - Manner (M) In addition to giving the minimum number of facts necessary, those facts should be ex pressed as simply as possible - Quantity (N) GGG should give all needed information, i.e. it should not leave anything out - Quality (L) GGG shouldn’t say things that are wrong (otherwise, what’s the point of cheating) Linguists believe that humans follow similar rules1. For example, when you ask a friend what the weather is like, he would violate the maxim of quantity if he recited the hourly barometric pressure over the previous",
   "corpus": {
-    "sourceLabel": "Grice's Grifter Gadgets",
-    "targetLabel": "English / Gloss",
+    "formALabel": "Form A",
+    "formBLabel": "Form B",
     "entries": [
       {
-        "id": "r-1",
-        "source": "YOUR NAME:",
-        "target": "REGISTRATION #"
+        "id": "p-1",
+        "formA": "Opponent’s Hand",
+        "formB": "Player Card",
+        "gloss": "Points"
       },
       {
-        "id": "r-2",
-        "source": "YOUR NAME:",
-        "target": "REGISTRATION #"
+        "id": "p-2",
+        "formA": "4♥ 3♥ 2♥",
+        "formB": "1♣",
+        "gloss": "4 x 3 = 12"
       },
       {
-        "id": "r-3",
-        "source": "4♥ 3♥ 2♥",
-        "target": "He has a four of hearts, a three of hearts, and a two of hearts. _____________"
+        "id": "p-3",
+        "formA": "4♣ 5♥ 9♦",
+        "formB": "6♣",
+        "gloss": "6 x 4 = 24"
       },
       {
-        "id": "r-4",
-        "source": "6♥ 7♠ 3♦",
-        "target": "He has a six of hearts, a seven of spades, a three of diamonds,"
-      },
-      {
-        "id": "r-5",
-        "source": "and the sky is blue.",
-        "target": "_____________"
-      },
-      {
-        "id": "r-6",
-        "source": "2♠ 1♠ 3♣",
-        "target": "He has an even prime number of spades, and the smallest odd"
-      },
-      {
-        "id": "r-7",
-        "source": "prime number of clubs.",
-        "target": "_____________"
-      },
-      {
-        "id": "r-8",
-        "source": "diamonds, and a three of hearts.",
-        "target": "__________________________"
-      },
-      {
-        "id": "r-9",
-        "source": "spades.",
-        "target": "__________________________"
-      },
-      {
-        "id": "r-10",
-        "source": "8♦ 2♥ 10♠",
-        "target": "He has an eight of diamonds and a two Quantity"
-      },
-      {
-        "id": "r-11",
-        "source": "of hearts.",
-        "target": "__________________________"
-      },
-      {
-        "id": "r-12",
-        "source": "A. Don’t play a heart.",
-        "target": "__________________________"
+        "id": "p-4",
+        "formA": "4♣ 5♥ 9♦",
+        "formB": "10♠",
+        "gloss": "1 (no cards of the same suit)"
       }
     ]
   },
   "tasks": [
     {
       "id": "t1",
-      "label": "1",
-      "prompt": "Solve the tasks in the Official Problem PDF and record your rules and translations here."
+      "label": "Q1",
+      "prompt": "What’s wrong with my GGG? You have to debug some defective units. Given an opponent’s hand and the output of a GGG, give the max- ims violated (use R, N, L, or M). Each example will violate one maxim. Opponent’s Hand Output Maxim Violated 4♥ 3♠ 2♦ He has a four of hearts, a three of spades, and a two of clubs. _____________ 4♥ 3♥ 2♥ He has a four of hearts, a three of hearts, and a two of hearts. _____________"
+    },
+    {
+      "id": "t2",
+      "label": "Q2",
+      "prompt": "Correcting the GGG Given an opponent’s hand, a maxim violated, and the output of a GGG, replace the underlined portion of the output with text that would fix the violation of the maxim (without violating any others!). 4♥ 2♦ 3♥ He has a four of hearts, a two of Relevance diamonds, and a three of hearts. __________________________ 8♦ 2♦ 10♣ He has a ten of clubs and an eight of Quality spades. __________________________"
+    },
+    {
+      "id": "t3",
+      "label": "Q3",
+      "prompt": "Playing the Game Given the following statements by a (fully functional) GGG, give a configuration of the opponent’s cards that is consistent with the statement and all the maxims (if there’s more than one possible configuration, just give one)."
+    },
+    {
+      "id": "t4",
+      "label": "Q3.A",
+      "prompt": "Don’t play a heart. __________________________"
+    },
+    {
+      "id": "t5",
+      "label": "Q3.B",
+      "prompt": "He has no hearts. __________________________"
+    },
+    {
+      "id": "t6",
+      "label": "Q3.C",
+      "prompt": "He has clubs and hearts. __________________________"
+    },
+    {
+      "id": "t7",
+      "label": "Q3.D",
+      "prompt": "He has a three of clubs and a two of spades. __________________________"
     }
   ],
+  "round": "Problems",
+  "problem_number": "17",
   "pdf_url": "https://olimpicos.net/files/naclo/NACLO_2013_2_Q17.pdf",
   "solution_pdf_url": "https://olimpicos.net/files/naclo/NACLO_2013_2_S17.pdf"
 }

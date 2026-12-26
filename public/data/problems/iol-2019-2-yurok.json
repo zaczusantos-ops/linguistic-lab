@@ -7,8 +7,6 @@
   "type": "rosetta",
   "difficulty": "Olympiad",
   "source_url": "https://olimpicos.net/iol/#2019",
-  "round": "Individual Contest",
-  "problem_number": "2",
   "intro": "Problem 2 (20 points). Here are some word combinations in Yurok and their English translations in arbitrary order:",
   "corpus": {
     "sourceLabel": "Yurok",
@@ -120,64 +118,96 @@
     {
       "id": "t3",
       "label": "19",
-      "prompt": "muencherhl                                   S. canary"
+      "prompt": "muencherhl S. canary"
     },
     {
       "id": "t4",
       "label": "20",
-      "prompt": "ʼwerʼerrgerch                                T. coﬀee bean"
+      "prompt": "ʼwerʼerrgerch T. coﬀee bean"
     },
     {
       "id": "t5",
       "label": "21",
-      "prompt": "luuehl                                       U. blood"
+      "prompt": "luuehl U. blood"
     },
     {
       "id": "t6",
       "label": "22",
-      "prompt": "lerʼergerh                                   V. milk"
+      "prompt": "lerʼergerh V. milk"
     },
     {
       "id": "t7",
       "label": "23",
-      "prompt": "pekoyek                                      W. alder tree"
+      "prompt": "pekoyek W. alder tree"
     },
     {
       "id": "t8",
       "label": "24",
-      "prompt": "skoyon                                       X. wild iris"
+      "prompt": "skoyon X. wild iris"
     },
     {
       "id": "t9",
       "label": "25",
-      "prompt": "tegeeʼn                                      Y. sky"
+      "prompt": "tegeeʼn Y. sky"
     },
     {
       "id": "t10",
       "label": "c",
-      "prompt": "Translate into English:                      (d) Translate into Yurok:"
+      "prompt": "Translate into English:"
     },
     {
       "id": "t11",
-      "label": "26",
-      "prompt": "ʼerrwerh                                     30. purple deer"
+      "label": "d",
+      "prompt": "Translate into Yurok:"
     },
     {
       "id": "t12",
-      "label": "27",
-      "prompt": "lerʼergerh rohkuen                           31. white shoe"
+      "label": "26",
+      "prompt": "ʼerrwerh"
     },
     {
       "id": "t13",
-      "label": "28",
-      "prompt": "perkeryerʼery chʼeeshah                      32. yellow ball"
+      "label": "30",
+      "prompt": "purple deer"
     },
     {
       "id": "t14",
+      "label": "27",
+      "prompt": "lerʼergerh rohkuen"
+    },
+    {
+      "id": "t15",
+      "label": "31",
+      "prompt": "white shoe"
+    },
+    {
+      "id": "t16",
+      "label": "28",
+      "prompt": "perkeryerʼery chʼeeshah"
+    },
+    {
+      "id": "t17",
+      "label": "32",
+      "prompt": "yellow ball"
+    },
+    {
+      "id": "t18",
       "label": "29",
-      "prompt": "pyerrpʼtʼery chʼeeshah                       33. black tree (!) No additional explanation besides the answers is required, nor will be marked. △ !     Yurok belongs to the Algic family. It is spoken by 20–100 people in Northwestern Cali- fornia. ch, hl, sh, y, ʼ are consonants. ee, er, err, ue, uue are vowels. The bark from alder trees is sometimes used to make orange dye. Manzanita is a small tree or bush with reddish-brown bark found in Western North America. The wild iris is a"
+      "prompt": "pyerrpʼtʼery chʼeeshah"
+    },
+    {
+      "id": "t19",
+      "label": "33",
+      "prompt": "black tree"
+    },
+    {
+      "id": "t20",
+      "label": "20",
+      "prompt": "(!) No additional explanation besides the answers is required, nor will be marked."
     }
   ],
+  "round": "Individual Contest",
+  "problem_number": "2",
   "pdf_url": "https://olimpicos.net/files/iol/IOL_2019_Q1-5.pdf",
   "solution_pdf_url": "https://olimpicos.net/files/iol/IOL_2019_S1-5.pdf"
 }

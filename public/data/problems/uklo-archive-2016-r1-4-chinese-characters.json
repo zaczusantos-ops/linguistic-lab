@@ -1,0 +1,38 @@
+{
+  "id": "uklo-archive-2016-r1-4-chinese-characters",
+  "title": "Chinese characters",
+  "olympiad": "UKLO",
+  "year": 2016,
+  "language": "Chinese characters",
+  "type": "rosetta",
+  "difficulty": "Intermediate",
+  "source_url": "https://www.uklo.org/past-exam-papers/",
+  "intro": "Problem 4. Beijing underground (10 marks) The Beijing subway system, which opened in 1969, serves over 10 million people on an average weekday. Below is a map showing some of the stops on the central lines, along with literal translations of the names of these stops. You will see larger copies of some of the Chinese characters on the next page.\n\nThe table below shows some of the Chinese characters found in these names, and the box lists their English translations in alphabetical order. Write the English translation of each character next to it in the table.\n\nbig, bridge, chastity, dragon, garden, gate, pomegranate, pool, road, safe, sea sediment, street, unit, village, water, well, west, yellow Problem 4. Beijing underground (10 marks) The Beijing subway system, which opened in 1969, serves over 10 million people on an average weekday. Below is a map showing some of the stops on the central lines, along with literal translations of the names of these stops. You\n\nLanguage family: Sino-Tibetan | Author: Catherine Sheard | UKLO official level/mean score: Foundation / Intermediate [74% // 92%]",
+  "corpus": {
+    "sourceLabel": "Chinese characters",
+    "targetLabel": "English / Gloss",
+    "entries": [
+      {
+        "id": "r-1",
+        "source": "",
+        "target": "ignore spelling errors"
+      }
+    ]
+  },
+  "tasks": [
+    {
+      "id": "t1",
+      "label": "1",
+      "prompt": "translations in alphabetical order. Write the English translation of each character next to it in the table."
+    },
+    {
+      "id": "t2",
+      "label": "2",
+      "prompt": "translations in alphabetical order. Match each character with its English translation."
+    }
+  ],
+  "round": "R1 · Foundation, Intermediate",
+  "problem_number": "4",
+  "pdf_url": "https://www.uklo.org/wp-content/uploads/2022/05/2016_4.-Beijing.pdf",
+  "solution_pdf_url": "https://www.uklo.org/wp-content/uploads/2022/05/2016_4.-Beijing.pdf"
+}

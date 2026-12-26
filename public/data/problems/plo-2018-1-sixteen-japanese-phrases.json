@@ -7,16 +7,14 @@
   "type": "rosetta",
   "difficulty": "Advanced",
   "source_url": "https://olimpicos.net/plo/#2018",
-  "round": "Junior and Senior",
-  "problem_number": "1",
   "intro": "Problem designed by Abhishek Dedhe Given below is a list of 16 Japanese phrases along with their English translations, in random order. niko tamago, gohon kawa, hachihon gen, goko ringo, kyuhiki inu, gomai pureto, nihiki neko, rokumai enberopu, gohiki neko, rokumai pureto, nihon hashi, kyuhon kawa, kyumai kitte, hachihiki ari, kyuko tama, rokuko tama two eggs, five apples, five plates, two wildcats, nine balls, five rivers, nine rivers, nine dogs, six envelopes, eight ants, nine postage stamps, two chopsticks, eight strings, five wildcats, six plates, six balls",
   "corpus": {
     "sourceLabel": "Sixteen Japanese Phrases",
-    "targetLabel": "English / Notes",
+    "targetLabel": "Notes",
     "entries": [
       {
         "id": "r-1",
-        "source": "1. Sixteen Japanese Phrases (20 marks)",
+        "source": "Sixteen Japanese Phrases (20 marks)",
         "target": ""
       }
     ]
@@ -38,6 +36,8 @@
       "prompt": "[Answer Booklet]: Actually, none of the above four phrases are valid. Instead, you might expect to see nito tora. You might also see nito zo (zo = elephant), and nito raion (raion = lion). Which of the following are correct/valid Japanese phrases? Provide the English translations for the correct ones. Note: yajirushi = arrow, hachi = bee. hachimai hashi, rokuhon yajirushi, gohiki zo, niko ringo, hachiko hashi, goto neko"
     }
   ],
+  "round": "Junior and Senior",
+  "problem_number": "1",
   "pdf_url": "https://olimpicos.net/files/plo/PLO_2018_Q1.pdf",
   "solution_pdf_url": "https://olimpicos.net/files/plo/PLO_2018_S1.pdf"
 }

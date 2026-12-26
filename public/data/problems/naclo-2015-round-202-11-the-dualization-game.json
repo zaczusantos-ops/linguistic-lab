@@ -4,300 +4,125 @@
   "olympiad": "NACLO",
   "year": 2015,
   "language": "The Dualization Game",
-  "type": "rosetta",
+  "type": "numerals",
   "difficulty": "Intermediate",
   "source_url": "https://olimpicos.net/naclo/#2015",
-  "round": "Problems",
-  "problem_number": "11",
-  "intro": "Turing Machines are a type of abstract computing machine first described by Alan Turing 1 in 1936. Although they have a very simple design, Turing Machines are very powerful – in fact, every computational task that a modern computer is capable of can also (theoretically) be done by a Turing Machine. Turing Machines consist of a tape (a series of cells, infinite in both directions, each containing a blank or a symbol), and a head, which reads a particular cell on the tape and performs an operation according to the ‘state’ it is in: either writing something in that cell, moving left or right, both of these, or neither. A Turing Machine is defined by its instructions, which determine what operations it performs. Below are the instruc- tions for a particular Turing Machine. Note that the symbol ∅ indicates a blank on the tape; it is not the zero in state names (0): Entry state   Read            Write            Move           Exit State S0              w              ∅               R              S0 S0              ∅              [N/A]           [N/A]          HALT",
+  "intro": "Turing Machines are a type of abstract computing machine first described by Alan Turing 1 in 1936. Although they have a very simple design, Turing Machines are very powerful – in fact, every computational task that a modern computer is capable of can also (theoretically) be done by a Turing Machine.\n\nTuring Machines consist of a tape (a series of cells, infinite in both directions, each containing a blank or a symbol), and a head, which reads a particular cell on the tape and performs an operation according to the ‘state’ it is in: either writing something in that cell, moving left or right, both of these, or neither. A Turing Machine is defined by its instructions, which determine what operations it performs. Below are the instruc- tions for a particular Turing Machine. Note that the symbol ∅ indicates a blank on the tape; it is not the zero in state names (0): Entry state   Read            Write            Move           Exit State S0              w              ∅               R              S0 S0              ∅              [N/A]           [N/A]          HALT S0              [otherwise]    [N/A]           R              S0 This Turing Machine deletes all w’s on a given tape. So, if the machine were fed this tape:\n\n…the tape would look like this when the machine was finished:\n\nThis transformation can be summarized as: awtzw ⇒ atz (blanks within the letter sequence are not transcribed) Some things to note:  Turing Machines always start on the leftmost non-blank space on the tape  Input tapes always contain a single string of symbols, unbroken by blanks  A Turing Machine will only stop if it arrives at a HALT state or if there are insufficient instructions to proceed  The initial state of a Turing Machine is always S0 Turing Machines can operate on strings of 0’s and 1’s, on arbitrary strings of letters (like above), or on words – in this last case, Turing Machines can be used to perform useful linguistic tasks. Alan Turing (1912-1954) was a British mathematician and logician who played a crucial role in the foundation of the field of computer science. He was the subject of the recent biopic ‘The Imitation Game’.\n\nHere is a simple Turing Machine designed for the English language, called Pluralizing Machine 1.0: Entry state      Read          Write          Move           Exit State S0               ∅             s              [N/A]          HALT S0   …",
   "corpus": {
-    "sourceLabel": "The Dualization Game",
-    "targetLabel": "English / Gloss",
+    "kind": "list",
     "entries": [
       {
-        "id": "r-1",
-        "source": "quiz:",
-        "target": "child:"
+        "id": "n-1",
+        "expression": "S0               [otherwise]   [N/A]          R              S0"
       },
       {
-        "id": "r-2",
-        "source": "Navajo",
-        "target": "English"
+        "id": "n-2",
+        "expression": "This machine makes the following successful (i.e., linguistically valid) transformations:"
       },
       {
-        "id": "r-3",
-        "source": "Navajo",
-        "target": "English"
+        "id": "n-3",
+        "expression": "cat ⇒ cats                  apple ⇒ apples                              microscope ⇒ microscopes"
       },
       {
-        "id": "r-4",
-        "source": "nidaahné",
-        "target": "you (pl.) play"
+        "id": "n-4",
+        "expression": "However, this machine also makes the following unsuccessful (i.e., linguistically invalid) transformation:"
       },
       {
-        "id": "r-5",
-        "source": "naahné",
-        "target": "you (du.) play"
+        "id": "n-5",
+        "expression": "* fox ⇒ foxs (* indicates an unsuccessful transformation)"
       },
       {
-        "id": "r-6",
-        "source": "dajidlą́",
-        "target": "people (pl.) drink it"
+        "id": "n-6",
+        "expression": "The machines shown so far have used only a single state, S0 (not including the HALT state). Turing Machines"
       },
       {
-        "id": "r-7",
-        "source": "jidlą́",
-        "target": "people (du.) drink it"
+        "id": "n-7",
+        "expression": "that perform more complex tasks, however, will require multiple states, each with its own set of instructions."
       },
       {
-        "id": "r-8",
-        "source": "biyadahodiilyéés",
-        "target": "we (pl.) frighten him"
+        "id": "n-8",
+        "expression": "In multi-state machines, some lines of instructions will cause the machine to change state – in other words,"
       },
       {
-        "id": "r-9",
-        "source": "biyahodiilyéés",
-        "target": "we (du.) frighten him"
+        "id": "n-9",
+        "expression": "exit the line in a different state than it entered."
       },
       {
-        "id": "r-10",
-        "source": "áchą́dahídéelni'",
-        "target": "they (pl.) are greedy"
+        "id": "n-10",
+        "expression": "Consider Pluralizing Machine 2.0:"
       },
       {
-        "id": "r-11",
-        "source": "áchą́hídéelni'",
-        "target": "they (du.) are greedy"
+        "id": "n-11",
+        "expression": "S0               ∅             [N/A]          L              S1"
       },
       {
-        "id": "r-12",
-        "source": "bidajil'į ́",
-        "target": "people (pl.) imitate him"
+        "id": "n-12",
+        "expression": "S0               [otherwise]   [N/A]          R              S0"
       },
       {
-        "id": "r-13",
-        "source": "bijil'į ́",
-        "target": "people (du.) imitate him"
+        "id": "n-13",
+        "expression": "S1               x, s, z       [N/A]          R              S2"
       },
       {
-        "id": "r-14",
-        "source": "nidaniiché",
-        "target": "we (pl.) are on the run"
+        "id": "n-14",
+        "expression": "S1               [otherwise]   [N/A]          R              S3"
       },
       {
-        "id": "r-15",
-        "source": "naniiché",
-        "target": "we (du.) are on the run"
+        "id": "n-15",
+        "expression": "S2               [otherwise]   e              R              S3"
       },
       {
-        "id": "r-16",
-        "source": "Verb:",
-        "target": "Output:"
+        "id": "n-16",
+        "expression": "S3               [otherwise]   s              [N/A]          HALT"
       },
       {
-        "id": "r-17",
-        "source": "Verb:",
-        "target": "Output:"
+        "id": "n-17",
+        "expression": "In addition to making the successful transformations made by Pluralizing Machine 1.0, this machine also makes"
       },
       {
-        "id": "r-18",
-        "source": "S3",
-        "target": "i"
+        "id": "n-18",
+        "expression": "successful transformations for many new words, including ‘fox’:"
       },
       {
-        "id": "r-19",
-        "source": "[N/A]",
-        "target": "S4"
-      },
-      {
-        "id": "r-20",
-        "source": "S5",
-        "target": "[otherwise]"
-      },
-      {
-        "id": "r-21",
-        "source": "[N/A]",
-        "target": "HALT"
-      },
-      {
-        "id": "r-22",
-        "source": "Navajo",
-        "target": "English"
-      },
-      {
-        "id": "r-23",
-        "source": "Navajo",
-        "target": "English"
-      },
-      {
-        "id": "r-24",
-        "source": "dádi'nishkaad",
-        "target": "I sew it shut"
-      },
-      {
-        "id": "r-25",
-        "source": "dádi'níłkaad",
-        "target": "you (sg.) sew it shut"
-      },
-      {
-        "id": "r-26",
-        "source": "ná'iishgááh",
-        "target": "I bleach it"
-      },
-      {
-        "id": "r-27",
-        "source": "ná'iiłgááh",
-        "target": "you (sg.) bleach it"
-      },
-      {
-        "id": "r-28",
-        "source": "nistséés",
-        "target": "I extinguish it"
-      },
-      {
-        "id": "r-29",
-        "source": "níłtséés",
-        "target": "you (sg.) extinguish it"
-      },
-      {
-        "id": "r-30",
-        "source": "yishchxǫǫh",
-        "target": "I destroy it"
-      },
-      {
-        "id": "r-31",
-        "source": "niłchxǫǫh",
-        "target": "you (sg.) destroy it"
-      },
-      {
-        "id": "r-32",
-        "source": "yishdééh",
-        "target": "I scrape it off"
-      },
-      {
-        "id": "r-33",
-        "source": "niłdééh",
-        "target": "you (sg.) scrape it off"
-      },
-      {
-        "id": "r-34",
-        "source": "hadishbin",
-        "target": "I fill it up"
-      },
-      {
-        "id": "r-35",
-        "source": "hadíłbin",
-        "target": "you (sg.) fill it up"
-      },
-      {
-        "id": "r-36",
-        "source": "ííníshta'",
-        "target": "I read"
-      },
-      {
-        "id": "r-37",
-        "source": "ííníłta'",
-        "target": "you (sg.) read"
-      },
-      {
-        "id": "r-38",
-        "source": "ałk'íisgis",
-        "target": "I entwine them"
-      },
-      {
-        "id": "r-39",
-        "source": "ałk'íiłgis",
-        "target": "you (sg.) entwine them"
-      },
-      {
-        "id": "r-40",
-        "source": "yiists'ił",
-        "target": "I break it"
-      },
-      {
-        "id": "r-41",
-        "source": "yiiłts'ił",
-        "target": "you (sg.) break it"
-      },
-      {
-        "id": "r-42",
-        "source": "yishhį ́į ́h",
-        "target": "I melt it"
-      },
-      {
-        "id": "r-43",
-        "source": "niłhį ́į ́h",
-        "target": "you (sg.) melt it"
-      },
-      {
-        "id": "r-44",
-        "source": "iishchííh",
-        "target": "I dye it red"
-      },
-      {
-        "id": "r-45",
-        "source": "iiłchííh",
-        "target": "you (sg.) dye it red"
-      },
-      {
-        "id": "r-46",
-        "source": "S0",
-        "target": "S1"
-      },
-      {
-        "id": "r-47",
-        "source": "S1",
-        "target": "[otherwise]"
-      },
-      {
-        "id": "r-48",
-        "source": "L",
-        "target": "S2"
-      },
-      {
-        "id": "r-49",
-        "source": "S3",
-        "target": "[N/A]"
-      },
-      {
-        "id": "r-50",
-        "source": "[N/A]",
-        "target": "HALT"
-      },
-      {
-        "id": "r-51",
-        "source": "S3",
-        "target": "[otherwise]"
-      },
-      {
-        "id": "r-52",
-        "source": "L",
-        "target": "S4"
-      },
-      {
-        "id": "r-53",
-        "source": "S4",
-        "target": "[N/A]"
-      },
-      {
-        "id": "r-54",
-        "source": "[N/A]",
-        "target": "HALT"
-      },
-      {
-        "id": "r-55",
-        "source": "S4",
-        "target": "[otherwise]"
+        "id": "n-19",
+        "expression": "fox ⇒ foxes"
       }
     ]
   },
   "tasks": [
     {
       "id": "t1",
-      "label": "1",
-      "prompt": "Solve the tasks in the Official Problem PDF and record your rules and translations here."
+      "label": "K1",
+      "prompt": "Give three more English words for which Pluralizing Machine 2.0 makes successful transformations, but that Pluralizing Machine 1.0 transforms unsuccessfully. Try to take advantage of all the added capabilities of the new machine."
+    },
+    {
+      "id": "t2",
+      "label": "K2",
+      "prompt": "Pluralizing Machine 2.0 is not without its faults: what outputs does this machine give for the inputs ‘quiz’ and ‘child’? quiz: child: Of course, Turing Machines can deal with any written language – not just English. The remaining Turing Ma- chines in this problem perform tasks in Navajo – a language in the Na-Dené family, spoken primarily in Arizo- na, Utah, and New Mexico. With almost 170,000 speakers, Navajo is the most widely-spoken Indigenous lan-"
+    },
+    {
+      "id": "t3",
+      "label": "K3",
+      "prompt": "Sam’s Dualizer Machine 1.0 makes successful transformations for only four of the six plural verbs given above. Identify the other two, for which the machine makes unsuccessful transformations, and show the ma- chine’s output. Verb: Output: Verb: Output: Here is the outline of Dualizer Machine 2.0: Entry state Read Write Move Exit State S0 d ∅ R S1"
+    },
+    {
+      "id": "t4",
+      "label": "K4",
+      "prompt": "Fill in the blanks of Dualizer Machine 2.0. The machine should make successful transformations for all six of the verbs given above. Next, consider this set of Navajo verbs, with their English translation Navajo English Navajo English dádi'nishkaad I sew it shut dádi'níłkaad you (sg.) sew it shut ná'iishgááh I bleach it ná'iiłgááh you (sg.) bleach it nistséés I extinguish it níłtséés you (sg.) extinguish it"
+    },
+    {
+      "id": "t5",
+      "label": "K5",
+      "prompt": "Fill in the blanks of Sam’s Second-Personizer Machine. This Machine should be able to successfully trans- form every verb above from its first-person form to its second-person form. Here are two last Navajo verbs, with their English translations: Navajo English íísínísts'ą́ą'́ I listen bigháníshdééh I sift it (as flour)"
+    },
+    {
+      "id": "t6",
+      "label": "K6",
+      "prompt": "Only one of the two verbs above is transformed successfully by the Second-Personizer Machine. Which verb do you think will be transformed unsuccessfully, and what will the machine output for this verb? Verb: Output:"
     }
   ],
+  "round": "Problems",
+  "problem_number": "11",
   "pdf_url": "https://olimpicos.net/files/naclo/NACLO_2015_2_Q11.pdf",
   "solution_pdf_url": "https://olimpicos.net/files/naclo/NACLO_2015_2_S11.pdf"
 }

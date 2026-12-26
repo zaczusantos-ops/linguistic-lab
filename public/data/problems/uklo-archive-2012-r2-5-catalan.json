@@ -1,0 +1,118 @@
+{
+  "id": "uklo-archive-2012-r2-5-catalan",
+  "title": "Catalan",
+  "olympiad": "UKLO",
+  "year": 2012,
+  "language": "Catalan",
+  "type": "rosetta",
+  "difficulty": "Olympiad",
+  "source_url": "https://www.uklo.org/past-exam-papers/",
+  "intro": "UKLO Round 2 2012\n\nCatalan is the official language of Catalonia, in north-east Spain. The plural of Catalan nouns is usually formed by adding the ending -s. But if the noun ends in one of the letters s, x or ç, more complex rules apply. Here are the singular and the plural forms of some Catalan nouns (in simplified spelling) and their English translations. Some forms are missing. trans- singular      plural                           singular      plural              translation lation el apèndix     els apèndixs      appendix      el ònix               [f]         onyx el bastaix           [a]         carrier       el pàncrees    els pàncrees       pancreas el troleibús         [b]         trolley-bus   el pedaç       els pedaços        patch el cactus      els cactus        cactus        la pelvis             [g]         pelvis\n\nLanguage family: Indo-European, Italic | Author: Boris Iomdin | UKLO official level/mean score: Round 2 [55%]",
+  "corpus": {
+    "sourceLabel": "Catalan",
+    "targetLabel": "English / Gloss",
+    "entries": [
+      {
+        "id": "r-1",
+        "source": "el contumaç els contumaços rebel",
+        "target": "el [i]"
+      },
+      {
+        "id": "r-2",
+        "source": "els sequaços",
+        "target": "(male) follower"
+      }
+    ]
+  },
+  "tasks": [
+    {
+      "id": "t1",
+      "label": "Q5",
+      "prompt": "1. Fill the gaps. Explain your solution."
+    },
+    {
+      "id": "t2",
+      "label": "Q5",
+      "prompt": "2. The marks ` and ʹ indicate the stress in certain Catalan words. Find out when they are used."
+    },
+    {
+      "id": "t3",
+      "label": "Q5",
+      "prompt": "3. Which syllable is stressed in those words where there is no ` or ʹ mark?"
+    },
+    {
+      "id": "t4",
+      "label": "Q5.5",
+      "prompt": "Catalan plurals 5.1 a. b. c."
+    },
+    {
+      "id": "t5",
+      "label": "8",
+      "prompt": "5.2 5.3"
+    },
+    {
+      "id": "t6",
+      "label": "Q5.5",
+      "prompt": "Catalan plurals 5.1 a. els bastaixos b. els troleibusos c. la clos 3"
+    },
+    {
+      "id": "t7",
+      "label": "Q5.d",
+      "prompt": "els iris"
+    },
+    {
+      "id": "t8",
+      "label": "Q5.e",
+      "prompt": "els llaços"
+    },
+    {
+      "id": "t9",
+      "label": "Q5.f",
+      "prompt": "els ònixs                 3"
+    },
+    {
+      "id": "t10",
+      "label": "Q5.g",
+      "prompt": "les pelvis"
+    },
+    {
+      "id": "t11",
+      "label": "Q5.h",
+      "prompt": "els pisos"
+    },
+    {
+      "id": "t12",
+      "label": "Q5.i",
+      "prompt": "el sequaç                 3"
+    },
+    {
+      "id": "t13",
+      "label": "Q5.j",
+      "prompt": "la sequaç"
+    },
+    {
+      "id": "t14",
+      "label": "Q5.k",
+      "prompt": "el tastaolletes"
+    },
+    {
+      "id": "t15",
+      "label": "Q5.l",
+      "prompt": "les xeixs                 3"
+    },
+    {
+      "id": "t16",
+      "label": "19",
+      "prompt": "Plural. We see that the ending s mentioned in the statement of the 6"
+    },
+    {
+      "id": "t17",
+      "label": "Q5.is",
+      "prompt": "not added to words whose singular form already ends in s. Also, in the problem there are words with the plural ending os. Let us divide all words into groups according to their gender, final consonant and plural: Final Plural in s (0 after s) Plural in os consonant masculine feminine masculine feminine -s el cactus; la càries; la el gimnàs; el pàncrees trencadís el permís; el vas -x el apèndix; la hèlix el flux; el"
+    }
+  ],
+  "round": "R2 · Round 2",
+  "problem_number": "5",
+  "pdf_url": "https://www.uklo.org/wp-content/uploads/2022/09/2012r2.5-Catalan.pdf",
+  "solution_pdf_url": "https://www.uklo.org/wp-content/uploads/2022/09/2012r2.5-Catalan.pdf"
+}

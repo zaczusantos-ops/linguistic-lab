@@ -7,9 +7,7 @@
   "type": "rosetta",
   "difficulty": "Intermediate",
   "source_url": "https://olimpicos.net/onling/#2023",
-  "round": "Problems",
-  "problem_number": "3",
-  "intro": "OnLing 2023 (Problems) — Problem 3: Wyandot.\n\nOpen the Official Problem PDF above to inspect any diagrams, scripts, or full formatting.",
+  "intro": "OnLing 2023 — Problem 3: Wyandot\n\nOnLing 2023 publishes its official analysis booklet for Wyandot. Work through the language system and use Reveal All Answers in the Tasks panel to compare with the official solution.",
   "corpus": {
     "sourceLabel": "Wyandot",
     "targetLabel": "English / Notes",
@@ -18,9 +16,20 @@
   "tasks": [
     {
       "id": "t1",
-      "label": "1",
-      "prompt": "Solve the tasks in the Official Problem PDF and record your rules and translations here."
+      "label": "1.",
+      "prompt": "Analyze the grammatical/phonological system of Wyandot and formulate the governing rules."
+    },
+    {
+      "id": "t2",
+      "label": "2.",
+      "prompt": "Verify your predictions against the official OnLing 2023 solution notes."
     }
   ],
-  "solution_pdf_url": "https://olimpicos.net/files/onling/OnLing_2023_S1-4.pdf"
+  "round": "Problems",
+  "problem_number": "3",
+  "solution_pdf_url": "https://olimpicos.net/files/onling/OnLing_2023_S1-4.pdf",
+  "solution": {
+    "notes": "3. Wyandot\n\nThis problem features two types of sentences:\n\n   1. A pronoun acts as a subject of a transitive verb:\n\n          Negation            Tense / mood                              Object          Verb\n\n                        aa possibility (might)\n       te’- negative    e future tense (will)         Subject        noun root    [Y]a’ “to break”\n       Ø affirmative    a’ past tense                                Ø for it     [Y]era’t “to use”\n                        Ø present tense\n\n\n       Subject:\n\n                                             singular          dual      plural\n\n                              2nd person         sh            tsi        skwa\n\n                              3rd person         ha             hi        hati\n\n   2. A noun acts as the sole argument of the verb “to break”:\n       ya-(noun root)-ah (Negation)-(Tense/Mood)-yaak-[Y]a’\n\nThe element [Y] changes its form depending on the preceding sound:\n\n   •   y after a consonant;\n   •   zh after i;\n   •   Ø after a.\n\nNoun roots:\n\n                                           ra         bag\n\n                                           da’ts      kettle\n\n                                           ’d         arrow\n\nAlthough this cannot be inferred from the given data, -yaak- is actually two morphemes: -ya-\nindicates a third-person singular feminine or inanimate subject, and -ak- indicates the\nsemireflexive. The latter is used when the subject both performs and receives an action.\n\nFor the purpose of input convenience, the original orthography was modified in the problem.\nSpecifically, a: was replaced with aa, ʔ became ’, š became sh, and ž became zh.\n\n(a):\n\n                          You (sg) will break it.         eshya’\n                          You (du) might not use it.      te’aatsizhera’t\n                          You (pl) do not break it.       te’skwaa’\n\n(b):\n\n                       He might use a bucket.        aaha’dahkwyera’t\n                       They (du) use land.           hihuhtaera’t\n                       They (pl) broke a cane.       a’hati’tizha’\n                       A spear might break.          yaate’darah aayaakya’\n\n\nGrading\n   •   Task (a): 2,5 points are awarded for the correct answer.\n   •   Task (b): 3 points are awarded for the correct answer in the first three sentences and 3,5\n       points are awarded for the correct answer in the last sentence.\n   •   0,5 points are deduced for each wrong, misplaced, superfluous or missing character.\n   •   The minimum score for each sentence is 0.",
+    "answers": {}
+  }
 }

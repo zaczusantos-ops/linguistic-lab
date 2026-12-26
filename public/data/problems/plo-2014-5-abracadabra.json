@@ -7,8 +7,6 @@
   "type": "rosetta",
   "difficulty": "Foundation",
   "source_url": "https://olimpicos.net/plo/#2014",
-  "round": "Junior",
-  "problem_number": "5",
   "intro": "Problem #2: Abracadabra (15 marks) Prof Lewos Caril, a computational linguist, has designed an artificial language Abracadabra that uses only five letters A, B, C, D and R. A peculiar characteristic of this language is that words are written one after another without any space or punctuation marks in between. In fact, the name of the language is actually Abra cad abra meaning “word after word”, but it is written as Abracadabra. It could also be decomposed into another sequence of valid Abracadabra words: Ab rac adabra which translates to “the of night” and therefore, is not really a meaningful decomposition.\n\nConsider the following Abracadabra sentence:\n\nabbaradracradababadarba Here is the dictionary of all the Abracadabra words along with their meanings and parts-of-speech in parenthesis (n= noun, v = verb, a = adjective or adverb, p = preposition):",
   "corpus": {
     "sourceLabel": "Abracadabra",
@@ -125,9 +123,26 @@
     {
       "id": "t1",
       "label": "1",
-      "prompt": "Assignment 1: Write down all possible ways in which this sentence can be decomposed into sequences of valid Abracadabra words. Assignment 2: Not all of these decompositions are grammatically correct or meaningful sentences. Which of these decompositions do you think are correct and meaningful? Give their possible English translations. Beware that Abracadabra grammar can be different from English grammar. Prof Lewos Caril also designed a computer program to automatically segment an Abracadabra"
+      "prompt": "Assignment 1: Write down all possible ways in which this sentence can be decomposed into sequences of valid Abracadabra words."
+    },
+    {
+      "id": "t2",
+      "label": "2",
+      "prompt": "Assignment 2: Not all of these decompositions are grammatically correct or meaningful sentences. Which of these decompositions do you think are correct and meaningful? Give their possible English translations. Beware that Abracadabra grammar can be different from English grammar. Prof Lewos Caril also designed a computer program to automatically segment an Abracadabra sentence, which works as follows. It scans the sentence from left to right and identifies the longest"
+    },
+    {
+      "id": "t3",
+      "label": "3",
+      "prompt": "Assignment 3: What will be the output of Prof Caril’s program for the above sentence?"
+    },
+    {
+      "id": "t4",
+      "label": "4",
+      "prompt": "Assignment 4: Is it possible that a sentence has a valid decomposition but Prof Caril’s program declares that it cannot be decomposed? If yes, construct such an example sentence and clearly show the valid decomposition as well as the invalid partial decomposition that Prof Caril’s program produces. If your answer is no, then explain why not? In many languages, such as Thai and Chinese, words are not separated by spaces or punctuation marks. Word segmentation, the process of breaking a sentence into words, is an important"
     }
   ],
+  "round": "Junior",
+  "problem_number": "5",
   "pdf_url": "https://olimpicos.net/files/plo/PLO_2014_Q5.pdf",
   "solution_pdf_url": "https://olimpicos.net/files/plo/PLO_2014_S5.pdf"
 }

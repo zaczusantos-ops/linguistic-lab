@@ -1,0 +1,147 @@
+{
+  "id": "uklo-archive-2020-r1-9-yukhagir",
+  "title": "Yukhagir",
+  "olympiad": "UKLO",
+  "year": 2020,
+  "language": "Kolyma Yukaghir",
+  "type": "rosetta",
+  "difficulty": "Advanced",
+  "source_url": "https://www.uklo.org/past-exam-papers/",
+  "intro": "Problem 9. Can Yukaghir? (25 marks) Kolyma Yukaghir is a language once spoken in the Kolyma region in the far east of Russia, whose origin and relation to other languages is unknown. It is a dying language with only 5 fluent speakers in 2009. The language can be written in either the Cyrillic or Roman alphabets. Here are some Yukaghir sentences with their English translations.\n\nLanguage family: Yukaghir | Author: Tsuyoshi Kobayashi | UKLO official level/mean score: Advanced_ [56%]",
+  "corpus": {
+    "sourceLabel": "Kolyma Yukaghir",
+    "targetLabel": "English / Gloss",
+    "entries": [
+      {
+        "id": "r-1",
+        "source": "1. met tudele inabulagī",
+        "target": "I hated him."
+      },
+      {
+        "id": "r-2",
+        "source": "2. adil numeget towkele ket’īm",
+        "target": "The boy came with a dog from home."
+      },
+      {
+        "id": "r-3",
+        "source": "3. tet metul juömek",
+        "target": "You (sg) saw me."
+      },
+      {
+        "id": "r-4",
+        "source": "4. tit abut ket’ītemet",
+        "target": "You (pl) will bring a bag."
+      },
+      {
+        "id": "r-5",
+        "source": "5. terike t’olhorogele miem",
+        "target": "The old lady waited for the rabbit."
+      },
+      {
+        "id": "r-6",
+        "source": "6. tut numege mitkele mietem",
+        "target": "He will wait for us at home."
+      },
+      {
+        "id": "r-7",
+        "source": "7. tut t’olhoro juötem",
+        "target": "He will see the rabbit."
+      },
+      {
+        "id": "r-8",
+        "source": "8. mit gōrakte tetul juötej",
+        "target": "We will see you (sg) in town."
+      },
+      {
+        "id": "r-9",
+        "source": "9. tet ahidūtejek",
+        "target": "You (sg) will hide."
+      },
+      {
+        "id": "r-10",
+        "source": "10. met t’obulge jaraje",
+        "target": "I swam in the sea."
+      },
+      {
+        "id": "r-11",
+        "source": "11. adil jaratej",
+        "target": "The boy will swim."
+      },
+      {
+        "id": "r-12",
+        "source": "12. met titul el miele",
+        "target": "I didn’t wait for you (pl)"
+      }
+    ]
+  },
+  "tasks": [
+    {
+      "id": "t1",
+      "label": "Q9",
+      "prompt": "1. On your answer sheet, translate the following into English."
+    },
+    {
+      "id": "t2",
+      "label": "Q9.a",
+      "prompt": "t’olhoro adilget el ahidūj"
+    },
+    {
+      "id": "t3",
+      "label": "Q9.b",
+      "prompt": "tet gōrakte t’obul juötemek"
+    },
+    {
+      "id": "t4",
+      "label": "Q9.c",
+      "prompt": "terike numele inabulagīm"
+    },
+    {
+      "id": "t5",
+      "label": "Q9.d",
+      "prompt": "tut abutkele el ket’ītej"
+    },
+    {
+      "id": "t6",
+      "label": "Q9",
+      "prompt": "2. On your answer sheet, translate the following into Kolyma Yukaghir."
+    },
+    {
+      "id": "t7",
+      "label": "Q9.a",
+      "prompt": "You (sg) swam in the sea."
+    },
+    {
+      "id": "t8",
+      "label": "Q9.b",
+      "prompt": "We will wait for the rabbit."
+    },
+    {
+      "id": "t9",
+      "label": "Q9.c",
+      "prompt": "The dog came with you (sg) from town."
+    },
+    {
+      "id": "t10",
+      "label": "Q9.d",
+      "prompt": "He will wait for the dog."
+    },
+    {
+      "id": "t11",
+      "label": "Q9.e",
+      "prompt": "You (sg) did not see us."
+    },
+    {
+      "id": "t12",
+      "label": "Q9.f",
+      "prompt": "You (pl) will hate the house."
+    }
+  ],
+  "round": "R1 · Advanced",
+  "problem_number": "9",
+  "pdf_url": "https://www.uklo.org/wp-content/uploads/2022/05/2020_9.-Yukhagir.pdf",
+  "solution_pdf_url": "https://www.uklo.org/wp-content/uploads/2022/05/2020_9.-Yukhagir.pdf",
+  "solution": {
+    "notes": "Your name:\n\n                The UK Linguistics Olympiad 2020\n                                      Round 1\n\nSolution and marking.\nScoring: (max 33)\n\n      •   9.1: 1 point for each correct sentence element (marked by | … |). (max 13)\n              o Insist on words having correct grammatical function (subject, object etc).\n              o Insist on correct number for you (e.g. “you (sg)”).\n              o Accept synonyms (e.g. home for house, bring a bag with him for come with a bag)\n              o Unfortunately, sentence 1d is incorrect: it combines pronoun ‘he’ with the verb form for ‘we’.\n      •   9.2: 1 point for each completely correct word. (max 20)\n              o Deduct 1 for wrong word order, but accept all correct words.\n\n 9.1a. The rabbit | did not hide | from the boy\n\n b.        You (sg) | will see | the sea | in town\n\n c.        The old lady | hated | the house\n\n d.        We/He | will not come | with a bag. Or: We/He |2 will not bring | a bag.\n\n 9.2a. tet t’obulge jarajek\n\n b.        mit t’olhorogele mietej\n\n c.        tow tetkele gōraktet ket’īm\n\n d.        tut towkele mietem\n\n e.        tet mitul el juömek\n\n f.        tit nume inabulagītemet\n\n\n\nCommentary\n      •   Word order is SOV\n      •   Pronoun system is as follows:\n\n          Sg         pl\n\n 1        met        mit\n\n 2        tet        tit\n\n 3        tut        n/a\n\nYour name:\n\n            The UK Linguistics Olympiad 2020\n                                        Round 1\n\n      •   Verbs are as follows (italicised are seen in Task 1)\n\n verb        I -ed           You sg -   S/He -ed      You sg will     He will      We       You pl will\n                             ed                                                    will\n\n hate        inabulagī                  inabulagīm                                          2f\n\n bring                                  ket’īm                        ket’ītej              ket’ītemet\n\n see                         juömek                   juötemek        juötem       juötej\n\n wait        miele                      miem                          mietem       2b\n\n Hide                                   ahidūj        ahidūtejek\n\n Swim        jaraje          2a                                       jaratej\n\n‘not’ = el just before the verb.\n\nNouns and pronouns occur in five cases:\n\n                      subj               obj               With/for*             from             In/at\n\n boy                  adil                                                       adilget\n\n home                                    2f                numele                numeget          numege\n\n dog                  2c                                   towkele\n\n bag                                     abut              abutkele\n\n old lady             terike\n\n rabbit               t’olhoro           t’olhoro          t’olhorogele\n\n town                                                                            2c               gōrakte\n\n sea                                     t’obul                                                   t’obulge\n\n me                   met                metul\n\n you (sg)             tet                tetul\n\n him                  tut                                  tudele\n\n us                   mit                                  mitkele\n\n you (pl)             tit                titul\n\n* Also object of ’hate’\n\nFor 1st and 2nd person, for object add –ul, for with/for add –kele; for 3rd person with/for tut>tudele, other forms not\nshown.",
+    "answers": {}
+  }
+}

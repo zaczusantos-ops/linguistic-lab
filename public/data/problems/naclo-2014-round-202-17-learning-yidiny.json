@@ -7,167 +7,177 @@
   "type": "rosetta",
   "difficulty": "Intermediate",
   "source_url": "https://olimpicos.net/naclo/#2014",
-  "round": "Problems",
-  "problem_number": "17",
-  "intro": "Yidiny is the language of people whose ancestral lands are in the rain forest country of northeastern Queens- land, Australia, south of Cairns. Here are some Yidiny sentences recorded from mother tongue (or first lan- guage) speakers of this language.1 Examine sentences (1) to (21) and try to work out the meaning of each word and why words with the same meaning may have different forms. Sometimes a single word of Yidiny may need to be translated by two – or even several – English words; the converse may also be true. The given translations are in order. Yidiny was described by linguist RMW Dixon in his 1977 book entitled A grammar of Yidiny published by Cambridge University Press. Sentences (1-21) are from this publication, with the original IPA (phonetic) symbols transliterated. The sentences (A) to (L) below were spoken by a person who is not a native speaker of Yidiny, who was try- ing to learn Yidiny as a second language. This speaker makes grammatical mistakes. The English sentences in- dicate what the speaker was trying to say in Yidiny. In each of these ungrammatical sentences (indicated by the asterisk (*)) an incorrect form of one word is used. Your task is to locate the ungrammatical word in each",
+  "intro": "Yidiny is the language of people whose ancestral lands are in the rain forest country of northeastern Queens- land, Australia, south of Cairns. Here are some Yidiny sentences recorded from mother tongue (or first lan- guage) speakers of this language.1 Examine sentences (1) to (21) and try to work out the meaning of each word and why words with the same meaning may have different forms. Sometimes a single word of Yidiny may need to be translated by two – or even several – English words; the converse may also be true. The given translations are in order. Yidiny was described by linguist RMW Dixon in his 1977 book entitled A grammar of Yidiny published by Cambridge University Press. Sentences (1-21) are from this publication, with the original IPA (phonetic) symbols transliterated. The sentences (A) to (L) below were spoken by a person who is not a native speaker of Yidiny, who was try- ing to learn Yidiny as a second language. This speaker makes grammatical mistakes. The English sentences in- dicate what the speaker was trying to say in Yidiny. In each of these ungrammatical sentences (indicated by the asterisk (*)) an incorrect form of one word is used. Your task is to locate the ungrammatical word in each sentence. Copy it into the appropriate column of the table below, and then write the correct form of the word in the column to the right of the incorrect word form. (Don't worry about the Yidiny word order.)",
   "corpus": {
     "sourceLabel": "Learning Yidiny",
     "targetLabel": "English / Gloss",
     "entries": [
       {
         "id": "r-1",
-        "source": "YOUR NAME:",
-        "target": "REGISTRATION #"
-      },
-      {
-        "id": "r-2",
         "source": "Nganji jarral dunggul guluguluugu.",
         "target": "We set up a fish-trap for black bream."
       },
       {
-        "id": "r-3",
+        "id": "r-2",
         "source": "Nganjiiny bamaal gugaal mayiigu",
         "target": "The people called us for food."
       },
       {
-        "id": "r-4",
+        "id": "r-3",
         "source": "Wanjiirr nyuniinda mayi?",
         "target": "How much food have you got?"
       },
       {
-        "id": "r-5",
+        "id": "r-4",
         "source": "Ngayu banjaar gabay.",
         "target": "I followed the road."
       },
       {
-        "id": "r-6",
+        "id": "r-5",
         "source": "Ngayu biwuuda minya jaban bagaal.",
         "target": "I speared an eel with a fish-spear."
       },
       {
-        "id": "r-7",
+        "id": "r-6",
         "source": "Nganji dugur balgaal jirrgaada.",
         "target": "We made a hut with grass."
       },
       {
-        "id": "r-8",
+        "id": "r-7",
         "source": "Nganyany jina banggaaldu gundaajinyu.",
         "target": "The axe happened to cut my foot."
       },
       {
-        "id": "r-9",
+        "id": "r-8",
         "source": "Ngayu waguuja banggaalda gundaal.",
         "target": "I cut the man with an axe."
       },
       {
-        "id": "r-10",
+        "id": "r-9",
         "source": "Nganyany wagujanggu banggaalda gundaal.",
         "target": "The man cut me with an axe."
       },
       {
-        "id": "r-11",
+        "id": "r-10",
         "source": "10. Nyundu gana nganda guman wiwin.",
         "target": "You just give me one."
       },
       {
-        "id": "r-12",
+        "id": "r-11",
         "source": "11. Ngayu nyuniny wawaal.",
         "target": "I saw you."
       },
       {
-        "id": "r-13",
+        "id": "r-12",
         "source": "12. Nganyany bamaal wawaal.",
         "target": "A person saw me."
       },
       {
-        "id": "r-14",
+        "id": "r-13",
         "source": "13. Ngayu bama wawaajinyu jambuul.",
         "target": "I happened to see two people."
       },
       {
-        "id": "r-15",
+        "id": "r-14",
         "source": "14. Minyaagu yingu gadang jabaangu.",
         "target": "This (one) is coming for eels."
       },
       {
-        "id": "r-16",
+        "id": "r-15",
         "source": "15. Ngayu bama bunya barrgandanyu.",
         "target": "I passed the woman by."
       },
       {
-        "id": "r-17",
+        "id": "r-16",
         "source": "16. Nganyany bamaal bunyaang barrgandanyu.",
         "target": "The woman passed me by."
       },
       {
-        "id": "r-18",
+        "id": "r-17",
         "source": "17. Ngungu bunya gabaanja janaany.",
         "target": "That woman was standing on the road."
       },
       {
-        "id": "r-19",
+        "id": "r-18",
         "source": "19. Waguuja dungu bunyaang jinaa baraal.",
         "target": "The woman kicked the man in the head."
       },
       {
-        "id": "r-20",
+        "id": "r-19",
         "source": "20. Bunya wagujanda dunguu jinaa baraajinyu.",
         "target": "The woman happened to kick the man in the head."
       },
       {
-        "id": "r-21",
+        "id": "r-20",
         "source": "21. Ngayu bama mandii baraal.",
         "target": "I punched the person."
       },
       {
-        "id": "r-22",
-        "source": "YOUR NAME:",
-        "target": "REGISTRATION #"
-      },
-      {
-        "id": "r-23",
+        "id": "r-21",
         "source": "A. *Nyuniny gabay mijil.",
         "target": "You are blocking the road."
       },
       {
-        "id": "r-24",
+        "id": "r-22",
         "source": "B. *Ngayu nyuniny jina banggaaldu gundaal.",
         "target": "I cut your foot with an axe."
       },
       {
-        "id": "r-25",
+        "id": "r-23",
         "source": "C. *Nganjiiny bama bunyaang wawaal.",
         "target": "The woman saw us."
-      },
-      {
-        "id": "r-26",
-        "source": "D. *Wanjiirr ngayu minya?",
-        "target": "How much meat do I have?"
-      },
-      {
-        "id": "r-27",
-        "source": "G. *Bama ngungu dugur balgaal gabaanja.",
-        "target": "A person made that hut near the road."
-      },
-      {
-        "id": "r-28",
-        "source": "H. *Nganjiiny ngungu mayi wiwin.",
-        "target": "Give us that food."
-      },
-      {
-        "id": "r-29",
-        "source": "K. *Nganji jaja dunguu wawaal.",
-        "target": "We saw the child's head."
       }
     ]
   },
   "tasks": [
     {
       "id": "t1",
-      "label": "1",
-      "prompt": "Solve the tasks in the Official Problem PDF and record your rules and translations here."
+      "label": "D",
+      "prompt": "*Wanjiirr ngayu minya? How much meat do I have?"
+    },
+    {
+      "id": "t2",
+      "label": "E",
+      "prompt": "*Bamaal waguuja gabaanja janaany. The man was standing on the road."
+    },
+    {
+      "id": "t3",
+      "label": "F",
+      "prompt": "*Nganji ngungu guluguluugu bagaal. We speared that black bream."
+    },
+    {
+      "id": "t4",
+      "label": "G",
+      "prompt": "*Bama ngungu dugur balgaal gabaanja. A person made that hut near the road."
+    },
+    {
+      "id": "t5",
+      "label": "H",
+      "prompt": "*Nganjiiny ngungu mayi wiwin. Give us that food."
+    },
+    {
+      "id": "t6",
+      "label": "I",
+      "prompt": "*Nyundu bama bunya mandi bagaal biwuudu. You stabbed the woman's hand with a fishing-spear."
+    },
+    {
+      "id": "t7",
+      "label": "J",
+      "prompt": "*Nyundu jina bagaajinyu biwuudu. You happened to get stabbed in the foot by a fishing-spear."
+    },
+    {
+      "id": "t8",
+      "label": "K",
+      "prompt": "*Nganji jaja dunguu wawaal. We saw the child's head."
+    },
+    {
+      "id": "t9",
+      "label": "L",
+      "prompt": "*Ngayu ngungu bunyaang mandii baraal. I punched that woman. Sentence Incorrect Word Corrected Word A. B. C. D. E. F. G. H. I. J. K. L."
     }
   ],
+  "round": "Problems",
+  "problem_number": "17",
   "pdf_url": "https://olimpicos.net/files/naclo/NACLO_2014_2_Q17.pdf",
   "solution_pdf_url": "https://olimpicos.net/files/naclo/NACLO_2014_2_S17.pdf"
 }

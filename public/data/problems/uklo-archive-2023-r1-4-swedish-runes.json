@@ -1,0 +1,178 @@
+{
+  "id": "uklo-archive-2023-r1-4-swedish-runes",
+  "title": "Swedish Runes",
+  "olympiad": "UKLO",
+  "year": 2023,
+  "language": "Swedish Runes",
+  "type": "kibuzi",
+  "difficulty": "Intermediate",
+  "source_url": "https://www.uklo.org/past-exam-papers/",
+  "intro": "Problem 4. Swedish Runes (10 marks) The Vikings spoke Old Norse, and wrote it using runes. There are several different versions of the Nordic runes; this problem uses the so-called Younger Futhark, which consists of 16 different runes. Unfortunately, the Old Norse had more sounds than that, which means that many of the runes were Sweden used for several different (although similar) sounds. The Vikings are best known for their travels, and many rune inscriptions tell of their adventurous journeys to different places. The words (a)-(e) below are Old Norse place names taken from runestones in Sweden, and (i)-(v) are their modern English names in a random order. Note that the names may not be exactly the same in Old Norse as in modern English – for example, the Vikings called Greece Grikland.\n\nLanguage family: Indo-European, Germanic | Author: David Hellsten | UKLO official level/mean score: Foundation / Intermediate [42% // 61%]",
+  "corpus": {
+    "sourceLabel": "Swedish Runes",
+    "targetLabel": "Translations (Scrambled)",
+    "sourceItems": [
+      {
+        "id": "s-1",
+        "text": "Name:"
+      },
+      {
+        "id": "s-2",
+        "text": "a)"
+      },
+      {
+        "id": "s-3",
+        "text": "i)"
+      },
+      {
+        "id": "s-4",
+        "text": "b)"
+      },
+      {
+        "id": "s-5",
+        "text": "ii)"
+      },
+      {
+        "id": "s-6",
+        "text": "c)"
+      },
+      {
+        "id": "s-7",
+        "text": "iii)"
+      },
+      {
+        "id": "s-8",
+        "text": "d)"
+      },
+      {
+        "id": "s-9",
+        "text": "iv)"
+      },
+      {
+        "id": "s-10",
+        "text": "e)"
+      },
+      {
+        "id": "s-11",
+        "text": "v)"
+      }
+    ],
+    "targetItems": [
+      {
+        "id": "t-1",
+        "label": "A",
+        "text": "2023-Round 1"
+      },
+      {
+        "id": "t-2",
+        "label": "B",
+        "text": "ᚢᛒᛋᛅᛚ"
+      },
+      {
+        "id": "t-3",
+        "label": "C",
+        "text": "England"
+      },
+      {
+        "id": "t-4",
+        "label": "D",
+        "text": "ᛚᚢᚾᛏᚢᚾᚢᛘ"
+      },
+      {
+        "id": "t-5",
+        "label": "E",
+        "text": "Greece"
+      },
+      {
+        "id": "t-6",
+        "label": "F",
+        "text": "ᚴᚱᛁᚴᛚᛅᚾᛏ"
+      },
+      {
+        "id": "t-7",
+        "label": "G",
+        "text": "London"
+      },
+      {
+        "id": "t-8",
+        "label": "H",
+        "text": "ᛋᛅᚼᚴᛋᛚᛅᚾᛏ"
+      },
+      {
+        "id": "t-9",
+        "label": "I",
+        "text": "Uppsala"
+      },
+      {
+        "id": "t-10",
+        "label": "J",
+        "text": "ᛅᚾᚴᛚᛅᚾᛏ"
+      },
+      {
+        "id": "t-11",
+        "label": "K",
+        "text": "Saxony"
+      }
+    ]
+  },
+  "tasks": [
+    {
+      "id": "t1",
+      "label": "Q4.1",
+      "prompt": "Match the modern English names to their Old Norse equivalent. Please write the corresponding roman numeral in the boxes. Most inscriptions are memorials to people who have died, and some of them also mention who actually inscribed the text. Inscriptions (f)-(j) each contain a name, and the modern versions of those names (vi)-(x) are given in a random order."
+    },
+    {
+      "id": "t2",
+      "label": "Q4.1.f",
+      "prompt": "ᛅᚢᚴ ᛋᚴᛅᚱᛁ ᛅᚢᚴ ᚴᚾᚢᛏᚱ ᚱᛅᛁᛋᛏᚢ ᛋᛏᛅᛁᚾ vi) Harald"
+    },
+    {
+      "id": "t3",
+      "label": "Q4.1.g",
+      "prompt": "ᛋᛏᛅᛁᚾ ᚦᛁᚾᛅ ᚽᚠᛏᛦ ᚦᚬᚱᛋᛏᛅᛁᚾ ᚠᛅᚦᚢᚱ vii) Knut"
+    },
+    {
+      "id": "t4",
+      "label": "Q4.1.h",
+      "prompt": "ᚴᛁᛅᛏᛁᛏ ᛚᛅᛏᛅ ᚴᚢᚾᛅᚱ ᛁᚴ ᛋᛏᛁᚾ viii) Thorsten"
+    },
+    {
+      "id": "t5",
+      "label": "Q4.1.i",
+      "prompt": "ᚬᚠᛅᚼᚱ ᛅᚢᚴ ᛒᛁᛅᚱᚾ ᛚᛁᛏᚢ"
+    },
+    {
+      "id": "t6",
+      "label": "Q4.1.j",
+      "prompt": "ᚼᛅᚱᛅᛚᛏ ᛒᚱᚢᚦᚢᚱ"
+    },
+    {
+      "id": "t7",
+      "label": "Q4.1.x",
+      "prompt": "Björn"
+    },
+    {
+      "id": "t8",
+      "label": "Q4.2",
+      "prompt": "Match the modern names to the inscription that contains them."
+    },
+    {
+      "id": "t9",
+      "label": "Q4.3",
+      "prompt": "Old Norse is related to English, and many words are similar in the two languages. The five inscriptions (f)-(j) contain two words for male relatives. Write those two words in runes."
+    },
+    {
+      "id": "t10",
+      "label": "4",
+      "prompt": "Page 1 of 1"
+    }
+  ],
+  "round": "R1 · Foundation, Intermediate",
+  "problem_number": "4",
+  "pdf_url": "https://www.uklo.org/wp-content/uploads/2023/03/2023_R1_4-Swedish-Runes.pdf",
+  "solution_pdf_url": "https://www.uklo.org/wp-content/uploads/2023/03/2023_R1_4-Swedish-Runes.pdf",
+  "solution": {
+    "notes": "2023-Round 1\n\n\nProblem 4. Swedish Runes Answers and Explanation (1/1)\nTotal: 12 points\n\nQ 4.1 1pt per match. Max 5.\n\n               iv       a)   ᚢᛒᛋᛅᛚ                                          i)       England\n               iii      b)   ᛚᚢᚾᛏᚢᚾᚢᛘ                                       ii)      Greece\n               ii       c)   ᚴᚱᛁᚴᛚᛅᚾᛏ                                       iii)     London\n               v        d)   ᛋᛅᚼᚴᛋᛚᛅᚾᛏ                                      iv)      Uppsala\n               i        e)   ᛅᚾᚴᛚᛅᚾᛏ                                        v)       Saxony\n\n\nQ 4.2 1pt per match. Max 5.\n\n               vii      f)   ᛅᚢᚴ ᛋᚴᛅᚱᛁ ᛅᚢᚴ ᚴᚾᚢᛏᚱ ᚱᛅᛁᛋᛏᚢ ᛋᛏᛅᛁᚾ vi)                    Harald\n               viii     g)   ᛋᛏᛅᛁᚾ ᚦᛁᚾᛅ ᚽᚠᛏᛦ ᚦᚬᚱᛋᛏᛅᛁᚾ ᚠᛅᚦᚢᚱ                 vii)     Knut\n               ix       h)   ᚴᛁᛅᛏᛁᛏ ᛚᛅᛏᛅ ᚴᚢᚾᛅᚱ ᛁᚴ ᛋᛏᛁᚾ                      viii)    Thorsten\n               x        i)   ᚬᚠᛅᚼᚱ ᛅᚢᚴ ᛒᛁᛅᚱᚾ ᛚᛁᛏᚢ                           ix)      Gunnar\n               vi       j)   ᚼᛅᚱᛅᛚᛏ ᛒᚱᚢᚦᚢᚱ                                  x)       Björn\n\nQ 4.3 1pt per word (Only needs the answer in Runes). Accept the whole rune phrase containing the\ntarget word. Reject proper nouns and Roman transcription. English translation on its own scores 0pt.\n Max 2.\n\n                             ᚠᛅᚦᚢᚱ [Note this means father]\n\n\n                             ᛒᚱᚢᚦᚢᚱ [Note this means brother]\n\n\n\nExplanation\nThe Younger Futhark is an alphabet written left-to-right, just like the Latin alphabet – in fact, the two\nscripts are closely related.\n\nThe full list of letters and their sounds is given below.\n\n                     Rune:   ᚠ ᚢ ᚦ      ᚬ   ᚱ ᚴ     ᚼ       ᚾ   ᛁ   ᛅ   ᛋ        ᛏ   ᛒ ᛘ      ᛚ   ᛦ\n                     Name: f u þ ą          r k h       n i a           s t b m               l   ʀ\n                     Usage: f,v o,u th o    r k,g h     n i,e a         s t,d p,b m           l   ʀ",
+    "answers": {}
+  }
+}

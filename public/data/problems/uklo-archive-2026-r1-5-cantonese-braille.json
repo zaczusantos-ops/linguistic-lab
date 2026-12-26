@@ -1,0 +1,332 @@
+{
+  "id": "uklo-archive-2026-r1-5-cantonese-braille",
+  "title": "Cantonese Braille",
+  "olympiad": "UKLO",
+  "year": 2026,
+  "language": "Cantonese Braille",
+  "type": "kibuzi",
+  "difficulty": "Advanced",
+  "source_url": "https://www.uklo.org/past-exam-papers/",
+  "intro": "Problem 5. Cantonese Braille (25 marks) Cantonese is the prestige variety of Yue Chinese, spoken in Hong Kong, Macau, and parts of southern China. It is a tonal language – the Hong Kong and Macau dialects distinguish 6 tones. It is usually written using Chinese characters, but other writing systems exist, including many romanisations (systems using the Latin alphabet). A Braille system for Cantonese is also used in Hong Kong. Braille is a tactile writing system for the visually impaired. Each Braille character consists of up to six raised dots arranged in a 3 × 2 grid. In this problem, raised dots are marked with larger dots, and positions where there are no raised dots are marked by smaller points. Hong Kong has 18 administrative districts, given in English and Cantonese using a romanisation as 1–18 below. The phrases a–o below are the Cantonese names of 15 districts written using Braille. Central & Western, jūng sāi . .\n\nLanguage family: Sino-Tibetan | Author: Simi Hellsten | UKLO official level/mean score: Advanced [16%]",
+  "corpus": {
+    "sourceLabel": "Cantonese Braille",
+    "targetLabel": "Translations (Scrambled)",
+    "sourceItems": [
+      {
+        "id": "s-1",
+        "text": ". . r"
+      },
+      {
+        "id": "s-2",
+        "text": ". ."
+      },
+      {
+        "id": "s-3",
+        "text": ". ."
+      },
+      {
+        "id": "s-4",
+        "text": "a."
+      },
+      {
+        "id": "s-5",
+        "text": ". ."
+      },
+      {
+        "id": "s-6",
+        "text": ". ."
+      },
+      {
+        "id": "s-7",
+        "text": ".r .r"
+      },
+      {
+        "id": "s-8",
+        "text": ". ."
+      },
+      {
+        "id": "s-9",
+        "text": "r"
+      },
+      {
+        "id": "s-10",
+        "text": ". ."
+      },
+      {
+        "id": "s-11",
+        "text": ". .r"
+      },
+      {
+        "id": "s-12",
+        "text": ". ."
+      },
+      {
+        "id": "s-13",
+        "text": ". ."
+      },
+      {
+        "id": "s-14",
+        "text": ". ."
+      },
+      {
+        "id": "s-15",
+        "text": ". ."
+      },
+      {
+        "id": "s-16",
+        "text": ".r .r .r .r . ."
+      },
+      {
+        "id": "s-17",
+        "text": ". ."
+      },
+      {
+        "id": "s-18",
+        "text": ".r .r . ."
+      },
+      {
+        "id": "s-19",
+        "text": ". ."
+      },
+      {
+        "id": "s-20",
+        "text": ". ."
+      },
+      {
+        "id": "s-21",
+        "text": "g."
+      },
+      {
+        "id": "s-22",
+        "text": ".r .r"
+      },
+      {
+        "id": "s-23",
+        "text": ". ."
+      },
+      {
+        "id": "s-24",
+        "text": ".r ."
+      },
+      {
+        "id": "s-25",
+        "text": ".r .r"
+      },
+      {
+        "id": "s-26",
+        "text": ". .r . ."
+      },
+      {
+        "id": "s-27",
+        "text": ". ."
+      },
+      {
+        "id": "s-28",
+        "text": ".r .r .r ."
+      },
+      {
+        "id": "s-29",
+        "text": "j."
+      },
+      {
+        "id": "s-30",
+        "text": ".r ."
+      },
+      {
+        "id": "s-31",
+        "text": ". ."
+      },
+      {
+        "id": "s-32",
+        "text": ". .r .r .r . ."
+      }
+    ],
+    "targetItems": [
+      {
+        "id": "t-1",
+        "label": "A",
+        "text": "r"
+      },
+      {
+        "id": "t-2",
+        "label": "B",
+        "text": ". ."
+      },
+      {
+        "id": "t-3",
+        "label": "C",
+        "text": ". ."
+      },
+      {
+        "id": "t-4",
+        "label": "D",
+        "text": "r"
+      },
+      {
+        "id": "t-5",
+        "label": "E",
+        "text": ". ."
+      },
+      {
+        "id": "t-6",
+        "label": "F",
+        "text": "r r . .r .r ."
+      },
+      {
+        "id": "t-7",
+        "label": "G",
+        "text": ". ."
+      },
+      {
+        "id": "t-8",
+        "label": "H",
+        "text": ". .r . .r . ."
+      },
+      {
+        "id": "t-9",
+        "label": "I",
+        "text": ".r .r . .r . ."
+      },
+      {
+        "id": "t-10",
+        "label": "J",
+        "text": "r"
+      },
+      {
+        "id": "t-11",
+        "label": "K",
+        "text": "r"
+      },
+      {
+        "id": "t-12",
+        "label": "L",
+        "text": ". ."
+      },
+      {
+        "id": "t-13",
+        "label": "M",
+        "text": ". ."
+      },
+      {
+        "id": "t-14",
+        "label": "N",
+        "text": "r"
+      },
+      {
+        "id": "t-15",
+        "label": "O",
+        "text": "r"
+      },
+      {
+        "id": "t-16",
+        "label": "P",
+        "text": ".r .r"
+      },
+      {
+        "id": "t-17",
+        "label": "Q",
+        "text": ". ."
+      },
+      {
+        "id": "t-18",
+        "label": "R",
+        "text": "r"
+      },
+      {
+        "id": "t-19",
+        "label": "S",
+        "text": ". ."
+      },
+      {
+        "id": "t-20",
+        "label": "T",
+        "text": ". ."
+      },
+      {
+        "id": "t-21",
+        "label": "U",
+        "text": ". .r . .r .r ."
+      },
+      {
+        "id": "t-22",
+        "label": "V",
+        "text": "rr"
+      },
+      {
+        "id": "t-23",
+        "label": "W",
+        "text": ". ."
+      },
+      {
+        "id": "t-24",
+        "label": "X",
+        "text": ".r .r . ."
+      },
+      {
+        "id": "t-25",
+        "label": "Y",
+        "text": ".r ."
+      },
+      {
+        "id": "t-26",
+        "label": "Z",
+        "text": ". ."
+      },
+      {
+        "id": "t-27",
+        "label": "A",
+        "text": "r . ."
+      },
+      {
+        "id": "t-28",
+        "label": "B",
+        "text": "r . ."
+      },
+      {
+        "id": "t-29",
+        "label": "C",
+        "text": ".r .r .r ."
+      },
+      {
+        "id": "t-30",
+        "label": "D",
+        "text": "r"
+      },
+      {
+        "id": "t-31",
+        "label": "E",
+        "text": "r r .r ."
+      },
+      {
+        "id": "t-32",
+        "label": "F",
+        "text": ".r ."
+      }
+    ]
+  },
+  "tasks": [
+    {
+      "id": "t1",
+      "label": "Q5.1",
+      "prompt": "Match the romanised versions of the district names 1–18 to the corresponding Braille versions a–o. If the Braille version of the name is not given, draw a cross in the corresponding box."
+    },
+    {
+      "id": "t2",
+      "label": "Q5.2",
+      "prompt": "Using Cantonese Braille, write the Cantonese names of the three districts not in list a–o. Draw one Braille character in each box provided – there may be more boxes than you need. Only draw the raised (larger) dots (e.g. a cell with no raised dots should be left blank). . . r . . r .r .r . .r .r . . . . . r . . . . . . .r . . ."
+    },
+    {
+      "id": "t3",
+      "label": "Q5.3",
+      "prompt": "The Cantonese name for Macau is written in Braille as . . rr . . . . .r . .r .r . . . How is this written in the romanisation?"
+    }
+  ],
+  "round": "R1 · Advanced",
+  "problem_number": "5",
+  "pdf_url": "https://www.uklo.org/wp-content/uploads/2026/10/26.A5-Cantonese-Braille.pdf",
+  "solution_pdf_url": "https://www.uklo.org/wp-content/uploads/2026/10/26.A5-Cantonese-Braille.pdf",
+  "solution": {
+    "notes": "2026 – Round 1\n\n Problem 5. Cantonese Braille Answers\n For Q5.1 write the corresponding letter under each item. If the Braille version of the name is not\n given, draw a cross in the corresponding box.\n   1.    2.  3.    4.    5.   6.    7.   8.   9. 10. 11. 12. 13. 14. 15. 16. 17. 18.\n\n   o       i       h   ×    g     k     e         l           a         c       n   ×     b       j           ×         m       d   f\n\n          District name (English)                                     District name (Cantonese Braille)\n                                            r\n                                            . .       r\n                                                      . .         r\n                                                                  . .       r\n                                                                            . .     . .   . .         . . r       . .       . .\n   5.2    Kowloon City                      . .\n                                            r\n                                            . .\n                                                      . .\n                                                      . . r\n                                                                  . .\n                                                                  . .\n                                                                            r\n                                                                            . .\n                                                                            r\n                                                                            . .\n                                                                                    r\n                                                                                    . .\n                                                                                    rr\n                                                                                    . .\n                                                                                          . .\n                                                                                          r\n                                                                                          . .\n                                                                                                      r\n                                                                                                      . .\n                                                                                                      r\n                                                                                                      . .\n                                                                                                                   r\n                                                                                                                  . .\n                                                                                                                  rr\n                                                                                                                  . .\n                                                                                                                            . .\n                                                                                                                            r\n                                                                                                                            . .\n\n\n\n\n                                              r\n…",
+    "answers": {}
+  }
+}

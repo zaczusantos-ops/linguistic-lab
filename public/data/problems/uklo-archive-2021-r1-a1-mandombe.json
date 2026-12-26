@@ -1,0 +1,232 @@
+{
+  "id": "uklo-archive-2021-r1-a1-mandombe",
+  "title": "Mandombe",
+  "olympiad": "UKLO",
+  "year": 2021,
+  "language": "Mandombe",
+  "type": "kibuzi",
+  "difficulty": "Advanced",
+  "source_url": "https://www.uklo.org/past-exam-papers/",
+  "intro": "Problem A1. Mandombe (15 marks) Mandombe is a script created in 1978 by Wabeladio Payi. Today, it is used to write the Democratic Republic of the Congo's four national languages—Kongo, Lingala, Tshiluba, and Swahili. According to legend, the script was revealed to Payi by Congolese prophet Simon Kimbangu in a dream; and at one point, the script landed its creator in trouble with the authorities because in traditional Kongo culture, mirrors are powerful, magical devices. Clearly, something about the script was too mirror-like. Here are some words (A-V) written in Mandombe and their corresponding Roman transliterations (1-22) and English translations.\n\nQ.A1.1. Use the table below to match the words (A-V) with their transcriptions (1-22). Mandombe A           B      C       D      E        F    G       H      I      J        K Roman\n\nLanguage family: Altantic-Congo, Bantu | Author: Ryan Chi | UKLO official level/mean score: Advanced_ [33%]",
+  "corpus": {
+    "sourceLabel": "Mandombe",
+    "targetLabel": "Translations (Scrambled)",
+    "sourceItems": [
+      {
+        "id": "s-1",
+        "text": "wonso"
+      },
+      {
+        "id": "s-2",
+        "text": "tewa"
+      },
+      {
+        "id": "s-3",
+        "text": "tuti"
+      },
+      {
+        "id": "s-4",
+        "text": "mfumvu"
+      },
+      {
+        "id": "s-5",
+        "text": "ngombe"
+      },
+      {
+        "id": "s-6",
+        "text": "fumbuka"
+      },
+      {
+        "id": "s-7",
+        "text": "kutu"
+      },
+      {
+        "id": "s-8",
+        "text": "tiya"
+      },
+      {
+        "id": "s-9",
+        "text": "mfinda"
+      },
+      {
+        "id": "s-10",
+        "text": "mpunda"
+      },
+      {
+        "id": "s-11",
+        "text": "lumonso"
+      },
+      {
+        "id": "s-12",
+        "text": "mongo"
+      },
+      {
+        "id": "s-13",
+        "text": "mpuku"
+      },
+      {
+        "id": "s-14",
+        "text": "mwisi"
+      },
+      {
+        "id": "s-15",
+        "text": "fula"
+      },
+      {
+        "id": "s-16",
+        "text": "zenga"
+      },
+      {
+        "id": "s-17",
+        "text": "zuba"
+      },
+      {
+        "id": "s-18",
+        "text": "simba"
+      },
+      {
+        "id": "s-19",
+        "text": "yimbila"
+      },
+      {
+        "id": "s-20",
+        "text": "venza"
+      },
+      {
+        "id": "s-21",
+        "text": "maza"
+      },
+      {
+        "id": "s-22",
+        "text": "nani"
+      }
+    ],
+    "targetItems": [
+      {
+        "id": "t-1",
+        "label": "A",
+        "text": "at all"
+      },
+      {
+        "id": "t-2",
+        "label": "B",
+        "text": "bang"
+      },
+      {
+        "id": "t-3",
+        "label": "C",
+        "text": "cloud"
+      },
+      {
+        "id": "t-4",
+        "label": "D",
+        "text": "cord"
+      },
+      {
+        "id": "t-5",
+        "label": "E",
+        "text": "cow"
+      },
+      {
+        "id": "t-6",
+        "label": "F",
+        "text": "dead"
+      },
+      {
+        "id": "t-7",
+        "label": "G",
+        "text": "ear"
+      },
+      {
+        "id": "t-8",
+        "label": "H",
+        "text": "fire"
+      },
+      {
+        "id": "t-9",
+        "label": "I",
+        "text": "forest"
+      },
+      {
+        "id": "t-10",
+        "label": "J",
+        "text": "horse"
+      },
+      {
+        "id": "t-11",
+        "label": "K",
+        "text": "left"
+      },
+      {
+        "id": "t-12",
+        "label": "L",
+        "text": "mountain"
+      },
+      {
+        "id": "t-13",
+        "label": "M",
+        "text": "mouse"
+      },
+      {
+        "id": "t-14",
+        "label": "N",
+        "text": "smoke"
+      },
+      {
+        "id": "t-15",
+        "label": "O",
+        "text": "to blow"
+      },
+      {
+        "id": "t-16",
+        "label": "P",
+        "text": "to cut"
+      },
+      {
+        "id": "t-17",
+        "label": "Q",
+        "text": "to hit"
+      },
+      {
+        "id": "t-18",
+        "label": "R",
+        "text": "to hold"
+      },
+      {
+        "id": "t-19",
+        "label": "S",
+        "text": "to sing"
+      },
+      {
+        "id": "t-20",
+        "label": "T",
+        "text": "to strike"
+      },
+      {
+        "id": "t-21",
+        "label": "U",
+        "text": "water"
+      },
+      {
+        "id": "t-22",
+        "label": "V",
+        "text": "who"
+      }
+    ]
+  },
+  "tasks": [
+    {
+      "id": "t1",
+      "label": "1",
+      "prompt": "How would you write the numeral 5? Choose one of the following alternatives by writing its letter- name in the bottom-right cell. your choice from a-e a b c d e"
+    }
+  ],
+  "round": "R1 · Advanced",
+  "problem_number": "A1",
+  "pdf_url": "https://www.uklo.org/wp-content/uploads/2022/07/2021_A1_Mandombe.pdf",
+  "solution_pdf_url": "https://www.uklo.org/wp-content/uploads/2022/07/2021_A1_Mandombe.pdf",
+  "solution": {
+    "notes": "Your name:\n\n           The UK Linguistics Olympiad 2021\n                                  Round 1\n\nSolution and marking.\nScoring: (max 25)\n\n     •   A1.1: 1 point for each correct number. (max 22)\n     •   A1.2: 3 points for a correct choice. (max 3)\n\n\nQ.A1.1\n\n Mandombe A             B     C        D     E        F    G    H    I    J     K\n Roman          1       8     13       9     6        2    18   3    5    7     15\n Mandombe L             M     N        O     P        Q    R    S    T    U     V\n Roman          14      16    17       4     22       12   21   19   11   10    20\n\n\n\n\nQ.A1.2\n\n                                                                          your choice\n                                                                          from a-e\n a                  b              c              d             e         e\n\nYour name:\n\n         The UK Linguistics Olympiad 2021\n                               Round 1\n\nCommentary\nThe following comes from the Omniglot website (https://omniglot.com/writing/mandombe.htm).\nThe following notes are based on the table of syllable shapes pasted at the end of the explanation.\n\n   •   Mandombe is built round the shape which looks like either 5 or 2, depending on its\n       orientation. Call this shape '5/2'.\n   •   Each vowel consists of 5/2 combined with another shape. For the five basic vowels the\n       second shape is also used for a number 1-5, so the vowel-shapes follow the phonetic vowel\n       triangle, reading from front (e, e) to back (u, o) and top (i, u) to bottom (a). See the\n       diagram below. (The sixth vowel doesn't occur in our data.)\n   •   Consonants are attached to one corner of 5/2, and combine with it to define a V or CV\n       syllable. CCV is covered by other rules.\n   •   Consonants are classified in terms of 4 families and 5 groups.\n           o The families determine the position of the consonant relative to its vowel as well as\n               the orientation of 5/2:\n                   ▪ 5: top right or bottom left\n                   ▪ 2: top left or bottom right\n           o The groups determine the shape of the consonant, but the shape is rotated or\n               reversed according to how it is positioned:\n                   ▪ with 5: basic\n                   ▪ with 2: reversed\n                   ▪ above 5/2: basic\n                   ▪ below 5/2: rotated\n              Thus families 2 and 4 are the rotated versions of 1 and 3, and 3 and 4 are the mirror\n              images of 1 and 2 – hence the mention of mirrors in the introduction!\n\nYour name:\n\n       The UK Linguistics Olympiad 2021\n                   Round 1",
+    "answers": {}
+  }
+}

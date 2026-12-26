@@ -7,9 +7,7 @@
   "type": "rosetta",
   "difficulty": "Advanced",
   "source_url": "https://olimpicos.net/plo/#2020",
-  "round": "Junior and Senior",
-  "problem_number": "1",
-  "intro": "Given below are some groups of words in Estonian1 and their corresponding English translations. Each row contains words from the same group. jooksmine           the action of    jooksma        to run        jookslema           to run about running pikk                long             pikkus         length        pikkenema           to lengthen lendus              flight           lendama        (1)           (A)                 to flutter suur                (3)              (D)            greatness     suurenema           to enlarge voolav              fluid            (E)            fluidity      (F)                 the action of flowing välkatama           to flash once    välkama        (4)           välklema            to flicker kangema             (5)              kangus         strength      (I)                 hero jumalasu            god/god-         jumalasus      (6)           jumalasulane        priest",
+  "intro": "Given below are some groups of words in Estonian1 and their corresponding English translations. Each row contains words from the same group. jooksmine           the action of    jooksma        to run        jookslema           to run about running pikk                long             pikkus         length        pikkenema           to lengthen lendus              flight           lendama        (1)           (A)                 to flutter suur                (3)              (D)            greatness     suurenema           to enlarge voolav              fluid            (E)            fluidity      (F)                 the action of flowing välkatama           to flash once    välkama        (4)           välklema            to flicker kangema             (5)              kangus         strength      (I)                 hero jumalasu            god/god-         jumalasus      (6)           jumalasulane        priest dess toukama             (7)              touklema       to jostle     toukamine           the action of",
   "corpus": {
     "sourceLabel": "Estonian",
     "targetLabel": "English / Gloss",
@@ -65,9 +63,16 @@
     {
       "id": "t1",
       "label": "1",
-      "prompt": "Assignment 1: (12 marks) Fill in the blank cells (A-Q) with Estonian words and the blank cells (1-13) with English words. Assignment 2: (3 marks) Given an English phrase, how would you form the corresponding Estonian word? – Antara Raaghavi Bhattacharya and Aparna Gupte The Estonian language is a Uralic language of the Finnic branch spoken in Estonia. It is the official language of Estonia, spoken natively by about 1.1 million people."
+      "prompt": "(12 marks) Fill in the blank cells (A-Q) with Estonian words and the blank cells (1-13) with English words."
+    },
+    {
+      "id": "t2",
+      "label": "2",
+      "prompt": "(3 marks) Given an English phrase, how would you form the corresponding Estonian word? – Antara Raaghavi Bhattacharya and Aparna Gupte The Estonian language is a Uralic language of the Finnic branch spoken in Estonia. It is the official language of Estonia, spoken natively by about 1.1 million people."
     }
   ],
+  "round": "Junior and Senior",
+  "problem_number": "1",
   "pdf_url": "https://olimpicos.net/files/plo/PLO_2020_Q1.pdf",
   "solution_pdf_url": "https://olimpicos.net/files/plo/PLO_2020_S1.pdf"
 }

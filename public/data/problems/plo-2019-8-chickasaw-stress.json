@@ -7,9 +7,7 @@
   "type": "rosetta",
   "difficulty": "Advanced",
   "source_url": "https://olimpicos.net/plo/#2019",
-  "round": "Senior",
-  "problem_number": "8",
-  "intro": "PLO 2019 (Senior) — Problem 8: Chickasaw Stress.\n\nOpen the Official Problem PDF above to inspect any diagrams, scripts, or full formatting.",
+  "intro": "PLO 2019 — Chickasaw Stress.",
   "corpus": {
     "sourceLabel": "Chickasaw",
     "targetLabel": "English / Notes",
@@ -50,58 +48,70 @@
     {
       "id": "t1",
       "label": "1",
-      "prompt": "Assignment 1: (12 marks) Fill in the omitted entries numbered (1)–(15). It may be helpful to know that rule (C) affects only one word and rule (E) does not affect sentence (c). Assignment 2: (3 marks) What will Brill’s Tagger output for this sentence in both steps? “He books it for another show.” – Monojit Choudhury Problem 2: Chickasaw Stress                                                       (17 marks) Here are some words in Chickasaw and their meanings. The words are in a phonetic"
+      "prompt": "(12 marks) Fill in the omitted entries numbered (1)–(15). It may be helpful to know that rule (C) affects only one word and rule (E) does not affect sentence (c)."
     },
     {
       "id": "t2",
-      "label": "a",
-      "prompt": "taʔossa:pontaʔ       finance company"
+      "label": "2",
+      "prompt": "(3 marks) What will Brill’s Tagger output for this sentence in both steps? “He books it for another show.” – Monojit Choudhury"
     },
     {
       "id": "t3",
-      "label": "b",
-      "prompt": "ʃimmano:liʔ          (name of a tribe)"
+      "label": "2",
+      "prompt": "Chickasaw Stress (17 marks) Here are some words in Chickasaw and their meanings. The words are in a phonetic notation where the exact sounds are not important, but: • o, a, i are vowels, and ː after a vowel indicates that the vowel is long • ʃ, ɬ, ʔ, and the other letters are consonants • ˈ at the beginning of a syllable indicates primary stress (i.e. emphasis) on that syllable, and ˌ indicates secondary stress"
     },
     {
       "id": "t4",
-      "label": "c",
-      "prompt": "kanannak             (type of lizard)"
+      "label": "1",
+      "prompt": "(7 marks) If you are given a new Chickasaw word, how would you identify the syllables? Then,"
     },
     {
       "id": "t5",
-      "label": "d",
-      "prompt": "intikba:t            sibling"
+      "label": "5",
+      "prompt": "what steps would you take to determine which syllables get primary stress and which ones get secondary stress?"
     },
     {
       "id": "t6",
-      "label": "e",
-      "prompt": "okta:k               prairie – Saujas Vaduguru Problem 3: Ire-lined                                                        (11 marks) Ogham is an Early Medieval writing system used for the Ancient (Early) Irish language and later the Old Irish language. There are roughly four hundred surviving inscriptions using Ogham (the so-called “orthodox inscriptions”) on stone monuments throughout Ireland and western Britain. Assignment 1: (4 marks)"
+      "label": "2",
+      "prompt": "(10 marks) Here are some more words in Chickasaw. Mark the stress with ˈ and ˌ at the beginning of the syllables that carry primary and secondary stress, respectively. Word Meaning"
     },
     {
       "id": "t7",
-      "label": "A",
-      "prompt": "F."
+      "label": "2.a",
+      "prompt": "taʔossa:pontaʔ finance company"
     },
     {
       "id": "t8",
-      "label": "B",
-      "prompt": "G."
+      "label": "2.b",
+      "prompt": "ʃimmano:liʔ (name of a tribe)"
     },
     {
       "id": "t9",
-      "label": "C",
-      "prompt": "H."
+      "label": "2.c",
+      "prompt": "kanannak (type of lizard)"
     },
     {
       "id": "t10",
-      "label": "D",
-      "prompt": "I."
+      "label": "2.d",
+      "prompt": "intikba:t sibling"
     },
     {
       "id": "t11",
-      "label": "E",
-      "prompt": "J."
+      "label": "2.e",
+      "prompt": "okta:k prairie – Saujas Vaduguru"
+    },
+    {
+      "id": "t12",
+      "label": "2.3",
+      "prompt": "Ire-lined (11 marks) Ogham is an Early Medieval writing system used for the Ancient (Early) Irish language and later the Old Irish language. There are roughly four hundred surviving inscriptions using Ogham (the so-called “orthodox inscriptions”) on stone monuments throughout Ireland and western Britain."
+    },
+    {
+      "id": "t13",
+      "label": "1",
+      "prompt": "(4 marks) Match these Ogham (O) transcriptions to their Ancient Irish (AI) counterparts and their English (E) meanings. (Note: There is one fewer O option than there are AI and E options. The extra AI and E match up to each other, and to one O option from Assignment 2.)"
     }
   ],
+  "round": "Senior",
+  "problem_number": "8",
   "pdf_url": "https://olimpicos.net/files/plo/PLO_2019_Q8.pdf"
 }

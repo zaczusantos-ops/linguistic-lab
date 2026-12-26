@@ -1,0 +1,132 @@
+{
+  "id": "uklo-archive-2023-r1-3-gilbertese",
+  "title": "Gilbertese",
+  "olympiad": "UKLO",
+  "year": 2023,
+  "language": "Gilbertese",
+  "type": "rosetta",
+  "difficulty": "Foundation",
+  "source_url": "https://www.uklo.org/past-exam-papers/",
+  "intro": "Problem 3. Gilbertese (10 marks) Gilbertese or taetae ni Kiribati is an Austronesian language spoken mainly in Kiribati, with 120,000 native speakers. Kiribati is a former British colony called the Gilbert Islands before independence, and the modern name is actually how the word ‘Gilbert’ is pronounced in this language. Below are some sentences in Gilbertese with their English\n\nLanguage family: Austronesian, Oceanic | Author: Danylo Mysak, translated by Harold Somers | UKLO official level/mean score: Breakthrough / Foundation [28% // 45%]",
+  "corpus": {
+    "sourceLabel": "Gilbertese",
+    "targetLabel": "English / Gloss",
+    "entries": [
+      {
+        "id": "r-1",
+        "source": "Name:",
+        "target": "2023-Round 1"
+      },
+      {
+        "id": "r-2",
+        "source": "translations. Note that fruit is singular (i.e. ‘piece of fruit’).",
+        "target": "Kiribati, Fiji, Solomon Islands"
+      },
+      {
+        "id": "r-3",
+        "source": "E nooria te uaa te aomata.",
+        "target": "The man saw the fruit."
+      },
+      {
+        "id": "r-4",
+        "source": "A na kunei taian uee taian aine.",
+        "target": "The women will find the flowers."
+      },
+      {
+        "id": "r-5",
+        "source": "A na kunea te uee taian aomata.",
+        "target": "The men will find the flower."
+      },
+      {
+        "id": "r-6",
+        "source": "E na noorii taian uee te aine.",
+        "target": "The woman will see the flowers."
+      },
+      {
+        "id": "r-7",
+        "source": "A noorii taian uee taian aine.",
+        "target": "The women saw the flowers."
+      },
+      {
+        "id": "r-8",
+        "source": "E na kunei taian uee te aomata.",
+        "target": "The man will find the flowers."
+      },
+      {
+        "id": "r-9",
+        "source": "A kunei taian uee taian aine.",
+        "target": "The women found the flowers."
+      },
+      {
+        "id": "r-10",
+        "source": "A na kunea te uaa taian aine.",
+        "target": "The women will find the fruit."
+      }
+    ]
+  },
+  "tasks": [
+    {
+      "id": "t1",
+      "label": "Q3.1",
+      "prompt": "Translate the following into English:"
+    },
+    {
+      "id": "t2",
+      "label": "Q3.1.a",
+      "prompt": "E noorii taian uaa te aomata."
+    },
+    {
+      "id": "t3",
+      "label": "Q3.1.b",
+      "prompt": "A kunea te uaa taian aomata."
+    },
+    {
+      "id": "t4",
+      "label": "Q3.1.c",
+      "prompt": "E na nooria te uee te aine."
+    },
+    {
+      "id": "t5",
+      "label": "Q3.1.d",
+      "prompt": "E kunea te uaa te aine. Consider the following Gilbertese words and their English translations. nii the coconut tree nati the child tara to look at kamano to protect"
+    },
+    {
+      "id": "t6",
+      "label": "Q3.2",
+      "prompt": "Translate the following into Gilbertese:"
+    },
+    {
+      "id": "t7",
+      "label": "Q3.2.a",
+      "prompt": "The children looked at the fruit."
+    },
+    {
+      "id": "t8",
+      "label": "Q3.2.b",
+      "prompt": "The child will protect the flowers."
+    },
+    {
+      "id": "t9",
+      "label": "Q3.2.c",
+      "prompt": "The men will look at the coconut trees."
+    },
+    {
+      "id": "t10",
+      "label": "Q3.2.d",
+      "prompt": "The woman protected the coconut tree."
+    },
+    {
+      "id": "t11",
+      "label": "3",
+      "prompt": "Page 1 of 1"
+    }
+  ],
+  "round": "R1 · Breakthrough, Foundation",
+  "problem_number": "3",
+  "pdf_url": "https://www.uklo.org/wp-content/uploads/2023/03/2023_R1_3-Gilbertese.pdf",
+  "solution_pdf_url": "https://www.uklo.org/wp-content/uploads/2023/03/2023_R1_3-Gilbertese.pdf",
+  "solution": {
+    "notes": "2023-Round 1\n\nProblem 3. Gilbertese Answers and Explanation (1/1)\nTotal: 28 points\n\nQ 3.1 1pt per region separated by +. Accept a instead of the. Max 12.\n\n       (a)    E noorii taian uaa te aomata.               The man + saw + the fruits.\n\n       (b)    A kunea te uaa taian aomata.                The men + found + the fruit.\n\n       (c)    E na nooria te uee te aine.                 The woman + will see + the flower.\n\n       (d)    E kunea te uaa te aine.                     The woman + found + the fruit.\n\n\n\nQ 3.2 1pt for each region separated by + correct. At most once per sentence: deduct 1pt if two correct\nregions are incorrectly ordered. Only penalise a recurrent error once. Reject mis-spellings. Insist on\narticles te/taian and correct tense and number.\nMax 16.\n\n       (a)    The children looked at the fruit.           A + taraa + te uaa + taian nati.\n\n       (b)    The child will protect the flowers.         E na + kamanoi + taian uee + te nati.\n\n       (c)    The men will look at the coconut trees.     A na + tarai + taian nii\n                                                          + taian aomata.\n       (d)    The woman protected the coconut tree.       E + kamanoa + te nii + te aine.\n\n\n\nExplanation\n\nWord order is the unusual VOS, specifically: Number marker + Tense marker + Verb + Object +\nSubject.\n\nThe number marker is E if the subject is singular, A if plural.\n\nIf it is future tense, the word na precedes the verb, otherwise there is no tense marker.\n\nThe verb stems are noori- ‘see’ , kune- ‘find’, tara- ‘look at’, kamano- ‘protect’. They take an ending\nagreeing with the number of the object: –a (singular), or –i (plural).\nBoth the objects uaa ‘fruit’, uee ‘flower’, nii ‘coconut tree’ and the subjects aomata ‘man’, aine\n‘woman’, nati ‘child’ are preceded by an article indicating number: te (singular), taian (plural).",
+    "answers": {}
+  }
+}

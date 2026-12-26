@@ -7,8 +7,6 @@
   "type": "rosetta",
   "difficulty": "Olympiad",
   "source_url": "https://olimpicos.net/iol/#2015",
-  "round": "Individual Contest",
-  "problem_number": "2",
   "intro": "Problem 2 (20 points). Here are some verb forms of the Beslenei dialect of Kabardian (subdialect of Ulyap village, Republic of Adygea) in Roman transcription with stress marked and their English translations:",
   "corpus": {
     "sourceLabel": "Kabardian",
@@ -80,7 +78,7 @@
     {
       "id": "t1",
       "label": "a",
-      "prompt": "Translate into English: ʒeq̇ én, medéf, medáfe, səfə́ n, megʷəš’ə́ ʔe, mebə́ b. Here are several more Beslenei words: c̣ ántʷeq̇ əm     (he/she) isn’t sliding c̣ ántʷet         (he/she) was sliding c̣ entʷéft        (he/she) was able to slide dápet              (he/she) really was sewing défxeme            if (they) are able to sew c̣ ántʷexeme      if (they) are sliding meṭəgʷərə́ gʷxe (they) are trembling sə́ fq̇ əm         (he/she) isn’t able to burn"
+      "prompt": "Translate into English: ʒeq̇ én, medéf, medáfe, səfə́ n, megʷəš’ə́ ʔe, mebə́ b. Here are several more Beslenei words: c̣ ántʷeq̇ əm (he/she) isn’t sliding c̣ ántʷet (he/she) was sliding c̣ entʷéft (he/she) was able to slide dápet (he/she) really was sewing défxeme if (they) are able to sew c̣ ántʷexeme if (they) are sliding meṭəgʷərə́ gʷxe (they) are trembling sə́ fq̇ əm (he/she) isn’t able to burn"
     },
     {
       "id": "t2",
@@ -90,9 +88,11 @@
     {
       "id": "t3",
       "label": "c",
-      "prompt": "Translate into Beslenei: (they) are sewing; (they) are pretending to ﬂy; (he/she) really was burning; (he/she) isn’t able to eat; if (they) are speaking; (they) are biting. Be sure to mark the stresses. △ !      Kabardian belongs to the Abkhaz–Adyghe group of the North Caucasian family. It is spoken in the Russian Federation (516,000 people), as well as in Turkey and other countries in the Middle East. c̣ , gʷ, q̇ , š, š’, ṭ, x, ʷ, ʒ, ʔ are consonants; ə is a vowel. The mark “´” indicates"
+      "prompt": "Translate into Beslenei: (they) are sewing; (they) are pretending to ﬂy; (he/she) really was burning; (he/she) isn’t able to eat; if (they) are speaking; (they) are biting. Be sure to mark the stresses."
     }
   ],
+  "round": "Individual Contest",
+  "problem_number": "2",
   "pdf_url": "https://olimpicos.net/files/iol/IOL_2015_Q1-5.pdf",
   "solution_pdf_url": "https://olimpicos.net/files/iol/IOL_2015_S1-5.pdf"
 }

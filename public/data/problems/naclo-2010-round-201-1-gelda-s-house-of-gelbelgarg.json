@@ -7,112 +7,21 @@
   "type": "rosetta",
   "difficulty": "Intermediate",
   "source_url": "https://olimpicos.net/naclo/#2010",
-  "round": "Problems",
-  "problem_number": "1",
-  "intro": "(10 points) A frequent problem in computational linguistics is that passages often use words that the computer simply doesn’t have in its dictionary. Online slang evolves very fast, people use foreign words in English passages, people make typos and invent new abbreviations, etc. You could add new words to the dictionary as fast as you can find them and the next day the program could still be stumped by a new one! But the program doesn’t have to give up – instead, it can try to work out as much as it can. Various clues can tell a program whether something is a noun or a verb, a person or an inanimate object, etc., and you can even work out more! The following is a webpage where customers have rated their most recent experience at Gelda’s House of Gelbelgarg. Even if you’ve never heard of any of these dishes, you can still figure out some things about them… A1. Based on the following reviews, attempt to categorize the following items into: I: Individual, discrete food items",
+  "intro": "(10 points)\n\nA frequent problem in computational linguistics is that passages often use words that the computer simply doesn’t have in its dictionary. Online slang evolves very fast, people use foreign words in English passages, people make typos and invent new abbreviations, etc. You could add new words to the dictionary as fast as you can find them and the next day the program could still be stumped by a new one!\n\nBut the program doesn’t have to give up – instead, it can try to work out as much as it can. Various clues can tell a program whether something is a noun or a verb, a person or an inanimate object, etc., and you can even work out more! The following is a webpage where customers have rated their most recent experience at Gelda’s House of Gelbelgarg. Even if you’ve never heard of any of these dishes, you can still figure out some things about them…",
   "corpus": {
     "sourceLabel": "Gelda's House of Gelbelgarg",
-    "targetLabel": "English / Gloss",
-    "entries": [
-      {
-        "id": "r-1",
-        "source": "YOUR NAME:",
-        "target": "REGISTRATION #:"
-      },
-      {
-        "id": "r-2",
-        "source": "YOUR NAME:",
-        "target": "REGISTRATION #:"
-      },
-      {
-        "id": "r-3",
-        "source": "Gelda’s House of Gelbelgarg",
-        "target": " based on 18 reviews"
-      },
-      {
-        "id": "r-4",
-        "source": "Reviews: 2",
-        "target": "with gorse-weebel and you’ll have a happy stomach for a"
-      },
-      {
-        "id": "r-5",
-        "source": "Reviews: 2",
-        "target": "have half the portions at a lower price – they just bring"
-      },
-      {
-        "id": "r-6",
-        "source": "Value",
-        "target": ""
-      },
-      {
-        "id": "r-7",
-        "source": "Reviews: 5",
-        "target": "membered from the old country. but the service was a"
-      },
-      {
-        "id": "r-8",
-        "source": "YOUR NAME:",
-        "target": "REGISTRATION #:"
-      },
-      {
-        "id": "r-9",
-        "source": "Reviews: 4",
-        "target": "this from? I randomly ordered the färsel-försel and had"
-      },
-      {
-        "id": "r-10",
-        "source": "Reviews: 11",
-        "target": "real thing. If you order the gelbelgarg, though, make"
-      },
-      {
-        "id": "r-11",
-        "source": "Reviews: 103",
-        "target": "to $75/hr working at home! find out how i do it at"
-      },
-      {
-        "id": "r-12",
-        "source": "Value",
-        "target": ""
-      },
-      {
-        "id": "r-13",
-        "source": "Reviews: 8",
-        "target": "meembel, but my date was so disoriented that she just"
-      },
-      {
-        "id": "r-14",
-        "source": "Atmosphere",
-        "target": ""
-      },
-      {
-        "id": "r-15",
-        "source": "Value",
-        "target": ""
-      },
-      {
-        "id": "r-16",
-        "source": "Reviews: 2",
-        "target": "more gorse-weebel and fewer göngerplose. You really"
-      },
-      {
-        "id": "r-17",
-        "source": "Atmosphere",
-        "target": ""
-      },
-      {
-        "id": "r-18",
-        "source": "Value",
-        "target": ""
-      }
-    ]
+    "targetLabel": "English / Notes",
+    "entries": []
   },
   "tasks": [
     {
       "id": "t1",
-      "label": "1",
-      "prompt": "Solve the tasks in the Official Problem PDF and record your rules and translations here."
+      "label": "A1",
+      "prompt": "Based on the following reviews, attempt to categorize the following items into: I: Individual, discrete food items L: Liquids, undifferentiated masses, or masses of uncountably small things C: Containers or measurements You won’t be able to categorize them with 100% certainty, but use the category that you think is most probable for each. Choose a single category for each word below. I L C färsel-försel gelbelgarg gorse-weebel rolse flebba göngerplose"
     }
   ],
+  "round": "Problems",
+  "problem_number": "1",
   "pdf_url": "https://olimpicos.net/files/naclo/NACLO_2010_1_Q1.pdf",
   "solution_pdf_url": "https://olimpicos.net/files/naclo/NACLO_2010_1_S1.pdf"
 }

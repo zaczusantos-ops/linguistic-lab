@@ -7,8 +7,6 @@
   "type": "rosetta",
   "difficulty": "Olympiad",
   "source_url": "https://olimpicos.net/iol/#2025",
-  "round": "Individual Contest",
-  "problem_number": "4",
   "intro": "Problem 4 (20 points). Here are some phrases in Kewa and their English translations:",
   "corpus": {
     "sourceLabel": "Kewa",
@@ -60,99 +58,181 @@
     {
       "id": "t2",
       "label": "15",
-      "prompt": "ada-mena       20.   ini apaa          25.   mena-ki        30.   ora-agaa         35.   repena-uni"
+      "prompt": "ada-mena"
     },
     {
       "id": "t3",
-      "label": "16",
-      "prompt": "adaa naaki     21.   ki-ene            26.   mena-yagaa     31.   poripu-agaa      36.   suku"
+      "label": "20",
+      "prompt": "ini apaa"
     },
     {
       "id": "t4",
-      "label": "17",
-      "prompt": "aga-ini        22.   komaa             27.   nina irikai    32.   poripu           37.   uni nala"
+      "label": "25",
+      "prompt": "mena-ki"
     },
     {
       "id": "t5",
-      "label": "18",
-      "prompt": "agaa nala      23.   mena uni          28.   nogona ki      33.   repena suku      38.   yaa-ada"
+      "label": "30",
+      "prompt": "ora-agaa"
     },
     {
       "id": "t6",
-      "label": "19",
-      "prompt": "balina agaa    24.   mena-ada          29.   ora pamoagae   34.   repena-boke      39.   yaa-agaa"
+      "label": "35",
+      "prompt": "repena-uni"
     },
     {
       "id": "t7",
-      "label": "A",
-      "prompt": "pig thigh                H. upper arm                O. eyeball                 V. girl’s hand"
+      "label": "16",
+      "prompt": "adaa naaki"
     },
     {
       "id": "t8",
-      "label": "B",
-      "prompt": "bird’s beak               I. pig bone                P. very old woman          W. English language"
+      "label": "21",
+      "prompt": "ki-ene"
     },
     {
       "id": "t9",
-      "label": "C",
-      "prompt": "my dog                    J. sticks                  Q. pig’s jawbone           X. shiny thing"
+      "label": "26",
+      "prompt": "mena-yagaa"
     },
     {
       "id": "t10",
-      "label": "D",
-      "prompt": "domesticated pig         K. truth                    R. bird’s nest             Y. joint of the arm"
+      "label": "31",
+      "prompt": "poripu-agaa"
     },
     {
       "id": "t11",
-      "label": "E",
-      "prompt": "hole in a tree           L. toothache                S. bone ache"
+      "label": "36",
+      "prompt": "suku"
     },
     {
       "id": "t12",
-      "label": "F",
-      "prompt": "wind                     M. bright flames            T. pandanus nut"
+      "label": "17",
+      "prompt": "aga-ini"
     },
     {
       "id": "t13",
-      "label": "G",
-      "prompt": "pig sty                  N. big boy                  U. gossip"
+      "label": "22",
+      "prompt": "komaa"
     },
     {
       "id": "t14",
-      "label": "b",
-      "prompt": "Translate to English, giving multiple trans-        (c) Translate to Kewa: lations only where necessary:                            47. white man"
+      "label": "27",
+      "prompt": "nina irikai"
     },
     {
       "id": "t15",
-      "label": "40",
-      "prompt": "repena                                             48. bone"
+      "label": "32",
+      "prompt": "poripu"
     },
     {
       "id": "t16",
-      "label": "41",
-      "prompt": "agaa                                               49. seed of a tree"
+      "label": "37",
+      "prompt": "uni nala"
     },
     {
       "id": "t17",
-      "label": "42",
-      "prompt": "iri                                                50. hole"
+      "label": "18",
+      "prompt": "agaa nala"
     },
     {
       "id": "t18",
-      "label": "43",
-      "prompt": "yagaa                                              51. very big"
+      "label": "23",
+      "prompt": "mena uni"
     },
     {
       "id": "t19",
-      "label": "44",
-      "prompt": "nida dia                                           52. pandanus"
+      "label": "28",
+      "prompt": "nogona ki"
     },
     {
       "id": "t20",
-      "label": "45",
-      "prompt": "yaa-iri                                            53. old woman’s eye"
+      "label": "33",
+      "prompt": "repena suku"
+    },
+    {
+      "id": "t21",
+      "label": "38",
+      "prompt": "yaa-ada"
+    },
+    {
+      "id": "t22",
+      "label": "19",
+      "prompt": "balina agaa"
+    },
+    {
+      "id": "t23",
+      "label": "24",
+      "prompt": "mena-ada"
+    },
+    {
+      "id": "t24",
+      "label": "29",
+      "prompt": "ora pamoagae"
+    },
+    {
+      "id": "t25",
+      "label": "34",
+      "prompt": "repena-boke"
+    },
+    {
+      "id": "t26",
+      "label": "39",
+      "prompt": "yaa-agaa"
+    },
+    {
+      "id": "t27",
+      "label": "A",
+      "prompt": "pig thigh H. upper arm O. eyeball V. girl’s hand"
+    },
+    {
+      "id": "t28",
+      "label": "B",
+      "prompt": "bird’s beak I. pig bone P. very old woman W. English language"
+    },
+    {
+      "id": "t29",
+      "label": "C",
+      "prompt": "my dog J. sticks Q. pig’s jawbone X. shiny thing"
+    },
+    {
+      "id": "t30",
+      "label": "D",
+      "prompt": "domesticated pig K. truth R. bird’s nest Y. joint of the arm"
+    },
+    {
+      "id": "t31",
+      "label": "E",
+      "prompt": "hole in a tree L. toothache S. bone ache"
+    },
+    {
+      "id": "t32",
+      "label": "F",
+      "prompt": "wind M. bright flames T. pandanus nut"
+    },
+    {
+      "id": "t33",
+      "label": "G",
+      "prompt": "pig sty N. big boy U. gossip"
+    },
+    {
+      "id": "t34",
+      "label": "b",
+      "prompt": "Translate to English, giving multiple trans-"
+    },
+    {
+      "id": "t35",
+      "label": "c",
+      "prompt": "Translate to Kewa:"
+    },
+    {
+      "id": "t36",
+      "label": "36",
+      "prompt": "lations only where necessary: 47. white man"
     }
   ],
+  "round": "Individual Contest",
+  "problem_number": "4",
   "pdf_url": "https://olimpicos.net/files/iol/IOL_2025_Q1-5.pdf",
   "solution_pdf_url": "https://olimpicos.net/files/iol/IOL_2025_S1-5.pdf"
 }

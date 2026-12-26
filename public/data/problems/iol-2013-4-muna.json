@@ -7,9 +7,7 @@
   "type": "rosetta",
   "difficulty": "Olympiad",
   "source_url": "https://olimpicos.net/iol/#2013",
-  "round": "Individual Contest",
-  "problem_number": "4",
-  "intro": "Individual Contest Problems\n\nProblem #4 (20 points). Here are some sentences in Muna and their English translations: The Monkey’s pupils are climbing the mountain. My house will be far. The ants’ houses are warm. His ants will eat the woman’s banana. The demon is eating my monkeys. His woman will buy the Demon’s house. The stones will be warm. The women will go to the Monkey. The pupils are returning to the houses.",
+  "intro": "Individual Contest Problems\n\nProblem #4 (20 points). Here are some sentences in Muna and their English translations: The Monkey’s pupils are climbing the mountain. My house will be far. The ants’ houses are warm. His ants will eat the woman’s banana. The demon is eating my monkeys. His woman will buy the Demon’s house. The stones will be warm. The women will go to the Monkey. The pupils are returning to the houses. My pupil’s ants are far. The Demon is cutting their mountain.",
   "corpus": {
     "sourceLabel": "Muna",
     "targetLabel": "Notes",
@@ -110,9 +108,11 @@
     {
       "id": "t8",
       "label": "17",
-      "prompt": "The monkey’s mountains are far. △! The Muna language belongs to the Austronesian family. It is spoken by approx. 300 000 people in Indonesia. The underlined names belong to characters in stories.             —Ksenia Gilyarova Individual Contest Problems Problem #5 (20 points). In a series of experiments run in Carnegie Mellon University (Pittsburgh, USA) in 2010, volunteers were ﬁrst shown some English words, while activity was"
+      "prompt": "The monkey’s mountains are far."
     }
   ],
+  "round": "Individual Contest",
+  "problem_number": "4",
   "pdf_url": "https://olimpicos.net/files/iol/IOL_2013_Q1-5.pdf",
   "solution_pdf_url": "https://olimpicos.net/files/iol/IOL_2013_S1-5.pdf"
 }

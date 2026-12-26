@@ -1,0 +1,252 @@
+{
+  "id": "uklo-archive-2010-r2-1-minangkabau",
+  "title": "Minangkabau",
+  "olympiad": "UKLO",
+  "year": 2010,
+  "language": "Minangkabau",
+  "type": "phonology",
+  "difficulty": "Olympiad",
+  "source_url": "https://www.uklo.org/past-exam-papers/",
+  "intro": "2010 R2\n\nMinangkabau is spoken by about 7 million people around the West Sumatran city of Padang in Indonesia. Its speakers generally also speak Indonesian but Minangkabau is a distinct language. Minangkabau has a number of 'play languages' that people use for fun, like Pig Latin in English. Ordinary language words are changed into play language by following just a few rules. One of these 'play languages' is called Sorba. Here are some examples of standard Minangkabau words and their Sorba play language equivalents: 2010 R2 1.1. (1 point) Using the rules that explain the words in the Table above, write the Sorba equivalents of the following standard Minangkabau words in the answer sheet. Translation\n\nLanguage family: Austronesian, Malayo-Polynesian | Author: John Henderson | UKLO official level/mean score: Round 2 [No Data]",
+  "corpus": {
+    "formALabel": "Form A",
+    "formBLabel": "Form B",
+    "entries": [
+      {
+        "id": "p-1",
+        "formA": "Standard Minangkabau",
+        "formB": "Sorba",
+        "gloss": "English Translation"
+      },
+      {
+        "id": "p-2",
+        "formA": "raso",
+        "formB": "sora",
+        "gloss": "'taste, feeling'"
+      },
+      {
+        "id": "p-3",
+        "formA": "rokok",
+        "formB": "koro",
+        "gloss": "'cigarette'"
+      },
+      {
+        "id": "p-4",
+        "formA": "rayo",
+        "formB": "yora",
+        "gloss": "'celebrate'"
+      },
+      {
+        "id": "p-5",
+        "formA": "susu",
+        "formB": "sursu",
+        "gloss": "'milk'"
+      },
+      {
+        "id": "p-6",
+        "formA": "baso",
+        "formB": "sorba",
+        "gloss": "'language'"
+      },
+      {
+        "id": "p-7",
+        "formA": "lamo",
+        "formB": "morla",
+        "gloss": "'long time'"
+      },
+      {
+        "id": "p-8",
+        "formA": "mati",
+        "formB": "tirma",
+        "gloss": "'dead'"
+      },
+      {
+        "id": "p-9",
+        "formA": "bulan",
+        "formB": "larbu",
+        "gloss": "'month'"
+      },
+      {
+        "id": "p-10",
+        "formA": "minum",
+        "formB": "nurmi",
+        "gloss": "'drink'"
+      },
+      {
+        "id": "p-11",
+        "formA": "lilin",
+        "formB": "lirli",
+        "gloss": "'wax, candle'"
+      },
+      {
+        "id": "p-12",
+        "formA": "mintak",
+        "formB": "tarmin",
+        "gloss": "'request'"
+      },
+      {
+        "id": "p-13",
+        "formA": "cubadak",
+        "formB": "darcuba",
+        "gloss": "'jackfruit'"
+      },
+      {
+        "id": "p-14",
+        "formA": "mangecek",
+        "formB": "cermange",
+        "gloss": "'talk'"
+      },
+      {
+        "id": "p-15",
+        "formA": "bakilek",
+        "formB": "lerbaki",
+        "gloss": "'lightning'"
+      },
+      {
+        "id": "p-16",
+        "formA": "sawah",
+        "formB": "warsa",
+        "gloss": "'rice field'"
+      },
+      {
+        "id": "p-17",
+        "formA": "pitih",
+        "formB": "tirpi",
+        "gloss": "'money'"
+      },
+      {
+        "id": "p-18",
+        "formA": "manangih",
+        "formB": "ngirmana",
+        "gloss": "'cry'"
+      },
+      {
+        "id": "p-19",
+        "formA": "urang",
+        "formB": "raru",
+        "gloss": "'person'"
+      },
+      {
+        "id": "p-20",
+        "formA": "apa",
+        "formB": "para",
+        "gloss": "'father'"
+      },
+      {
+        "id": "p-21",
+        "formA": "iko",
+        "formB": "kori",
+        "gloss": "'this'"
+      },
+      {
+        "id": "p-22",
+        "formA": "gata-gata",
+        "formB": "targa-targa",
+        "gloss": "'flirtatious'"
+      },
+      {
+        "id": "p-23",
+        "formA": "maha-maha",
+        "formB": "harma-harma",
+        "gloss": "'expensive'"
+      },
+      {
+        "id": "p-24",
+        "formA": "campua",
+        "formB": "purcam",
+        "gloss": "'mix'"
+      },
+      {
+        "id": "p-25",
+        "formA": "a",
+        "formB": "rancak",
+        "gloss": "'nice'"
+      },
+      {
+        "id": "p-26",
+        "formA": "b",
+        "formB": "jadi",
+        "gloss": "'happen'"
+      },
+      {
+        "id": "p-27",
+        "formA": "c",
+        "formB": "makan",
+        "gloss": "'eat'"
+      },
+      {
+        "id": "p-28",
+        "formA": "d",
+        "formB": "marokok",
+        "gloss": "'smoking'"
+      },
+      {
+        "id": "p-29",
+        "formA": "e",
+        "formB": "ampek",
+        "gloss": "'hundred'"
+      },
+      {
+        "id": "p-30",
+        "formA": "f",
+        "formB": "limpik-limpik",
+        "gloss": "'stuck together'"
+      },
+      {
+        "id": "p-31",
+        "formA": "g",
+        "formB": "dapua",
+        "gloss": "'kitchen'"
+      },
+      {
+        "id": "p-32",
+        "formA": "Standard Minangkabau",
+        "formB": "Solabar",
+        "gloss": "English Translation"
+      },
+      {
+        "id": "p-33",
+        "formA": "baso",
+        "formB": "solabar",
+        "gloss": "'language'"
+      },
+      {
+        "id": "p-34",
+        "formA": "campua",
+        "formB": "pulacar",
+        "gloss": "'mix'"
+      },
+      {
+        "id": "p-35",
+        "formA": "makan",
+        "formB": "kalamar",
+        "gloss": "'eat'"
+      }
+    ]
+  },
+  "tasks": [
+    {
+      "id": "t1",
+      "label": "1",
+      "prompt": "What is the Solabar equivalent of the Sorba word tirpi 'money'?"
+    },
+    {
+      "id": "t2",
+      "label": "1.4",
+      "prompt": "(2 points) In writing Minangkabau does the sequence 'ng' represent one sound or two sounds? Provide evidence that supports your answer. (Write your answer in the answer sheet.) 2010 R2"
+    },
+    {
+      "id": "t3",
+      "label": "1.1",
+      "prompt": "a b 1 c d e f g 1.2 1.3 1.4"
+    }
+  ],
+  "round": "R2 · Round 2",
+  "problem_number": "1",
+  "pdf_url": "https://www.uklo.org/wp-content/uploads/2022/09/2010r2.1-Minangkabau.pdf",
+  "solution_pdf_url": "https://www.uklo.org/wp-content/uploads/2022/09/2010r2.1-Minangkabau.pdf",
+  "solution": {
+    "notes": "2010 R2\n\nSolutions\n\n 1.1. a     caran                              b dirja                                    1\n\n c karma                                       d kormaro\n\n e peram                                       f pirlim-pirlim\n\n g purda\n\n\n                                                                                          1\n 1.2 No. Can only work back to a set of possible words:\n 'R' problem: you can't know if 'r' in lore was in standard word or whether it was\n inserted by sorba 'r' rule, e.g., standard elo or relo = sorba lore\n  Final sound problem: can't know if standard word ends in consonant or one or two\n vowels or not as sorba deletes final consonant/vowel following a vowel. Lore could be\n derived from elo, relo, eloa, reloa or eloc or reloc where 'c' stands for any possible\n final consonant.\n\n\n                                                                                          1\n 1.3 tilapir\n\n\n                                                                                          2\n 1.4 One. To get full points participant needs to cite relevant word from data set as\n part of explanation.\n 'Ng' is one sound because the sorba for standard m. Manangih 'cry' is ngirmana. If\n 'ng' were two sounds the sorba word would begin with g and end in n i.e., gir-manan.",
+    "answers": {}
+  }
+}

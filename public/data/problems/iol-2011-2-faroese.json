@@ -7,8 +7,6 @@
   "type": "phonology",
   "difficulty": "Olympiad",
   "source_url": "https://olimpicos.net/iol/#2011",
-  "round": "Individual Contest",
-  "problem_number": "2",
   "intro": "Individual Contest Problems\n\nProblem #2 (20 points). The following are words of the Faroese language written in the regular orthography and in phonetic transcription as well as their English translations:",
   "corpus": {
     "formALabel": "Form A",
@@ -217,34 +215,11 @@
     {
       "id": "t2",
       "label": "b",
-      "prompt": "Describe the rules you used. ! !    Faroese belongs to the Northern subgroup of the Germanic languages. It is spoken by approx. 48 000 people in the Faroe Islands and elsewhere. In the transcription [j] = y in yum, [w] = w in win; [E], [O], [ø], [0] are vowels. The mark “:” denotes vowel length.                                                                           —Alexander Piperski Individual Contest Problems Problem #3 (20 points). Given are phrases in the Vai language as well as their En"
-    },
-    {
-      "id": "t3",
-      "label": "a",
-      "prompt": "Translate into English: mùsúĚ á gbòmùĚ;      léN kúndúĚ á nyı̀mı̀ı̀Ě;   gbòmù-lÈndÈ kúndúĚ."
-    },
-    {
-      "id": "t4",
-      "label": "b",
-      "prompt": "There is an error in the Vai phrase kándÒ-lÈndÉ lÒÒĚ. Correct it and translate the phrase into English."
-    },
-    {
-      "id": "t5",
-      "label": "c",
-      "prompt": "Translate into Vai: the eagle’s snake; the small child’s eye; the tall man’s sister; the small baby-snake. ! !   Vai belongs to the Central group of the Mande language family. It is spoken by approx. 105 000 people in Liberia and Sierra Leone. ny and N are consonants; E and O are vowels. The marks “´”, “`” and “ˇ” denote tones. —Olga Kuznetsova Problem #4 (20 points). Given are words in Nahuatl as well as their English translations in"
-    },
-    {
-      "id": "t6",
-      "label": "a",
-      "prompt": "Determine the correct correspondences."
-    },
-    {
-      "id": "t7",
-      "label": "b",
-      "prompt": "Translate into Nahuatl: house, stone, possessor of water, reve"
+      "prompt": "Describe the rules you used."
     }
   ],
+  "round": "Individual Contest",
+  "problem_number": "2",
   "pdf_url": "https://olimpicos.net/files/iol/IOL_2011_Q1-5.pdf",
   "solution_pdf_url": "https://olimpicos.net/files/iol/IOL_2011_S1-5.pdf"
 }

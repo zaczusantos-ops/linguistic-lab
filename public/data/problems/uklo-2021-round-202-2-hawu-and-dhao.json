@@ -4,127 +4,99 @@
   "olympiad": "UKLO",
   "year": 2021,
   "language": "Hawu",
-  "type": "phonology",
-  "difficulty": "Intermediate",
-  "source_url": "https://olimpicos.net/uklo/#2021",
-  "round": "Problems",
-  "problem_number": "2",
-  "intro": "Your name:\n\nThe UK Linguistics Olympiad 2021 Round 2\n\nProblem 2. Hawu and Dhao (15 marks) Hawu (with around 110,000 speakers in 5 dialects) and Dhao (with around 5,000 speakers) are spoken on three islands in the southernmost province of Indonesia. Similarities between the vocabulary and phonology of Hawu and Dhao led some writers to conclude that Dhao is a dialect of Hawu. For example:",
+  "type": "kibuzi",
+  "difficulty": "Olympiad",
+  "source_url": "https://www.uklo.org/past-exam-papers/",
+  "intro": "Problem 2. Hawu and Dhao (15 marks) Hawu (with around 110,000 speakers in 5 dialects) and Dhao (with around 5,000 speakers) are spoken on three islands in the southernmost province of Indonesia. Similarities between the vocabulary and phonology of Hawu and Dhao led some writers to conclude that Dhao is a dialect of Hawu. For example:\n\nBelow are some sentences in Hawu and Dhao in arbitrary order, together with their English translations. Each English translation corresponds to one sentence in Hawu and one sentence in Dhao.\n\nLanguage family: Austronesian, Malayo-Polynesian | Author: Evan Hochstein | UKLO official level/mean score: Round 2 [77%]",
   "corpus": {
-    "formALabel": "Form A",
-    "formBLabel": "Form B",
-    "entries": [
+    "sourceLabel": "Hawu",
+    "targetLabel": "Translations (Scrambled)",
+    "sourceItems": [
       {
-        "id": "p-1",
-        "formA": "Hawu",
-        "formB": "Dhao",
-        "gloss": "English"
+        "id": "s-1",
+        "text": "Hawu or Dhao"
       },
       {
-        "id": "p-2",
-        "formA": "ana telora",
-        "formB": "ana talora",
-        "gloss": "middle child"
+        "id": "s-2",
+        "text": "7"
       },
       {
-        "id": "p-3",
-        "formA": "bèj’i",
-        "formB": "bhèj’i",
-        "gloss": "sleep, lie down"
+        "id": "s-3",
+        "text": "8"
       },
       {
-        "id": "p-4",
-        "formA": "b’èhi",
-        "formB": "bèsi",
-        "gloss": "iron, steel"
+        "id": "s-4",
+        "text": "9"
       },
       {
-        "id": "p-5",
-        "formA": "do",
-        "formB": "dhu",
-        "gloss": "relativizer ‘which’"
+        "id": "s-5",
+        "text": "10"
       },
       {
-        "id": "p-6",
-        "formA": "d’ida",
-        "formB": "dedha",
-        "gloss": "above"
+        "id": "s-6",
+        "text": "11"
       },
       {
-        "id": "p-7",
-        "formA": "d’ue",
-        "formB": "dua",
-        "gloss": "two"
+        "id": "s-7",
+        "text": "12"
+      }
+    ],
+    "targetItems": [
+      {
+        "id": "t-1",
+        "label": "A",
+        "text": "English"
       },
       {
-        "id": "p-8",
-        "formA": "hupa",
-        "formB": "subha",
-        "gloss": "swear an oath"
+        "id": "t-2",
+        "label": "B",
+        "text": "Ra pabhèlu na"
       },
       {
-        "id": "p-9",
-        "formA": "pedutu",
-        "formB": "madhutu",
-        "gloss": "follow"
+        "id": "t-3",
+        "label": "C",
+        "text": "Na kako madhutu sebhe dhasi"
       },
       {
-        "id": "p-10",
-        "formA": "pepuru",
-        "formB": "papuru",
-        "gloss": "lower (something)"
+        "id": "t-4",
+        "label": "D",
+        "text": "Ki bèlo ama no, b’ole bubu"
       },
       {
-        "id": "p-11",
-        "formA": "puru",
-        "formB": "puru",
-        "gloss": "descend"
+        "id": "t-5",
+        "label": "E",
+        "text": "Ta ngède ke ri roo ne kètu no"
       },
       {
-        "id": "p-12",
-        "formA": "Na èra titu-kèna",
-        "formB": "A.",
-        "gloss": "She is walking along the edge of the sea."
+        "id": "t-6",
+        "label": "F",
+        "text": "Ta nèru ke roo teruu la Hèb’a"
       },
       {
-        "id": "p-13",
-        "formA": "Pebèlo noo ri roo",
-        "formB": "B.",
-        "gloss": "They keep walking to Seba."
-      },
-      {
-        "id": "p-14",
-        "formA": "Ra kako taruu asa Sèba",
-        "formB": "C.",
-        "gloss": "They see her head."
-      },
-      {
-        "id": "p-15",
-        "formA": "Ladhe ama na bhèlu, baku nasa",
-        "formB": "D.",
-        "gloss": "They made her forget."
-      },
-      {
-        "id": "p-16",
-        "formA": "Ta nèru ke noo oro ngidi dahi",
-        "formB": "E.",
-        "gloss": "If her father forgets, don’t be angry."
-      },
-      {
-        "id": "p-17",
-        "formA": "D’ai-tèra noo ne rui",
-        "formB": "F.",
-        "gloss": "She was incredibly strong."
+        "id": "t-7",
+        "label": "G",
+        "text": "Ra nèdhi kètu na"
       }
     ]
   },
   "tasks": [
     {
       "id": "t1",
-      "label": "1",
-      "prompt": "Solve the tasks in the Official Problem PDF and record your rules and translations here."
+      "label": "Q2",
+      "prompt": "1. In your answer booklet, indicate for each sentence 1-12 whether it is in Hawu or in Dhao and which English sentence A-F is its translation."
+    },
+    {
+      "id": "t2",
+      "label": "Q2",
+      "prompt": "2. Complete the table in your answer booklet."
     }
   ],
-  "pdf_url": "https://olimpicos.net/files/uklo/UKLO_2021_2_Q2.pdf",
-  "solution_pdf_url": "https://olimpicos.net/files/uklo/UKLO_2021_2_S2.pdf"
+  "round": "R2 · Round 2",
+  "problem_number": "2",
+  "pdf_url": "https://www.uklo.org/wp-content/uploads/2022/05/2021_R2_2.-Hawu-and-Dhao.pdf",
+  "solution_pdf_url": "https://olimpicos.net/files/uklo/UKLO_2021_2_S2.pdf",
+  "solution": {
+    "notes": "Your name:\n\n           The UK Linguistics Olympiad 2021\n                                  Round 2\n\nSolution and marking.\nScoring: (max 51)\n\n      •   2.1: (max 36)\n              o 1 point for each correct language (H or D). (max 12)\n               o 2 points for each correct translation (A-F). (max 24)\n      •   2.2: 3 points for each correct English sentence. (max 15)\n               o 2 points with one error (one wrong word or wrong syntactic role assignment)\n               o 1 point with two such errors.\n               o Accept\n                       ▪ will Verb for Verb.\n                       ▪ him/he/his for her/she\n                       ▪ father for the father – but not the father for her father\n                       ▪ end for edge\n                       ▪ come down for descends\nQ2.1.\n\n#           1       2      3      4       5        6         7      8       9       10       11    12\n\nH/D         D       H      D      D       H        H         D      D       H       H        H     D\n\nA-F         F       D      B      E       A        F         D      A       E       C        B     C\n\n\n\nQ2.2.\n\n      Hawu or Dhao                                     English\n\n      Ra pa’èra ama                                    They strengthened the father. or: They made the\n                                                       father strong.\n      Ki pedutu roo ri ama no, pedute noo ri roo       If her father follows (them), they (will) follow\n                                                       (her).\n      Pebèlu roo ri noo                                She made them forget.\n\n      Ladhe na puru, na nèdhi sebhe                    If she descends, she sees the edge.\n\n      B’ole bèj’i                                      Don’t sleep/lie down/be asleep.\n\nYour name:\n\n         The UK Linguistics Olympiad 2021\n                                  Round 2\n\nCommentary\nFirst, let’s learn a little more about Hawu and Dhao history and culture. It’s nice to get some broader\ncontext, and it also shows respect for the people who speak and who have historically spoken the\nlanguages presented in this problem.\n\nToday the majority of Hawu people practise Protestant Christianity, but until the 1970s most of the\nHawu people maintained their ancestral religion, Jingi Tiu, and traditional ways of life. In pre-colonial\ntimes, the Hawu people maintained six religio-political domains on the island of Hawu (Savu),\nincluding the domain of Seba (after which the modern-day Seba, mentioned in the problem, is\nnamed). Each domain had a Council of Priests (of Jingi Tiu). These domains were reorganized during\nand after the colonial era until a 2001 autonomy law, which the East Nusa Tenggara province used to\ncreate new districts that largely reflected the structure of the ancient domains. The Hawu people\ntraditionally transmitted their knowledge orally in a number of ways, for example by naming places\nin remembrance of key events in Hawu history and naming people by the roles they played in\nsociety. The Hawu remember long genealogies over tens of generations that have links at certain\nstages to the various parts of Hawu island. They recognize two matrilineal lines descended from two\nsisters as well as patrilineal descent groups and lineages. These genealogies structure Hawu society\nand are recited during ritual performances; for example, at funerals the reciting of the departed's\ngenealogy memorializes the connection of the departed to his or her ancestors.\n\nSource: Duggan, G. (2009). The Genealogical Model of Savu, Eastern Indonesia. Journal of Indonesian\n…",
+    "answers": {}
+  }
 }

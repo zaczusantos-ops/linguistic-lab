@@ -5,11 +5,9 @@
   "year": 2023,
   "language": "Mongo",
   "type": "rosetta",
-  "difficulty": "Intermediate",
-  "source_url": "https://olimpicos.net/uklo/#2023",
-  "round": "Problems",
-  "problem_number": "5",
-  "intro": "Problem 5. Mongo (25 marks) Mongo, also called Nkundo, is a Bantu language spoken by several hundred thousand Mongo people in the Democratic Republic of the Congo. Below are some verb forms in Mongo and their English translations. Note that an acute accent over a vowel (as in á) marks a high tone; the Q 5.1 Translate the following into English. Note that one of the verb forms has two possible translations, give both. Q 5.2 Translate the following into Mongo. Q 5.3 Explain your solution.",
+  "difficulty": "Olympiad",
+  "source_url": "https://www.uklo.org/past-exam-papers/",
+  "intro": "Problem 5. Mongo (25 marks) Mongo, also called Nkundo, is a Bantu language spoken by several hundred thousand Mongo people in the Democratic Republic of the Congo. Below are some verb forms in Mongo and their English translations. Note that an acute accent over a vowel (as in á) marks a high tone; the\n\nLanguage family: Altantic-Congo, Bantu | Author: Takumi Ose, translated by Kazune Sato | UKLO official level/mean score: Round 2 [27%]",
   "corpus": {
     "sourceLabel": "Mongo",
     "targetLabel": "English / Gloss",
@@ -68,56 +66,77 @@
         "id": "r-11",
         "source": "lotáolímísá",
         "target": "You (pl) didn’t forgive him."
-      },
-      {
-        "id": "r-12",
-        "source": "(a)",
-        "target": "atákolaká"
-      },
-      {
-        "id": "r-13",
-        "source": "(b)",
-        "target": "óototútaka"
-      },
-      {
-        "id": "r-14",
-        "source": "(c)",
-        "target": "tóólofíngaka"
-      },
-      {
-        "id": "r-15",
-        "source": "(d)",
-        "target": "ntájengéngá"
-      },
-      {
-        "id": "r-16",
-        "source": "(a)",
-        "target": "You (pl) flew."
-      },
-      {
-        "id": "r-17",
-        "source": "(b)",
-        "target": "I didn’t scold you (pl)."
-      },
-      {
-        "id": "r-18",
-        "source": "(c)",
-        "target": "You (sg) forgave him today."
-      },
-      {
-        "id": "r-19",
-        "source": "(d)",
-        "target": "They didn't insult us today."
       }
     ]
   },
   "tasks": [
     {
       "id": "t1",
-      "label": "1",
-      "prompt": "Question 5 Page 1 of 1"
+      "label": "Q5.1",
+      "prompt": "Translate the following into English. Note that one of the verb forms has two possible translations, give both."
+    },
+    {
+      "id": "t2",
+      "label": "Q5.1.a",
+      "prompt": "atákolaká"
+    },
+    {
+      "id": "t3",
+      "label": "Q5.1.b",
+      "prompt": "óototútaka"
+    },
+    {
+      "id": "t4",
+      "label": "Q5.1.c",
+      "prompt": "tóólofíngaka"
+    },
+    {
+      "id": "t5",
+      "label": "Q5.1.d",
+      "prompt": "ntájengéngá"
+    },
+    {
+      "id": "t6",
+      "label": "Q5.2",
+      "prompt": "Translate the following into Mongo."
+    },
+    {
+      "id": "t7",
+      "label": "Q5.2.a",
+      "prompt": "You (pl) flew."
+    },
+    {
+      "id": "t8",
+      "label": "Q5.2.b",
+      "prompt": "I didn’t scold you (pl)."
+    },
+    {
+      "id": "t9",
+      "label": "Q5.2.c",
+      "prompt": "You (sg) forgave him today."
+    },
+    {
+      "id": "t10",
+      "label": "Q5.2.d",
+      "prompt": "They didn't insult us today."
+    },
+    {
+      "id": "t11",
+      "label": "Q5.3",
+      "prompt": "Explain your solution."
+    },
+    {
+      "id": "t12",
+      "label": "5",
+      "prompt": "Page 1 of 1"
     }
   ],
-  "pdf_url": "https://olimpicos.net/files/uklo/UKLO_2023_2_Q5.pdf",
-  "solution_pdf_url": "https://olimpicos.net/files/uklo/UKLO_2023_2_S5.pdf"
+  "round": "R2 · Round 2",
+  "problem_number": "5",
+  "pdf_url": "https://www.uklo.org/wp-content/uploads/2023/03/2023_R2_5-Mongo.pdf",
+  "solution_pdf_url": "https://olimpicos.net/files/uklo/UKLO_2023_2_S5.pdf",
+  "solution": {
+    "notes": "2023-Round 2\nProblem 5. Mongo Answers and Explanation (1/2)\nTotal: 52 points\n                                         Problem 5. Mongo\n 5.1      a He didn’t teach you (sg).                   5.2     a lóójengengaka\n\n\n\n          b You (sg) treated us today.                          b ntálogángélá\n\n\n\n          c We insulted him. /                                  c óololímisaka\n          We insulted you (pl).\n\n          d I didn’t fly.                                       d batátofínga\n\n\n\n\nQ 5.1 Max 10. 2pts each, 1pt with one mistake. Ignore incorrect second sentence; award 2pts for fully\ncorrect second sentence.\nQ 5.2 Max 16. Follow the following algorithm:\n\n       • Segment the word as best as possible into slots -3 to 1 as in the solution. Allow for slots to be\n          empty, morphemes to be invented or misspelled, etc.\n       • Call this segmented word with tone markings ignored the bare form.\n       • Determine the written polarity as following, allowing for misspellings:\n             o If -ta- is written and not -ka, call it negative. Vice versa, call it affirmative.\n             o If both are written, or both slots -2 and 1 are empty, etc., call it mixed.\n             o If affirmative or negative can otherwise be confidently assigned, do; else call it mixed.\n       • 1pt if slots -3 to -1 are correct in the bare form.\n       • 1pt of slots 0 and 1 are correct in the bare form.\n       • 1pt if the tone rules have been correctly applied in slots -2 and 1, given the written polarity.\n             o Note that this is independent of the bare form being correct.\n             o If it would be impossible to consistently apply tone rules to the bare form (e.g.\n                 morphemes are missing, written polarity is mixed), do not award the point.\n       • 1pt if the tone rules have been correctly applied in slots -3, -1 and 0, given the written polarity.\n            o Note that this is independent of the bare form being correct.\n            o If it would be impossible to consistently apply tone rules to the bare form (e.g. there is\n                 no subject, the stem is invented and not an obvious misspelling of a given stem, written\n                 polarity is mixed), do not award the point.\n            o Allow for missing objects where they should be present.\n            o Note that the tone rules for the stem are that the first tone is lexically determined, the\n                 second (if present) copies the following tone.\n\nQ 5.3 Max 26. 12pts for morphology; 14pts for tone rules.\n\n2023-Round 2\n\nProblem 5. Mongo Explanation (2/2)\nExplanation\nA Mongo verb complex has the following general structure:\n -3 SUBJECT        -2 POLARITY       -1 OBJECT       0 ROOT             1 POLARITY\n 1sg = n-          Negative: -tá-   2sg = -ko-      insult = fíng     Affirmative: -aka\n 2sg = o-          Affirmative:      3sg = -o-       forgive = límis   Negative: -a\n 3sg = a-          -o- before C      1pl = -to-      fly = jengeng\n 1pl = to-         -ol- before V     2pl = -lo-      teach = lak        You could analyse\n 2pl = lo-                           3pl = -a-       oust = bengan      the root as\n 3pl = ba-                                           scold = gángel    containing an -a\n                                                     treat = tút       as well.\n\n\nNote: alternative analyses with -l- are possible.\nTone is as in the table above, with low tones raising in the following situations:\n   ●   The subject has high tone in affirmative verb forms.\n   ●   -o(l)- has high tone if the action did not happen today.\n…",
+    "answers": {}
+  }
 }

@@ -4,108 +4,160 @@
   "olympiad": "NACLO",
   "year": 2025,
   "language": "Around the World in Armenian",
-  "type": "kibuzi",
+  "type": "phonology",
   "difficulty": "Intermediate",
   "source_url": "https://olimpicos.net/naclo/#2025",
-  "round": "Problems",
-  "problem_number": "5",
-  "intro": "Armenian, the official language of Armenia, is part of the Indo-European language family, the language family that contains most European languages like English and Russian, as well as many South Asian languages like Punjabi and Hindi. Its alphabet, developed in the early 5 th century CE, is also related to the Latin alphabet we use for English, since both descend from an archaic form of the Greek alphabet. Below are the names of several of the world’s countries in the Armenian script, and their English equivalents in a random order. Note that some of the names of countries are slightly different in the Armenian language. E1. Write one letter (A-O) per box to match the English country name to the Armenian country name: E2. What are the names for “England” and “Russia” in Armenian? Use the Latin (English) alphabet to write how you think they are pronounced. E3. Write the names of the four countries below in the Armenian script. The names of these countries are pronounced the same in Armenian as in English. Use the dotted lines provided as a guide: the tops and/or bottoms of some Armenian symbols should touch",
+  "intro": "Armenian, the official language of Armenia, is part of the Indo-European language family, the language family that contains most European languages like English and Russian, as well as many South Asian languages like Punjabi and Hindi. Its alphabet, developed in the early 5 th century CE, is also related to the Latin alphabet we use for English, since both descend from an archaic form of the Greek alphabet. Below are the names of several of the world’s countries in the Armenian script, and their English equivalents in a random order. Note that some of the names of countries are slightly different in the Armenian language.",
   "corpus": {
-    "sourceLabel": "Around the World in Armenian",
-    "targetLabel": "Translations (Scrambled)",
-    "sourceItems": [
+    "formALabel": "Form A",
+    "formBLabel": "Form B",
+    "entries": [
       {
-        "id": "s-1",
-        "text": "2."
+        "id": "p-1",
+        "formA": "Ֆրանսիա",
+        "formB": "A.",
+        "gloss": "Canada"
       },
       {
-        "id": "s-2",
-        "text": "4."
+        "id": "p-2",
+        "formA": "Գերմանիա",
+        "formB": "B.",
+        "gloss": "Australia"
       },
       {
-        "id": "s-3",
-        "text": "7."
+        "id": "p-3",
+        "formA": "Կանադա",
+        "formB": "C.",
+        "gloss": "Israel"
       },
       {
-        "id": "s-4",
-        "text": "9."
+        "id": "p-4",
+        "formA": "Իտալիա",
+        "formB": "D.",
+        "gloss": "America"
       },
       {
-        "id": "s-5",
-        "text": "12."
+        "id": "p-5",
+        "formA": "Իսրայել",
+        "formB": "E.",
+        "gloss": "Peru"
       },
       {
-        "id": "s-6",
-        "text": "14."
+        "id": "p-6",
+        "formA": "Բուլղարիա",
+        "formB": "F.",
+        "gloss": "Russia"
       },
       {
-        "id": "s-7",
-        "text": "England:"
+        "id": "p-7",
+        "formA": "Արգենտինա",
+        "formB": "G.",
+        "gloss": "England"
       },
       {
-        "id": "s-8",
-        "text": "a. Iran:"
+        "id": "p-8",
+        "formA": "Ավստրալիա",
+        "formB": "H.",
+        "gloss": "Bulgaria"
       },
       {
-        "id": "s-9",
-        "text": "c. Cameroon:"
-      }
-    ],
-    "targetItems": [
-      {
-        "id": "t-1",
-        "label": "A",
-        "text": "3."
+        "id": "p-9",
+        "formA": "Ֆինլանդիա",
+        "formB": "I.",
+        "gloss": "Libya"
       },
       {
-        "id": "t-2",
-        "label": "B",
-        "text": "5."
+        "id": "p-10",
+        "formA": "Ռուսաստան",
+        "formB": "J.",
+        "gloss": "France"
       },
       {
-        "id": "t-3",
-        "label": "C",
-        "text": "8."
+        "id": "p-11",
+        "formA": "Անգլիա",
+        "formB": "K.",
+        "gloss": "Germany"
       },
       {
-        "id": "t-4",
-        "label": "D",
-        "text": "10."
+        "id": "p-12",
+        "formA": "Պերու",
+        "formB": "L.",
+        "gloss": "Finland"
       },
       {
-        "id": "t-5",
-        "label": "E",
-        "text": "13."
+        "id": "p-13",
+        "formA": "Ամերիկա",
+        "formB": "M.",
+        "gloss": "Romania"
       },
       {
-        "id": "t-6",
-        "label": "F",
-        "text": "15."
+        "id": "p-14",
+        "formA": "Լիբիա",
+        "formB": "N.",
+        "gloss": "Italy"
       },
       {
-        "id": "t-7",
-        "label": "G",
-        "text": "Russia:"
-      },
-      {
-        "id": "t-8",
-        "label": "H",
-        "text": "b. Pakistan:"
-      },
-      {
-        "id": "t-9",
-        "label": "I",
-        "text": "d. Burundi:"
+        "id": "p-15",
+        "formA": "Ռումինիա",
+        "formB": "O.",
+        "gloss": "Argentina"
       }
     ]
   },
   "tasks": [
     {
       "id": "t1",
-      "label": "1",
-      "prompt": "Solve the tasks in the Official Problem PDF and record your rules and translations here."
+      "label": "E1",
+      "prompt": "Write one letter (A-O) per box to match the English country name to the Armenian country name:"
+    },
+    {
+      "id": "t2",
+      "label": "E1.9",
+      "prompt": "10."
+    },
+    {
+      "id": "t3",
+      "label": "E1.14",
+      "prompt": "15."
+    },
+    {
+      "id": "t4",
+      "label": "E2",
+      "prompt": "What are the names for “England” and “Russia” in Armenian? Use the Latin (English) alphabet to write"
+    },
+    {
+      "id": "t5",
+      "label": "6",
+      "prompt": "how you think they are pronounced. England: Russia:"
+    },
+    {
+      "id": "t6",
+      "label": "E3",
+      "prompt": "Write the names of the four countries below in the Armenian script. The names of these countries are pronounced the same in Armenian as in English. Use the dotted lines provided as a guide: the tops and/or bottoms of some Armenian symbols should touch the dotted line, and other symbols should have parts that extend above or below the dotted line. As an example, here is one of the country names from the problem, as it would be written within the dotted lines:"
+    },
+    {
+      "id": "t7",
+      "label": "E3.a",
+      "prompt": "Iran:"
+    },
+    {
+      "id": "t8",
+      "label": "E3.b",
+      "prompt": "Pakistan:"
+    },
+    {
+      "id": "t9",
+      "label": "E3.c",
+      "prompt": "Cameroon:"
+    },
+    {
+      "id": "t10",
+      "label": "E3.d",
+      "prompt": "Burundi:"
     }
   ],
+  "round": "Problems",
+  "problem_number": "5",
   "pdf_url": "https://olimpicos.net/files/naclo/NACLO_2025_1_Q5.pdf",
   "solution_pdf_url": "https://olimpicos.net/files/naclo/NACLO_2025_1_S5.pdf"
 }

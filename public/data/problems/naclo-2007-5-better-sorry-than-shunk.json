@@ -7,62 +7,21 @@
   "type": "rosetta",
   "difficulty": "Intermediate",
   "source_url": "https://olimpicos.net/naclo/#2007",
-  "round": "Problems",
-  "problem_number": "5",
-  "intro": "( 5 points )\n\n= )$9          %        %    \"&       % ) =",
+  "intro": "NACLO 2007 (Problems) — Better sorry than shunk.\n\nThe original PDF for this archival problem uses scanned imagery or non-Unicode font encoding. Use the Problem PDF button above to inspect the original sheet while recording your glossary, rules, and answers here.",
   "corpus": {
     "sourceLabel": "Better sorry than shunk",
     "targetLabel": "English / Gloss",
-    "entries": [
-      {
-        "id": "r-1",
-        "source": ")",
-        "target": "%"
-      },
-      {
-        "id": "r-2",
-        "source": ")",
-        "target": "\"&"
-      },
-      {
-        "id": "r-3",
-        "source": "0",
-        "target": "2"
-      },
-      {
-        "id": "r-4",
-        "source": "=",
-        "target": "$="
-      },
-      {
-        "id": "r-5",
-        "source": ") $:",
-        "target": "&"
-      },
-      {
-        "id": "r-6",
-        "source": "& ,",
-        "target": "\""
-      },
-      {
-        "id": "r-7",
-        "source": "&",
-        "target": ") +"
-      },
-      {
-        "id": "r-8",
-        "source": "/",
-        "target": ") $"
-      }
-    ]
+    "entries": []
   },
   "tasks": [
     {
       "id": "t1",
       "label": "1",
-      "prompt": "Solve the tasks in the Official Problem PDF and record your rules and translations here."
+      "prompt": "Refer to the archival Problem PDF (Better sorry than shunk) and enter your full translation, correspondence, or rules here."
     }
   ],
+  "round": "Problems",
+  "problem_number": "5",
   "pdf_url": "https://olimpicos.net/files/naclo/NACLO_2007_Q5.pdf",
   "solution_pdf_url": "https://olimpicos.net/files/naclo/NACLO_2007_S5.pdf"
 }

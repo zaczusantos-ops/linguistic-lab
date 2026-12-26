@@ -1,0 +1,78 @@
+{
+  "id": "uklo-archive-2014-r1-8-english",
+  "title": "English",
+  "olympiad": "UKLO",
+  "year": 2014,
+  "language": "English",
+  "type": "rosetta",
+  "difficulty": "Advanced",
+  "source_url": "https://www.uklo.org/past-exam-papers/",
+  "intro": "2014\n\nThis problem involves a musical code which would enable someone to send a secret message encoded as a melody – probably not a very catchy one, admittedly – which could be transmitted for example over the radio. The code uses musical notation, but you don’t have to know anything about music (other than the facts listed below) to crack the code. In fact, if you do know musical notation, beware of making assumptions based on your knowledge that are not given below – they could be misleading. Musical notation is based on a 'stave' consisting of five parallel lines. Notes are identified by their position relative to the stave, where they may be written either on or between the lines. The value of each note position can be raised, lowered or returned to its 'natural' value by adding one of the following 'accidental' symbols before the note: Any such changes remain in force for the remainder of the bar (indicated by a vertical bar\n\nLanguage family: Indo-European, Germanic | Author: Harold Somers | UKLO official level/mean score: Advanced_ [6%]",
+  "corpus": {
+    "sourceLabel": "English",
+    "targetLabel": "English / Gloss",
+    "entries": [
+      {
+        "id": "r-1",
+        "source": "#",
+        "target": "♭"
+      },
+      {
+        "id": "r-2",
+        "source": "one beat (crotchet)",
+        "target": "two beats (minim)"
+      },
+      {
+        "id": "r-3",
+        "source": "half beat (quaver)",
+        "target": "one beat rest"
+      }
+    ]
+  },
+  "tasks": [
+    {
+      "id": "t1",
+      "label": "Q8",
+      "prompt": "1. Your first task is to decode the message below. The first word is “ATTENTION”."
+    },
+    {
+      "id": "t2",
+      "label": "2",
+      "prompt": "Write the decoded message in the answer sheet. 2014"
+    },
+    {
+      "id": "t3",
+      "label": "Q8",
+      "prompt": "2. Insert the missing accidentals from bars 3-13 in the stave in the answer sheet."
+    },
+    {
+      "id": "t4",
+      "label": "Q8",
+      "prompt": "3. Why are some sequences coded as quavers?"
+    },
+    {
+      "id": "t5",
+      "label": "Q8",
+      "prompt": "4a. On the stave on the answer sheet, show the tune that represents the following message: WE NEED FIVE BOXES OF AMMUNITION. Assume the same “time signature” (i.e. number of beats per bar) as in the first code. You may omit accidentals."
+    },
+    {
+      "id": "t6",
+      "label": "Q8",
+      "prompt": "4b. This problem raises three difficulties with the code. Say what they are, and either how you solved them or why you couldn't solve them."
+    },
+    {
+      "id": "t7",
+      "label": "Q8",
+      "prompt": "5. Why is it OK to omit accidentals, and under what circumstances (in general) might they be necessary? 2014"
+    },
+    {
+      "id": "t8",
+      "label": "Q8.8.1",
+      "prompt": "attention 8.2."
+    }
+  ],
+  "round": "R1 · Advanced",
+  "problem_number": "8",
+  "pdf_url": "https://www.uklo.org/wp-content/uploads/2022/08/2014.8-Music.pdf",
+  "solution_pdf_url": "https://www.uklo.org/wp-content/uploads/2022/08/2014.8-Music.pdf"
+}

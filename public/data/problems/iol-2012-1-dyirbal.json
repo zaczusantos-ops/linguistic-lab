@@ -7,9 +7,7 @@
   "type": "rosetta",
   "difficulty": "Olympiad",
   "source_url": "https://olimpicos.net/iol/#2012",
-  "round": "Individual Contest",
-  "problem_number": "1",
-  "intro": "low score unless accompanied by an explanation.\n\nProblem #1 (20 points). Here are some sentences in the central dialect of Dyirbal as well as their English translations: Booze is making the man that is always being blamed tired. The strong man is blaming the mother that is always following death adders. Sugar is making the healthy mother-in-law fat. The tired wallaby is searching for the little feather. The smoke is making the scorpion tired. The offended father is carrying the booze. The death adder that is always searching for scorpions is following the possum. Booze is making the tired doctor fall asleep.",
+  "intro": "low score unless accompanied by an explanation.\n\nProblem #1 (20 points). Here are some sentences in the central dialect of Dyirbal as well as their English translations: Booze is making the man that is always being blamed tired. The strong man is blaming the mother that is always following death adders. Sugar is making the healthy mother-in-law fat. The tired wallaby is searching for the little feather. The smoke is making the scorpion tired. The offended father is carrying the booze. The death adder that is always searching for scorpions is following the possum. Booze is making the tired doctor fall asleep. The lizard is following the smoke. The dragonfly is searching for the stinging tree.",
   "corpus": {
     "sourceLabel": "Dyirbal",
     "targetLabel": "English / Gloss",
@@ -99,40 +97,57 @@
   "tasks": [
     {
       "id": "t1",
-      "label": "1",
-      "prompt": "Translate into Dyirbal:"
+      "label": "b",
+      "prompt": "Translate into English:"
     },
     {
       "id": "t2",
+      "label": "17",
+      "prompt": "balan ñalNga baNgul NumaNgu guniymuNagu bambunman."
+    },
+    {
+      "id": "t3",
+      "label": "18",
+      "prompt": "bala diban bilmbalmuNa baNgun biñéiriñéu guniñu."
+    },
+    {
+      "id": "t4",
+      "label": "19",
+      "prompt": "bayi bargan baNgul yaóaNgu gubimbuluNunéanaymuNagu banéan."
+    },
+    {
+      "id": "t5",
+      "label": "c",
+      "prompt": "Here are three more Dyirbal words: bayimbam — grub, caterpillar; mugunanéa — aunt (mother’s elder sister); muNga — loud noise."
+    },
+    {
+      "id": "t6",
+      "label": "6",
+      "prompt": "Translate into Dyirbal:"
+    },
+    {
+      "id": "t7",
       "label": "20",
       "prompt": "The little wallaby is looking at the dragonfly."
     },
     {
-      "id": "t3",
+      "id": "t8",
       "label": "21",
       "prompt": "The aunt that is always being followed is bending the feather."
     },
     {
-      "id": "t4",
+      "id": "t9",
       "label": "22",
       "prompt": "The sleeping possum is ignoring the loud noise."
     },
     {
-      "id": "t5",
+      "id": "t10",
       "label": "23",
-      "prompt": "The caterpillar is searching for the man that is always carrying stones. ! !    The Dyirbal language belongs to the Pama–Nyungan family; it is a dying Australian Aboriginal language spoken in northeast Queensland. N = ng in hang. ñ ≈ ni in onion; é is a stop (as d) articulated in the same place in the mouth as ñ. A death adder is an Australian venomous snake. A wallaby is a small animal, related to kangaroo. A possum is an Australian arboreal marsupial. Stinging trees are a genus of shrubs"
-    },
-    {
-      "id": "t6",
-      "label": "a",
-      "prompt": "Write in numerals: tokapu polangipu, tokapu talu rureponga telu, tokapu yepoko malapunga talu, tokapu yepoko polangipunga telu."
-    },
-    {
-      "id": "t7",
-      "label": "b",
-      "prompt": "Write out in Umbu-Ungu: 13; 66; 72; 76; 95. ! !   The Umbu-Ungu language belongs to th"
+      "prompt": "The caterpillar is searching for the man that is always carrying stones."
     }
   ],
+  "round": "Individual Contest",
+  "problem_number": "1",
   "pdf_url": "https://olimpicos.net/files/iol/IOL_2012_Q1-5.pdf",
   "solution_pdf_url": "https://olimpicos.net/files/iol/IOL_2012_S1-5.pdf"
 }

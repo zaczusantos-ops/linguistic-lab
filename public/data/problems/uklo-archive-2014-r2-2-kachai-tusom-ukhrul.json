@@ -1,0 +1,43 @@
+{
+  "id": "uklo-archive-2014-r2-2-kachai-tusom-ukhrul",
+  "title": "Kachai,Tusom,Ukhrul",
+  "olympiad": "UKLO",
+  "year": 2014,
+  "language": "Kachai,Tusom,Ukhrul",
+  "type": "kibuzi",
+  "difficulty": "Olympiad",
+  "source_url": "https://www.uklo.org/past-exam-papers/",
+  "intro": "2014 R2\n\nAs you may know, languages form “families” in which languages descended from a common ancestor (ancient language) show systematic similarities and differences. For example English, Dutch and Danish are all from the same language family, and the systematic difference can be seen in the words for brother, mother, father in Dutch (broeder, moeder, vader) and Danish (bror, mor, far). The French words frère, mère and père are also (more distantly) related, and show slightly more complex differences. This problem concerns Kachai, Tusom, and Ukhrul, which are three languages from the Tangkhulic subfamily of the Tibeto-Burman family of languages. They are spoken in Manipur state, India. The words from these languages that are given here form 20 sets of three that are descended from the same word in the shared ancestor of the three languages. The Ukhrul words are given with their English translations. The Kachai and Tusom words are given in no particular order.\n\nLanguage family: Sino-Tibetan | Author: David Mortensen | UKLO official level/mean score: Round 2 [59%]",
+  "corpus": {
+    "sourceLabel": "Kachai,Tusom,Ukhrul",
+    "targetLabel": "Translations (Scrambled)",
+    "sourceItems": [
+      {
+        "id": "s-1",
+        "text": "Untangling Tanghulic (10 marks)"
+      }
+    ],
+    "targetItems": []
+  },
+  "tasks": [
+    {
+      "id": "t1",
+      "label": "Q2",
+      "prompt": "Link the Kachai words a-t and the Tusom words A-T to their Ukhrul equivalent 1-20. 2014 R2 Ukhrul Kachai Tusom meaning form awaken 1. kətʰuj (a) kʰəŋətʰi (A) kətʰue bitter 2. kəkʰa (b) kəpʰu (B) kətxa break 3. kaj (c) məkʰu (C) mɯ burn 4. kəcuj (d) ʔamətʰɐn (D) kəkie desire 5. kʰəŋaj (e) ʔale (E) kʰəŋie"
+    },
+    {
+      "id": "t2",
+      "label": "Q2.2",
+      "prompt": "Ukhrul 1 2 3 4 5 6 7 8 9 10 Kachai Tusom Ukhrul 11 12 13 14 15 16 17 18 19 20 Kachai Tusom 2014 R2 Untangling Tanghulic (10 marks) POINTS: 1 each (total 40)"
+    },
+    {
+      "id": "t3",
+      "label": "Q2.2",
+      "prompt": "Ukhrul 1 2 3 4 5 6 7 8 9 10 Kachai p h k n f a e l j g Tusom A T D S E H N L K O Ukhrul 11 12 13 14 15 16 17 18 19 20 Kachai m c s t d o q r b i Tusom C M I G F Q R B J P"
+    }
+  ],
+  "round": "R2 · Round 2",
+  "problem_number": "2",
+  "pdf_url": "https://www.uklo.org/wp-content/uploads/2022/08/2014r2.2-Tanghulic.pdf",
+  "solution_pdf_url": "https://www.uklo.org/wp-content/uploads/2022/08/2014r2.2-Tanghulic.pdf"
+}

@@ -7,57 +7,20 @@
   "type": "rosetta",
   "difficulty": "Intermediate",
   "source_url": "https://olimpicos.net/naclo/#2013",
-  "round": "Problems",
-  "problem_number": "1",
-  "intro": "Do not scan this page\n\nThe Inuit live in the Arctic regions of Canada and Greenland, and speak a language called Inuktitut. The In- uit used to be known as Eskimos, but this term is now considered insulting. The writing system used for the Inuktitut language is based on the one devised for writing Cree, a Native American language not related to Inuktitut. The writing system is highly regular and systematic, which should make your task all the easier. One area of Canada where Inuit is spoken is called Nunavut and its capital is Iqaluit. Here is how these two words are written: English has borrowed some words from the Inuit, such as ‘igloo’ which in Inuktitut is written as      wL and is pronounced ‘ihlu’: the ‘hl’ is a lateral fricative, like the LL sound in Welsh, a bit like an ‘s’ combined with an ‘l’.1 The ‘hl’ is treated as a single sound. Your task is to look at the text below – it’s the first part of the Universal Declaration of Human Rights – and",
+  "intro": "Do not scan this page\n\nThe Inuit live in the Arctic regions of Canada and Greenland, and speak a language called Inuktitut. The In- uit used to be known as Eskimos, but this term is now considered insulting. The writing system used for the Inuktitut language is based on the one devised for writing Cree, a Native American language not related to Inuktitut. The writing system is highly regular and systematic, which should make your task all the easier. One area of Canada where Inuit is spoken is called Nunavut and its capital is Iqaluit. Here is how these two words are written: English has borrowed some words from the Inuit, such as ‘igloo’ which in Inuktitut is written as      wL and is pronounced ‘ihlu’: the ‘hl’ is a lateral fricative, like the LL sound in Welsh, a bit like an ‘s’ combined with an ‘l’.1 The ‘hl’ is treated as a single sound.",
   "corpus": {
     "sourceLabel": "Inuit",
     "targetLabel": "English / Gloss",
     "entries": [
       {
         "id": "r-1",
-        "source": "YOUR NAME:",
-        "target": "REGISTRATION #"
-      },
-      {
-        "id": "r-2",
         "source": "Nunavut",
         "target": "kNK5"
       },
       {
-        "id": "r-3",
+        "id": "r-2",
         "source": "Iqaluit",
         "target": "wclw5"
-      },
-      {
-        "id": "r-4",
-        "source": "silarjuarmiut",
-        "target": "nalunaiqsiutingga"
-      },
-      {
-        "id": "r-5",
-        "source": "kinakkutuinnait",
-        "target": "pijunnautinggat"
-      },
-      {
-        "id": "r-6",
-        "source": "YOUR NAME:",
-        "target": "REGISTRATION #"
-      },
-      {
-        "id": "r-7",
-        "source": "YOUR NAME:",
-        "target": "REGISTRATION #"
-      },
-      {
-        "id": "r-8",
-        "source": "B. aput",
-        "target": "‘snow on the ground’"
-      },
-      {
-        "id": "r-9",
-        "source": "D. umiaq",
-        "target": "‘canoe’"
       }
     ]
   },
@@ -65,9 +28,46 @@
     {
       "id": "t1",
       "label": "1",
-      "prompt": "Solve the tasks in the Official Problem PDF and record your rules and translations here."
+      "prompt": "Your task is to look at the text below – it’s the first part of the Universal Declaration of Human Rights – and to transcribe the underlined words into Roman letters on the basis of the first four words which have been done for you. yM3Jx3us5 NlNw6ystz rN4fgw8Nw5 WJ8Nstz5 silarjuarmiut nalunaiqsiutingga kinakkutuinnait pijunnautinggat tyWE !), !($* vtm3Jx3i3u vg0ppsJ5 yM3Jx3usk5 xgo6t5tymix5 x7ml W}bDtc3ymisif yM3Jx3us5 NlNw6ystzi4 rN4fgw8N3k5 WJ8Nstq8i4 bm4r5tx3gu4"
+    },
+    {
+      "id": "t2",
+      "label": "A1",
+      "prompt": "Write your answers here: A. vg0ppsJ5 B. W}bDtc3ymisif C. ra9}E4Lt4 D. m4W6gCos3ymK5 E. Wd/oxamif F. sco}mZosMs3ym1mb G. w4J6gwFsJi H. s=?}l8}i5"
+    },
+    {
+      "id": "t3",
+      "label": "A2",
+      "prompt": "Using the information you have extracted from the text, how would you write the following words in the Inuktitut writing system? Let’s start with two words for snow.2 Enter one character in each cell."
+    },
+    {
+      "id": "t4",
+      "label": "A2.A",
+      "prompt": "qanniq ‘snow as it is falling’"
+    },
+    {
+      "id": "t5",
+      "label": "A2.B",
+      "prompt": "aput ‘snow on the ground’"
+    },
+    {
+      "id": "t6",
+      "label": "A2.C",
+      "prompt": "mukluk ‘sealskin boot’"
+    },
+    {
+      "id": "t7",
+      "label": "A2.D",
+      "prompt": "umiaq ‘canoe’"
+    },
+    {
+      "id": "t8",
+      "label": "A3",
+      "prompt": "Finally, can you identify the English word borrowed from Inuktitut in A, and identify the place names in B and C? Enter the English word, one letter in each cell. A. c/6 (a form of transport) B. vNb C. xM{v You may have heard that the Inuit (or Eskimos) have lots of different words for ‘snow’. In fact this is a kind of urban legend. Inukti- tut has two main words for ‘snow’ although lots of shades of meaning can be expressed by adding endings – you will have noticed"
     }
   ],
+  "round": "Problems",
+  "problem_number": "1",
   "pdf_url": "https://olimpicos.net/files/naclo/NACLO_2013_1_Q1.pdf",
   "solution_pdf_url": "https://olimpicos.net/files/naclo/NACLO_2013_1_S1.pdf"
 }

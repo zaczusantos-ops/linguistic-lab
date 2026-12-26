@@ -1,0 +1,157 @@
+{
+  "id": "uklo-archive-2024-r1-3-khmer",
+  "title": "Khmer",
+  "olympiad": "UKLO",
+  "year": 2024,
+  "language": "Khmer",
+  "type": "rosetta",
+  "difficulty": "Foundation",
+  "source_url": "https://www.uklo.org/past-exam-papers/",
+  "intro": "Problem 3. Khmer (10 marks) Cambodia is a country in South-East Asia, bordered by Thailand, Laos and Vietnam. The vast majority of the population are Khmer, which is also the name of the official language, spoken by about 18 million people. The Khmer script is one of the oldest recorded in South-East Asia and is based on an ancient script from Southern India. Below is an extract from the menu of a Cambodian restaurant, with English translations of each dish. English words in brackets are added for clarity, but do not correspond to any Khmer word. You do not need to know how any Khmer words are pronounced to solve this problem. Note that buffalo is a cow-like animal, kept for its meat and milk in Asia. Tofu is a vegetarian food made from soya beans.\n\nLanguage family: Austroasiatic | Author: Babette Verhoeven | UKLO official level/mean score: Breakthrough / Foundation [56% // 62%]",
+  "corpus": {
+    "sourceLabel": "Khmer",
+    "targetLabel": "English / Gloss",
+    "entries": [
+      {
+        "id": "r-1",
+        "source": "ម្ហូបែខ្មរ",
+        "target": "Cambodian food"
+      },
+      {
+        "id": "r-2",
+        "source": "បយ ប បច់្រកបី",
+        "target": "fried rice (with) buffalo"
+      },
+      {
+        "id": "r-3",
+        "source": "បយ ប បច់្រជូក",
+        "target": "fried rice (with) pork"
+      },
+      {
+        "id": "r-4",
+        "source": "បយ ប បេ បហ៊ូ",
+        "target": "fried rice (with) tofu"
+      },
+      {
+        "id": "r-5",
+        "source": "បយដំេណើបខ្ទិះដូង",
+        "target": "sticky rice (with) coconut milk"
+      },
+      {
+        "id": "r-6",
+        "source": "បយដំេណើប ្វបយ",
+        "target": "sticky rice (with) mango"
+      },
+      {
+        "id": "r-7",
+        "source": "ប បត់ បច់េ ប",
+        "target": "beef salad"
+      },
+      {
+        "id": "r-8",
+        "source": "ប បត់្រតី",
+        "target": "fish salad"
+      },
+      {
+        "id": "r-9",
+        "source": "ស៊ុប្រតី",
+        "target": "fish soup"
+      },
+      {
+        "id": "r-10",
+        "source": "គុយ បវស៊ុត បច់េ ប",
+        "target": "egg noodles (with) beef"
+      },
+      {
+        "id": "r-11",
+        "source": "គុយ បវស៊ុត បច់្រជូក",
+        "target": "egg noodles (with) pork"
+      },
+      {
+        "id": "r-12",
+        "source": "គុយ បវទឹក។ បច់ប ្គប",
+        "target": "noodles (in) liquid (with) shrimp"
+      },
+      {
+        "id": "r-13",
+        "source": "គុយ បវទឹក។",
+        "target": "noodles (in) liquid"
+      }
+    ]
+  },
+  "tasks": [
+    {
+      "id": "t1",
+      "label": "Q3.1",
+      "prompt": "A vegetarian friend, who does not eat meat, fish, or seafood, is planning a trip to Cambodia. Which of the following dishes are suitable for them?"
+    },
+    {
+      "id": "t2",
+      "label": "Q3.1.a",
+      "prompt": "កូកុង បច់ប ្គប"
+    },
+    {
+      "id": "t3",
+      "label": "Q3.1.b",
+      "prompt": "គុយ បវទឹក។្រតី"
+    },
+    {
+      "id": "t4",
+      "label": "Q3.1.c",
+      "prompt": "បយ ប"
+    },
+    {
+      "id": "t5",
+      "label": "Q3.1.d",
+      "prompt": "ប បត់ បេ បហ៊ូ"
+    },
+    {
+      "id": "t6",
+      "label": "Q3.1.e",
+      "prompt": "គុយ បវស៊ុត បច់ បន់"
+    },
+    {
+      "id": "t7",
+      "label": "Q3.2",
+      "prompt": "If you know that េ ប means “cow” and ្រជូក means “pig”, what does the word បច់ mean?"
+    },
+    {
+      "id": "t8",
+      "label": "Q3.3",
+      "prompt": "What common Western food or drink is written in Khmer as ទឹកេ បះេ ប?"
+    },
+    {
+      "id": "t9",
+      "label": "Q3.4",
+      "prompt": "Here are four more dishes from the restaurant menu. Translate them (or say what they contain)."
+    },
+    {
+      "id": "t10",
+      "label": "Q3.4.f",
+      "prompt": "ស៊ុបប ្គបដូង"
+    },
+    {
+      "id": "t11",
+      "label": "Q3.4.g",
+      "prompt": "គុយ បវ ប"
+    },
+    {
+      "id": "t12",
+      "label": "Q3.4.h",
+      "prompt": "ប បត់ស៊ុត"
+    },
+    {
+      "id": "t13",
+      "label": "Q3.4.i",
+      "prompt": "បយ ប បច់ប ្គប"
+    }
+  ],
+  "round": "R1 · Breakthrough, Foundation",
+  "problem_number": "3",
+  "pdf_url": "https://www.uklo.org/wp-content/uploads/2024/04/2024_R1_3-Khmer.pdf",
+  "solution_pdf_url": "https://www.uklo.org/wp-content/uploads/2024/04/2024_R1_3-Khmer.pdf",
+  "solution": {
+    "notes": "2024 – Round 1\n\n Problem 3. Khmer Answers\n        For Q3.1 tick ‘yes’ if a dish is\n        vegetarian or ‘no’ if it is not.            3.2   meat, flesh\n          a.     b.     c.        d.     e.\n\n  Yes     X \u0003\n      \u0003 \u0003 \u0003 X \u0003                                           (dairy) milk\n      X \u0003\n        X \u0003 \u0003 \u0003\n              X\n                                                    3.3\n   No \u0003\n\n\n  3.4   f. soup (with) shrimp (and) coconut            h. egg salad\n\n\n        g. fried noodles                               i. fried rice (with) shrimp\n\n\n\n\nQ 3.1 Max 5. 1 pt per correct tick. Accept any unambiguous marking instead of a tick, e.g. x.\n\nQ 3.2 Max 1. 1 pt if correct. Accept anything similar to meat, flesh etc. Do not accept “animal\n      product”, “meat”, or “seafood”. Do not accept specific kinds of meat, e.g. “beef”, “pork”.\n\nQ 3.3 Max 1. 1 pt if correct. Accept anything containing milk, e.g. “milk shake”. Do not accept\n      non-dairy milks, such as “soy milk”.\n\nQ 3.4 Max 10. 1 pt per correct word. Ignore words in brackets. If the answer has all of the correct\n      words with extra ingredients, deduct 1 pt. E.g. both coconut soup and coconut shrimp meat soup\n      score 2 pts.\n\n2024 – Round 1\n\n Problem 3. Khmer Explanations\n\nQ 3.1\n\n          dishes                                             suitable for vegetarians?\n\n  a.      កូកុង         បច់ ប ្គប                            No. Highlighted is the word for shrimp).\n\n\n  b.      គុយ បវទឹក។ ្រតី                                    No. Highlighted is the word for fish).\n\n\n   c.        បយ ប                                            Yes. This means fried rice.\n\n\n  d.           ប     បត់       បេ បហ៊ូ                       Yes. This means tofu salad.\n\n\n          គុយ បវស៊ុត                 ប      បច់ បន់\n                                                             No. We don’t know what the highlighted\n   e.                                                        word is, but it’s some sort of meat. (Ac-\n                                                             tually, it’s chicken.)\n\n\nQ 3.2         បច់     only appears in dishes with meat (not fish or vegetarian options; however, it does\n          occur with shrimp). In a similar manner, English makes a distinction between the live animals\n          with ‘cow’ and ‘pig’ for example, and when referring to the meat of these animals, English uses\n          ‘beef’ and ‘pork’ instead.\n\nQ 3.3 Literally: liquid (something) cow\n\n        References\n\n        • Smyth, D. (1995) Colloquial Cambodian. A Complete Language Course. Routledge\n\n        • https://www.omniglot.com/writing/khmer.htm",
+    "answers": {}
+  }
+}

@@ -1,0 +1,232 @@
+{
+  "id": "uklo-archive-2022-r1-9-tseltal",
+  "title": "Tseltal",
+  "olympiad": "UKLO",
+  "year": 2022,
+  "language": "Tseltal",
+  "type": "rosetta",
+  "difficulty": "Advanced",
+  "source_url": "https://www.uklo.org/past-exam-papers/",
+  "intro": "Problem 9. Tseltal (25 marks) Tseltal is a Mayan language spoken by about 590,000 people in the Mexican state of Chiapas. Below are some Tseltal sentences about what people ate, along with their loose English translations. Sg. and pl. are short for singular and plural. Note: A chicken comb is the crest on top of a chicken’s head. A tamale is a traditional Mesoamerican dish, made of dough that is steamed in a corn husk or banana leaf. An avocado is a fruit that has a large seed and green flesh with green to purple or black skin. As an avocado ripens, it becomes significantly softer; unlike other fruits, however, it does not become sweet. Panela is a block of unprocessed brown sugar. A tortilla is a thin, circular flatbread usually made from maize rather than wheat, as many other breads are. A radish is a crunchy vegetable with a sharp flavour often used in salads. Marrow is a fatty substance found inside bones, sometimes spread over bread or vegetables. Greens refers to green leafy vegetables that cook down into a mushy mass.\n\nLanguage family: Mayan | Author: Simi Hellsten | UKLO official level/mean score: Advanced_ [32%]",
+  "corpus": {
+    "sourceLabel": "Tseltal",
+    "targetLabel": "English / Gloss",
+    "entries": [
+      {
+        "id": "r-1",
+        "source": "Tseltal",
+        "target": "English"
+      },
+      {
+        "id": "r-2",
+        "source": "la jtiʔ te stsalub mute",
+        "target": "I ate the chicken comb."
+      },
+      {
+        "id": "r-3",
+        "source": "la jweʔ kaxlan waj",
+        "target": "I ate bread."
+      },
+      {
+        "id": "r-4",
+        "source": "la achik’ kaxlan waj ta kajpe",
+        "target": "You (sg.) ate bread soaked in coffee."
+      },
+      {
+        "id": "r-5",
+        "source": "la sloʔik chab",
+        "target": "They ate honey."
+      },
+      {
+        "id": "r-6",
+        "source": "la atiʔ ʔich",
+        "target": "You (sg.) ate chili peppers."
+      },
+      {
+        "id": "r-7",
+        "source": "la ak’ux kajan",
+        "target": "You (sg.) ate my corncob"
+      },
+      {
+        "id": "r-8",
+        "source": "la jweʔtik jwajtik",
+        "target": "We ate our tortillas."
+      },
+      {
+        "id": "r-9",
+        "source": "la sk’ux chenek’",
+        "target": "She ate beans."
+      },
+      {
+        "id": "r-10",
+        "source": "la sloʔ manko",
+        "target": "She ate a ripe mango."
+      },
+      {
+        "id": "r-11",
+        "source": "la jk’ux te mankoe",
+        "target": "I ate the unripe mango."
+      },
+      {
+        "id": "r-12",
+        "source": "la sloʔik jloʔbaltik",
+        "target": "They ate our bananas."
+      },
+      {
+        "id": "r-13",
+        "source": "la atiʔ te mute",
+        "target": "You (sg.) ate the chicken."
+      },
+      {
+        "id": "r-14",
+        "source": "la ak’ux kalwanextik",
+        "target": "You (sg.) ate our radishes."
+      },
+      {
+        "id": "r-15",
+        "source": "la sweʔik te pats’e",
+        "target": "They ate the tamales."
+      },
+      {
+        "id": "r-16",
+        "source": "la sk’ux yaskal",
+        "target": "She ate her panela chunks."
+      },
+      {
+        "id": "r-17",
+        "source": "la jchik’tik te yaʔlel tiʔbale",
+        "target": "We ate the meat soup."
+      },
+      {
+        "id": "r-18",
+        "source": "la jk’uxtik awajanik",
+        "target": "We ate your (pl.) corncob."
+      },
+      {
+        "id": "r-19",
+        "source": "la aweʔ te waje",
+        "target": "You (sg.) ate the tortillas."
+      },
+      {
+        "id": "r-20",
+        "source": "la sk’ux bok",
+        "target": "She ate raw greens."
+      },
+      {
+        "id": "r-21",
+        "source": "la jtiʔ awich",
+        "target": "I ate your (sg.) chili peppers."
+      },
+      {
+        "id": "r-22",
+        "source": "la jloʔ te ʔone",
+        "target": "I ate the ripe avocados."
+      },
+      {
+        "id": "r-23",
+        "source": "la stiʔik te yoʔtan mute",
+        "target": "They ate the chicken heart."
+      },
+      {
+        "id": "r-24",
+        "source": "la sk'ux yonik",
+        "target": "She ate their unripe avocados."
+      },
+      {
+        "id": "r-25",
+        "source": "la aloʔ achab",
+        "target": "You (sg.) ate your (sg.) honey."
+      },
+      {
+        "id": "r-26",
+        "source": "la stiʔ sejkub wakax",
+        "target": "She ate cow liver."
+      },
+      {
+        "id": "r-27",
+        "source": "la sk’ux sp’olik",
+        "target": "She ate their popcorn."
+      },
+      {
+        "id": "r-28",
+        "source": "la atiʔ stiʔbal mut",
+        "target": "You (sg.) ate chicken meat."
+      }
+    ]
+  },
+  "tasks": [
+    {
+      "id": "t1",
+      "label": "Q9.1",
+      "prompt": "One of the foods above is an exception: the phrase(s) with this food do not follow the normal rules that determine the rest of Tseltal phrases. Which food is it? On your answer sheet, write your answer in English. Here are some more words in Tseltal: 28 k’in kidney 29 tsukum stomach 30 chin bak marrow 31 k’oxox toasted tortillas"
+    },
+    {
+      "id": "t2",
+      "label": "Q9.2",
+      "prompt": "Translate the following sentence into English: la jtiʔ sk’in wakax"
+    },
+    {
+      "id": "t3",
+      "label": "Q9.3",
+      "prompt": "Translate the following sentences into Tseltal:"
+    },
+    {
+      "id": "t4",
+      "label": "Q9.3.a",
+      "prompt": "You (pl.) ate cow stomach."
+    },
+    {
+      "id": "t5",
+      "label": "Q9.3.b",
+      "prompt": "They ate her meat."
+    },
+    {
+      "id": "t6",
+      "label": "Q9.3.c",
+      "prompt": "You (sg.) ate your (pl.) ripe avocados."
+    },
+    {
+      "id": "t7",
+      "label": "Q9.3.d",
+      "prompt": "I ate the panela chunks."
+    },
+    {
+      "id": "t8",
+      "label": "Q9.3.e",
+      "prompt": "She ate my cooked greens."
+    },
+    {
+      "id": "t9",
+      "label": "Q9.3.f",
+      "prompt": "You (pl.) ate the bean soup."
+    },
+    {
+      "id": "t10",
+      "label": "Q9.3.g",
+      "prompt": "We ate the dough"
+    },
+    {
+      "id": "t11",
+      "label": "Q9.4",
+      "prompt": "One of your friends is learning Tseltal. He translates “I ate marrow” as la jtiʔ chin bak, and he is told that this one is not correct: the correct form has a different word instead of jtiʔ. What is this other word?"
+    },
+    {
+      "id": "t12",
+      "label": "Q9.5",
+      "prompt": "Another Tseltal learner translates “She ate your (sg.) toasted tortillas” as la sweʔ ak’oxox, but it turns out that this translation is incorrect: the correct form has a different word instead of sweʔ. What is this other word?"
+    },
+    {
+      "id": "t13",
+      "label": "Q9.6",
+      "prompt": "Given that ixim means “maize,” what plant does kaxlan ixim translate to in English?"
+    }
+  ],
+  "round": "R1 · Advanced",
+  "problem_number": "9",
+  "pdf_url": "https://www.uklo.org/wp-content/uploads/2022/05/9_Adv_UKLO-2022-Tseltal__Complete-Script.pdf",
+  "solution_pdf_url": "https://www.uklo.org/wp-content/uploads/2022/05/9_Adv_UKLO-2022-Tseltal__Complete-Script.pdf",
+  "solution": {
+    "notes": "Your name:\n\n                The UK Linguistics Olympiad 2022 - Round 1\n\nSolution and marking.\nScoring: (max 58)\nSee the general principle in Problem 6.\n\n   •   Q9.1: 2 points for either English or Tseltal.                                    (max 2)\n          o accept pepper, peppers, chili peppers\n   •   Q9.2: 1 point per word                                                           (max 4)\n          o accept kidneys for kidney and cow's or cows' for cow.\n   •   Q9.3: 1 point per word or word-part (separated by +)                            (max 40)\n          o as in the worked example of 9.3a\n          o No points for la\n          o For 9.3c, the data should specify ripe avocados, but this was missing from the version that\n              was issued for the exam. Hence the two acceptable answers listed.\n   •   Q9.4: 2 points per word-part                                                    (max 4)\n          o used with soft things\n   •   Q9.5: 2 points per word-part                                                    (max 4)\n          o used with hard/individuated things\n   •   Q9.6: 4 points for the correct answer                                           (max 4)\n          o lit. “non-indigenous maize”, also parallel between kaxlan waj (bread) : kaxlan ixim (wheat):\n              waj (tortilla) : ixim (maize)\n          o 2 points for wheat maize.\n\n Q9.1 chili pepper (ʔich) (this is classified as a meat).                                                 2\n Q9.2 I ate cow kidney.                                                                                   4\n\n\n Q9.3 (a) la a+tiʔ+ik s+tsukum wakax         (d) la j+k’ux te ʔaskal+e 5     (g) la j+weʔ+tik te weʔ+bal+e. 7\n      #      1+ 1 +1+1+ 1      +1 = 6\n\n        (b) la s+tiʔ+ik s+tiʔ+bal       6    (e) la s+loʔ j+bok         4\n\n\n        (c) la a+loʔ a+won+ik          5     (f) la a+chik’+ik te yaʔlel                                    40\n                                             chenek’+e                   7\n        or: la a+k'ux a+won+ik\n Q9.4 j+loʔ                                                                                                   4\n\n Q9.5 s+k’ux                                                                                                4\n\n Q9.6 wheat                                                                                                 4\n\nYour name:\n\n               The UK Linguistics Olympiad 2022 - Round 1\n\n\nCommentary\n   ● There are several different words for “eat”:\n         o tiʔ for meats (meat, liver, kidney, chicken comb, heart, and also chili peppers)\n         o loʔ for mushy things (boiled greens, avocado, banana, honey)\n         o k’ux for hard, crunchy and/or individuated things (radish, panela chunks, nuts, toasted\n              tortilla, corn, popcorn, beans)\n         o weʔ for breads (tamale, tortilla, bread). It can also sometimes be used as a more general\n              verb for eating, but that is not relevant to this problem.\n         o chik’ for soups and things soaked and eaten (meat soup, bean soup, bread soaked in coffee)\n         o and also buts’ for things that dissolve in your mouth and ts’uʔ for chewy things with pulp\n              (only sugar cane and corn stalks), neither featured here\n         o Some nouns, such as “greens” and “mango”, take loʔ when they are cooked/ripe, and\n              therefore soft, and k’ux when they are raw/unripe, therefore hard/crunchy/individuated.\n   ● la = perfective [cannot deduce]\n   ● Inflection:\n…",
+    "answers": {}
+  }
+}

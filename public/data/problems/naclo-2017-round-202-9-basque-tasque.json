@@ -7,9 +7,7 @@
   "type": "rosetta",
   "difficulty": "Intermediate",
   "source_url": "https://olimpicos.net/naclo/#2017",
-  "round": "Problems",
-  "problem_number": "9",
-  "intro": "Basque is the language spoken by approximately 700,000 Basques inhabiting a region along the Pyrenees on the border of northern Spain and southwestern France. Below are some sentences in Basque along with their unmatched translations into well-formed English. Answer the following questions in the Answer Sheets. I1. Match the correct English translation to the sentences in Basque. a.              b.             c.               d.     e.              f.             g.         h. i.             j.             k.               l.     m. I2. Translate the following Basque sentences into English. a. Neskak problema daki. b. Emakumearen etxea Europan da. c. Nire aitaren liburu berria irrakuri dut. d. Aitarekin hotelera joango naiz.",
+  "intro": "Basque is the language spoken by approximately 700,000 Basques inhabiting a region along the Pyrenees on the border of northern Spain and southwestern France. Below are some sentences in Basque along with their unmatched translations into well-formed English.",
   "corpus": {
     "sourceLabel": "Basque",
     "targetLabel": "English / Gloss",
@@ -43,16 +41,6 @@
         "id": "r-6",
         "source": "m. Ardoarekin pasta jaten dut.",
         "target": "(M) The child has fallen in the street."
-      },
-      {
-        "id": "r-7",
-        "source": "Basque",
-        "target": "English"
-      },
-      {
-        "id": "r-8",
-        "source": "familia",
-        "target": "family"
       }
     ]
   },
@@ -60,9 +48,71 @@
     {
       "id": "t1",
       "label": "1",
-      "prompt": "Solve the tasks in the Official Problem PDF and record your rules and translations here."
+      "prompt": "Answer the following questions in the Answer Sheets."
+    },
+    {
+      "id": "t2",
+      "label": "I1",
+      "prompt": "Match the correct English translation to the sentences in Basque."
+    },
+    {
+      "id": "t3",
+      "label": "I2",
+      "prompt": "Translate the following Basque sentences into English."
+    },
+    {
+      "id": "t4",
+      "label": "I2.a",
+      "prompt": "Neskak problema daki."
+    },
+    {
+      "id": "t5",
+      "label": "I2.b",
+      "prompt": "Emakumearen etxea Europan da."
+    },
+    {
+      "id": "t6",
+      "label": "I2.c",
+      "prompt": "Nire aitaren liburu berria irrakuri dut."
+    },
+    {
+      "id": "t7",
+      "label": "I2.d",
+      "prompt": "Aitarekin hotelera joango naiz."
+    },
+    {
+      "id": "t8",
+      "label": "I3",
+      "prompt": "Translate the following English sentences into Basque using the additional Basque words below as need- ed. Basque English"
+    },
+    {
+      "id": "t9",
+      "label": "I3.a",
+      "prompt": "I want white wine."
+    },
+    {
+      "id": "t10",
+      "label": "I3.b",
+      "prompt": "The white wine is new. zuri white"
+    },
+    {
+      "id": "t11",
+      "label": "I3.c",
+      "prompt": "My father’s son lives in England. Ingalattera England"
+    },
+    {
+      "id": "t12",
+      "label": "I3.d",
+      "prompt": "My family has bought a new house. familia family a. b. c. d."
+    },
+    {
+      "id": "t13",
+      "label": "I4",
+      "prompt": "Explain your answer."
     }
   ],
+  "round": "Problems",
+  "problem_number": "9",
   "pdf_url": "https://olimpicos.net/files/naclo/NACLO_2017_2_Q9.pdf",
   "solution_pdf_url": "https://olimpicos.net/files/naclo/NACLO_2017_2_S9.pdf"
 }

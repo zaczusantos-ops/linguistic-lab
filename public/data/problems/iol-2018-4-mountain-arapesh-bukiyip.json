@@ -7,9 +7,7 @@
   "type": "rosetta",
   "difficulty": "Olympiad",
   "source_url": "https://olimpicos.net/iol/#2018",
-  "round": "Individual Contest",
-  "problem_number": "4",
-  "intro": "Problem 4 (20 points). Here are some word combinations in Mountain Arapesh and their English translations: (a) A linguist who was examining the data ﬁrst thought that the word X was missing in three of the examples above. However, studying the language further, the linguist went on to realize that no word is missing, as the word X is usually not used but implied by the context. Name the word X. In which three examples did the linguist think it was missing? How is it implied by the context? (b) Translate into English: (c) Translate into Mountain Arapesh: ! 15,000 people in Papua New Guinea. Betel nuts are actually seeds of a certain kind of palm.           —Aleksejs Peguševs",
+  "intro": "Problem 4 (20 points). Here are some word combinations in Mountain Arapesh and their English translations: (a) A linguist who was examining the data ﬁrst thought that the word X was missing in three of the examples above. However, studying the language further, the linguist went on to realize that no word is missing, as the word X is usually not used but implied by the context. Name the word X. In which three examples did the linguist think it was missing? How is it implied by the context?",
   "corpus": {
     "sourceLabel": "Mountain Arapesh (Bukiyip)",
     "targetLabel": "English / Gloss",
@@ -68,21 +66,68 @@
         "id": "r-11",
         "source": "anowip biabys juhurubys",
         "target": "26 eggs"
-      },
-      {
-        "id": "r-12",
-        "source": "△",
-        "target": "Mountain Arapesh (Bukiyip) belongs to the Torricelli family. It is spoken by approx."
       }
     ]
   },
   "tasks": [
     {
       "id": "t1",
-      "label": "1",
-      "prompt": "Solve the tasks in the Official Problem PDF and record your rules and translations here."
+      "label": "b",
+      "prompt": "Translate into English:"
+    },
+    {
+      "id": "t2",
+      "label": "12",
+      "prompt": "biabys atub bøbys"
+    },
+    {
+      "id": "t3",
+      "label": "13",
+      "prompt": "atub juhurub"
+    },
+    {
+      "id": "t4",
+      "label": "14",
+      "prompt": "nybat atuh araruh"
+    },
+    {
+      "id": "t5",
+      "label": "15",
+      "prompt": "biagas atugas biagas baigas"
+    },
+    {
+      "id": "t6",
+      "label": "16",
+      "prompt": "wiwis baigas"
+    },
+    {
+      "id": "t7",
+      "label": "c",
+      "prompt": "Translate into Mountain Arapesh:"
+    },
+    {
+      "id": "t8",
+      "label": "17",
+      "prompt": "4 betel nuts"
+    },
+    {
+      "id": "t9",
+      "label": "18",
+      "prompt": "11 eggs"
+    },
+    {
+      "id": "t10",
+      "label": "19",
+      "prompt": "20 eggs"
+    },
+    {
+      "id": "t11",
+      "label": "20",
+      "prompt": "25 sheets of sago bark"
     }
   ],
+  "round": "Individual Contest",
+  "problem_number": "4",
   "pdf_url": "https://olimpicos.net/files/iol/IOL_2018_Q1-5.pdf",
   "solution_pdf_url": "https://olimpicos.net/files/iol/IOL_2018_S1-5.pdf"
 }

@@ -5,11 +5,9 @@
   "year": 2021,
   "language": "Kakawin",
   "type": "rosetta",
-  "difficulty": "Intermediate",
-  "source_url": "https://olimpicos.net/uklo/#2021",
-  "round": "Problems",
-  "problem_number": "1",
-  "intro": "Your name:\n\nThe UK Linguistics Olympiad 2021 Round 2\n\nProblem 1. Kakawin (15 marks) The Kakawin poems of Old Javanese were long narrative tales made up of four-line stanzas. In the tradition of earlier Sanskrit poetry, each line was made up of a precise pattern of heavy and light syllables.\n\nThe first section of the 11th-century CE Kakawin poem Arjunawiwāha (The Marriage of Arjuna) consisted of lines which followed the śārdūlawikrīdita metre. In this metre, all lines have the same pattern: each consists of 19 syllables in an exact pattern of heavy and light syllables, except for the last syllable which can be either heavy or light. The first three syllables of a śārdūlawikrīdita line are all heavy.\n\nBelow are two stanzas from the opening section of the Arjunawiwāha. NOTE: The letters ā, â, ê, ĕ, ī, ū are vowels, while ŋ, ñ, ś, ṣ, y are consonants. You should assume that the long vowels ā, ī, ū (and possibly others) occur only in heavy syllables.",
+  "difficulty": "Olympiad",
+  "source_url": "https://www.uklo.org/past-exam-papers/",
+  "intro": "Problem 1. Kakawin (15 marks) The Kakawin poems of Old Javanese were long narrative tales made up of four-line stanzas. In the tradition of earlier Sanskrit poetry, each line was made up of a precise pattern of heavy and light syllables.\n\nThe first section of the 11th-century CE Kakawin poem Arjunawiwāha (The Marriage of Arjuna) consisted of lines which followed the śārdūlawikrīdita metre. In this metre, all lines have the same pattern: each consists of 19 syllables in an exact pattern of heavy and light syllables, except for the last syllable which can be either heavy or light. The first three syllables of a śārdūlawikrīdita line are all heavy.\n\nBelow are two stanzas from the opening section of the Arjunawiwāha. NOTE: The letters ā, â, ê, ĕ, ī, ū are vowels, while ŋ, ñ, ś, ṣ, y are consonants. You should assume that the long vowels ā, ī, ū (and possibly others) occur only in heavy syllables.\n\nLanguage family: Austronesian, Malayo-Polynesian | Author: Michael Salter | UKLO official level/mean score: Round 2 [27%]",
   "corpus": {
     "sourceLabel": "Kakawin",
     "targetLabel": "Notes",
@@ -29,10 +27,21 @@
   "tasks": [
     {
       "id": "t1",
-      "label": "1",
-      "prompt": "Solve the tasks in the Official Problem PDF and record your rules and translations here."
+      "label": "Q1",
+      "prompt": "1. The first table in your answer booklet contains four more lines from the first section of the Arjunawiwāha (in the śārdūlawikrīdita metre), with their component parts (labelled A-D) jumbled. Use the rows labelled 'position (1-4)' to show the position of each word-group in its line."
+    },
+    {
+      "id": "t2",
+      "label": "Q1",
+      "prompt": "2. In the second table of your answer booklet there are four more words which appear in different lines from the first section of the Arjunawiwāha. In the second column, enter the number (from 1 to 19) of the syllable in their respective lines on which these words begin."
     }
   ],
-  "pdf_url": "https://olimpicos.net/files/uklo/UKLO_2021_2_Q1.pdf",
-  "solution_pdf_url": "https://olimpicos.net/files/uklo/UKLO_2021_2_S1.pdf"
+  "round": "R2 · Round 2",
+  "problem_number": "1",
+  "pdf_url": "https://www.uklo.org/wp-content/uploads/2022/05/2021_R2_1-Kakawin.pdf",
+  "solution_pdf_url": "https://olimpicos.net/files/uklo/UKLO_2021_2_S1.pdf",
+  "solution": {
+    "notes": "Your name:\n\n         The UK Linguistics Olympiad 2021\n                                  Round 2\n\nSolution and marking.\nScoring: (max 20)\n    • 1.1. 1 point for each correct number (max 16)\n    • 1.2. 1 point for each correct number (max 4)\nQ1.1.\n\n                 A                          B                         C                       D\n\nwords            yêkā rakwa                 kapwa tâmurṣita           Indra sĕdĕŋ amwit       kinon hyaŋ\n\nposition (1-4)   1                          4                         3                       2\n\nwords            daśagunan                  tan sora                  pwa tĕkap nikā          rūpanya dentânaku\n\nposition (1-4)   3                          1                         2                       4\n\nwords            widyādarī mūr tĕhĕr        sinambahakĕn iŋ           liŋ hyaŋ                Śakra nahan\n\nposition (1-4)   4                          3                         1                       2\n\nwords            lokika                     tan sangkêŋ               lwir saŋgrahêŋ          wiṣaya prayojñananira\n\nposition (1-4)   4                          1                         3                       2\n\nQ1.2.\n\nword                         #1-19\n\nparamārthapandita            4\n\nametmetâśrayā                11\n\nsantosâhĕlĕtan               1\n\ncandanâpāyunan               14\n\n\n\nCommentary\nThe pattern of the śārdūlawikrīdita is as follows (H, L = Heavy, Light):\n\n        H H H L L H L H L L L H H H L H H L H/L\n\n    •   Any syllable featuring either a vowel with a macron mark or â, ê, e or o as the core vowel is\n        heavy.\n   • Any syllable featuring a vowel followed by two successive consonants (even in the\n        succeeding word) is also heavy.\n   • All other syllables are light.\nSource: https://library.oapen.org/handle/20.500.12657/34659",
+    "answers": {}
+  }
 }

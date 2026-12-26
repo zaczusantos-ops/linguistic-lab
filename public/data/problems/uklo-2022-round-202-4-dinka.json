@@ -4,165 +4,164 @@
   "olympiad": "UKLO",
   "year": 2022,
   "language": "Dinka",
-  "type": "rosetta",
-  "difficulty": "Intermediate",
-  "source_url": "https://olimpicos.net/uklo/#2022",
-  "round": "Problems",
-  "problem_number": "4",
-  "intro": "Your name:\n\nThe UK Linguistics Olympiad 2022 - Round 2\n\nProblem 4. Dinka (25 marks) Dinka is a Nilotic dialect cluster with about 1.3 million native speakers, mostly ethnic Dinka people in South Sudan. There are several main varieties, but this problem focuses on the Agar dialect. When linguists first studied the language, they believed that the singular and plural forms of Dinka nouns were completely unpredictable. More recently, however, studying the way that verbs conjugate in Dinka allowed linguists to find patterns in the singular and plural forms of nouns. This has allowed many nouns to be grouped according to declension patterns, although many remain unexplained. Below are 22 Dinka nouns, in both singular and plural forms, each of which follow a one of the common patterns. The translations have been provided only for interest: they have no bearing on the solution to the problem. Note: t̪, d̪ , ɲ, ɟ and ŋ are consonants; ɛ is the vowel in bed, and ɔ is the vowel in not. Dinka has three vowel lengths: a short, aa medium, and aaa long; as well as three tones, á high, à low, and â falling.\n\nSingular    Plural     Translation           Singular    Plural     Translation         Singular   Plural     Translation\n\nláj        làaj      animal                màac       mɛɛ̂ c     fire                d̪ él     d̪ ɛ̀ɛl    path\n\ngâaar      gɛɛ́ r     ankle bell            rúp        rwòop forest                  wáal      wál       plant\n\nŋàaar      ŋɔ́ɔr      bean                  àdjɛɛ́ l   àdíl     gazelle             ɲêeel     ɲéel      python\n\ndít        djɛ̀ɛt     bird                  bôook      bóok      hide                dèeŋ      dêeŋ      rain\n\nàɟwɔ̀ɔɔŋ   àɟóoŋ    blacksmith            ròok       rôok      kidney              àmàaal   àmɛɛ́ l   sheep\n\nd̪ àaŋ     d̪ ɛɛ̂ ŋ   bow, gun              ɲɔ̀ɔk       ɲɔ̂ɔk      louse               àtwòoor àtúur     slime\n\ngɔ́l        gàal      cowdung fire          àgâaaɲ    àgɛɛ́ ɲ   monitor lizard\n\ntwɔ́ɔŋ      tóŋ       egg                   àgɔ̂ɔɔk    àgɔ́ɔk    monkey\n\nHere are some forms of 4 regular Dinka verbs.",
+  "type": "phonology",
+  "difficulty": "Olympiad",
+  "source_url": "https://www.uklo.org/past-exam-papers/",
+  "intro": "Problem 4. Dinka (25 marks) Dinka is a Nilotic dialect cluster with about 1.3 million native speakers, mostly ethnic Dinka people in South Sudan. There are several main varieties, but this problem focuses on the Agar dialect. When linguists first studied the language, they believed that the singular and plural forms of Dinka nouns were completely unpredictable. More recently, however, studying the way that verbs conjugate in Dinka allowed linguists to find patterns in the singular and plural forms of nouns. This has allowed many nouns to be grouped according to declension patterns, although many remain unexplained. Below are 22 Dinka nouns, in both singular and plural forms, each of which follow a one of the common patterns. The translations have been provided only for interest: they have no bearing on the solution to the problem. Note: t̪, d̪ , ɲ, ɟ and ŋ are consonants; ɛ is the vowel in bed, and ɔ is the vowel in not. Dinka has three vowel lengths: a short, aa medium, and aaa long; as well as three tones, á high, à low, and â falling.\n\nSingular    Plural     Translation           Singular    Plural     Translation         Singular   Plural     Translation\n\nláj        làaj      animal                màac       mɛɛ̂ c     fire                d̪ él     d̪ ɛ̀ɛl    path\n\ngâaar      gɛɛ́ r     ankle bell            rúp        rwòop forest                  wáal      wál       plant\n\nŋàaar      ŋɔ́ɔr      bean                  àdjɛɛ́ l   àdíl     gazelle             ɲêeel     ɲéel      python\n\ndít        djɛ̀ɛt     bird                  bôook      bóok      hide                dèeŋ      dêeŋ      rain\n\nàɟwɔ̀ɔɔŋ   àɟóoŋ    blacksmith            ròok       rôok      kidney              àmàaal   àmɛɛ́ l   sheep\n\nd̪ àaŋ     d̪ ɛɛ̂ ŋ   bow, gun              ɲɔ̀ɔk       ɲɔ̂ɔk      louse               àtwòoor àtúur     slime\n\ngɔ́l        gàal      cowdung fire          àgâaaɲ    àgɛɛ́ ɲ   monitor lizard\n\ntwɔ́ɔŋ      tóŋ       egg                   àgɔ̂ɔɔk    àgɔ́ɔk    monkey\n\nHere are some forms of 4 regular Dinka verbs.\n\nLanguage family: Nilotic | Author: Simi Hellsten | UKLO official level/mean score: Round 2 [25%]",
   "corpus": {
-    "sourceLabel": "Dinka",
-    "targetLabel": "English / Gloss",
+    "formALabel": "Form A",
+    "formBLabel": "Form B / Gloss",
     "entries": [
       {
-        "id": "r-1",
-        "source": "Root",
-        "target": "1st person"
+        "id": "p-1",
+        "formA": "Root",
+        "formB": "1st person"
       },
       {
-        "id": "r-2",
-        "source": "3rd person",
-        "target": "Translation"
+        "id": "p-2",
+        "formA": "3rd person",
+        "formB": "Translation"
       },
       {
-        "id": "r-3",
-        "source": "nɔ̀ŋ",
-        "target": "nàaŋ"
+        "id": "p-3",
+        "formA": "nɔ̀ŋ",
+        "formB": "nàaŋ"
       },
       {
-        "id": "r-4",
-        "source": "nɔ̀ɔŋ",
-        "target": "to have"
+        "id": "p-4",
+        "formA": "nɔ̀ɔŋ",
+        "formB": "to have"
       },
       {
-        "id": "r-5",
-        "source": "kùc",
-        "target": "kwòoc"
+        "id": "p-5",
+        "formA": "kùc",
+        "formB": "kwòoc"
       },
       {
-        "id": "r-6",
-        "source": "kùuc",
-        "target": "to not know"
+        "id": "p-6",
+        "formA": "kùuc",
+        "formB": "to not know"
       },
       {
-        "id": "r-7",
-        "source": "màat",
-        "target": "màaat"
+        "id": "p-7",
+        "formA": "màat",
+        "formB": "màaat"
       },
       {
-        "id": "r-8",
-        "source": "mɛ̀ɛɛt",
-        "target": "to smoke"
+        "id": "p-8",
+        "formA": "mɛ̀ɛɛt",
+        "formB": "to smoke"
       },
       {
-        "id": "r-9",
-        "source": "lɔ̀ɔk",
-        "target": "làaak"
+        "id": "p-9",
+        "formA": "lɔ̀ɔk",
+        "formB": "làaak"
       },
       {
-        "id": "r-10",
-        "source": "lɔ̀ɔɔk",
-        "target": "to wash"
-      },
-      {
-        "id": "r-11",
-        "source": "àdɛɛ̀ n",
-        "target": "beautiful one"
-      },
-      {
-        "id": "r-12",
-        "source": "mìiit",
-        "target": "firefly"
-      },
-      {
-        "id": "r-13",
-        "source": "wèeet",
-        "target": "metal"
-      },
-      {
-        "id": "r-14",
-        "source": "tôoɲ",
-        "target": "pot"
-      },
-      {
-        "id": "r-15",
-        "source": "ɟâak",
-        "target": "evil spirit"
-      },
-      {
-        "id": "r-16",
-        "source": "tûuŋ",
-        "target": "horn"
-      },
-      {
-        "id": "r-17",
-        "source": "Root",
-        "target": "1st person"
-      },
-      {
-        "id": "r-18",
-        "source": "3rd person",
-        "target": "Translation"
-      },
-      {
-        "id": "r-19",
-        "source": "a)",
-        "target": "lwɔ̀ɔɔj"
-      },
-      {
-        "id": "r-20",
-        "source": "b)",
-        "target": "to be different"
-      },
-      {
-        "id": "r-21",
-        "source": "c)",
-        "target": "d)"
-      },
-      {
-        "id": "r-22",
-        "source": "cɛ̀ɛm",
-        "target": "to eat"
-      },
-      {
-        "id": "r-23",
-        "source": "e)",
-        "target": "pɛ̀ɛɛc"
-      },
-      {
-        "id": "r-24",
-        "source": "f)",
-        "target": "to loot"
-      },
-      {
-        "id": "r-25",
-        "source": "wìc",
-        "target": "g)"
-      },
-      {
-        "id": "r-26",
-        "source": "wìic",
-        "target": "to need"
-      },
-      {
-        "id": "r-27",
-        "source": "h)",
-        "target": "i)"
-      },
-      {
-        "id": "r-28",
-        "source": "bòok",
-        "target": "to throw at"
+        "id": "p-10",
+        "formA": "lɔ̀ɔɔk",
+        "formB": "to wash"
       }
     ]
   },
   "tasks": [
     {
       "id": "t1",
-      "label": "1",
-      "prompt": "Solve the tasks in the Official Problem PDF and record your rules and translations here."
+      "label": "4.1",
+      "prompt": "Some singular or plural forms of Dinka nouns are given below. Only two of them follow one of the common patterns demonstrated above. On your answer sheet, mark which two they are. Singular Plural Translation àdɛɛ̀ n beautiful one mìiit firefly wèeet metal"
+    },
+    {
+      "id": "t2",
+      "label": "4.2",
+      "prompt": "Assuming that the following verbs conform to the previous pattern, fill in the correct form on your answer sheet: Root 1st person 3rd person Translation"
+    },
+    {
+      "id": "t3",
+      "label": "a",
+      "prompt": "lwɔ̀ɔɔj"
+    },
+    {
+      "id": "t4",
+      "label": "b",
+      "prompt": "to be different"
+    },
+    {
+      "id": "t5",
+      "label": "d",
+      "prompt": "cɛ̀ɛm            to eat"
+    },
+    {
+      "id": "t6",
+      "label": "e",
+      "prompt": "pɛ̀ɛɛc"
+    },
+    {
+      "id": "t7",
+      "label": "f",
+      "prompt": "to loot"
+    },
+    {
+      "id": "t8",
+      "label": "8",
+      "prompt": "wìc g) wìic to need"
+    },
+    {
+      "id": "t9",
+      "label": "i",
+      "prompt": "bòok            to throw at"
+    },
+    {
+      "id": "t10",
+      "label": "4.3",
+      "prompt": "Below are the singular or plural forms of 10 more Dinka nouns. By using the common patterns demonstrated before, predict the missing forms on your answer sheet. If there is more than one possible prediction, give them all. Singular Plural Translation Singular Plural Translation ràaan (j) person kók o) hole in tree"
+    },
+    {
+      "id": "t11",
+      "label": "k",
+      "prompt": "wíil         bristle"
+    },
+    {
+      "id": "t12",
+      "label": "p",
+      "prompt": "léek              pestle"
+    },
+    {
+      "id": "t13",
+      "label": "13",
+      "prompt": "rɛ̀ɛɛc l) fish ról q) voice"
+    },
+    {
+      "id": "t14",
+      "label": "m",
+      "prompt": "kàal         hole in ground        jìit̪"
+    },
+    {
+      "id": "t15",
+      "label": "r",
+      "prompt": "well"
+    },
+    {
+      "id": "t16",
+      "label": "n",
+      "prompt": "rím          blood                 àɲâaar"
+    },
+    {
+      "id": "t17",
+      "label": "s",
+      "prompt": "buffalo"
+    },
+    {
+      "id": "t18",
+      "label": "4.4",
+      "prompt": "Explain your solution."
     }
   ],
-  "pdf_url": "https://olimpicos.net/files/uklo/UKLO_2022_2_Q4.pdf",
-  "solution_pdf_url": "https://olimpicos.net/files/uklo/UKLO_2022_2_S4.pdf"
+  "round": "R2 · Round 2",
+  "problem_number": "4",
+  "pdf_url": "https://www.uklo.org/wp-content/uploads/2022/05/2022_R2_4_Dinka.pdf",
+  "solution_pdf_url": "https://olimpicos.net/files/uklo/UKLO_2022_2_S4.pdf",
+  "solution": {
+    "notes": "Your name:\n\n                 The UK Linguistics Olympiad 2022 - Round 2\n\nSolution and marking.\nScoring: (max 85)\n4.1: Max 8 - 4 points per correct option. Award 0 points if more than 2 are marked.\n4.2: Max 27 – For each answer: 3 points if correct, 1 point with one mistake (length, quality, tone, onset,\ncoda OR extra form)\n4.3 Max 50 – For each answer: 5 points if correct, 2 points with one mistake (extra form, missing form,\nlength, quality, tone, etc…)\n\n Q 4.1     àdɛ̀ɛn\n           mìiit                               Cross the correct options (X) and\n           wèeet                              leave the incorrect options blank.\n\n           tôoɲ                 X\n\n           ɟâak\n           tûuŋ                 X\n\n Q 4.2     (a) lòoj                         (d) càam                        (g) wjɛ̀ɛc\n\n\n           (b) lòooj                        (e) pèec                        (h) bòk\n\n\n           (c) càm                          (f) pèeec                       (i) bwɔ̀ɔk\n\n\n Q 4.3     (j) rɛɛ́ n, rɔ́ɔn                 (n) rjɛɛ́ m                      (r) jîit̪\n\n\n           (k) wjɛ̀ɛɛl, wîiil               (o) kwɔ̀ɔk                       (s) àɲɛɛ́ r\n\n\n           (l) réec                         (p) lɛ̀ɛɛk, lêeek\n\n\n           (m) kál, kɔ́l                    (q) rwɔ̀ɔl\n\n\n\n\nQ 4.4: Max 95 – Broken down as follows:\n       Noun tone/length patterns: 15\n       Verb tone/length patterns: 5\n       Noun vowel patterns: 50\n       Verb vowel patterns: 25\n\nYour name:\n\n                The UK Linguistics Olympiad 2022 - Round 2\n\nCommentary\n       Vowels come in 6 qualities and 3 grades:\n        Grade 1 i e a ɔ o            u\n\n        Grade 2 i      e ɛ ɔ o           u\n\n        Grade 3 jɛ ɛ a a wɔ wo\n\n\n       Singular and plural patterns then correspond by changing the final vowel as follows, with subscripts\n       indicating vowel grades:\n           • V́1 – V̀ V3\n           • V́V3 – V́ 1\n           • V̀ V1 – V̂ V2\n           • V̀ VV3 – V́ V2\n           • V̂ VV1 – V́ V2\n       In the verbs the pattern is\n\n           •   Unmarked: V̀ 1 or V̀ V1\n           •   1st person: V̀ V3 or V̀ VV3\n           •   3rd person: V̀ V2 or V̀ VV2\nYou may notice certain patterns in the grades. Treating grade 1 as the base, the for all vowels except a,\ngrades 1 and 2 are the same, while grade 3 is lowered. For a, grades 1 and 3 are the same, and grade 2 is\nraised.\nNB: many analyses of the patterns are available, such as proposing only two types of change (here Grades\n1 to 3 and 3 to 2) with two different underlying vowels that realise as a.\nDinka also features a distinction between “creaky” and “breathy” vowels, but to simplify this problem, it\nhas not been marked.\n\n\nSource: Number-- constructions and semantics : case studies from Africa, Amazonia, India and Oceania\n[electronic resource]",
+    "answers": {}
+  }
 }

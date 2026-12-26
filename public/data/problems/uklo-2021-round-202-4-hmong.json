@@ -5,11 +5,9 @@
   "year": 2021,
   "language": "Hmong",
   "type": "kibuzi",
-  "difficulty": "Intermediate",
-  "source_url": "https://olimpicos.net/uklo/#2021",
-  "round": "Problems",
-  "problem_number": "4",
-  "intro": "The UK Linguistics Olympiad 2021 Round 2\n\nProblem 4. Hmong (25 marks) Hmong is spoken by about 2.7 million speakers across the globe, with roots in China but not related to Chinese. In the standard orthography used here, a syllable-final consonant letter indicates a consonant sound if it is m, but otherwise it indicates a tone; for example, the -s in mis indicates low tone (so, mis = /mì/).\n\nHere is a list of phrases in Hmong, and their English translations in a random order.\n\nQ4.1. In your answer booklet, match up the Hmong phrases A-S with their English translations 1-19.",
+  "difficulty": "Olympiad",
+  "source_url": "https://www.uklo.org/past-exam-papers/",
+  "intro": "Problem 4. Hmong (25 marks) Hmong is spoken by about 2.7 million speakers across the globe, with roots in China but not related to Chinese. In the standard orthography used here, a syllable-final consonant letter indicates a consonant sound if it is m, but otherwise it indicates a tone; for example, the -s in mis indicates low tone (so, mis = /mì/).\n\nHere is a list of phrases in Hmong, and their English translations in a random order.\n\nLanguage family: Hmong-Mien | Author: Simi Hellsten | UKLO official level/mean score: Round 2 [9%]",
   "corpus": {
     "sourceLabel": "Hmong",
     "targetLabel": "Translations (Scrambled)",
@@ -133,6 +131,14 @@
       {
         "id": "s-30",
         "text": "15"
+      },
+      {
+        "id": "s-31",
+        "text": "P"
+      },
+      {
+        "id": "s-32",
+        "text": "16"
       }
     ],
     "targetItems": [
@@ -285,16 +291,42 @@
         "id": "t-30",
         "label": "D",
         "text": "the sheet of paper"
+      },
+      {
+        "id": "t-31",
+        "label": "E",
+        "text": "txoj kev thaj yeeb"
+      },
+      {
+        "id": "t-32",
+        "label": "F",
+        "text": "the stack of bank notes"
       }
     ]
   },
   "tasks": [
     {
       "id": "t1",
-      "label": "1",
-      "prompt": "Solve the tasks in the Official Problem PDF and record your rules and translations here."
+      "label": "Q4",
+      "prompt": "1. In your answer booklet, match up the Hmong phrases A-S with their English translations 1-19."
+    },
+    {
+      "id": "t2",
+      "label": "Q4",
+      "prompt": "2. Complete the table in your answer booklet for Q4.2, given that teb means land. Include the Hmong words given as the first or last words of the phrases concerned."
+    },
+    {
+      "id": "t3",
+      "label": "Q4",
+      "prompt": "3. Explain your solutions in the answer booklet."
     }
   ],
-  "pdf_url": "https://olimpicos.net/files/uklo/UKLO_2021_2_Q4.pdf",
-  "solution_pdf_url": "https://olimpicos.net/files/uklo/UKLO_2021_2_S4.pdf"
+  "round": "R2 · Round 2",
+  "problem_number": "4",
+  "pdf_url": "https://www.uklo.org/wp-content/uploads/2022/05/2021_R2_4.-Hmong.pdf",
+  "solution_pdf_url": "https://olimpicos.net/files/uklo/UKLO_2021_2_S4.pdf",
+  "solution": {
+    "notes": "The UK Linguistics Olympiad 2021\n                                   Round 2\n\nSolution and marking.\nScoring: (max 39)\n\n    •    Q.4.1. 1 point for each correct number. (max 19)\n\n    •    Q.4.2. 1 point for each correct word. (max 9)\n\n    •    Q.4.3. Assign points as indicated in the explanation (max 20)\n\nQ.4.1.\n\n   A       B    C   D    E    F    G    H    I    J      K      L    M     N    O     P    Q    R    S\n   6       15   9   5    2    10   3    4    12   1      16     13   8     18   14    19   11   17   7\nQ.4.2.\n\n                              Hmong                                       English\n\n                                                              lub hnub the sun\n\n                                                              txoj hlua the rope\n\n                                                              zaj nkauj   the song\n\nsau ntawv                                                                 the essay\n\ndaim teb                                                                  the field\n\nlub txiv hmab                                                             the grape\n\nQ.4.3.\n\nThe UK Linguistics Olympiad 2021\n                                  Round 2\n\nCommentary\nEach of the Hmong phrases is composed of two parts: a classifier followed by a noun. [2]\n\nThe classifiers in the problem are as follows: (max 14)\n\ndaim [1]              flat things [1]\nkua [1]               liquids [1]\nlub [1]               round things / general [1]\nphau [1]              piles, stacks [1]\ntsab [1]              letters, written things [1]\ntxoj [1]              long things [1]\nzaj [1]               spoken [1]\n\n\nSome nouns refer to only one thing (at least in the problem) e.g. kev means only road. Others, such\nas mis represent a broader concept, taking on different meanings depending on the classifier. [2]\n\nNouns can be combined to give compound nouns, where the first noun is the head/the word\nmodified/the main word; the resulting compound then combines with an appropriate classifier. [2]\n\n\n\nHere is a list of the pairings of Hmong and English phrases.\n\n\n\nHmong                 English\ndaim nplooj           the leaf\ndaim ntawv            the sheet of paper\nkua mis               the milk\nkua txiv hmab         the grape juice\nlub mis               the breast\nlub ntaws             the navel\nlub nyiaj             the coin\nlub txiv              the fruit\nphau khaub            the pile of clothes\nphau ntawv            the book\nphau nyiaj            the stack of bank notes\ntsab ntawv            the postal letter\ntsab xov              the message (written)\ntxoj hmab             the vine\ntxoj kev              the road\ntxoj kev thaj yeeb    the way of peace\ntxoj leeg             the nerves\n\nThe UK Linguistics Olympiad 2021\n                        Round 2\n\ntxoj ntaws    the umbilical cord\nzaj xov       the message (spoken)",
+    "answers": {}
+  }
 }

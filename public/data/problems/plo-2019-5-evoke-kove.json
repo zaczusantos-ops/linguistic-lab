@@ -7,8 +7,6 @@
   "type": "rosetta",
   "difficulty": "Advanced",
   "source_url": "https://olimpicos.net/plo/#2019",
-  "round": "Junior and Senior",
-  "problem_number": "5",
   "intro": "Given below are some sentences in Kove5 and their English translations.",
   "corpus": {
     "sourceLabel": "Kove",
@@ -85,28 +83,35 @@
     {
       "id": "t1",
       "label": "1",
-      "prompt": "Assignment 1: (8 marks) Translate the following sentences into Kove."
+      "prompt": "(8 marks) Translate the following sentences into Kove."
     },
     {
       "id": "t2",
-      "label": "a",
+      "label": "1.a",
       "prompt": "Neti ate a coconut."
     },
     {
       "id": "t3",
-      "label": "b",
+      "label": "1.b",
       "prompt": "I showed you five shell necklaces."
     },
     {
       "id": "t4",
-      "label": "c",
+      "label": "1.c",
       "prompt": "The pig bought coconuts from the children."
     },
     {
       "id": "t5",
-      "label": "d",
-      "prompt": "I saw the villages yesterday. Assignment 2: (12 marks) How are words or parts of words put together to form a valid Kove sentence? What are their meanings and functions? (Try to make your explanation fit all of the data. None of the given sentences should be an exception to your answer.) – Rujul Gandhi This is the end. We would like to hear your feedback about this exam! After the exam is over, please visit iBMvX++fTHQ722/#"
+      "label": "1.d",
+      "prompt": "I saw the villages yesterday."
+    },
+    {
+      "id": "t6",
+      "label": "2",
+      "prompt": "(12 marks) How are words or parts of words put together to form a valid Kove sentence? What are their meanings and functions? (Try to make your explanation fit all of the data. None of the given sentences should be an exception to your answer.) – Rujul Gandhi This is the end. We would like to hear your feedback about this exam! After the exam is over, please visit iBMvX++fTHQ722/# +FkyRN@b2MBQ`. Kove is an Austronesian language spoken by about 6,750 people in the West New Britain province of"
     }
   ],
+  "round": "Junior and Senior",
+  "problem_number": "5",
   "pdf_url": "https://olimpicos.net/files/plo/PLO_2019_Q5.pdf"
 }

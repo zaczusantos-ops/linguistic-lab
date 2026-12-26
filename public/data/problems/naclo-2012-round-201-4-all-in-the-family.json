@@ -7,37 +7,140 @@
   "type": "rosetta",
   "difficulty": "Intermediate",
   "source_url": "https://olimpicos.net/naclo/#2012",
-  "round": "Problems",
-  "problem_number": "4",
-  "intro": "[10 points] Many languages are related to each other for historical reasons. They may have a common ancestor or they may have borrowed words from each other. Linguists group languages into families and branches, based on their common ancestry. Here is a list of translations of the first article of the Universal Declaration of Human Rights in 17 languages: and conscience and should act towards one another in a spirit of brotherhood. sunt, quibus inter se concordiae studio est agendum. vestjo in bi morali ravnati drug z drugim kakor bratje. reont bevañ an eil gant egile en ur spered a genvreudeuriezh. san agir tanter per in uin spiert da fraternità. conștiinţă și trebuie să se comporte unii faţă de altele în spiritul fraternităţii. chydwybod, a dylai pawb ymddwyn y naill at y llall mewn ysbryd cymodlon.",
+  "intro": "[10 points] Many languages are related to each other for historical reasons. They may have a common ancestor or they may have borrowed words from each other. Linguists group languages into families and branches, based on their common ancestry. Here is a list of translations of the first article of the Universal Declaration of Human Rights in 17 languages: and conscience and should act towards one another in a spirit of brotherhood. sunt, quibus inter se concordiae studio est agendum. vestjo in bi morali ravnati drug z drugim kakor bratje. reont bevañ an eil gant egile en ur spered a genvreudeuriezh. san agir tanter per in uin spiert da fraternità. conștiinţă și trebuie să se comporte unii faţă de altele în spiritul fraternităţii. chydwybod, a dylai pawb ymddwyn y naill at y llall mewn ysbryd cymodlon. vienas kito atžvilgiu kaip broliai. sa cussèntzia e depent operare s'unu cun s'àteru cun ispìritu de fraternidade.",
   "corpus": {
     "sourceLabel": "All in the Family",
-    "targetLabel": "English / Gloss",
+    "targetLabel": "English / Notes",
     "entries": [
       {
         "id": "r-1",
-        "source": "YOUR NAME:",
-        "target": "REGISTRATION #"
+        "source": "D. All in the Family (1/3)",
+        "target": ""
       },
       {
         "id": "r-2",
-        "source": "YOUR NAME:",
-        "target": "REGISTRATION #"
+        "source": "A. (English) All human beings are born free and equal in dignity and rights. They are endowed with reason",
+        "target": ""
       },
       {
         "id": "r-3",
-        "source": "YOUR NAME:",
-        "target": "REGISTRATION #"
+        "source": "B. (Latin) Omnes homines dignitate et iure liberi et pares nascuntur, rationis et conscientiae participes",
+        "target": ""
       },
       {
         "id": "r-4",
-        "source": "2",
-        "target": "B"
+        "source": "C. Vsi ljudje se rodijo svobodni in imajo enako dostojanstvo in enake pravice. Obdarjeni so z razumom in",
+        "target": ""
       },
       {
         "id": "r-5",
-        "source": "7",
-        "target": "A"
+        "source": "D. Dieub ha par en o dellezegezh hag o gwirioù eo ganet an holl dud. Poell ha skiant zo dezho ha dleout a",
+        "target": ""
+      },
+      {
+        "id": "r-6",
+        "source": "E. Tuots umans naschan libers ed eguals in dignità e drets. Els sun dotats cun intellet e conscienza e des-",
+        "target": ""
+      },
+      {
+        "id": "r-7",
+        "source": "F. Toate fiinţele umane se nasc libere și egale în demnitate și în drepturi. Ele sunt înzestraţe cu raţiune și",
+        "target": ""
+      },
+      {
+        "id": "r-8",
+        "source": "G. Genir pawb yn rhydd ac yn gydradd â'i gilydd mewn urddas a hawliau. Fe'u cynysgaeddir â rheswm a",
+        "target": ""
+      },
+      {
+        "id": "r-9",
+        "source": "I. Totu sos èsseres umanos naschint lìberos e eguales in dinnidade e in deretos. Issos tenent sa resone e",
+        "target": ""
+      },
+      {
+        "id": "r-10",
+        "source": "J. Gizon-emakume guztiak aske jaiotzen dira, duintasun eta eskubide berberak dituztela; eta ezaguera eta",
+        "target": ""
+      },
+      {
+        "id": "r-11",
+        "source": "kontzientzia dutenez gero, elkarren artean senide legez jokatu beharra dute.",
+        "target": ""
+      },
+      {
+        "id": "r-12",
+        "source": "K. Kai rahvas roittahes vällinny da taza-arvozinnu omas arvos da oigevuksis. Jogahizele heis on annettu",
+        "target": ""
+      },
+      {
+        "id": "r-13",
+        "source": "mieli da omatundo da heil vältämättäh pidäy olla keskenäh, kui vellil.",
+        "target": ""
+      },
+      {
+        "id": "r-14",
+        "source": "(Continued on Next Page)",
+        "target": ""
+      },
+      {
+        "id": "r-15",
+        "source": "D. All in the Family (2/3)",
+        "target": ""
+      },
+      {
+        "id": "r-16",
+        "source": "L. Všetci ľudia sa rodia slobodní a sebe rovní , čo sa týka ich dostôjnosti a práv. Sú obdarení rozumom a",
+        "target": ""
+      },
+      {
+        "id": "r-17",
+        "source": "majú navzájom jednať v bratskom duchu.",
+        "target": ""
+      },
+      {
+        "id": "r-18",
+        "source": "cia trà elli di modu fraternu.",
+        "target": ""
+      },
+      {
+        "id": "r-19",
+        "source": "N. Saoláitear na daoine uile saor agus comhionann ina ndínit agus ina gcearta. Tá bauidh an réasúin agus",
+        "target": ""
+      },
+      {
+        "id": "r-20",
+        "source": "an choinsiasa acu agus dlíd iad féin d'iompar de mheon bhrthreachais i leith a chéile.",
+        "target": ""
+      },
+      {
+        "id": "r-21",
+        "source": "O. Visi cilvēki piedzimst brīvi un vienlīdzīgi savā pašcieņā un tiesībās. Viņi ir apveltīti ar saprātu un",
+        "target": ""
+      },
+      {
+        "id": "r-22",
+        "source": "sirdsapziņu, un viņiem jāizturas citam pret citu brālības garā.",
+        "target": ""
+      },
+      {
+        "id": "r-23",
+        "source": "P. Kaikki ihmiset syntyvät vapaina ja tasavertaisina arvoltaan ja oikeuksiltaan. Heille on annettu järki ja",
+        "target": ""
+      },
+      {
+        "id": "r-24",
+        "source": "omatunto, ja heidän on toimittava toisiaan kohtaan veljeyden hengessä.",
+        "target": ""
+      },
+      {
+        "id": "r-25",
+        "source": "Q. Wszyscy ludzie rodzą się wolni i równi pod względem swej godności i swych praw. Są oni obdarzeni",
+        "target": ""
+      },
+      {
+        "id": "r-26",
+        "source": "rozumem i sumieniem i powinni postępować wobec innych w duchu braterstwa.",
+        "target": ""
       }
     ]
   },
@@ -45,9 +148,16 @@
     {
       "id": "t1",
       "label": "1",
-      "prompt": "Solve the tasks in the Official Problem PDF and record your rules and translations here."
+      "prompt": "Your task it to identify similarities among these languages and group them into seven clusters (groups) of re- lated languages as sketched in the diagram below:"
+    },
+    {
+      "id": "t2",
+      "label": "D",
+      "prompt": "All in the Family (3/3) It is clear that the languages can be grouped together based on their similarities. We have already added Eng- lish and Latin to the boxes below. D-1 Fill the letters C-Q in the table below. Within each group (e.g., 1, 2, 4, 5…), the internal order of lan- guagguages doesn’t matter. E.g., you can enter either Y, X, Z or X, Z, Y in the entry for group 5. 2 B 7 A D-2 Which two groups (not languages) are farthest away from the rest and may not be related to the others"
     }
   ],
+  "round": "Problems",
+  "problem_number": "4",
   "pdf_url": "https://olimpicos.net/files/naclo/NACLO_2012_1_Q4.pdf",
   "solution_pdf_url": "https://olimpicos.net/files/naclo/NACLO_2012_1_S4.pdf"
 }

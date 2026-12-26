@@ -1,0 +1,138 @@
+{
+  "id": "uklo-archive-2026-r2-2-ese-ejja",
+  "title": "Ese Ejja",
+  "olympiad": "UKLO",
+  "year": 2026,
+  "language": "Ese Ejja",
+  "type": "kibuzi",
+  "difficulty": "Olympiad",
+  "source_url": "https://www.uklo.org/past-exam-papers/",
+  "intro": "Problem 5. Ese Ejja (25 marks) Ese Ejja is a Tacanan language spoken by around 1,700 people near the border between Bolivia and Peru. Below are some Ese Ejja verbs written in a simplified phonetic transliteration, along with their English translations. Note that ʃ, ɲ, w, y, and ’ are consonants. Adjacent vowels (e.g. aa) form separate syllables (that is, they are in hiatus). The symbol ʹ over a vowel indicates that the vowel is accented, meaning that it has a high pitch, length, and intensity.\n\nLanguage family: Pano-Tacanan | Author: Max Fisher-Ayres | UKLO official level/mean score: Round 2 [29%]",
+  "corpus": {
+    "sourceLabel": "Ese Ejja",
+    "targetLabel": "Translations (Scrambled)",
+    "sourceItems": [
+      {
+        "id": "s-1",
+        "text": "a’a metéxi"
+      }
+    ],
+    "targetItems": [
+      {
+        "id": "t-1",
+        "label": "A",
+        "text": "don’t be afraid!"
+      }
+    ]
+  },
+  "tasks": [
+    {
+      "id": "t1",
+      "label": "Q5.1",
+      "prompt": "Translate the following into English."
+    },
+    {
+      "id": "t2",
+      "label": "Q5.1.20",
+      "prompt": "íʃamyaɲa"
+    },
+    {
+      "id": "t3",
+      "label": "Q5.1.21",
+      "prompt": "iʃe’ákwe"
+    },
+    {
+      "id": "t4",
+      "label": "Q5.1.22",
+      "prompt": "towáahe"
+    },
+    {
+      "id": "t5",
+      "label": "Q5.2",
+      "prompt": "Below are some more Ese Ejja verbs and their English translations. Mark the accented vowel on each verb 23–28."
+    },
+    {
+      "id": "t6",
+      "label": "Q5.2.23",
+      "prompt": "bebokwe         roll it!"
+    },
+    {
+      "id": "t7",
+      "label": "Q5.2.26",
+      "prompt": "sipyaɲa       I weave it"
+    },
+    {
+      "id": "t8",
+      "label": "Q5.2.24",
+      "prompt": "oxahyaɲa        I spit it"
+    },
+    {
+      "id": "t9",
+      "label": "Q5.2.27",
+      "prompt": "taaahe        I will shout"
+    },
+    {
+      "id": "t10",
+      "label": "Q5.2.25",
+      "prompt": "tywapwa         I dug it (long ago)"
+    },
+    {
+      "id": "t11",
+      "label": "Q5.2.28",
+      "prompt": "ixyatʃana     watch out not to eat it!"
+    },
+    {
+      "id": "t12",
+      "label": "Q5.3",
+      "prompt": "Translate the following into Ese Ejja. In some cases, you should be unsure between two possible translations; give both. For each translation you give, mark the accented vowel."
+    },
+    {
+      "id": "t13",
+      "label": "Q5.3.29",
+      "prompt": "I will be afraid"
+    },
+    {
+      "id": "t14",
+      "label": "Q5.3.33",
+      "prompt": "don't go!"
+    },
+    {
+      "id": "t15",
+      "label": "Q5.3.30",
+      "prompt": "bury it!"
+    },
+    {
+      "id": "t16",
+      "label": "Q5.3.34",
+      "prompt": "I shout at it"
+    },
+    {
+      "id": "t17",
+      "label": "Q5.3.31",
+      "prompt": "watch out not to jump!"
+    },
+    {
+      "id": "t18",
+      "label": "Q5.3.35",
+      "prompt": "I will spit it"
+    },
+    {
+      "id": "t19",
+      "label": "Q5.3.32",
+      "prompt": "I get drunk"
+    },
+    {
+      "id": "t20",
+      "label": "Q5.4",
+      "prompt": "Explain your solution."
+    }
+  ],
+  "round": "R2 · Round 2",
+  "problem_number": "2",
+  "pdf_url": "https://www.uklo.org/wp-content/uploads/2026/03/Ese-Ejja.pdf",
+  "solution_pdf_url": "https://www.uklo.org/wp-content/uploads/2026/03/Ese-Ejja.pdf",
+  "solution": {
+    "notes": "2026 – Round 2\n\n Problem 5. Ese Ejja Answers\n   5.1   20. I take it up in my arms                     22. I will jump\n\n\n         21. wake it up!\n\n For Q5.2, mark the accent on the correct vowel. If you make a mistake, clearly cross through the\n printed word, and rewrite it with the correct accent.\n\n   23. bebókwe                                     26. sipyáɲa\n\n\n   24. óxahyaɲa                                    27. taáahe\n\n\n   25. tywapwá                                     28. ixyátʃana\n\n\n\n   5.3   29. métehe                                      33. a’a pokyáxi or a’a pokíxi\n\n\n         30. mókwe or mwákwe                             34. táaaɲa\n\n\n         31. towaátʃana                                  35. óxahyahe or óxahihe*\n\n\n         32. wówani\n\n\n     Max 23 + 18.5.\n\nQ 5.1 Max 3. 1 pt per correct answer.\n\nQ 5.2 Max 6. 1 pt per correct accent.\n\nQ 5.3 Max 14. For each: 1 pt if the correct translations are given; 1 pt if the translations given are\n      correctly accented. NB: these two marks are independent; for example, giving only one correct\n      translation for 30, or two translations for 29, with correct accent scores 0+1=1 pt.\n\nQ 5.4 Max 18.5. 5.5 pts for affixes and transitivity; 5.5 pts for accent in the present and future; 4 pts\n      for accent otherwise; 3.5 for vowel elision.\n\n2026 – Round 2\n\nProblem 5. Ese Ejja Commentary\n  • (a’a = NEG.IMP) + [ROOT]—[suffix]\n\n  • Accent placement is determined by the number of syllables in the root, the transitivity of the\n    verb, and the choice of suffix.\n\n      – For the suffixes -tʃana = apprehensive, -kwe = imperative, -me = potential, and -xi =\n        negative imperative: the accent falls on the final syllable of the root.\n      – For the suffix -apwá = remote past: the accent falls on the final syllable of the suffix.\n      – For the suffixes -he = future and -aɲa/-ani = present:\n           ∗ If the verb is intransitive, the accent falls on the penultimate syllable of the root.\n           ∗ If the verb is transitive and trisyllabic, the stress falls on the first syllable; else, if the\n             verb is transitive and mono- or disyllabic, the stress falls on the final syllable of the\n             root.\n\n\n                                             2-syllable                 3-syllable\n                            1 syllable\n                                          INTR.      TR.            INTR.          TR.\n                -kwe\n                  -xi\n                                               CVCV́–                   CVCVCV́–\n                 -me          CV́–\n               -tʃana\n                 -he\n                                         CV́CV–       CVCV́–    CVCV́CV–          CV́CVCV–\n             -aɲa /-ani\n               -apwá                     stress always on final syllable clitic\n\n\n                                         1-syllable    2-syllable    3-syllable\n                              -kwe\n                                -xi\n                                                       CVCV́–       CVCVCV́–\n                               -me\n                             -tʃana\n                          -he (INTR)\n                                            CV́–       CV́CV–       CVCV́CV–\n                              -ani\n                           -he (TR)\n                                                       CVCV́–       CV́CVCV–\n                              -aɲa\n                             -apwá       stress always on final syllable clitic\n\n           ∗ The present tense is -aɲa for transitive verbs, and -ani for intransitive verbs.\n…",
+    "answers": {}
+  }
+}

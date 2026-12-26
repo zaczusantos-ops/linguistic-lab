@@ -7,9 +7,7 @@
   "type": "rosetta",
   "difficulty": "Olympiad",
   "source_url": "https://olimpicos.net/iol/#2021",
-  "round": "Individual Contest",
-  "problem_number": "3",
-  "intro": "Problem 3 (20 points). Here are some sentences in English and their Kilivila translations:\n\nBibani navasi yena minasina tetala tau. Lekota dimdim mtona. Bikota gwadi magudiwena. Legisi waga makesiwena namwaya minana. Amtona tau lekalimati nayu bunukwa? Leyamatasi teyu tauwau nunumwaya. Bigisi kwetala vivila minawena nakabitam. Navila ka’ukwa lekotasi? Amakena waga legisesi gweguyau? Legisi dakuna makwena gwadi magudiwena gudimanabweta.",
+  "intro": "Problem 3 (20 points). Here are some sentences in English and their Kilivila translations:\n\nBibani navasi yena minasina tetala tau. Lekota dimdim mtona. Bikota gwadi magudiwena. Legisi waga makesiwena namwaya minana. Amtona tau lekalimati nayu bunukwa? Leyamatasi teyu tauwau nunumwaya. Bigisi kwetala vivila minawena nakabitam.",
   "corpus": {
     "sourceLabel": "Kilivila",
     "targetLabel": "Notes",
@@ -48,101 +46,103 @@
         "id": "r-7",
         "source": "That clever woman will see something.",
         "target": ""
-      },
-      {
-        "id": "r-8",
-        "source": "How many dogs arrived?",
-        "target": ""
-      },
-      {
-        "id": "r-9",
-        "source": "Which canoe did the chiefs see?",
-        "target": ""
-      },
-      {
-        "id": "r-10",
-        "source": "That beautiful child saw this stone.",
-        "target": ""
-      },
-      {
-        "id": "r-11",
-        "source": "How many things did those white men eat?",
-        "target": ""
-      },
-      {
-        "id": "r-12",
-        "source": "The clever chief killed one wild pig.",
-        "target": ""
-      },
-      {
-        "id": "r-13",
-        "source": "How many women will look after this man?",
-        "target": ""
       }
     ]
   },
   "tasks": [
     {
       "id": "t1",
+      "label": "8",
+      "prompt": "How many dogs arrived? Navila ka’ukwa lekotasi?"
+    },
+    {
+      "id": "t2",
+      "label": "9",
+      "prompt": "Which canoe did the chiefs see? Amakena waga legisesi gweguyau?"
+    },
+    {
+      "id": "t3",
+      "label": "10",
+      "prompt": "That beautiful child saw this stone. Legisi dakuna makwena gwadi magudiwena gudimanabweta."
+    },
+    {
+      "id": "t4",
+      "label": "11",
+      "prompt": "How many things did those white men eat? Kwevila lekamkwamsi dimdim mtosiwena?"
+    },
+    {
+      "id": "t5",
+      "label": "12",
+      "prompt": "The clever chief killed one wild pig. Lekalimati natala bunukwa nagasisi guyau tokabitam."
+    },
+    {
+      "id": "t6",
+      "label": "13",
+      "prompt": "How many women will look after this man? Navila vivila biyamatasi tau mtona?"
+    },
+    {
+      "id": "t7",
       "label": "a",
       "prompt": "Translate into English:"
     },
     {
-      "id": "t2",
+      "id": "t8",
       "label": "14",
       "prompt": "Navila vivila biyamata tomwaya mtona?"
     },
     {
-      "id": "t3",
+      "id": "t9",
       "label": "15",
       "prompt": "Bikamkwamsi kweyu vivila minasina."
     },
     {
-      "id": "t4",
+      "id": "t10",
       "label": "16",
       "prompt": "Amagudina gwadi lekota?"
     },
     {
-      "id": "t5",
+      "id": "t11",
       "label": "17",
       "prompt": "Tevila tauwau bigisesi gugwadi gudigasisi?"
     },
     {
-      "id": "t6",
+      "id": "t12",
       "label": "18",
       "prompt": "Legisesi ketala waga vivila minasiwena. One of these sentences has two possible translations. Give them both."
     },
     {
-      "id": "t7",
+      "id": "t13",
       "label": "b",
       "prompt": "Translate into Kilivila:"
     },
     {
-      "id": "t8",
+      "id": "t14",
       "label": "19",
       "prompt": "How many canoes did those old women see?"
     },
     {
-      "id": "t9",
+      "id": "t15",
       "label": "20",
       "prompt": "These four white men will look after this clever child."
     },
     {
-      "id": "t10",
+      "id": "t16",
       "label": "21",
       "prompt": "How many children will eat these pigs?"
     },
     {
-      "id": "t11",
+      "id": "t17",
       "label": "22",
       "prompt": "Which woman caught those beautiful fish?"
     },
     {
-      "id": "t12",
+      "id": "t18",
       "label": "23",
-      "prompt": "Two wild dogs saw that old man. △ !    Kilivila belongs to the Oceanic branch of the Austronesian family. It is spoken by approx. 20,000 people on the Trobriand islands of Papua New Guinea.                    —Samuel Ahmed Eighteenth International Linguistics Olympiad (2021)                                                                 4 Individual Contest Problems"
+      "prompt": "Two wild dogs saw that old man."
     }
   ],
+  "round": "Individual Contest",
+  "problem_number": "3",
   "pdf_url": "https://olimpicos.net/files/iol/IOL_2021_Q1-5.pdf",
   "solution_pdf_url": "https://olimpicos.net/files/iol/IOL_2021_S1-5.pdf"
 }

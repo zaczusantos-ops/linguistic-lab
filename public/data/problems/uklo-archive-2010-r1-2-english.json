@@ -1,0 +1,31 @@
+{
+  "id": "uklo-archive-2010-r1-2-english",
+  "title": "English",
+  "olympiad": "UKLO",
+  "year": 2010,
+  "language": "English",
+  "type": "rosetta",
+  "difficulty": "Foundation",
+  "source_url": "https://www.uklo.org/past-exam-papers/",
+  "intro": "2010\n\nQuestion 2: Gelda’s House of Gelbelgarg (10 marks) Learners of a foreign languages (and computers for that matter) often come across words that they don’t know. Sometimes you can’t do much more than guess what they mean, but more often there are various clues in the surrounding text that can tell you a lot about the “unknown” words, as this problem illustrates. On the next page we reproduce a website where customers have rated their most recent experience at Gelda’s House of Gelbelgarg, a new ethnic restaurant in the city centre. Even if you’ve never heard of any of the dishes mentioned, you should still be able to work out some things about them…\n\n2.1 (8 marks). The restaurant review mentions the following words that you have probably never come across before:\n\nbolger, färsel-försel, flebba, gelbelgarg, göngerplose, gorse-weebel, meembel, rolse\n\nUse the reviews to guess what kind of thing each word refers to: • A for individual, discrete food items. • B for liquids, or masses of uncountably small things. • C for containers or measurements.\n\n2.2 (2 marks) Name something you would find in an English restaurant menu which would fit into type A, and another one for type B. (They could be your guess at what kind of thing two of the above are, but they don’t have to be.)\n\nLanguage family: Indo-European, Germanic | Author: Cindy Schneider | UKLO official level/mean score: Foundation_ [No Data]",
+  "corpus": {
+    "sourceLabel": "English",
+    "targetLabel": "English / Notes",
+    "entries": []
+  },
+  "tasks": [
+    {
+      "id": "t1",
+      "label": "1",
+      "prompt": "2.1 bolger färsel- flebba gelbelgarg göngerplose gorse- meembel rolse försel weebel 2.2 2010 Gelda’s House of Gelbelgarg  based on 18 reviews 138 Euclid Ave. Neighbourhood: City centre Category: Ethnic, Specialty Price Range: ££ Hours: Mon-Fri. 10:00 a.m. - 9:00 p.m. Sat. 10:30 a.m. - 11:00 p.m. mosfel2 A hidden gem in the City Centre! Get the färsel- Food "
+    }
+  ],
+  "round": "R1 · Foundation",
+  "problem_number": "2",
+  "pdf_url": "https://www.uklo.org/wp-content/uploads/2022/09/2010.2-English.pdf",
+  "solution_pdf_url": "https://www.uklo.org/wp-content/uploads/2022/09/2010.2-English.pdf",
+  "solution": {
+    "notes": "2010\n\nSolutions\n\n 2.1   bolger   färsel-   flebba   gelbelgarg göngerplose gorse-     meembel rolse\n                försel                                    weebel\n       B        A         C        A         A             B         B          C\n\n 2.2   Type A: [Accept any food name which     Type B: [Accept any food name which\n       combines with a(n), e.g. sausage,       combines in the singular with some –\n       cake; in fact, virtually any food!]     e.g. soup, cake; in fact, virtually any\n                                               food!]",
+    "answers": {}
+  }
+}

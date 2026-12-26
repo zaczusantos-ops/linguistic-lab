@@ -1,0 +1,66 @@
+{
+  "id": "uklo-archive-2016-r1-7-estonian",
+  "title": "Estonian",
+  "olympiad": "UKLO",
+  "year": 2016,
+  "language": "Estonian",
+  "type": "rosetta",
+  "difficulty": "Advanced",
+  "source_url": "https://www.uklo.org/past-exam-papers/",
+  "intro": "Problem 7. Estonian (20 marks) As you might expect, Estonian is the official language of Estonia, a small country in Northern Europe with somewhat over a million inhabitants. It lies just across the Baltic Sea from Finland, where the national language is closely related to Estonian; but these two languages are unrelated to the Indo- European languages that surround them such as Russian and Swedish.\n\nThe table below shows various inflected forms that an Estonian noun can take. The names of these forms aren’t important, but ‘genitive’, ‘partitive’, ‘nominative’ and ‘adessive’ are examples of ‘cases’, comparable with the difference in English between I and me or between we and us.\n\na              b            c              d              e              f             g\n\n#    meaning        Genitive     Partitive      Adessive       Nominative     Genitive      Adessive singular     singular       singular       plural         plural        plural\n\n1    'house'        maja         maja           majal          majad          majade        majadel\n\n2    'nest'         pesa         pesa           pesal          pesad          pesade        pesadel\n\n3    'singer'       laulja       laulja         lauljal        lauljad        lauljate      lauljatel\n\n4    'restaurant'   söökla       sööklat        sööklal        sööklad        sööklate      sööklatel\n\n5    'name'         nime         nime           nimel          nimed          nimede        nimedel\n\n6    'ice'          jää          jääd           jääl           jääd           jääde         jäädel\n\n7    'summer'       suve         suve           suvel          suved          suvede        suvedel\n\n8    'white'        valge        valget         valgel         valged         valgete       valgetel\n\n9    'sister'       õe           õde            õdel           õed            õdede         õdedel\n\n10 'road'           tee          teed           teel           teed           teede         teedel\n\n11 'big'            suur         suurt          suurel         suured         suurte        suurtel\n\n12 'yellow'         kollase      kollaset       kollasel       kollased       kollaste      kollastel\n\n13 'man'            mehe         meest          mehel          mehed          meeste        meestel\n\n14 'bean'           oa           uba            oal            oad            ubade         ubadel\n\n15 'reason'        …",
+  "corpus": {
+    "sourceLabel": "Estonian",
+    "targetLabel": "Translation",
+    "entries": [
+      {
+        "id": "r-1",
+        "source": "18 ‘moon’",
+        "target": "kuud",
+        "note": "kuul"
+      },
+      {
+        "id": "r-2",
+        "source": "19 ‘human’",
+        "target": "inimese",
+        "note": "inimeste"
+      },
+      {
+        "id": "r-3",
+        "source": "20 ‘fish’",
+        "target": "kala",
+        "note": "kalad"
+      }
+    ]
+  },
+  "tasks": [
+    {
+      "id": "t1",
+      "label": "7.1",
+      "prompt": "The table contains four mistakes. Find them, and provide a correct form for each. row+column incorrect form correct form (e.g. 1a)"
+    },
+    {
+      "id": "t2",
+      "label": "2",
+      "prompt": "Fill in the blanks in the bottom three lines of the first table, repeated below for convenience: 18 ‘moon’ kuud kuul 19 ‘human’ inimese inimeste 20 ‘fish’ kala kalad"
+    },
+    {
+      "id": "t3",
+      "label": "2.7.",
+      "prompt": "Estonian (20 marks) As you might expect, Estonian is the official language of Estonia, a small country in Northern Europe with somewhat over a million inhabitants. It lies just across the Baltic Sea from Finland, where the national language is closely related to Estonian; but these two languages are unrelated to the Indo- European languages that surround them such as Russian and Swedish. The table below shows various inflected forms that an Estonian noun can take. The names of these"
+    },
+    {
+      "id": "t4",
+      "label": "7.1",
+      "prompt": "The table contains four mistakes. Find them, and provide a correct form for each. row+column incorrect form correct form (e.g. 1a) 3c laulja lauljat 9d õdel õel 11b suur suure 12c kollaset kollast"
+    },
+    {
+      "id": "t5",
+      "label": "2",
+      "prompt": "Fill in the blanks in the bottom three lines of the first table, repeated below for convenience: 18 ‘moon’ kuu kuud kuul kuud kuude kuudel 19 ‘human’ inimese inimest inimesel inimesed inimeste inimestel 20 ‘fish’ kala kala kalal kalad kalade kaladel Scoring: One point for each completely correct word. No half marks. (max 8+12 = 20)"
+    }
+  ],
+  "round": "R1 · Intermediate, Advanced",
+  "problem_number": "7",
+  "pdf_url": "https://www.uklo.org/wp-content/uploads/2022/05/2016_7.-Estonian.pdf",
+  "solution_pdf_url": "https://www.uklo.org/wp-content/uploads/2022/05/2016_7.-Estonian.pdf"
+}

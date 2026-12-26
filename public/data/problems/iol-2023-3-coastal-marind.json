@@ -7,8 +7,6 @@
   "type": "rosetta",
   "difficulty": "Olympiad",
   "source_url": "https://olimpicos.net/iol/#2023",
-  "round": "Individual Contest",
-  "problem_number": "3",
   "intro": "Problem 3 (20 points). Here are some sentences in Coastal Marind and their English trans- lations:\n\nThe following verbs have a grammatical difference from the verbs above:",
   "corpus": {
     "sourceLabel": "Coastal Marind",
@@ -100,34 +98,66 @@
     {
       "id": "t1",
       "label": "a",
-      "prompt": "Translate into English:                 (b) Translate into Coastal Marind:"
+      "prompt": "Translate into English:"
     },
     {
       "id": "t2",
-      "label": "18",
-      "prompt": "e-ɣuyanah                              23. He floated to the surface."
+      "label": "b",
+      "prompt": "Translate into Coastal Marind:"
     },
     {
       "id": "t3",
-      "label": "19",
-      "prompt": "ba-ihwin                               24. Aw, yousg returned."
+      "label": "18",
+      "prompt": "e-ɣuyanah"
     },
     {
       "id": "t4",
-      "label": "20",
-      "prompt": "nambum-kisaɣah                         25. Oh, I silenced him!"
+      "label": "23",
+      "prompt": "He floated to the surface."
     },
     {
       "id": "t5",
-      "label": "21",
-      "prompt": "bat-ɣadawn                             26. He really chased us away."
+      "label": "19",
+      "prompt": "ba-ihwin"
     },
     {
       "id": "t6",
+      "label": "24",
+      "prompt": "Aw, yousg returned."
+    },
+    {
+      "id": "t7",
+      "label": "20",
+      "prompt": "nambum-kisaɣah"
+    },
+    {
+      "id": "t8",
+      "label": "25",
+      "prompt": "Oh, I silenced him!"
+    },
+    {
+      "id": "t9",
+      "label": "21",
+      "prompt": "bat-ɣadawn"
+    },
+    {
+      "id": "t10",
+      "label": "26",
+      "prompt": "He really chased us away."
+    },
+    {
+      "id": "t11",
       "label": "22",
-      "prompt": "ubamum-kolewn                          27. Youpl really spat on us in vain. △ !    The Coastal Marind language belongs to the Anim family. It is spoken by approx. 8,000 people in the South Papua province of Indonesia. ɣ and y are consonants. In the Coastal Marind verb forms, a hyphen (-) is used to separate two halves of a verb that are pronounced as if they were separate words. —David Hultman (Consultant: Bruno Olsson)"
+      "prompt": "ubamum-kolewn"
+    },
+    {
+      "id": "t12",
+      "label": "27",
+      "prompt": "Youpl really spat on us in vain."
     }
   ],
+  "round": "Individual Contest",
+  "problem_number": "3",
   "pdf_url": "https://olimpicos.net/files/iol/IOL_2023_Q1-5.pdf",
   "solution_pdf_url": "https://olimpicos.net/files/iol/IOL_2023_S1-5.pdf"
 }

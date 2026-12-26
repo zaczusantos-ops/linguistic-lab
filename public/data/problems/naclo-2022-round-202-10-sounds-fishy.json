@@ -7,37 +7,132 @@
   "type": "rosetta",
   "difficulty": "Intermediate",
   "source_url": "https://olimpicos.net/naclo/#2022",
-  "round": "Problems",
-  "problem_number": "10",
-  "intro": "As a child learns to talk, they “acquire” the sound system of their language bit by bit, with some speech sounds appearing later than others. Unfortunately, some children have difficulties during this process, and may be referred to a speech therapist. One of the first things a therapist does is try to assess the state of the child’s sound “system”, and they sometimes do this by administering an “articulation test” in which the child is asked to name pictures and in this way pronounce a set of words specifically chosen to profile the child’s sound system. Here are some examples slightly adapted from a genuine case: Scott, a 4-year-old British boy. Each example contains the target word (the word being pronounced) and Scott’s pronunciation (see below the tables for an explanation of the unfamiliar symbols). Note that, in this particular case, we are not interested in the vowels, which are all pronounced “correctly”. Target          Pronunciation         Target           Pronunciation         Target          Pronunciation church          dɜ:x                  Christmas        gixməx                plane           bein",
+  "intro": "As a child learns to talk, they “acquire” the sound system of their language bit by bit, with some speech sounds appearing later than others. Unfortunately, some children have difficulties during this process, and may be referred to a speech therapist. One of the first things a therapist does is try to assess the state of the child’s sound “system”, and they sometimes do this by administering an “articulation test” in which the child is asked to name pictures and in this way pronounce a set of words specifically chosen to profile the child’s sound system. Here are some examples slightly adapted from a genuine case: Scott, a 4-year-old British boy. Each example contains the target word (the word being pronounced) and Scott’s pronunciation (see below the tables for an explanation of the unfamiliar symbols). Note that, in this particular case, we are not interested in the vowels, which are all pronounced “correctly”. Target          Pronunciation         Target           Pronunciation         Target          Pronunciation church          dɜ:x                  Christmas        gixməx                plane           bein teeth           di:x                  pencil           penduw                spoon           pu:n fish            pix                   flower           bauwə                 toothbrush      du:xbux",
   "corpus": {
     "sourceLabel": "Sounds Fishy",
-    "targetLabel": "English / Gloss",
+    "targetLabel": "English / Notes",
     "entries": [
       {
         "id": "r-1",
-        "source": "(a) little",
-        "target": "(b) friends"
+        "source": "(J) Sounds Fishy (1/2) [5 Points]",
+        "target": ""
       },
       {
         "id": "r-2",
-        "source": "(c) please",
-        "target": "(d) chunky"
+        "source": "yellow          jewou                 smoke            hmouk                 birthday        bɜ:xdei",
+        "target": ""
       },
       {
         "id": "r-3",
-        "source": "(e) quiz",
-        "target": "(f) smash"
+        "source": "stamps          danx                  sneeze           hni:ɣ                 loose           wu:x",
+        "target": ""
+      },
+      {
+        "id": "r-4",
+        "source": "queen           gi:n                  wings            wiŋɣ                  feather         peɣə",
+        "target": ""
+      },
+      {
+        "id": "r-5",
+        "source": "clouds          gauɣ                  very             bewi                  elephant        ewipənt",
+        "target": ""
+      },
+      {
+        "id": "r-6",
+        "source": "soldier         douɣə                 sugar            dugə                  bottle          boɁu",
+        "target": ""
+      },
+      {
+        "id": "r-7",
+        "source": "thumb           dum                   monkey           munɁi                 string          diŋg",
+        "target": ""
+      },
+      {
+        "id": "r-8",
+        "source": "Pronunciation guide:",
+        "target": ""
+      },
+      {
+        "id": "r-9",
+        "source": "Ɂ is pronounced like the middle sound in “uh-oh”; x like the “ch” in “Bach”; ɣ like x but with vocal cords",
+        "target": ""
+      },
+      {
+        "id": "r-10",
+        "source": "vibrating; j like the “y” in “yes”; ŋ like the last sound in “sing”.",
+        "target": ""
+      },
+      {
+        "id": "r-11",
+        "source": "All transcriptions of vowel sounds are the same as the adult target. ə and ɜ are vowel sounds. The symbol :",
+        "target": ""
+      },
+      {
+        "id": "r-12",
+        "source": "“birthday”, etc.",
+        "target": ""
       }
     ]
   },
   "tasks": [
     {
       "id": "t1",
-      "label": "1",
-      "prompt": "Solve the tasks in the Official Problem PDF and record your rules and translations here."
+      "label": "J1",
+      "prompt": "How would you predict that Scott would pronounce the following words? (Your answers should include vowels, but you will not be graded on the specific vowels that you use.)"
+    },
+    {
+      "id": "t2",
+      "label": "J1.a",
+      "prompt": "little"
+    },
+    {
+      "id": "t3",
+      "label": "J1.b",
+      "prompt": "friends"
+    },
+    {
+      "id": "t4",
+      "label": "J1.c",
+      "prompt": "please"
+    },
+    {
+      "id": "t5",
+      "label": "J1.d",
+      "prompt": "chunky"
+    },
+    {
+      "id": "t6",
+      "label": "J1.e",
+      "prompt": "quiz"
+    },
+    {
+      "id": "t7",
+      "label": "J1.f",
+      "prompt": "smash"
+    },
+    {
+      "id": "t8",
+      "label": "J1.g",
+      "prompt": "shrimps"
+    },
+    {
+      "id": "t9",
+      "label": "J2",
+      "prompt": "What do you think Scott is saying here? Give one likely interpretation for each."
+    },
+    {
+      "id": "t10",
+      "label": "J2.a",
+      "prompt": "danɁ ju bewi mux"
+    },
+    {
+      "id": "t11",
+      "label": "J2.b",
+      "prompt": "wox jo: hanɣ an bux jo: di:x"
     }
   ],
+  "round": "Problems",
+  "problem_number": "10",
   "pdf_url": "https://olimpicos.net/files/naclo/NACLO_2022_2_Q10.pdf",
   "solution_pdf_url": "https://olimpicos.net/files/naclo/NACLO_2022_2_S10.pdf"
 }

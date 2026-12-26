@@ -7,9 +7,7 @@
   "type": "kibuzi",
   "difficulty": "Intermediate",
   "source_url": "https://olimpicos.net/naclo/#2021",
-  "round": "Problems",
-  "problem_number": "3",
-  "intro": "In the left column below appear sentences in Waama, or Yoabu, a Gur language of Benin spoken by roughly 50,000 people. These sentences appear in the writing system of the language. You do not need to know how the writing system’s letters are pronounced to solve this problem. In the right column below, the translations of these sentences in English appear in a scrambled order. C1. Match sentences 1-15 to their English translations. C2. One of the verbs you encountered in the sentences in the left column above would be used by speakers of this language in all 4 sentences below, each of which is translated into English. Which of the verbs you encountered above is that verb? The verb is C3. Translate the following English sentences into Waama: (a) The children gathered under the house. (b) I sold my car.",
+  "intro": "In the left column below appear sentences in Waama, or Yoabu, a Gur language of Benin spoken by roughly 50,000 people. These sentences appear in the writing system of the language. You do not need to know how the writing system’s letters are pronounced to solve this problem. In the right column below, the translations of these sentences in English appear in a scrambled order.",
   "corpus": {
     "sourceLabel": "Waama",
     "targetLabel": "Translations (Scrambled)",
@@ -73,22 +71,6 @@
       {
         "id": "s-15",
         "text": "15. N kɔɔka taka Yooto yete."
-      },
-      {
-        "id": "s-16",
-        "text": "N tokore verb"
-      },
-      {
-        "id": "s-17",
-        "text": "Yaama verb"
-      },
-      {
-        "id": "s-18",
-        "text": "O beere verb"
-      },
-      {
-        "id": "s-19",
-        "text": "Yima verb"
       }
     ],
     "targetItems": [
@@ -166,36 +148,73 @@
         "id": "t-15",
         "label": "O",
         "text": "O. The child sold the hen."
-      },
-      {
-        "id": "t-16",
-        "label": "P",
-        "text": "‘My shirt is torn.’"
-      },
-      {
-        "id": "t-17",
-        "label": "Q",
-        "text": "‘The matter is settled.’"
-      },
-      {
-        "id": "t-18",
-        "label": "R",
-        "text": "‘He lost his fame.’"
-      },
-      {
-        "id": "t-19",
-        "label": "S",
-        "text": "‘The water is frozen.’"
       }
     ]
   },
   "tasks": [
     {
       "id": "t1",
-      "label": "1",
-      "prompt": "Solve the tasks in the Official Problem PDF and record your rules and translations here."
+      "label": "C1",
+      "prompt": "Match sentences 1-15 to their English translations."
+    },
+    {
+      "id": "t2",
+      "label": "C1.14",
+      "prompt": "15."
+    },
+    {
+      "id": "t3",
+      "label": "C2",
+      "prompt": "One of the verbs you encountered in the sentences in the left column above would be used by speakers of this language in all 4 sentences below, each of which is translated into English. Which of the verbs you encountered above is that verb? N tokore verb ‘My shirt is torn.’ Yaama verb ‘The matter is settled.’ O beere verb ‘He lost his fame.’ Yima verb ‘The water is frozen.’ The verb is"
+    },
+    {
+      "id": "t4",
+      "label": "C2.C",
+      "prompt": "Versatile Verb (2/2) [10 Points]"
+    },
+    {
+      "id": "t5",
+      "label": "C3",
+      "prompt": "Translate the following English sentences into Waama:"
+    },
+    {
+      "id": "t6",
+      "label": "C3.a",
+      "prompt": "The children gathered under the house."
+    },
+    {
+      "id": "t7",
+      "label": "C3.b",
+      "prompt": "I sold my car."
+    },
+    {
+      "id": "t8",
+      "label": "C3.c",
+      "prompt": "Her friend played in the rain."
+    },
+    {
+      "id": "t9",
+      "label": "C4",
+      "prompt": "Translate the following Waama sentences into English:"
+    },
+    {
+      "id": "t10",
+      "label": "C4.a",
+      "prompt": "Ba kɔɔsi ti kɔɔsu."
+    },
+    {
+      "id": "t11",
+      "label": "C4.b",
+      "prompt": "N susu kpi."
+    },
+    {
+      "id": "t12",
+      "label": "C4.c",
+      "prompt": "Maari daaso fa faa."
     }
   ],
+  "round": "Problems",
+  "problem_number": "3",
   "pdf_url": "https://olimpicos.net/files/naclo/NACLO_2021_1_Q3.pdf",
   "solution_pdf_url": "https://olimpicos.net/files/naclo/NACLO_2021_1_S3.pdf"
 }

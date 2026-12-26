@@ -7,9 +7,7 @@
   "type": "rosetta",
   "difficulty": "Intermediate",
   "source_url": "https://olimpicos.net/hklo/#2022",
-  "round": "Problems",
-  "problem_number": "3",
-  "intro": "Problem 3 (25 points). Here are some words written in Arabic and transcribed in different Arabic dialects in the Arabizi system, together with their English translation: Arabic script   N. Levantine    Sudanese     Tunisian    Moroccan     Translation ‫ضباب‬            9’abaab      9’abaab                    9’bab          fog ‫ريشة‬            reeche                     reecha       richa        feather ‫خاف‬                 7’aaf      7’aaf        7’aaf        7’af        to fear ‫شم‬                 cham       $am         cham                      to smell ‫ثﻼثة‬            talaate       talaata     thlaatha       tlata        three ‫قديم‬            2adeem        gadeem       8deem        8dim           old ‫قليل‬                2aleel     galeel                    8lil          few ‫قمر‬            2amar         gamar                      8mr          moon ‫بصق‬                 ba9a2      basag        b9a8         b98         to spit",
+  "intro": "Problem 3 (25 points). Here are some words written in Arabic and transcribed in different Arabic dialects in the Arabizi system, together with their English translation: Arabic script   N. Levantine    Sudanese     Tunisian    Moroccan     Translation ‫ضباب‬            9’abaab      9’abaab                    9’bab          fog ‫ريشة‬            reeche                     reecha       richa        feather ‫خاف‬                 7’aaf      7’aaf        7’aaf        7’af        to fear ‫شم‬                 cham       $am         cham                      to smell ‫ثﻼثة‬            talaate       talaata     thlaatha       tlata        three ‫قديم‬            2adeem        gadeem       8deem        8dim           old ‫قليل‬                2aleel     galeel                    8lil          few ‫قمر‬            2amar         gamar                      8mr          moon ‫بصق‬                 ba9a2      basag        b9a8         b98         to spit ‫قريب‬            gareeb        gareeb       8reeb         8rib         near ‫أبو‬                          aboo         bou          bou          father",
   "corpus": {
     "sourceLabel": "Arabic Dialects",
     "targetLabel": "English / Gloss",
@@ -110,9 +108,11 @@
     {
       "id": "t1",
       "label": "a",
-      "prompt": "Fill in the blanks. △ !    The Arabic chat alphabet (Arabizi) is an informal Romanization method commonly used on social media for various colloquial varieties of Arabic. Arabic is a Semitic language spoken by approx. 520 million speakers, with various varieties such as Northern Levantine (spoken in Syria and Lebanon), Sudanese (Sudan), Tunisian (Tunisia), and Moroccan (Morocco). —Tung-Le Pan"
+      "prompt": "Fill in the blanks."
     }
   ],
+  "round": "Problems",
+  "problem_number": "3",
   "pdf_url": "https://olimpicos.net/files/hklo/HKLO_2022_Q3.pdf",
   "solution_pdf_url": "https://olimpicos.net/files/hklo/HKLO_2022_S3.pdf"
 }

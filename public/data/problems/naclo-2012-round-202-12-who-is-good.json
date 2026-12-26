@@ -3,15 +3,13 @@
   "title": "Who is good?",
   "olympiad": "NACLO",
   "year": 2012,
-  "language": "Who is good?",
+  "language": "Luiseño",
   "type": "kibuzi",
   "difficulty": "Intermediate",
   "source_url": "https://olimpicos.net/naclo/#2012",
-  "round": "Problems",
-  "problem_number": "12",
-  "intro": "(5 points) Luiseño is a Uto-Aztecan language1 spoken in southern California. Although it has only about 30 or 40 first- language speakers now, there is an active campaign to teach it to children. It has no standard written form, and is not widely used in writing except in schools. One way to represent it is to use the International Pho- netic Alphabet, as in the following examples. The pronunciations don’t matter for the problem, but you may like to know that: [ʔʔ] is a glottal stop, the sound in the middle of “uh-oh”. [q] is like a k but made further back in the mouth. [ʃʃ] is a ‘sh’ sound as in ‘shout’ [j] is a ‘y’ sound as in ‘yellow’. [ʂʂ] is like an ‘s’, but made with the tongue-tip curled back. [x] is a ‘ch’ sound as in Scottish ‘loch’ or German ‘Bach’.",
+  "intro": "(5 points)\n\nLuiseño is a Uto-Aztecan language1 spoken in southern California. Although it has only about 30 or 40 first- language speakers now, there is an active campaign to teach it to children. It has no standard written form, and is not widely used in writing except in schools. One way to represent it is to use the International Pho- netic Alphabet, as in the following examples. The pronunciations don’t matter for the problem, but you may like to know that: [ʔʔ] is a glottal stop, the sound in the middle of “uh-oh”. [q] is like a k but made further back in the mouth. [ʃʃ] is a ‘sh’ sound as in ‘shout’ [j] is a ‘y’ sound as in ‘yellow’. [ʂʂ] is like an ‘s’, but made with the tongue-tip curled back. [x] is a ‘ch’ sound as in Scottish ‘loch’ or German ‘Bach’. [ŋ] is the nasal ‘n’ sound that we make before ‘g,’ as in ‘finger’.",
   "corpus": {
-    "sourceLabel": "Who is good?",
+    "sourceLabel": "Luiseño",
     "targetLabel": "Translations (Scrambled)",
     "sourceItems": [
       {
@@ -69,9 +67,31 @@
     {
       "id": "t1",
       "label": "1",
-      "prompt": "Solve the tasks in the Official Problem PDF and record your rules and translations here."
+      "prompt": "L. Who is good? (3/3)"
+    },
+    {
+      "id": "t2",
+      "label": "2",
+      "prompt": "L-1 Translate the following into English:"
+    },
+    {
+      "id": "t3",
+      "label": "3",
+      "prompt": "L-2 Translate the following into Luiseño, however, use vertical lines to represent word spaces, e.g. a|b."
+    },
+    {
+      "id": "t4",
+      "label": "4",
+      "prompt": "1. ‘Is the teacher a liar?’"
+    },
+    {
+      "id": "t5",
+      "label": "5",
+      "prompt": "4. ‘Who is good?’"
     }
   ],
+  "round": "Problems",
+  "problem_number": "12",
   "pdf_url": "https://olimpicos.net/files/naclo/NACLO_2012_2_Q12.pdf",
   "solution_pdf_url": "https://olimpicos.net/files/naclo/NACLO_2012_2_S12.pdf"
 }

@@ -7,9 +7,7 @@
   "type": "rosetta",
   "difficulty": "Intermediate",
   "source_url": "https://olimpicos.net/naclo/#2025",
-  "round": "Problems",
-  "problem_number": "6",
-  "intro": "A chatbot is a computer program that is designed to have conversations with people. NacloCorp has recently developed a chatbot, and it is your job to test it out. First, you ask NacloChat to decode five sentences written in a cipher, where each letter has been replaced by a different letter. The table below shows what you found, but some cells in the table are blank. ELLZ JFBS LZZJW F1. Fill in the blanks a. to g. in the table above. Hints: - The same cipher has been used in all five sentences. For example, if Q stands for m in the first sentence, it will stand for m in all other sentences too. - In each of the five sentences, NacloChat got exactly one letter wrong. Next, you ask NacloChat to form acronyms from the names of several organizations. An acronym is created",
+  "intro": "A chatbot is a computer program that is designed to have conversations with people. NacloCorp has recently developed a chatbot, and it is your job to test it out. First, you ask NacloChat to decode five sentences written in a cipher, where each letter has been replaced by a different letter. The table below shows what you found, but some cells in the table are blank. ELLZ JFBS LZZJW",
   "corpus": {
     "sourceLabel": "Not Quite Right",
     "targetLabel": "English / Gloss",
@@ -49,10 +47,27 @@
   "tasks": [
     {
       "id": "t1",
-      "label": "1",
-      "prompt": "Solve the tasks in the Official Problem PDF and record your rules and translations here."
+      "label": "F1",
+      "prompt": "Fill in the blanks a. to g. in the table above. Hints: - The same cipher has been used in all five sentences. For example, if Q stands for m in the first sentence, it will stand for m in all other sentences too. - In each of the five sentences, NacloChat got exactly one letter wrong. Next, you ask NacloChat to form acronyms from the names of several organizations. An acronym is created by combining the first letters from all the words in a sequence of words. The table on the next page shows"
+    },
+    {
+      "id": "t2",
+      "label": "2",
+      "prompt": "what you find."
+    },
+    {
+      "id": "t3",
+      "label": "F2",
+      "prompt": "Fill in the blanks h. to l. in the table on the next page. Hints: - There is one case where NacloChat gets the right answer. In all other cases, it gets exactly one letter wrong. - The “Organization” column is provided for fun, but it is not necessary for solving the problem. Organization Correct answer NacloChat’s answer Waiting Room Enthusiasts Network WREN WHEN Architects Building Office Units Near Deserts ABOUND AROUND"
+    },
+    {
+      "id": "t4",
+      "label": "F3",
+      "prompt": "Below are some questions about three of the cases that NacloChat answered incorrectly. For each one, select the correct letter (A or B) by filling in the bubble to the left of your choice. Note: To save some space, we are not providing the lists that were given to NacloChat — we are just saying how long each list was. 1.When the length of the list was 91, what number did NacloChat produce? A. 90 B. 92 2.When the length of the list was 59, what number did NacloChat produce? A. 58 B. 60"
     }
   ],
+  "round": "Problems",
+  "problem_number": "6",
   "pdf_url": "https://olimpicos.net/files/naclo/NACLO_2025_1_Q6.pdf",
   "solution_pdf_url": "https://olimpicos.net/files/naclo/NACLO_2025_1_S6.pdf"
 }

@@ -7,9 +7,7 @@
   "type": "numerals",
   "difficulty": "Intermediate",
   "source_url": "https://olimpicos.net/naclo/#2020",
-  "round": "Problems",
-  "problem_number": "5",
-  "intro": "Breton is a language spoken by approximately 200,000 people in Brittany, France. Part of the Celtic family of the Indo-European languages, it is distantly related to English, as well as other European languages such as French and Russian. Below are some equations in Breton: E1. Fill in the gaps in the following equations. E2. As well as an interesting numbering system, Breton has an unusual method of forming the plurals of some nouns, which is partly connected to the numbering system. Here are three plural nouns in Breton: which of them means “(one person’s) eyes”? Circle the word. E3. An “irregular” number in the Breton system is triwec’h. It represents a number between 10 and 20. Which one? Number:",
+  "intro": "Breton is a language spoken by approximately 200,000 people in Brittany, France. Part of the Celtic family of the Indo-European languages, it is distantly related to English, as well as other European languages such as French and Russian. Below are some equations in Breton:",
   "corpus": {
     "kind": "equations",
     "entries": [
@@ -52,32 +50,63 @@
       {
         "id": "n-10",
         "expression": "daouzek × pemp = tri-ugent"
-      },
-      {
-        "id": "n-11",
-        "expression": "a.   pevar-ugent ÷ pemp = _______________________________"
-      },
-      {
-        "id": "n-12",
-        "expression": "b.   pemp ha hanter kant − daouzek = _______________________________"
-      },
-      {
-        "id": "n-13",
-        "expression": "c.   nav warn ugent + _______________________________ = tri ha daou-ugent"
-      },
-      {
-        "id": "n-14",
-        "expression": "d.   kant ÷ _______________________________ = pemp"
       }
     ]
   },
   "tasks": [
     {
       "id": "t1",
-      "label": "1",
-      "prompt": "Solve the tasks in the Official Problem PDF and record your rules and translations here."
+      "label": "E1",
+      "prompt": "Fill in the gaps in the following equations."
+    },
+    {
+      "id": "t2",
+      "label": "E1.a",
+      "prompt": "pevar-ugent ÷ pemp = _______________________________"
+    },
+    {
+      "id": "t3",
+      "label": "E1.b",
+      "prompt": "pemp ha hanter kant − daouzek = _______________________________"
+    },
+    {
+      "id": "t4",
+      "label": "E1.c",
+      "prompt": "nav warn ugent + _______________________________ = tri ha daou-ugent"
+    },
+    {
+      "id": "t5",
+      "label": "E1.d",
+      "prompt": "kant ÷ _______________________________ = pemp"
+    },
+    {
+      "id": "t6",
+      "label": "E2",
+      "prompt": "As well as an interesting numbering system, Breton has an unusual method of forming the plurals of some nouns, which is partly connected to the numbering system. Here are three plural nouns in Breton: which of them means “(one person’s) eyes”? Circle the word."
+    },
+    {
+      "id": "t7",
+      "label": "E2.a",
+      "prompt": "elerc’h"
+    },
+    {
+      "id": "t8",
+      "label": "E2.b",
+      "prompt": "daoulagad"
+    },
+    {
+      "id": "t9",
+      "label": "E2.c",
+      "prompt": "perennoù"
+    },
+    {
+      "id": "t10",
+      "label": "E3",
+      "prompt": "An “irregular” number in the Breton system is triwec’h. It represents a number between 10 and 20. Which one? Number:"
     }
   ],
+  "round": "Problems",
+  "problem_number": "5",
   "pdf_url": "https://olimpicos.net/files/naclo/NACLO_2020_1_Q5.pdf",
   "solution_pdf_url": "https://olimpicos.net/files/naclo/NACLO_2020_1_S5.pdf"
 }

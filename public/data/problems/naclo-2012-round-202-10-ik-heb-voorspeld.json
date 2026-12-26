@@ -7,9 +7,7 @@
   "type": "phonology",
   "difficulty": "Intermediate",
   "source_url": "https://olimpicos.net/naclo/#2012",
-  "round": "Problems",
-  "problem_number": "10",
-  "intro": "(10 points) Here are some examples of regular Dutch verbs in their infinitive or plain form and their past participles; for instance, slibben means to silt up, and its past participle geslibd means silted up, as in “It has silted up”. The English meaning is given for information only: it has no bearing on the solution. J-1: What are the past participles for the following verbs? 1 delen                2 horen                3 tappen               4 verhuizen            5 landen to share               to hear                to pour a beer         to move house          to land 6 kloppen              7 mokken               8 roken                9 rotten               10 tobben to knock               to sulk                to smoke               to rot                  to worry J-2: In part J-1 you were asked to predict (or derive) the past participle from the plain form. But doing it the other way round, i.e. deriving the plain form from its past participle, is not always possible. Give one reason why. Illustrate your answer with one of the examples given here.",
+  "intro": "(10 points)\n\nHere are some examples of regular Dutch verbs in their infinitive or plain form and their past participles; for instance, slibben means to silt up, and its past participle geslibd means silted up, as in “It has silted up”. The English meaning is given for information only: it has no bearing on the solution.",
   "corpus": {
     "formALabel": "Form A",
     "formBLabel": "Form B",
@@ -152,9 +150,16 @@
     {
       "id": "t1",
       "label": "1",
-      "prompt": "Solve the tasks in the Official Problem PDF and record your rules and translations here."
+      "prompt": "J-1: What are the past participles for the following verbs? 1 delen 2 horen 3 tappen 4 verhuizen 5 landen to share to hear to pour a beer to move house to land 6 kloppen 7 mokken 8 roken 9 rotten 10 tobben to knock to sulk to smoke to rot to worry"
+    },
+    {
+      "id": "t2",
+      "label": "2",
+      "prompt": "why. Illustrate your answer with one of the examples given here."
     }
   ],
+  "round": "Problems",
+  "problem_number": "10",
   "pdf_url": "https://olimpicos.net/files/naclo/NACLO_2012_2_Q10.pdf",
   "solution_pdf_url": "https://olimpicos.net/files/naclo/NACLO_2012_2_S10.pdf"
 }

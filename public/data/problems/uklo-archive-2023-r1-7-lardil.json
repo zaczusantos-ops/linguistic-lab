@@ -1,0 +1,27 @@
+{
+  "id": "uklo-archive-2023-r1-7-lardil",
+  "title": "Lardil",
+  "olympiad": "UKLO",
+  "year": 2023,
+  "language": "Lardil",
+  "type": "rosetta",
+  "difficulty": "Advanced",
+  "source_url": "https://www.uklo.org/past-exam-papers/",
+  "intro": "UKLO 2023 (R1 · Intermediate, Advanced) — Lardil.\n\nLanguage family: Tangkic | Author: Michael Salter | UKLO official level/mean score: Intermediate / Advanced [28% // 31%]\n\nThe original PDF for this archival problem uses scanned imagery or non-Unicode font encoding. Use the Problem PDF button above to inspect the original sheet while recording your glossary, rules, and answers here.",
+  "corpus": {
+    "sourceLabel": "Lardil",
+    "targetLabel": "English / Gloss",
+    "entries": []
+  },
+  "tasks": [
+    {
+      "id": "t1",
+      "label": "1",
+      "prompt": "Refer to the archival Problem PDF (Lardil) and enter your full translation, correspondence, or rules here."
+    }
+  ],
+  "round": "R1 · Intermediate, Advanced",
+  "problem_number": "7",
+  "pdf_url": "https://www.uklo.org/wp-content/uploads/2023/03/2023_R1_7-Lardil.zip",
+  "solution_pdf_url": "https://www.uklo.org/wp-content/uploads/2023/03/2023_R1_7-Lardil.zip"
+}

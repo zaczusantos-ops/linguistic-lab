@@ -1,0 +1,132 @@
+{
+  "id": "uklo-archive-2010-r2-3-english",
+  "title": "English",
+  "olympiad": "UKLO",
+  "year": 2010,
+  "language": "English",
+  "type": "kibuzi",
+  "difficulty": "Olympiad",
+  "source_url": "https://www.uklo.org/past-exam-papers/",
+  "intro": "2010 R2\n\nAbbreviations are hard. We are used to thinking of standard abbreviations like km, UK, Mr or Ave. But in fact people make up new abbreviations all the time, if they are under time pressure (e.g. instant messaging) or if they have severe space limitations (e.g. classified ads in a printed newspaper). One place where you find lots of abbreviations is the notes taken by the overworked people who staff call centres. They have to record what was discussed, but they don't have the time to type everything out. So you often get things that look like this, from the logs of a call centre run by a major telecommunications company: cust rcvd lttr cncrng local srvc\n\nLanguage family: Indo-European, Germanic | Author: Richard Sproat | UKLO official level/mean score: Round 2 [No Data]",
+  "corpus": {
+    "sourceLabel": "English",
+    "targetLabel": "Translations (Scrambled)",
+    "sourceItems": [
+      {
+        "id": "s-1",
+        "text": "(10 points) F u cn rd ths"
+      }
+    ],
+    "targetItems": []
+  },
+  "tasks": [
+    {
+      "id": "t1",
+      "label": "1",
+      "prompt": "which of course is supposed to mean: customer received letter concerning local service Let's say you are designing a computer program to try to flesh out abbreviated messages automatically. You can't just have a fixed list of abbreviations: the set is pretty open ended. But what the computer can do is to look at all the messages it’s got, and hope that someone somewhere has spelled out the complete words. So if for example it is looking at rcvd lttr, and somewhere else in the database someone has done"
+    },
+    {
+      "id": "t2",
+      "label": "1",
+      "prompt": "When you are under time pressure, you make mistakes. There are actually three typos in the abbreviations—typos in that all the letters are there, but are out of the expected order, and therefore are not strictly speaking reasonable abbreviations for the words."
+    },
+    {
+      "id": "t3",
+      "label": "2",
+      "prompt": "There are three phrases in the second list that are not found in the abbreviations, and (of course), any of these phrases may be represented by more than one of the abbreviations. 2010 R2 2010 R2"
+    },
+    {
+      "id": "t4",
+      "label": "1",
+      "prompt": "customer advised"
+    },
+    {
+      "id": "t5",
+      "label": "2",
+      "prompt": "customer call"
+    },
+    {
+      "id": "t6",
+      "label": "3",
+      "prompt": "customer called"
+    },
+    {
+      "id": "t7",
+      "label": "4",
+      "prompt": "customer calling"
+    },
+    {
+      "id": "t8",
+      "label": "5",
+      "prompt": "customer care"
+    },
+    {
+      "id": "t9",
+      "label": "6",
+      "prompt": "customer claims"
+    },
+    {
+      "id": "t10",
+      "label": "7",
+      "prompt": "customer disconnected"
+    },
+    {
+      "id": "t11",
+      "label": "8",
+      "prompt": "customer likes"
+    },
+    {
+      "id": "t12",
+      "label": "9",
+      "prompt": "customer needs"
+    },
+    {
+      "id": "t13",
+      "label": "10",
+      "prompt": "customer request"
+    },
+    {
+      "id": "t14",
+      "label": "11",
+      "prompt": "customer says"
+    },
+    {
+      "id": "t15",
+      "label": "12",
+      "prompt": "customer understood"
+    },
+    {
+      "id": "t16",
+      "label": "13",
+      "prompt": "customer upset"
+    },
+    {
+      "id": "t17",
+      "label": "14",
+      "prompt": "customer wanted"
+    },
+    {
+      "id": "t18",
+      "label": "15",
+      "prompt": "customer wants "
+    },
+    {
+      "id": "t19",
+      "label": "15.3.1",
+      "prompt": "(7 points) In the table on the answer sheet, match each of the encoded abbreviations from the previous page to one of the phrases above. 2010 R2"
+    },
+    {
+      "id": "t20",
+      "label": "15.3.2",
+      "prompt": "(3 points) What message is abbreviated in the symbols below? 3.1 A B C D E F G H I J K L M N O P Q R 3.2"
+    }
+  ],
+  "round": "R2 · Round 2",
+  "problem_number": "3",
+  "pdf_url": "https://www.uklo.org/wp-content/uploads/2022/09/2010r2.3-English.pdf",
+  "solution_pdf_url": "https://www.uklo.org/wp-content/uploads/2022/09/2010r2.3-English.pdf",
+  "solution": {
+    "notes": "2010 R2\n\nSolutions\n\n                                                               7\n 3.1 A 10               B3                     C1     D3\n\n E1                     F 13                   G6     H3\n\n I7                     J 13                   K 12   L 14\n\n M 15                   N4                     O3     P4\n\n Q5                     R2\n                                                               3\n 3.2\n cst said wnts to drp svc\n custo clld claims didnt rcv lttr\n cngrts u gt the solution\n (Customer said wants to drop service\n Customer called claims didnt receive letter\n Congrats you got the solution)\n\n\n\n\n                                                                       5",
+    "answers": {}
+  }
+}

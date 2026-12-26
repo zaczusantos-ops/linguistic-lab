@@ -1,0 +1,314 @@
+{
+  "id": "uklo-archive-2013-r2-4-swedish",
+  "title": "Swedish",
+  "olympiad": "UKLO",
+  "year": 2013,
+  "language": "Swedish",
+  "type": "kibuzi",
+  "difficulty": "Olympiad",
+  "source_url": "https://www.uklo.org/past-exam-papers/",
+  "intro": "Round 2 2013 The table on the Answer sheet contains a list of Stockholm metro stations translated into English. Actually, a few of them are pretty loose translations, and some are a bit over-literal. (We adapted them from a humorous map published by the English- language Swedish news-magazine The Local.) Nonetheless, we think you’ll be able to match up most of them. Question Put the appropriate station numbers from the map next to their English translations in the answer sheet. Centre John’s Grove 1 point for each item. Total = 41. Centre\n\nLanguage family: Indo-European, Germanic | Author: Patrick Littell | UKLO official level/mean score: Round 2 [89%]",
+  "corpus": {
+    "sourceLabel": "Swedish",
+    "targetLabel": "Translations (Scrambled)",
+    "sourceItems": [
+      {
+        "id": "s-1",
+        "text": "Abraham’s Mountain"
+      },
+      {
+        "id": "s-2",
+        "text": "Alder Bay"
+      },
+      {
+        "id": "s-3",
+        "text": "Alder Village"
+      },
+      {
+        "id": "s-4",
+        "text": "Axel’s Mountain"
+      },
+      {
+        "id": "s-5",
+        "text": "Band Pasture"
+      },
+      {
+        "id": "s-6",
+        "text": "Birch Pasture"
+      },
+      {
+        "id": "s-7",
+        "text": "Channel Village Mountain"
+      },
+      {
+        "id": "s-8",
+        "text": "Charles Square"
+      },
+      {
+        "id": "s-9",
+        "text": "Dark Mountain"
+      },
+      {
+        "id": "s-10",
+        "text": "Fathertown"
+      },
+      {
+        "id": "s-11",
+        "text": "Fathertown Beach"
+      },
+      {
+        "id": "s-12",
+        "text": "Forest Church Garden"
+      },
+      {
+        "id": "s-13",
+        "text": "Gullmar’s Square"
+      },
+      {
+        "id": "s-14",
+        "text": "Hall Grove"
+      },
+      {
+        "id": "s-15",
+        "text": "Hammer Village Heights"
+      },
+      {
+        "id": "s-16",
+        "text": "Haymarket"
+      },
+      {
+        "id": "s-17",
+        "text": "Hazel Village Beach"
+      },
+      {
+        "id": "s-18",
+        "text": "Hazel Village Farm"
+      },
+      {
+        "id": "s-19",
+        "text": "House Village"
+      },
+      {
+        "id": "s-20",
+        "text": "Iceland Market"
+      },
+      {
+        "id": "s-21",
+        "text": "21"
+      }
+    ],
+    "targetItems": [
+      {
+        "id": "t-1",
+        "label": "A",
+        "text": "King’s Garden"
+      },
+      {
+        "id": "t-2",
+        "label": "B",
+        "text": "Lake Mälaren Heights"
+      },
+      {
+        "id": "t-3",
+        "label": "C",
+        "text": "Manor"
+      },
+      {
+        "id": "t-4",
+        "label": "D",
+        "text": "Mary Market"
+      },
+      {
+        "id": "t-5",
+        "label": "E",
+        "text": "Meadow Village Square"
+      },
+      {
+        "id": "t-6",
+        "label": "F",
+        "text": "Mount Christine"
+      },
+      {
+        "id": "t-7",
+        "label": "G",
+        "text": "Mountain Hammer"
+      },
+      {
+        "id": "t-8",
+        "label": "H",
+        "text": "Odin Square"
+      },
+      {
+        "id": "t-9",
+        "label": "I",
+        "text": "Pasture Manor"
+      },
+      {
+        "id": "t-10",
+        "label": "J",
+        "text": "Rink Village"
+      },
+      {
+        "id": "t-11",
+        "label": "K",
+        "text": "Spring Mountain"
+      },
+      {
+        "id": "t-12",
+        "label": "L",
+        "text": "Spring Village Farm"
+      },
+      {
+        "id": "t-13",
+        "label": "M",
+        "text": "St. Eric’s Square"
+      },
+      {
+        "id": "t-14",
+        "label": "N",
+        "text": "Sture Village"
+      },
+      {
+        "id": "t-15",
+        "label": "O",
+        "text": "Telephone Square"
+      },
+      {
+        "id": "t-16",
+        "label": "P",
+        "text": "Tender Village Center"
+      },
+      {
+        "id": "t-17",
+        "label": "Q",
+        "text": "Thorild’s Square"
+      },
+      {
+        "id": "t-18",
+        "label": "R",
+        "text": "Town Pasture"
+      },
+      {
+        "id": "t-19",
+        "label": "S",
+        "text": "Western Cottage"
+      },
+      {
+        "id": "t-20",
+        "label": "T",
+        "text": "Westwood"
+      },
+      {
+        "id": "t-21",
+        "label": "U",
+        "text": "John’s Grove"
+      }
+    ]
+  },
+  "tasks": [
+    {
+      "id": "t1",
+      "label": "29",
+      "prompt": "Fill in blank (29): 29 | Abraham’s Mountain | 1 | King’s Garden"
+    },
+    {
+      "id": "t2",
+      "label": "31",
+      "prompt": "Fill in blank (31): 31 | Alder Bay | 78 | Lake Mälaren Heights"
+    },
+    {
+      "id": "t3",
+      "label": "70",
+      "prompt": "Fill in blank (70): 70 | Alder Village | 76 | Manor"
+    },
+    {
+      "id": "t4",
+      "label": "79",
+      "prompt": "Fill in blank (79): 79 | Axel’s Mountain | 90 | Mary Market"
+    },
+    {
+      "id": "t5",
+      "label": "50",
+      "prompt": "Fill in blank (50): 50 | Band Pasture | 26 | Meadow Village Square"
+    },
+    {
+      "id": "t6",
+      "label": "64",
+      "prompt": "Fill in blank (64): 64 | Birch Pasture | 32 | Mount Christine"
+    },
+    {
+      "id": "t7",
+      "label": "7",
+      "prompt": "Fill in blank (7): 7 | Channel Village Mountain | 98 | Mountain Hammer"
+    },
+    {
+      "id": "t8",
+      "label": "92",
+      "prompt": "Fill in blank (92): 92 | Charles Square | 36 | Odin Square"
+    },
+    {
+      "id": "t9",
+      "label": "24",
+      "prompt": "Fill in blank (24): 24 | Dark Mountain | 53 | Pasture Manor"
+    },
+    {
+      "id": "t10",
+      "label": "61",
+      "prompt": "Fill in blank (61): 61 | Fathertown | 10 | Rink Village"
+    },
+    {
+      "id": "t11",
+      "label": "62",
+      "prompt": "Fill in blank (62): 62 | Fathertown Beach | 74 | Spring Mountain"
+    },
+    {
+      "id": "t12",
+      "label": "57",
+      "prompt": "Fill in blank (57): 57 | Forest Church Garden | 73 | Spring Village Farm"
+    },
+    {
+      "id": "t13",
+      "label": "44",
+      "prompt": "Fill in blank (44): 44 | Gullmar’s Square | 35 | St. Eric’s Square"
+    },
+    {
+      "id": "t14",
+      "label": "69",
+      "prompt": "Fill in blank (69): 69 | Hall Grove | 49 | Sture Village"
+    },
+    {
+      "id": "t15",
+      "label": "63",
+      "prompt": "Fill in blank (63): 63 | Hammer Village Heights | 84 | Telephone Square"
+    },
+    {
+      "id": "t16",
+      "label": "38",
+      "prompt": "Fill in blank (38): 38 | Haymarket | 100 | Tender Village Center"
+    },
+    {
+      "id": "t17",
+      "label": "19",
+      "prompt": "Fill in blank (19): 19 | Hazel Village Beach | 33 | Thorild’s Square"
+    },
+    {
+      "id": "t18",
+      "label": "20",
+      "prompt": "Fill in blank (20): 20 | Hazel Village Farm | 3 | Town Pasture"
+    },
+    {
+      "id": "t19",
+      "label": "17",
+      "prompt": "Fill in blank (17): 17 | House Village | 86 | Western Cottage"
+    },
+    {
+      "id": "t20",
+      "label": "25",
+      "prompt": "Fill in blank (25): 25 | Iceland Market | 4 | Westwood"
+    }
+  ],
+  "round": "R2 · Round 2",
+  "problem_number": "4",
+  "pdf_url": "https://www.uklo.org/wp-content/uploads/2022/09/2013r2.4-Swedish.pdf",
+  "solution_pdf_url": "https://www.uklo.org/wp-content/uploads/2022/09/2013r2.4-Swedish.pdf"
+}

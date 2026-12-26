@@ -7,8 +7,6 @@
   "type": "numerals",
   "difficulty": "Advanced",
   "source_url": "https://olimpicos.net/plo/#2024",
-  "round": "Senior",
-  "problem_number": "2",
   "intro": "Here are some arithmetic equations in Jowulu1 . All numbers are less than 200. fuulitḛen̰ a = fuuli ta̰abʒei",
   "corpus": {
     "kind": "equations",
@@ -43,103 +41,180 @@
     {
       "id": "t1",
       "label": "1",
-      "prompt": "Assignment 1: (8 marks) Rewrite the equations above with regular (Hindu-Arabic) numerals (like “1 + 1 = 2”). Assignment 2: (6 marks) Write in Jowulu: (a) 78; (b) 185; (c) 25. Assignment 3: (3 marks) Write with regular (Hindu-Arabic) numerals:"
+      "prompt": "(8 marks) Rewrite the equations above with regular (Hindu-Arabic) numerals (like “1 + 1 = 2”)."
     },
     {
       "id": "t2",
-      "label": "a",
-      "prompt": "yaa tontḛe ̰ vabvʊntḛmpʊn"
+      "label": "2",
+      "prompt": "(6 marks) Write in Jowulu: (a) 78; (b) 185; (c) 25."
     },
     {
       "id": "t3",
-      "label": "b",
-      "prompt": "yaa pʃire vata̰a̰ – Animikha Dutta Dhar Problem 2: GaeilGo Doesn’t Go                                                            (20 marks) Everybody and everything in Ireland warmly welcomes visitors. Well, almost everything, as Aalok finds out when he decides to visit; it seems impossible to figure out the pronunciation of Gaeilge2 words from their spelling! Aalok turns to his trusty pronunciation app called “GaeilGo” for help."
+      "label": "3",
+      "prompt": "(3 marks) Write with regular (Hindu-Arabic) numerals:"
     },
     {
       "id": "t4",
-      "label": "A",
-      "prompt": "lingitʼaaní                         i. around the outside of a house"
+      "label": "3.a",
+      "prompt": "yaa tontḛe ̰ vabvʊntḛmpʊn"
     },
     {
       "id": "t5",
-      "label": "B",
-      "prompt": "daaká.hít                           ii. someone’s footprint"
+      "label": "3.b",
+      "prompt": "yaa pʃire vata̰a̰ – Animikha Dutta Dhar"
     },
     {
       "id": "t6",
-      "label": "C",
-      "prompt": "dáanaa sʼaatí                      iii. spring"
+      "label": "3.2",
+      "prompt": "GaeilGo Doesn’t Go (20 marks) Everybody and everything in Ireland warmly welcomes visitors. Well, almost everything, as Aalok finds out when he decides to visit; it seems impossible to figure out the pronunciation of Gaeilge2 words from their spelling! Aalok turns to his trusty pronunciation app called “GaeilGo” for help. Given below are some Gaeilge words and their pronunciations. The pronunciations use"
     },
     {
       "id": "t7",
-      "label": "D",
-      "prompt": "dáanaa yéilaa                      iv. roofing paper"
+      "label": "1",
+      "prompt": "(13 marks) Aalok’s phone is running out of battery—but perhaps he doesn’t need it anymore. How should the following Gaeilge words be pronounced? In each word, the first syllable is stressed, unless an underline indicates a different stressed syllable. Gaeilge word Pronunciation Gaeilge word Pronunciation béarla (a) móráireamh (h) riachtanais (b) ordóige (i)"
     },
     {
       "id": "t8",
-      "label": "E",
-      "prompt": "Gagaan Hít                          v. rich person"
+      "label": "2",
+      "prompt": "(7 marks) Explain your solution. – Rujul Gandhi and Shardul Chiplunkar"
     },
     {
       "id": "t9",
-      "label": "F",
-      "prompt": "gagaan wakdáana                    vi. descendants of Raven"
+      "label": "2.3",
+      "prompt": "Singing it in Tlingit (25 marks) Given below are 21 phrases in Tlingit3 and their corresponding English translations in arbitrary order. Note that capitalized words in both languages are proper nouns, but not all proper nouns in Tlingit may be capitalized.4"
     },
     {
       "id": "t10",
-      "label": "G",
-      "prompt": "gagaan xʼus.eetí                  vii. sunglasses"
+      "label": "2.A",
+      "prompt": "lingitʼaaní"
     },
     {
       "id": "t11",
-      "label": "H",
-      "prompt": "hít sʼaatí                        viii. sunlight"
+      "label": "2.i",
+      "prompt": "around the outside of a house"
     },
     {
       "id": "t12",
-      "label": "I",
-      "prompt": "héen xʼaká                        ix. clan leader"
+      "label": "2.B",
+      "prompt": "daaká.hít"
     },
     {
       "id": "t13",
-      "label": "J",
-      "prompt": "kaa sʼaatí                         x. Raven House"
+      "label": "2.C",
+      "prompt": "dáanaa sʼaatí iii. spring"
     },
     {
       "id": "t14",
-      "label": "K",
-      "prompt": "kaa xʼus.eetí                      xi. Milky Way"
+      "label": "2.D",
+      "prompt": "dáanaa yéilaa"
     },
     {
       "id": "t15",
-      "label": "L",
-      "prompt": "Lqlayaʼkʼ xʼus.eetí               xii. Sun House"
+      "label": "2.E",
+      "prompt": "Gagaan Hít"
     },
     {
       "id": "t16",
-      "label": "M",
-      "prompt": "Lqlayaʼkʼ.xʼahéeni                 xiii. Winter Village"
+      "label": "2.v",
+      "prompt": "rich person"
     },
     {
       "id": "t17",
-      "label": "N",
-      "prompt": "tàakw.àani                         xiv. the world"
+      "label": "2.F",
+      "prompt": "gagaan wakdáana"
     },
     {
       "id": "t18",
-      "label": "O",
-      "prompt": "tàakw.eeti                         xv. envelope"
+      "label": "2.G",
+      "prompt": "gagaan xʼus.eetí vii. sunglasses"
     },
     {
       "id": "t19",
-      "label": "P",
-      "prompt": "hít kaxʼúxʼu                      xvi. Lkʼayáakʼw’s saliva"
+      "label": "2.H",
+      "prompt": "hít sʼaatí viii. sunlight"
     },
     {
       "id": "t20",
-      "label": "Q",
-      "prompt": "xʼa                               xvii. on the mouth of the water"
+      "label": "2.I",
+      "prompt": "héen xʼaká"
+    },
+    {
+      "id": "t21",
+      "label": "2.J",
+      "prompt": "kaa sʼaatí"
+    },
+    {
+      "id": "t22",
+      "label": "2.x",
+      "prompt": "Raven House"
+    },
+    {
+      "id": "t23",
+      "label": "2.K",
+      "prompt": "kaa xʼus.eetí"
+    },
+    {
+      "id": "t24",
+      "label": "2.L",
+      "prompt": "Lqlayaʼkʼ xʼus.eetí xii. Sun House"
+    },
+    {
+      "id": "t25",
+      "label": "2.M",
+      "prompt": "Lqlayaʼkʼ.xʼahéeni xiii. Winter Village"
+    },
+    {
+      "id": "t26",
+      "label": "2.N",
+      "prompt": "tàakw.àani xiv. the world"
+    },
+    {
+      "id": "t27",
+      "label": "2.O",
+      "prompt": "tàakw.eeti"
+    },
+    {
+      "id": "t28",
+      "label": "2.P",
+      "prompt": "hít kaxʼúxʼu xvi. Lkʼayáakʼw’s saliva"
+    },
+    {
+      "id": "t29",
+      "label": "2.Q",
+      "prompt": "xʼa xvii. on the mouth of the water"
+    },
+    {
+      "id": "t30",
+      "label": "2.R",
+      "prompt": "xʼúxʼ daakáxʼúxʼ xviii. Halloween mask"
+    },
+    {
+      "id": "t31",
+      "label": "2.S",
+      "prompt": "Yéil Hít xix. counterfeit money"
+    },
+    {
+      "id": "t32",
+      "label": "2.T",
+      "prompt": "yéil.eetí káa"
+    },
+    {
+      "id": "t33",
+      "label": "2.U",
+      "prompt": "yéilaa xxi. mouth"
+    },
+    {
+      "id": "t34",
+      "label": "1",
+      "prompt": "(15 marks) Determine the correct correspondences."
+    },
+    {
+      "id": "t35",
+      "label": "2",
+      "prompt": "(2 marks) What does Lqlayaʼk! xʼus.eetí literally mean? The Tlingit language is a branch of the Na-Dene language family and is spoken by approximately 500 peo- ple in southeastern Alaska and western Canada. é, ú, í, and á are vowels; . is a glottal stop (like the sound in “uh-oh”); ! is a click consonant; x, k, and g are other consonants; and ʼ after a consonant indicates it is ejective, i.e. produced with a burst of air from the back of the throat. Raven House, Sun House, and On The Water House are the names of Tlingit clans. Winter Village is"
     }
   ],
+  "round": "Senior",
+  "problem_number": "2",
   "pdf_url": "https://olimpicos.net/files/plo/PLO_2024_Q2.pdf"
 }

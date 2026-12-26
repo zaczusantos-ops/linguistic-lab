@@ -1,0 +1,213 @@
+{
+  "id": "uklo-archive-2011-r2-5-tadaksahak",
+  "title": "Tadaksahak",
+  "olympiad": "UKLO",
+  "year": 2011,
+  "language": "Tadaksahak",
+  "type": "rosetta",
+  "difficulty": "Olympiad",
+  "source_url": "https://www.uklo.org/past-exam-papers/",
+  "intro": "2011 R2\n\nTadaksahak is a Songhay language spoken primarily in the Republic of Mali, a landlocked country in Western Africa. There are approximately 32,000 speakers of the Tadaksahak language. Given below are several Tadaksahak phrases and their English translations: somebody). anybody). Note: š is pronounced like sh in shoe; ʒ – like s in casual; Ɣ – like a voiced h.\n\nLanguage family: Songhay | Author: Bozhidar Bozhanov | UKLO official level/mean score: Round 2 [No Data]",
+  "corpus": {
+    "sourceLabel": "Tadaksahak",
+    "targetLabel": "English / Gloss",
+    "entries": [
+      {
+        "id": "r-1",
+        "source": "aƔagon cidi",
+        "target": "I swallowed the salt."
+      },
+      {
+        "id": "r-2",
+        "source": "atezelmez hamu",
+        "target": "He will have the meat swallowed (by"
+      },
+      {
+        "id": "r-3",
+        "source": "atedini a",
+        "target": "He will take it."
+      },
+      {
+        "id": "r-4",
+        "source": "hamu anetubuz",
+        "target": "The meat was not taken."
+      },
+      {
+        "id": "r-5",
+        "source": "jifa atetukuš",
+        "target": "The corpse will be taken out."
+      },
+      {
+        "id": "r-6",
+        "source": "amanokal anešukuš cidi",
+        "target": "The chief didn't have the salt taken out."
+      },
+      {
+        "id": "r-7",
+        "source": "aƔakaw hamu",
+        "target": "I took out the meat."
+      },
+      {
+        "id": "r-8",
+        "source": "itegzem",
+        "target": "They were slaughtered."
+      },
+      {
+        "id": "r-9",
+        "source": "aƔasezegzem a",
+        "target": "I'm not having him slaughtered."
+      },
+      {
+        "id": "r-10",
+        "source": "anešišu aryen",
+        "target": "He didn't have the water drunk (by"
+      },
+      {
+        "id": "r-11",
+        "source": "feji abnin aryen",
+        "target": "The sheep is drinking the water."
+      },
+      {
+        "id": "r-12",
+        "source": "idumbu feji",
+        "target": "They slaughtered the sheep."
+      },
+      {
+        "id": "r-13",
+        "source": "cidi atetegmi",
+        "target": "The salt will be looked for."
+      },
+      {
+        "id": "r-14",
+        "source": "amanokal abtuswud",
+        "target": "The chief is being watched."
+      },
+      {
+        "id": "r-15",
+        "source": "cidi asetefred",
+        "target": "The salt is not being gathered."
+      },
+      {
+        "id": "r-16",
+        "source": "amanokal asegmi i",
+        "target": "The chief had them looked for."
+      }
+    ]
+  },
+  "tasks": [
+    {
+      "id": "t1",
+      "label": "5.1",
+      "prompt": "Translate the following phrases into English:"
+    },
+    {
+      "id": "t2",
+      "label": "a",
+      "prompt": "aryen anetišu"
+    },
+    {
+      "id": "t3",
+      "label": "b",
+      "prompt": "aƔasuswud feji"
+    },
+    {
+      "id": "t4",
+      "label": "c",
+      "prompt": "cidi atetelmez"
+    },
+    {
+      "id": "t5",
+      "label": "d",
+      "prompt": "asedini jifa"
+    },
+    {
+      "id": "t6",
+      "label": "5.2",
+      "prompt": "If you know that the stem1 of the verb “walk” is iʒuwenket, translate the following phrases into Tadaksahak:"
+    },
+    {
+      "id": "t7",
+      "label": "a",
+      "prompt": "He is having the water taken."
+    },
+    {
+      "id": "t8",
+      "label": "b",
+      "prompt": "I’m having them walked."
+    },
+    {
+      "id": "t9",
+      "label": "c",
+      "prompt": "The chief did not drink the water."
+    },
+    {
+      "id": "t10",
+      "label": "d",
+      "prompt": "The salt was not looked for."
+    },
+    {
+      "id": "t11",
+      "label": "e",
+      "prompt": "He will have the salt gathered."
+    },
+    {
+      "id": "t12",
+      "label": "5.3",
+      "prompt": "Summarize your findings about Tadaksahak, and explain your answers to 5.1 and"
+    },
+    {
+      "id": "t13",
+      "label": "5.2",
+      "prompt": "In your answer, make sure to describe the structure of Tadaksahak verbs: how does each segment (affix) of a verb contribute to its meaning? Also, make sure to describe the structure of Tadaksahak phrases. The stem is the part of the word which is common to all of its inflected forms (e.g., in English, the stem of the words walks and walking is walk). 2011 R2 2011 R2 __"
+    },
+    {
+      "id": "t14",
+      "label": "1",
+      "prompt": "Swallow the salt (20) 5.1.a. b. c. d. 5.2.a. b. c. d. e. 5.3 2011 R2"
+    },
+    {
+      "id": "t15",
+      "label": "5",
+      "prompt": "Swallow the salt (20) 5.1.a. The water was not drunk @1"
+    },
+    {
+      "id": "t16",
+      "label": "b",
+      "prompt": "I had the sheep watched"
+    },
+    {
+      "id": "t17",
+      "label": "c",
+      "prompt": "The salt will be swallowed"
+    },
+    {
+      "id": "t18",
+      "label": "d",
+      "prompt": "He is not taking the corpse 5.2.a. abzubuz aryen"
+    },
+    {
+      "id": "t19",
+      "label": "b",
+      "prompt": "aƔabʒiʒuwenket i"
+    },
+    {
+      "id": "t20",
+      "label": "c",
+      "prompt": "amanokal anenin aryen"
+    },
+    {
+      "id": "t21",
+      "label": "d",
+      "prompt": "cidi anetegmi"
+    },
+    {
+      "id": "t22",
+      "label": "e",
+      "prompt": "atesefred cidi (9) 5.3 • Person/number + Tense/polarity + Voice 1 • Person+number prefixes - 4/3 points for all 3. 1 o 1st p.sg. — aƔa- o 3rd p.sg. — a- o 3rd p.pl. — i- • Tense+polarity prefixes - 2 points for all 5. o Positive: ▪ past –Ø ▪ present –b ▪ future -te- o Negative: ▪ past –ne ▪ present -se- • Voice prefixes 1"
+    }
+  ],
+  "round": "R2 · Round 2",
+  "problem_number": "5",
+  "pdf_url": "https://www.uklo.org/wp-content/uploads/2022/09/2011r2.5-Tadaksahak.pdf",
+  "solution_pdf_url": "https://www.uklo.org/wp-content/uploads/2022/09/2011r2.5-Tadaksahak.pdf"
+}

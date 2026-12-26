@@ -7,9 +7,7 @@
   "type": "rosetta",
   "difficulty": "Intermediate",
   "source_url": "https://olimpicos.net/naclo/#2021",
-  "round": "Problems",
-  "problem_number": "9",
-  "intro": "At this very moment, scientists at NACLO Labs are hard at work on Def21, a definition-generating machine for English words. If they can just fix a few small problems, Def21 is sure to be a huge popular success. Def21 has access to a word list, L1, that includes some common English words and abbreviations, along with their definitions: L1 real: truly existing The NACLO Labs team also compiled a second list, L2, for Def21 to use, by scanning many English words with their compressor machine.1 The compressor identified patterns of letters that showed up frequently in the words it scanned, and it turned out that many of these word pieces had meanings of their own! For instance, when the compressor scanned the words “redo” (meaning “do again”), “regrow” (meaning “grow again”), and “replay” (meaning “play again”), it picked out “re” as a frequent repetition. Even better, with a little clever programming, the scientists were able to find out the meaning of “re” automatically (that is, based",
+  "intro": "At this very moment, scientists at NACLO Labs are hard at work on Def21, a definition-generating machine for English words. If they can just fix a few small problems, Def21 is sure to be a huge popular success. Def21 has access to a word list, L1, that includes some common English words and abbreviations, along with their definitions: L1 real: truly existing The NACLO Labs team also compiled a second list, L2, for Def21 to use, by scanning many English words with their compressor machine.1 The compressor identified patterns of letters that showed up frequently in the words it scanned, and it turned out that many of these word pieces had meanings of their own! For instance, when the compressor scanned the words “redo” (meaning “do again”), “regrow” (meaning “grow again”), and “replay” (meaning “play again”), it picked out “re” as a frequent repetition. Even better, with a little clever programming, the scientists were able to find out the meaning of “re” automatically (that is, based only on the meanings of the scanned words). Here are the items in L2, and for each one, a sample of three words that it was found in:",
   "corpus": {
     "sourceLabel": "Non Sequitur",
     "targetLabel": "English / Gloss",
@@ -43,31 +41,43 @@
         "id": "r-6",
         "source": "rate: give a score",
         "target": "union: a worker’s organization"
-      },
-      {
-        "id": "r-7",
-        "source": "(a) reunion",
-        "target": "1:"
-      },
-      {
-        "id": "r-8",
-        "source": "(b) unrest",
-        "target": "1:"
-      },
-      {
-        "id": "r-9",
-        "source": "(c) presto",
-        "target": "1:"
       }
     ]
   },
   "tasks": [
     {
       "id": "t1",
-      "label": "1",
-      "prompt": "Solve the tasks in the Official Problem PDF and record your rules and translations here."
+      "label": "I1",
+      "prompt": "From the options longest, shortest, L1, L2, and L1 or L2, fill in the blanks (a) to (l)."
+    },
+    {
+      "id": "t2",
+      "label": "I2",
+      "prompt": "Give the results of each strategy 1-4 on each of the inputs below. In a case where there is not enough information to choose between multiple possible results, you may enter any result that is consistent with the examples given:"
+    },
+    {
+      "id": "t3",
+      "label": "I2.a",
+      "prompt": "reunion 1: 2: 3: 4:"
+    },
+    {
+      "id": "t4",
+      "label": "I2.b",
+      "prompt": "unrest 1: 2: 3: 4:"
+    },
+    {
+      "id": "t5",
+      "label": "I2.c",
+      "prompt": "presto 1: 2: 3: 4:"
+    },
+    {
+      "id": "t6",
+      "label": "I3",
+      "prompt": "In a recent test, a Canadian scientist asked Def21 for the definition of “centre” (which Americans typically spell “center”). This time, all four strategies 1-4 agreed on a result. What’s more, Def21 noticed that this result was the same as that given by all four strategies for a different unrecognized English word. What is the other word, and what definition was given to both words by all strategies? Other word: Definition:"
     }
   ],
+  "round": "Problems",
+  "problem_number": "9",
   "pdf_url": "https://olimpicos.net/files/naclo/NACLO_2021_1_Q9.pdf",
   "solution_pdf_url": "https://olimpicos.net/files/naclo/NACLO_2021_1_S9.pdf"
 }

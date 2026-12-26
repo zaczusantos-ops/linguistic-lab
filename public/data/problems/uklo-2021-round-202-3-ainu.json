@@ -5,11 +5,9 @@
   "year": 2021,
   "language": "Shizunai",
   "type": "rosetta",
-  "difficulty": "Intermediate",
-  "source_url": "https://olimpicos.net/uklo/#2021",
-  "round": "Problems",
-  "problem_number": "3",
-  "intro": "Your name:\n\nThe UK Linguistics Olympiad 2021 Round 2\n\nProblem 3. Ainu (20 marks) Ainu is an indigenous language of Japan that is unrelated to Japanese. Although previously spoken in Russia as well as Japan, it is now almost extinct, but was previously spoken by the Ainu people around the northern island of Hokkaido up until the last century. Given below are some sentences in the Shizunai dialect of Ainu and their translations into English.",
+  "difficulty": "Olympiad",
+  "source_url": "https://www.uklo.org/past-exam-papers/",
+  "intro": "Problem 3. Ainu (20 marks) Ainu is an indigenous language of Japan that is unrelated to Japanese. Although previously spoken in Russia as well as Japan, it is now almost extinct, but was previously spoken by the Ainu people around the northern island of Hokkaido up until the last century. Given below are some sentences in the Shizunai dialect of Ainu and their translations into English.\n\nLanguage family: Ainu | Author: Vlad Neacsu | UKLO official level/mean score: Round 2 [32%]",
   "corpus": {
     "sourceLabel": "Shizunai",
     "targetLabel": "English / Gloss",
@@ -109,10 +107,21 @@
   "tasks": [
     {
       "id": "t1",
-      "label": "1",
-      "prompt": "Solve the tasks in the Official Problem PDF and record your rules and translations here."
+      "label": "Q3",
+      "prompt": "1. Supply the missing translations in the table in your answer booklet. If you think that multiple translations are possible for 1-4, write them all."
+    },
+    {
+      "id": "t2",
+      "label": "Q3",
+      "prompt": "2. Explain your solution in the answer booklet."
     }
   ],
-  "pdf_url": "https://olimpicos.net/files/uklo/UKLO_2021_2_Q3.pdf",
-  "solution_pdf_url": "https://olimpicos.net/files/uklo/UKLO_2021_2_S3.pdf"
+  "round": "R2 · Round 2",
+  "problem_number": "3",
+  "pdf_url": "https://www.uklo.org/wp-content/uploads/2022/05/2021_R2_3-Ainu.pdf",
+  "solution_pdf_url": "https://olimpicos.net/files/uklo/UKLO_2021_2_S3.pdf",
+  "solution": {
+    "notes": "Your name:\n\n         The UK Linguistics Olympiad 2021\n                                Round 2\n\nSolution and marking.\nScoring: (max 73)\n\n3.1. (max 39)\n    • 1-4: 2 points for each completely correct English translation. (max 12)\n            o 1 point with one wrong or missing word.\n            o Allow two answers for 3 and 4, so 6 translations are possible.\n            o Accept\n                    ▪ give a lot or similar for donate\n                    ▪ look at for see\n                    ▪ hear for listen to\n            o 1 point for #1: You (sg) have seen/looked/watched, without an object pronoun\n    • 5-10: (max 27)\n            o 1 point for each morpheme (underlined and separated by +)\n            o 1 point for each other completely correct Ainu word except wa.\n3.2. Assign marks as shown in the commentary (max 34)\n\n     Ainu                                         English\n\n1    e nukarepa wa isam                           You (sg) have shown/showed them.\n\n\n\n2    ci yaynukarpa wa oka                         We were seeing/looking at ourselves.\n\n\n\n3    e koreruy wa an                              He was donating you (sg).\n                                                  OR: They were donating you (sg).\n                                                  OR: You (sg) were donating (him).\n\n4    nuruypa wa isam                              He has listened (to him/them) a lot.\n                                                  OR: They have listened (to him/them) a lot.\n\n5    eci nu+pa wa oka [4]                         He was listening to you (pl).\n\n6    e yay+nu+ruy wa an [5]                       You (sg) were thinking a lot.\n\n7    ci kore+tek+re wa an [5]                     We were borrowing him.\n\n8    ipe+pa as wa isam [4]                        We have eaten.\n\n9    inkar+ruy+pa wa oka [4]                      They were staring.\n\n10   an nukar+tek+pa wa isam [5]                  I have glanced at them.\n\nYour name:\n\n       The UK Linguistics Olympiad 2021\n                   Round 2\n\nYour name:\n\n         The UK Linguistics Olympiad 2021\n                                Round 2\n\nCommentary\n   •   Syntax: (max 4)\n          o Every sentence ends with an 'aspect' marker (see below) following the word wa.\n              [1]\n          o Background: Subjects and objects are 'arguments' of the verb. Grammarians\n              classify verbs by their transitivity as 'intransitive' (with one argument, e.g.\n              snore) or 'transitive' verbs (with two arguments, e.g. kick). The two arguments of\n              a transitive verb can be distinguished as 'agent' (A) and 'patient' (P), as in She\n              kicked it, where she is the agent and it is the patient.\n          o Transitivity affects word order in Ainu, as follows (Key: P = pronoun, V = verb, A\n              = aspect particle)\n                  ▪ Default: P V wa A [2]\n                  ▪ Intransitive first person (I or we): V P wa A [1]\n          o Background: Languages are classified according to how they treat the subject of\n              an intransitive verb (S), and the agent (A) and patient (P) of a transitive verb. In\n              a nominative-accusative language like English, S and A have similar treatment\n              (e.g. she, not her) in contrast with P, while an ergative-absolutive language aligns\n              S with P as 'absolutive', in contrast with A, called 'ergative' (Greek for 'working',\n              as in en-ergy). In these terms, Ainu is partly nominative-accusative and partly\n…",
+    "answers": {}
+  }
 }

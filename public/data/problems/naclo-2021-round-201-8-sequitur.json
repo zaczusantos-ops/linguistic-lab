@@ -7,9 +7,7 @@
   "type": "rosetta",
   "difficulty": "Intermediate",
   "source_url": "https://olimpicos.net/naclo/#2021",
-  "round": "Problems",
-  "problem_number": "8",
-  "intro": "Space is valuable, so it’s often desirable to compress data — that is, to use less space to convey the same information. One common data compression strategy is to identify repeated patterns within the data and somehow consolidate these repetitions.1 First, let’s look at Sequitur, a fast compression algorithm that uses the repeated pattern strategy. The table below shows Sequitur running on the input “abcdbcabcd”, with its output at the very bottom: X = bc (e) X = bc X = bc (g) X = bc Y = aX",
+  "intro": "Space is valuable, so it’s often desirable to compress data — that is, to use less space to convey the same information. One common data compression strategy is to identify repeated patterns within the data and somehow consolidate these repetitions.1 First, let’s look at Sequitur, a fast compression algorithm that uses the repeated pattern strategy. The table below shows Sequitur running on the input “abcdbcabcd”, with its output at the very bottom: X = bc (e) X = bc X = bc (g) X = bc Y = aX X = bc Y = aX",
   "corpus": {
     "sourceLabel": "Sequitur",
     "targetLabel": "English / Gloss",
@@ -83,86 +81,78 @@
         "id": "r-14",
         "source": "ZXZ",
         "target": "S = ZXZ"
-      },
-      {
-        "id": "r-15",
-        "source": "abcdbcabcd",
-        "target": "S = abcdbcabcd"
-      },
-      {
-        "id": "r-16",
-        "source": "(a)",
-        "target": "(b)"
-      },
-      {
-        "id": "r-17",
-        "source": "YdXYd",
-        "target": "S = YdXYd"
-      },
-      {
-        "id": "r-18",
-        "source": "ZXZ",
-        "target": "S = ZXZ"
-      },
-      {
-        "id": "r-19",
-        "source": "a)",
-        "target": "abcabdbcbc"
-      },
-      {
-        "id": "r-20",
-        "source": "Same",
-        "target": "Different"
-      },
-      {
-        "id": "r-21",
-        "source": "b)",
-        "target": "abbcaddca"
-      },
-      {
-        "id": "r-22",
-        "source": "Same",
-        "target": "Different"
-      },
-      {
-        "id": "r-23",
-        "source": "c)",
-        "target": "bacbcbabacbcba"
-      },
-      {
-        "id": "r-24",
-        "source": "Same",
-        "target": "Different"
-      },
-      {
-        "id": "r-25",
-        "source": "d)",
-        "target": "ccdbccdbccacc"
-      },
-      {
-        "id": "r-26",
-        "source": "Same",
-        "target": "Different"
-      },
-      {
-        "id": "r-27",
-        "source": "e)",
-        "target": "ccdbccdbccaccacca"
-      },
-      {
-        "id": "r-28",
-        "source": "Same",
-        "target": "Different"
       }
     ]
   },
   "tasks": [
     {
       "id": "t1",
-      "label": "1",
-      "prompt": "Solve the tasks in the Official Problem PDF and record your rules and translations here."
+      "label": "H1",
+      "prompt": "Fill in the blanks (marked with bolded letters) in the table on the previous page. Next, take a look at Byte Pair Encoding (BPE), a widely used compression algorithm that also uses the repeat- ed pattern strategy. Like in the previous example, BPE is running with an input of “abcdbcabcd”, and its out- put is shown at the bottom of the table: Step Number Column 1 Column 2"
+    },
+    {
+      "id": "t2",
+      "label": "H1.1",
+      "prompt": "abcdbcabcd S = abcdbcabcd"
+    },
+    {
+      "id": "t3",
+      "label": "H1.a",
+      "prompt": "(b)"
+    },
+    {
+      "id": "t4",
+      "label": "4",
+      "prompt": "X = bc"
+    },
+    {
+      "id": "t5",
+      "label": "H1.3",
+      "prompt": "YdXYd S = YdXYd X = bc (c)"
+    },
+    {
+      "id": "t6",
+      "label": "H1.4",
+      "prompt": "ZXZ S = ZXZ X = bc Y = aX Z = Yd S = ZXZ; X = bc; Y = aX; Z = Yd"
+    },
+    {
+      "id": "t7",
+      "label": "H2",
+      "prompt": "Fill in the blanks (marked with bolded letters) in the table above. As you can see, for the input “abcdbcabcd”, Sequitur and BPE produce the same output! But this isn’t always the case."
+    },
+    {
+      "id": "t8",
+      "label": "H3",
+      "prompt": "For each of the following inputs, say whether Sequitur and BPE give the same or different outputs. Circle the correct response:"
+    },
+    {
+      "id": "t9",
+      "label": "H3.a",
+      "prompt": "abcabdbcbc Same Different"
+    },
+    {
+      "id": "t10",
+      "label": "H3.b",
+      "prompt": "abbcaddca Same Different"
+    },
+    {
+      "id": "t11",
+      "label": "H3.c",
+      "prompt": "bacbcbabacbcba Same Different"
+    },
+    {
+      "id": "t12",
+      "label": "H3.d",
+      "prompt": "ccdbccdbccacc Same Different"
+    },
+    {
+      "id": "t13",
+      "label": "H3.e",
+      "prompt": "ccdbccdbccaccacca Same Different"
     }
   ],
+  "round": "Problems",
+  "problem_number": "8",
   "pdf_url": "https://olimpicos.net/files/naclo/NACLO_2021_1_Q8.pdf",
   "solution_pdf_url": "https://olimpicos.net/files/naclo/NACLO_2021_1_S8.pdf"
 }

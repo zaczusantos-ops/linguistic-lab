@@ -1,0 +1,132 @@
+{
+  "id": "uklo-archive-2017-r1-9-abkhaz",
+  "title": "Abkhaz",
+  "olympiad": "UKLO",
+  "year": 2017,
+  "language": "Abkhaz",
+  "type": "rosetta",
+  "difficulty": "Advanced",
+  "source_url": "https://www.uklo.org/past-exam-papers/",
+  "intro": "Problem 9. The Goat, the Mother and the Wardrobe (25 marks) Abkhaz is a Caucasian language predominantly spoken by around 100,000 people in the disputed territory of Abkhazia, and by a few thousand people in Turkey, Georgia, Syria, Russia, and Jordan. Among other things, it is known for having an extraordinary number of consonants (58 in the literary dialect). Here are some Abkhaz sentences in simplified transcription and their English translations. (hʷ, ʃʷ, p’, chᵂ, kʷ, ʃ,k’ʷ, ʒʷ, k’, c’, tɕʼ, x and ʁ are consonants, and ә is a vowel.) The billy-goats are wearing the cherkeskas. Abkᵂa ak’ʷәmʒʷәkᵂa rʃʷup’.\n\nLanguage family: Northwest Caucasian | Author: Samuel Andersson, Oliver Sayeed, and Elysia Warner | UKLO official level/mean score: Advanced_ [38%]",
+  "corpus": {
+    "sourceLabel": "Abkhaz",
+    "targetLabel": "English / Gloss",
+    "entries": [
+      {
+        "id": "r-1",
+        "source": "The god is wearing the apron.",
+        "target": "Anchᵂa apәrahʷa aʃʷup’."
+      },
+      {
+        "id": "r-2",
+        "source": "The mothers are wearing the trousers.",
+        "target": "Anchᵂa ajkʷa rәʃop’."
+      },
+      {
+        "id": "r-3",
+        "source": "The squirrel is wearing the hat.",
+        "target": "Aeʃ axәlpa aʃʷup’."
+      },
+      {
+        "id": "r-4",
+        "source": "You (sg) are wearing the hat.",
+        "target": "Axәlpa bʃʷup’."
+      },
+      {
+        "id": "r-5",
+        "source": "You (pl) are wearing the felt boots.",
+        "target": "Ajmsәkᵂa ʃʷәʃop’."
+      },
+      {
+        "id": "r-6",
+        "source": "The mother is wearing the cherkeska1.",
+        "target": "An ak’ʷәmʒʷә lʃʷup’."
+      },
+      {
+        "id": "r-7",
+        "source": "We are wearing the shoes.",
+        "target": "Ajmaakᵂa haʃop’."
+      },
+      {
+        "id": "r-8",
+        "source": "I am wearing the shawl.",
+        "target": "Ak’asә sʃʷup’."
+      },
+      {
+        "id": "r-9",
+        "source": "The old men are wearing the coats.",
+        "target": "Atahᵂmadachᵂa ac’atɕ'kᵂa rʃʷup’."
+      },
+      {
+        "id": "r-10",
+        "source": "The sons are wearing the cherkeskas.",
+        "target": "Abachᵂa ak’ʷәmʒʷәkᵂa rʃʷup’."
+      },
+      {
+        "id": "r-11",
+        "source": "The girl is wearing the felt boots.",
+        "target": "Adzʁab ajmsәkᵂa lәʃop’."
+      },
+      {
+        "id": "r-12",
+        "source": "The billy-goat is wearing the trousers.",
+        "target": "Ab ajkʷa aʃop’."
+      },
+      {
+        "id": "r-13",
+        "source": "The old man is wearing the apron.",
+        "target": "Atahᵂmada apәrahʷa iʃʷup’."
+      },
+      {
+        "id": "r-14",
+        "source": "The squirrels are wearing the shawls.",
+        "target": "Aeʃkᵂa ak’asәkᵂa rʃʷup’."
+      }
+    ]
+  },
+  "tasks": [
+    {
+      "id": "t1",
+      "label": "Q.9",
+      "prompt": "On your answer sheet, translate the following into English or Abkhaz:"
+    },
+    {
+      "id": "t2",
+      "label": "Q.9.1",
+      "prompt": "Adzʁabchᵂa ajmaakᵂa rәʃop’."
+    },
+    {
+      "id": "t3",
+      "label": "Q.9.2",
+      "prompt": "Aba ajkʷa iʃop’."
+    },
+    {
+      "id": "t4",
+      "label": "Q.9.3",
+      "prompt": "Ak’asәkᵂa ʃʷʃʷup’."
+    },
+    {
+      "id": "t5",
+      "label": "Q.9.4",
+      "prompt": "You (sg) are wearing the cherkeska."
+    },
+    {
+      "id": "t6",
+      "label": "Q.9.5",
+      "prompt": "The nanny-goat is wearing the shawl."
+    },
+    {
+      "id": "t7",
+      "label": "Q.9.6",
+      "prompt": "The gods are wearing the felt boots. The cherkeska is an item of traditional Caucasian clothing, a single-breasted collarless coat. Answer sheet for Problem 9. Abkhaz 9.1 4 2 5 3 6"
+    }
+  ],
+  "round": "R1 · Advanced",
+  "problem_number": "9",
+  "pdf_url": "https://www.uklo.org/wp-content/uploads/2022/05/2017_9.-Abkhaz.pdf",
+  "solution_pdf_url": "https://www.uklo.org/wp-content/uploads/2022/05/2017_9.-Abkhaz.pdf",
+  "solution": {
+    "notes": "Your name:\n\nThe UK Linguistics Olympiad 2017\nSolution and marking.\nScoring (max 18)\n\n       1-3: 2 points for each correct sentence. (max 6)\n            o 1 for only one mistake.\n            o ignore trivial variation (e.g. ‘plural’).\n       4-6: 2 points for each correct underlined word, 1 for each other word. (max 4 x 2 + 4 = 12)\n            o 1 for an underlined word with more than half the target word correct.\n            o ignore minor copying errors e.g. p ~ p’ or ә ~ a ~e.\n            o insist on the correct order of words.\n       Score positively – give credit for each target Abkhaz word, ignore extra non-target words.\n            o But in Abkhaz insist on correct affixes and order;\n                      if A … B should be B … A, accept A but not B.\n            o Insist on correct number (singular/plural) and tense/aspect in English.\n            o Accept an English noun only if its grammatical function is right.\n            o Reject active-passive exchanges even if the meaning is the same.\n            o But accept minor copying errors in Abkhaz.\n       Score generously – if different scores are possible, choose the highest.\n\n\n\n 1. The girls are wearing (the) shoes.         2    4. Ak’ʷәmʒʷә bʃʷup’.                       3\n\n 2. The son is wearing (the) trousers.         2    5. Ab ak’asә lʃʷup’.                       4\n\n 3. You (pl) are wearing (the) shawls.         2    6. Anchᵂakᵂa ajmsәkᵂa rәʃop’.              5\n\nYour name:\n\nThe UK Linguistics Olympiad 2017\nCommentary\nThe grammar here is simplified from real Abkhaz grammar.\n\n      Sentences have the word order SOV, where the subject may be omitted if the agent\n       is indicated by the personal endings.\n      Nouns are sorted according to human/non-human, where human nouns take the\n       plural suffix -chᵂa, while non-human nouns take -kᵂa, and human and non-human\n       subjects take different verb forms.\n      Verbs are of the form: subject marker + verb root, where the subject marker varies\n       for person and gender. The subject markers found in the data are as follows:\n\n                       person, gender       singular          plural\n\n                       1                    s                 ha\n\n                       2                    bә                ʃʷә\n\n                       3 masc               i                 r\n\n                       3 fem                l                 rә\n\n                       3 non-human          a                 r\n\n\n\nThe problem presents three main challenges:\nChallenge 1: Unlike the English translation, the Abkhaz contains two different verb roots for\n‘wear’, according to where on the body the clothing is worn: ­ʃʷup’ is used for clothing worn\non the upper half of the body, and ʃop’ for the lower half. Candidates have to notice this\nsemantic difference, to know which root to use in their Abkhaz sentences in 1.2.\nChallenge 2: The singular word for ‘god’, anchᵂa, coincidentally looks like a plural (identical,\nin fact, to the plural ‘mothers’). The third part of 1.2 requires the candidate to realize this\nand add a real plural ending onto ‘god’, to form the plural anchᵂakᵂa‘gods’. The verb prefix\na- in the first example shows that Gods are non-human (perhaps counterintuitively, given\npeople’s often anthropomorphic idea of gods), so they take ­kᵂa.\nChallenge 3: No word for ‘nanny­goat’ is given, and so candidates should take the step of\nusing the word for ‘billy­goat’ with feminine endings on the verb (which requires noticing\nthat the verb varies according to the gender of the subject).",
+    "answers": {}
+  }
+}

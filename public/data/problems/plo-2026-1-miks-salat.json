@@ -7,9 +7,7 @@
   "type": "kibuzi",
   "difficulty": "Advanced",
   "source_url": "https://olimpicos.net/plo/#2026",
-  "round": "Junior and Senior",
-  "problem_number": "1",
-  "intro": "Below is a salad of words and short phrases in Naijá1 (Nigerian Pidgin English) and their counterparts in Tok Pisin2 (Papua New Guinea Pidgin English). However, the salad bowl fell off the table, and now everything is somehow even more mixed up. Naijá/Tok Pisin 1            kis             10      small pikin        19   pikinini man 2        man pikin           11       bad belle         20   tingting paul 3       skata brain          12       eye glass         21    liklik kaikai 4         gat bel            13      carry belle        22      hau bodi 5       yu stap gut          14     liklik pikinini     23     chop maut lusim tingting 7        kul tempa           16       hau moch          25      bel nogut",
+  "intro": "Below is a salad of words and short phrases in Naijá1 (Nigerian Pidgin English) and their counterparts in Tok Pisin2 (Papua New Guinea Pidgin English). However, the salad bowl fell off the table, and now everything is somehow even more mixed up. Naijá/Tok Pisin 1            kis             10      small pikin        19   pikinini man 2        man pikin           11       bad belle         20   tingting paul 3       skata brain          12       eye glass         21    liklik kaikai 4         gat bel            13      carry belle        22      hau bodi 5       yu stap gut          14     liklik pikinini     23     chop maut lusim tingting 7        kul tempa           16       hau moch          25      bel nogut 8    windo bilong fes        17      small chop         26     chop bullet English",
   "corpus": {
     "sourceLabel": "Naijá",
     "targetLabel": "Translations (Scrambled)",
@@ -62,24 +60,31 @@
     },
     {
       "id": "t2",
+      "label": "icularly",
+      "prompt": "those involving body parts. At the same time, each language has its own personality and its own way of building meanings."
+    },
+    {
+      "id": "t3",
       "label": "2",
       "prompt": "(6 marks) Translate the following:"
     },
     {
-      "id": "t3",
-      "label": "a",
+      "id": "t4",
+      "label": "2.a",
       "prompt": "get (English → Tok Pisin)"
     },
     {
-      "id": "t4",
-      "label": "b",
+      "id": "t5",
+      "label": "2.b",
       "prompt": "chop knuckle (Naijá → English)"
     },
     {
-      "id": "t5",
-      "label": "c",
+      "id": "t6",
+      "label": "2.c",
       "prompt": "gras bilong ai (Tok Pisin → English) – Mukund Choudhary"
     }
   ],
+  "round": "Junior and Senior",
+  "problem_number": "1",
   "pdf_url": "https://olimpicos.net/files/plo/PLO_2026_Q1.pdf"
 }

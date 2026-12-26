@@ -1,0 +1,91 @@
+{
+  "id": "uklo-archive-2026-r1-3-hangul",
+  "title": "Hangul",
+  "olympiad": "UKLO",
+  "year": 2026,
+  "language": "Hangul",
+  "type": "rosetta",
+  "difficulty": "Foundation",
+  "source_url": "https://www.uklo.org/past-exam-papers/",
+  "intro": "Problem 3. Hangul (10 marks) Korean is usually written in the Hangul alphabet, which was cre- ated in the 15th century. One important feature of Hangul is that it arranges letters into blocks, where each block represents one syllable. Here is a map of part of the subway system of Seoul, the capital of South Korea, showing lines 1 and 2. They intersect at Sindorim (신도림), the station in purple.\n\nLine 2 신당\n\n신촌 Line 1 동두천          동대문            신도림       (Sindorim)      소사             중동            송내\n\n대림\n\n사당\n\n서초\n\n삼성\n\n잠실\n\nHere are five peoples’ journeys on the subway: • Seojun went from Sosa to Daerim, which was two stops, including a transfer; • Minji went from Sadang to Sinchon, which was three stops; • Haerin went from Sindang to Samseong, which was six stops; • Mingyu went from Sadang to Dongducheon, which was four stops, including a transfer; • Nayeon went from Jamsil to Jungdong, which was seven stops, including a transfer.\n\nLanguage family: Koreanic | Author: Daniel Titmas | UKLO official level/mean score: Breakthrough/Foundation [32% // 57%]",
+  "corpus": {
+    "sourceLabel": "Hangul",
+    "targetLabel": "English / Notes",
+    "entries": []
+  },
+  "tasks": [
+    {
+      "id": "t1",
+      "label": "Q3.1",
+      "prompt": "Using the station map, write the names of the following stations in the Latin alphabet:"
+    },
+    {
+      "id": "t2",
+      "label": "Q3.1.4",
+      "prompt": "동대문"
+    },
+    {
+      "id": "t3",
+      "label": "Q3.2",
+      "prompt": "Two of the following stations are featured on the map. Which two?"
+    },
+    {
+      "id": "t4",
+      "label": "Q3.2.6",
+      "prompt": "Seongsu"
+    },
+    {
+      "id": "t5",
+      "label": "Q3.2.7",
+      "prompt": "Misa"
+    },
+    {
+      "id": "t6",
+      "label": "Q3.2.8",
+      "prompt": "Seocho"
+    },
+    {
+      "id": "t7",
+      "label": "Q3.2.9",
+      "prompt": "Songnae"
+    },
+    {
+      "id": "t8",
+      "label": "Q3.2.10",
+      "prompt": "Dobong"
+    },
+    {
+      "id": "t9",
+      "label": "Q3.3",
+      "prompt": "Write the following names in Hangul:"
+    },
+    {
+      "id": "t10",
+      "label": "Q3.3.11",
+      "prompt": "Namu"
+    },
+    {
+      "id": "t11",
+      "label": "Q3.3.12",
+      "prompt": "Minji"
+    },
+    {
+      "id": "t12",
+      "label": "Q3.3.13",
+      "prompt": "Seojun"
+    },
+    {
+      "id": "t13",
+      "label": "Q3.3.14",
+      "prompt": "Cheolsu"
+    }
+  ],
+  "round": "R1 · Breakthrough, Foundation",
+  "problem_number": "3",
+  "pdf_url": "https://www.uklo.org/wp-content/uploads/2026/08/UKLO___R1_2026___3-Hangul.pdf",
+  "solution_pdf_url": "https://www.uklo.org/wp-content/uploads/2026/08/UKLO___R1_2026___3-Hangul.pdf",
+  "solution": {
+    "notes": "2026 – Round 1\n\n Problem 3. Hangul Answers\n\n   3.1   1. Daerim                                       4. Dongdaemun\n\n\n         2. Jamsil                                       5. Sadang\n\n\n         3. Songnae\n\n     For Q3.2 tick the boxes corresponding to the two stations that are featured on the map.\n       Seongsu              Misa               Seocho             Songnae             Dobong\n\n         □                    □                   ✓\n                                                  □                    ✓\n                                                                       □                    □\n   3.1   11. 나무                                          13. 서준\n\n\n         12. 민지                                          14. 철수\n\n\n Maximum 21 pts.\n\nQ 3.1 Max 10. For each, 2 pts if completely correct; 1 pt with one letter extra/missing/incorrect. Do\n      not require capital letters.\n\nQ 3.2 Max 3. 3 pt if correct; 1 pt if either just one correct tick, or one correct tick and one incorrect\n      tick. Always award 0 pts if there are more than 2 ticks.\n\nQ 3.3 Max 8. 1 pt per correct syllable block. Be generous when marking Hangul handwriting. Do\n      not insist that all symbols inside a block are in exactly the same place as in printed Hangul, so\n      long as the correct symbols are above/beside each other.\n\n\n Problem 3. Hangul Commentary\n      Korean script (Hangul) is a syllabary; each block represents one syllable. Letters and their Latin\n transliterations are perfectly one to one in this problem, although they are almost one to one in real\n life as well.\n      The onset of the syllable is situated in the top left (for vertical vowels) or across the top (for\n horizontal vowels). Vertical vowels (a, i, ae, eo in this problem) are situated on the right hand side\n and horizontal vowels (o, u) across the middle. The coda of the syllable is at the bottom.\n\n     References\n\n     • https://www.omniglot.com/writing/korean.htm\n\n     Map credits: Gringer, CC0, via Wikimedia Commons.",
+    "answers": {}
+  }
+}

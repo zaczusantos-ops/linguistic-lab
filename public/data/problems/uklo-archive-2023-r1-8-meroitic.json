@@ -1,0 +1,289 @@
+{
+  "id": "uklo-archive-2023-r1-8-meroitic",
+  "title": "Meroitic",
+  "olympiad": "UKLO",
+  "year": 2023,
+  "language": "Meroitic",
+  "type": "kibuzi",
+  "difficulty": "Advanced",
+  "source_url": "https://www.uklo.org/past-exam-papers/",
+  "intro": "Problem 8. Meroitic (20 marks) The Meroitic script was used to write the Meroitic language from the 3rd century BCE, spoken in the Kingdom of Kush (which is now northern Sudan and southern Egypt). Below are twelve words in Meroitic script, along with their Roman-script transliterations and English translations. The English translations are not         Key Parts of Kush: Meroë,\n\nLanguage family: Isolate | Author: Ethan Chi | UKLO official level/mean score: Advanced_ [18%]",
+  "corpus": {
+    "sourceLabel": "Meroitic",
+    "targetLabel": "Translations (Scrambled)",
+    "sourceItems": [
+      {
+        "id": "s-1",
+        "text": "necessary to solve the problem."
+      },
+      {
+        "id": "s-2",
+        "text": "𐦲𐦨𐦡𐦷𐦡𐦧𐦠"
+      },
+      {
+        "id": "s-3",
+        "text": "anata"
+      },
+      {
+        "id": "s-4",
+        "text": "��𐦣𐦧𐦠"
+      },
+      {
+        "id": "s-5",
+        "text": "sema"
+      },
+      {
+        "id": "s-6",
+        "text": "𐦢𐦴𐦱𐦢𐦥�"
+      },
+      {
+        "id": "s-7",
+        "text": "apote"
+      },
+      {
+        "id": "s-8",
+        "text": "��𐦢𐦷𐦲"
+      },
+      {
+        "id": "s-9",
+        "text": "pelamosa"
+      },
+      {
+        "id": "s-10",
+        "text": "𐦨𐦱"
+      },
+      {
+        "id": "s-11",
+        "text": "qore"
+      },
+      {
+        "id": "s-12",
+        "text": "𐦡𐦫𐦣𐦳"
+      },
+      {
+        "id": "s-13",
+        "text": "ata"
+      },
+      {
+        "id": "s-14",
+        "text": "𐦴𐦩𐦠"
+      },
+      {
+        "id": "s-15",
+        "text": "apedemaka"
+      },
+      {
+        "id": "s-16",
+        "text": "𐦯𐦣𐦨𐦬𐦡𐦧"
+      },
+      {
+        "id": "s-17",
+        "text": "sate"
+      },
+      {
+        "id": "s-18",
+        "text": "�𐦩𐦯𐦬𐦧"
+      },
+      {
+        "id": "s-19",
+        "text": "palasana"
+      },
+      {
+        "id": "s-20",
+        "text": "𐦴𐦠"
+      },
+      {
+        "id": "s-21",
+        "text": "paqara"
+      },
+      {
+        "id": "s-22",
+        "text": "�𐦯"
+      },
+      {
+        "id": "s-23",
+        "text": "tewiseti"
+      },
+      {
+        "id": "s-24",
+        "text": "𐦫𐦳𐦧"
+      },
+      {
+        "id": "s-25",
+        "text": "kadite"
+      }
+    ],
+    "targetItems": [
+      {
+        "id": "t-1",
+        "label": "A",
+        "text": "Karima, Memphis, Thebes"
+      },
+      {
+        "id": "t-2",
+        "label": "B",
+        "text": "a)"
+      },
+      {
+        "id": "t-3",
+        "label": "C",
+        "text": "‘priest’"
+      },
+      {
+        "id": "t-4",
+        "label": "D",
+        "text": "b)"
+      },
+      {
+        "id": "t-5",
+        "label": "E",
+        "text": "‘wife’"
+      },
+      {
+        "id": "t-6",
+        "label": "F",
+        "text": "c)"
+      },
+      {
+        "id": "t-7",
+        "label": "G",
+        "text": "‘messenger’"
+      },
+      {
+        "id": "t-8",
+        "label": "H",
+        "text": "d)"
+      },
+      {
+        "id": "t-9",
+        "label": "I",
+        "text": "‘general’"
+      },
+      {
+        "id": "t-10",
+        "label": "J",
+        "text": "e)"
+      },
+      {
+        "id": "t-11",
+        "label": "K",
+        "text": "‘ruler’"
+      },
+      {
+        "id": "t-12",
+        "label": "L",
+        "text": "f)"
+      },
+      {
+        "id": "t-13",
+        "label": "M",
+        "text": "‘bread’"
+      },
+      {
+        "id": "t-14",
+        "label": "N",
+        "text": "g)"
+      },
+      {
+        "id": "t-15",
+        "label": "O",
+        "text": "(a warrior god)"
+      },
+      {
+        "id": "t-16",
+        "label": "P",
+        "text": "h)"
+      },
+      {
+        "id": "t-17",
+        "label": "Q",
+        "text": "‘tutor/mother’"
+      },
+      {
+        "id": "t-18",
+        "label": "R",
+        "text": "i)"
+      },
+      {
+        "id": "t-19",
+        "label": "S",
+        "text": "‘overseer of temple’"
+      },
+      {
+        "id": "t-20",
+        "label": "T",
+        "text": "j)"
+      },
+      {
+        "id": "t-21",
+        "label": "U",
+        "text": "‘prince’"
+      },
+      {
+        "id": "t-22",
+        "label": "V",
+        "text": "k)"
+      },
+      {
+        "id": "t-23",
+        "label": "W",
+        "text": "‘adoration inscription’"
+      },
+      {
+        "id": "t-24",
+        "label": "X",
+        "text": "l)"
+      },
+      {
+        "id": "t-25",
+        "label": "Y",
+        "text": "‘sister’"
+      }
+    ]
+  },
+  "tasks": [
+    {
+      "id": "t1",
+      "label": "Q8.1",
+      "prompt": "Determine the correct correspondences."
+    },
+    {
+      "id": "t2",
+      "label": "Q8.2",
+      "prompt": "Transcribe the following words in Roman script:"
+    },
+    {
+      "id": "t3",
+      "label": "Q8.2.a",
+      "prompt": "�𐦢𐦫𐦡𐦧"
+    },
+    {
+      "id": "t4",
+      "label": "Q8.2.b",
+      "prompt": "𐦢𐦫𐦴𐦠"
+    },
+    {
+      "id": "t5",
+      "label": "Q8.2.c",
+      "prompt": "�𐦡𐦳𐦡𐦬𐦢𐦧"
+    },
+    {
+      "id": "t6",
+      "label": "Q8.2.d",
+      "prompt": "𐦢𐦥𐦡𐦷𐦡𐦨"
+    },
+    {
+      "id": "t7",
+      "label": "8",
+      "prompt": "Page 1 of 1"
+    }
+  ],
+  "round": "R1 · Advanced",
+  "problem_number": "8",
+  "pdf_url": "https://www.uklo.org/wp-content/uploads/2023/03/2023_R1_8-Meroitic.pdf",
+  "solution_pdf_url": "https://www.uklo.org/wp-content/uploads/2023/03/2023_R1_8-Meroitic.pdf",
+  "solution": {
+    "notes": "2023-Round 1\n\nProblem 8. Meroitic Answers and Explanation (1/1)\nTotal: 20 points\n\n\n                                        Problem 8. Meroitic\n          8.1 1pt for correct match. Max 12.            8.2   a perite\n  1. G         2. C         3. K          4. L                b atari\n  5. B         6. E         7. A          8. D\n                                                              c pileqe\n  9. I         10. F        11. H         12. J\n                                                              d medewi\n\n\n\nQ 8.2 2pt if correct; 1pt if 1-2 letters incorrect. Max 8.\nExplanation\n   1. Meroitic is written right-to-left.\n   2. By default, all letters have an inherent vowel unless followed by a letter. For most letters, this is\n      -a, but there are two letters (se and te) that have an inherent -e.\n\n\nVowels:\n\n         𐦠a 𐦡e 𐦢i 𐦣o\n\n\nConsonants:\n      𐦥 w(a) 𐦦 b(a) 𐦧 p(a) 𐦨 m(a) 𐦩 n(a) 𐦫 r(a) 𐦬 l(a) 𐦯 s(a) 𐦲\n                                                              � k(a) 𐦳 q(a) 𐦴 t(a)\n      𐦱 se � te",
+    "answers": {}
+  }
+}

@@ -7,9 +7,7 @@
   "type": "rosetta",
   "difficulty": "Intermediate",
   "source_url": "https://olimpicos.net/naclo/#2026",
-  "round": "Problems",
-  "problem_number": "2",
-  "intro": "Consider the word walruses and the phrase cheerful walruses. The diagram below shows one way to illustrate the relationship between these phrases. walruses cheerful walruses Each circle stands for the set of things that could be described by the relevant word or phrase. Since all cheerful walruses are walruses, the region for cheerful walruses is fully contained inside the region for walruses. The sizes of the circles are irrelevant; what matters is how they overlap and which ones are contained inside others. This example relates to an important question: how does the meaning of a phrase relate to the meanings of the words that make it up? This question comes up in computational linguistics because computers that process language must be able to determine the meanings of complex phrases. In this problem, we highlight some of the nuances of this topic.",
+  "intro": "Consider the word walruses and the phrase cheerful walruses. The diagram below shows one way to illustrate the relationship between these phrases. walruses cheerful walruses Each circle stands for the set of things that could be described by the relevant word or phrase. Since all cheerful walruses are walruses, the region for cheerful walruses is fully contained inside the region for walruses. The sizes of the circles are irrelevant; what matters is how they overlap and which ones are contained inside others. This example relates to an important question: how does the meaning of a phrase relate to the meanings of the words that make it up? This question comes up in computational linguistics because computers that process language must be able to determine the meanings of complex phrases. In this problem, we highlight some of the nuances of this topic. Note that this problem only gives a partial picture of meaning in language. The diagrams on this page depict the relationships between certain words and phrases, but they do not provide complete meanings for these words",
   "corpus": {
     "sourceLabel": "Game: Set Match",
     "targetLabel": "English / Gloss",
@@ -74,10 +72,22 @@
   "tasks": [
     {
       "id": "t1",
-      "label": "1",
-      "prompt": "Solve the tasks in the Official Problem PDF and record your rules and translations here."
+      "label": "B1",
+      "prompt": "Each of the words or phrases A–R corresponds to one of the regions 1–18 in the diagram on the previous page. Match each region to the word or phrase it corresponds to:"
+    },
+    {
+      "id": "t2",
+      "label": "B1.11",
+      "prompt": "12."
+    },
+    {
+      "id": "t3",
+      "label": "B1.17",
+      "prompt": "18."
     }
   ],
+  "round": "Problems",
+  "problem_number": "2",
   "pdf_url": "https://olimpicos.net/files/naclo/NACLO_2026_1_Q2.pdf",
   "solution_pdf_url": "https://olimpicos.net/files/naclo/NACLO_2026_1_S2.pdf"
 }

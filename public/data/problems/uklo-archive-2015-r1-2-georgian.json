@@ -1,0 +1,124 @@
+{
+  "id": "uklo-archive-2015-r1-2-georgian",
+  "title": "Georgian",
+  "olympiad": "UKLO",
+  "year": 2015,
+  "language": "Georgian",
+  "type": "kibuzi",
+  "difficulty": "Foundation",
+  "source_url": "https://www.uklo.org/past-exam-papers/",
+  "intro": "Problem 2: Georgian places Georgia is a country in Eastern Europe (not be confused with the American state of Georgia). Its language is, of course, called Georgian, and is written in a special alphabet which contains 33 characters, and doesn’t distinguish between small and capital letters. Here are the names of some places in Georgia, written in the Georgian alphabet. Word 6 is the Georgian name for Georgia (which, incidentally, doesn’t sound anything like our ‘Georgia’), but the others are names of regions. Your clue to the alphabet is that the first five names are listed, in a different order, here: Kutaisi - Gori - Rustavi - Sokhumi - Telavi\n\nYour job is to fill the gaps in the table. This is where you learn to write Georgian – just like Georgian children!\n\nLanguage family: Kartvelian | Author: Daniel Rucki | UKLO official level/mean score: Breakthrough / Foundation [71% // 79%]",
+  "corpus": {
+    "sourceLabel": "Georgian",
+    "targetLabel": "Translations (Scrambled)",
+    "sourceItems": [
+      {
+        "id": "s-1",
+        "text": "1"
+      },
+      {
+        "id": "s-2",
+        "text": "2"
+      },
+      {
+        "id": "s-3",
+        "text": "3"
+      },
+      {
+        "id": "s-4",
+        "text": "4"
+      },
+      {
+        "id": "s-5",
+        "text": "5"
+      },
+      {
+        "id": "s-6",
+        "text": "6"
+      },
+      {
+        "id": "s-7",
+        "text": "7"
+      },
+      {
+        "id": "s-8",
+        "text": "8"
+      },
+      {
+        "id": "s-9",
+        "text": "9"
+      },
+      {
+        "id": "s-10",
+        "text": "10"
+      }
+    ],
+    "targetItems": [
+      {
+        "id": "t-1",
+        "label": "A",
+        "text": "ქუთაისი"
+      },
+      {
+        "id": "t-2",
+        "label": "B",
+        "text": "რუსთავი"
+      },
+      {
+        "id": "t-3",
+        "label": "C",
+        "text": "გორი"
+      },
+      {
+        "id": "t-4",
+        "label": "D",
+        "text": "თელავი"
+      },
+      {
+        "id": "t-5",
+        "label": "E",
+        "text": "სოხუმი"
+      },
+      {
+        "id": "t-6",
+        "label": "F",
+        "text": "საქართველო"
+      },
+      {
+        "id": "t-7",
+        "label": "G",
+        "text": "Samegrelo"
+      },
+      {
+        "id": "t-8",
+        "label": "H",
+        "text": "Imereti"
+      },
+      {
+        "id": "t-9",
+        "label": "I",
+        "text": "Kartli"
+      },
+      {
+        "id": "t-10",
+        "label": "J",
+        "text": "Kakheti"
+      }
+    ]
+  },
+  "tasks": [
+    {
+      "id": "t1",
+      "label": "1",
+      "prompt": "Your job is to fill the gaps in the table. This is where you learn to write"
+    }
+  ],
+  "round": "R1 · Breakthrough, Foundation",
+  "problem_number": "2",
+  "pdf_url": "https://www.uklo.org/wp-content/uploads/2022/05/2015_2.-Georgian.pdf",
+  "solution_pdf_url": "https://www.uklo.org/wp-content/uploads/2022/05/2015_2.-Georgian.pdf",
+  "solution": {
+    "notes": "Your name:\n\nThe UK Linguistics Olympiad 2015\n                      Problem 2: Georgian places – solution (14 points)\nScoring:\n\n#1-6 1 point for each correct name (max 6)\n\n#7-10: 2 points for each correct name, 1 for one error. Be generous in accepting their lettering! (max\n8)\n\n\n\n\n             1    ქუთაისი                                             Kutaisi\n\n\n             2    რუსთავი                                             Rustavi\n\n\n\n             3    გორი                                                Gori\n\n\n\n             4    თელავი                                              Telavi\n\n\n             5    სოხუმი                                              Sokhumi\n\n             6    საქართველო                                          Sakartvelo\n\n             7                                                        Samegrelo\n                  სამეგრელო\n             8                                                        Imereti\n                  იმერეთი\n             9                                                        Kartli\n                  ქართლი\n             10                                                       Kakheti\n                  ქახეთი\n\nYour name:\n\nThe UK Linguistics Olympiad 2015\n                                  Comments and teacher-tips\n\nThe key to this problem lies in words 1-5. Once you’ve paired the ‘English’ names (i.e. Georgian\nnames written in our alphabet) with ‘Georgian’ names (written with the Georgian alphabet), you’ve\nreally cracked the code. Here’s one way to do 1-5:\n\n   •   Start to identify specific Georgian letters by looking for repetitions – letters that occur in\n       different words. Most obviously, the right-most letter is the same in every name: ი. When\n       you look at the English names, you’ll see that they all end in –i, so it’s a safe bet that ი = i.\n       This clue actually gives you another very important bit of information: Georgian writing\n       reads from left to right, just like ours (not to be taken for granted).\n   •   Where else do you find ი? Aha – it’s in the middle of name 1. Now look for another English\n       name with ‘i’ in the middle: Kutaisi. So name 1 must be Kutaisi.\n   •   You can now identify all the other letters in name 1: ქუთაისი, so:\n            o ქ=k\n            o უ=u\n            o თ=t\n            o ა=a\n   •   Now you can find other words containing these. As a general rule, vowels are more likely to\n       be repeated across words than consonants are, so start with ‘u’ and ‘a’.\n            o Two of the English names have ‘u’: Rustavi, Sokhumi. But the ‘u’ is in different\n                places, so you can see that Rustavi = word 2 (where the ‘u’ letter is near the start)\n                and Sokhumi = word 5.\n            o Similarly, ‘a’ is in Rustavi and Telavi. We already know that Rustavi = word 2, so\n                Telavi must be the other word containing ა, so Telavi = word 4\n   •   Only one name is left, so Gori = word 3.\n   •   Now you’ve fixed 1-5, you can go through all the Georgian words writing an English letter\n       over each Georgian letter. The only point that needs any thought here in the name Sokhumi,\n       where you’ll notice that there’s only a single Georgian character for the two English letters\n       kh. Why? Think of our ‘ch’, ‘th’ and ‘sh’ – a pair of letters for a single sound. Maybe the same\n       is true of the ‘kh’ used in the English spelling of Georgian? (And ‘kh’ is in fact a common\n       spelling for the /x/ sound in Scottish loch or German Bach.)\n…",
+    "answers": {}
+  }
+}

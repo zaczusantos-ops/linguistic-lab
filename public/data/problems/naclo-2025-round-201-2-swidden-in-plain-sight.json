@@ -4,86 +4,185 @@
   "olympiad": "NACLO",
   "year": 2025,
   "language": "Kri",
-  "type": "kibuzi",
+  "type": "rosetta",
   "difficulty": "Intermediate",
   "source_url": "https://olimpicos.net/naclo/#2025",
-  "round": "Problems",
-  "problem_number": "2",
-  "intro": "Kri is a Vietic language spoken in Laos, with about 250 speakers as of 2009. Below are some words in Kri, alongside their English translations. Kri vowels come in two registers, heavy and light, but for simplicity this distinction is not marked in this problem. B1. Give the Kri word for each of the following: As an example, this verb can be used to describe the point a few weeks into a puppy’s life, when its eyes open for the first time. An arm span is the length of a person’s outstretched arms, from fingertips to fingertips. Purse-hand means to put the thumb and other four fingers together in a pinching motion. A swidden is an agricultural field that has been cleared by cutting and burning vegetation. A hand span is the length of a person’s hand. Here are six more Kri words. Their English meanings are given below, in a random order. B2. Match each Kri word to its English translation by writing one letter (A-F) per box:",
+  "intro": "Kri is a Vietic language spoken in Laos, with about 250 speakers as of 2009. Below are some words in Kri, alongside their English translations. Kri vowels come in two registers, heavy and light, but for simplicity this distinction is not marked in this problem.",
   "corpus": {
     "sourceLabel": "Kri",
-    "targetLabel": "Translations (Scrambled)",
-    "sourceItems": [
+    "targetLabel": "English / Gloss",
+    "entries": [
       {
-        "id": "s-1",
-        "text": "to scoop out strips of a vegetable for food preparation"
+        "id": "r-1",
+        "source": "blang",
+        "target": "(of the eyes) to become open1"
       },
       {
-        "id": "s-2",
-        "text": "to fall off (as a fruit does)"
+        "id": "r-2",
+        "source": "balang",
+        "target": "to open one’s eyes"
       },
       {
-        "id": "s-3",
-        "text": "an instrument to scoop out strips of a vegetable"
+        "id": "r-3",
+        "source": "plaajh",
+        "target": "an arm span2"
       },
       {
-        "id": "s-4",
-        "text": "to take someone across (e.g., across a river)"
+        "id": "r-4",
+        "source": "palaajh",
+        "target": "to measure something by arm spans"
       },
       {
-        "id": "s-5",
-        "text": "tongs, pincers"
+        "id": "r-5",
+        "source": "cabuuc",
+        "target": "to pick up or measure out purse-hand3"
       },
       {
-        "id": "s-6",
-        "text": "to pick something off (e.g., to pick a berry off of a bush)"
+        "id": "r-6",
+        "source": "truum",
+        "target": "to be on its face"
       },
       {
-        "id": "s-7",
-        "text": "2.                   3.              4.               5.                6."
+        "id": "r-7",
+        "source": "paang",
+        "target": "to signal ownership of a swidden4"
       },
       {
-        "id": "s-8",
-        "text": "a river"
+        "id": "r-8",
+        "source": "ckaang",
+        "target": "a hand span5"
       },
       {
-        "id": "s-9",
-        "text": "to put someone into a river"
+        "id": "r-9",
+        "source": "basơt",
+        "target": "to turn off, put out"
       },
       {
-        "id": "s-10",
-        "text": "to cross over"
+        "id": "r-10",
+        "source": "kooq",
+        "target": "to live"
       },
       {
-        "id": "s-11",
-        "text": "a cross"
-      }
-    ],
-    "targetItems": [
-      {
-        "id": "t-1",
-        "label": "B",
-        "text": "Swidden in Plain Sight (1/2) [10 Points]"
+        "id": "r-11",
+        "source": "bsơt",
+        "target": "to go out (as a light or fire does)"
       },
       {
-        "id": "t-2",
-        "label": "B",
-        "text": "Swidden in Plain Sight (2/2)"
+        "id": "r-12",
+        "source": "cakaang",
+        "target": "to measure something by hand spans"
       },
       {
-        "id": "t-3",
-        "label": "A",
-        "text": "kaleer           B. kleer            C. koorq        D. krneep        E. krnoorq        F. paraang"
+        "id": "r-13",
+        "source": "cooh",
+        "target": "to pierce"
+      },
+      {
+        "id": "r-14",
+        "source": "krnooq",
+        "target": "a house"
+      },
+      {
+        "id": "r-15",
+        "source": "prnaang",
+        "target": "a sign placed in a swidden to show ownership"
       }
     ]
   },
   "tasks": [
     {
       "id": "t1",
-      "label": "1",
-      "prompt": "Solve the tasks in the Official Problem PDF and record your rules and translations here."
+      "label": "B1",
+      "prompt": "Give the Kri word for each of the following:"
+    },
+    {
+      "id": "t2",
+      "label": "B1.a",
+      "prompt": "a unit of measure equal to an amount that can be picked up purse-hand"
+    },
+    {
+      "id": "t3",
+      "label": "B1.b",
+      "prompt": "to put something on its face"
+    },
+    {
+      "id": "t4",
+      "label": "B1.c",
+      "prompt": "a hanging thread, pierced through many objects As an example, this verb can be used to describe the point a few weeks into a puppy’s life, when its eyes open for the first time. An arm span is the length of a person’s outstretched arms, from fingertips to fingertips. Purse-hand means to put the thumb and other four fingers together in a pinching motion. A swidden is an agricultural field that has been cleared by cutting and burning vegetation. A hand span is the length of a person’s hand."
+    },
+    {
+      "id": "t5",
+      "label": "B1.A",
+      "prompt": "kaleer B. kleer C. koorq D. krneep E. krnoorq F. paraang"
+    },
+    {
+      "id": "t6",
+      "label": "B1.1",
+      "prompt": "to scoop out strips of a vegetable for food preparation"
+    },
+    {
+      "id": "t7",
+      "label": "B1.2",
+      "prompt": "to fall off (as a fruit does)"
+    },
+    {
+      "id": "t8",
+      "label": "B1.3",
+      "prompt": "an instrument to scoop out strips of a vegetable"
+    },
+    {
+      "id": "t9",
+      "label": "B1.4",
+      "prompt": "to take someone across (e.g., across a river)"
+    },
+    {
+      "id": "t10",
+      "label": "B1.5",
+      "prompt": "tongs, pincers"
+    },
+    {
+      "id": "t11",
+      "label": "B1.6",
+      "prompt": "to pick something off (e.g., to pick a berry off of a bush)"
+    },
+    {
+      "id": "t12",
+      "label": "B2",
+      "prompt": "Match each Kri word to its English translation by writing one letter (A-F) per box:"
+    },
+    {
+      "id": "t13",
+      "label": "B3",
+      "prompt": "A Kri word in this problem can be modified to translate exactly one of the English phrases below."
+    },
+    {
+      "id": "t14",
+      "label": "B3.7",
+      "prompt": "a river"
+    },
+    {
+      "id": "t15",
+      "label": "B3.8",
+      "prompt": "to put someone into a river"
+    },
+    {
+      "id": "t16",
+      "label": "B3.9",
+      "prompt": "to cross over"
+    },
+    {
+      "id": "t17",
+      "label": "B3.10",
+      "prompt": "a cross Which English phrase is it? Write the number (7-10):"
+    },
+    {
+      "id": "t18",
+      "label": "19",
+      "prompt": "What Kri word translates the phrase?"
     }
   ],
+  "round": "Problems",
+  "problem_number": "2",
   "pdf_url": "https://olimpicos.net/files/naclo/NACLO_2025_1_Q2.pdf",
   "solution_pdf_url": "https://olimpicos.net/files/naclo/NACLO_2025_1_S2.pdf"
 }

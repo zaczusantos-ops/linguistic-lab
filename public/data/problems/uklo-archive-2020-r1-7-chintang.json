@@ -1,0 +1,28 @@
+{
+  "id": "uklo-archive-2020-r1-7-chintang",
+  "title": "Chintang",
+  "olympiad": "UKLO",
+  "year": 2020,
+  "language": "Chintang",
+  "type": "kibuzi",
+  "difficulty": "Advanced",
+  "source_url": "https://www.uklo.org/past-exam-papers/",
+  "intro": "UKLO 2020 (R1 · Intermediate, Advanced) — Chintang.\n\nLanguage family: Sino-Tibetan | Author: Aleka Blackwell | UKLO official level/mean score: Intermediate / Advanced [32% // 41%]\n\nThe original PDF for this archival problem uses scanned imagery or non-Unicode font encoding. Use the Problem PDF button above to inspect the original sheet while recording your glossary, rules, and answers here.",
+  "corpus": {
+    "sourceLabel": "Chintang",
+    "targetLabel": "Translations (Scrambled)",
+    "sourceItems": [],
+    "targetItems": []
+  },
+  "tasks": [
+    {
+      "id": "t1",
+      "label": "1",
+      "prompt": "Refer to the archival Problem PDF (Chintang) and enter your full translation, correspondence, or rules here."
+    }
+  ],
+  "round": "R1 · Intermediate, Advanced",
+  "problem_number": "7",
+  "pdf_url": "https://www.uklo.org/wp-content/uploads/2022/08/2020_7.-Chintang.zip",
+  "solution_pdf_url": "https://www.uklo.org/wp-content/uploads/2022/08/2020_7.-Chintang.zip"
+}

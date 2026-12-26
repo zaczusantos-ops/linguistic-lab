@@ -4,55 +4,35 @@
   "olympiad": "NACLO",
   "year": 2013,
   "language": "Phoenician Fun",
-  "type": "phonology",
+  "type": "rosetta",
   "difficulty": "Intermediate",
   "source_url": "https://olimpicos.net/naclo/#2013",
-  "round": "Problems",
-  "problem_number": "7",
-  "intro": "Do not scan this page\n\nThe Phoenician script can be dated at around 1050 BCE, and from it the Arabic, Hebrew and by extension Greek, Roman, and Cyrillic scripts evolved. The Phoenician civilization was centered along the Mediterranean coast in an area known as Cana’an. The map below shows a number of Phoenician cities and nearby cities that were important trading partners. The spellings reflect their pronunciation in Phoenician. However, two of the cities on the map are shown with their modern names which are very different from what they were called in Phoenician times. This map is copyright © mapsof.net and is reproduced under the Creative Commons Attribution-ShareAlike 1.0 Licence On some black and white printers, the colors of the sea and the Phoenician territory are hard to tell apart. The Phoenician territory is the area that includes the following cities: Aynuk, Tripoli, Beritos, and Tsarephath. G1. Match up the Phoenician names in the list below with the names on the map. Remember, two of the",
+  "intro": "Do not scan this page\n\nThe Phoenician script can be dated at around 1050 BCE, and from it the Arabic, Hebrew and by extension Greek, Roman, and Cyrillic scripts evolved. The Phoenician civilization was centered along the Mediterranean coast in an area known as Cana’an. The map below shows a number of Phoenician cities and nearby cities that were important trading partners. The spellings reflect their pronunciation in Phoenician. However, two of the cities on the map are shown with their modern names which are very different from what they were called in Phoenician times. This map is copyright © mapsof.net and is reproduced under the Creative Commons Attribution-ShareAlike 1.0 Licence On some black and white printers, the colors of the sea and the Phoenician territory are hard to tell apart. The Phoenician territory is the area that includes the following cities: Aynuk, Tripoli, Beritos, and Tsarephath.",
   "corpus": {
-    "formALabel": "Form A",
-    "formBLabel": "Form B",
+    "sourceLabel": "Phoenician Fun",
+    "targetLabel": "English / Notes",
     "entries": [
       {
-        "id": "p-1",
-        "formA": "{prj",
-        "formB": "6",
-        "gloss": "knIa"
-      },
-      {
-        "id": "p-2",
-        "formA": "blH",
-        "formB": "7",
-        "gloss": "lbO"
-      },
-      {
-        "id": "p-3",
-        "formA": "Elbr",
-        "formB": "8",
-        "gloss": "R{a"
-      },
-      {
-        "id": "p-4",
-        "formA": "Fdgm",
-        "formB": "9",
-        "gloss": "SdQ"
-      },
-      {
-        "id": "p-5",
-        "formA": "Rmd{",
-        "formB": "10",
-        "gloss": "Xtrb"
+        "id": "r-1",
+        "source": "(G) Phoenician Fun (1/2) [10 points]",
+        "target": ""
       }
     ]
   },
   "tasks": [
     {
       "id": "t1",
-      "label": "1",
-      "prompt": "Solve the tasks in the Official Problem PDF and record your rules and translations here."
+      "label": "G1",
+      "prompt": "Match up the Phoenician names in the list below with the names on the map. Remember, two of the names will not match, so you should have two names left over. 1 {prj 6 knIa . 2 blH 7 lbO 3 Elbr 8 R{a 4 Fdgm 9 SdQ 5 Rmd{ 10 Xtrb"
+    },
+    {
+      "id": "t2",
+      "label": "2",
+      "prompt": "Fill in the corresponding number, or use the letter X if it is one of the two left-over cities. Aynuk Beritos Ebla Halab Megiduw Palmyra Qadesh Riblah Tripoli Tsarephath"
     }
   ],
+  "round": "Problems",
+  "problem_number": "7",
   "pdf_url": "https://olimpicos.net/files/naclo/NACLO_2013_1_Q7.pdf",
   "solution_pdf_url": "https://olimpicos.net/files/naclo/NACLO_2013_1_S7.pdf"
 }

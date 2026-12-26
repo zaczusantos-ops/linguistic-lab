@@ -4,35 +4,67 @@
   "olympiad": "NACLO",
   "year": 2013,
   "language": "Putting the Books in Order",
-  "type": "rosetta",
+  "type": "numerals",
   "difficulty": "Intermediate",
   "source_url": "https://olimpicos.net/naclo/#2013",
-  "round": "Problems",
-  "problem_number": "11",
-  "intro": "Soon after Maya Delgado was hired by accounting giant Jensen & Nakamura, she was sent on a consulting as- signment abroad. Once at her destination, she was given two boxes (yellow and green) of statements from Jensen & Nakamura's branch offices in two countries in the region. Each box contained thirteen folders. Maya immediately figured out what the labels on the folders meant. Not only that, but she soon realized that one folder in each box was a fake. 1      ივნისი              A.      Հունիս                             Yellow          Green II     აპრილი              B.      Նոյեմբեր                      1. III    ოქტომბერი           C.      Մարտ                          2. IV     იანვარი             D.      Սեպտեմբեր                     3. V      მარტი               E.      Հոկտեմբեր                     4. VI     ნოემბერი            F.      Օգոստոս                       5. VII    აგვისტო             G.      Փետե                          6.",
+  "intro": "Soon after Maya Delgado was hired by accounting giant Jensen & Nakamura, she was sent on a consulting as- signment abroad. Once at her destination, she was given two boxes (yellow and green) of statements from Jensen & Nakamura's branch offices in two countries in the region. Each box contained thirteen folders. Maya immediately figured out what the labels on the folders meant. Not only that, but she soon realized that one folder in each box was a fake. 1      ივნისი              A.      Հունիս                             Yellow          Green II     აპრილი              B.      Նոյեմբեր                      1. III    ოქტომბერი           C.      Մարտ                          2. IV     იანვარი             D.      Սեպտեմբեր                     3. V      მარტი               E.      Հոկտեմբեր                     4. VI     ნოემბერი            F.      Օգոստոս                       5. VII    აგვისტო             G.      Փետե                          6. VIII   სექტემბერი          H.      Փետրվար                       7. IX     მაისი               I.      Դեկտեմբեր                     8.",
   "corpus": {
-    "sourceLabel": "Putting the Books in Order",
-    "targetLabel": "English / Gloss",
+    "kind": "list",
     "entries": [
       {
-        "id": "r-1",
-        "source": "YOUR NAME:",
-        "target": "REGISTRATION #"
+        "id": "n-1",
+        "expression": "(K) Putting the Books in Order (1/2) [10 points]"
       },
       {
-        "id": "r-2",
-        "source": "YOUR NAME:",
-        "target": "REGISTRATION #"
+        "id": "n-2",
+        "expression": "Yellow Box                  Green Box                                   Logical Order"
+      },
+      {
+        "id": "n-3",
+        "expression": "X      თებერვალი           J.      Ապրիլ                         9."
+      },
+      {
+        "id": "n-4",
+        "expression": "XI     დეკემბერი           K.      Մայիս                        10."
+      },
+      {
+        "id": "n-5",
+        "expression": "XII    ივლისი              L.      Հուլիս                       11."
+      },
+      {
+        "id": "n-6",
+        "expression": "XIII   აგტისლისი           M.      Հունվար                      12."
+      },
+      {
+        "id": "n-7",
+        "expression": "Can you figure out:"
       }
     ]
   },
   "tasks": [
     {
       "id": "t1",
-      "label": "1",
-      "prompt": "Solve the tasks in the Official Problem PDF and record your rules and translations here."
+      "label": "K1",
+      "prompt": "How do you translate the labels of folders IX and H into English?"
+    },
+    {
+      "id": "t2",
+      "label": "K2",
+      "prompt": "Which were the fake folders in each box? Yellow box - which number (I-XIII) ___. Green box - which letter (A-M) ___."
+    },
+    {
+      "id": "t3",
+      "label": "K3",
+      "prompt": "How does each of the remaining folders from the yellow box match a folder in the green box? Insert the folders (using I-XIII and A-M) into the table on the previous page. How should these folders be ordered logi- cally before being sent home to the Chicago office for further processing?"
+    },
+    {
+      "id": "t4",
+      "label": "K4",
+      "prompt": "Explain your answers."
     }
   ],
+  "round": "Problems",
+  "problem_number": "11",
   "pdf_url": "https://olimpicos.net/files/naclo/NACLO_2013_2_Q11.pdf",
   "solution_pdf_url": "https://olimpicos.net/files/naclo/NACLO_2013_2_S11.pdf"
 }

@@ -4,117 +4,95 @@
   "olympiad": "NACLO",
   "year": 2014,
   "language": "Buginese",
-  "type": "kibuzi",
+  "type": "rosetta",
   "difficulty": "Intermediate",
   "source_url": "https://olimpicos.net/naclo/#2014",
-  "round": "Problems",
-  "problem_number": "6",
-  "intro": "Buginese is a language of the southern region of Sulawesi, the third largest island of Indonesia. It is written using a script called Lontara. The script's name comes from the Malay word for palm, lontar. The long, thin leaves of the palm were once used to create scroll-like manuscripts. This is a passage from the epic Indonesian creation myth Sureq Galigo, written in Buginese using the Lontara script: Here is the same passage, translated into English: There is no one to call the gods Lord, or to offer praise to the underworld. Why Lord don't you have one of your children descend, and incarnate him on the earth; do not leave the world empty and the earth uninhabited. You are not a god, Lord, if there are no humans under the heavens, above the underworld, to call the gods Lord. F1. The Buginese text of the passage has been chopped up into several pieces and scrambled up. These lines are pieces of the same passage in Buginese, but written in the Latin alphabet (i.e. the alphabet used to write English) instead of the Lontara script. Your task is to unscramble them.",
+  "intro": "Buginese is a language of the southern region of Sulawesi, the third largest island of Indonesia. It is written using a script called Lontara. The script's name comes from the Malay word for palm, lontar. The long, thin leaves of the palm were once used to create scroll-like manuscripts. This is a passage from the epic Indonesian creation myth Sureq Galigo, written in Buginese using the Lontara script: Here is the same passage, translated into English: There is no one to call the gods Lord, or to offer praise to the underworld. Why Lord don't you have one of your children descend, and incarnate him on the earth; do not leave the world empty and the earth uninhabited. You are not a god, Lord, if there are no humans under the heavens, above the underworld, to call the gods Lord.",
   "corpus": {
     "sourceLabel": "Buginese",
-    "targetLabel": "Translations (Scrambled)",
-    "sourceItems": [
+    "targetLabel": "English / Notes",
+    "entries": [
       {
-        "id": "s-1",
-        "text": "YOUR NAME:"
-      },
-      {
-        "id": "s-2",
-        "text": "YOUR NAME:"
-      },
-      {
-        "id": "s-3",
-        "text": "A. ajaq naonro lobbang linoé"
-      },
-      {
-        "id": "s-4",
-        "text": "B. lé namasuaq mua na sia"
-      },
-      {
-        "id": "s-5",
-        "text": "C. makkatajangeng ri atawareng."
-      },
-      {
-        "id": "s-6",
-        "text": "D. mappaleq wali ri pérétiwi."
-      },
-      {
-        "id": "s-7",
-        "text": "E. mattampa puang lé ri batara,"
-      },
-      {
-        "id": "s-8",
-        "text": "F. mattampa puang lé ri batara."
-      },
-      {
-        "id": "s-9",
-        "text": "H. tabareq-bareq ri atawareng,"
-      },
-      {
-        "id": "s-10",
-        "text": "YOUR NAME:"
-      }
-    ],
-    "targetItems": [
-      {
-        "id": "t-1",
-        "label": "A",
-        "text": "REGISTRATION #"
-      },
-      {
-        "id": "t-2",
-        "label": "B",
-        "text": "REGISTRATION #"
-      },
-      {
-        "id": "t-3",
-        "label": "C",
-        "text": "1."
-      },
-      {
-        "id": "t-4",
-        "label": "D",
-        "text": "2."
-      },
-      {
-        "id": "t-5",
-        "label": "E",
-        "text": "3."
-      },
-      {
-        "id": "t-6",
-        "label": "F",
-        "text": "4."
-      },
-      {
-        "id": "t-7",
-        "label": "G",
-        "text": "5."
-      },
-      {
-        "id": "t-8",
-        "label": "H",
-        "text": "6."
-      },
-      {
-        "id": "t-9",
-        "label": "I",
-        "text": "8."
-      },
-      {
-        "id": "t-10",
-        "label": "J",
-        "text": "REGISTRATION #"
+        "id": "r-1",
+        "source": "(F) Lontara (1/3) [20 points]",
+        "target": ""
       }
     ]
   },
   "tasks": [
     {
       "id": "t1",
-      "label": "1",
-      "prompt": "Solve the tasks in the Official Problem PDF and record your rules and translations here."
+      "label": "F1",
+      "prompt": "The Buginese text of the passage has been chopped up into several pieces and scrambled up. These lines are pieces of the same passage in Buginese, but written in the Latin alphabet (i.e. the alphabet used to"
+    },
+    {
+      "id": "t2",
+      "label": "2",
+      "prompt": "write English) instead of the Lontara script. Your task is to unscramble them. Unscramble the pieces: figure out the correct order for the fragments A through J, and write them in order here, one letter per blank. Note that sentences E and F appear twice in the text, but here have different punctuation."
+    },
+    {
+      "id": "t3",
+      "label": "F1.A",
+      "prompt": "ajaq naonro lobbang linoé 1."
+    },
+    {
+      "id": "t4",
+      "label": "F1.B",
+      "prompt": "lé namasuaq mua na sia 2."
+    },
+    {
+      "id": "t5",
+      "label": "F1.C",
+      "prompt": "makkatajangeng ri atawareng. 3."
+    },
+    {
+      "id": "t6",
+      "label": "F1.D",
+      "prompt": "mappaleq wali ri pérétiwi. 4."
+    },
+    {
+      "id": "t7",
+      "label": "F1.E",
+      "prompt": "mattampa puang lé ri batara, 5."
+    },
+    {
+      "id": "t8",
+      "label": "F1.F",
+      "prompt": "mattampa puang lé ri batara. 6."
+    },
+    {
+      "id": "t9",
+      "label": "F1.G",
+      "prompt": "ri awa langiq, lé ri ménéqna pérétiwié, 7."
+    },
+    {
+      "id": "t10",
+      "label": "F1.H",
+      "prompt": "tabareq-bareq ri atawareng, 8."
+    },
+    {
+      "id": "t11",
+      "label": "F1.I",
+      "prompt": "tammaga puang muloq séwa rijajiammu, 9."
+    },
+    {
+      "id": "t12",
+      "label": "F1.J",
+      "prompt": "teddéwata iq, puang, rékkua masuaq tau 10. Notes about spelling: e is the vowel u in mud. é is the vowel e in bed. q is the sound in the middle of uh-oh."
+    },
+    {
+      "id": "t13",
+      "label": "F2",
+      "prompt": "Translate these English words into Buginese. Write your translations with the Latin alphabet only; you do not need to use the Lontara script. lord underworld earth"
+    },
+    {
+      "id": "t14",
+      "label": "F3",
+      "prompt": "Some Buginese words and their meanings are given below, in the Latin alphabet. Write each word using the Lontara script. Sulawesi (an island of Indonesia) La Galigo (another name for Sureq Galigo) Tompoq Tikkaq (\"land of the rising sun\") Amparita (a town in Sulawesi) Tenriabéng (a character in the Sureq Galigo story)"
     }
   ],
+  "round": "Problems",
+  "problem_number": "6",
   "pdf_url": "https://olimpicos.net/files/naclo/NACLO_2014_1_Q6.pdf",
   "solution_pdf_url": "https://olimpicos.net/files/naclo/NACLO_2014_1_S6.pdf"
 }

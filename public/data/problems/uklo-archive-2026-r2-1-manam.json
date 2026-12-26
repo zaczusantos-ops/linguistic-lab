@@ -1,0 +1,62 @@
+{
+  "id": "uklo-archive-2026-r2-1-manam",
+  "title": "Manam",
+  "olympiad": "UKLO",
+  "year": 2026,
+  "language": "Manam",
+  "type": "rosetta",
+  "difficulty": "Olympiad",
+  "source_url": "https://www.uklo.org/past-exam-papers/",
+  "intro": "Problem 1. Manam (15 marks) The Manam language belongs to the Oceanic branch of the Austronesian language family. It is spoken by around 8,000 people in Manam Island, off the north coast of Papua New Guinea. Kinship terms, the words we use to describe the familial relationships between people, are very different in Manam compared to English. For example, where English has three words which can be used to describe the relationship between two people with the same parents (sibling, brother, sister), Manam has four: a’o, marau, tari, and to’a. Of these, marau is the closest in meaning to the English sibling, though it is mostly used between siblings of different sexes; and like all four of these words, it can also be used to refer to any non-marriageable relative.\n\nThis problem is composed of two parts. Each part can be fully solved without solving the other part, though solving one part may help with solving the other.\n\n*** The table below shows which of the three kinship terms a’o, tari, and to’a would be used to describe the relationship between three sisters and three brothers in a Manam family. Each cell indicates how the person at the top of the column is related to the leftmost person; for example, Mamboti is Tsedam’s a’o.\n\nTsedam     Lakia      Mamboti     Kakodo     Baliau    Aibobe Tsedam                   (a)      a’o         tari       to’a      tari Lakia          (b)                   (c)         (d)     tari      a’o\n\nLanguage family: Austronesian, Oceanic | Author: Arul Kolla, Simi Hellsten | UKLO official level/mean score: Round 2 [50%]",
+  "corpus": {
+    "sourceLabel": "Manam",
+    "targetLabel": "English / Gloss",
+    "entries": [
+      {
+        "id": "r-1",
+        "source": "Aibobe",
+        "target": "(g)"
+      },
+      {
+        "id": "r-2",
+        "source": "to’a",
+        "target": "to’a"
+      }
+    ]
+  },
+  "tasks": [
+    {
+      "id": "t1",
+      "label": "Q1.1",
+      "prompt": "Fill in the gaps (a) – (g)."
+    },
+    {
+      "id": "t2",
+      "label": "Q1.2",
+      "prompt": "Briefly describe how each of the terms a’o, tari, and to’a are used. Briefly but clearly, state any relevant aspect or aspects that you cannot deduce from the data above. *** [This problem continues on the next page.] *** The table below shows which kinship terms would be used to describe the relationship between nine people in another Manam family. Each cell indicates how the person at the top of the column is related to the leftmost person; for example, Bazaba is Ainda’s tina."
+    },
+    {
+      "id": "t3",
+      "label": "Q1.3",
+      "prompt": "Fill in the family tree with the correct names. You are told that 9 = Bobong."
+    },
+    {
+      "id": "t4",
+      "label": "Q1.4",
+      "prompt": "Fill in the gaps (h) – (j). A kinship term K is called reciprocal if, whenever Person A is Person B’s K, then Person B is also Person A’s K; for example, sibling and cousin are reciprocal, while mother and sister are not."
+    },
+    {
+      "id": "t5",
+      "label": "Q1.5",
+      "prompt": "Beside marau, exactly three more of the Manam kinship terms in the table above are reciprocal. List them, and describe their meanings. [The remainder of this page is intentionally left blank.]"
+    }
+  ],
+  "round": "R2 · Round 2",
+  "problem_number": "1",
+  "pdf_url": "https://www.uklo.org/wp-content/uploads/2026/03/Manam.pdf",
+  "solution_pdf_url": "https://www.uklo.org/wp-content/uploads/2026/03/Manam.pdf",
+  "solution": {
+    "notes": "2026 – Round 2\n\nProblem 1. Manam Answers\n1.1   a. to’a                            d. a’o                                f. tari\n\n\n      b. tari                            e. a’o                                g. to’a\n\n\n      c. tari\n\n\n\n1.2   a’o = older* sibling of the same sex\n\n\n      tari = older* sibling of a different sex\n\n\n      to’a = younger* sibling\n\n\n      Extra space if necessary: It isn’t possible to distinguish older/younger in the problem. In\n      fact, any linear hierarchy could be possible.\n\n\n\n\n1.3   1. Kauke                           4. Bazaba                             7. Ainda\n\n\n      2. ’Unwage                         5. Sagido                             8. Zabe\n\n\n      3. Gabuzi                          6. Maswash                            9. Bobong\n\n\n\n1.4   h. tubu                            i. rawa                               j. tina\n\n\n                Term                                                 Meaning\n\n1.5   tubu                      grandparent/grandchild\n\n\n      adia                      wife’s sister and sister’s husband\n\n\n      roa                       spouse\n\n2026 – Round 2\n\n     Max 30.\n\nQ 1.1 Max 7. 1 pt if correct.\n\nQ 1.2 Max 7. Sex assignment: for each, 1 pt for correct sex assignment.\n      Age hierarchy: 4 pts if correct and the ambiguity in hierarchy is correct. 2 pts if all answers\n      are correct, but no ambiguity mentioned. 2 pts if the ambiguity is correctly mentioned, but the\n      answers are wrong. 0 pts otherwise.\n\nQ 1.3 Max 7. 1 pt for each correct answer, after the first correct answer.\n\nQ 1.4 Max 3. 1 pt for each correct.\n\nQ 1.5 Max 6. For each term: 1 pt if correct Manam term, 1 pt if correctly described. Allow any\n      correct description.\n\n\n Problem 1. Manam Commentary\n     This problem features the following Manam kinship terms:\n\n     • ±2 generations:\n\n         – tubu is used for both grandparent and grandchild\n\n     • ±1 generation:\n\n         – tina = mother, but it is also used for any woman of a senior generation and of the maternal\n           kindred of the speaker.\n         – tama = father\n         – natu = child\n         – rawa = parent-in-law\n         – elukwa = sister’s son; more generally, it is used for maternal kin, especially sister’s son and\n           mother’s brother.\n\n     • Same generation:\n\n         – a’o = older sibling/cousin of the same sex\n         – tari = older sibling/cousin of a different sex\n         – to’a = younger sibling\n         – adia = wife’s sister and sister’s husband\n         – roa = spouse",
+    "answers": {}
+  }
+}

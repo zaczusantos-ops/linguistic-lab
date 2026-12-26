@@ -7,8 +7,6 @@
   "type": "rosetta",
   "difficulty": "Advanced",
   "source_url": "https://olimpicos.net/plo/#2024",
-  "round": "Senior",
-  "problem_number": "3",
   "intro": "Given below are 21 phrases in Tlingit3 and their corresponding English translations in arbitrary order. Note that capitalized words in both languages are proper nouns, but not all proper nouns in Tlingit may be capitalized.4",
   "corpus": {
     "sourceLabel": "Tlingit",
@@ -130,33 +128,60 @@
     {
       "id": "t1",
       "label": "1",
-      "prompt": "Assignment 1: (15 marks) Determine the correct correspondences. Assignment 2: (2 marks) What does Lqlayaʼk! xʼus.eetí literally mean? The Tlingit language is a branch of the Na-Dene language family and is spoken by approximately 500 peo- ple in southeastern Alaska and western Canada. é, ú, í, and á are vowels; . is a glottal stop (like the sound in “uh-oh”); ! is a click consonant; x, k, and g are other consonants; and ʼ after a consonant indicates it is ejective, i.e. produced with a burst of a"
+      "prompt": "(15 marks) Determine the correct correspondences."
     },
     {
       "id": "t2",
-      "label": "a",
-      "prompt": "waxʼahéeni, “tears”"
+      "label": "2",
+      "prompt": "(2 marks) What does Lqlayaʼk! xʼus.eetí literally mean? The Tlingit language is a branch of the Na-Dene language family and is spoken by approximately 500 peo- ple in southeastern Alaska and western Canada. é, ú, í, and á are vowels; . is a glottal stop (like the sound in “uh-oh”); ! is a click consonant; x, k, and g are other consonants; and ʼ after a consonant indicates it is ejective, i.e. produced with a burst of air from the back of the throat. Raven House, Sun House, and On The Water House are the names of Tlingit clans. Winter Village is"
     },
     {
       "id": "t3",
-      "label": "b",
-      "prompt": "kaa xʼa.eetí, “leftover food” Assignment 4: (4 marks) Translate into Tlingit: (a) mayor; (b) On The Water House. – Pratyush Vempati Problem 4: Wiradjuri                                                                      (20 marks) Here are some sentences in Wiradjuri5 and their corresponding English translations. inarru burai bume                    a woman beat a child bumalali nal                         strike me again"
+      "label": "3",
+      "prompt": "(4 marks) Translate the following Tlingit phrases literally into English. Their meanings are provided for reference."
     },
     {
       "id": "t4",
-      "label": "a",
-      "prompt": "karia mirri dharalmambia"
+      "label": "3.a",
+      "prompt": "waxʼahéeni, “tears”"
     },
     {
       "id": "t5",
-      "label": "b",
-      "prompt": "willedu inar bumalgiri"
+      "label": "3.b",
+      "prompt": "kaa xʼa.eetí, “leftover food”"
     },
     {
       "id": "t6",
-      "label": "c",
+      "label": "4",
+      "prompt": "(4 marks) Translate into Tlingit: (a) mayor; (b) On The Water House. – Pratyush Vempati"
+    },
+    {
+      "id": "t7",
+      "label": "4",
+      "prompt": "Wiradjuri (20 marks) Here are some sentences in Wiradjuri5 and their corresponding English translations. inarru burai bume a woman beat a child bumalali nal strike me again nal bumani dyin I was struck by him bumai malang ngin-dyu I should strike him inarru wille dharalgiri a woman will eat an opossum6"
+    },
+    {
+      "id": "t8",
+      "label": "1",
+      "prompt": "(3 marks) Translate from Wiradjuri:"
+    },
+    {
+      "id": "t9",
+      "label": "1.a",
+      "prompt": "karia mirri dharalmambia"
+    },
+    {
+      "id": "t10",
+      "label": "1.b",
+      "prompt": "willedu inar bumalgiri"
+    },
+    {
+      "id": "t11",
+      "label": "1.c",
       "prompt": "karia nal buma Wiradjuri is a language in the Pama-Nyungan family spoken by approximately 1500 people in Australia. An opossum is a nocturnal marsupial roughly the size of a house cat."
     }
   ],
+  "round": "Senior",
+  "problem_number": "3",
   "pdf_url": "https://olimpicos.net/files/plo/PLO_2024_Q3.pdf"
 }

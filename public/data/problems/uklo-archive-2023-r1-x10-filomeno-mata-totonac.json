@@ -1,0 +1,282 @@
+{
+  "id": "uklo-archive-2023-r1-x10-filomeno-mata-totonac",
+  "title": "Filomeno Mata Totonac",
+  "olympiad": "UKLO",
+  "year": 2023,
+  "language": "Filomeno Mata Totonac",
+  "type": "phonology",
+  "difficulty": "Advanced",
+  "source_url": "https://www.uklo.org/past-exam-papers/",
+  "intro": "Problem 10. Filomeno Mata Totonac (25 marks) Ideophones are a type of word found in some languages that, as well as having a literal meaning, evoke a sensory image. They are the only major part of speech that is not found in English, although verbs like glimmer and clink are comparable. Filomeno Mata Totonac (FMT), a variety of the Totonac language family spoken in Mexico, has ideophones, which often come in series of different intensities - compare the English verbs clink, clank, clunk. Below are some examples of ideophones in FMT, along with examples of                  Filomeno Mata, Mexico how they could be used. But beware, one of the words given in the table is not a real ideophone! Note that š is the sh in ship; q is similar to k in milk but pronounced further back in the mouth; ʔ is the glottal stop, the consonant in the middle of uh-oh; ɬ is the Welsh ll in Llanelli, a sound similar to l. ɬqonqɬ\n\nLanguage family: Totonacan | Author: Simi Hellsten | UKLO official level/mean score: Advanced_ [21%]",
+  "corpus": {
+    "formALabel": "Form A",
+    "formBLabel": "Form B / Gloss",
+    "entries": [
+      {
+        "id": "p-1",
+        "formA": "Name:",
+        "formB": "2023-Round 1"
+      },
+      {
+        "id": "p-2",
+        "formA": "The word…",
+        "formB": "could describe things that"
+      },
+      {
+        "id": "p-3",
+        "formA": "The word…",
+        "formB": "could describe things that…"
+      },
+      {
+        "id": "p-4",
+        "formA": "tsitseqe",
+        "formB": "are black"
+      },
+      {
+        "id": "p-5",
+        "formA": "f)",
+        "formB": "are dark grey"
+      },
+      {
+        "id": "p-6",
+        "formA": "smukuku",
+        "formB": "are yellow"
+      },
+      {
+        "id": "p-7",
+        "formA": "tsiiki",
+        "formB": "smell like scented soap"
+      },
+      {
+        "id": "p-8",
+        "formA": "škuuta",
+        "formB": "are sour or bitter"
+      },
+      {
+        "id": "p-9",
+        "formA": "skunku",
+        "formB": "smell/taste like fish or eggs"
+      },
+      {
+        "id": "p-10",
+        "formA": "tšiiki",
+        "formB": "smell like burnt hair or feathers"
+      },
+      {
+        "id": "p-11",
+        "formA": "ɬqonqɬ",
+        "formB": "sound like snoring"
+      },
+      {
+        "id": "p-12",
+        "formA": "peqš peqš",
+        "formB": "sound like shelling beans"
+      },
+      {
+        "id": "p-13",
+        "formA": "squuta",
+        "formB": "are sour or acidic"
+      },
+      {
+        "id": "p-14",
+        "formA": "spuponqo",
+        "formB": "are blue or purple"
+      },
+      {
+        "id": "p-15",
+        "formA": "g)",
+        "formB": "are light green"
+      },
+      {
+        "id": "p-16",
+        "formA": "a)",
+        "formB": "are red"
+      },
+      {
+        "id": "p-17",
+        "formA": "qululu",
+        "formB": "are round or spherical"
+      },
+      {
+        "id": "p-18",
+        "formA": "šalala",
+        "formB": "are full of holes"
+      },
+      {
+        "id": "p-19",
+        "formA": "muks",
+        "formB": "smell flowery"
+      },
+      {
+        "id": "p-20",
+        "formA": "b)",
+        "formB": "are hot (to the touch)"
+      },
+      {
+        "id": "p-21",
+        "formA": "hakš",
+        "formB": "smell/taste like onion or mildew1"
+      },
+      {
+        "id": "p-22",
+        "formA": "muqu",
+        "formB": "smell like mildew or petrol"
+      },
+      {
+        "id": "p-23",
+        "formA": "loqs loqs",
+        "formB": "sound like someone being slapped"
+      },
+      {
+        "id": "p-24",
+        "formA": "c)",
+        "formB": "sound like a cow or horse"
+      },
+      {
+        "id": "p-25",
+        "formA": "ɬmukuku",
+        "formB": "are pale yellow"
+      },
+      {
+        "id": "p-26",
+        "formA": "škayiwʔa",
+        "formB": "are green"
+      },
+      {
+        "id": "p-27",
+        "formA": "h)",
+        "formB": "smell like burnt beans"
+      },
+      {
+        "id": "p-28",
+        "formA": "mukɬ",
+        "formB": "are overly flowery"
+      },
+      {
+        "id": "p-29",
+        "formA": "i)",
+        "formB": "sound like someone splashing in a"
+      },
+      {
+        "id": "p-30",
+        "formA": "d)",
+        "formB": "smell like urine"
+      },
+      {
+        "id": "p-31",
+        "formA": "ɬpuponqo",
+        "formB": "are violet2"
+      },
+      {
+        "id": "p-32",
+        "formA": "piks piks",
+        "formB": "sound like dripping water"
+      },
+      {
+        "id": "p-33",
+        "formA": "j)",
+        "formB": "are thick"
+      },
+      {
+        "id": "p-34",
+        "formA": "spupuku",
+        "formB": "are blue-grey"
+      },
+      {
+        "id": "p-35",
+        "formA": "k)",
+        "formB": "smell/taste like egg"
+      },
+      {
+        "id": "p-36",
+        "formA": "mululu",
+        "formB": "are indented"
+      },
+      {
+        "id": "p-37",
+        "formA": "l)",
+        "formB": "sound like a deer or goat walking"
+      },
+      {
+        "id": "p-38",
+        "formA": "e)",
+        "formB": "are warm"
+      },
+      {
+        "id": "p-39",
+        "formA": "m)",
+        "formB": "sound like water flowing"
+      },
+      {
+        "id": "p-40",
+        "formA": "ɬqonqo",
+        "formB": "smell/taste like beef or mutton"
+      },
+      {
+        "id": "p-41",
+        "formA": "saqaqa",
+        "formB": "are white"
+      },
+      {
+        "id": "p-42",
+        "formA": "tiɬ tiɬ",
+        "formB": "sound like grains being poured"
+      },
+      {
+        "id": "p-43",
+        "formA": "haks",
+        "formB": "smell/taste like orange peel"
+      },
+      {
+        "id": "p-44",
+        "formA": "lasasa",
+        "formB": "are thin"
+      }
+    ]
+  },
+  "tasks": [
+    {
+      "id": "t1",
+      "label": "10",
+      "prompt": "Page 1 of 2 Name: 2023-Round 1"
+    },
+    {
+      "id": "t2",
+      "label": "Q10.1",
+      "prompt": "Complete the gaps with the following words: haqɬ, kapa kapa, ɬkayiwʔa, ɬkunku, ɬtululu, qapa qapa, tiš tiš, tɬitɬeqe, tsiits, tsutsoqo, tšeeq, tšiitš, tšikɬ tšikɬ"
+    },
+    {
+      "id": "t3",
+      "label": "Q10.2",
+      "prompt": "Which of the words given in the table (that is, not including the words in the gaps) is not an ideophone?"
+    },
+    {
+      "id": "t4",
+      "label": "Q10.3",
+      "prompt": "Suggest English translations of: skuuta; šquuta; tšutšoqo"
+    },
+    {
+      "id": "t5",
+      "label": "Q10.4",
+      "prompt": "A speaker of Filomeno Mata Totonac describes a ripe banana using the ideophones pamama, šmoqoqo, and seqsi. Which property of the banana does each word describe?"
+    },
+    {
+      "id": "t6",
+      "label": "Q10.5",
+      "prompt": "Another speaker describes popcorn using the ideophones saqaqa, squuq and tsatata. Which property of the popcorn does each word describe?"
+    },
+    {
+      "id": "t7",
+      "label": "10",
+      "prompt": "Page 2 of 2"
+    }
+  ],
+  "round": "R1 · Advanced",
+  "problem_number": "x10",
+  "pdf_url": "https://www.uklo.org/wp-content/uploads/2023/03/2023_R1_10-Filomeno-Mata-Totonac.pdf",
+  "solution_pdf_url": "https://www.uklo.org/wp-content/uploads/2023/03/2023_R1_10-Filomeno-Mata-Totonac.pdf",
+  "solution": {
+    "notes": "2023-Round 1\nProblem 10. Filomeno Answers and Explanation (1/2)\nTotal: 33 points\n\n                          Problem 10. Filomeno Mata Totonac\n                                 10.1 1pt per correct match. Max 13.\n haqɬ           kapa kapa ɬkayiwʔa            ɬkunku        ɬtululu        qapa qapa tiš tiš\n        D           L         G                   K              J             C            M\n\n tɬitɬeqe       tsiits         tsutsoqo       tš eeq       tš iitš      tš ikɬ tš ikɬ\n       F              E             A               H               B              I\n\n\n 10.2 škayiwʔa\n\n\n                   Please write in your answer next to its corresponding word\n\n 10.3 skuuta slightly sour                           10.5 saqaqa colour/white/…\n\n        šquuta very sour                                    squuq taste/smell/flavour/...\n\n        tšutšoqo reddish / pink/…                          tsatata shape/texture\n\n 10.4 pamama shape/texture/…\n\n        šmoqoqo colour/yellow/…\n\n        seqsi taste/smell/flavour/…\n\nQ 10.2 2pt if correct; 1 if one letter is wrong. Max 2.\nQ 10.3 2pt for each correct; 1 if one word is wrong. Allow similar. Max 6.\nQ 10.4 Allow similar, so long as the student correctly identifies the sense each word refers to. For\nexample, allow long, curved or cylindrical as approximate banana shapes. Do not allow e.g., pretty.\nIgnore surplus verbs such as are yellow. 2 marks if correct. Max 6.\n\nNote that pamama = soft, yielding; šmoqoqo = deep yellow like ripe fruit; seqsi = sweet\n\nQ 10.5 Allow similar, so long as the student correctly identifies the sense each word refers to.\nFor example, allow standard popcorn flavours like salty or sweet instead of taste, but do not allow dry,\nwhich refers to a texture.\n2 marks if correct. Max 6.\n\nNote that saqaqa = white; squuq = salty; tsatata = soft.\n\n2023-Round 1\nProblem 10. Filomeno Explanation (2/2)\n\nExplanation\n\nThere are three consonant series: S = {s, š, ɬ}, T = {ts, tš, tɬ}, K = {k, q}.\nThere are also three vowel set: A = {a}, I = {i, e}, U = {u,o}.\nIdeophones fall into four categories:\n    ● “Colours” have the form C1 (C) V1 C1/2 V2 C2 V2.\n         o Note C1 must be in S or T, while C2 must be in K.\n         o V1 and V2 must be from the same vowel set.\n         o Moving C1 up the series makes the colour paler.\n\n    ● “Shapes” have the form C1 (C) V1 C2 V1 C2 V1.\n\n    ● “Sounds/motions” are one word repeated, which must contain at least one consonant from S, T\n      or K.\n      “Odours/flavours” can have any form, but must contain at least one consonant from S, T or K,\n      usually two.\n          o Words that differ only by consonants in the same series, and vowels in the same set\n             have related meanings.\n          o Typically, moving up the consonant series creates a “heavier” or “stronger” sensation.\nNote that you do not need to figure out all of this explanation to completely solve the problem.",
+    "answers": {}
+  }
+}

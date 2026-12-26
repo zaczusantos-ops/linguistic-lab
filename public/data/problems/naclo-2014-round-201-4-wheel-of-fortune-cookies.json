@@ -7,57 +7,37 @@
   "type": "rosetta",
   "difficulty": "Intermediate",
   "source_url": "https://olimpicos.net/naclo/#2014",
-  "round": "Problems",
-  "problem_number": "4",
-  "intro": "A popular category on the game show Wheel of Fortune is the “Before and After” clue, in which contestants have to guess the middle word in a phrase like “CANDY BAR CHART” or “CHESHIRE CAT FOOD”. The fun of these phrases lies in the fact that even though each adjacent pair of words is a familiar combination, the resulting chain is often absurd. D1. Below, we’ve used Google Ngram Viewer (books.google.com/ngrams) to construct chains of nouns where the 2-word co-occurrence frequency is very high, but the 3-word (and 4- and 5-…) frequency is ex- tremely low, like STORM CLOUD COVER LETTER. For each noun in the chain, we just chose the noun that most frequently followed it in Google’s enormous collection of books: STORM was most frequently followed by CLOUD, CLOUD was most frequently followed by COVER, etc. Can you work out the intermediate words in the following chains? Each blank represents a letter, and as a hint, blanks with the same number under them represent the same letter. Remember that we want the most common 2-word combination that starts with the given word, not just any 2-word combination.",
+  "intro": "A popular category on the game show Wheel of Fortune is the “Before and After” clue, in which contestants have to guess the middle word in a phrase like “CANDY BAR CHART” or “CHESHIRE CAT FOOD”. The fun of these phrases lies in the fact that even though each adjacent pair of words is a familiar combination, the resulting chain is often absurd.",
   "corpus": {
     "sourceLabel": "Wheel of Fortune Cookies",
-    "targetLabel": "English / Gloss",
+    "targetLabel": "English / Notes",
     "entries": [
       {
         "id": "r-1",
-        "source": "YOUR NAME:",
-        "target": "REGISTRATION #"
-      },
-      {
-        "id": "r-2",
-        "source": "BOWLING __ __ __ __ __",
-        "target": "__ __ __ FOOD"
-      },
-      {
-        "id": "r-3",
-        "source": "5",
-        "target": "6"
-      },
-      {
-        "id": "r-4",
-        "source": "BEACH __ __ __ __ __",
-        "target": "__ __ __ __ __ __ WARRANT"
-      },
-      {
-        "id": "r-5",
-        "source": "1",
-        "target": "9"
-      },
-      {
-        "id": "r-6",
-        "source": "11",
-        "target": "3"
-      },
-      {
-        "id": "r-7",
-        "source": "YOUR NAME:",
-        "target": "REGISTRATION #"
+        "source": "(D) Wheel of Fortune Cookies (1/2) [15 points]",
+        "target": ""
       }
     ]
   },
   "tasks": [
     {
       "id": "t1",
-      "label": "1",
-      "prompt": "Solve the tasks in the Official Problem PDF and record your rules and translations here."
+      "label": "D1",
+      "prompt": "Below, we’ve used Google Ngram Viewer (books.google.com/ngrams) to construct chains of nouns where the 2-word co-occurrence frequency is very high, but the 3-word (and 4- and 5-…) frequency is ex- tremely low, like STORM CLOUD COVER LETTER. For each noun in the chain, we just chose the noun that most frequently followed it in Google’s enormous collection of books: STORM was most frequently followed by CLOUD, CLOUD was most frequently followed by COVER, etc."
+    },
+    {
+      "id": "t2",
+      "label": "D2",
+      "prompt": "Below, invent your own three-word “Before and After” chains. Each pair of words should be much more common than you'd expect from the frequencies of its individual words, but the whole triplet should be rare. You don’t have to stick just to nouns; you can use any words."
+    },
+    {
+      "id": "t3",
+      "label": "D2.1",
+      "prompt": "_________________ _________________ _________________"
     }
   ],
+  "round": "Problems",
+  "problem_number": "4",
   "pdf_url": "https://olimpicos.net/files/naclo/NACLO_2014_1_Q4.pdf",
   "solution_pdf_url": "https://olimpicos.net/files/naclo/NACLO_2014_1_S4.pdf"
 }

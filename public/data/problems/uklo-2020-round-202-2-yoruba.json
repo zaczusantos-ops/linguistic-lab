@@ -4,65 +4,52 @@
   "olympiad": "UKLO",
   "year": 2020,
   "language": "Yoruba",
-  "type": "rosetta",
-  "difficulty": "Intermediate",
-  "source_url": "https://olimpicos.net/uklo/#2020",
-  "round": "Problems",
-  "problem_number": "2",
-  "intro": "Your name:\n\nThe UK Linguistics Olympiad 2020 Round 2\n\nProblem 2. Yoruba (20 marks) Yoruba is spoken by almost 30 million people in West Africa. It is written with Roman script, with some additions: • The accents on the vowels represent tones. • e and ẹ represent different vowel sounds. These distinctions are important in Yoruba pronunciation.\n\nHere are some numbers in Yoruba:",
+  "type": "numerals",
+  "difficulty": "Olympiad",
+  "source_url": "https://www.uklo.org/past-exam-papers/",
+  "intro": "Problem 2. Yoruba (20 marks) Yoruba is spoken by almost 30 million people in West Africa. It is written with Roman script, with some additions: • The accents on the vowels represent tones. • e and ẹ represent different vowel sounds. These distinctions are important in Yoruba pronunciation.\n\nHere are some numbers in Yoruba:\n\nLanguage family: Altantic-Congo | Author: Harold Somers | UKLO official level/mean score: Round 2 [13%]",
   "corpus": {
-    "sourceLabel": "Yoruba",
-    "targetLabel": "English / Gloss",
+    "kind": "list",
     "entries": [
       {
-        "id": "r-1",
-        "source": "èji",
-        "target": "2"
+        "id": "n-1",
+        "expression": "èji = 2"
       },
       {
-        "id": "r-2",
-        "source": "ẹẹ́rìndilogóji",
-        "target": "36"
+        "id": "n-2",
+        "expression": "ẹẹ́rìndilogóji = 36"
       },
       {
-        "id": "r-3",
-        "source": "ẹ̀ rin",
-        "target": "4"
+        "id": "n-3",
+        "expression": "ẹ̀ rin = 4"
       },
       {
-        "id": "r-4",
-        "source": "ẹ̀ rìndogóji",
-        "target": "44"
+        "id": "n-4",
+        "expression": "ẹ̀ rìndogóji = 44"
       },
       {
-        "id": "r-5",
-        "source": "àrun",
-        "target": "5"
+        "id": "n-5",
+        "expression": "àrun = 5"
       },
       {
-        "id": "r-6",
-        "source": "àádorin",
-        "target": "70"
+        "id": "n-6",
+        "expression": "àádorin = 70"
       },
       {
-        "id": "r-7",
-        "source": "ẹ̀ rinlá",
-        "target": "14"
+        "id": "n-7",
+        "expression": "ẹ̀ rinlá = 14"
       },
       {
-        "id": "r-8",
-        "source": "ẹẹ́tàdilogórin",
-        "target": "77"
+        "id": "n-8",
+        "expression": "ẹẹ́tàdilogórin = 77"
       },
       {
-        "id": "r-9",
-        "source": "eéjìdilogun",
-        "target": "18"
+        "id": "n-9",
+        "expression": "eéjìdilogun = 18"
       },
       {
-        "id": "r-10",
-        "source": "ẹ̀ tàdogórin",
-        "target": "83"
+        "id": "n-10",
+        "expression": "ẹ̀ tàdogórin = 83"
       }
     ]
   },
@@ -70,9 +57,50 @@
     {
       "id": "t1",
       "label": "1",
-      "prompt": "Solve the tasks in the Official Problem PDF and record your rules and translations here."
+      "prompt": "Answer the following questions in your answer sheet."
+    },
+    {
+      "id": "t2",
+      "label": "Q2",
+      "prompt": "1. Write the following Yoruba numbers in figures"
+    },
+    {
+      "id": "t3",
+      "label": "Q2.a",
+      "prompt": "àádota"
+    },
+    {
+      "id": "t4",
+      "label": "Q2.b",
+      "prompt": "àrúndogórin"
+    },
+    {
+      "id": "t5",
+      "label": "Q2.c",
+      "prompt": "aárùndilogórin"
+    },
+    {
+      "id": "t6",
+      "label": "Q2.d",
+      "prompt": "ẹ̀ tàdogórun"
+    },
+    {
+      "id": "t7",
+      "label": "Q2.e",
+      "prompt": "òkándilogóji"
+    },
+    {
+      "id": "t8",
+      "label": "Q2",
+      "prompt": "2. Write out the following in Yoruba"
     }
   ],
-  "pdf_url": "https://olimpicos.net/files/uklo/UKLO_2020_2_Q2.pdf",
-  "solution_pdf_url": "https://olimpicos.net/files/uklo/UKLO_2020_2_S2.pdf"
+  "round": "R2 · Round 2",
+  "problem_number": "2",
+  "pdf_url": "https://www.uklo.org/wp-content/uploads/2022/05/2020_R2_2-Yoruba.pdf",
+  "solution_pdf_url": "https://olimpicos.net/files/uklo/UKLO_2020_2_S2.pdf",
+  "solution": {
+    "notes": "Your name:\n\n                 The UK Linguistics Olympiad 2020\n                                       Round 2\n\nSolution and marking.\nScoring: (max 30)\n\n         •   2.1. 2 for each correct answer. (max 10)\n         •   2.2. 1 for each correct word-part (marked here by +). (max 20)\n         •   Insist on correct accents and dotted letters\n\n 2.1.a       50                     2.2.a     è+ji+lá (3)\n b           85                     b         àá+do+run (3)\n c           75                     c         ẹ+ẹ́tà+dilo+gó+ta (5)\n d           103                    d         à+rùn+do+gó+ji (5)\n e           39                     e         òkán+dilo+gó+run (4)\n\n\nCommentary\nYoruba’s counting system is based on 20s, with counting back: the numbers 6,7,8,9 are expressed as\n4,3,2,1 before the next ten. 30,50,70,90 are expressed as 10 before the next 20.\n\nIn addition, the basic numbers undergo some tone pattern changes.\n\n                       Base number     Counting back +dil      Counting forward   X20 ogó-\n                                                               +d\n\n             1         not shown       òkán                    not shown          ogun * (20)\n\n             2         èji             eéjì                    èjì                ji (40)\n\n             3         ẹ̀ ta           ẹẹ́tà                   ẹ̀ tà              ta (60)\n\n             4         ẹ̀ rin          ẹẹ́rìn                  ẹ̀ rìn             rin (80)\n\n             5         àrun            aárùn                   àrùn               run (100)\n\n  Tone pattern         `-              V’ `                    ``                 ogó -\n\nTeens are expressed by adding lá to the base number. They are not shown here but there are base\nnumbers for 6,7,8,9, only used as units. Odd 20s are expressed by àádo ’10 off’.\n\nThe base form of 1 and the form for counting forward, eg 21, 31, do not follow the same tone\npattern, and so are not used here. * Likewise 20 ‘ogun’ is not fully regular. But since 20 is a special\nvalue, this is not surprising.\n\nSo the given data can be glossed as follows:\n\nèji                             2\nẹ̀ rin                          4\n\nYour name:\n\n               The UK Linguistics Olympiad 2020\n                                  Round 2\n\nàrun                        5\nẹ̀ rinlá                   14       4 teen\neéjìdilogun                18       2 before 20\nẹẹ́rìndilogóji             36       4 before 20x2\nẹ̀ rìndogóji               44       4 + 20x2\nàádorin                    70       10 off 4(score)\nẹẹ́tàdilogórin             77       3 before 20x4\nẹ̀ tàdogórin               83       3 + 20x4\nA1. Write the following Yoruba numbers in figures\n       a. àádota                      50          10 off 3(score)\n       b. àrúndogórin                 85          5 + 4x20\n       c. aárùndilogórin              75          5 before 4x20\n       d. ẹ̀ tàdogórun                103         3 + 5x20\n       e. òkándilogóji                39          1 before 20x2\nNote: òkán has not been seen in the data but if you realise there are only words for 1-5 because of\nthe counting back system, it must be 1: we’ve seen 2,3,4,5.",
+    "answers": {}
+  }
 }

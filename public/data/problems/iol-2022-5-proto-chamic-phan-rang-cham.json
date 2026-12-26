@@ -7,9 +7,7 @@
   "type": "rosetta",
   "difficulty": "Olympiad",
   "source_url": "https://olimpicos.net/iol/#2022",
-  "round": "Individual Contest",
-  "problem_number": "5",
-  "intro": "Problem 5 (20 points). Proto-Chamic is the theorised common ancestor of all the languages in the Chamic group within the Austronesian family. It was reconstructed by linguists by comparing its many present-day descendants, among which are Phan Rang Cham and Tsat. Here are some words in Proto-Chamic, Phan Rang Cham and Tsat, and their meanings: Cham (a) No descendant of the Proto-Chamic word *bala can be found in the present-day Tsat language. However, what would it have become if it had survived? Individual Contest Problems (b) Fill in the blanks (1–18). The shaded cells do not need to be filled. Proto-Chamic       Phan                           Rang                 Tsat                                                 meaning Cham *kulit             kaliʔ                                                . . . . . . . . . . . . . . . . . . . . . . . (1)   skin",
+  "intro": "Problem 5 (20 points). Proto-Chamic is the theorised common ancestor of all the languages in the Chamic group within the Austronesian family. It was reconstructed by linguists by comparing its many present-day descendants, among which are Phan Rang Cham and Tsat. Here are some words in Proto-Chamic, Phan Rang Cham and Tsat, and their meanings: Cham (a) No descendant of the Proto-Chamic word *bala can be found in the present-day Tsat language. However, what would it have become if it had survived? Individual Contest Problems",
   "corpus": {
     "sourceLabel": "Proto-Chamic",
     "targetLabel": "English / Gloss",
@@ -283,21 +281,18 @@
         "id": "r-54",
         "source": "[see (a)]",
         "target": "widowed"
-      },
-      {
-        "id": "r-55",
-        "source": "!",
-        "target": "Phan Rang Cham (or Eastern Cham) is spoken by approx. 73,000 people in south-central"
       }
     ]
   },
   "tasks": [
     {
       "id": "t1",
-      "label": "1",
-      "prompt": "Solve the tasks in the Official Problem PDF and record your rules and translations here."
+      "label": "b",
+      "prompt": "Fill in the blanks (1–18). The shaded cells do not need to be filled. Proto-Chamic Phan Rang Tsat meaning Cham *kulit kaliʔ . . . . . . . . . . . . . . . . . . . . . . . (1) skin *hitam hatam . . . . . . . . . . . . . . . . . . . . . . . (2) black"
     }
   ],
+  "round": "Individual Contest",
+  "problem_number": "5",
   "pdf_url": "https://olimpicos.net/files/iol/IOL_2022_Q1-5.pdf",
   "solution_pdf_url": "https://olimpicos.net/files/iol/IOL_2022_S1-5.pdf"
 }

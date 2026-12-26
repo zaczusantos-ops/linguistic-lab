@@ -7,8 +7,6 @@
   "type": "rosetta",
   "difficulty": "Olympiad",
   "source_url": "https://olimpicos.net/iol/#2015",
-  "round": "Team Contest",
-  "problem_number": "6",
   "intro": "Blagoevgrad (Bulgaria), 20–24 July 2015 Team Contest Problem\n\nWhile travelling in South Africa, one tourist was faced with a need to ﬁll in a certain document in Northern Sotho. Even though he did not know a word of that language, he easily ﬁgured out what this meant:\n\nNomoro ya phaspoto: (‘passport number’) Aterese ya emeile: (‘email address’)\n\nBut he did not know what this meant:\n\nLeina, sefane: Naga: Letšatšikgwedi la matswalo: Bong: Batswadi: Mma: Tate: Bana: Mmala wa mahlo:\n\nUnfortunately, no interpreter was available, just a monolingual dictionary of Northern Sotho. Here is what the tourist found there:",
   "corpus": {
     "sourceLabel": "Northern Sotho",
@@ -213,26 +211,28 @@
         "id": "r-40",
         "source": "moratho",
         "target": "ngwana wa mmago, e ka ba wa mosetsana goba mošemane"
-      },
-      {
-        "id": "r-41",
-        "source": "!",
-        "target": "The Northern Sotho language belongs to the Bantu sub-branch of the Niger-Congo fam-"
-      },
-      {
-        "id": "r-42",
-        "source": "people use it as their ﬁrst language.",
-        "target": "—Boris Iomdin"
       }
     ]
   },
   "tasks": [
     {
       "id": "t1",
-      "label": "1",
-      "prompt": "Solve the tasks in the Official Problem PDF and record your rules and translations here."
+      "label": "b",
+      "prompt": "How is tharo deﬁned in this dictionary?"
+    },
+    {
+      "id": "t2",
+      "label": "c",
+      "prompt": "What can you say about the origin of the word lekgolo?"
+    },
+    {
+      "id": "t3",
+      "label": "d",
+      "prompt": "Construct a bilingual Northern Sotho–English dictionary and a Northern Sotho gram- mar, as comprehensive as possible from the data of this team assignment."
     }
   ],
+  "round": "Team Contest",
+  "problem_number": "6",
   "pdf_url": "https://olimpicos.net/files/iol/IOL_2015_Q6.pdf",
   "solution_pdf_url": "https://olimpicos.net/files/iol/IOL_2015_S6.pdf"
 }

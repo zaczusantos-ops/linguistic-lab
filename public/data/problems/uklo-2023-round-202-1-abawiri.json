@@ -4,170 +4,174 @@
   "olympiad": "UKLO",
   "year": 2023,
   "language": "Abawiri",
-  "type": "rosetta",
-  "difficulty": "Intermediate",
-  "source_url": "https://olimpicos.net/uklo/#2023",
-  "round": "Problems",
-  "problem_number": "1",
-  "intro": "Problem 1. Abawiri (15 marks) Abawiri, sometimes also called Foau, is a Lakes Plain language spoken by several hundred people in Western New Guinea. Below are several Abawiri phrases and their English translations. Note that β is pronounced like b but with the lips only lightly touching; gʷ is a single consonant pronounced like gw; ɛ, ɔ are vowels. A mark above a vowel indicates its tone, i.e. the pitch it is pronounced at. Specifically, ` (e.g. à) indicates low tone, ˉ (e.g. ā) indicates mid tone, Q 1.1 Write the missing English translations (a)-(c). Below are some more phrases in Abawiri together with their English translations. However, each of the Abawiri phrases below contains one mistake. Q 1.2 Write the correct form of each of the Abawiri phrases on your answer sheets.",
+  "type": "phonology",
+  "difficulty": "Olympiad",
+  "source_url": "https://www.uklo.org/past-exam-papers/",
+  "intro": "Problem 1. Abawiri (15 marks) Abawiri, sometimes also called Foau, is a Lakes Plain language spoken by several hundred people in Western New Guinea. Below are several Abawiri phrases and their English translations. Note that β is pronounced like b but with the lips only lightly touching; gʷ is a single consonant pronounced like gw; ɛ, ɔ are vowels. A mark above a vowel indicates its tone, i.e. the pitch it is pronounced at. Specifically, ` (e.g. à) indicates low tone, ˉ (e.g. ā) indicates mid tone,\n\nLanguage family: Lakes Plain | Author: Daniel Lovsted | UKLO official level/mean score: Round 2 [60%]",
   "corpus": {
-    "sourceLabel": "Abawiri",
-    "targetLabel": "English / Gloss",
+    "formALabel": "Form A",
+    "formBLabel": "Form B / Gloss",
     "entries": [
       {
-        "id": "r-1",
-        "source": "Name:",
-        "target": "2023-Round 2"
+        "id": "p-1",
+        "formA": "Name:",
+        "formB": "2023-Round 2"
       },
       {
-        "id": "r-2",
-        "source": "and ´ (e.g. á) indicates high tone.",
-        "target": "Mamberamo River, New Guinea"
+        "id": "p-2",
+        "formA": "and ´ (e.g. á) indicates high tone.",
+        "formB": "Mamberamo River, New Guinea"
       },
       {
-        "id": "r-3",
-        "source": "[dúkɛ́ sɔ̀ ɾì]",
-        "target": "the bird’s earth"
+        "id": "p-3",
+        "formA": "[dúkɛ́ sɔ̀ ɾì]",
+        "formB": "the bird’s earth"
       },
       {
-        "id": "r-4",
-        "source": "[dɛ̀ βí wùtù]",
-        "target": "the child’s car"
+        "id": "p-4",
+        "formA": "[dɛ̀ βí wùtù]",
+        "formB": "the child’s car"
       },
       {
-        "id": "r-5",
-        "source": "[dɛ̀ βí sɔ̀ ɾì]",
-        "target": "the child’s earth"
+        "id": "p-5",
+        "formA": "[dɛ̀ βí sɔ̀ ɾì]",
+        "formB": "the child’s earth"
       },
       {
-        "id": "r-6",
-        "source": "[bɔ̀ gɛ̄ i dúkɛ̀ ]",
-        "target": "the frog’s bird"
+        "id": "p-6",
+        "formA": "[bɔ̀ gɛ̄ i dúkɛ̀ ]",
+        "formB": "the frog’s bird"
       },
       {
-        "id": "r-7",
-        "source": "[sɔ̀ kɾɛ́ dɛ̀ βì]",
-        "target": "the rat’s child"
+        "id": "p-7",
+        "formA": "[sɔ̀ kɾɛ́ dɛ̀ βì]",
+        "formB": "the rat’s child"
       },
       {
-        "id": "r-8",
-        "source": "[dɛ̀ βì sɔ̀ kɾɛ̀ ]",
-        "target": "the child’s rat"
+        "id": "p-8",
+        "formA": "[dɛ̀ βì sɔ̀ kɾɛ̀ ]",
+        "formB": "the child’s rat"
       },
       {
-        "id": "r-9",
-        "source": "[bɔ́ ɾú gʷákù]",
-        "target": "the fish’s ear"
+        "id": "p-9",
+        "formA": "[bɔ́ ɾú gʷákù]",
+        "formB": "the fish’s ear"
       },
       {
-        "id": "r-10",
-        "source": "[dɛ̀ βì gʷákù]",
-        "target": "the child’s ear"
+        "id": "p-10",
+        "formA": "[dɛ̀ βì gʷákù]",
+        "formB": "the child’s ear"
       },
       {
-        "id": "r-11",
-        "source": "[sɔ̀ kɾɛ̄ gʷákù]",
-        "target": "the rat’s ear"
+        "id": "p-11",
+        "formA": "[sɔ̀ kɾɛ̄ gʷákù]",
+        "formB": "the rat’s ear"
       },
       {
-        "id": "r-12",
-        "source": "[sɔ̀ ɾì βɔ́ ɾù]",
-        "target": "the earth’s fish"
+        "id": "p-12",
+        "formA": "[sɔ̀ ɾì βɔ́ ɾù]",
+        "formB": "the earth’s fish"
       },
       {
-        "id": "r-13",
-        "source": "[àjá wùtù]",
-        "target": "the chicken’s car"
+        "id": "p-13",
+        "formA": "[àjá wùtù]",
+        "formB": "the chicken’s car"
       },
       {
-        "id": "r-14",
-        "source": "[àjā βɔ́ ɾù]",
-        "target": "(a)"
+        "id": "p-14",
+        "formA": "[àjā βɔ́ ɾù]",
+        "formB": "(a)"
       },
       {
-        "id": "r-15",
-        "source": "[dúkɛ́ sɔ̀ kɾɛ̀ ]",
-        "target": "(b)"
+        "id": "p-15",
+        "formA": "[dúkɛ́ sɔ̀ kɾɛ̀ ]",
+        "formB": "(b)"
       },
       {
-        "id": "r-16",
-        "source": "[àjà βɔ̀ gɛ̀ i]",
-        "target": "(c)"
-      },
-      {
-        "id": "r-17",
-        "source": "[wùtù bɔ̀ gɛ̀ i]",
-        "target": "the car’s frog"
-      },
-      {
-        "id": "r-18",
-        "source": "[bɔ̀ gɛ́ i sɔ̀ kɾɛ̀ ]",
-        "target": "the frog’s rat"
-      },
-      {
-        "id": "r-19",
-        "source": "[bɔ́ ɾù dɛ̀ βì]",
-        "target": "the fish’s child"
-      },
-      {
-        "id": "r-20",
-        "source": "(a)",
-        "target": "the frog’s fish"
-      },
-      {
-        "id": "r-21",
-        "source": "(f)",
-        "target": "the ear’s ear"
-      },
-      {
-        "id": "r-22",
-        "source": "(b)",
-        "target": "the earth’s child"
-      },
-      {
-        "id": "r-23",
-        "source": "(g)",
-        "target": "the chicken’s earth"
-      },
-      {
-        "id": "r-24",
-        "source": "(c)",
-        "target": "the fish’s chicken"
-      },
-      {
-        "id": "r-25",
-        "source": "(h)",
-        "target": "the rat’s bird"
-      },
-      {
-        "id": "r-26",
-        "source": "(d)",
-        "target": "the earth’s rat"
-      },
-      {
-        "id": "r-27",
-        "source": "(i)",
-        "target": "the car’s bird"
-      },
-      {
-        "id": "r-28",
-        "source": "(e)",
-        "target": "the rat’s chicken"
-      },
-      {
-        "id": "r-29",
-        "source": "(j)",
-        "target": "the car’s child"
+        "id": "p-16",
+        "formA": "[àjà βɔ̀ gɛ̀ i]",
+        "formB": "(c)"
       }
     ]
   },
   "tasks": [
     {
       "id": "t1",
+      "label": "Q1.1",
+      "prompt": "Write the missing English translations (a)-(c). Below are some more phrases in Abawiri together with their English translations. However, each of the Abawiri phrases below contains one mistake. [wùtù bɔ̀ gɛ̀ i] the car’s frog [bɔ̀ gɛ́ i sɔ̀ kɾɛ̀ ] the frog’s rat [bɔ́ ɾù dɛ̀ βì] the fish’s child"
+    },
+    {
+      "id": "t2",
+      "label": "Q1.2",
+      "prompt": "Write the correct form of each of the Abawiri phrases on your answer sheets."
+    },
+    {
+      "id": "t3",
+      "label": "Q1.3",
+      "prompt": "Translate into Abawiri:"
+    },
+    {
+      "id": "t4",
+      "label": "Q1.3.a",
+      "prompt": "the frog’s fish"
+    },
+    {
+      "id": "t5",
+      "label": "Q1.3.f",
+      "prompt": "the ear’s ear"
+    },
+    {
+      "id": "t6",
+      "label": "Q1.3.b",
+      "prompt": "the earth’s child"
+    },
+    {
+      "id": "t7",
+      "label": "Q1.3.g",
+      "prompt": "the chicken’s earth"
+    },
+    {
+      "id": "t8",
+      "label": "Q1.3.c",
+      "prompt": "the fish’s chicken"
+    },
+    {
+      "id": "t9",
+      "label": "Q1.3.h",
+      "prompt": "the rat’s bird"
+    },
+    {
+      "id": "t10",
+      "label": "Q1.3.d",
+      "prompt": "the earth’s rat"
+    },
+    {
+      "id": "t11",
+      "label": "Q1.3.i",
+      "prompt": "the car’s bird"
+    },
+    {
+      "id": "t12",
+      "label": "Q1.3.e",
+      "prompt": "the rat’s chicken"
+    },
+    {
+      "id": "t13",
+      "label": "Q1.3.j",
+      "prompt": "the car’s child"
+    },
+    {
+      "id": "t14",
       "label": "1",
-      "prompt": "Question 1 Page 1 of 1"
+      "prompt": "Page 1 of 1"
     }
   ],
-  "pdf_url": "https://olimpicos.net/files/uklo/UKLO_2023_2_Q1.pdf",
-  "solution_pdf_url": "https://olimpicos.net/files/uklo/UKLO_2023_2_S1.pdf"
+  "round": "R2 · Round 2",
+  "problem_number": "1",
+  "pdf_url": "https://www.uklo.org/wp-content/uploads/2023/03/2023_R2_1-Abawiri.pdf",
+  "solution_pdf_url": "https://olimpicos.net/files/uklo/UKLO_2023_2_S1.pdf",
+  "solution": {
+    "notes": "2023-Round 2\nProblem 1. Abawiri Answers and Explanation (1/2)\nTotal: 16 points\n\n\n                                  Problem 1. Abawiri\n 1.1    a the chicken’s fish                    1.2   [wùtù βɔ̀ gɛ̀ i]\n\n        b the bird’s rat                              [bɔ̀ gɛ̀ i sɔ̀ kɾɛ̀ ]\n\n        c the chicken’s frog                          [bɔ́ ɾú dɛ̀ βì]\n\n 1.3    a [bɔ̀ gɛ̄ i βɔ́ ɾù]                       f [gʷákú gʷákù]\n\n        b [sɔ̀ ɾí dɛ̀ βì]                         g [àjá sɔ̀ ɾì]\n\n        c [bɔ́ ɾú àjà]                             h [sɔ̀ kɾɛ̄ dúkɛ̀ ]\n\n        d [sɔ̀ ɾì sɔ̀ kɾɛ̀ ]                       i [wùtù dúkɛ̀ ]\n\n        e [sɔ̀ kɾɛ̀ àjà]                           j [wùtú dɛ̀ βì]\n\n\nQ 1.1 Max 3. 1pt if correct.\nQ 1.2 Max 3. 1pt if correct.\nQ 1.3 Max 10. 1pt if correct. Do not penalise o, e for ɔ, ɛ, but require b vs β.\n\n2023-Round 2\n\n\nProblem 1. Abawiri Explanation (2/2)\nExplanation\n   •     Word order is possessor-possessed\n   •     b > β after a vowel\nThe most accurate general analysis is as follows:\n   •     Words have a lexical tone, either high (H), low (L) or toneless (0)\n            o H = {bɔɾu, gʷaku, dukɛ}, L = {dɛβi, sɔri, wutu}, 0 = {bɔgɛi, aja, sɔkɾɛ}\n            o H words take high tone on their first syllable; L and 0 take low tone on their first\n                syllable\n            o The final syllable of a phrase is low\n   •     The tone of the second syllable is established as follows:\n            o Before L, the previous syllable is high (anticipatory tonal polarity)\n            o Before H, the final syllable of a 0 word becomes mid (gradual updrift)\n            o If neither of the previous apply, then the word’s first syllable tone spreads to its second\n                syllable tone (toneless taking a default low-low).\nAn alternative analysis of the tone that works for this problem is as follows:\n   •     There are three classes of word – call them H, L, 0 as before.\n            o H has tone pattern V́ V́ when the first word, and V́ V̀ when second.\n            o L has pattern V̀ V́ before another L, and else is V̀ V̀ .\n            o 0 has pattern V̀ V́ before L, V̀ V̄ before H, and else is V̀ V̀ .\nNotes:\n   •     This problem demonstrates only a very small piece of the Abawiri tone system. In Abawiri,\n         there are many more lexical tone categories than these three, and words with different\n         numbers of syllables fall into each one. There are also grammatical tone rules in some limited\n         contexts. The rule that the last syllable in a phrase/utterance is low always applies, as does\n         gradual updrift. Anticipatory tonal polarity applies except in some specific syntactic contexts.\n   •     None of the tone rules shown in this problem are specific to the genitive construction, which is\n         a simple juxtaposition of possessor-possessed\n\n\nSource: https://escholarship.org/uc/item/4mj571tr\nYoder, Brendon Eugene. A grammar of Abawiri, a Lakes Plain language of Papua, Indonesia. 2020.\nEspecially, pp. 65 ff. for tone analysis/data and p. 111 for genitive construction.",
+    "answers": {}
+  }
 }

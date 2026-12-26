@@ -7,8 +7,6 @@
   "type": "rosetta",
   "difficulty": "Olympiad",
   "source_url": "https://olimpicos.net/iol/#2019",
-  "round": "Individual Contest",
-  "problem_number": "5",
   "intro": "Problem 5 (20 points). Here are some sentences in Nooni that were spoken on diﬀerent days of the Nooni “week” and their English translations: spoken on Bvutfu spoken on Bvusɔw spoken on Bvukema spoken on Bvuŋka Individual Contest Problems",
   "corpus": {
     "sourceLabel": "Nooni",
@@ -160,9 +158,11 @@
     {
       "id": "t12",
       "label": "24",
-      "prompt": "Today, the man saw you(sg). △ !     Nooni belongs to the Beboid group of the Atlantic-Congo family. It is spoken by approx. 40,000 people in Cameroon. ɛ and ɔ are vowels. ŋ, sh, y and zh are consonants. The mark ː indicates that the vowel is long. The superscript marks denote tones: –́ high, –̂ falling (high ↘ low), –᷆ falling (middle ↘ low), –̀ low, –᷅ rising (low ↗ middle), –̌ rising (low ↗ high); if none are present, the syllable"
+      "prompt": "Today, the man saw you(sg)."
     }
   ],
+  "round": "Individual Contest",
+  "problem_number": "5",
   "pdf_url": "https://olimpicos.net/files/iol/IOL_2019_Q1-5.pdf",
   "solution_pdf_url": "https://olimpicos.net/files/iol/IOL_2019_S1-5.pdf"
 }

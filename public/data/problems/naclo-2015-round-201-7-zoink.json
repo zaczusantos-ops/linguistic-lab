@@ -7,9 +7,7 @@
   "type": "rosetta",
   "difficulty": "Intermediate",
   "source_url": "https://olimpicos.net/naclo/#2015",
-  "round": "Problems",
-  "problem_number": "7",
-  "intro": "As everyone who needs to buy sprockets online knows, the crowd-sourced website Zoink! is the place to go to get real evaluations from real users on real sprockets. You might have the most optaxic sprocket out there, but unless it’s getting reviewed on Zoink! nobody’s going to hear about it. To ensure quality, the administrators of Zoink! have to continuously delete reviews written by bots, small software programs that pretend to be human reviewers. The admins can’t read every review by hand so they first need to pre-filter obvious garbage. Thankfully, one common mistake bots make is in using multiple adjec- tives that describe different degrees of a quality in an improper way. (You can think of the adjectives on a scale of intensity, with different scales for different qualities from low intensity to high intensity.) There are correct and incorrect ways of using such ‘scalar’ adjectives when describing sprockets. For example, the phrase: good but not great (CORRECT) is perfectly acceptable and should be marked as such. But this phrase:",
+  "intro": "As everyone who needs to buy sprockets online knows, the crowd-sourced website Zoink! is the place to go to get real evaluations from real users on real sprockets. You might have the most optaxic sprocket out there, but unless it’s getting reviewed on Zoink! nobody’s going to hear about it.\n\nTo ensure quality, the administrators of Zoink! have to continuously delete reviews written by bots, small software programs that pretend to be human reviewers. The admins can’t read every review by hand so they first need to pre-filter obvious garbage. Thankfully, one common mistake bots make is in using multiple adjec- tives that describe different degrees of a quality in an improper way. (You can think of the adjectives on a scale of intensity, with different scales for different qualities from low intensity to high intensity.) There are correct and incorrect ways of using such ‘scalar’ adjectives when describing sprockets. For example, the phrase:\n\ngood but not great (CORRECT)\n\nis perfectly acceptable and should be marked as such. But this phrase:\n\nfurious but not angry (WRONG)\n\nmakes no sense since furious is stronger that angry and therefor strictly subsumes angry - you can be angry but not so much as to be furious, but you cannot be furious and not be angry. Any review containing this phrase should be thrown away immediately since it definitely came from a bot rather than a human speaker.\n\nThere are also some unclear cases. This phrase:\n\nfurious but not good (MAYBE)\n\nseems odd since it compares two adjectives from different scales (anger and goodness). Such a review should raise a red flag but be inspected more closely before being thrown out.\n\nOh but the sprocket marketplace is incredibly hip and so everyone writes using the latest slang. In order to write filtering software, the Zoink! admins (who are not so hip) first looked at a bunch of snippets from re- views written by real people. Here they are:",
   "corpus": {
     "sourceLabel": "Zoink!",
     "targetLabel": "English / Gloss",
@@ -54,10 +52,27 @@
   "tasks": [
     {
       "id": "t1",
-      "label": "1",
-      "prompt": "Solve the tasks in the Official Problem PDF and record your rules and translations here."
+      "label": "G1",
+      "prompt": "Can you figure out which of the snippets A-I belong to which category below?"
+    },
+    {
+      "id": "t2",
+      "label": "G1.a",
+      "prompt": "CORRECT (4 snippets)"
+    },
+    {
+      "id": "t3",
+      "label": "G1.b",
+      "prompt": "WRONG (2 snippets)"
+    },
+    {
+      "id": "t4",
+      "label": "G1.c",
+      "prompt": "MAYBE (3 snippets) CORRECT WRONG MAYBE"
     }
   ],
+  "round": "Problems",
+  "problem_number": "7",
   "pdf_url": "https://olimpicos.net/files/naclo/NACLO_2015_1_Q7.pdf",
   "solution_pdf_url": "https://olimpicos.net/files/naclo/NACLO_2015_1_S7.pdf"
 }

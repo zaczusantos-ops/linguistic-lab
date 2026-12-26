@@ -7,9 +7,7 @@
   "type": "rosetta",
   "difficulty": "Intermediate",
   "source_url": "https://olimpicos.net/uklo/#2017",
-  "round": "Problems",
-  "problem_number": "1",
-  "intro": "The UK Linguistics Olympiad 2017 Round 2 Problem 1. Nepali possessions Nepali is the official language of Nepal, in the Himalayan region, and is also spoken in Northern India and Bhutan. It is an Indo-European language, so it is distantly related to European languages such as English, and is more closely related to Indian languages such as Hindi and Bengali.\n\nNepali is usually written in Devanagari script, which has been transliterated here using the English alphabet with some special marks to indicate particular pronunciations. Because Nepali has many more sounds (especially different consonant sounds such as four distinct ways of pronouncing a “d”), you will see accents on vowels (such as ī) and dots under consonants (such as ḍ) in the transliteration used here. In your answer, you need to include these special marks where necessary.\n\nHere are some Nepali sentences, phrases and words with their English translations.",
+  "intro": "Round 2 Problem 1. Nepali possessions Nepali is the official language of Nepal, in the Himalayan region, and is also spoken in Northern India and Bhutan. It is an Indo-European language, so it is distantly related to European languages such as English, and is more closely related to Indian languages such as Hindi and Bengali.\n\nNepali is usually written in Devanagari script, which has been transliterated here using the English alphabet with some special marks to indicate particular pronunciations. Because Nepali has many more sounds (especially different consonant sounds such as four distinct ways of pronouncing a “d”), you will see accents on vowels (such as ī) and dots under consonants (such as ḍ) in the transliteration used here. In your answer, you need to include these special marks where necessary.\n\nHere are some Nepali sentences, phrases and words with their English translations.\n\nten rupees (Nepal’s currency)",
   "corpus": {
     "sourceLabel": "Nepali possessions",
     "targetLabel": "English / Gloss",
@@ -128,66 +126,73 @@
         "id": "r-23",
         "source": "koțhaharu",
         "target": "rooms"
-      },
-      {
-        "id": "r-24",
-        "source": "a.",
-        "target": "I have a notebook."
-      },
-      {
-        "id": "r-25",
-        "source": "b.",
-        "target": "Bindu does not have one packet of cigarettes."
-      },
-      {
-        "id": "r-26",
-        "source": "c.",
-        "target": "Gita has a husband."
-      },
-      {
-        "id": "r-27",
-        "source": "d.",
-        "target": "Ramesh has a granddaughter."
-      },
-      {
-        "id": "r-28",
-        "source": "e.",
-        "target": "Do you have ten rupees?"
-      },
-      {
-        "id": "r-29",
-        "source": "f.",
-        "target": "The house has three rooms."
-      },
-      {
-        "id": "r-30",
-        "source": "g.",
-        "target": "The family does not have a granddaughter."
-      },
-      {
-        "id": "r-31",
-        "source": "h.",
-        "target": "Do you have sweets?"
-      },
-      {
-        "id": "r-32",
-        "source": "i.",
-        "target": "Anil does not have a key."
-      },
-      {
-        "id": "r-33",
-        "source": "j.",
-        "target": "I do not have a pencil."
       }
     ]
   },
   "tasks": [
     {
       "id": "t1",
-      "label": "1",
-      "prompt": "Problem 2.1. Nepali possessions (Answer blank) a b c d e f g h i j"
+      "label": "Q.1",
+      "prompt": "Using the table in your answer sheet, translate these sentences into Nepali."
+    },
+    {
+      "id": "t2",
+      "label": "Q.1.a",
+      "prompt": "I have a notebook."
+    },
+    {
+      "id": "t3",
+      "label": "Q.1.b",
+      "prompt": "Bindu does not have one packet of cigarettes."
+    },
+    {
+      "id": "t4",
+      "label": "Q.1.c",
+      "prompt": "Gita has a husband."
+    },
+    {
+      "id": "t5",
+      "label": "Q.1.d",
+      "prompt": "Ramesh has a granddaughter."
+    },
+    {
+      "id": "t6",
+      "label": "Q.1.e",
+      "prompt": "Do you have ten rupees?"
+    },
+    {
+      "id": "t7",
+      "label": "Q.1.f",
+      "prompt": "The house has three rooms."
+    },
+    {
+      "id": "t8",
+      "label": "Q.1.g",
+      "prompt": "The family does not have a granddaughter."
+    },
+    {
+      "id": "t9",
+      "label": "Q.1.h",
+      "prompt": "Do you have sweets?"
+    },
+    {
+      "id": "t10",
+      "label": "Q.1.i",
+      "prompt": "Anil does not have a key."
+    },
+    {
+      "id": "t11",
+      "label": "Q.1.j",
+      "prompt": "I do not have a pencil. In some cases, two different translations are possible. In such cases, you should provide both translations."
+    },
+    {
+      "id": "t12",
+      "label": "2.1.",
+      "prompt": "Nepali possessions (Answer blank) a b c d e f g h i j"
     }
   ],
+  "round": "Problems",
+  "problem_number": "1",
   "pdf_url": "https://olimpicos.net/files/uklo/UKLO_2017_2_Q1.pdf",
   "solution_pdf_url": "https://olimpicos.net/files/uklo/UKLO_2017_2_S1.pdf"
 }

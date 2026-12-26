@@ -7,32 +7,15 @@
   "type": "rosetta",
   "difficulty": "Intermediate",
   "source_url": "https://olimpicos.net/naclo/#2017",
-  "round": "Problems",
-  "problem_number": "11",
-  "intro": "Sometimes a sentence can be made longer by adding words in a regular way. In some cases a consistent pattern of several words can be added (“climbing up a tree” and “growing on a planet” use different words, but have the same word types): I saw a cat. I saw a cat climbing up a tree. I saw a cat climbing up a tree growing on a planet. I saw a cat climbing up a tree growing on a planet orbiting around the sun. I live in the house. I live in the house on the hill. I live in the house on the hill in the city. I live in the house on the hill in the city on the border. Answer the following questions in the Answer Sheets.",
+  "intro": "Sometimes a sentence can be made longer by adding words in a regular way. In some cases a consistent pattern of several words can be added (“climbing up a tree” and “growing on a planet” use different words, but have the same word types): I saw a cat. I saw a cat climbing up a tree. I saw a cat climbing up a tree growing on a planet. I saw a cat climbing up a tree growing on a planet orbiting around the sun. I live in the house. I live in the house on the hill. I live in the house on the hill in the city. I live in the house on the hill in the city on the border.",
   "corpus": {
     "sourceLabel": "Linguistics Problem",
-    "targetLabel": "English / Gloss",
+    "targetLabel": "English / Notes",
     "entries": [
       {
         "id": "r-1",
-        "source": "",
-        "target": "Set current guess to None"
-      },
-      {
-        "id": "r-2",
-        "source": "",
-        "target": "Return the current guess"
-      },
-      {
-        "id": "r-3",
-        "source": "hill",
-        "target": "tree"
-      },
-      {
-        "id": "r-4",
-        "source": "live",
-        "target": "and"
+        "source": "(K) Sentences that go on and on and on and on (1/2) [10 points]",
+        "target": ""
       }
     ]
   },
@@ -40,9 +23,46 @@
     {
       "id": "t1",
       "label": "1",
-      "prompt": "Solve the tasks in the Official Problem PDF and record your rules and translations here."
+      "prompt": "Answer the following questions in the Answer Sheets."
+    },
+    {
+      "id": "t2",
+      "label": "K1",
+      "prompt": "First, write down the word types that form each pattern, using Adjective, Verb, Noun, Preposition, and Article (a table of words and types is included at the end of the problem):"
+    },
+    {
+      "id": "t3",
+      "label": "K1.a",
+      "prompt": "I saw a cat climbing up a tree growing on a planet orbiting around the sun."
+    },
+    {
+      "id": "t4",
+      "label": "K1.b",
+      "prompt": "I live in the house on the hill in the city on the border. Now, for each case, write a fifth line that follows the pattern. You may use words not shown in the table be- low, but the words you use should follow the patterns you identified: a. b."
+    },
+    {
+      "id": "t5",
+      "label": "K2",
+      "prompt": "A computer program was written to identify these patterns. It worked as follows:  Set current guess to None  Check whether the last word’s type matches the second-last word’s type, if it does, change guess to the last word’s type  Check whether the last pair of words’ types match the pair before them, if they do, change guess to the types of the last pair  Check whether the last three words’ types match the three before them, if they do, change guess to the"
+    },
+    {
+      "id": "t6",
+      "label": "K3",
+      "prompt": "For the two examples below, would the computer find the right pattern? If so, write ‘yes’, if not, write ‘no’ and what pattern (Verb, Noun, etc.), it would return instead."
+    },
+    {
+      "id": "t7",
+      "label": "K3.b",
+      "prompt": "I live in the house on the hill in the city on the border. a. b."
+    },
+    {
+      "id": "t8",
+      "label": "K4",
+      "prompt": "Some sentence patterns can go on and on and on, but the computer program above will never be able to find a repeating sequence in them, no matter how long the sentences go. Give an example of such a sen- tence pattern. Word Types All the words used in the examples above can be found in the lists of word types below. In the first question you may use words in your example that are not shown here. Noun Noun Verb Verb Preposition Adjective Article"
     }
   ],
+  "round": "Problems",
+  "problem_number": "11",
   "pdf_url": "https://olimpicos.net/files/naclo/NACLO_2017_2_Q11.pdf",
   "solution_pdf_url": "https://olimpicos.net/files/naclo/NACLO_2017_2_S11.pdf"
 }

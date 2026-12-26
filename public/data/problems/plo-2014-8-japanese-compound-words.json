@@ -7,8 +7,6 @@
   "type": "rosetta",
   "difficulty": "Advanced",
   "source_url": "https://olimpicos.net/plo/#2014",
-  "round": "Senior",
-  "problem_number": "8",
   "intro": "Problem #5: Japanese Compound Words (20 marks)\n\nIn Japanese, certain root words undergo a change at their left edge when they form compound words under specific circumstances. This phenomenon is traditionally called Rendaku. Examine the following examples of Japanese compound words:",
   "corpus": {
     "sourceLabel": "Japanese Compound Words",
@@ -210,9 +208,16 @@
     {
       "id": "t1",
       "label": "1",
-      "prompt": "Assignment 1: Fill in the following compound words. Japanese words     Compound word            Gloss                    Meaning wa + kasi          ____________             Japanese + cake          Japanese cake yama + kazi        ____________             mountain + fire          forest fire juzu + tsunagi     ____________             rosary + sequence        roping together yama + tera        ____________             mountain + temple        mountain temple"
+      "prompt": "Assignment 1: Fill in the following compound words. Japanese words Compound word Gloss Meaning wa + kasi ____________ Japanese + cake Japanese cake yama + kazi ____________ mountain + fire forest fire juzu + tsunagi ____________ rosary + sequence roping together yama + tera ____________ mountain + temple mountain temple"
+    },
+    {
+      "id": "t2",
+      "label": "2",
+      "prompt": "Assignment 2: When compounds are made up of more than two words, things become truly interesting. Fill in the blank entries (A to E) in the following Table: Japanese words Compound Word Gloss Meaning hosi-kaki-tsukuri hosi-gaki-dzukuri dried persimmon* making making dried persimmon nise-kami-tana nise-kami-dana fake divine altar a divine altar that is fake nise-kami-tana nise-gami-dana fake divine altar an altar for a fake"
     }
   ],
+  "round": "Senior",
+  "problem_number": "8",
   "pdf_url": "https://olimpicos.net/files/plo/PLO_2014_Q8.pdf",
   "solution_pdf_url": "https://olimpicos.net/files/plo/PLO_2014_S8.pdf"
 }

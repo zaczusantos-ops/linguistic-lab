@@ -1,0 +1,57 @@
+{
+  "id": "uklo-archive-2026-r1-1-lithuanian",
+  "title": "Lithuanian",
+  "olympiad": "UKLO",
+  "year": 2026,
+  "language": "Lithuanian",
+  "type": "kibuzi",
+  "difficulty": "Foundation",
+  "source_url": "https://www.uklo.org/past-exam-papers/",
+  "intro": "Problem 1. Lithuanian (5 marks) Lithuanian is the official language of Lithuania, where it has around 2.5 million native speakers, though it is also has around 1.5 million native speakers elsewhere. It is an Indo-European language, meaning that it is distantly related to languages like English and Hindi. Lithuanian uses noun cases, meaning that nouns have different endings depending on the role they play in a sentence. Many languages uses cases to different extents: some languages like Hungarian or Turkish use a lot of cases; English only uses cases in pronouns, to distinguish I vs me vs my. A teacher decided to introduce her English students to the Lithuanian case system by constructing a series of English stories which displayed the different cases of various Lithuanian nouns. The stories below feature the Lithuanian nouns vaikas (child), brolis (brother), and arklys (horse) respectively. Below are the three stories, with only the nouns above given in their Lithuanian forms:\n\nLanguage family: Indo-European, Balto-Slavic | Author: Michael Salter | UKLO official level/mean score: Breakthrough [22%]",
+  "corpus": {
+    "sourceLabel": "Lithuanian",
+    "targetLabel": "Translations (Scrambled)",
+    "sourceItems": [
+      {
+        "id": "s-1",
+        "text": "Into the room walked a vaikas. There were two other vaikai on the other side of the room. The new vaiko face"
+      }
+    ],
+    "targetItems": []
+  },
+  "tasks": [
+    {
+      "id": "t1",
+      "label": "1",
+      "prompt": "What are we supposed to do with a new vaiku?” “I feel the same,” replied the new (b) . “What am I supposed to do with two vaikais that I don’t know?”"
+    },
+    {
+      "id": "t2",
+      "label": "2",
+      "prompt": "There are four broliai in my family, including myself. I never play with my eldest (c) , but I play with the other two (d) quite a lot. I chase those two brolius around the house, and they chase me. My eldest brolis plays games on his computer all the time; that’s my eldest (e) only pastime! I rarely even talk to my eldest"
+    },
+    {
+      "id": "t3",
+      "label": "f",
+      "prompt": ". My other two brolių days are filled will all sorts of games, and my eldest brolis always complains to his other broliams that he can’t concentrate with all the noise we make! I don’t like my eldest brolį."
+    },
+    {
+      "id": "t4",
+      "label": "3",
+      "prompt": "A: \"What's your favourite animal?\" B: \"Well, I like arklius. See that (g) over there?\" A: \"That one? Normally (h) like humans, but that one arklys doesn't like people at all.\" B: \"But I used to have two (i) back home that looked like that one and they were both very nice.” A: \"This (j) doesn't like people. With that (k) you won't even get over that ridge, let alone the next town.\" B: \"Really? That arklio body looks like it was made for people to ride.\""
+    },
+    {
+      "id": "t5",
+      "label": "Q1.1",
+      "prompt": "Fill in the gaps (a)–(n) on your answer sheet, using the words from the box below. Warning: there are more words in the box than are needed! arklys arkliams vaikams vaiko brolio arklius vaikui arklį broliams broliu arkliai brolis arklių vaikas vaikų arkliui arkle broliais broliui arkliu"
+    }
+  ],
+  "round": "R1 · Breakthrough",
+  "problem_number": "1",
+  "pdf_url": "https://www.uklo.org/wp-content/uploads/2026/08/UKLO___R1_2026___1-Lithuanian.pdf",
+  "solution_pdf_url": "https://www.uklo.org/wp-content/uploads/2026/08/UKLO___R1_2026___1-Lithuanian.pdf",
+  "solution": {
+    "notes": "2026 – Round 1\n\n Problem 1. Lithuanian Answers\n\n  1.1   a. vaikams                                        h. arkliai\n\n\n        b. vaikas                                         i. arklius\n\n\n        c. broliu                                         j. arklys\n\n\n        d. broliais                                       k. arkliu\n\n\n        e. brolio                                         l. arklių\n\n\n        f. broliui                                        m. arkliams\n\n\n        g. arklį                                          n. arkliui\n\n\n Maximum 14 pts.\n\nQ 1.1 Max 14. 1 pt per correct correspondence.\n\n\n Problem 1. Lithuanian Commentary\n     Nouns in Lithuanian decline for 7 different cases and 2 numbers, and have 5 different declination\n patterns, which interact subtly with the two genders (masculine and feminine). All three nouns in\n this problem are masculine first declension nouns, although the suffixes they take are still not always\n exactly the same, because vaikas is a so-called a-stem noun, while brolis and arklys are i-stem nouns.\n     The complete conjugation system is very complex, but all you need to work out for the problem\n is the following.\n\n      Case                                 Usage                               Singular           Plural\n   Nominative              Used for the subject of the sentence         -as (i-as > -is or -ys)     -ai\n   Accusative           Used for the direct object of the sentence           -ą (i-ą > -į)         -us\n    Genitive               Used for a possessor, like English 's                   -o               -ų\n     Dative              Like English to, used for indirect objects               -ui             -ams\n  Instrumental       Like English with, used for tools and companions              -u              -ais\n    References & Further Reading\n\n    • Ramonienė, Meilutė, et al. (2019) Lithuanian: A comprehensive grammar. Routledge.\n\n    • https://morfologija.lietuviuzodynas.lt/\n\n   Image credits: Richie, CC BY-SA 3.0 <http://creativecommons.org/licenses/by-sa/3.0/>, via\n Wikimedia Commons",
+    "answers": {}
+  }
+}

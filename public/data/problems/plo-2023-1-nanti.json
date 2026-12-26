@@ -7,8 +7,6 @@
   "type": "rosetta",
   "difficulty": "Advanced",
   "source_url": "https://olimpicos.net/plo/#2023",
-  "round": "Junior and Senior",
-  "problem_number": "1",
   "intro": "Here are some constructions in Nanti.1",
   "corpus": {
     "sourceLabel": "Nanti",
@@ -105,53 +103,110 @@
     {
       "id": "t1",
       "label": "1",
-      "prompt": "Assignment 1: (6 marks) Translate from Nanti:"
+      "prompt": "(6 marks) Translate from Nanti:"
     },
     {
       "id": "t2",
-      "label": "a",
-      "prompt": "kemari                                            (d) pibanko"
+      "label": "1.a",
+      "prompt": "kemari"
     },
     {
       "id": "t3",
-      "label": "b",
-      "prompt": "irirana                                           (e) ogotsirote"
+      "label": "1.d",
+      "prompt": "pibanko"
     },
     {
       "id": "t4",
-      "label": "c",
-      "prompt": "ponkiti                                            (f) noserine Given below are some additional Nanti nouns.2 kuri            peach palm pori            leg saburi          machete The Nanti language is spoken by ∼250 people in Peru. The tapir is a large, pig-like animal. The piping guan is a South American bird species. The peach palm is a species of palm tree native to Central and South America. Assignment 2: (6 marks)"
+      "label": "1.b",
+      "prompt": "irirana"
     },
     {
       "id": "t5",
-      "label": "a",
-      "prompt": "your leg                                           (d) raft"
+      "label": "1.e",
+      "prompt": "ogotsirote"
     },
     {
       "id": "t6",
-      "label": "b",
-      "prompt": "my peach-palm                                      (e) woolly monkey"
+      "label": "1.c",
+      "prompt": "ponkiti"
     },
     {
       "id": "t7",
-      "label": "c",
-      "prompt": "his machete                                        (f) her piping guan Assignment 3: (8 marks) Explain your solution. – Antara Raaghavi Bhattacharya Problem 2: Romanian                                                                        (25 marks) Here are some phrases in Romanian3 and their English translations:45 copilul micuţ al cetăţeanului viteaz                   the small childM of the brave citizenM aptul cetăţean al nepoatei moarte                      the skilled citizenM of the dea"
+      "label": "1.f",
+      "prompt": "noserine"
     },
     {
       "id": "t8",
-      "label": "a",
-      "prompt": "hoţul flămând al copilelor viteze"
+      "label": "8",
+      "prompt": "Given below are some additional Nanti nouns.2 kuri peach palm pori leg saburi machete The Nanti language is spoken by ∼250 people in Peru. The tapir is a large, pig-like animal. The piping guan is a South American bird species. The peach palm is a species of palm tree native to Central and South America."
     },
     {
       "id": "t9",
-      "label": "b",
-      "prompt": "micuţa cetăţeană a mânjilor frumoşi"
+      "label": "2",
+      "prompt": "(6 marks) Translate to Nanti:"
     },
     {
       "id": "t10",
-      "label": "c",
-      "prompt": "studentele viclene ale înaltului nepot Romanian belongs to the Romance branch of the Indo-European family. It is spoken by approx. 24 million people primarily in Romania and Moldova. ş = sh in shop; ţ = ts in cats; j = s in vision; ă = a in about; â and î are vowels. M = masculine;    F = feminine. A foal is a baby horse."
+      "label": "2.a",
+      "prompt": "your leg"
+    },
+    {
+      "id": "t11",
+      "label": "2.d",
+      "prompt": "raft"
+    },
+    {
+      "id": "t12",
+      "label": "2.b",
+      "prompt": "my peach-palm"
+    },
+    {
+      "id": "t13",
+      "label": "2.e",
+      "prompt": "woolly monkey"
+    },
+    {
+      "id": "t14",
+      "label": "2.c",
+      "prompt": "his machete"
+    },
+    {
+      "id": "t15",
+      "label": "2.f",
+      "prompt": "her piping guan"
+    },
+    {
+      "id": "t16",
+      "label": "3",
+      "prompt": "(8 marks) Explain your solution. – Antara Raaghavi Bhattacharya"
+    },
+    {
+      "id": "t17",
+      "label": "3.2",
+      "prompt": "Romanian (25 marks) Here are some phrases in Romanian3 and their English translations:45 copilul micuţ al cetăţeanului viteaz the small childM of the brave citizenM aptul cetăţean al nepoatei moarte the skilled citizenM of the dead niece camarazii curioşi ai sătulelor cetăţene the curious comradesM of the satiated citizensF viclenii nepoţi ai înalţilor copii the cunning nephews of the tall childrenM"
+    },
+    {
+      "id": "t18",
+      "label": "1",
+      "prompt": "(6 marks) Translate to English:"
+    },
+    {
+      "id": "t19",
+      "label": "1.a",
+      "prompt": "hoţul flămând al copilelor viteze"
+    },
+    {
+      "id": "t20",
+      "label": "1.b",
+      "prompt": "micuţa cetăţeană a mânjilor frumoşi"
+    },
+    {
+      "id": "t21",
+      "label": "1.c",
+      "prompt": "studentele viclene ale înaltului nepot Romanian belongs to the Romance branch of the Indo-European family. It is spoken by approx. 24 million people primarily in Romania and Moldova. ş = sh in shop; ţ = ts in cats; j = s in vision; ă = a in about; â and î are vowels. M = masculine; F = feminine. A foal is a baby horse."
     }
   ],
+  "round": "Junior and Senior",
+  "problem_number": "1",
   "pdf_url": "https://olimpicos.net/files/plo/PLO_2023_Q1.pdf"
 }

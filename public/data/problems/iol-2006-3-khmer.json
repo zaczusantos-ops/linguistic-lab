@@ -7,8 +7,6 @@
   "type": "rosetta",
   "difficulty": "Olympiad",
   "source_url": "https://olimpicos.net/iol/#2006",
-  "round": "Individual Contest",
-  "problem_number": "3",
   "intro": "Problem №3 (20 marks) Here are several Khmer words written in a special variety of the traditional Khmer alphabet (the so- called ‘Round Script’), their English translations, as well as Roman transcriptions of these words in arbitrary order:\n\npoьm, a:c, noьm, ŋoьm, cam, peьŋ, aŋ, caŋ, am, piъm, ŋiъk, ka:m, miъn",
   "corpus": {
     "sourceLabel": "Khmer",
@@ -84,60 +82,92 @@
   "tasks": [
     {
       "id": "t1",
-      "label": "1",
-      "prompt": "Assignment 1. Determine the correct correspondences. Assignment 2. Write in the Roman script: A¨Ä         ‘spoke (in a wheel)’ A¨A         ‘crow’ E¨ÄE        ‘bright red’ F¨Y         ‘Cham’ T¨Y         ‘name’ Y¨Ä         ‘robust’ Notes. a, eь, oь are short vowels, a:, iъ are long vowels, ŋ, c are consonants; Cham is an ethnic group in Southeast Asia. Sergey Dmitrenko 3 Khmer is the official language of the Kingdom of Cambodia.   It is spoken by approx. 9 mln people."
+      "label": "1.",
+      "prompt": "Determine the correct correspondences."
     },
     {
       "id": "t2",
-      "label": "1",
-      "prompt": "Kamau bought a farm for the women.                          Kamau aguli vadala mgunda."
+      "label": "2.",
+      "prompt": "Write in the Roman script: A¨Ä ‘spoke (in a wheel)’ A¨A ‘crow’ E¨ÄE ‘bright red’ F¨Y ‘Cham’ T¨Y ‘name’ Y¨Ä ‘robust’ Notes. a, eь, oь are short vowels, a:, iъ are long vowels, ŋ, c are consonants; Cham is an ethnic group in Southeast Asia. Sergey Dmitrenko 3 Khmer is the official language of the Kingdom of Cambodia. It is spoken by approx. 9 mln people. Problem №4 (20 marks) Here you see phrases in the Southern (Bikin) dialect of the Udihe4 language in Roman transcription"
     },
     {
       "id": "t3",
-      "label": "2",
-      "prompt": "The grandmothers bought a hoe for the grandson.             Vabuya vaguli mjukulu ligela."
+      "label": "1.",
+      "prompt": "Translate into English: su b’ataŋiu zä:ŋini si teŋku bugdiŋi: si teŋkuŋi: bugdini"
     },
     {
       "id": "t4",
-      "label": "3",
-      "prompt": "The grandsons bought beer for the guest.                    Vajukulu vamguli mgeni ugimbi."
+      "label": "2.",
+      "prompt": "Translate into Udihe: the boy’s thigh our boar my daughter’s tree"
     },
     {
       "id": "t5",
-      "label": "4",
-      "prompt": "The grandmother bought a knife for Kamau.                   Mbuya guli Kamau chipula."
+      "label": "3.",
+      "prompt": "Do you think the following phrases are possible in Udihe: bi xabai su b’ataŋiu bugdiŋini si igi If so, translate them. If not, explain why."
     },
     {
       "id": "t6",
-      "label": "5",
-      "prompt": "The guest bought a goat for the grandsons.                  Mgeni avaguli mene vajukulu."
+      "label": "4.",
+      "prompt": "Translate the following phrases into English and explain how their meanings differ: bi tekpui bi tekpuŋi: Note. ŋ, ’ are consonants, ä is a vowel. The colon indicates the length of the preceding vowel. Boris Iomdin 4 Udihe is a Tungus-Manchu language; it is spoken by no more than 100 people in the south of the Russian Far East. Problem №5 (20 marks) Below you see sentences in English and their translations into the Ngoni5 language. In fact each English sentence can be translated into Ngoni in more than one way, but only one variant is given"
     },
     {
       "id": "t7",
-      "label": "6",
-      "prompt": "The grandson bought a farm for Zenda.                       Mjukulu amguli mgunda Zenda."
+      "label": "4..1",
+      "prompt": "Kamau bought a farm for the women. Kamau aguli vadala mgunda."
     },
     {
       "id": "t8",
-      "label": "7",
-      "prompt": "Zenda bought a house for the grandmother.                   Zenda amguli mbuya nyumba."
+      "label": "4..2",
+      "prompt": "The grandmothers bought a hoe for the grandson. Vabuya vaguli mjukulu ligela."
     },
     {
       "id": "t9",
-      "label": "8",
-      "prompt": "The guests bought a knife for the woman.                    Vageni vamguli chipula mdala."
+      "label": "4..3",
+      "prompt": "The grandsons bought beer for the guest. Vajukulu vamguli mgeni ugimbi."
     },
     {
       "id": "t10",
-      "label": "9",
-      "prompt": "Mwangi bought a hoe for the guests.                         Mwangi avaguli vageni ligela."
+      "label": "4..4",
+      "prompt": "The grandmother bought a knife for Kamau. Mbuya guli Kamau chipula."
     },
     {
       "id": "t11",
-      "label": "10",
-      "prompt": "The women bought a house for Mwangi.                        Vadala guli Mwangi nyumba. Assignment. Each of the Ngoni sentences 11–16 contains an error. Translate these sentences into English, explain what the error is in each case, and then correct it, giving for each example four correct sentences in Ngoni that describe the same situation."
+      "label": "4..5",
+      "prompt": "The guest bought a goat for the grandsons. Mgeni avaguli mene vajukulu."
+    },
+    {
+      "id": "t12",
+      "label": "4..6",
+      "prompt": "The grandson bought a farm for Zenda. Mjukulu amguli mgunda Zenda."
+    },
+    {
+      "id": "t13",
+      "label": "4..7",
+      "prompt": "Zenda bought a house for the grandmother. Zenda amguli mbuya nyumba."
+    },
+    {
+      "id": "t14",
+      "label": "4..8",
+      "prompt": "The guests bought a knife for the woman. Vageni vamguli chipula mdala."
+    },
+    {
+      "id": "t15",
+      "label": "4..9",
+      "prompt": "Mwangi bought a hoe for the guests. Mwangi avaguli vageni ligela."
+    },
+    {
+      "id": "t16",
+      "label": "4..10",
+      "prompt": "The women bought a house for Mwangi. Vadala guli Mwangi nyumba."
+    },
+    {
+      "id": "t17",
+      "label": ".",
+      "prompt": "Each of the Ngoni sentences 11–16 contains an error. Translate these sentences into English, explain what the error is in each case, and then correct it, givi"
     }
   ],
+  "round": "Individual Contest",
+  "problem_number": "3",
   "pdf_url": "https://olimpicos.net/files/iol/IOL_2006_Q1-5.pdf",
   "solution_pdf_url": "https://olimpicos.net/files/iol/IOL_2006_S1-5.pdf"
 }

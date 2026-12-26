@@ -1,0 +1,167 @@
+{
+  "id": "uklo-archive-2026-r2-4-bunun",
+  "title": "Bunun",
+  "olympiad": "UKLO",
+  "year": 2026,
+  "language": "Takivatan Bunun",
+  "type": "rosetta",
+  "difficulty": "Olympiad",
+  "source_url": "https://www.uklo.org/past-exam-papers/",
+  "intro": "Problem 4. Bunun (20 marks) The Bunun are one of the 16 recognised aboriginal tribes of Taiwan, and number around 60,000. This problem will focus on the dialect of their language spoken by the Takivatan clan. Below are some sentences in Takivatan Bunun and their English translations. Note that ð, ŋ, and ʔ are consonants; in this problem, ʔ never appears at the end of a word. Sambar is a species of deer native to Taiwan, and millet is a type of grain.\n\nLanguage family: Austronesian | Author: Simi Hellsten | UKLO official level/mean score: Round 2 [25%]",
+  "corpus": {
+    "sourceLabel": "Takivatan Bunun",
+    "targetLabel": "English / Gloss",
+    "entries": [
+      {
+        "id": "r-1",
+        "source": "Punʔasaŋin vaina taintuŋu.",
+        "target": "The boar has made the guest go to the village."
+      },
+      {
+        "id": "r-2",
+        "source": "Mainaʔitiʔak.",
+        "target": "I come from here."
+      },
+      {
+        "id": "r-3",
+        "source": "Taunahanaŋam haul munbaʔav.",
+        "target": "We are going across the river and going to the mountains."
+      },
+      {
+        "id": "r-4",
+        "source": "Napunhan tama lumaq ʔita.",
+        "target": "Father wants to put the house there."
+      },
+      {
+        "id": "r-5",
+        "source": "Muntaihukuʔin tina siða taintuŋu.",
+        "target": "Mother has gone to Taipei and taken the guest."
+      },
+      {
+        "id": "r-6",
+        "source": "Napaluŋku taintuŋu tina.",
+        "target": "The guest will make mother sit down."
+      },
+      {
+        "id": "r-7",
+        "source": "Mainahanaŋ tikulas haul.",
+        "target": "The partridge is coming from the river."
+      },
+      {
+        "id": "r-8",
+        "source": "Napuqanvaŋaŋ tina ʔita.",
+        "target": "Mother wants to be hunting sambar there."
+      },
+      {
+        "id": "r-9",
+        "source": "Kalumaqaŋam ʔiti puvainaʔas.",
+        "target": "We are building a house here and you are hunting boar."
+      },
+      {
+        "id": "r-10",
+        "source": "Napataðin vaina qanvaŋ.",
+        "target": "The boar will have killed the sambar."
+      },
+      {
+        "id": "r-11",
+        "source": "Punʔitaʔaŋak taintuŋu nakadanam.",
+        "target": "I am making the guest go there and we will build a road."
+      },
+      {
+        "id": "r-12",
+        "source": "Mainataihukuʔinas namunhan ʔasaŋ.",
+        "target": "You have come from Taipei and want to go to the village."
+      },
+      {
+        "id": "r-13",
+        "source": "Nakamaduqas ʔiti minsuma haul.",
+        "target": "You want to grow millet here and return to the river."
+      },
+      {
+        "id": "r-14",
+        "source": "Namunhaninam dan siða tina tilas.",
+        "target": "We will have gone to the road and mother will have taken the rice."
+      },
+      {
+        "id": "r-15",
+        "source": "Napusbaiʔaŋak qanvaŋ maluŋku ʔita.",
+        "target": "I will be chasing away the sambar and you will sit down there."
+      }
+    ]
+  },
+  "tasks": [
+    {
+      "id": "t1",
+      "label": "Q4.1",
+      "prompt": "Translate into English. If multiple translations are possible, give only one."
+    },
+    {
+      "id": "t2",
+      "label": "Q4.1.16",
+      "prompt": "Taunadanaŋam ʔiti."
+    },
+    {
+      "id": "t3",
+      "label": "Q4.1.17",
+      "prompt": "Mainahaulinak siða vaina."
+    },
+    {
+      "id": "t4",
+      "label": "Q4.1.18",
+      "prompt": "Maluŋkuʔin vaina matað."
+    },
+    {
+      "id": "t5",
+      "label": "Q4.1.19",
+      "prompt": "Napinsumaʔaŋas tikulas."
+    },
+    {
+      "id": "t6",
+      "label": "Q4.2",
+      "prompt": "Translate into Takivatan Bunun. In each case, only one translation is possible."
+    },
+    {
+      "id": "t7",
+      "label": "Q4.2.20",
+      "prompt": "The sambar wants to run away."
+    },
+    {
+      "id": "t8",
+      "label": "Q4.2.21",
+      "prompt": "Mother is hunting partridge and father is building a house."
+    },
+    {
+      "id": "t9",
+      "label": "Q4.3",
+      "prompt": "Translate the following into Takivatan Bunun. In each case, two translations are possible; give both."
+    },
+    {
+      "id": "t10",
+      "label": "Q4.3.22",
+      "prompt": "We will make father come from there."
+    },
+    {
+      "id": "t11",
+      "label": "Q4.3.23",
+      "prompt": "The sambar has gone across the mountains."
+    },
+    {
+      "id": "t12",
+      "label": "Q4.3.24",
+      "prompt": "You will go to Taipei and I will be growing rice."
+    },
+    {
+      "id": "t13",
+      "label": "Q4.4",
+      "prompt": "Explain your solution."
+    }
+  ],
+  "round": "R2 · Round 2",
+  "problem_number": "4",
+  "pdf_url": "https://www.uklo.org/wp-content/uploads/2026/03/Bunun.pdf",
+  "solution_pdf_url": "https://www.uklo.org/wp-content/uploads/2026/03/Bunun.pdf",
+  "solution": {
+    "notes": "2026 – Round 2\n\n Problem 4. Bunun Answers\n   4.1   16. We are crossing / going across the road here.\n\n\n         17. I have come from the river and have taken the boar.\n\n\n         18. The boar has sat down and died.\n\n\n         19. You will / want to be making the partridge return.\n\n\n\n   4.2   20. Namusbai qanvaŋ. [4]\n\n\n         21. Putikulasaŋ tina + kalumaq tama. [6]\n\n\n\n   4.3   22a. Napainaʔitaʔam tama. [4 + 2]\n\n\n         22b. Napainahanam tama ʔita.\n\n\n         23a. Taunabaʔavin qanvaŋ. [4 + 2]\n\n\n         23b. Taunahanin qanvaŋ baʔav.\n\n\n         24a. Namuntaihukuʔas + katilasaŋak. [6 + 2]\n\n\n         24b. Namunhanas taihuku + katilasaŋak.\n\n\n     Max 46 + 30.\n\nQ 4.1 Max 16. Max 4 pts for each sentence: 1 pt for correct subjects; 1 pt for correct objects/locations;\n      1 pt for correct verbs; 1 pt for correct TAM.\n\nQ 4.2 Max 10. In each main clause: up to 2 pts for correct roots and syntax (including incorporation);\n      up to 2 pts for correct TAM and subject marking. In the second clause of 21, award 2 pts if\n      completely correct, 1 pt with one mistake,\n\nQ 4.3 Max 20. Award up to 4/6 marks to the “most correct” (highest scoring) sentence of the two\n      given, ignoring any mistakes involving -han or incorporation. Then award up to 2 pts if the two\n      sentences are correctly differentiated, ignoring any earlier mistakes: that is, if one sentence has\n      the correct location incorporated, and the other has han and the correct location in locative\n      position.\n\n2026 – Round 2\n\nQ 4.4 Max 30. 6 pts for syntax; 12 pts for morphology; 12 pts for accurate description of verbalisers\n      (typically analysed as noun incorporation).\n\n\n Problem 4. Bunun Commentary\n    • Syntax.\n\n         – Word order: VERB SUBjECT (OBjECT) (DEMONSTRATiVE/LOCATiON)\n         – Pronominal subjects get attached to the preceding verb (I = -ak, you = -as, we = -am).\n         – Clauses joined by apposition.\n         – If two apposed clauses have the same tense/aspect/subject, it is only marked on the first\n           verb.\n\n    • Verbs.\n\n         – TAM markers:\n\n                na- = irrealis (will/want)   -in = perfective              -aŋ = progressive\n\n            Sentences unspecified for tense/aspect have been translated as present/simple.\n         – There are three types of verbs/verbalisers in this problem.\n            (I) matað = die, siða = take, musbai = run away, minsuma = return, and maluŋku = sit\n                down never incorporate their object.\n           (II) ka- = make, grow and pu- = hunt always incorporate their object to form an intransitive\n                verb. In this problem, the objects of these verbalisers are translated as indefinite.\n          (III) mun- = go to, maina- = come from, and tauna- = go across either incorporate a locative\n                argument to form an intransitive verb, or attach to -han to form a transitive verb.\n                E.g., munʔasaŋak = munhanak ʔasaŋ = I go to the village.\n         – Replacing initial m with p gives a causative meaning to any verb. [This is a fairly limited\n           rule within the language.]\n\n    • ʔ is inserted at a morpheme boundary between vowels.",
+    "answers": {}
+  }
+}

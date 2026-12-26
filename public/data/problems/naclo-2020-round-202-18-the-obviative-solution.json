@@ -7,9 +7,7 @@
   "type": "rosetta",
   "difficulty": "Intermediate",
   "source_url": "https://olimpicos.net/naclo/#2020",
-  "round": "Problems",
-  "problem_number": "18",
-  "intro": "Arapaho is an Algonquian language spoken by about 1,000 people in Wyoming and Oklahoma. Here are some Arapaho nouns in several forms and their English translations. Note that the shaded cells indicate that the form does not exist. Singular                Plural          Obviative Singular     Locative Singular           Meaning hisei               hiseinoʔ                 hisein             hiseineweʔ               ‘woman’ hotii               hotiiwoʔ                hotiiw              hotiiwoweʔ                 ‘car’ nebi                 nebihoʔ                 hibio              nebiheweʔ           ‘one’s older sister’ nooku               nookuhoʔ                 nookuo             nookuhoweʔ                ‘beaver’ hiseeθ               hiseetoʔ                hiseet                   a.                 ‘pine tree’ coox                    c.                     d.                    e.                  ‘enemy’ hinen                hineninoʔ                  f.                    g.                    ‘man’ wotoo                    h.                     i.                wotooheʔ             ‘pair of pants’",
+  "intro": "Arapaho is an Algonquian language spoken by about 1,000 people in Wyoming and Oklahoma. Here are some Arapaho nouns in several forms and their English translations. Note that the shaded cells indicate that the form does not exist. Singular                Plural          Obviative Singular     Locative Singular           Meaning hisei               hiseinoʔ                 hisein             hiseineweʔ               ‘woman’ hotii               hotiiwoʔ                hotiiw              hotiiwoweʔ                 ‘car’ nebi                 nebihoʔ                 hibio              nebiheweʔ           ‘one’s older sister’ nooku               nookuhoʔ                 nookuo             nookuhoweʔ                ‘beaver’ hiseeθ               hiseetoʔ                hiseet                   a.                 ‘pine tree’ coox                    c.                     d.                    e.                  ‘enemy’ hinen                hineninoʔ                  f.                    g.                    ‘man’ wotoo                    h.                     i.                wotooheʔ             ‘pair of pants’ j.              woθonohoeno                   k.             woθonohoeneʔ                ‘book’ l.                    m.                  niiʔeihiio                n.                   ‘eagle’",
   "corpus": {
     "sourceLabel": "Arapaho",
     "targetLabel": "English / Gloss",
@@ -53,71 +51,23 @@
         "id": "r-8",
         "source": "ceʔeinoθeʔ",
         "target": "‘bag’"
-      },
-      {
-        "id": "r-9",
-        "source": "a.",
-        "target": "l."
-      },
-      {
-        "id": "r-10",
-        "source": "b.",
-        "target": "m."
-      },
-      {
-        "id": "r-11",
-        "source": "c.",
-        "target": "n."
-      },
-      {
-        "id": "r-12",
-        "source": "d.",
-        "target": "o."
-      },
-      {
-        "id": "r-13",
-        "source": "e.",
-        "target": "p."
-      },
-      {
-        "id": "r-14",
-        "source": "f.",
-        "target": "q."
-      },
-      {
-        "id": "r-15",
-        "source": "g.",
-        "target": "r."
-      },
-      {
-        "id": "r-16",
-        "source": "h.",
-        "target": "s."
-      },
-      {
-        "id": "r-17",
-        "source": "i.",
-        "target": "t."
-      },
-      {
-        "id": "r-18",
-        "source": "j.",
-        "target": "u."
-      },
-      {
-        "id": "r-19",
-        "source": "k.",
-        "target": "v."
       }
     ]
   },
   "tasks": [
     {
       "id": "t1",
-      "label": "1",
-      "prompt": "Solve the tasks in the Official Problem PDF and record your rules and translations here."
+      "label": "R1",
+      "prompt": "Fill in the missing cells (a., b., etc.). If you think the form does not exist, write N/A."
+    },
+    {
+      "id": "t2",
+      "label": "R2",
+      "prompt": "Explain your solution."
     }
   ],
+  "round": "Problems",
+  "problem_number": "18",
   "pdf_url": "https://olimpicos.net/files/naclo/NACLO_2020_2_Q18.pdf",
   "solution_pdf_url": "https://olimpicos.net/files/naclo/NACLO_2020_2_S18.pdf"
 }

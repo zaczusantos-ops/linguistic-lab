@@ -7,9 +7,7 @@
   "type": "rosetta",
   "difficulty": "Intermediate",
   "source_url": "https://olimpicos.net/naclo/#2016",
-  "round": "Problems",
-  "problem_number": "1",
-  "intro": "Malay is an Austronesian language spoken by the Malay people and people of other ethnic groups who reside in Malaysia (indicated on the map on the next page), southern Thailand, the Philippines, and Singapore. Be- low are eight sentences in Malay, along with their English translations: A1. Translate the following sentences into Malay. a. Beauty is not a gift. b. The rich girl is not a singer. c. His wealth is not for the girl. d. The man is not coming. e. The gift from the singer is not beautiful. a. b. c.",
+  "intro": "Malay is an Austronesian language spoken by the Malay people and people of other ethnic groups who reside in Malaysia (indicated on the map on the next page), southern Thailand, the Philippines, and Singapore. Be- low are eight sentences in Malay, along with their English translations:",
   "corpus": {
     "sourceLabel": "Malay",
     "targetLabel": "English / Gloss",
@@ -64,10 +62,37 @@
   "tasks": [
     {
       "id": "t1",
-      "label": "1",
-      "prompt": "Solve the tasks in the Official Problem PDF and record your rules and translations here."
+      "label": "A1",
+      "prompt": "Translate the following sentences into Malay."
+    },
+    {
+      "id": "t2",
+      "label": "A1.a",
+      "prompt": "Beauty is not a gift."
+    },
+    {
+      "id": "t3",
+      "label": "A1.b",
+      "prompt": "The rich girl is not a singer."
+    },
+    {
+      "id": "t4",
+      "label": "A1.c",
+      "prompt": "His wealth is not for the girl."
+    },
+    {
+      "id": "t5",
+      "label": "A1.d",
+      "prompt": "The man is not coming."
+    },
+    {
+      "id": "t6",
+      "label": "A1.e",
+      "prompt": "The gift from the singer is not beautiful. a. b. c. d. e."
     }
   ],
+  "round": "Problems",
+  "problem_number": "1",
   "pdf_url": "https://olimpicos.net/files/naclo/NACLO_2016_1_Q1.pdf",
   "solution_pdf_url": "https://olimpicos.net/files/naclo/NACLO_2016_1_S1.pdf"
 }

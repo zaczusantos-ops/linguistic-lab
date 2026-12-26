@@ -1,0 +1,137 @@
+{
+  "id": "uklo-archive-2025-r1-9-cherokee",
+  "title": "Cherokee",
+  "olympiad": "UKLO",
+  "year": 2025,
+  "language": "Cherokee",
+  "type": "rosetta",
+  "difficulty": "Advanced",
+  "source_url": "https://www.uklo.org/past-exam-papers/",
+  "intro": "Problem 9. Cherokee (25 marks) Cherokee (natively written ᏣᎳᎩ) is an Iroquoian language, and the native language of the Cherokee people. It is considered endangered, as only around 2,000 of the 450,000 Cherokee citizens are fluent in it, with most of them being over 50. The Cherokee originally lived in what is now the south-eastern United States, but were forcibly displaced between 1830-1850, and now the majority live in Oklahoma. This has led to some differences between the version of Cherokee spoken in the east and the version in Oklahoma – this problem is based on the Oklahoma dialect. Below are some Cherokee verbs with a possible English translation. Although Cherokee is typically written in the native Cherokee syllabary, here, the words have been written in a simplified transcription. Note that v ≈ a in about. EXP indicates that the speaker in some way experienced the event, for example they saw it occur. NXP indicates that they did not experience the event, for example they were not present or it has not actually occurred. Cherokee distinguishes both length and tone on vowels, which interact in intricate ways with verbs – for simplicity, it has not been marked here. They is used here as a gender-neutral singular pronoun.\n\nLanguage family: Iroquoian | Author: Ethan Chi, Simi Hellsten | UKLO official level/mean score: Advanced_ [20%]",
+  "corpus": {
+    "sourceLabel": "Cherokee",
+    "targetLabel": "English / Gloss",
+    "entries": [
+      {
+        "id": "r-1",
+        "source": "hitolikaju",
+        "target": "youSG are forgiving them, right?"
+      },
+      {
+        "id": "r-2",
+        "source": "yvskiskahljv",
+        "target": "if youSG bitEXP me again"
+      },
+      {
+        "id": "r-3",
+        "source": "yikvtolije",
+        "target": "if I forgaveNXP youSG"
+      },
+      {
+        "id": "r-4",
+        "source": "vjvyohlkaju",
+        "target": "I am recognising youPL again, right?"
+      },
+      {
+        "id": "r-5",
+        "source": "skiskahljes",
+        "target": "did youSG biteNXP me?"
+      },
+      {
+        "id": "r-6",
+        "source": "hitolijv",
+        "target": "youSG forgaveEXP them"
+      },
+      {
+        "id": "r-7",
+        "source": "thla yvhiyohljv",
+        "target": "youSG did not recogniseEXP them again"
+      },
+      {
+        "id": "r-8",
+        "source": "kvskahljes",
+        "target": "did I biteNXP youSG ?"
+      },
+      {
+        "id": "r-9",
+        "source": "thla yvjitolikas",
+        "target": "am I not forgiving them again?"
+      },
+      {
+        "id": "r-10",
+        "source": "jiskahlje",
+        "target": "I bitNXP them"
+      },
+      {
+        "id": "r-11",
+        "source": "thla yiskitolika",
+        "target": "youSG are not forgiving me"
+      }
+    ]
+  },
+  "tasks": [
+    {
+      "id": "t1",
+      "label": "Q9.1",
+      "prompt": "Translate the following into English: Q 9.2 Translate into Cherokee:"
+    },
+    {
+      "id": "t2",
+      "label": "Q9.1.1",
+      "prompt": "yijvskahlje"
+    },
+    {
+      "id": "t3",
+      "label": "Q9.1.6",
+      "prompt": "did youSG forgiveNXP them?"
+    },
+    {
+      "id": "t4",
+      "label": "Q9.1.2",
+      "prompt": "thla yijvyohljvs"
+    },
+    {
+      "id": "t5",
+      "label": "Q9.1.7",
+      "prompt": "if I recognisedNXP them again"
+    },
+    {
+      "id": "t6",
+      "label": "Q9.1.3",
+      "prompt": "vhitolikaju"
+    },
+    {
+      "id": "t7",
+      "label": "Q9.1.8",
+      "prompt": "I forgaveEXP youPL again, right?"
+    },
+    {
+      "id": "t8",
+      "label": "Q9.1.4",
+      "prompt": "thla yvkvyohlka"
+    },
+    {
+      "id": "t9",
+      "label": "Q9.1.9",
+      "prompt": "am I not biting youSG again?"
+    },
+    {
+      "id": "t10",
+      "label": "Q9.1.5",
+      "prompt": "yihitolije"
+    },
+    {
+      "id": "t11",
+      "label": "Q9.1.10",
+      "prompt": "if youSG are biting me"
+    }
+  ],
+  "round": "R1 · Advanced",
+  "problem_number": "9",
+  "pdf_url": "https://www.uklo.org/wp-content/uploads/2025/04/2025R1-9-Cherokee.pdf",
+  "solution_pdf_url": "https://www.uklo.org/wp-content/uploads/2025/04/2025R1-9-Cherokee.pdf",
+  "solution": {
+    "notes": "2025 – Round 1\n\n Problem 9. Cherokee Answers\n\n  9.1    1. if I bitNXP youPL                                  4. I am not recognising youSG again\n\n\n         2. did I not recogniseEXP youPL ?                     5. if youSG forgaveNXP them\n\n\n         3. youSG are forgiving them again, right?\n\n\n\n  9.2    6. hi+toli+jes [4]                                    9. thla y+v+kv+skahl+kas [6]\n\n\n         7. y+v+ji+yohl+je [6]                                 10. yi+ski+skahl+ka [5]\n\n\n         8. v+jv+toli+jvju [5]\n\n\n Maximum 46 pts.\nQ 9.1 Max 20. For each: award 4 pts if correct; 3 pts with one mistake; 2 pt with two mistakes; 1 pt\n      with three mistakes. Allow e.g. (brackets) instead of subscripts. Ignore any punctuation – in\n      particular, do not allow only a question mark as indicating a question. A mistake is any of the\n      following:\n     - Missing/extra if, question, negative, right?, again. There may be multiple of these mistakes. E.g.\n       for 1, if I did not biteNXP youPL is a single mistake (extra negative), while did I not biteNXP youPL is three\n       (missing if, extra question, extra negative). Note that right? is a single item, e.g. for 1, both\n       did I biteNXP youPL ? and I bitNXP youPL , right? are both two mistakes (missing if, extra item).\n     - Incorrect/missing tense. Treat missing/extra EXP/NXP as incorrect tense, although do not\n       penalise EXP/NXP placed on the wrong verb, e.g. didEXP I not recognise youPL for 2 is correct. youSG\n       are forgiving or youSG forgave instead of youSG forgaveNXP are both a single mistake.\n        Allow simple present instead of present continuous, e.g. I do not recognise instead of I am not\n        recognising, or youSG forgive instead of youSG are forgiving. Do not allow e.g. I am not recognisingNXP .\n     - Incorrect/missing verb stem. Note that e.g. if I for 1 has 3 mistakes (missing tense, missing\n       verb stem, missing object).\n     - Incorrect subject and/or object. INCORRECT SUBJECT AND OBJECT COUNTS AS A\n       SINGLE MISTAKE. Treat extra/missing SG/PL as incorrect pronoun. E.g. I am forgiving you\n       or you are forgiving them instead of youSG are forgiving them are both a single mistake.\n     - Additional verb or additional pronoun in sentence. E.g. if youSG forgaveNXP them for biting youSG for\n       5 has two mistakes (additional verb, additional pronoun).\nQ 9.2 Max 26. Award 1 pt for each component separated by + in the correct order, ignoring any addi-\n      tional letters. Then for each word, award an extra 1 pt if the answer is completely correct, i.e.\n      all correct components are present in the correct order, and there are no additional components.\n        Note that thla y+ is one component, not two. E.g. for 6, both hitolije and thla kvhijetolikas\n        score 2 pts.\n\n2025 – Round 1\n\nProblem 9. Cherokee Commentary\n   The following suffices for solving the problem, although is very simplified compared to the real\nCherokee verbal system. In particular, there are many morphophonological processes that can result\nin morphemes having very different surface forms in different environments.\n   SLOT -3       SLOT -2           SLOT -1             ROOT5            SLOT +1         SLOT +26\n                               kv = 1SG > 2SG\n                               jv3 = 1SG > 2PL     yohl = recognise   ka = present\n thla yi = not                                                                         s = question\n                 v2 = again    ji = 1SG > 3SG 4     toli = forgive    jv = pastEXP\n…",
+    "answers": {}
+  }
+}

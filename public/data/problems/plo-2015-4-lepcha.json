@@ -7,8 +7,6 @@
   "type": "rosetta",
   "difficulty": "Foundation",
   "source_url": "https://olimpicos.net/plo/#2015",
-  "round": "Junior",
-  "problem_number": "4",
   "intro": "Problem #1: Lepcha (15 marks) Sikkim has 11 official languages, which are listed below in English as well as the Lepcha Script.\n\nNepali ᰍᰬᰎᰦᰧᰜᰶ, Lepcha ᰜᰬᰱᰆᰦ, Sikkimese ᰌᰥᰬᰰᰴᰩᰙᰀᰬᰶ, Tamang ᰊᰦᰴᰕᰦ, Limbu ᰧᰜᰶᰮᰓᰪ, Newar\n\nᰍᰬᰢᰦᰲ, Rai ᰛᰦᰧᰣ, Gurung ᰃᰪᰴᰛᰪ, Magar ᰕᰃᰲ, Sunwar ᰠᰪᰰᰢᰦᰲ, English ᰴᰧᰣᰧᰜᰡ",
   "corpus": {
     "sourceLabel": "Lepcha",
@@ -19,8 +17,20 @@
     {
       "id": "t1",
       "label": "1",
-      "prompt": "Assignment 1: The Lepcha name for one of the above languages does not match its English name. Which one? It is actually written as Drendzongke (dz is pronounced somewhat like the j in jug.) Assignment 2: The Lepcha speakers, who call themselves the Roong haagiit (ᰴᰩᰛ ᰝᰦᰧᰃᰶᰳ), are composed of four main distinct communities: ᰛᰬᰰᰴᰩᰙᰕᰪ, ᰊᰦᰮᰴᰠᰦᰕᰪ, ᰧᰝᰜᰦᰮᰕᰪ, ᰨᰎᰥᰕᰪ Transcribe these four community names into English. Assignment 3:"
+      "prompt": "Assignment 1: The Lepcha name for one of the above languages does not match its English name. Which one? It is actually written as Drendzongke (dz is pronounced somewhat like the j in jug.)"
+    },
+    {
+      "id": "t2",
+      "label": "2",
+      "prompt": "Assignment 2: The Lepcha speakers, who call themselves the Roong haagiit (ᰴᰩᰛ ᰝᰦᰧᰃᰶᰳ), are composed of four main distinct communities: ᰛᰬᰰᰴᰩᰙᰕᰪ, ᰊᰦᰮᰴᰠᰦᰕᰪ, ᰧᰝᰜᰦᰮᰕᰪ, ᰨᰎᰥᰕᰪ Transcribe these four community names into English."
+    },
+    {
+      "id": "t3",
+      "label": "3",
+      "prompt": "Assignment 3: Sikkim boasts of the third highest mountain peak of the world, the Kangchenjunga. Transcribe this name in the Lepcha script, considering the fact that it is pronounced as Kaang-chen-dzong-gaa (means “the five treasures of the high snow” in the Tibetan language). The Lepcha script, used for writing the Lepcha language, is derived from the Tibetan script, and may have some Burmese influence. Around 30 to 50 thousand people speak the Lepcha language,"
     }
   ],
+  "round": "Junior",
+  "problem_number": "4",
   "pdf_url": "https://olimpicos.net/files/plo/PLO_2015_Q4.pdf"
 }

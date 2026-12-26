@@ -7,8 +7,6 @@
   "type": "kibuzi",
   "difficulty": "Olympiad",
   "source_url": "https://olimpicos.net/iol/#2016",
-  "round": "Individual Contest",
-  "problem_number": "2",
   "intro": "Problem 2 (20 points). Here are some words in Luwian written in Roman script and their English translations:\n\nAll of the words above can be written in multiple ways in Luwian Hieroglyphs. In what follows, each word has been written in two possible ways, but in arbitrary order: (!) No additional explanation besides the answers is required, nor will be marked.",
   "corpus": {
     "sourceLabel": "Luwian",
@@ -72,19 +70,31 @@
     {
       "id": "t3",
       "label": "1",
-      "prompt": "tyis;          2.   f4_ Determine which words they are."
+      "prompt": "tyis;"
     },
     {
       "id": "t4",
+      "label": "2",
+      "prompt": "f4_"
+    },
+    {
+      "id": "t5",
+      "label": "5",
+      "prompt": "Determine which words they are."
+    },
+    {
+      "id": "t6",
       "label": "c",
       "prompt": "Brieﬂy explain all the possible functions of the following Luwian symbols:"
     },
     {
-      "id": "t5",
+      "id": "t7",
       "label": "1",
-      "prompt": "´; 2. %; 3. W; 4. t; 5. s; 6. T; 7. 5 △ !    Luwian belongs to the Indo-European family. It was spoken in Asia Minor around 3,000 years ago.                                                                —Tae Hun Lee Individual Contest Problems"
+      "prompt": "´; 2. %; 3. W; 4. t; 5. s; 6. T; 7. 5"
     }
   ],
+  "round": "Individual Contest",
+  "problem_number": "2",
   "pdf_url": "https://olimpicos.net/files/iol/IOL_2016_Q1-5.pdf",
   "solution_pdf_url": "https://olimpicos.net/files/iol/IOL_2016_S1-5.pdf"
 }

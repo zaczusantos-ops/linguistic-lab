@@ -7,8 +7,6 @@
   "type": "rosetta",
   "difficulty": "Intermediate",
   "source_url": "https://olimpicos.net/plo/#2021",
-  "round": "Problems",
-  "problem_number": "5",
   "intro": "Esimbi\n\nHere are two sequences of five numerals written in Esimbi1 . In each sequence, the ratio between each number and the next is the same. Note that this ratio may or may not be different across the two sequences.",
   "corpus": {
     "sourceLabel": "Esimbi",
@@ -50,24 +48,36 @@
     {
       "id": "t1",
       "label": "1",
-      "prompt": "Assignment 1: Find the Hindu-Arabic numerals (i.e. the numbers you usually write) that correspond to the two sequences above. Assignment 2: Following are three expressions in Esimbi, where the blank boxes are placeholders for the missing operators. All three expressions evaluate to the same number, 42."
+      "prompt": "Assignment 1: Find the Hindu-Arabic numerals (i.e. the numbers you usually write) that correspond to the two sequences above."
     },
     {
       "id": "t2",
-      "label": "a",
-      "prompt": "mobuɣu buɣu nə mobuɣu mɔrakpə nə malalə                       makələ"
+      "label": "2",
+      "prompt": "Assignment 2: Following are three expressions in Esimbi, where the blank boxes are placeholders for the missing operators. All three expressions evaluate to the same number, 42."
     },
     {
       "id": "t3",
-      "label": "b",
-      "prompt": "mobuɣu matənə nə kenə                matənə moɲi"
+      "label": "2.a",
+      "prompt": "mobuɣu buɣu nə mobuɣu mɔrakpə nə malalə makələ"
     },
     {
       "id": "t4",
-      "label": "c",
-      "prompt": "mobuɣu mɔrakpə nə kenə                 mərakpə Write 42 in Esimbi numerals. Fill in the missing operators and write the equations in Hindu-Arabic numerals. – Mukund Choudhary and Aparna Gupte Note: Since PLO 2021 Round 1 was held as an online contest, this problem was presented in an obfuscated form, with the real facts about the language modified/omitted. Esimbi is a Tivoid language of southwestern Cameroon. It is also called Isimbi, Simpi, Age, Aage, Bogue"
+      "label": "2.b",
+      "prompt": "mobuɣu matənə nə kenə matənə moɲi"
+    },
+    {
+      "id": "t5",
+      "label": "2.c",
+      "prompt": "mobuɣu mɔrakpə nə kenə mərakpə"
+    },
+    {
+      "id": "t6",
+      "label": "6",
+      "prompt": "Write 42 in Esimbi numerals. Fill in the missing operators and write the equations in Hindu-Arabic numerals. – Mukund Choudhary and Aparna Gupte"
     }
   ],
+  "round": "Problems",
+  "problem_number": "5",
   "pdf_url": "https://olimpicos.net/files/plo/PLO_2021_Q5.pdf",
   "solution_pdf_url": "https://olimpicos.net/files/plo/PLO_2021_S5.pdf"
 }

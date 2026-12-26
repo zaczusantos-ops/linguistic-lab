@@ -4,152 +4,180 @@
   "olympiad": "NACLO",
   "year": 2018,
   "language": "Menya",
-  "type": "kibuzi",
+  "type": "rosetta",
   "difficulty": "Intermediate",
   "source_url": "https://olimpicos.net/naclo/#2018",
-  "round": "Problems",
-  "problem_number": "9",
-  "intro": "Menya is a Papuan language spoken in the Morobe Province of Papua New Guinea. It has the second most speakers of the at least twelve languages that constitute the Angan language family. The data in this problem are presented in the writing system of the language. I1. Each Menya word or phrase in the column on the left below has its English translation somewhere in the column on the right, but these English translations are in scrambled order. On the Answer Sheet, match each Menya entry to its English translation. 17. I2. Translate the words in the following tables into the language indicated. Note that hikŋɑ̈ means ‘lad’ or ‘young man’.",
+  "intro": "Menya is a Papuan language spoken in the Morobe Province of Papua New Guinea. It has the second most speakers of the at least twelve languages that constitute the Angan language family. The data in this problem are presented in the writing system of the language.",
   "corpus": {
     "sourceLabel": "Menya",
-    "targetLabel": "Translations (Scrambled)",
-    "sourceItems": [
+    "targetLabel": "English / Notes",
+    "entries": [
       {
-        "id": "s-1",
-        "text": "Menya"
-      },
-      {
-        "id": "s-2",
-        "text": "ɑi"
-      },
-      {
-        "id": "s-3",
-        "text": "tɑ̈ ŋgɑ"
-      },
-      {
-        "id": "s-4",
-        "text": "yɑ̈ nɑqɑ̈ nɑ̈ ŋɑ̈"
-      },
-      {
-        "id": "s-5",
-        "text": "ymeqɑ̈ wɑ̈ ŋqɑ̈"
-      },
-      {
-        "id": "s-6",
-        "text": "ymeqɑ̈ qokɑ̈"
-      },
-      {
-        "id": "s-7",
-        "text": "13. ɑ̈ mɑqɑ̈ qokɑ̈"
-      },
-      {
-        "id": "s-8",
-        "text": "14. tɑ̈"
-      },
-      {
-        "id": "s-9",
-        "text": "15. i"
-      },
-      {
-        "id": "s-10",
-        "text": "17. i tɑ̈ queqɑ̈ ɑ̈ ŋi?"
-      }
-    ],
-    "targetItems": [
-      {
-        "id": "t-1",
-        "label": "A",
-        "text": "English"
-      },
-      {
-        "id": "t-2",
-        "label": "B",
-        "text": "A. a very large tree"
-      },
-      {
-        "id": "t-3",
-        "label": "C",
-        "text": "B. an important person"
-      },
-      {
-        "id": "t-4",
-        "label": "D",
-        "text": "C. That is whose house?"
-      },
-      {
-        "id": "t-5",
-        "label": "E",
-        "text": "D. The ɑ̈ kewɑ̈ is not a large bird."
-      },
-      {
-        "id": "t-6",
-        "label": "F",
-        "text": "H. a man"
-      },
-      {
-        "id": "t-7",
-        "label": "G",
-        "text": "M. now"
-      },
-      {
-        "id": "t-8",
-        "label": "H",
-        "text": "N. a small child"
-      },
-      {
-        "id": "t-9",
-        "label": "I",
-        "text": "O. a wooden house"
-      },
-      {
-        "id": "t-10",
-        "label": "J",
-        "text": "Q. Fines are big these days."
+        "id": "r-1",
+        "source": "(I) A Menya Puzzle (1/2) [15 points]",
+        "target": ""
       }
     ]
   },
   "tasks": [
     {
       "id": "t1",
-      "label": "1",
-      "prompt": "Translate into Menya:"
+      "label": "I1",
+      "prompt": "Each Menya word or phrase in the column on the left below has its English translation somewhere in the column on the right, but these English translations are in scrambled order. On the Answer Sheet, match each Menya entry to its English translation. Menya English"
     },
     {
       "id": "t2",
-      "label": "a",
-      "prompt": "‘large’"
+      "label": "I1.1",
+      "prompt": "ɑi A. a very large tree"
     },
     {
       "id": "t3",
-      "label": "b",
-      "prompt": "‘a small piece of wood’ or ‘a small stick’"
+      "label": "I1.2",
+      "prompt": "tɑ̈ ŋgɑ B. an important person"
     },
     {
       "id": "t4",
-      "label": "c",
-      "prompt": "‘the boat’"
+      "label": "I1.3",
+      "prompt": "yɑ̈ nɑqɑ̈ nɑ̈ ŋɑ̈ C. That is whose house?"
     },
     {
       "id": "t5",
-      "label": "d",
-      "prompt": "‘a very small bird’ Translate into English:"
+      "label": "I1.4",
+      "prompt": "ymeqɑ̈ wɑ̈ ŋqɑ̈ D. The ɑ̈ kewɑ̈ is not a large bird."
     },
     {
       "id": "t6",
-      "label": "e",
-      "prompt": "ɑŋɑ̈ nɑqɑ̈ nɑ̈ ŋɑ̈"
+      "label": "I1.5",
+      "prompt": "moni nɑqɑ̈ ŋgɑnji E. a Cassava plant"
     },
     {
       "id": "t7",
-      "label": "f",
-      "prompt": "iŋgɑ"
+      "label": "I1.6",
+      "prompt": "ɑ̈ mɑqɑ̈ nɑqɑ̈ F. long ago"
     },
     {
       "id": "t8",
-      "label": "g",
-      "prompt": "hikŋɑ̈ ŋgɑ I3. Within one of the multiword Menya phrases in the data is a single word typically used by Menya speakers to mean ‘a husband.’ Which word is it? I4. Explain your answer by briefly describing how Menya words and phrases are structured."
+      "label": "I1.7",
+      "prompt": "yɑ̈ mbuɑyɑ̈ G. done A Cassava plant"
+    },
+    {
+      "id": "t9",
+      "label": "I1.8",
+      "prompt": "ymeqɑ̈ qokɑ̈ H. a man"
+    },
+    {
+      "id": "t10",
+      "label": "I1.9",
+      "prompt": "ɑ̈ kewi yŋŋɑ̈ nɑqɑ̈ hmɑnji I. I wonder if this is a ship or a boat."
+    },
+    {
+      "id": "t11",
+      "label": "I1.10",
+      "prompt": "ɑiŋgɑ J. that"
+    },
+    {
+      "id": "t12",
+      "label": "I1.11",
+      "prompt": "yɑ̈ ɑŋɑ̈ K. a sweet potato"
+    },
+    {
+      "id": "t13",
+      "label": "I1.12",
+      "prompt": "buɑyɑ̈ L. this"
+    },
+    {
+      "id": "t14",
+      "label": "I1.13",
+      "prompt": "ɑ̈ mɑqɑ̈ qokɑ̈ M. now"
+    },
+    {
+      "id": "t15",
+      "label": "I1.14",
+      "prompt": "tɑ̈ N. a small child"
+    },
+    {
+      "id": "t16",
+      "label": "I1.15",
+      "prompt": "i O. a wooden house"
+    },
+    {
+      "id": "t17",
+      "label": "I1.16",
+      "prompt": "tɑ̈ sipqɑ̈ ti botqɑ̈ ɑ̈ witɑ̈ ti P. a son"
+    },
+    {
+      "id": "t18",
+      "label": "I1.17",
+      "prompt": "i tɑ̈ queqɑ̈ ɑ̈ ŋi? Q. Fines are big these days."
+    },
+    {
+      "id": "t19",
+      "label": "I1.15",
+      "prompt": "16."
+    },
+    {
+      "id": "t20",
+      "label": "21",
+      "prompt": "17."
+    },
+    {
+      "id": "t21",
+      "label": "I2",
+      "prompt": "Translate the words in the following tables into the language indicated. Note that hikŋɑ̈ means ‘lad’ or ‘young man’."
+    },
+    {
+      "id": "t22",
+      "label": "23",
+      "prompt": "Translate into Menya:"
+    },
+    {
+      "id": "t23",
+      "label": "I2.a",
+      "prompt": "‘large’"
+    },
+    {
+      "id": "t24",
+      "label": "I2.b",
+      "prompt": "‘a small piece of wood’ or ‘a small stick’"
+    },
+    {
+      "id": "t25",
+      "label": "I2.c",
+      "prompt": "‘the boat’"
+    },
+    {
+      "id": "t26",
+      "label": "I2.d",
+      "prompt": "‘a very small bird’ Translate into English:"
+    },
+    {
+      "id": "t27",
+      "label": "I2.e",
+      "prompt": "ɑŋɑ̈ nɑqɑ̈ nɑ̈ ŋɑ̈"
+    },
+    {
+      "id": "t28",
+      "label": "I2.f",
+      "prompt": "iŋgɑ"
+    },
+    {
+      "id": "t29",
+      "label": "I2.g",
+      "prompt": "hikŋɑ̈ ŋgɑ"
+    },
+    {
+      "id": "t30",
+      "label": "I3",
+      "prompt": "Within one of the multiword Menya phrases in the data is a single word typically used by Menya speakers to mean ‘a husband.’ Which word is it?"
+    },
+    {
+      "id": "t31",
+      "label": "I4",
+      "prompt": "Explain your answer by briefly describing how Menya words and phrases are structured."
     }
   ],
+  "round": "Problems",
+  "problem_number": "9",
   "pdf_url": "https://olimpicos.net/files/naclo/NACLO_2018_2_Q9.pdf",
   "solution_pdf_url": "https://olimpicos.net/files/naclo/NACLO_2018_2_S9.pdf"
 }

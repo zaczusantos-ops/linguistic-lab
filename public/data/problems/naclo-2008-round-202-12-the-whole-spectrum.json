@@ -4,185 +4,48 @@
   "olympiad": "NACLO",
   "year": 2008,
   "language": "The Whole Spectrum",
-  "type": "rosetta",
+  "type": "numerals",
   "difficulty": "Intermediate",
   "source_url": "https://olimpicos.net/naclo/#2008",
-  "round": "Problems",
-  "problem_number": "12",
-  "intro": "( 20 points ) Background The sounds of human speech (and indeed all sounds) travel through the air in waves, some of which your ear detects as sounds. These waves can be analyzed (by a mathematical technique called “Fourier analysis”) into combinations of basic (“sinusoidal”) waves whose most impor- tant properties are “frequency” and “amplitude.” One sound may comprise many such basic waves, and a basic wave of the same frequency or amplitude may appear in many sounds. Lin- guists sometimes display this analysis on a diagram called a spectrogram: the resulting sine waves' frequencies are plotted vertically (with greater amplitude indicated by darker points) and the time horizontally. Data A sequence of spectrograms produced using the computer software “Praat” is shown in the fol-",
+  "intro": "( 20 points )\n\nBackground The sounds of human speech (and indeed all sounds) travel through the air in waves, some of which your ear detects as sounds. These waves can be analyzed (by a mathematical technique called “Fourier analysis”) into combinations of basic (“sinusoidal”) waves whose most impor- tant properties are “frequency” and “amplitude.” One sound may comprise many such basic waves, and a basic wave of the same frequency or amplitude may appear in many sounds. Lin- guists sometimes display this analysis on a diagram called a spectrogram: the resulting sine waves' frequencies are plotted vertically (with greater amplitude indicated by darker points) and the time horizontally.\n\nData A sequence of spectrograms produced using the computer software “Praat” is shown in the fol- lowing pages. The first 12 are each labeled with an English word, which is shown in the spec- trogram. The following words are given:\n\nsash, lamb, knee, sheesh, soup, pang, loose, (the letter) e, mice, ice, coo, shine\n\nThe last four spectrograms each show one of the following eight words:\n\nlouse, lass, lease, lice, pass, ash, sheep, lack",
   "corpus": {
-    "sourceLabel": "The Whole Spectrum",
-    "targetLabel": "English / Gloss",
-    "entries": [
-      {
-        "id": "r-1",
-        "source": "YOUR NAME:",
-        "target": "REGISTRATION #:"
-      },
-      {
-        "id": "r-2",
-        "source": "YOUR NAME:",
-        "target": "REGISTRATION #:"
-      },
-      {
-        "id": "r-3",
-        "source": "YOUR NAME:",
-        "target": "REGISTRATION #:"
-      },
-      {
-        "id": "r-4",
-        "source": "5000",
-        "target": "5000"
-      },
-      {
-        "id": "r-5",
-        "source": "0",
-        "target": "0"
-      },
-      {
-        "id": "r-6",
-        "source": "Time (s)",
-        "target": "Time (s)"
-      },
-      {
-        "id": "r-7",
-        "source": "Spectrogram 1: “Sash”",
-        "target": "Spectrogram 2: “Lamb”"
-      },
-      {
-        "id": "r-8",
-        "source": "5000",
-        "target": "5000"
-      },
-      {
-        "id": "r-9",
-        "source": "0",
-        "target": "0"
-      },
-      {
-        "id": "r-10",
-        "source": "Time (s)",
-        "target": "Time (s)"
-      },
-      {
-        "id": "r-11",
-        "source": "Spectrogram 3: “Knee”",
-        "target": "Spectrogram 4: “Sheesh”"
-      },
-      {
-        "id": "r-12",
-        "source": "0",
-        "target": "0"
-      },
-      {
-        "id": "r-13",
-        "source": "Time (s)",
-        "target": "Time (s)"
-      },
-      {
-        "id": "r-14",
-        "source": "Spectrogram 5: “Soup”",
-        "target": "5000"
-      },
-      {
-        "id": "r-15",
-        "source": "0",
-        "target": "0"
-      },
-      {
-        "id": "r-16",
-        "source": "Time (s)",
-        "target": "Time (s)"
-      },
-      {
-        "id": "r-17",
-        "source": "Spectrogram 7: “Loose”",
-        "target": "Spectrogram 8: (the letter) `e’"
-      },
-      {
-        "id": "r-18",
-        "source": "YOUR NAME:",
-        "target": "REGISTRATION #:"
-      },
-      {
-        "id": "r-19",
-        "source": "5000",
-        "target": "5000"
-      },
-      {
-        "id": "r-20",
-        "source": "0",
-        "target": "0"
-      },
-      {
-        "id": "r-21",
-        "source": "Time (s)",
-        "target": "Time (s)"
-      },
-      {
-        "id": "r-22",
-        "source": "Spectrogram 9: “Mice”",
-        "target": "Spectrogram 10: “Ice”"
-      },
-      {
-        "id": "r-23",
-        "source": "5000",
-        "target": "5000"
-      },
-      {
-        "id": "r-24",
-        "source": "0",
-        "target": "0"
-      },
-      {
-        "id": "r-25",
-        "source": "Time (s)",
-        "target": "Time (s)"
-      },
-      {
-        "id": "r-26",
-        "source": "Spectrogram 11: “Coo”",
-        "target": "Spectrogram 12: “Shine”"
-      },
-      {
-        "id": "r-27",
-        "source": "0",
-        "target": "0"
-      },
-      {
-        "id": "r-28",
-        "source": "Time (s)",
-        "target": "Time (s)"
-      },
-      {
-        "id": "r-29",
-        "source": "Spectrogram 13",
-        "target": "Spectrogram 14"
-      },
-      {
-        "id": "r-30",
-        "source": "0",
-        "target": "0"
-      },
-      {
-        "id": "r-31",
-        "source": "Time (s)",
-        "target": "Time (s)"
-      },
-      {
-        "id": "r-32",
-        "source": "Spectrogram 15",
-        "target": "Spectrogram 16"
-      }
-    ]
+    "kind": "list",
+    "entries": []
   },
   "tasks": [
     {
       "id": "t1",
-      "label": "1",
-      "prompt": "Solve the tasks in the Official Problem PDF and record your rules and translations here."
+      "label": "L1",
+      "prompt": "What words are shown in the last four spectrograms? You may give up to two answers on each; if you give two, you will be given half credit if either of them is correct."
+    },
+    {
+      "id": "t2",
+      "label": "13",
+      "prompt": "______________ (14) ______________ (15) ______________ (16) ______________"
+    },
+    {
+      "id": "t3",
+      "label": "L2",
+      "prompt": "For each of the three most significant sounds in ``sash,'' mark an interval corresponding to the duration of that sound. You should mark each interval by a horizontal line drawn above the spectrogram over all parts of the spectrogram affected by that sound. If you make other mark- ings on the spectrogram, clearly indicate where each of the three requested intervals starts and ends."
+    },
+    {
+      "id": "t4",
+      "label": "L3",
+      "prompt": "Do the same for ``lamb.''"
+    },
+    {
+      "id": "t5",
+      "label": "L4",
+      "prompt": "Explain your reasoning for G1."
+    },
+    {
+      "id": "t6",
+      "label": "L5",
+      "prompt": "Discuss the correspondence between the English spellings of the given 12 words and their spectrograms. In particular, some letters' sounds affect longer intervals in the spectrograms than others do. Which letters and sounds affect the longest intervals? Do adjacent sounds' af- fected intervals overlap, and if so, how? Are there any letters that correspond to no interval at all, and which letters? Conversely, are there any distinct sounds on the spectrograms that corre-"
     }
   ],
+  "round": "Problems",
+  "problem_number": "12",
   "pdf_url": "https://olimpicos.net/files/naclo/NACLO_2008_2_Q12.pdf",
   "solution_pdf_url": "https://olimpicos.net/files/naclo/NACLO_2008_2_S12.pdf"
 }

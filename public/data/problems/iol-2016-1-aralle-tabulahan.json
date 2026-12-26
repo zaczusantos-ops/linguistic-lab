@@ -7,9 +7,7 @@
   "type": "rosetta",
   "difficulty": "Olympiad",
   "source_url": "https://olimpicos.net/iol/#2016",
-  "round": "Individual Contest",
-  "problem_number": "1",
-  "intro": "Problem 1 (20 points). A linguist came to Salu Leang (Sulawesi) to study the Aralle- Tabulahan language. He visited various hamlets of Salu Leang (see the map1 ) and asked local residents: Umba laungngola? ‘Where are you going?’\n\nMap of the hamlets of Salu Leang north\n\n? Numbers represent relative height. The arrow shows the stream direction. The names of the hamlets are authentic, the map is not. Individual Contest Problems",
+  "intro": "Problem 1 (20 points). A linguist came to Salu Leang (Sulawesi) to study the Aralle- Tabulahan language. He visited various hamlets of Salu Leang (see the map1 ) and asked local residents: Umba laungngola? ‘Where are you going?’\n\nMap of the hamlets of Salu Leang north\n\n? Numbers represent relative height. The arrow shows the stream direction. The names of the hamlets are authentic, the map is not. Individual Contest Problems Below are the answers he got. There are gaps in some of them. – Lamaoä’        1   di Palempang.             – Lamaoä’      8    di Kota.",
   "corpus": {
     "sourceLabel": "Aralle-Tabulahan",
     "targetLabel": "English / Gloss",
@@ -170,9 +168,11 @@
     {
       "id": "t1",
       "label": "1",
-      "prompt": "Fill in the gaps. △ !   Aralle-Tabulahan belongs to the Austronesian family. It is spoken by approx. 12,000 people in Indonesia.                                                 —Ksenia Gilyarova Individual Contest Problems"
+      "prompt": "Fill in the gaps."
     }
   ],
+  "round": "Individual Contest",
+  "problem_number": "1",
   "pdf_url": "https://olimpicos.net/files/iol/IOL_2016_Q1-5.pdf",
   "solution_pdf_url": "https://olimpicos.net/files/iol/IOL_2016_S1-5.pdf"
 }

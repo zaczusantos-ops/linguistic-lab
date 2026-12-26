@@ -5,11 +5,9 @@
   "year": 2022,
   "language": "Taos",
   "type": "rosetta",
-  "difficulty": "Intermediate",
-  "source_url": "https://olimpicos.net/uklo/#2022",
-  "round": "Problems",
-  "problem_number": "5",
-  "intro": "Your name:\n\nThe UK Linguistics Olympiad 2022 - Round 2\n\nProblem 5. Taos (25 marks) Taos is a Tanoan language spoken by about 800 people in New Mexico. Below are some sentences in Taos and their English translations. Note that ą, ę, į, ǫ and ų are nasal vowels, while p’, t’ and y are consonants. Taos is a tonal language, but here tones have been omitted for simplicity. Note also that here “deer” is used exclusively to refer to one deer, while “deers” is used to refer to multiple deers.",
+  "difficulty": "Olympiad",
+  "source_url": "https://www.uklo.org/past-exam-papers/",
+  "intro": "Problem 5. Taos (25 marks) Taos is a Tanoan language spoken by about 800 people in New Mexico. Below are some sentences in Taos and their English translations. Note that ą, ę, į, ǫ and ų are nasal vowels, while p’, t’ and y are consonants. Taos is a tonal language, but here tones have been omitted for simplicity. Note also that here “deer” is used exclusively to refer to one deer, while “deers” is used to refer to multiple deers.\n\nLanguage family: Kiowa-Tanoan | Author: Simi Hellsten | UKLO official level/mean score: Round 2 [24%]",
   "corpus": {
     "sourceLabel": "Taos",
     "targetLabel": "English / Gloss",
@@ -79,10 +77,66 @@
   "tasks": [
     {
       "id": "t1",
-      "label": "1",
-      "prompt": "Solve the tasks in the Official Problem PDF and record your rules and translations here."
+      "label": "5.1",
+      "prompt": "Translate the following into English:"
+    },
+    {
+      "id": "t2",
+      "label": "a",
+      "prompt": "imt'oynemą iwhųmų"
+    },
+    {
+      "id": "t3",
+      "label": "b",
+      "prompt": "ąpęna kamąt'ę"
+    },
+    {
+      "id": "t4",
+      "label": "c",
+      "prompt": "ąwhųne ipit'oymąt'ę"
+    },
+    {
+      "id": "t5",
+      "label": "d",
+      "prompt": "p'įwnemą ipipęxi"
+    },
+    {
+      "id": "t6",
+      "label": "5.2",
+      "prompt": "Translate the following into Taos:"
+    },
+    {
+      "id": "t7",
+      "label": "a",
+      "prompt": "Your sparrows waited for the mothers."
+    },
+    {
+      "id": "t8",
+      "label": "b",
+      "prompt": "The heads saw the blanket."
+    },
+    {
+      "id": "t9",
+      "label": "c",
+      "prompt": "Our eyes saw the heads."
+    },
+    {
+      "id": "t10",
+      "label": "d",
+      "prompt": "Their deer waited for the brother."
+    },
+    {
+      "id": "t11",
+      "label": "5.3",
+      "prompt": "Explain your solution. NB: some of the Taos sentences above would be considered odd by a native Taos speaker, who would use a passive consstruction instead. For simplicity, an active construction has been used here in all cases."
     }
   ],
-  "pdf_url": "https://olimpicos.net/files/uklo/UKLO_2022_2_Q5.pdf",
-  "solution_pdf_url": "https://olimpicos.net/files/uklo/UKLO_2022_2_S5.pdf"
+  "round": "R2 · Round 2",
+  "problem_number": "5",
+  "pdf_url": "https://www.uklo.org/wp-content/uploads/2022/05/2022_R2_5_Taos.pdf",
+  "solution_pdf_url": "https://olimpicos.net/files/uklo/UKLO_2022_2_S5.pdf",
+  "solution": {
+    "notes": "Your name:\n\n                The UK Linguistics Olympiad 2022 - Round 2\n\nSolution and marking.\nScoring: (max 46)\n5.1 Max 8 – In each region separated by +, award 1 point if correct.\n5.2 Max 12 – For each answer: award 3 points if all correct, 2 points if one mistake, 1 point if two mistakes\nOR one word correct (even with the other having more than 2 mistake).\n\n Q 5.1    (a) Their people + saw the cedars.\n\n\n          (b) His deer + hit the mother.\n\n\n          (c) His cedars + hit the people.\n\n\n          (d) The sparrows + waited for the deers.\n\n\n Q 5.2    (a) kąmp'įwnemą ipikaxi\n\n          (b) p'ine ipikimų\n\n          (c) kiwcine iwp'imų\n\n          (d) ipęna p'ǫyxi\n\n\n5.3 Max 26 – Broken down as follows:\n      Syntax: 4\n      Possession marking: 4\n      Class agreement: 8\n      Verb agreement: 10\n\nYour name:\n\n               The UK Linguistics Olympiad 2022 - Round 2\n\n\n\nCommentary\n   •   Nouns are classified by number, animacy and class.\n           o Animate nouns are ka mother, pę deer, p'įw sparrow, p'ǫy brother, t'oy person.\n           o Inanimate nouns are ci eye, hų cedar, ki blanket, p’i head.\n           o Class is decided as follows:\n                                 Singular Plural\n                   Animate       A        B\n                   Inanimate B            C\n   •   A subject noun is then structured as follows:\n        POSSESSOR CLASS PREFIX                       STEM                CLASS SUFFIX\n        None: Ø       Not possessed: Ø                                   Class A: na\n        1p: ki        Class A: Ø                                         Class B: nemą\n        2s: ką        Class B: m                                         Class C: ne\n        3s: ą         Class C: w\n        3p: i\n\n   •   The verb agrees for the number of the subject, and the class of the object.\n   •   The verb is structured as follows.\n        AGREEMENT PREFIX                OBJECT                        STEM\n        Sg > A: Ø                                                     saw: mų\n        Sg > B: i                                                     hit: mąt'ę\n        (Sg > C: u)                                                   waited for: xi\n        Pl > A: i\n        Pl > B: ipi\n        Pl > C: iw\n\n\n   •   Note that some inanimate nouns take Class A in the singular, or take -ną for -nemą but these do not\n       feature in the problem.\nSources:\nAn Outline of Taos Grammar, George Trager, in Linguistic structures of native America\nTaos II: Pronominal Reference, George Trager\nTaos IV: Morphemics, Syntax, Semology in Nouns and in Pronominal Reference, George Trager",
+    "answers": {}
+  }
 }

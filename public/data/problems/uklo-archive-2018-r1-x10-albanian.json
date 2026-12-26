@@ -1,0 +1,202 @@
+{
+  "id": "uklo-archive-2018-r1-x10-albanian",
+  "title": "Albanian",
+  "olympiad": "UKLO",
+  "year": 2018,
+  "language": "Albanian",
+  "type": "kibuzi",
+  "difficulty": "Advanced",
+  "source_url": "https://www.uklo.org/past-exam-papers/",
+  "intro": "Problem 10. Tirana tourist You are visiting a town close to the Albanian capital Tirana. The man at the information centre gives you a map with a key to its symbols1; these are shown below. He also gives you some information about the places on it. You are both looking at the map from the same perspective, as it is shown here, so (for example) a dentist is in front of the mosque, behind the market, to the left of the barbershop, and to the right of the cafe. Note that the man only comments on buildings that are immediate neighbors (perhaps across a street); for example, he might say that the bakery is to the left of the market, but he would not say that the bakery is to the left of the butcher even though that is technically true. Also, he does not talk about diagonal neighbors, so for example he would not say anything about the butcher’s relationship to the dentist.\n\nThe only problem is that the man only speaks Albanian. Here’s what he says:\n\nLanguage family: Indo-European | Author: Ali Sharman | UKLO official level/mean score: Advanced_ [16%]",
+  "corpus": {
+    "sourceLabel": "Albanian",
+    "targetLabel": "Translations (Scrambled)",
+    "sourceItems": [
+      {
+        "id": "s-1",
+        "text": ""
+      },
+      {
+        "id": "s-2",
+        "text": ""
+      },
+      {
+        "id": "s-3",
+        "text": ""
+      },
+      {
+        "id": "s-4",
+        "text": ""
+      },
+      {
+        "id": "s-5",
+        "text": ""
+      },
+      {
+        "id": "s-6",
+        "text": ""
+      },
+      {
+        "id": "s-7",
+        "text": ""
+      }
+    ],
+    "targetItems": [
+      {
+        "id": "t-1",
+        "label": "A",
+        "text": "Kafeneja është ndërmjet kishës dhe furrës dhe majtas nga dhëmbëtarit."
+      },
+      {
+        "id": "t-2",
+        "label": "B",
+        "text": "Bashkia e qytetit është ndërmjet kishës dhe xhamisë."
+      },
+      {
+        "id": "t-3",
+        "label": "C",
+        "text": "Dhëmbëtari është majtas nga floktorit dhe para xhamisë."
+      },
+      {
+        "id": "t-4",
+        "label": "D",
+        "text": "Dyqani është para dhëmbëtarit dhe majtas nga mishtorja."
+      },
+      {
+        "id": "t-5",
+        "label": "E",
+        "text": "Mishtorja është pas ëmbëlsirës."
+      },
+      {
+        "id": "t-6",
+        "label": "F",
+        "text": "Kopsht është djathtas nga xhamia dhe para maleve."
+      },
+      {
+        "id": "t-7",
+        "label": "G",
+        "text": "Sheshi lojërash është djathtas nga ëmbëlsira."
+      }
+    ]
+  },
+  "tasks": [
+    {
+      "id": "t1",
+      "label": "Q.10.1",
+      "prompt": "Here are 14 places named in Albanian. On your answer sheet, match their numbers (1-14) with the letters (A-N) for their English equivalents in the key."
+    },
+    {
+      "id": "t2",
+      "label": "Q.10.1.1",
+      "prompt": "Bashkia e qytetit"
+    },
+    {
+      "id": "t3",
+      "label": "Q.10.1.2",
+      "prompt": "Dhëmbëtar"
+    },
+    {
+      "id": "t4",
+      "label": "Q.10.1.3",
+      "prompt": "Ëmbëlsirë"
+    },
+    {
+      "id": "t5",
+      "label": "Q.10.1.4",
+      "prompt": "Furrë"
+    },
+    {
+      "id": "t6",
+      "label": "Q.10.1.5",
+      "prompt": "Kafene"
+    },
+    {
+      "id": "t7",
+      "label": "Q.10.1.6",
+      "prompt": "Mishtore"
+    },
+    {
+      "id": "t8",
+      "label": "Q.10.1.7",
+      "prompt": "Kishë"
+    },
+    {
+      "id": "t9",
+      "label": "Q.10.1.8",
+      "prompt": "Kopsht"
+    },
+    {
+      "id": "t10",
+      "label": "Q.10.1.9",
+      "prompt": "Male"
+    },
+    {
+      "id": "t11",
+      "label": "Q.10.1.10",
+      "prompt": "Floktor"
+    },
+    {
+      "id": "t12",
+      "label": "Q.10.1.11",
+      "prompt": "Shesh lojërash"
+    },
+    {
+      "id": "t13",
+      "label": "Q.10.1.12",
+      "prompt": "Dyqan"
+    },
+    {
+      "id": "t14",
+      "label": "Q.10.1.13",
+      "prompt": "Varrezë"
+    },
+    {
+      "id": "t15",
+      "label": "Q.10.1.14",
+      "prompt": "Xhami"
+    },
+    {
+      "id": "t16",
+      "label": "Q.10.2",
+      "prompt": "You receive the following directions for a tour (Hint: The tour goes along roads and through locations):  Filloni në cep të rrugëve rruga e Durrësit dhe rruga I. Kadare.  Shkoni drejt në rrugën e Durrësit në vendin e pestë në të majtë (në fund të rrugës).  Shkoni nëpër varrezën.  Kthehuni majtas në rrugën Fortuzi. Kafeneja është vendi i parë në të djathtë.  Shkoni në vendin e tretë në të djathtë.  Shkoni nëpër floktorin dhe kthehuni djathtas.  Shkoni në vendin e dytë në të djathtë."
+    },
+    {
+      "id": "t17",
+      "label": "Q.10.3",
+      "prompt": "You want to invite all of the new people you have met to go to the café. You know that they all live on Rruga Butrinti but you aren’t sure who lives in which house. You go to the corner of Bulevard Nënë Tereza and Rruga Butrinti to ask for directions. A lady there tells you the following while pointing up the road:  Drita jeton në shtëpinë e dytë në të majtë.  Kustrimi jeton në shtëpinë e pestë në të majtë.  Lindita jeton në shtëpinë e katërt në të djathtë."
+    },
+    {
+      "id": "t18",
+      "label": "18",
+      "prompt": "Write in the correct house number beside each of the five names listed in your answer sheet. Answer sheet"
+    },
+    {
+      "id": "t19",
+      "label": "Q.10.1",
+      "prompt": "Q.10.1."
+    },
+    {
+      "id": "t20",
+      "label": "Q.10.1",
+      "prompt": "1 2 3 4 5 6 7 8 9 10 11 12 13 14"
+    },
+    {
+      "id": "t21",
+      "label": "Q.10.2",
+      "prompt": "Q.10.2."
+    },
+    {
+      "id": "t22",
+      "label": "Q.10.3",
+      "prompt": "name Drita Kustrim Lindita Sokol Valbon house number"
+    }
+  ],
+  "round": "R1 · Advanced",
+  "problem_number": "x10",
+  "pdf_url": "https://www.uklo.org/wp-content/uploads/2022/05/2018_10-Albanian.pdf",
+  "solution_pdf_url": "https://www.uklo.org/wp-content/uploads/2022/05/2018_10-Albanian.pdf",
+  "solution": {
+    "notes": "Your name:\n\nThe UK Linguistics Olympiad 2018\nSolution and marking.\nScoring (max 22)\n\n     Q.10.1. 1 point for each correct letter (max 14).\n     Q.10.2. 3 points for a correct answer (max 3).\n     Q.10.3. 1 point for each correct number (max 5).\n\n\n\n    Q.10.1. 1      2      3     4      5     6      7      8         9   10     11    12     13        14\n\n             G     H      J     A      D     C      F      I         M   B      N     K      E         L\n\n    Q.10.2. playground\n\n    Q.10.3. name               Drita          Kustrim          Lindita        Sokol        Valbon\n\n             house number      114            120              117            111          116\n\n\n\n\nCommentary\nHere are the Albanian sentences with their English translations (courtesy of Google Translate with\nsome human intervention):\n\n         Kafeneja është ndërmjet kishës dhe furrës dhe majtas nga dhëmbëtarit.\n              a. The cafe is between the church and the oven and left by the dentist.\n         Bashkia e qytetit është ndërmjet kishës dhe xhamisë.\n              a. The city hall is between the church and the mosque.\n         Dhëmbëtari është majtas nga floktorit dhe para xhamisë.\n              a. The dentist is left by the hairdresser and before the mosque.\n         Dyqani është para dhëmbëtarit dhe majtas nga mishtorja.\n              a. The shop is in front of the dagger and left by the butcher.\n         Mishtorja është pas ëmbëlsirës.\n              a. The butcher is after the pastrycook.\n         Kopsht është djathtas nga xhamia dhe para maleve.\n              a. The garden is right by the mosque and in front of the mountains.\n         Sheshi lojërash është djathtas nga ëmbëlsira.\n              a. The playground is right of the pastrycook.\n\n\n         Filloni në cep të rrugëve rruga e Durrësit dhe rruga I. Kadare.\n               o Start at the corner of the street of Durrës and street I. Kadare\n         Shkoni drejt në rrugën e Durrësit në vendin e pestë në të majtë (në fund të rrugës).\n               o Go straight on the road to Durrës in the fifth place on the left (at the end of the\n                   street)\n         Shkoni nëpër varrezën.\n               o Go through the cemetery\n         Kthehuni majtas në rrugën Fortuzi. Kafeneja është vendi i parë në të djathtë.\n\nYour name:\n\nThe UK Linguistics Olympiad 2018\n            o Turn left onto Fortuzi Street. The cafe is the first place on the right.\n       Shkoni në vendin e tretë në të djathtë.\n            o Go to the third place on the right.\n       Shkoni nëpër floktorin dhe kthehuni djathtas.\n            o Go through (?) the hairdresser’s and turn right.\n       Shkoni në vendin e dytë në të djathtë.\n            o Go to the second place on the right.\n       Mos shkoni nëpër kafenen.\n            o Do not go to the cafe.\n       Kthehuni prapa dhe kaloni bulevardin Nënë Tereza.\n            o Turn back and cross the Mother Teresa boulevard.\n       Dyqani është vendi i parë në të djathtë. Floktori është vendi i dytë në të majtë.\n            o The store is the first place on the right. The hairdresser is the second place on the\n                left.\n       Shkoni deri në fund të rrugës.\n            o Go to the end of the road.\n       Kthehuni djathtas.\n            o Turn right.\n\n\n   Drita jeton në shtëpinë e dytë në të majtë.\n        o Drita (the light) lives in the second house on the left.\n   Kustrimi jeton në shtëpinë e pestë në të majtë.\n        o Kustrimi lives in the fifth house on the left.\n   Lindita jeton në shtëpinë e katërt në të djathtë.\n…",
+    "answers": {}
+  }
+}

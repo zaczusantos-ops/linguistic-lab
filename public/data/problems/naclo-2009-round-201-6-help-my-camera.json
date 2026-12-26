@@ -7,77 +7,31 @@
   "type": "rosetta",
   "difficulty": "Intermediate",
   "source_url": "https://olimpicos.net/naclo/#2009",
-  "round": "Problems",
-  "problem_number": "6",
-  "intro": "(5 points) In the following dialogues, the computer is misunderstanding the human because it is misinterpreting certain words or phrases: Example 1 Human: There's this restaurant on Bancroft that's supposed to be really good that I heard about from my mother. Can you help me find it? Computer: Where did you last see your mother? Example 2 Human: My friend is looking for information about on-line movie databases. What should I tell him? Computer: You can tell movie databases about movies that you have seen. Example 3",
+  "intro": "(5 points)\n\nIn the following dialogues, the computer is misunderstanding the human because it is misinterpreting certain words or phrases: Example 1 Human: There's this restaurant on Bancroft that's supposed to be really good that I heard about from my mother. Can you help me find it? Computer: Where did you last see your mother?\n\nExample 2 Human: My friend is looking for information about on-line movie databases. What should I tell him? Computer: You can tell movie databases about movies that you have seen.\n\nExample 3 Human: My parents are having a hard time choosing a new digital camera. How can I help them? Computer: I’m afraid I don’t understand your question. People don't help cameras.",
   "corpus": {
     "sourceLabel": "Help my camera!",
     "targetLabel": "English / Notes",
-    "entries": [
-      {
-        "id": "r-1",
-        "source": "YOUR NAME:                                                    REGISTRATION #:",
-        "target": ""
-      },
-      {
-        "id": "r-2",
-        "source": "(F) Help my camera! (1/1)",
-        "target": ""
-      },
-      {
-        "id": "r-3",
-        "source": "Human: My parents are having a hard time choosing a new digital",
-        "target": ""
-      },
-      {
-        "id": "r-4",
-        "source": "camera. How can I help them?",
-        "target": ""
-      },
-      {
-        "id": "r-5",
-        "source": "Computer: I’m afraid I don’t understand your question. People don't help",
-        "target": ""
-      },
-      {
-        "id": "r-6",
-        "source": "cameras.",
-        "target": ""
-      },
-      {
-        "id": "r-7",
-        "source": "F1. What are the words (or phrases) that the computer is misinterpreting?",
-        "target": ""
-      },
-      {
-        "id": "r-8",
-        "source": "Ex1: _____________         Ex2: ____________              Ex3: _____________",
-        "target": ""
-      },
-      {
-        "id": "r-9",
-        "source": "F2. What rule is the computer using to interpret those words (or phrases)?",
-        "target": ""
-      },
-      {
-        "id": "r-10",
-        "source": "F3. Give a better rule that would make the computer interpret the words (or phrases)",
-        "target": ""
-      },
-      {
-        "id": "r-11",
-        "source": "correctly in these examples.",
-        "target": ""
-      }
-    ]
+    "entries": []
   },
   "tasks": [
     {
       "id": "t1",
-      "label": "1",
-      "prompt": "Solve the tasks in the Official Problem PDF and record your rules and translations here."
+      "label": "F1",
+      "prompt": "What are the words (or phrases) that the computer is misinterpreting? Ex1: _____________ Ex2: ____________ Ex3: _____________"
+    },
+    {
+      "id": "t2",
+      "label": "F2",
+      "prompt": "What rule is the computer using to interpret those words (or phrases)?"
+    },
+    {
+      "id": "t3",
+      "label": "F3",
+      "prompt": "Give a better rule that would make the computer interpret the words (or phrases) correctly in these examples."
     }
   ],
+  "round": "Problems",
+  "problem_number": "6",
   "pdf_url": "https://olimpicos.net/files/naclo/NACLO_2009_1_Q6.pdf",
   "solution_pdf_url": "https://olimpicos.net/files/naclo/NACLO_2009_1_S6.pdf"
 }

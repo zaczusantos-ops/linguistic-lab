@@ -7,9 +7,7 @@
   "type": "kibuzi",
   "difficulty": "Intermediate",
   "source_url": "https://olimpicos.net/naclo/#2022",
-  "round": "Problems",
-  "problem_number": "11",
-  "intro": "Wik-Mungkan (literally: \"to swallow one's words\") is a Paman language spoken in Queensland, Australia, by around 1,650 Wik-Mungkan people. On the left below are Wik-Mungkan words and phrases. On the right are their English translations, in a scrambled order. K1. Determine the correct correspondences. In each box, write the letter of the English word/phrase that corresponds to the Wik-Mungkan word/phrase of that number.",
+  "intro": "Wik-Mungkan (literally: \"to swallow one's words\") is a Paman language spoken in Queensland, Australia, by around 1,650 Wik-Mungkan people. On the left below are Wik-Mungkan words and phrases. On the right are their English translations, in a scrambled order.",
   "corpus": {
     "sourceLabel": "A Tough Word to Swallow",
     "targetLabel": "Translations (Scrambled)",
@@ -228,10 +226,32 @@
   "tasks": [
     {
       "id": "t1",
-      "label": "1",
-      "prompt": "Solve the tasks in the Official Problem PDF and record your rules and translations here."
+      "label": "K1",
+      "prompt": "Determine the correct correspondences. In each box, write the letter of the English word/phrase that corresponds to the Wik-Mungkan word/phrase of that number."
+    },
+    {
+      "id": "t2",
+      "label": "K1.15",
+      "prompt": "16."
+    },
+    {
+      "id": "t3",
+      "label": "K1.22",
+      "prompt": "23."
+    },
+    {
+      "id": "t4",
+      "label": "K2",
+      "prompt": "Translate into Wik-Mungkan: a. hand b. bad"
+    },
+    {
+      "id": "t5",
+      "label": "K3",
+      "prompt": "Translate into English: a. weep b. ma' puk"
     }
   ],
+  "round": "Problems",
+  "problem_number": "11",
   "pdf_url": "https://olimpicos.net/files/naclo/NACLO_2022_2_Q11.pdf",
   "solution_pdf_url": "https://olimpicos.net/files/naclo/NACLO_2022_2_S11.pdf"
 }

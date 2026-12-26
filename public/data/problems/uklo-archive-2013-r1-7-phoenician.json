@@ -1,0 +1,59 @@
+{
+  "id": "uklo-archive-2013-r1-7-phoenician",
+  "title": "Phoenician",
+  "olympiad": "UKLO",
+  "year": 2013,
+  "language": "Phoenician",
+  "type": "kibuzi",
+  "difficulty": "Advanced",
+  "source_url": "https://www.uklo.org/past-exam-papers/",
+  "intro": "2013\n\nThe Phoenician script can be dated at around 1050 BCE, and from it the Arabic, Hebrew and by extension Greek, Roman and Cyrillic scripts evolved. The Phoenician civilization was centred along the Mediterranean coast in an area known as Cana’an. The map below shows ten Phoenician cities and nearby cities that were important trading partners. Most of the spellings reflect their pronunciation in Phoenician. However, two of the cities on the map are shown with their modern names which are very different from what they were called in Phoenician times. The following table lists ten city names written in Phonician script, including eight of the names on the map: Questions\n\nLanguage family: Afro-Asiatic, Semitic | Author: Harold Somers | UKLO official level/mean score: Intermediate / Advanced [10% // 12%]",
+  "corpus": {
+    "sourceLabel": "Phoenician",
+    "targetLabel": "Translations (Scrambled)",
+    "sourceItems": [
+      {
+        "id": "s-1",
+        "text": "7"
+      }
+    ],
+    "targetItems": [
+      {
+        "id": "t-1",
+        "label": "A",
+        "text": "Phoenician (20 marks)"
+      }
+    ]
+  },
+  "tasks": [
+    {
+      "id": "t1",
+      "label": "7.1",
+      "prompt": "Match up the Phoenician names in the list above with the names on the map, which are repeated in the table on the answer sheet. Remember, two of the names will not match, so you should have two names left over; these names should both be labelled ‘X’."
+    },
+    {
+      "id": "t2",
+      "label": "7.2",
+      "prompt": "Give the Phoenician pronunciations for the cities you named X in question 7.1. Limit yourself to what you can be sure of, and write ‘_’ where you think there may be another sound that you can’t work out. 2013 7 Phoenician [20 marks] 15 points: • 7.1: 1 point per name. • 7.2: 2 points per name for correct consonants and vowel blanks o just 1 point per name for at least half the consonants right o + 1 point for no initial blank and no vowels except initial ‘A’."
+    },
+    {
+      "id": "t3",
+      "label": "7.1",
+      "prompt": "Aynuk Beritos Ebla Halab Megiduw F J G B D Palmyra Qadesh Riblah Tripoli Tsarephath X I C X A"
+    },
+    {
+      "id": "t4",
+      "label": "7.2",
+      "prompt": "Th_d_m_r _ Ath_r_ Comment Phoenician was by far the hardest question in the paper - and in fact it turned out to be even harder than Q8 and Q9, on the Advanced paper. It turns on two general principles: that Phoenician was written right-left, and that it only represents consonants (except at the start of the word!). You can discover those two things by looking at word length. Four of the Phoenician spellings have just three characters, but none of the map names do, so the P letters"
+    },
+    {
+      "id": "t5",
+      "label": "b",
+      "prompt": "So B = Halab and G = Ebla. Once again, one thing leads to another and you work out the other words partly by length and partly by repeated characters."
+    }
+  ],
+  "round": "R1 · Intermediate, Advanced",
+  "problem_number": "7",
+  "pdf_url": "https://www.uklo.org/wp-content/uploads/2022/09/2013.7-Phoenician.pdf",
+  "solution_pdf_url": "https://www.uklo.org/wp-content/uploads/2022/09/2013.7-Phoenician.pdf"
+}

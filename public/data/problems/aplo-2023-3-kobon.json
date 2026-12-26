@@ -7,8 +7,6 @@
   "type": "rosetta",
   "difficulty": "Advanced",
   "source_url": "https://olimpicos.net/aplo/#2023",
-  "round": "Problems",
-  "problem_number": "3",
   "intro": "(e) Translate into Ktunaxa: △ and Montana, USA, and British Columbia, Canada. ʔ, ǂ, ¢, ḱ and ḿ are consonants. The mark · prolongs the preceding vowel. The American eagle is a large native bird of prey with white feathers on its head and brown feathers on its body. Little Strong Belly is a person’s name. The Piegans are an enemy tribe that obtained its first horses from the Ktunaxa before relations soured. Tokens are playing pieces made out of bone, wood, or stone, used in various (board) games.              — Jerome Jochems Problem 3 (20 points). Here are some numerals in Kobon and their values. Some of the numbers can be expressed in Kobon in two different ways, only one of which is given:",
   "corpus": {
     "sourceLabel": "Kobon",
@@ -85,9 +83,11 @@
     {
       "id": "t2",
       "label": "b",
-      "prompt": "Write in Kobon in all possible ways: 8, 19, 23, 53, 61, 66. △ !   Kobon belongs to the Madang branch of the Trans-New Guinea family. It is spoken by approx. 10,000 people in Papua New Guinea.            — Vlad A. Neacșu, Michał Boroń"
+      "prompt": "Write in Kobon in all possible ways: 8, 19, 23, 53, 61, 66."
     }
   ],
+  "round": "Problems",
+  "problem_number": "3",
   "pdf_url": "https://olimpicos.net/files/aplo/APLO_2023_Q3.pdf",
   "solution_pdf_url": "https://olimpicos.net/files/aplo/APLO_2023_S3.pdf"
 }

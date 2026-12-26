@@ -7,9 +7,7 @@
   "type": "rosetta",
   "difficulty": "Intermediate",
   "source_url": "https://olimpicos.net/naclo/#2021",
-  "round": "Problems",
-  "problem_number": "13",
-  "intro": "Tawala is an Oceanic language spoken in Papua New Guinea by 20,000 people who live in small villages on the East Cape peninsula. Below and on the next page are some Tawala sentences and their translations. Note that you(sg) means “you (referring to one person),” and you(pl) means “you (referring to more than one person).” Also note that some of the Tawala words feature reduplication, which is a linguistic process in which all or a part of a word is repeated. For this problem, you will not need to figure out how a reduplicated form is produced from a non- reduplicated form, but you should pay attention to when a reduplicated form is used and when a non- reduplicated form is used. Your(sg) long legs are never difficult. You(pl) see him but he does not see you(pl) because he is standing. You(pl) will go because you(pl) are crawling. You(pl) will be good because you(sg) are being difficult.",
+  "intro": "Tawala is an Oceanic language spoken in Papua New Guinea by 20,000 people who live in small villages on the East Cape peninsula. Below and on the next page are some Tawala sentences and their translations. Note that you(sg) means “you (referring to one person),” and you(pl) means “you (referring to more than one person).” Also note that some of the Tawala words feature reduplication, which is a linguistic process in which all or a part of a word is repeated. For this problem, you will not need to figure out how a reduplicated form is produced from a non- reduplicated form, but you should pay attention to when a reduplicated form is used and when a non- reduplicated form is used. Your(sg) long legs are never difficult. You(pl) see him but he does not see you(pl) because he is standing. You(pl) will go because you(pl) are crawling. You(pl) will be good because you(sg) are being difficult. The speech has substance but the people are settled. That is not Limi’s child because Limi has no children.",
   "corpus": {
     "sourceLabel": "Tawala",
     "targetLabel": "English / Gloss",
@@ -93,56 +91,73 @@
         "id": "r-16",
         "source": "16)",
         "target": "Tewela towotowolohi hipeu."
-      },
-      {
-        "id": "r-17",
-        "source": "a.",
-        "target": "Apo onaduhuna babana aemi higobu."
-      },
-      {
-        "id": "r-18",
-        "source": "b.",
-        "target": "Inapa unatowolo apo unamae."
-      },
-      {
-        "id": "r-19",
-        "source": "c.",
-        "target": "Tewela hidewadewa ma natum dewadewana."
-      },
-      {
-        "id": "r-20",
-        "source": "d.",
-        "target": "Unenae nu tahaya daodaona."
-      },
-      {
-        "id": "r-21",
-        "source": "a.",
-        "target": "You(pl) steal a swampy thing."
-      },
-      {
-        "id": "r-22",
-        "source": "b.",
-        "target": "If the path is long, you(sg) will be dirty."
-      },
-      {
-        "id": "r-23",
-        "source": "c.",
-        "target": "Limi’s difficult child is staying but is not settled."
-      },
-      {
-        "id": "r-24",
-        "source": "d.",
-        "target": "The children have substance."
       }
     ]
   },
   "tasks": [
     {
       "id": "t1",
-      "label": "1",
-      "prompt": "Solve the tasks in the Official Problem PDF and record your rules and translations here."
+      "label": "M1",
+      "prompt": "Translate the following sentences into English:"
+    },
+    {
+      "id": "t2",
+      "label": "M1.a",
+      "prompt": "Apo onaduhuna babana aemi higobu."
+    },
+    {
+      "id": "t3",
+      "label": "M1.b",
+      "prompt": "Inapa unatowolo apo unamae."
+    },
+    {
+      "id": "t4",
+      "label": "M1.c",
+      "prompt": "Tewela hidewadewa ma natum dewadewana."
+    },
+    {
+      "id": "t5",
+      "label": "M1.d",
+      "prompt": "Unenae nu tahaya daodaona."
+    },
+    {
+      "id": "t6",
+      "label": "M2",
+      "prompt": "Translate the following sentences into Tawala:"
+    },
+    {
+      "id": "t7",
+      "label": "M2.a",
+      "prompt": "You(pl) steal a swampy thing."
+    },
+    {
+      "id": "t8",
+      "label": "M2.b",
+      "prompt": "If the path is long, you(sg) will be dirty."
+    },
+    {
+      "id": "t9",
+      "label": "M2.c",
+      "prompt": "Limi’s difficult child is staying but is not settled."
+    },
+    {
+      "id": "t10",
+      "label": "M2.d",
+      "prompt": "The children have substance."
+    },
+    {
+      "id": "t11",
+      "label": "M3",
+      "prompt": "Describe how to translate the English word “child” into Tawala."
+    },
+    {
+      "id": "t12",
+      "label": "M4",
+      "prompt": "As noted in the introduction to this problem, reduplication is a linguistic process in which all or part of a word is repeated. Describe when reduplication is used in Tawala. You do not need to describe how the reduplicated form of a word is created; you only need to describe when reduplicated forms are used."
     }
   ],
+  "round": "Problems",
+  "problem_number": "13",
   "pdf_url": "https://olimpicos.net/files/naclo/NACLO_2021_2_Q13.pdf",
   "solution_pdf_url": "https://olimpicos.net/files/naclo/NACLO_2021_2_S13.pdf"
 }

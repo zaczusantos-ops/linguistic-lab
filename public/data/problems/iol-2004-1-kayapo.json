@@ -7,9 +7,7 @@
   "type": "rosetta",
   "difficulty": "Olympiad",
   "source_url": "https://olimpicos.net/iol/#2004",
-  "round": "Individual Contest",
-  "problem_number": "1",
-  "intro": "Translated into English by Boris L. Iomdin. Problem No.1 (10 points) Consider the following sentences in Kayapo1 language (printed in Latin transliteration) and their English translations:",
+  "intro": "Problem No.1 (10 points) Consider the following sentences in Kayapo1 language (printed in Latin transliteration) and their English translations:",
   "corpus": {
     "sourceLabel": "Kayapo",
     "targetLabel": "English / Gloss",
@@ -59,65 +57,102 @@
   "tasks": [
     {
       "id": "t1",
-      "label": "1",
-      "prompt": "Assignment 1. Translate into English; if you believe that some sentences have several translations, give all of them: Aje ikuru kêt Ba m! aku Irêrê kêt Assignment 2. Translate into Kayapo: You guys are not devouring us We are not decorating you guys We are dancing I am devouring you Note. ! and ê are specific vowels of Kayapo. Problem No.2 (10 points) A translator at the Swift News agency, which regularly receives lots of material in English,"
+      "label": "1.",
+      "prompt": "Translate into English; if you believe that some sentences have several translations, give all of them: Aje ikuru kêt Ba m! aku Irêrê kêt"
     },
     {
       "id": "t2",
-      "label": "1",
-      "prompt": "Budget Cut Threatens Railway Modernization Project Funding."
+      "label": "2.",
+      "prompt": "Translate into Kayapo: You guys are not devouring us We are not decorating you guys We are dancing I am devouring you Note. ! and ê are specific vowels of Kayapo."
     },
     {
       "id": "t3",
-      "label": "2",
-      "prompt": "Cold Winter Threatens Start of Shipping Season in Small Lakes."
+      "label": "No.2",
+      "prompt": "(10 points) A translator at the Swift News agency, which regularly receives lots of material in English, tries to work as fast and efficiently as possible, and therefore first translates titles of articles and only then some of the articles. Because of this technique, however, some of the titles do not correspond to the contents of the translated articles and have to be reconsidered. This happened to three of the articles whose titles are given below. Kayapo! is an Indian language (Ge family). It is spoken by some 4000 people in Brazil."
     },
     {
       "id": "t4",
-      "label": "3",
-      "prompt": "Insanitariness in Brobdingnag Threatens Cholera Outbreak."
+      "label": "2..1",
+      "prompt": "Budget Cut Threatens Railway Modernization Project Funding."
     },
     {
       "id": "t5",
-      "label": "4",
-      "prompt": "New Crisis in Blefuscu Threatens Collapse of Peace Talks."
+      "label": "2..2",
+      "prompt": "Cold Winter Threatens Start of Shipping Season in Small Lakes."
     },
     {
       "id": "t6",
-      "label": "5",
-      "prompt": "Password Leak From Megasoft Threatens Mass Piracy."
+      "label": "2..3",
+      "prompt": "Insanitariness in Brobdingnag Threatens Cholera Outbreak."
     },
     {
       "id": "t7",
-      "label": "6",
-      "prompt": "Population Crisis in Lilliput Threatens Tax Reform."
+      "label": "2..4",
+      "prompt": "New Crisis in Blefuscu Threatens Collapse of Peace Talks."
     },
     {
       "id": "t8",
-      "label": "7",
-      "prompt": "Sudden Weather Change Threatens Arrival of Reinforcements to Besieged City."
+      "label": "2..5",
+      "prompt": "Password Leak From Megasoft Threatens Mass Piracy."
     },
     {
       "id": "t9",
-      "label": "8",
-      "prompt": "Suspension of Talks Threatens Peace Process in Lilliput and Blefus#u."
+      "label": "2..6",
+      "prompt": "Population Crisis in Lilliput Threatens Tax Reform."
     },
     {
       "id": "t10",
-      "label": "9",
-      "prompt": "Unexpected Event in Country of Houyhnhnms Threatens Early Elections."
+      "label": "2..7",
+      "prompt": "Sudden Weather Change Threatens Arrival of Reinforcements to Besieged City."
     },
     {
       "id": "t11",
-      "label": "10",
-      "prompt": "Terrorists Activity Threatens Public Security."
+      "label": "2..8",
+      "prompt": "Suspension of Talks Threatens Peace Process in Lilliput and Blefus#u."
     },
     {
       "id": "t12",
-      "label": "11",
-      "prompt": "Global Cooling Threatens Food Shortages. Assignment. Indicate which titles did not correspond to the contents of the articles after translations. Give the appropriate translations. Explain your solution. Note. Knowledge of English is NOT NECESSARY for the solution of the problem. Lilliput, Blefus!u, Brobdingnag and Country of Houyhnhnms are imaginary countries, featured in the writings by Jonathan Swift, an English writer (1667–1745)."
+      "label": "2..9",
+      "prompt": "Unexpected Event in Country of Houyhnhnms Threatens Early Elections."
+    },
+    {
+      "id": "t13",
+      "label": "2..10",
+      "prompt": "Terrorists Activity Threatens Public Security."
+    },
+    {
+      "id": "t14",
+      "label": "2..11",
+      "prompt": "Global Cooling Threatens Food Shortages."
+    },
+    {
+      "id": "t15",
+      "label": ".",
+      "prompt": "Indicate which titles did not correspond to the contents of the articles after translations. Give the appropriate translations. Explain your solution. Note. Knowledge of English is NOT NECESSARY for the solution of the problem. Lilliput, Blefus!u, Brobdingnag and Country of Houyhnhnms are imaginary countries, featured in the writings by Jonathan Swift, an English writer (1667–1745)."
+    },
+    {
+      "id": "t16",
+      "label": "No.3",
+      "prompt": "(10 points) Consider fourteen Latin words and their English translations: barba \"beard\" vidua \"widow\" d$vidit \"he divides\" mord%x \"biting\" f&mus \"smoke\" glabra \"hairless\" frac's \"sediment\" falx \"sickle\" fov're \"to heat\" rubr$ca \"red paint\" mandere \"to chew\" mediocris \"moderate\" verbum \"word\" fingo \"I sculpt\""
+    },
+    {
+      "id": "t17",
+      "label": "1.",
+      "prompt": "Indicate the Latin word of the above list that never contained the dh sound."
+    },
+    {
+      "id": "t18",
+      "label": "18",
+      "prompt": "Explain your solution."
+    },
+    {
+      "id": "t19",
+      "label": "2.",
+      "prompt": "Consider six more Latin words: brevis \"short\" gurdus \"silly\" fr$gus \"cold\" unda \"wave\" combr'tum \"reed\" d'beo \"I owe\" Which of these words are sure to have never contained the dh sound? Why? Note. Latin x is pronounced like English x as in ox; the dash over vowels indicates that they are long."
     }
   ],
+  "round": "Individual Contest",
+  "problem_number": "1",
   "pdf_url": "https://olimpicos.net/files/iol/IOL_2004_Q1-5.pdf",
   "solution_pdf_url": "https://olimpicos.net/files/iol/IOL_2004_S1-5.pdf"
 }

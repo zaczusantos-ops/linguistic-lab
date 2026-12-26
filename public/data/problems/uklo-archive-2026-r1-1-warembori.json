@@ -1,0 +1,62 @@
+{
+  "id": "uklo-archive-2026-r1-1-warembori",
+  "title": "Warembori",
+  "olympiad": "UKLO",
+  "year": 2026,
+  "language": "Warembori",
+  "type": "kibuzi",
+  "difficulty": "Intermediate",
+  "source_url": "https://www.uklo.org/past-exam-papers/",
+  "intro": "Problem 7. Warembori (20 marks) Warembori is a language threatened with extinction, as it is only spoken by about 600 people. Most Warembori speakers are older adults living in three villages on the north-west coast of the island of New Guinea (indicated on the map). Below are some sentences in Warembori, with their En- glish translations given in a random order. Note that a cassowary is a large flightless bird, a little smaller than an ostrich. When feeling threatened they are known to attack humans and dogs. In this problem, bow always refers to the noun (as in bow and arrows).\n\nLanguage family: Austronesian, Malayo-Polynesian | Author: Babette Verhoeven | UKLO official level/mean score: Intermediate [62%]",
+  "corpus": {
+    "sourceLabel": "Warembori",
+    "targetLabel": "Translations (Scrambled)",
+    "sourceItems": [],
+    "targetItems": []
+  },
+  "tasks": [
+    {
+      "id": "t1",
+      "label": "Q7.1",
+      "prompt": "Determine the correct correspondences. Here are two new Warembori words: keva = eye and bin = woman ."
+    },
+    {
+      "id": "t2",
+      "label": "Q7.2",
+      "prompt": "Translate into Warembori:"
+    },
+    {
+      "id": "t3",
+      "label": "Q7.2.13",
+      "prompt": "The chicken bit the two women."
+    },
+    {
+      "id": "t4",
+      "label": "Q7.2.14",
+      "prompt": "This eye."
+    },
+    {
+      "id": "t5",
+      "label": "Q7.2.15",
+      "prompt": "It is an eye."
+    },
+    {
+      "id": "t6",
+      "label": "Q7.2.16",
+      "prompt": "Your elder sister saw my bow."
+    },
+    {
+      "id": "t7",
+      "label": "Q7.3",
+      "prompt": "Write a short sentence to explain why a Warembori speaker might be surprised when you say enaikaindu."
+    }
+  ],
+  "round": "R1 · Intermediate",
+  "problem_number": "1",
+  "pdf_url": "https://www.uklo.org/wp-content/uploads/2026/08/UKLO___R1_2026___7-Warembori.pdf",
+  "solution_pdf_url": "https://www.uklo.org/wp-content/uploads/2026/08/UKLO___R1_2026___7-Warembori.pdf",
+  "solution": {
+    "notes": "2026 – Round 1\n\n Problem 7. Warembori Answers\n     For Q7.1 write the corresponding letter under each item.\n     1      2       3        4      5        6      7       8           9       10       11      12\n\n     d       i         g      l        b       j       k        a       e        h        f       c\n\n\n  7.2    13. Kuedave pa’me binkaindu.\n\n\n         14. Kevani.\n\n\n         15. Kevaro.\n\n\n         16. Atotairo tire ebutundo.\n\n\n\n\n         People usually only have one mother, and enaikaindu means my two mothers. When using\n   7.3   kinship terms such as father or mother, Warembori grammar is based on the traditional\n         assumption that most people have only one mother and one father.\n\n\n\n\n Maximum 23 pts.\n If the word(s) referred to by the letter has been written (e.g. another instead of j) mark it as correct.\n\nQ 7.1 Max 12. 1 pt per correct correspondance.\n\nQ 7.2 Max 8. 1 pt for each correct word in the correct order. Insist on correct spellings, but ignore\n      capitalisation and punctuation.\n\nQ 7.3 Max 3. 3 pts for the correct idea, including a translation “my two mothers”. Do not require\n      as much detail as the sample answer above. Award 1 pt for a reasonable attempt which is not\n      fully correct – this is left to the marker’s discretion.\n\n2026 – Round 1\n\nProblem 7. Warembori Commentary\n   The word order in Warembori is the same as in English: subject – verb – object .\n   What is unusual about Warembori is that nouns are marked for the indicative mood when used\nwith a verb – most languages mark the verb for the indicative (indicative mood is a grammatical\nform to express facts or opinions).\n   In Warembori, the singular subject noun tends not to be marked in a sentence, although it is\nacceptable to mark this. So, to keep this problem solvable, all singular subjects have been marked for\nthe indicative. The indicative comes in the form of a suffix added to the noun and is often combined\nwith other suffixes indicating number among other things:\n\n   • Number: singular, dual (2), or plural (more than 2);\n\n   • Deictic (pointing) function: indefinite (a, an) / definite (the) and demonstrative (this / these);\n\n   • The singular indicative suffix is -do when nouns end in a consonant and -ro when they end in\n     a vowel.\n\n   Indicative suffixes featured in the problem:\n                                                                               Examples in the\n    Suffix     Meaning/function\n                                                                               problem\n               when word used on its own, it translates as It is …; in a\n    -do                                                                        2, 3\n               sentence it functions like the indefinite article a or an\n    -ro        same as -do, but the noun it is attached to ends in vowel.      5, 12\n    -ni        singular demonstrative = this                                   5, 11\n    -dave      definite singular = the                                         4, 7\n    -kaindu    definite dual = the two                                         7, 8\n    -yave      definite plural (more than 2) = the                             6\n    When a noun is possessed, there is a possessive prefix: a- = your, e- = my.\n    And, finally, the word for man in Warembori is man, which is a complete coincidence. Coincidences\nlike this occur more frequently across completely unrelated languages than you’d think. See The\nBig List of Linguistic Coincidences at https://johanna-hypatia.livejournal.com/176105.html.\n…",
+    "answers": {}
+  }
+}

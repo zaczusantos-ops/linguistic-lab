@@ -7,8 +7,6 @@
   "type": "rosetta",
   "difficulty": "Olympiad",
   "source_url": "https://olimpicos.net/iol/#2024",
-  "round": "Individual Contest",
-  "problem_number": "1",
   "intro": "Problem 1 (20 points). Here are some verb forms in Koryak and their English translations:\n\nwe(pl) will lead you(pl) , we(pl) will lead you(du)",
   "corpus": {
     "sourceLabel": "Koryak",
@@ -110,34 +108,66 @@
     {
       "id": "t1",
       "label": "a",
-      "prompt": "Translate into English:                              (b) Translate into Koryak:"
+      "prompt": "Translate into English:"
     },
     {
       "id": "t2",
-      "label": "19",
-      "prompt": "kulleŋən                                           24.   you(sg) will see them(du)"
+      "label": "b",
+      "prompt": "Translate into Koryak:"
     },
     {
       "id": "t3",
-      "label": "20",
-      "prompt": "jinejguŋtək                                        25.   we(pl) bit him"
+      "label": "19",
+      "prompt": "kulleŋən"
     },
     {
       "id": "t4",
-      "label": "21",
-      "prompt": "tekminnew                                          26.   you(pl) catch me"
+      "label": "24",
+      "prompt": "you(sg) will see them(du)"
     },
     {
       "id": "t5",
-      "label": "22",
-      "prompt": "təjohallaŋtək                                      27.   they send you(du)"
+      "label": "20",
+      "prompt": "jinejguŋtək"
     },
     {
       "id": "t6",
+      "label": "25",
+      "prompt": "we(pl) bit him"
+    },
+    {
+      "id": "t7",
+      "label": "21",
+      "prompt": "tekminnew"
+    },
+    {
+      "id": "t8",
+      "label": "26",
+      "prompt": "you(pl) catch me"
+    },
+    {
+      "id": "t9",
+      "label": "22",
+      "prompt": "təjohallaŋtək"
+    },
+    {
+      "id": "t10",
+      "label": "27",
+      "prompt": "they send you(du)"
+    },
+    {
+      "id": "t11",
       "label": "23",
-      "prompt": "mətkonŋevlaŋən                                     28.   you(du) led me △ !     The Koryak language belongs to the Chukotko–Kamchatkan family. It is spoken by approx. 1665 people in the extreme east of Siberia. ə = a in comma. c = ch in church. g is not unlike French r. j = y in yolk. ņ ≈ ny in canyon. ŋ = ng in hang. h and w are consonants.                   —Ivan Derzhanski Individual Contest Problems"
+      "prompt": "mətkonŋevlaŋən"
+    },
+    {
+      "id": "t12",
+      "label": "28",
+      "prompt": "you(du) led me"
     }
   ],
+  "round": "Individual Contest",
+  "problem_number": "1",
   "pdf_url": "https://olimpicos.net/files/iol/IOL_2024_Q1-5.pdf",
   "solution_pdf_url": "https://olimpicos.net/files/iol/IOL_2024_S1-5.pdf"
 }

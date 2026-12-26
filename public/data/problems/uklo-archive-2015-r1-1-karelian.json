@@ -1,0 +1,91 @@
+{
+  "id": "uklo-archive-2015-r1-1-karelian",
+  "title": "Karelian",
+  "olympiad": "UKLO",
+  "year": 2015,
+  "language": "Karelian Karelian",
+  "type": "numerals",
+  "difficulty": "Foundation",
+  "source_url": "https://www.uklo.org/past-exam-papers/",
+  "intro": "Problem 1: Counting in Karelian Karelian is a language related to Finnish (but not to English) spoken mainly in the Russian Republic of Karelia, in Tver Oblast and in parts of Finland. It has about 100,000 speakers. The table below shows the Karelian words for some numbers. Your task is to complete the table by filling the gaps. The letters š, č and ǯ are pronounced like the first sounds in shirt, chat and jug, ä is like the a in cat, and y is a combination of oo and ee (like u in French).\n\nLanguage family: Uralic | Author: Graeme Trousdale | UKLO official level/mean score: Breakthrough_ [78%]",
+  "corpus": {
+    "kind": "list",
+    "entries": [
+      {
+        "id": "n-1",
+        "expression": "1 yksi = 18"
+      },
+      {
+        "id": "n-2",
+        "expression": "2 kakši = 19"
+      },
+      {
+        "id": "n-3",
+        "expression": "3 = 23 kakšikymmendä kolme"
+      },
+      {
+        "id": "n-4",
+        "expression": "4 neljjä = 28"
+      },
+      {
+        "id": "n-5",
+        "expression": "5 viizi = 36 kolmekymmendä kuuǯi"
+      },
+      {
+        "id": "n-6",
+        "expression": "6 kuuǯi = 44"
+      },
+      {
+        "id": "n-7",
+        "expression": "7 = 52"
+      },
+      {
+        "id": "n-8",
+        "expression": "8 = 58 viizikymmendä kahekšan"
+      },
+      {
+        "id": "n-9",
+        "expression": "9 yhekšän = 60"
+      },
+      {
+        "id": "n-10",
+        "expression": "10 kymmenen = 67 kuuǯikymmendä seiččemän"
+      },
+      {
+        "id": "n-11",
+        "expression": "11 yksitoista = 74"
+      },
+      {
+        "id": "n-12",
+        "expression": "12 kakšitoista = 80"
+      },
+      {
+        "id": "n-13",
+        "expression": "13 kolmetoista = 81 kahekšankymmendä yksi"
+      },
+      {
+        "id": "n-14",
+        "expression": "14 neljjätoista = 92 yhekšänkymmendä kakši"
+      },
+      {
+        "id": "n-15",
+        "expression": "15 = 99"
+      }
+    ]
+  },
+  "tasks": [
+    {
+      "id": "t1",
+      "label": "1",
+      "prompt": "The table below shows the Karelian words for some numbers. Your task is to complete the"
+    }
+  ],
+  "round": "R1 · Breakthrough",
+  "problem_number": "1",
+  "pdf_url": "https://www.uklo.org/wp-content/uploads/2022/05/2015_1-Karelian.pdf",
+  "solution_pdf_url": "https://www.uklo.org/wp-content/uploads/2022/05/2015_1-Karelian.pdf",
+  "solution": {
+    "notes": "Your name:\n\nThe UK Linguistics Olympiad 2015\n                Problem 1: Counting in Karelian – solution (26 points)\nScoring: 2 points for each correct answer. 1 for a partially correct answer (max 26)\n\n\n\n         1 yksi                                       18 kahekšantoista\n         2 kakši                                      19    yhekšäntoista\n         3   kolme                                    23 kakšikymmendä kolme\n         4 neljjä                                     28    kakšikymmendä kahekšan\n         5 viizi                                      36 kolmekymmendä kuuǯi\n\n         6 kuuǯi                                      44 neljjäkymmendä neljjä\n\n         7 seiččemän                                  52 viizikymmendä kakši\n\n         8 kahekšan                                   58 viizikymmendä kahekšan\n\n         9 yhekšän                                    60    kuuǯikymmendä\n       10 kymmenen                                    67 kuuǯikymmendä seiččemän\n\n       11 yksitoista                                  74 seiččemänkymmendä neljjä\n\n       12 kakšitoista                                 80 kahekšankymmendä\n\n       13 kolmetoista                                 81 kahekšankymmendä yksi\n       14 neljjätoista                                92 yhekšänkymmendä kakši\n       15    viizitoista                              99    yhekšänkymmendä yhekšän\n\n\n                                          Commentary\n\n\nThe key here is to be able to work out the system of numbering.\n1. The words for the numbers 1-10 are idiosyncratic and need to be learned.\n2. The words for the numbers 11-19 are composed of the relevant number from 1 to 9 plus\na suffix -toista.\n3. Multiples of ten are composed of the relevant number from 1 to 9 plus a suffix, which is\nthe partitive form of 10, i.e. kymmendä.\n4. Other numbers involve the compounding of the lower multiple of ten plus the number\nfrom 1 to 9 (as in English).",
+    "answers": {}
+  }
+}

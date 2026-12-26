@@ -7,9 +7,7 @@
   "type": "rosetta",
   "difficulty": "Foundation",
   "source_url": "https://olimpicos.net/plo/#2020",
-  "round": "Junior",
-  "problem_number": "6",
-  "intro": "PLO 2020 (Junior) — Problem 6: Kunimaipa.\n\nOpen the Official Problem PDF above to inspect any diagrams, scripts, or full formatting.",
+  "intro": "PLO 2020 — Kunimaipa.",
   "corpus": {
     "sourceLabel": "Kunimaipa",
     "targetLabel": "English / Gloss",
@@ -100,39 +98,51 @@
     {
       "id": "t1",
       "label": "1",
-      "prompt": "Assignment 1: (5 marks) Translate the following into English:"
+      "prompt": "(5 marks) Translate the following into English:"
     },
     {
       "id": "t2",
-      "label": "a",
+      "label": "1.a",
       "prompt": "Hehapuho saha"
     },
     {
       "id": "t3",
-      "label": "b",
+      "label": "1.b",
       "prompt": "Nata hema"
     },
     {
       "id": "t4",
-      "label": "c",
-      "prompt": "Heŋina saha Assignment 2: (5 marks) Translate the following into Kunimaipa:"
+      "label": "1.c",
+      "prompt": "Heŋina saha"
     },
     {
       "id": "t5",
-      "label": "a",
-      "prompt": "I will eat and then go."
+      "label": "2",
+      "prompt": "(5 marks) Translate the following into Kunimaipa:"
     },
     {
       "id": "t6",
-      "label": "b",
-      "prompt": "You will eat and go (at the same time)."
+      "label": "2.a",
+      "prompt": "I will eat and then go."
     },
     {
       "id": "t7",
-      "label": "c",
-      "prompt": "I will stay and then he will eat. Assignment 3: (5 marks) How are words or parts of words put together to form a valid Kunimaipa sentence? What are their meanings and functions? – Zarana Sarda"
+      "label": "2.b",
+      "prompt": "You will eat and go (at the same time)."
+    },
+    {
+      "id": "t8",
+      "label": "2.c",
+      "prompt": "I will stay and then he will eat."
+    },
+    {
+      "id": "t9",
+      "label": "3",
+      "prompt": "(5 marks) How are words or parts of words put together to form a valid Kunimaipa sentence? What are their meanings and functions? – Zarana Sarda"
     }
   ],
+  "round": "Junior",
+  "problem_number": "6",
   "pdf_url": "https://olimpicos.net/files/plo/PLO_2020_Q6.pdf",
   "solution_pdf_url": "https://olimpicos.net/files/plo/PLO_2020_S6.pdf"
 }

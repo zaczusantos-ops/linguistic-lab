@@ -7,8 +7,6 @@
   "type": "phonology",
   "difficulty": "Advanced",
   "source_url": "https://olimpicos.net/aplo/#2023",
-  "round": "Problems",
-  "problem_number": "2",
   "intro": "Problem 2 (20 points). Here are some words and phrases in Ktunaxa and their English translations in random order:\n\nYou may ignore the prefix ʔa·k and its variants ʔa· and ʔa·q in this problem. Its exact function is not yet understood, but it is known that it does not contribute to the word meaning. You will not be graded on whether you include or omit the ʔa·, ʔa·k, or ʔa·q prefix. (!) No additional explanation besides the answers is required, nor will be marked.",
   "corpus": {
     "formALabel": "Form A",
@@ -137,29 +135,51 @@
     {
       "id": "t4",
       "label": "18",
-      "prompt": "ʔa·qatwumǂa       dress (noun)         19.   ǂaǂitǂu spring season"
+      "prompt": "ʔa·qatwumǂa       dress (noun)"
     },
     {
       "id": "t5",
+      "label": "19",
+      "prompt": "ǂaǂitǂu spring season"
+    },
+    {
+      "id": "t6",
       "label": "d",
       "prompt": "Translate into English:"
     },
     {
-      "id": "t6",
+      "id": "t7",
       "label": "20",
-      "prompt": "ǂitqatni                               21.   ʔa·kiǂwi·nana (continued on next page)"
+      "prompt": "ǂitqatni"
     },
     {
-      "id": "t7",
+      "id": "t8",
+      "label": "21",
+      "prompt": "ʔa·kiǂwi·nana"
+    },
+    {
+      "id": "t9",
+      "label": "9",
+      "prompt": "(continued on next page)"
+    },
+    {
+      "id": "t10",
       "label": "e",
       "prompt": "Translate into Ktunaxa:"
     },
     {
-      "id": "t8",
+      "id": "t11",
       "label": "22",
-      "prompt": "someone’s good stomach                 23.   eye △ !    Ktunaxa is a Native American language isolate spoken by fewer than 100 people in Idaho and Montana, USA, and British Columbia, Canada. ʔ, ǂ, ¢, ḱ and ḿ are consonants. The mark · prolongs the preceding vowel. The American eagle is a large native bird of prey with white feathers on its head and brown feathers on its body. Little Strong Belly is a person’s name. The Piegans are an enemy tribe that"
+      "prompt": "someone’s good stomach"
+    },
+    {
+      "id": "t12",
+      "label": "23",
+      "prompt": "eye"
     }
   ],
+  "round": "Problems",
+  "problem_number": "2",
   "pdf_url": "https://olimpicos.net/files/aplo/APLO_2023_Q2.pdf",
   "solution_pdf_url": "https://olimpicos.net/files/aplo/APLO_2023_S2.pdf"
 }

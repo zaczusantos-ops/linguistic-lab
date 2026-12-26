@@ -7,8 +7,6 @@
   "type": "rosetta",
   "difficulty": "Olympiad",
   "source_url": "https://olimpicos.net/iol/#2016",
-  "round": "Individual Contest",
-  "problem_number": "4",
   "intro": "Problem 4 (20 points). Recent contact with Western civilization has brought some changes into the Iatmül language. New words and expressions have emerged and some existing ones have developed new meanings. Here are some words and word combinations in Iatmül and their English translations in arbitrary order:\n\n(!) No additional explanation besides the answers is required, nor will be marked.",
   "corpus": {
     "sourceLabel": "Iatmül",
@@ -105,19 +103,56 @@
     {
       "id": "t3",
       "label": "1",
-      "prompt": "vaala;     2. gu;      3. vi’ One of these three words has a more recent synonym among the words and word com- binations (1–15). Identify that synonym. Why did it come into use?"
+      "prompt": "vaala;"
     },
     {
       "id": "t4",
+      "label": "2",
+      "prompt": "gu;"
+    },
+    {
+      "id": "t5",
+      "label": "3",
+      "prompt": "vi’"
+    },
+    {
+      "id": "t6",
+      "label": "6",
+      "prompt": "One of these three words has a more recent synonym among the words and word com- binations (1–15). Identify that synonym. Why did it come into use?"
+    },
+    {
+      "id": "t7",
       "label": "c",
       "prompt": "Translate into Iatmül:"
     },
     {
-      "id": "t5",
+      "id": "t8",
       "label": "1",
-      "prompt": "pig;     2. banana leaves;      3. sun;       4. white people One of the answers should coincide with one of the words and word combinations (1–15). △ !    Iatmül belongs to the Sepik family. It is spoken by approx. 46,000 people in Papua New Guinea. ’ and ny are consonants. â is a vowel.                                —Artūrs Semeņ uks Individual Contest Problems"
+      "prompt": "pig;"
+    },
+    {
+      "id": "t9",
+      "label": "2",
+      "prompt": "banana leaves;"
+    },
+    {
+      "id": "t10",
+      "label": "3",
+      "prompt": "sun;"
+    },
+    {
+      "id": "t11",
+      "label": "4",
+      "prompt": "white people"
+    },
+    {
+      "id": "t12",
+      "label": "12",
+      "prompt": "One of the answers should coincide with one of the words and word combinations (1–15)."
     }
   ],
+  "round": "Individual Contest",
+  "problem_number": "4",
   "pdf_url": "https://olimpicos.net/files/iol/IOL_2016_Q1-5.pdf",
   "solution_pdf_url": "https://olimpicos.net/files/iol/IOL_2016_S1-5.pdf"
 }

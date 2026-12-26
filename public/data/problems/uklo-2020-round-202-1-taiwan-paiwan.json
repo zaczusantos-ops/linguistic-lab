@@ -7,9 +7,7 @@
   "type": "rosetta",
   "difficulty": "Intermediate",
   "source_url": "https://olimpicos.net/uklo/#2020",
-  "round": "Problems",
-  "problem_number": "1",
-  "intro": "Your name:\n\nThe UK Linguistics Olympiad 2020 Round 2\n\nProblem 1. Taiwan Paiwan (20 marks) Paiwan is a minority language in Taiwan/Republic of China, spoken by around 66,000 native speakers in the southern region of the island. One of the major components of Paiwan syntax is “focus”, which applies to the new piece of information that the sentence is conveying. In English, this can be represented by sentences like “It is the dog which the man likes”: in this example, the dog is focused.\n\nBelow are some sentences in Paiwan with their English translations. Sentence elements in italics are focused. (The digraph dj represents a single sound. The word langedaen in sentence 8 is actually langedain, but this was edited for the sake of simplicity.)",
+  "intro": "Problem 1. Taiwan Paiwan (20 marks) Paiwan is a minority language in Taiwan/Republic of China, spoken by around 66,000 native speakers in the southern region of the island. One of the major components of Paiwan syntax is “focus”, which applies to the new piece of information that the sentence is conveying. In English, this can be represented by sentences like “It is the dog which the man likes”: in this example, the dog is focused.\n\nBelow are some sentences in Paiwan with their English translations. Sentence elements in italics are focused. (The digraph dj represents a single sound. The word langedaen in sentence 8 is actually langedain, but this was edited for the sake of simplicity.)\n\nvavaian",
   "corpus": {
     "sourceLabel": "Paiwan",
     "targetLabel": "English / Gloss",
@@ -59,45 +57,67 @@
   "tasks": [
     {
       "id": "t1",
-      "label": "1",
-      "prompt": "Question                                              Answer"
+      "label": "Q1",
+      "prompt": "1. How would you say these sentences in Paiwan?"
     },
     {
       "id": "t2",
-      "label": "12",
-      "prompt": "inu a tmarang a tsakaw?                           tmarang      a     tsakaw          i     tua   quma The thief who protects (it) is in the field."
+      "label": "Q1.9",
+      "prompt": "The man protects the field with the dog."
     },
     {
       "id": "t3",
-      "label": "13",
-      "prompt": "anema a siqaɬup nua sukama tua vatu?              siqaɬup nua kukama tua vatu a kuvuluq"
+      "label": "Q1.10",
+      "prompt": "Your shaman hunts my bird in the spirit’s mountain."
     },
     {
       "id": "t4",
-      "label": "14",
-      "prompt": "anema a sudjavisen?                               kudjavisen a qaya-qayam nua vavaian"
+      "label": "Q1.11",
+      "prompt": "The woman snatches the pig. Now look at the following question-answer dialogues. The first answer has been translated for you. Question Answer"
     },
     {
       "id": "t5",
-      "label": "15",
-      "prompt": "inu a kanan nua uqaɬay?                           kanan nua uqaɬay a gadu Q1.2. Based on these examples, translate the following responses into English, underlining focused elements, and saying what questions (in Paiwan) could have prompted them."
+      "label": "Q1.12",
+      "prompt": "inu a tmarang a tsakaw? tmarang a tsakaw i tua quma The thief who protects (it) is in the field."
     },
     {
       "id": "t6",
-      "label": "16",
-      "prompt": "susitarang tua qaya-qayam nua pulingaw a tsemas"
+      "label": "Q1.13",
+      "prompt": "anema a siqaɬup nua sukama tua vatu? siqaɬup nua kukama tua vatu a kuvuluq"
     },
     {
       "id": "t7",
-      "label": "17",
-      "prompt": "kanen nua uqaɬay a vavuy i tua gadu"
+      "label": "Q1.14",
+      "prompt": "anema a sudjavisen? kudjavisen a qaya-qayam nua vavaian"
     },
     {
       "id": "t8",
-      "label": "18",
+      "label": "Q1.15",
+      "prompt": "inu a kanan nua uqaɬay? kanan nua uqaɬay a gadu"
+    },
+    {
+      "id": "t9",
+      "label": "Q1",
+      "prompt": "2. Based on these examples, translate the following responses into English, underlining focused elements, and saying what questions (in Paiwan) could have prompted them."
+    },
+    {
+      "id": "t10",
+      "label": "Q1.16",
+      "prompt": "susitarang tua qaya-qayam nua pulingaw a tsemas"
+    },
+    {
+      "id": "t11",
+      "label": "Q1.17",
+      "prompt": "kanen nua uqaɬay a vavuy i tua gadu"
+    },
+    {
+      "id": "t12",
+      "label": "Q1.18",
       "prompt": "kuqaɬupan tua suvatu a kuquma"
     }
   ],
+  "round": "Problems",
+  "problem_number": "1",
   "pdf_url": "https://olimpicos.net/files/uklo/UKLO_2020_2_Q1.pdf",
   "solution_pdf_url": "https://olimpicos.net/files/uklo/UKLO_2020_2_S1.pdf"
 }

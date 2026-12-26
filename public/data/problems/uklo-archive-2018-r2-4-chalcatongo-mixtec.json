@@ -1,0 +1,125 @@
+{
+  "id": "uklo-archive-2018-r2-4-chalcatongo-mixtec",
+  "title": "Chalcatongo Mixtec",
+  "olympiad": "UKLO",
+  "year": 2018,
+  "language": "Chalcatongo Mixtec",
+  "type": "kibuzi",
+  "difficulty": "Olympiad",
+  "source_url": "https://www.uklo.org/past-exam-papers/",
+  "intro": "Round 2 Problem 4. It’s true: The truth about Chalcatongo Mixtec Chalcatongo Mixtec is a language spoken by just under 6,000 people in Oaxaca State of South-Central Mexico. It is famous among linguists for its many unusual characteristics, but it is an endangered language, at risk of extinction. Here are some sentences in Chalcatongo Mixtec. Their English translations have been given in a random order, except that English (a) is the translation of Chalcatongo sentence (1). The pronuciation values of the non-English symbols and accents are not relevant for solving this problem. English words that are underlined are emphasised.\n\nHere is some further Chalcatongo vocabulary: ndáa, true; kwáá, dark, night-like; súčí, young; tûû, black; kuɁu, sick, ill; kǔnú, deep; ñíɁní, hot; kwaɁá, red; saɁma, clothes\n\nLanguage family: Otomanguean | Author: Babette Verhoeven | UKLO official level/mean score: Round 2 [69%]",
+  "corpus": {
+    "sourceLabel": "Chalcatongo Mixtec",
+    "targetLabel": "Translations (Scrambled)",
+    "sourceItems": [
+      {
+        "id": "s-1",
+        "text": "Chalcatongo Sentences:"
+      },
+      {
+        "id": "s-2",
+        "text": "2. Maria kúu ɨɨ xasɨɁɨ."
+      },
+      {
+        "id": "s-3",
+        "text": "4. Juan kaa lúlí."
+      },
+      {
+        "id": "s-4",
+        "text": "8. Pedro kúu xalúlírí."
+      }
+    ],
+    "targetItems": [
+      {
+        "id": "t-1",
+        "label": "A",
+        "text": "English Translations:"
+      },
+      {
+        "id": "t-2",
+        "label": "B",
+        "text": "b. Pedro is my child."
+      },
+      {
+        "id": "t-3",
+        "label": "C",
+        "text": "d. Maria is a woman."
+      },
+      {
+        "id": "t-4",
+        "label": "D",
+        "text": "h. Juan is small / short."
+      }
+    ]
+  },
+  "tasks": [
+    {
+      "id": "t1",
+      "label": "Q.4.1",
+      "prompt": "Match the remaining Chalcatongo Mixtec sentences b-h to their English translations 2-8."
+    },
+    {
+      "id": "t2",
+      "label": "Q.4.2",
+      "prompt": "Translate the following into Chalcatongo Mixtec:"
+    },
+    {
+      "id": "t3",
+      "label": "Q.4.2.a",
+      "prompt": "depth"
+    },
+    {
+      "id": "t4",
+      "label": "Q.4.2.b",
+      "prompt": "heat"
+    },
+    {
+      "id": "t5",
+      "label": "Q.4.2.c",
+      "prompt": "Maria [unstressed] is ill"
+    },
+    {
+      "id": "t6",
+      "label": "Q.4.2.d",
+      "prompt": "Pedro [stressed, emphatically, e.g. “Pedro is blind] is blind."
+    },
+    {
+      "id": "t7",
+      "label": "Q.4.2.e",
+      "prompt": "Pedro is a blind person."
+    },
+    {
+      "id": "t8",
+      "label": "Q.4.2.f",
+      "prompt": "The clothes [unstressed] are red."
+    },
+    {
+      "id": "t9",
+      "label": "Q.4.2.g",
+      "prompt": "My clothes are the black ones."
+    },
+    {
+      "id": "t10",
+      "label": "Q.4.2.h",
+      "prompt": "(It)* is true [emphatic as in “It/This is true”]."
+    },
+    {
+      "id": "t11",
+      "label": "Q.4.2.i",
+      "prompt": "(It)* is true."
+    },
+    {
+      "id": "t12",
+      "label": "Q.4.2.j",
+      "prompt": "(It)* is the truth."
+    }
+  ],
+  "round": "R2 · Round 2",
+  "problem_number": "4",
+  "pdf_url": "https://www.uklo.org/wp-content/uploads/2022/05/2018_R2_4-Mixtec.pdf",
+  "solution_pdf_url": "https://www.uklo.org/wp-content/uploads/2022/05/2018_R2_4-Mixtec.pdf",
+  "solution": {
+    "notes": "The UK Linguistics Olympiad 2018\nSolution and marking.\nScoring\n\n   •      4.1. 1 point for each correct cell (max 7)\n   •      4.2. 2 points for each correct answer (max 20)\n               o 1 point with one wrong letter.\n\n\n\n 4.1          1           2         3           4          5            6    7   8\n\n              a           d         e           h          g            f    c   b\n\n 4.2          a. xakǔnú                                    b. xañíɁní\n\n              c. KuɁu Maria.                               d. Kwáá Pedro.\n\n              e. Pedro kúu ɨɨ xakwáá.                      f. KwaɁá saɁma.\n\n              g. SaɁmarí kúu xatûû.                        h. Kaa ndáa.\n\n              i. Ndáa.                                     j. Kúu xandáa.\n\nThe UK Linguistics Olympiad 2018\nCommentary\nThis problem is based on several features of Chalcatongo Mixtec – however, for the\npurposes of the problem, some of the tasks & the discussion below have been simplified.\n\n1. Two copulas:\nChalcatongo Mixtec has two verbs that can be used as copulas: kúu and kaa.\n    • Kúu is used when the predicate is a noun phrase, as in example sentence 2: Maria\n       kúu ɨɨ xasɨɁɨ. = Maria is a woman.\n    • However, when the predicate consists of an adjective, the copula is kaa. This can be\n       be seen in example sentence 4: Juan kaa lúlí.= Juan is short / small.\n\n2. The copula “kaa” as optional & its role in adding emphasis to the subject as sentence\ntopic:\nThe copula kaa is also optional – as example sentences 1 and 3 demonstrate. Sentence 1\nfeatures the copula kaa. Nduča kaa ñíɁní. – this means that the subject of the sentence,\nnduča, is stressed or emphasised. The speaker is referring to a particular volume of water,\nwhereas in sentence 3, the copula kaa can be omitted: ÑíɁní nduča. In this case, the speaker\nis not emphasising a particular volume of water, they are not putting any emphasis on the\nwater as topic & subject of this sentence.\nInterestingly, the word order (which is mostly VSO in Chalcatongo Mixtec, but not\nconsistently) changes when the copula kaa is omitted, the predicate (adjective) precedes\nthe subject.\n\n3. Nominalization: making nouns out of adjectives\nBy adding the prefix xa- to an existing adjective, you can create a noun with a similar\nmeaning as the original adjective. In example sentence 6: the adjective sɨɁɨ translates as\n“feminine”, while in example sentence 2: Maria kúu ɨɨ xasɨɁɨ, a new noun has been formed by\nadding xa to sɨɁɨ, creating the noun “woman”.\n\n4. Possessive marker –rí:\nThe suffix -rí can be added to the end of a noun to express first person singular possessive\n(i.e. “my” or “mine”). Example sentence 8 demonstrates this: Pedro kúu xalúlírí. Here the\noriginal adjective lúlí (small, short) has become a noun through having the nominalizer xa-\nprefixed (making it mean “child”) and the adding of the suffix -rí can be translated as the\npossessive determiner “my”.\n\nReferences:\n   •   Macaulay, M. (2002). The syntax of Chalcatongo Mixtec Preverbal and\n       postverbal. In Carnie, A, Harley, H & Dooley, S. A. (Eds), Verb First. On the syntax of\n       verb initial languages (pp. ). Philadelphia: John Benjamins Publishing Company.\n   •   Macaulay, M. (1993). Argument Status and Constituent Structure in Chalcatongo\n       Mixtec. Proceedings of the annual meeting of the Berkeley Linguistics Society, 19(2), 73-\n       85.\n\nThe UK Linguistics Olympiad 2018\nhttps://www.ethnologue.com/language/mig",
+    "answers": {}
+  }
+}

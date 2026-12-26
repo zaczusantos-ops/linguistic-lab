@@ -7,9 +7,7 @@
   "type": "rosetta",
   "difficulty": "Intermediate",
   "source_url": "https://olimpicos.net/naclo/#2021",
-  "round": "Problems",
-  "problem_number": "6",
-  "intro": "Here are eight sentences in Dime.1 The first seven are given along with their English translations. Notes: In this problem, an accent above a vowel (e.g., in “kété”) indicates that the vowel has high tone. Unmarked vowels have low tone. A consonant or vowel written twice in a row (e.g., in “guurafis”) is pronounced for a longer time by the speaker. An apostrophe following a consonant (e.g., in “s’anubim”) indicates that the consonant is pronounced ejectively (i.e., with air pressure produced in the throat instead of the lungs). F1. Translate the eighth sentence into English: The six sentences below were uttered by a linguist who had been trying to learn Dime. Unfortunately, only three of them were fully understood by native speakers; the other three were deemed incorrect, meaning they contained mistakes or were not understood at all. F2. For each of the following six sentences, choose from the options provided to convert it into a grammatically correct Dime sentence. (Remember that three of the sentences are already grammatically",
+  "intro": "Here are eight sentences in Dime.1 The first seven are given along with their English translations. Notes: In this problem, an accent above a vowel (e.g., in “kété”) indicates that the vowel has high tone. Unmarked vowels have low tone. A consonant or vowel written twice in a row (e.g., in “guurafis”) is pronounced for a longer time by the speaker. An apostrophe following a consonant (e.g., in “s’anubim”) indicates that the consonant is pronounced ejectively (i.e., with air pressure produced in the throat instead of the lungs).",
   "corpus": {
     "sourceLabel": "Dime",
     "targetLabel": "English / Gloss",
@@ -48,136 +46,153 @@
         "id": "r-7",
         "source": "7. goštáf koχsimid s’ááme koχsimubisim šiʔin",
         "target": "Pleasant men washed the pleasant eagle."
-      },
-      {
-        "id": "r-8",
-        "source": "W.",
-        "target": "The sentence is correct as is (change nothing)."
-      },
-      {
-        "id": "r-9",
-        "source": "X.",
-        "target": "Change “kóχin” to “kóχit”."
-      },
-      {
-        "id": "r-10",
-        "source": "Y.",
-        "target": "Change “s’anubim” to “s’anudim”."
-      },
-      {
-        "id": "r-11",
-        "source": "Z.",
-        "target": "Change “s’ááme” to “s’áámaf”."
-      },
-      {
-        "id": "r-12",
-        "source": "W.",
-        "target": "The sentence is correct as is (change nothing)."
-      },
-      {
-        "id": "r-13",
-        "source": "X.",
-        "target": "Change “wúdúraf gúdúmid” to “wúdúrid gúdúmaf”."
-      },
-      {
-        "id": "r-14",
-        "source": "Y.",
-        "target": "Change “šuiftin” to “šuiftit”."
-      },
-      {
-        "id": "r-15",
-        "source": "Z.",
-        "target": "Change “ʔóllóχ” to “ʔámzi”."
-      },
-      {
-        "id": "r-16",
-        "source": "W.",
-        "target": "The sentence is correct as is (change nothing)."
-      },
-      {
-        "id": "r-17",
-        "source": "X.",
-        "target": "Change “goštú zitáfisim” to “goštáfis zitáfid”."
-      },
-      {
-        "id": "r-18",
-        "source": "Y.",
-        "target": "Change “zitáfisim” to “zitidim”."
-      },
-      {
-        "id": "r-19",
-        "source": "Z.",
-        "target": "Change “zitáfisim koχsim” to “zitáf koχsimidisim”."
-      },
-      {
-        "id": "r-20",
-        "source": "W.",
-        "target": "The sentence is correct as is (change nothing)."
-      },
-      {
-        "id": "r-21",
-        "source": "X.",
-        "target": "Change “s’anisubim” to “s’anindisim”."
-      },
-      {
-        "id": "r-22",
-        "source": "Y.",
-        "target": "Change “s’anisubim” to “s’anubisim”."
-      },
-      {
-        "id": "r-23",
-        "source": "Z.",
-        "target": "Change “s’anisubim” to “s’anisim”."
-      },
-      {
-        "id": "r-24",
-        "source": "W.",
-        "target": "The sentence is correct as is (change nothing)."
-      },
-      {
-        "id": "r-25",
-        "source": "X.",
-        "target": "Change “čək’k’ubis kénim” to “čək’k’im kété”."
-      },
-      {
-        "id": "r-26",
-        "source": "Y.",
-        "target": "Change “goštú čək’k’ubis” to “goštaf čək’k’idis”."
-      },
-      {
-        "id": "r-27",
-        "source": "Z.",
-        "target": "Change “šiʔin” to “šiʔit”."
-      },
-      {
-        "id": "r-28",
-        "source": "W.",
-        "target": "The sentence is correct as is (change nothing)."
-      },
-      {
-        "id": "r-29",
-        "source": "X.",
-        "target": "Change “ʔólóχ” to “ʔámzi”."
-      },
-      {
-        "id": "r-30",
-        "source": "Y.",
-        "target": "Change “s’ááme” to “s’áámim”."
-      },
-      {
-        "id": "r-31",
-        "source": "Z.",
-        "target": "Change “bášmubisim” to “bášmidisim”."
       }
     ]
   },
   "tasks": [
     {
       "id": "t1",
-      "label": "1",
-      "prompt": "Solve the tasks in the Official Problem PDF and record your rules and translations here."
+      "label": "F1",
+      "prompt": "Translate the eighth sentence into English: The six sentences below were uttered by a linguist who had been trying to learn Dime. Unfortunately, only three of them were fully understood by native speakers; the other three were deemed incorrect, meaning they contained mistakes or were not understood at all."
+    },
+    {
+      "id": "t2",
+      "label": "F2",
+      "prompt": "For each of the following six sentences, choose from the options provided to convert it into a grammatically correct Dime sentence. (Remember that three of the sentences are already grammatically correct — for these three sentences, you should choose option W.) For every sentence, only one option will successfully produce a grammatically correct sentence. Circle the correct option."
+    },
+    {
+      "id": "t3",
+      "label": "F3",
+      "prompt": "Translate the corrected versions (or the original versions, for the sentences that were already correct) of the following six sentences into English. Write your translation in the box below each set of options. Dime is an Afroasiatic language spoken in Ethiopia. Estimates of the number of speakers of Dime vary from a few hundred, on the low end, up to a few thousand; all studies agree, however, that the number of speakers is decreasing, and the language is threatened with extinction. Dime speakers live in a"
+    },
+    {
+      "id": "t4",
+      "label": "F3.a",
+      "prompt": "ʔaté s’ááme s’anubim kóχin"
+    },
+    {
+      "id": "t5",
+      "label": "F3.W",
+      "prompt": "The sentence is correct as is (change nothing)."
+    },
+    {
+      "id": "t6",
+      "label": "F3.X",
+      "prompt": "Change “kóχin” to “kóχit”."
+    },
+    {
+      "id": "t7",
+      "label": "F3.Y",
+      "prompt": "Change “s’anubim” to “s’anudim”."
+    },
+    {
+      "id": "t8",
+      "label": "F3.Z",
+      "prompt": "Change “s’ááme” to “s’áámaf”. Translation:"
+    },
+    {
+      "id": "t9",
+      "label": "F3.b",
+      "prompt": "wúdúraf gúdúmid zime kitimubisim ʔóllóχ šuiftin"
+    },
+    {
+      "id": "t10",
+      "label": "F3.X",
+      "prompt": "Change “wúdúraf gúdúmid” to “wúdúrid gúdúmaf”."
+    },
+    {
+      "id": "t11",
+      "label": "F3.Y",
+      "prompt": "Change “šuiftin” to “šuiftit”."
+    },
+    {
+      "id": "t12",
+      "label": "F3.Z",
+      "prompt": "Change “ʔóllóχ” to “ʔámzi”. Translation:"
+    },
+    {
+      "id": "t13",
+      "label": "F3.c",
+      "prompt": "goštú zitáfisim koχsim yefin"
+    },
+    {
+      "id": "t14",
+      "label": "F3.X",
+      "prompt": "Change “goštú zitáfisim” to “goštáfis zitáfid”."
+    },
+    {
+      "id": "t15",
+      "label": "F3.Y",
+      "prompt": "Change “zitáfisim” to “zitidim”."
+    },
+    {
+      "id": "t16",
+      "label": "F3.Z",
+      "prompt": "Change “zitáfisim koχsim” to “zitáf koχsimidisim”. Translation:"
+    },
+    {
+      "id": "t17",
+      "label": "F3.d",
+      "prompt": "wúdúris guuru s’anisubim maddin"
+    },
+    {
+      "id": "t18",
+      "label": "F3.X",
+      "prompt": "Change “s’anisubim” to “s’anindisim”."
+    },
+    {
+      "id": "t19",
+      "label": "F3.Y",
+      "prompt": "Change “s’anisubim” to “s’anubisim”."
+    },
+    {
+      "id": "t20",
+      "label": "F3.Z",
+      "prompt": "Change “s’anisubim” to “s’anisim”. Translation:"
+    },
+    {
+      "id": "t21",
+      "label": "F3.e",
+      "prompt": "goštú čək’k’ubis kénim šiʔin"
+    },
+    {
+      "id": "t22",
+      "label": "F3.X",
+      "prompt": "Change “čək’k’ubis kénim” to “čək’k’im kété”."
+    },
+    {
+      "id": "t23",
+      "label": "F3.Y",
+      "prompt": "Change “goštú čək’k’ubis” to “goštaf čək’k’idis”."
+    },
+    {
+      "id": "t24",
+      "label": "F3.Z",
+      "prompt": "Change “šiʔin” to “šiʔit”. Translation:"
+    },
+    {
+      "id": "t25",
+      "label": "F3.f",
+      "prompt": "kété s’ááme bášmubisim ʔólóχ gáʔin"
+    },
+    {
+      "id": "t26",
+      "label": "F3.X",
+      "prompt": "Change “ʔólóχ” to “ʔámzi”."
+    },
+    {
+      "id": "t27",
+      "label": "F3.Y",
+      "prompt": "Change “s’ááme” to “s’áámim”."
+    },
+    {
+      "id": "t28",
+      "label": "F3.Z",
+      "prompt": "Change “bášmubisim” to “bášmidisim”. Translation:"
     }
   ],
+  "round": "Problems",
+  "problem_number": "6",
   "pdf_url": "https://olimpicos.net/files/naclo/NACLO_2021_1_Q6.pdf",
   "solution_pdf_url": "https://olimpicos.net/files/naclo/NACLO_2021_1_S6.pdf"
 }

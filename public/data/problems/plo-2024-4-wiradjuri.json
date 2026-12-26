@@ -7,8 +7,6 @@
   "type": "rosetta",
   "difficulty": "Advanced",
   "source_url": "https://olimpicos.net/plo/#2024",
-  "round": "Senior",
-  "problem_number": "4",
   "intro": "Assignment 3: (4 marks) Translate the following Tlingit phrases literally into English. Their meanings are provided for reference.\n\n(a) waxʼahéeni, “tears” (b) kaa xʼa.eetí, “leftover food”",
   "corpus": {
     "sourceLabel": "Wiradjuri",
@@ -18,54 +16,91 @@
   "tasks": [
     {
       "id": "t1",
-      "label": "1",
-      "prompt": "Assignment 4: (4 marks) Translate into Tlingit: (a) mayor; (b) On The Water House. – Pratyush Vempati Problem 4: Wiradjuri                                                                      (20 marks) Here are some sentences in Wiradjuri5 and their corresponding English translations. inarru burai bume                    a woman beat a child bumalali nal                         strike me again nal bumani dyin                      I was struck by him"
+      "label": "4",
+      "prompt": "(4 marks) Translate into Tlingit: (a) mayor; (b) On The Water House. – Pratyush Vempati"
     },
     {
       "id": "t2",
-      "label": "a",
-      "prompt": "karia mirri dharalmambia"
+      "label": "4",
+      "prompt": "Wiradjuri (20 marks) Here are some sentences in Wiradjuri5 and their corresponding English translations. inarru burai bume a woman beat a child bumalali nal strike me again nal bumani dyin I was struck by him bumai malang ngin-dyu I should strike him inarru wille dharalgiri a woman will eat an opossum6"
     },
     {
       "id": "t3",
-      "label": "b",
-      "prompt": "willedu inar bumalgiri"
+      "label": "1",
+      "prompt": "(3 marks) Translate from Wiradjuri:"
     },
     {
       "id": "t4",
-      "label": "c",
-      "prompt": "karia nal buma Wiradjuri is a language in the Pama-Nyungan family spoken by approximately 1500 people in Australia. An opossum is a nocturnal marsupial roughly the size of a house cat. Assignment 2: (5 marks) Translate into Wiradjuri. If a sentence has multiple possible translations, write at least one."
+      "label": "1.a",
+      "prompt": "karia mirri dharalmambia"
     },
     {
       "id": "t5",
-      "label": "a",
-      "prompt": "tell him again"
+      "label": "1.b",
+      "prompt": "willedu inar bumalgiri"
     },
     {
       "id": "t6",
-      "label": "b",
-      "prompt": "eat him"
+      "label": "1.c",
+      "prompt": "karia nal buma Wiradjuri is a language in the Pama-Nyungan family spoken by approximately 1500 people in Australia. An opossum is a nocturnal marsupial roughly the size of a house cat."
     },
     {
       "id": "t7",
-      "label": "c",
-      "prompt": "I should have eaten him"
+      "label": "2",
+      "prompt": "(5 marks) Translate into Wiradjuri. If a sentence has multiple possible translations, write at least one."
     },
     {
       "id": "t8",
-      "label": "d",
-      "prompt": "a man told a child"
+      "label": "2.a",
+      "prompt": "tell him again"
     },
     {
       "id": "t9",
-      "label": "e",
-      "prompt": "a woman was told by an opossum Assignment 3: (12 marks) Explain your solution. – Anshul Bhagwat Problem 5: When it clicks…                                                                       (18 marks) Given below are 18 phrases in Xhosa7 and their corresponding English translations in arbitrary order.8 izitya ezinthathu, abantu ababini, umbuzo omnye, imibuzo emibini, ilizwe elinye, imithi emithathu, umntu omnye, imibuzo emihlanu,"
+      "label": "2.b",
+      "prompt": "eat him"
     },
     {
       "id": "t10",
-      "label": "a",
-      "prompt": "three women Xhosa is a Nguni language spoken by around 10 million people and is an official language in Zimbabwe and South Africa. kh, tsh, th, and ty are single consonants. x is a click consonant, i.e. produced by clicking the tongue inside the mouth. The given data have been simplified from the original Xhosa for this problem. Panini Linguistics Olympiad 2024 – Round 1 (Senior) – Question Booklet                                page 7 of 8"
+      "label": "2.c",
+      "prompt": "I should have eaten him"
+    },
+    {
+      "id": "t11",
+      "label": "2.d",
+      "prompt": "a man told a child"
+    },
+    {
+      "id": "t12",
+      "label": "2.e",
+      "prompt": "a woman was told by an opossum"
+    },
+    {
+      "id": "t13",
+      "label": "3",
+      "prompt": "(12 marks) Explain your solution. – Anshul Bhagwat"
+    },
+    {
+      "id": "t14",
+      "label": "3.5",
+      "prompt": "When it clicks… (18 marks) Given below are 18 phrases in Xhosa7 and their corresponding English translations in arbitrary order.8 izitya ezinthathu, abantu ababini, umbuzo omnye, imibuzo emibini, ilizwe elinye, imithi emithathu, umntu omnye, imibuzo emihlanu, isitya esinye, ubomi, isitshixo esinye, ukutya, umfundi omnye, izitshixo ezinthathu, ilikhaya elinye, abafundi ababini, amakhaya amabini, ubuntu"
+    },
+    {
+      "id": "t15",
+      "label": "1",
+      "prompt": "(9 marks) Determine the correct correspondences."
+    },
+    {
+      "id": "t16",
+      "label": "2",
+      "prompt": "(3 marks) Given that umfazi means “woman” and amazwi means “voices”, translate into Xhosa:"
+    },
+    {
+      "id": "t17",
+      "label": "2.a",
+      "prompt": "three women Xhosa is a Nguni language spoken by around 10 million people and is an official language in Zimbabwe and South Africa. kh, tsh, th, and ty are single consonants. x is a click consonant, i.e. produced by clicking the tongue inside the mouth. The given data have been simplified from the original Xhosa for this problem."
     }
   ],
+  "round": "Senior",
+  "problem_number": "4",
   "pdf_url": "https://olimpicos.net/files/plo/PLO_2024_Q4.pdf"
 }

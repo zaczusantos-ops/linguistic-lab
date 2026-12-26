@@ -7,9 +7,7 @@
   "type": "rosetta",
   "difficulty": "Olympiad",
   "source_url": "https://olimpicos.net/iol/#2007",
-  "round": "Individual Contest",
-  "problem_number": "2",
-  "intro": "Problem !2 (20 marks) Given below are words of the Movima1 language in two forms: the base form and the negative form. Some forms have been left out: §1. Instead of standing for a sequence of two sounds, a certain combination of two letters always stands for a single specific consonant in Movima. Which combination is this? §2. Fill in the gaps. Notes: y reads as y in yahoo, \" as ch in church; #, !, ’ are specific consonants of Movima; a colon after a vowel indicates length. A tipoy is a long sleeveless chemise worn by Indian women. Dmitry Gerasimov 1 The Movima language is spoken by approx. 1500 people in the north of Bolivia.    It is not known to be related to any",
+  "intro": "Problem !2 (20 marks) Given below are words of the Movima1 language in two forms: the base form and the negative form. Some forms have been left out: §1. Instead of standing for a sequence of two sounds, a certain combination of two letters always stands for a single specific consonant in Movima. Which combination is this? §2. Fill in the gaps. Notes: y reads as y in yahoo, \" as ch in church; #, !, ’ are specific consonants of Movima; a colon after a vowel indicates length. A tipoy is a long sleeveless chemise worn by Indian women. Dmitry Gerasimov 1 The Movima language is spoken by approx. 1500 people in the north of Bolivia.    It is not known to be related to any other language. Problem !3 (20 marks)",
   "corpus": {
     "sourceLabel": "Movima",
     "targetLabel": "English / Gloss",
@@ -90,9 +88,31 @@
     {
       "id": "t1",
       "label": "1",
-      "prompt": "Solve the tasks in the Official Problem PDF and record your rules and translations here."
+      "prompt": "indicate which one you think is more plausible and explain why."
+    },
+    {
+      "id": "t2",
+      "label": "2",
+      "prompt": "§1.      Determine which is which."
+    },
+    {
+      "id": "t3",
+      "label": "3",
+      "prompt": "§2.      Write this equality in numerals:"
+    },
+    {
+      "id": "t4",
+      "label": "4",
+      "prompt": "§3.      Write in numerals:"
+    },
+    {
+      "id": "t5",
+      "label": "5",
+      "prompt": "§4.      Write out in Ndom: 58; 87."
     }
   ],
+  "round": "Individual Contest",
+  "problem_number": "2",
   "pdf_url": "https://olimpicos.net/files/iol/IOL_2007_Q1-5.pdf",
   "solution_pdf_url": "https://olimpicos.net/files/iol/IOL_2007_S1-5.pdf"
 }

@@ -7,8 +7,6 @@
   "type": "rosetta",
   "difficulty": "Olympiad",
   "source_url": "https://olimpicos.net/iol/#2019",
-  "round": "Individual Contest",
-  "problem_number": "1",
   "intro": "Problem 1 (20 points). Here are some sentences in Yonggom and their English transla- tions: awon ye weng wengambaraneen.",
   "corpus": {
     "sourceLabel": "Yonggom",
@@ -120,9 +118,11 @@
     {
       "id": "t12",
       "label": "21",
-      "prompt": "You(sg) eat the bread and sing. △ !   Yonggom belongs to the Ok group of the Trans-New Guinea family. It is spoken by approx. 6,000 people in Papua New Guinea.                        —Ivan Derzhanski Individual Contest Problems"
+      "prompt": "You(sg) eat the bread and sing."
     }
   ],
+  "round": "Individual Contest",
+  "problem_number": "1",
   "pdf_url": "https://olimpicos.net/files/iol/IOL_2019_Q1-5.pdf",
   "solution_pdf_url": "https://olimpicos.net/files/iol/IOL_2019_S1-5.pdf"
 }

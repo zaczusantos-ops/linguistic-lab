@@ -7,240 +7,233 @@
   "type": "rosetta",
   "difficulty": "Intermediate",
   "source_url": "https://olimpicos.net/naclo/#2013",
-  "round": "Problems",
-  "problem_number": "10",
-  "intro": "The following is a list of Stockholm metro stations, translated into English. Actually, a few of them are pretty loose translations, and some are a bit over-literal. (We adapted them from a humorous map published by the English-language Swedish newsmagazine The Local.) Nonetheless, we think you’ll be able to match up most of them. Put the appropriate station number next to its English translation. ____ John’s Grove YOUR NAME: 88 89 22 23 24          26 27                    32 33 34             2                                                  1 79 80 REGISTRATION #",
+  "intro": "The following is a list of Stockholm metro stations, translated into English. Actually, a few of them are pretty loose translations, and some are a bit over-literal. (We adapted them from a humorous map published by the English-language Swedish newsmagazine The Local.) Nonetheless, we think you’ll be able to match up most of them. Put the appropriate station number next to its English translation. ____ John’s Grove 88 89 22 23 24          26 27                    32 33 34             2                                                  1 79 80 REGISTRATION #",
   "corpus": {
     "sourceLabel": "Stockholms Tunnelbana",
     "targetLabel": "English / Gloss",
     "entries": [
       {
         "id": "r-1",
-        "source": "YOUR NAME:",
-        "target": "REGISTRATION #"
-      },
-      {
-        "id": "r-2",
         "source": "____ Abraham’s Mountain",
         "target": "____ King’s Garden"
       },
       {
-        "id": "r-3",
+        "id": "r-2",
         "source": "____ Alder Bay",
         "target": "____ Lake Mälaren Heights"
       },
       {
-        "id": "r-4",
+        "id": "r-3",
         "source": "____ Alder Village",
         "target": "____ Manor"
       },
       {
-        "id": "r-5",
+        "id": "r-4",
         "source": "____ Axel’s Mountain",
         "target": "____ Mary Market"
       },
       {
-        "id": "r-6",
+        "id": "r-5",
         "source": "____ Band Pasture",
         "target": "____ Meadow Village Square"
       },
       {
-        "id": "r-7",
+        "id": "r-6",
         "source": "____ Birch Pasture",
         "target": "____ Mount Christine"
       },
       {
-        "id": "r-8",
+        "id": "r-7",
         "source": "____ Channel Village Mountain Centre",
         "target": "____ Mountain Hammer"
       },
       {
-        "id": "r-9",
+        "id": "r-8",
         "source": "____ Charles Square",
         "target": "____ Odin Square"
       },
       {
-        "id": "r-10",
+        "id": "r-9",
         "source": "____ Dark Mountain",
         "target": "____ Pasture Manor"
       },
       {
-        "id": "r-11",
+        "id": "r-10",
         "source": "____ Fathertown",
         "target": "____ Rink Village"
       },
       {
-        "id": "r-12",
+        "id": "r-11",
         "source": "____ Fathertown Beach",
         "target": "____ Spring Mountain"
       },
       {
-        "id": "r-13",
+        "id": "r-12",
         "source": "____ Forest Church Garden",
         "target": "____ Spring Village Farm"
       },
       {
-        "id": "r-14",
+        "id": "r-13",
         "source": "____ Gullmar’s Square",
         "target": "____ St. Eric’s Square"
       },
       {
-        "id": "r-15",
+        "id": "r-14",
         "source": "____ Hall Grove",
         "target": "____ Sture Village"
       },
       {
-        "id": "r-16",
+        "id": "r-15",
         "source": "____ Hammer Village Heights",
         "target": "____ Telephone Square"
       },
       {
-        "id": "r-17",
+        "id": "r-16",
         "source": "____ Haymarket",
         "target": "____ Tender Village Center"
       },
       {
-        "id": "r-18",
+        "id": "r-17",
         "source": "____ Hazel Village Beach",
         "target": "____ Thorild’s Square"
       },
       {
-        "id": "r-19",
+        "id": "r-18",
         "source": "____ Hazel Village Farm",
         "target": "____ Town Pasture"
       },
       {
-        "id": "r-20",
+        "id": "r-19",
         "source": "____ House Village",
         "target": "____ Western Cottage"
       },
       {
-        "id": "r-21",
+        "id": "r-20",
         "source": "____ Iceland Market",
         "target": "____ Westwood"
       },
       {
-        "id": "r-22",
+        "id": "r-21",
         "source": "16",
         "target": "100"
       },
       {
-        "id": "r-23",
+        "id": "r-22",
         "source": "11",
         "target": "15"
       },
       {
-        "id": "r-24",
+        "id": "r-23",
         "source": "10",
         "target": "99"
       },
       {
-        "id": "r-25",
+        "id": "r-24",
         "source": "35",
         "target": "98"
       },
       {
-        "id": "r-26",
+        "id": "r-25",
         "source": "8",
         "target": "13"
       },
       {
-        "id": "r-27",
+        "id": "r-26",
         "source": "3",
         "target": "97"
       },
       {
-        "id": "r-28",
+        "id": "r-27",
         "source": "6",
         "target": "96"
       },
       {
-        "id": "r-29",
+        "id": "r-28",
         "source": "37",
         "target": "95"
       },
       {
-        "id": "r-30",
+        "id": "r-29",
         "source": "38",
         "target": "93"
       },
       {
-        "id": "r-31",
+        "id": "r-30",
         "source": "31",
         "target": "39"
       },
       {
-        "id": "r-32",
+        "id": "r-31",
         "source": "20",
         "target": "21"
       },
       {
-        "id": "r-33",
+        "id": "r-32",
         "source": "25",
         "target": "28 29 30"
       },
       {
-        "id": "r-34",
+        "id": "r-33",
         "source": "82",
         "target": "41"
       },
       {
-        "id": "r-35",
+        "id": "r-34",
         "source": "83",
         "target": "44"
       },
       {
-        "id": "r-36",
+        "id": "r-35",
         "source": "84",
         "target": "54"
       },
       {
-        "id": "r-37",
+        "id": "r-36",
         "source": "76",
         "target": "86"
       },
       {
-        "id": "r-38",
+        "id": "r-37",
         "source": "45",
         "target": "64"
       },
       {
-        "id": "r-39",
+        "id": "r-38",
         "source": "46",
         "target": "66"
       },
       {
-        "id": "r-40",
+        "id": "r-39",
         "source": "71",
         "target": "48"
       },
       {
-        "id": "r-41",
+        "id": "r-40",
         "source": "56",
         "target": "67"
       },
       {
-        "id": "r-42",
+        "id": "r-41",
         "source": "49",
         "target": "57"
       },
       {
-        "id": "r-43",
+        "id": "r-42",
         "source": "50",
         "target": "47"
       },
       {
-        "id": "r-44",
+        "id": "r-43",
         "source": "70",
         "target": "51"
       },
       {
-        "id": "r-45",
+        "id": "r-44",
         "source": "69",
         "target": "59"
       },
       {
-        "id": "r-46",
+        "id": "r-45",
         "source": "53",
         "target": "60"
       }
@@ -249,10 +242,72 @@
   "tasks": [
     {
       "id": "t1",
-      "label": "1",
-      "prompt": "Solve the tasks in the Official Problem PDF and record your rules and translations here."
+      "label": "12",
+      "prompt": "Fill in blank (12): 12 | 16 | 100"
+    },
+    {
+      "id": "t2",
+      "label": "9",
+      "prompt": "Fill in blank (9): 9 | 35 | 98"
+    },
+    {
+      "id": "t3",
+      "label": "7",
+      "prompt": "Fill in blank (7): 7 | 3 | 97"
+    },
+    {
+      "id": "t4",
+      "label": "4",
+      "prompt": "Fill in blank (4): 4 | 37 | 95"
+    },
+    {
+      "id": "t5",
+      "label": "2",
+      "prompt": "Fill in blank (2): 22 23 24 | 26 27 | 32 33 34 | 2 | 1"
+    },
+    {
+      "id": "t6",
+      "label": "19",
+      "prompt": "Fill in blank (19): 19 | 20 | 21 | 25 | 28 29 30"
+    },
+    {
+      "id": "t7",
+      "label": "78",
+      "prompt": "Fill in blank (78): 78 | 82 | 41"
+    },
+    {
+      "id": "t8",
+      "label": "77",
+      "prompt": "Fill in blank (77): 77 | 83 | 44"
+    },
+    {
+      "id": "t9",
+      "label": "75",
+      "prompt": "Fill in blank (75): 75 | 84 | 54"
+    },
+    {
+      "id": "t10",
+      "label": "74",
+      "prompt": "Fill in blank (74): 74 | 81 | 85 | 63"
+    },
+    {
+      "id": "t11",
+      "label": "73",
+      "prompt": "Fill in blank (73): 73 | 76 | 86 | 45 | 64"
+    },
+    {
+      "id": "t12",
+      "label": "72",
+      "prompt": "Fill in blank (72): 72 | 87 | 55 | 65"
+    },
+    {
+      "id": "t13",
+      "label": "68",
+      "prompt": "Fill in blank (68): 68 | 69 | 59"
     }
   ],
+  "round": "Problems",
+  "problem_number": "10",
   "pdf_url": "https://olimpicos.net/files/naclo/NACLO_2013_2_Q10.pdf",
   "solution_pdf_url": "https://olimpicos.net/files/naclo/NACLO_2013_2_S10.pdf"
 }

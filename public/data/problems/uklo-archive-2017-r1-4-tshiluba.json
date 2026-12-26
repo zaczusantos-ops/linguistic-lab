@@ -1,0 +1,137 @@
+{
+  "id": "uklo-archive-2017-r1-4-tshiluba",
+  "title": "Tshiluba",
+  "olympiad": "UKLO",
+  "year": 2017,
+  "language": "Tshiluba",
+  "type": "rosetta",
+  "difficulty": "Intermediate",
+  "source_url": "https://www.uklo.org/past-exam-papers/",
+  "intro": "Problem 4. A little Tshiluba (10 marks) Tshiluba, spoken by about 6 million people, is one of the official languages of the Democratic Republic of the Congo. It belongs to a group of languages known as the Bantu languages.\n\nBelow are some sentences in Tshiluba, along with their English translations. Fill the empty cells 1-8.\n\nLanguage family: Altantic-Congo, Bantu | Author: Tom McCoy | UKLO official level/mean score: Foundation / Intermediate [46% // 59%]",
+  "corpus": {
+    "sourceLabel": "Tshiluba",
+    "targetLabel": "English / Gloss",
+    "entries": [
+      {
+        "id": "r-1",
+        "source": "Tshiluba",
+        "target": "English"
+      },
+      {
+        "id": "r-2",
+        "source": "mukaji uvwa mumona muana.",
+        "target": "The woman saw the child."
+      },
+      {
+        "id": "r-3",
+        "source": "bakaji bavwa bamona muana.",
+        "target": "The women saw the child."
+      },
+      {
+        "id": "r-4",
+        "source": "muluma uvwa mumona bakaji.",
+        "target": "The man saw the women."
+      },
+      {
+        "id": "r-5",
+        "source": "muluma uvwa mumona bambuji.",
+        "target": "The man saw the goats."
+      },
+      {
+        "id": "r-6",
+        "source": "muluma udi mumona bambuji.",
+        "target": "The man sees the goats."
+      },
+      {
+        "id": "r-7",
+        "source": "banzolu bavwa bamona bantambwe.",
+        "target": "The chickens saw the lions."
+      },
+      {
+        "id": "r-8",
+        "source": "tubambwa tuvwa tumona baluma.",
+        "target": "The small dogs saw the men."
+      },
+      {
+        "id": "r-9",
+        "source": "mbwa uvwa mumona ntambwe.",
+        "target": "The dog saw the lion."
+      },
+      {
+        "id": "r-10",
+        "source": "ntambwe uvwa mumona tubanzolu.",
+        "target": "The lion saw the small chickens."
+      },
+      {
+        "id": "r-11",
+        "source": "kanzolu kavwa kamona tubantambwe.",
+        "target": "The small chicken saw the small lions."
+      },
+      {
+        "id": "r-12",
+        "source": "tubakulu tuvwa tumona mbwa.",
+        "target": "The small adults saw the dog."
+      },
+      {
+        "id": "r-13",
+        "source": "kamulunda kavwa kapeta kantambwe.",
+        "target": "The small friend found the small lion."
+      },
+      {
+        "id": "r-14",
+        "source": "1",
+        "target": "Dog"
+      },
+      {
+        "id": "r-15",
+        "source": "2",
+        "target": "The man saw the child."
+      },
+      {
+        "id": "r-16",
+        "source": "3",
+        "target": "The chicken saw the dogs."
+      },
+      {
+        "id": "r-17",
+        "source": "4",
+        "target": "The adult found the goat."
+      },
+      {
+        "id": "r-18",
+        "source": "5",
+        "target": "The small goats found the small child."
+      },
+      {
+        "id": "r-19",
+        "source": "balunda",
+        "target": "6"
+      },
+      {
+        "id": "r-20",
+        "source": "cimuma",
+        "target": "fruit"
+      },
+      {
+        "id": "r-21",
+        "source": "bimuma",
+        "target": "fruits"
+      }
+    ]
+  },
+  "tasks": [
+    {
+      "id": "t1",
+      "label": "1",
+      "prompt": "bimuma                                           fruits cimuma civwa cimona ntambwe.                     7 ntambwe uvwa mumona tubimuma.                    8"
+    }
+  ],
+  "round": "R1 · Foundation, Intermediate",
+  "problem_number": "4",
+  "pdf_url": "https://www.uklo.org/wp-content/uploads/2022/05/2017_4.-Tshiluba.pdf",
+  "solution_pdf_url": "https://www.uklo.org/wp-content/uploads/2022/05/2017_4.-Tshiluba.pdf",
+  "solution": {
+    "notes": "Your name:\n\nThe UK Linguistics Olympiad 2017\nSolution and marking.\nScoring:\n\n          1 point for each correct word. No half marks. (max. 25)\n              o No points for ‘the’, accept without ‘the’.\n          Score positively – 1 for each target word, ignore extra non-target words.\n              o But insist on correct order; if A … B should be B … A, accept A but not B.\n              o Insist on correct number (singular/plural)\n              o Accept a noun only if its grammatical function is right.\n              o Reject active-passive exchanges even if the meaning is the same.\n          Score generously – if different scores are possible, choose the highest.\n                      Tshiluba                                    English                 points\n\n mukaji uvwa mumona muana.                       The woman saw the child.\n\n bakaji bavwa bamona muana.                      The women saw the child.\n\n muluma uvwa mumona bakaji.                      The man saw the women.\n\n muluma uvwa mumona bambuji.                     The man saw the goats.\n\n muluma udi mumona bambuji.                      The man sees the goats.\n\n banzolu bavwa bamona bantambwe.                 The chickens saw the lions.\n\n tubambwa tuvwa tumona baluma.                   The small dogs saw the men.\n\n mbwa uvwa mumona ntambwe.                       The dog saw the lion.\n\n ntambwe uvwa mumona tubanzolu.                  The lion saw the small chickens.\n\n kanzolu kavwa kamona tubantambwe.               The small chicken saw the small lions.\n\n tubakulu tuvwa tumona mbwa.                     The small adults saw the dog.\n\n kamulunda kavwa kapeta kantambwe.               The small friend found the small lion.\n\n 1 mbwa                                          Dog                                      1\n\n 2 muluma uvwa mumona muana.                     The man saw the child.                   4\n\n 3 nzolu uvwa mumona bambwa.                     The chicken saw the dogs.                4\n\n 4 mukulu uvwa mupeta mbuji.                     The adult found the goat.                4\n\n 5 tubambuji tuvwa tupeta kamuana.               The small goats found the small child.   4\n\n balunda                                         6 friends [not: friend]                  1\n\n cimuma                                          fruit\n\n bimuma                                          fruits\n\n cimuma civwa cimona ntambwe.                    7 The fruit saw the lion.                3\n\n ntambwe uvwa mumona tubimuma.                   8 The lion saw the small fruits.         4\n\nYour name:\n\nThe UK Linguistics Olympiad 2017\n\nCommentary\nThis problem is about the syntax and morphology of a typical Bantu language, in which prefixes distinguish\nsingular and plural nouns, and are repeated on words to which they are related, including verbs. But there are\nsome extra twists to the story. In the following N, S and P stand for prefixes which are explained below.\n\n       N (‘number’) distinguishes singular and plural:\n             o N is generally mu for the singular and ba for the plural, but\n             o before words beginning with n/m + consonant, which also happen to be animal\n                names, mu disappears (e.g. mbwa, ntambe).\n       S (‘small’) means ‘small’:\n             o S is ka (singular) or tu (plural).\n             o S stands before N (e.g. kamuntu)\n       P (‘prefix’) is the prefix which is repeated on the verb and ‘the’ (see below).\n             o P is the noun’s first prefix, so if there is an S, S = P; otherwise N = P.\n       Subjects and objects are treated differently:\n…",
+    "answers": {}
+  }
+}

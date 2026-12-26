@@ -7,8 +7,6 @@
   "type": "rosetta",
   "difficulty": "Intermediate",
   "source_url": "https://olimpicos.net/naclo/#2024",
-  "round": "Problems",
-  "problem_number": "5",
   "intro": "English, children often overgeneralize by producing words such as thinked or bringed.\n\nMake sure you record your answers in your Answer Sheets!\n\nFlag semaphore is a technique that uses flags to communicate, best known for enabling sailors to talk across long distances. Below are several Japanese words written in three different ways: in a standard Japanese script called katakana, in the Latin script (the same set of letters that are used to write English), and in the Japanese version of flag semaphore. Definitions are also provided, but they are not needed to solve the problem. Knowledge of Japanese is also not needed. that aitsu person",
   "corpus": {
     "sourceLabel": "Japanese From Afar",
@@ -43,191 +41,48 @@
         "id": "r-6",
         "source": "naomi",
         "target": "Naomi"
-      },
-      {
-        "id": "r-7",
-        "source": "A.",
-        "target": "B."
-      },
-      {
-        "id": "r-8",
-        "source": "C.",
-        "target": "D."
-      },
-      {
-        "id": "r-9",
-        "source": "E.",
-        "target": "F."
-      },
-      {
-        "id": "r-10",
-        "source": "G.",
-        "target": "H."
-      },
-      {
-        "id": "r-11",
-        "source": "Root Forms",
-        "target": "Progressive Forms"
-      },
-      {
-        "id": "r-12",
-        "source": "keman",
-        "target": "to eat"
-      },
-      {
-        "id": "r-13",
-        "source": "kemakan",
-        "target": "eating"
-      },
-      {
-        "id": "r-14",
-        "source": "ivu",
-        "target": "to talk"
-      },
-      {
-        "id": "r-15",
-        "source": "ivuivu",
-        "target": "talking"
-      },
-      {
-        "id": "r-16",
-        "source": "kivata",
-        "target": "to ask"
-      },
-      {
-        "id": "r-17",
-        "source": "kivatavata",
-        "target": "asking"
-      },
-      {
-        "id": "r-18",
-        "source": "lemumay",
-        "target": "to hit"
-      },
-      {
-        "id": "r-19",
-        "source": "lemumalumay",
-        "target": "hitting"
-      },
-      {
-        "id": "r-20",
-        "source": "temekel",
-        "target": "to drink"
-      },
-      {
-        "id": "r-21",
-        "source": "temeketekel",
-        "target": "drinking"
-      },
-      {
-        "id": "r-22",
-        "source": "kalidjikidj",
-        "target": "to flash"
-      },
-      {
-        "id": "r-23",
-        "source": "kalidjikidjikidj",
-        "target": "flashing"
-      },
-      {
-        "id": "r-24",
-        "source": "paderua",
-        "target": "to hiccup"
-      },
-      {
-        "id": "r-25",
-        "source": "paderuarua",
-        "target": "hiccupping"
-      },
-      {
-        "id": "r-26",
-        "source": "semutjiray",
-        "target": "to spit"
-      },
-      {
-        "id": "r-27",
-        "source": "semutjiratjiray",
-        "target": "spitting"
-      },
-      {
-        "id": "r-28",
-        "source": "kemesa",
-        "target": "to cook"
-      },
-      {
-        "id": "r-29",
-        "source": "kemesakesa",
-        "target": "cooking"
-      },
-      {
-        "id": "r-30",
-        "source": "temulu",
-        "target": "to teach"
-      },
-      {
-        "id": "r-31",
-        "source": "(a)",
-        "target": "teaching"
-      },
-      {
-        "id": "r-32",
-        "source": "djemavac",
-        "target": "to walk"
-      },
-      {
-        "id": "r-33",
-        "source": "(b)",
-        "target": "walking"
-      },
-      {
-        "id": "r-34",
-        "source": "lemenguaq",
-        "target": "to fix"
-      },
-      {
-        "id": "r-35",
-        "source": "(c)",
-        "target": "fixing"
-      },
-      {
-        "id": "r-36",
-        "source": "mikerekel",
-        "target": "to shake"
-      },
-      {
-        "id": "r-37",
-        "source": "(d)",
-        "target": "shaking"
-      },
-      {
-        "id": "r-38",
-        "source": "takalava",
-        "target": "to wait"
-      },
-      {
-        "id": "r-39",
-        "source": "(e)",
-        "target": "waiting"
-      },
-      {
-        "id": "r-40",
-        "source": "masasevalit",
-        "target": "to take a turn"
-      },
-      {
-        "id": "r-41",
-        "source": "(f)",
-        "target": "taking turns"
       }
     ]
   },
   "tasks": [
     {
       "id": "t1",
-      "label": "1",
-      "prompt": "Solve the tasks in the Official Problem PDF and record your rules and translations here."
+      "label": "E1",
+      "prompt": "Below, numbered (i) through (vii), there are several more katakana characters along with their equivalents in the Latin script. On your Answer Sheets, match each of these to the correct Japanese Flag Semaphore example from A through H. Each of your answers should be written as one letter (A, B, C, D, E, F, G, or H). Be warned: one of these eight letters will remain unused!"
+    },
+    {
+      "id": "t2",
+      "label": "E1.A",
+      "prompt": "B. C. D."
+    },
+    {
+      "id": "t3",
+      "label": "E1.E",
+      "prompt": "F. G. H."
+    },
+    {
+      "id": "t4",
+      "label": "E2",
+      "prompt": "The letter that was not used in E1 corresponds to one of the characters below. Which one? Circle your answer on your Answer Sheets. Make sure you record your answers in your Answer Sheets!"
+    },
+    {
+      "id": "t5",
+      "label": "E2.F",
+      "prompt": "Paiwan in Progress (1/1) [10 Points] Paiwan is the language of the Paiwan people, one of the indigenous peoples of Taiwan. There are nearly 100,000 Paiwan people, and approximately 15,000 of them are native speakers of the language. Below are some Paiwan verbs given in two forms: their root form and their progressive form. (The root form is a verb’s basic form, and the progressive is the form that, in English, has the ending –ing.) The meanings of the verbs are provided for interest, but they are not necessary for solving the problem."
+    },
+    {
+      "id": "t6",
+      "label": "F1",
+      "prompt": "Some entries in the table have been left blank. Fill them in on your Answer Sheet. Root Forms Progressive Forms keman to eat kemakan eating ivu to talk ivuivu talking kivata to ask kivatavata asking lemumay to hit lemumalumay hitting"
+    },
+    {
+      "id": "t7",
+      "label": "F1.G",
+      "prompt": "At a Loss for Words (1/5) [15 Points] Researchers at NACLO Labs are working on machine-to-machine communication, and they need your help with something! They are trying to program two robots to talk to each other about cards with shapes on them. Here are some shapes they are using: The two robots are called Describo and Selectrix. Describo’s job will be"
     }
   ],
+  "round": "Problems",
+  "problem_number": "5",
   "pdf_url": "https://olimpicos.net/files/naclo/NACLO_2024_1_Q1-8.pdf",
   "solution_pdf_url": "https://olimpicos.net/files/naclo/NACLO_2024_1_S1-8.pdf"
 }

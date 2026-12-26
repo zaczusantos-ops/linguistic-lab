@@ -7,9 +7,7 @@
   "type": "rosetta",
   "difficulty": "Intermediate",
   "source_url": "https://olimpicos.net/naclo/#2017",
-  "round": "Problems",
-  "problem_number": "12",
-  "intro": "Abkhaz is a Caucasian language predominantly spoken by around 100,000 people in the disputed territory of Abkhazia, and by a few thousand people in Turkey, Georgia, Syria, Russia, and Jordan. Among other things, it is known for having an extraordinary number of consonants (58 in the literary dialect). Here are some Abkhaz sentences in simplified transcription and their corresponding English translations. Notes: The cherkeska is an item of traditional Caucasian clothing, a single breasted collarless coat. A billy-goat is a male goat; a nanny- goat is a female goat. hʷ, ʃʷ, p’, chᵂ, kʷ, ʃ, k’ʷ, ʒʷ, k’, c’, tɕʼ, x, and ʁ are consonants. ә is a vowel. Answer these questions in the Answer Sheets. L1. Translate the following sentences into English: a. Adzʁabchᵂa ajmaakᵂa rәʃop’. b. Aba ajkʷa iʃop’. c. Ak’asәkᵂa ʃʷʃʷup’. a.",
+  "intro": "Abkhaz is a Caucasian language predominantly spoken by around 100,000 people in the disputed territory of Abkhazia, and by a few thousand people in Turkey, Georgia, Syria, Russia, and Jordan. Among other things, it is known for having an extraordinary number of consonants (58 in the literary dialect). Here are some Abkhaz sentences in simplified transcription and their corresponding English translations. Notes: The cherkeska is an item of traditional Caucasian clothing, a single breasted collarless coat. A billy-goat is a male goat; a nanny- goat is a female goat. hʷ, ʃʷ, p’, chᵂ, kʷ, ʃ, k’ʷ, ʒʷ, k’, c’, tɕʼ, x, and ʁ are consonants. ә is a vowel. Answer these questions in the Answer Sheets.",
   "corpus": {
     "sourceLabel": "Abkhaz",
     "targetLabel": "English / Gloss",
@@ -99,10 +97,52 @@
   "tasks": [
     {
       "id": "t1",
-      "label": "1",
-      "prompt": "Solve the tasks in the Official Problem PDF and record your rules and translations here."
+      "label": "L1",
+      "prompt": "Translate the following sentences into English:"
+    },
+    {
+      "id": "t2",
+      "label": "L1.a",
+      "prompt": "Adzʁabchᵂa ajmaakᵂa rәʃop’."
+    },
+    {
+      "id": "t3",
+      "label": "L1.b",
+      "prompt": "Aba ajkʷa iʃop’."
+    },
+    {
+      "id": "t4",
+      "label": "L1.c",
+      "prompt": "Ak’asәkᵂa ʃʷʃʷup’. a. b. c."
+    },
+    {
+      "id": "t5",
+      "label": "L2",
+      "prompt": "Translate the following sentences into Abkhaz:"
+    },
+    {
+      "id": "t6",
+      "label": "L2.a",
+      "prompt": "You (sg) are wearing the cherkeska."
+    },
+    {
+      "id": "t7",
+      "label": "L2.b",
+      "prompt": "The nanny-goat is wearing the shawl."
+    },
+    {
+      "id": "t8",
+      "label": "L2.c",
+      "prompt": "The gods are wearing the felt boots. a. b. c."
+    },
+    {
+      "id": "t9",
+      "label": "L3",
+      "prompt": "Explain your answer."
     }
   ],
+  "round": "Problems",
+  "problem_number": "12",
   "pdf_url": "https://olimpicos.net/files/naclo/NACLO_2017_2_Q12.pdf",
   "solution_pdf_url": "https://olimpicos.net/files/naclo/NACLO_2017_2_S12.pdf"
 }

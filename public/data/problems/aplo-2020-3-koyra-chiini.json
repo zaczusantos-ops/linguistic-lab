@@ -7,8 +7,6 @@
   "type": "kibuzi",
   "difficulty": "Advanced",
   "source_url": "https://olimpicos.net/aplo/#2020",
-  "round": "Problems",
-  "problem_number": "3",
   "intro": "in arbitrary order: acacia pods (a) The word moo means eye. Determine the correct correspondences. (b) The word toŋgotoŋgo means bow (n.). Translate into English: baaniɲa, koyra, toŋgotoŋgojje, waŋgiije, yeeno (c) The word baasu means well (n.). Translate into Koyra Chiini: baobab fruit, calmness, heat, rope, water recipient (!) No additional explanation besides the answers is required, nor will be marked. △ Mali. j = j in ‘jam’. y = y in ‘yam’. ŋ and ɲ are consonants. Doubled letters denote length. A water recipient is a rubber bag that is dropped into a well to fill with water and then is",
   "corpus": {
     "sourceLabel": "Koyra Chiini",
@@ -85,9 +83,21 @@
     {
       "id": "t1",
       "label": "1",
-      "prompt": "Solve the tasks in the Official Problem PDF and record your rules and translations here."
+      "prompt": "(a) The word moo means eye. Determine the correct correspondences."
+    },
+    {
+      "id": "t2",
+      "label": "2",
+      "prompt": "(b) The word toŋgotoŋgo means bow (n.). Translate into English:"
+    },
+    {
+      "id": "t3",
+      "label": "3",
+      "prompt": "(c) The word baasu means well (n.). Translate into Koyra Chiini:"
     }
   ],
+  "round": "Problems",
+  "problem_number": "3",
   "pdf_url": "https://olimpicos.net/files/aplo/APLO_2020_Q3.pdf",
   "solution_pdf_url": "https://olimpicos.net/files/aplo/APLO_2020_S3.pdf"
 }

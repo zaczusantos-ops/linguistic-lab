@@ -7,9 +7,7 @@
   "type": "kibuzi",
   "difficulty": "Intermediate",
   "source_url": "https://olimpicos.net/naclo/#2018",
-  "round": "Problems",
-  "problem_number": "8",
-  "intro": "The N’ko script was invented (or rediscovered, depending on sources) by Guinean Soulemayne Kanté in 1949. Today, N’ko is still used to write Maninka, as well as Dyula and Bambaré, which are all languages from the Mande language family spoken across a range of West African nations: Burkina Faso, Gambia, Ghana, Guinea, Ivory Coast, Liberia, Mali, Senegal, and Sierra Leone. These are all tone languages (ie, using pitch to deter- mine the meaning of words), but the tones (which are usually indicated by diacritics) have been omitted in this problem, to make it simpler. ‘ɔ’ is a vowel pronounced like the ‘o’ in ‘hot’. The name of the script in N’ko, which means ‘I speak’, is        , and its inventor’s name is      . Below are 12 regional names given in transcription on the left and on the right are the corresponding names in N’ko but in a jumbled-up order. The information given under “Description” is just for your interest: it does not relate to the solution. Name in N’ko C.",
+  "intro": "The N’ko script was invented (or rediscovered, depending on sources) by Guinean Soulemayne Kanté in 1949. Today, N’ko is still used to write Maninka, as well as Dyula and Bambaré, which are all languages from the Mande language family spoken across a range of West African nations: Burkina Faso, Gambia, Ghana, Guinea, Ivory Coast, Liberia, Mali, Senegal, and Sierra Leone. These are all tone languages (ie, using pitch to deter- mine the meaning of words), but the tones (which are usually indicated by diacritics) have been omitted in this problem, to make it simpler. ‘ɔ’ is a vowel pronounced like the ‘o’ in ‘hot’. The name of the script in N’ko, which means ‘I speak’, is        , and its inventor’s name is      . Below are 12 regional names given in transcription on the left and on the right are the corresponding names in N’ko but in a jumbled-up order. The information given under “Description” is just for your interest: it does not relate to the solution. Name in N’ko C. D. F.",
   "corpus": {
     "sourceLabel": "N'ko, M'kay",
     "targetLabel": "Translations (Scrambled)",
@@ -49,70 +47,6 @@
       {
         "id": "s-9",
         "text": "Guekedou"
-      },
-      {
-        "id": "s-10",
-        "text": "a. Kodo Wari"
-      },
-      {
-        "id": "s-11",
-        "text": "b. Liberia"
-      },
-      {
-        "id": "s-12",
-        "text": "d. Firitɔn"
-      },
-      {
-        "id": "s-13",
-        "text": "e. Netaro"
-      },
-      {
-        "id": "s-14",
-        "text": "g. N’djala"
-      },
-      {
-        "id": "s-15",
-        "text": "h. Gberia Fotombou"
-      },
-      {
-        "id": "s-16",
-        "text": "a."
-      },
-      {
-        "id": "s-17",
-        "text": "b."
-      },
-      {
-        "id": "s-18",
-        "text": "c."
-      },
-      {
-        "id": "s-19",
-        "text": "d."
-      },
-      {
-        "id": "s-20",
-        "text": "e."
-      },
-      {
-        "id": "s-21",
-        "text": "f."
-      },
-      {
-        "id": "s-22",
-        "text": "g."
-      },
-      {
-        "id": "s-23",
-        "text": "h."
-      },
-      {
-        "id": "s-24",
-        "text": "i."
-      },
-      {
-        "id": "s-25",
-        "text": "j."
       }
     ],
     "targetItems": [
@@ -160,96 +94,98 @@
         "id": "t-9",
         "label": "I",
         "text": "city in Guinea"
-      },
-      {
-        "id": "t-10",
-        "label": "J",
-        "text": "the country Côte d’Ivoire"
-      },
-      {
-        "id": "t-11",
-        "label": "K",
-        "text": "the country Liberia"
-      },
-      {
-        "id": "t-12",
-        "label": "L",
-        "text": "Freetown, capital of Sierra Leone"
-      },
-      {
-        "id": "t-13",
-        "label": "M",
-        "text": "town in Guinea"
-      },
-      {
-        "id": "t-14",
-        "label": "N",
-        "text": "town in Sierra Leone"
-      },
-      {
-        "id": "t-15",
-        "label": "O",
-        "text": "town in Sierra Leone"
-      },
-      {
-        "id": "t-16",
-        "label": "P",
-        "text": "name of a language"
-      },
-      {
-        "id": "t-17",
-        "label": "Q",
-        "text": "name of a country"
-      },
-      {
-        "id": "t-18",
-        "label": "R",
-        "text": "name of a country"
-      },
-      {
-        "id": "t-19",
-        "label": "S",
-        "text": "name of a town in Congo"
-      },
-      {
-        "id": "t-20",
-        "label": "T",
-        "text": "name of a language"
-      },
-      {
-        "id": "t-21",
-        "label": "U",
-        "text": "name of a country"
-      },
-      {
-        "id": "t-22",
-        "label": "V",
-        "text": "name of a language"
-      },
-      {
-        "id": "t-23",
-        "label": "W",
-        "text": "name of a river and a country"
-      },
-      {
-        "id": "t-24",
-        "label": "X",
-        "text": "name of a country"
-      },
-      {
-        "id": "t-25",
-        "label": "Y",
-        "text": "name of a country"
       }
     ]
   },
   "tasks": [
     {
       "id": "t1",
-      "label": "1",
-      "prompt": "Solve the tasks in the Official Problem PDF and record your rules and translations here."
+      "label": "H1",
+      "prompt": "Match up the names 1-12 with their N’ko equivalents A-L."
+    },
+    {
+      "id": "t2",
+      "label": "H1.11",
+      "prompt": "12."
+    },
+    {
+      "id": "t3",
+      "label": "H2",
+      "prompt": "Write in N’ko script the following names: Name in transcription Description N’ko"
+    },
+    {
+      "id": "t4",
+      "label": "H2.a",
+      "prompt": "Kodo Wari the country Côte d’Ivoire"
+    },
+    {
+      "id": "t5",
+      "label": "H2.b",
+      "prompt": "Liberia the country Liberia"
+    },
+    {
+      "id": "t6",
+      "label": "H2.c",
+      "prompt": "Mamoun city in Guinea"
+    },
+    {
+      "id": "t7",
+      "label": "H2.d",
+      "prompt": "Firitɔn Freetown, capital of Sierra Leone"
+    },
+    {
+      "id": "t8",
+      "label": "H2.e",
+      "prompt": "Netaro town in Guinea"
+    },
+    {
+      "id": "t9",
+      "label": "H2.f",
+      "prompt": "M’bour city in Senegal"
+    },
+    {
+      "id": "t10",
+      "label": "H2.g",
+      "prompt": "N’djala town in Sierra Leone"
+    },
+    {
+      "id": "t11",
+      "label": "H2.h",
+      "prompt": "Gberia Fotombou town in Sierra Leone"
+    },
+    {
+      "id": "t12",
+      "label": "H3",
+      "prompt": "Write the following names in transliteration (or in their conventional English spelling): Name in N’ko Description English"
+    },
+    {
+      "id": "t13",
+      "label": "H3.a",
+      "prompt": "name of a language"
+    },
+    {
+      "id": "t14",
+      "label": "H3.b",
+      "prompt": "name of a country"
+    },
+    {
+      "id": "t15",
+      "label": "H3.d",
+      "prompt": "name of a town in Congo"
+    },
+    {
+      "id": "t16",
+      "label": "H3.h",
+      "prompt": "name of a river and a country"
+    },
+    {
+      "id": "t17",
+      "label": "H3.j",
+      "prompt": "name of a country Map of West Africa"
     }
   ],
+  "round": "Problems",
+  "problem_number": "8",
   "pdf_url": "https://olimpicos.net/files/naclo/NACLO_2018_1_Q8.pdf",
   "solution_pdf_url": "https://olimpicos.net/files/naclo/NACLO_2018_1_S8.pdf"
 }

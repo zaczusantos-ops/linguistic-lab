@@ -597,7 +597,7 @@ export function RightPanel({ problem, state, onUpdateState }: RightPanelProps) {
                 >
                   Official Analysis Notes
                 </div>
-                <div style={{ fontSize: 12.5, lineHeight: 1.5 }}>
+                <div className="mono" style={{ fontSize: 12, lineHeight: 1.55, whiteSpace: 'pre-wrap' }}>
                   {problem.solution.notes}
                 </div>
               </div>

@@ -4,120 +4,61 @@
   "olympiad": "IOL",
   "year": 2008,
   "language": "Old Norse",
-  "type": "rosetta",
+  "type": "phonology",
   "difficulty": "Olympiad",
   "source_url": "https://olimpicos.net/iol/#2008",
-  "round": "Individual Contest",
-  "problem_number": "2",
-  "intro": "Problem #2 (20 points). The following are four excerpts from Old Norse poems composed around 900 C.E. All of them are written using the meter named dróttkvætt (lit. ‘court meter’): III II One of the main principles of dróttkvætt is alliteration. The first line of each distich (pair of lines) contains two words beginning with the same sound, and the first word of the second line begins with this sound, too: e. g., rausnarsamr, rimmu and ríðviggs (III:3–4). All vowels are considered to alliterate with one another and with j: e. g., ók, ísarnleiki and Jarðar (I:1–2). But this is not the only rule. The texts given above have been handed down in more than one manuscript. Sometimes different words are found in corresponding parts of the text, and the scholars have to decide which of the variants is original. Different considerations may motivate the conclusion. Sometimes the",
+  "intro": "Problems for the Individual Contest\n\nProblem #2 (20 points). The following are four excerpts from Old Norse poems composed around 900 C.E. All of them are written using the meter named dróttkvætt (lit. ‘court meter’): III II One of the main principles of dróttkvætt is alliteration. The first line of each distich (pair of lines) contains two words beginning with the same sound, and the first word of the second line begins with this sound, too: e. g., rausnarsamr, rimmu and ríðviggs (III:3–4). All vowels are considered to alliterate with one another and with j: e. g., ók, ísarnleiki and Jarðar (I:1–2). But this is not the only rule. The texts given above have been handed down in more than one manuscript. Sometimes different words are found in corresponding parts of the text, and the scholars have to decide which of the variants is original. Different considerations may motivate the conclusion. Sometimes the",
   "corpus": {
-    "sourceLabel": "Old Norse",
-    "targetLabel": "English / Gloss",
+    "formALabel": "Form A",
+    "formBLabel": "Form B",
     "entries": [
       {
-        "id": "r-1",
-        "source": "4",
-        "target": "ríðviggs lagar skíðum."
+        "id": "p-1",
+        "formA": "I",
+        "formB": "1",
+        "gloss": "áðr gnapsólar Gripnis"
       },
       {
-        "id": "r-2",
-        "source": "þekkiligr með þegnum",
-        "target": "IV"
+        "id": "p-2",
+        "formA": "ók at ísarnleiki",
+        "formB": "2",
+        "gloss": "gnýstœrandi fœri"
       },
       {
-        "id": "r-3",
-        "source": "6",
-        "target": "(réð egglituðr) seggir . . ."
+        "id": "p-3",
+        "formA": "Jarðar sunr, en dunði . . .",
+        "formB": "3",
+        "gloss": "rausnarsamr til rimmu"
       },
       {
-        "id": "r-4",
-        "source": "b",
-        "target": "; kno ´ttu"
+        "id": "p-4",
+        "formA": "þrymseilar hval deila.",
+        "formB": "1",
+        "gloss": "háði gramr, þars gnúðu,"
       },
       {
-        "id": "r-5",
-        "source": "˛",
-        "target": "spjo´r"
+        "id": "p-5",
+        "formA": "en af breiðu bjóði",
+        "formB": "2",
+        "gloss": "geira hregg við seggi,"
       },
       {
-        "id": "r-6",
-        "source": "d",
-        "target": "bitu seggi"
+        "id": "p-6",
+        "formA": "bragðvíss at þat lagði",
+        "formB": "3",
+        "gloss": "(rauð fnýsti ben blóði)"
       },
       {
-        "id": "r-7",
-        "source": "þás (",
-        "target": "f"
+        "id": "p-7",
+        "formA": "ósvífrandi ása",
+        "formB": "4",
+        "gloss": "bryngo˛gl í dyn Sko˛glar,"
       },
       {
-        "id": "r-8",
-        "source": "ho˛lða)",
-        "target": "hugfyldra, hœgra, ríks, rymr,"
-      },
-      {
-        "id": "r-9",
-        "source": "g",
-        "target": "h"
-      },
-      {
-        "id": "r-10",
-        "source": "i",
-        "target": "svírum, so˛ngr, vigra"
-      },
-      {
-        "id": "r-11",
-        "source": "7",
-        "target": "(ho"
-      },
-      {
-        "id": "r-12",
-        "source": "l",
-        "target": "(flugbeiddra"
-      },
-      {
-        "id": "r-13",
-        "source": "m",
-        "target": ")."
-      },
-      {
-        "id": "r-14",
-        "source": "conform to the rules of the genre.",
-        "target": "—Alexander Piperski"
-      },
-      {
-        "id": "r-15",
-        "source": "Drehu",
-        "target": "English"
-      },
-      {
-        "id": "r-16",
-        "source": "drai-hmitrötr, gaa-hmitrötr, i-drai,",
-        "target": "sanctuary, bunch of bananas, calendar,"
-      },
-      {
-        "id": "r-17",
-        "source": "i-jun, i-wahnawa, jun, ngöne-gejë,",
-        "target": "bone, church, coast, awl, Sunday,"
-      },
-      {
-        "id": "r-18",
-        "source": "ngöne-uma, nyine-thin, uma-hmitrötr",
-        "target": "skeleton, wall"
-      },
-      {
-        "id": "r-19",
-        "source": "Cemuhî",
-        "target": "English"
-      },
-      {
-        "id": "r-20",
-        "source": "a-pulut, ba-bwén, ba-jié, bé-ôdu,",
-        "target": "bed, animal, fork, cup, pencil, coast,"
-      },
-      {
-        "id": "r-21",
-        "source": "bé-tii, bé-wöli, bé-wöli-wöta, tii, wöta",
-        "target": "to write, twilight, spur"
+        "id": "p-8",
+        "formA": "upp þjórhluti fjóra.",
+        "formB": "5",
+        "gloss": "þás á rausn fyr ræsi"
       }
     ]
   },
@@ -125,9 +66,26 @@
     {
       "id": "t1",
       "label": "1",
-      "prompt": "Solve the tasks in the Official Problem PDF and record your rules and translations here."
+      "prompt": "find not only dunði, but also dulði and djarfi. dulði can be rejected because of the structure of the verse, but both dunði and djarfi fit into the line, and one needs other reasons to choose between these words. In line III:1 Gripnis and Grímnis occur in the manuscripts, but Grímnis doesn’t fulfill the requirements of the verse."
+    },
+    {
+      "id": "t2",
+      "label": "a",
+      "prompt": "Describe the rules which are observed in a distich of dróttkvætt. ***"
+    },
+    {
+      "id": "t3",
+      "label": "b",
+      "prompt": "Given is a stanza in which 13 words are omitted: V 1 a (þreifsk reiddra øxa The following list contains (in alphabetical or- 2 b ; kno ´ttu ˛ spjo´r ˛ c ) der) all 13 omitted words and two words which do not belong in stanza V: 3 d bitu seggi 4 e þjóðkonungs ferðar, andskoti, Gauta, glymja, hlaut, 5 þás ( f ho˛lða) hugfyldra, hœgra, ríks, rymr,"
+    },
+    {
+      "id": "t4",
+      "label": "s",
+      "prompt": "for the Individual Contest Problem #3 (20 points). The following are words and compounds in two languages of New Caledonia – Drehu and Cemuhî – and their English translations given out of order: Drehu English drai-hmitrötr, gaa-hmitrötr, i-drai, sanctuary, bunch of bananas, calendar, i-jun, i-wahnawa, jun, ngöne-gejë, bone, church, coast, awl, Sunday, ngöne-uma, nyine-thin, uma-hmitrötr skeleton, wall"
     }
   ],
+  "round": "Individual Contest",
+  "problem_number": "2",
   "pdf_url": "https://olimpicos.net/files/iol/IOL_2008_Q1-5.pdf",
   "solution_pdf_url": "https://olimpicos.net/files/iol/IOL_2008_S1-5.pdf"
 }

@@ -7,37 +7,103 @@
   "type": "rosetta",
   "difficulty": "Intermediate",
   "source_url": "https://olimpicos.net/naclo/#2015",
-  "round": "Problems",
-  "problem_number": "5",
-  "intro": "Yoda, the lovable green Jedi from the Star Wars franchise, speaks the same language as most of the other characters in the series (a language that seems a whole lot like English). However, his sentences don't sound completely normal to our ears because he inverts (swaps the order of) pairs of phrases before speaking. For example, if Yoda were to say \"believe you I don't\" we know a non-Yoda speaker saying the same thing would say \"I don't believe you.\" We can mark Yoda's sentences to recover the original sequence with the following hierarchical annotation: < [ believe you ] [ I don't ] > The \"[ ]\" means preserve the relative order of the phrases inside the brackets (of which there must be exact- ly two) and the \"< >\" means invert the order. So in this case the annotation means \"you\" comes after \"believe\" and \"don't\" comes after \"I\", but \"I don't\" comes before \"believe you\". Here's another example: This method of forming Yoda-isms is an example of an unlabeled inversion transduction grammar, a powerful formalism used in machine translation.",
+  "intro": "Yoda, the lovable green Jedi from the Star Wars franchise, speaks the same language as most of the other characters in the series (a language that seems a whole lot like English). However, his sentences don't sound completely normal to our ears because he inverts (swaps the order of) pairs of phrases before speaking. For example, if Yoda were to say \"believe you I don't\" we know a non-Yoda speaker saying the same thing would say \"I don't believe you.\" We can mark Yoda's sentences to recover the original sequence with the following hierarchical annotation: < [ believe you ] [ I don't ] > The \"[ ]\" means preserve the relative order of the phrases inside the brackets (of which there must be exact- ly two) and the \"< >\" means invert the order. So in this case the annotation means \"you\" comes after \"believe\" and \"don't\" comes after \"I\", but \"I don't\" comes before \"believe you\". Here's another example: This method of forming Yoda-isms is an example of an unlabeled inversion transduction grammar, a powerful formalism used in machine translation. Answer these questions in the Answer Sheets.",
   "corpus": {
     "sourceLabel": "Use the Force",
-    "targetLabel": "English / Gloss",
+    "targetLabel": "Translation",
     "entries": [
       {
         "id": "r-1",
-        "source": "Permutations",
-        "target": "Yoda-isms"
-      },
-      {
-        "id": "r-2",
-        "source": "Permutations",
-        "target": "Yoda-isms"
-      },
-      {
-        "id": "r-3",
-        "source": "Permutations",
-        "target": "Yoda-isms"
+        "source": "< patience [ < must you > have ] >",
+        "target": "becomes",
+        "note": "you must have patience"
       }
     ]
   },
   "tasks": [
     {
       "id": "t1",
-      "label": "1",
-      "prompt": "Solve the tasks in the Official Problem PDF and record your rules and translations here."
+      "label": "E1",
+      "prompt": "For each of these annotated Yoda-isms, write down the original sentence"
+    },
+    {
+      "id": "t2",
+      "label": "E1.a",
+      "prompt": "< go [ you must ] >"
+    },
+    {
+      "id": "t3",
+      "label": "E1.b",
+      "prompt": "< [ strong [ with [ the force ] ] ] < [this [ one is ] ] < think I > > >"
+    },
+    {
+      "id": "t4",
+      "label": "E1.c",
+      "prompt": "< [ < < home [ milk < coming before > ] > [ < to forget > < up pick > ] > tonight ] < don't please > >"
+    },
+    {
+      "id": "t5",
+      "label": "E2",
+      "prompt": "For each of these Yoda-isms of the sentence \"use the Force Luke\" write the annotation that recovers the original. If no such annotation is possible write \"NOT POSSIBLE\". If more than one annotation that re- covers the original sentence is possible, choose any legal annotation but write \"MORE POSSIBLE\" next to the answer."
+    },
+    {
+      "id": "t6",
+      "label": "E2.a",
+      "prompt": "use Force Luke the"
+    },
+    {
+      "id": "t7",
+      "label": "E2.b",
+      "prompt": "Luke the Force use"
+    },
+    {
+      "id": "t8",
+      "label": "E2.c",
+      "prompt": "Luke Force the use"
+    },
+    {
+      "id": "t9",
+      "label": "E2.d",
+      "prompt": "the Luke use Force"
+    },
+    {
+      "id": "t10",
+      "label": "E2.e",
+      "prompt": "the Luke Force use"
+    },
+    {
+      "id": "t11",
+      "label": "E3",
+      "prompt": "If Yoda were not bound by the rules of this puzzle and could reorder the four words of the sentence \"use the Force Luke\" in any way he likes, how many ways could he do this?"
+    },
+    {
+      "id": "t12",
+      "label": "E4",
+      "prompt": "Since Yoda is bound by the rules of this puzzle, how many ways can he actually reorder \"use the Force Luke\"?"
+    },
+    {
+      "id": "t13",
+      "label": "E5",
+      "prompt": "For each of the following sentences, write down the number of unique permutations of the sentence and the number of unique Yoda-isms that can be formed from the sentence. Note the original sentence does count as one of the permutations."
+    },
+    {
+      "id": "t14",
+      "label": "E5.a",
+      "prompt": "do or do not Permutations Yoda-isms"
+    },
+    {
+      "id": "t15",
+      "label": "E5.b",
+      "prompt": "Luke I am your father Permutations Yoda-isms"
+    },
+    {
+      "id": "t16",
+      "label": "E5.c",
+      "prompt": "a galaxy far far away Permutations Yoda-isms"
     }
   ],
+  "round": "Problems",
+  "problem_number": "5",
   "pdf_url": "https://olimpicos.net/files/naclo/NACLO_2015_1_Q5.pdf",
   "solution_pdf_url": "https://olimpicos.net/files/naclo/NACLO_2015_1_S5.pdf"
 }

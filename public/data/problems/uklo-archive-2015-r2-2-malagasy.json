@@ -1,0 +1,106 @@
+{
+  "id": "uklo-archive-2015-r2-2-malagasy",
+  "title": "Malagasy",
+  "olympiad": "UKLO",
+  "year": 2015,
+  "language": "Malagasy",
+  "type": "numerals",
+  "difficulty": "Olympiad",
+  "source_url": "https://www.uklo.org/past-exam-papers/",
+  "intro": "UKLO Round 2 March 2015\n\nMalagasy Crossnumber The main task is to solve a crossnumber puzzle in Malagasy, an Austronesian language and one of the official languages of Madagascar, but we must first explain what a crossnumber puzzle is, using an example from English. This type of puzzle is much like a crossword, except that each square in the grid is meant to hold a single digit rather than a single letter, and the clues are trivially easy provided you know the language. For example, if the clue for ‘one across’ is ‘Seventy-four’, you just write ‘7’ in cell 1 and ‘4’ in the next square to the right; and if ‘one down’ is ‘seventy-three’, you add ‘3’ in the cell below. But what if you don’t know the language? Here is a crossnumber puzzle with the clues written in Malagasy. You need to know that: • the clues are not given in the same order as the answers in the grid. • no answer has zero as its first digit.\n\nClues: ACROSS\n\nLanguage family: Austronesian, Malayo-Polynesian | Author: Tom McCoy | UKLO official level/mean score: Round 2 [55%]",
+  "corpus": {
+    "kind": "list",
+    "entries": [
+      {
+        "id": "n-1",
+        "expression": "ANSWER # = ANSWER"
+      },
+      {
+        "id": "n-2",
+        "expression": "Dimy = Efatra amby enimpolo sy telonjato sy sivy alina"
+      },
+      {
+        "id": "n-3",
+        "expression": "Fito = Dimy ambin’ny folo sy roanjato sy arivo sy fito alina"
+      },
+      {
+        "id": "n-4",
+        "expression": "Folo = Iraika amby fitopolo"
+      },
+      {
+        "id": "n-5",
+        "expression": "Iray = Fito amby fitopolo"
+      },
+      {
+        "id": "n-6",
+        "expression": "Sivy = Folo"
+      },
+      {
+        "id": "n-7",
+        "expression": "Telo = Fito ambin’ny folo"
+      },
+      {
+        "id": "n-8",
+        "expression": "Valo = Valo amby enimpolo sy sivinjato sy dimy arivo sy alina"
+      },
+      {
+        "id": "n-9",
+        "expression": "ANSWER # = ANSWER"
+      },
+      {
+        "id": "n-10",
+        "expression": "Efatra = Iraika amby valopolo sy dimanjato sy efatra arivo sy fito alina"
+      },
+      {
+        "id": "n-11",
+        "expression": "Enina = Sivy amby roapolo sy telonjato"
+      },
+      {
+        "id": "n-12",
+        "expression": "Iray = Iraika ambin’ny folo sy fitonjato sy sivy arivo sy fito alina"
+      },
+      {
+        "id": "n-13",
+        "expression": "Roa = Dimampolo sy zato sy fito alina"
+      },
+      {
+        "id": "n-14",
+        "expression": "Telo = Fito amby enimpolo sy zato sy enina arivo sy alina"
+      },
+      {
+        "id": "n-15",
+        "expression": "5 = 6"
+      },
+      {
+        "id": "n-16",
+        "expression": "9 = 10"
+      }
+    ]
+  },
+  "tasks": [
+    {
+      "id": "t1",
+      "label": "Q.2.1",
+      "prompt": "Solve this crossnumber problem by filling all the cells."
+    },
+    {
+      "id": "t2",
+      "label": "Q.2.2",
+      "prompt": "Write the following numbers in Malagasy. digits Malagasy words 15,968 99,573 80,638 817 Malagasy Crossnumber 56 points, 10 marks 2.1: 23 points 2.2: 1 point per word (33 points)"
+    },
+    {
+      "id": "t3",
+      "label": "Q.2.1",
+      "prompt": "Q.2.1. 1 2 3 4 7 7 1 7 5 0 6 6 4 9 3 7 2 1 5 7 1 8 5 9 6 8 9 10 1 1 0 7"
+    },
+    {
+      "id": "t4",
+      "label": "Q.2.2",
+      "prompt": "Q.2.2: digits Malagasy words fito 15,968 valo amby enimpolo sy sivinjato sy dimy arivo sy alina 99,573 telo amby fitopolo sy dimanjato sy sivy arivo sy sivy alina 80,638 valo amby telopolo sy eninjato sy valo alina 817 fito ambin’ny folo sy valonjato The NACLO site includes an explanation for this problem at: http://www.nacloweb.org/resources/problems/2015/N2015-LS.pdf"
+    }
+  ],
+  "round": "R2 · Round 2",
+  "problem_number": "2",
+  "pdf_url": "https://www.uklo.org/wp-content/uploads/2022/05/2015_2.2-Malagasy.pdf",
+  "solution_pdf_url": "https://www.uklo.org/wp-content/uploads/2022/05/2015_2.2-Malagasy.pdf"
+}

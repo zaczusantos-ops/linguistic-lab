@@ -7,62 +7,77 @@
   "type": "rosetta",
   "difficulty": "Intermediate",
   "source_url": "https://olimpicos.net/naclo/#2014",
-  "round": "Problems",
-  "problem_number": "10",
-  "intro": "Compiling a lexicon (a catalog of words) can be time-consuming and difficult because each individual word has so many potential forms. Suppose that you are dealing with the following words: view, viewed, viewing, views, review, reviewed, reviewing, reviews, watch, watched, watches, watching, rewatch, rewatches, rewatching, rewatched, wave, waved, waves, waving, rewave, rewaves, rewaved, and rewaving. Writing all of these forms is tedious; even though you generate a list, you will probably feel listless. There- fore, instead of using this brute force method, you can condense the list with the format shown below: Ø This setup generates a list of all words that consist of one component of VERBPREFIX followed by one component of VERBSTEM followed by one component of VERBSUFFIX (the Ø stands for an empty spot, so a word could have no letters in the VERBPREFIX or VERBSUFFIX slot). The list generated is identical to the brute force list but is much less tedious to create.",
+  "intro": "Compiling a lexicon (a catalog of words) can be time-consuming and difficult because each individual word has so many potential forms. Suppose that you are dealing with the following words: view, viewed, viewing, views, review, reviewed, reviewing, reviews, watch, watched, watches, watching, rewatch, rewatches, rewatching, rewatched, wave, waved, waves, waving, rewave, rewaves, rewaved, and rewaving. Writing all of these forms is tedious; even though you generate a list, you will probably feel listless. There- fore, instead of using this brute force method, you can condense the list with the format shown below: Ø This setup generates a list of all words that consist of one component of VERBPREFIX followed by one component of VERBSTEM followed by one component of VERBSUFFIX (the Ø stands for an empty spot, so a word could have no letters in the VERBPREFIX or VERBSUFFIX slot). The list generated is identical to the brute force list but is much less tedious to create. There is one major problem, however. The way that this format strings together word components (called morphemes) does not account for spelling changes that may occur along the way. For example, many legiti-",
   "corpus": {
     "sourceLabel": "Lexicondensed",
     "targetLabel": "English / Gloss",
     "entries": [
       {
         "id": "r-1",
-        "source": "YOUR NAME:",
-        "target": "REGISTRATION #"
-      },
-      {
-        "id": "r-2",
         "source": "wave",
         "target": "ing"
       },
       {
-        "id": "r-3",
+        "id": "r-2",
         "source": "u -> w || * Vowel",
         "target": "(u turns into w if u is followed by a vowel)"
       },
       {
-        "id": "r-4",
+        "id": "r-3",
         "source": "np -> mp",
         "target": "(np always turns into mp)"
       },
       {
-        "id": "r-5",
+        "id": "r-4",
         "source": "t -> c || Consonant * kf",
         "target": "(t turns into c if it is between a consonant and kf)"
-      },
-      {
-        "id": "r-6",
-        "source": "YOUR NAME:",
-        "target": "REGISTRATION #"
       }
     ]
   },
   "tasks": [
     {
       "id": "t1",
-      "label": "1",
-      "prompt": "Task 1. What are the new entries for PARTONE and PARTTWO? What are the five newly generated words? (Hint: Every rule is used at least once.) YOUR NAME:                                                                      REGISTRATION #"
+      "label": "J1",
+      "prompt": "Consider the following lexicon and set of rules. (Note that the rules apply in the order given)."
     },
     {
       "id": "t2",
-      "label": "J",
-      "prompt": "Lexicondensed (3/4) J2. The following lexicon and incomplete set of spelling change rules was designed to output a list of adjectival forms of country names, as shown in the table on the next page. It works almost exactly as intended: the output of the setup is identical to the “Desired Adjective” column (on the next page) except that it pro- duces the wildly incorrect word “ottruese” in place of “australian.” TASK: Fill in the blanks in the Spelling Change Rules (just write your answers directl"
+      "label": "J1.ONE",
+      "prompt": "PARTTWO Spelling Change Rules: cdn rgt vsk -> ko cav sks nbj -> jirj _ _ _ _ _ _ nsk -> jeej gt -> e || avr * j -> res || avb * j -> tu || b * gt -> ar vb -> yp cdj -> b c -> cal || q * y js -> ch os -> o || ak * ak -> jinkcj || c * cj -> g dnr -> ed s -> ry || o * q -> hi || * ck q -> eu || * ca ay -> y || * p qc -> po c -> m || * av"
     },
     {
       "id": "t3",
-      "label": "J",
-      "prompt": "Lexicondensed (4/4) Country     Desired Adjective    Country       Desired Adjective andorra     andorran             japan         japanese australia   australian           kenya         kenyan bhutan      bhutanese            mexico        mexican bolivia     bolivian             morocco       moroccan cambodia    cambodian            nauru         nauruan chad        chadian              netherlands   dutch chile       chilean              poland        polish"
+      "label": "J1.A",
+      "prompt": "Write the four words generated by the above lexicon and set of rules."
+    },
+    {
+      "id": "t4",
+      "label": "J1.B",
+      "prompt": "If you add two more three-letter entries to the lexicon (one entry in PARTONE and one entry in PARTTWO), the system will generate an additional five words that go together with the four words from"
+    },
+    {
+      "id": "t5",
+      "label": "1.",
+      "prompt": "What are the new entries for PARTONE and PARTTWO?"
+    },
+    {
+      "id": "t6",
+      "label": "6",
+      "prompt": "What are the five newly generated words? (Hint: Every rule is used at least once.)"
+    },
+    {
+      "id": "t7",
+      "label": "J2",
+      "prompt": "The following lexicon and incomplete set of spelling change rules was designed to output a list of adjectival forms of country names, as shown in the table on the next page. It works almost exactly as intended: the output of the setup is identical to the “Desired Adjective” column (on the next page) except that it pro- duces the wildly incorrect word “ottruese” in place of “australian.”"
+    },
+    {
+      "id": "t8",
+      "label": "8",
+      "prompt": "Fill in the blanks in the Spelling Change Rules (just write your answers directly in the blanks in the box below). Each blank stands for a single letter. Remember that these rules will produce “ottruese” instead of “australian” and that the rules apply in the order given. COUNTRY ENDING Spelling Change Rules andorra ian australia _ _ -> _ _ _ bhutan bolivia ian -> Ø || t *"
     }
   ],
+  "round": "Problems",
+  "problem_number": "10",
   "pdf_url": "https://olimpicos.net/files/naclo/NACLO_2014_2_Q10.pdf",
   "solution_pdf_url": "https://olimpicos.net/files/naclo/NACLO_2014_2_S10.pdf"
 }

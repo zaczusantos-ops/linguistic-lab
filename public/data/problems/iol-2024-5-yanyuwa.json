@@ -7,9 +7,7 @@
   "type": "rosetta",
   "difficulty": "Olympiad",
   "source_url": "https://olimpicos.net/iol/#2024",
-  "round": "Individual Contest",
-  "problem_number": "5",
-  "intro": "Problem 5 (20 points). In Yanyuwa, men and women have some differences in how they speak. Here are some sentences in the women’s dialect of Yanyuwa and their English translations:\n\nThe boy returned. The old woman will bake the bread. The doctor is healing the pregnant woman. The dog is running. The women will feed the man. The emu chased the white man. The boy is looking at the dingo. For contrast, below are some sentences in the men’s dialect and their English translations: The pregnant women emerged.",
+  "intro": "Problem 5 (20 points). In Yanyuwa, men and women have some differences in how they speak. Here are some sentences in the women’s dialect of Yanyuwa and their English translations:\n\nThe boy returned. The old woman will bake the bread. The doctor is healing the pregnant woman. The dog is running. The women will feed the man. The emu chased the white man. The boy is looking at the dingo. For contrast, below are some sentences in the men’s dialect and their English translations: The pregnant women emerged. The dingo ate the kangaroo. The old woman is returning.",
   "corpus": {
     "sourceLabel": "Yanyuwa",
     "targetLabel": "Notes",
@@ -140,9 +138,11 @@
     {
       "id": "t11",
       "label": "22",
-      "prompt": "The kangaroo will return. △ !    The Yanyuwa language belongs to the Ngarna branch of the Pama–Nyungan family. It is currently spoken fluently by three women living in the Northern Territory, Australia. k ≈ g in lag. nh = n in month. rr = rr in Spanish perro. th = th in leather. r, rd, rl and rn are pronounced like rr, d, l and n but with the tip of the tongue curled backwards. n before j and d indicates some air flows through the nose before the consonant."
+      "prompt": "The kangaroo will return."
     }
   ],
+  "round": "Individual Contest",
+  "problem_number": "5",
   "pdf_url": "https://olimpicos.net/files/iol/IOL_2024_Q1-5.pdf",
   "solution_pdf_url": "https://olimpicos.net/files/iol/IOL_2024_S1-5.pdf"
 }

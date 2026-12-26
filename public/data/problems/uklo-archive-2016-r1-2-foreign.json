@@ -1,0 +1,170 @@
+{
+  "id": "uklo-archive-2016-r1-2-foreign",
+  "title": "Foreign",
+  "olympiad": "UKLO",
+  "year": 2016,
+  "language": "Foreign",
+  "type": "kibuzi",
+  "difficulty": "Foundation",
+  "source_url": "https://www.uklo.org/past-exam-papers/",
+  "intro": "Problem 2. How foreign is foreign? (5 marks) The table shows some words for the numbers from one to ten. Apart from English, the other three languages are all foreign, but they are not all equally different from each other or from English.\n\nLanguage family: Indo-European | Author: Dick Hudson | UKLO official level/mean score: Breakthrough / Foundation [76% // 79%]",
+  "corpus": {
+    "sourceLabel": "Foreign",
+    "targetLabel": "Translations (Scrambled)",
+    "sourceItems": [
+      {
+        "id": "s-1",
+        "text": "English"
+      },
+      {
+        "id": "s-2",
+        "text": "German"
+      },
+      {
+        "id": "s-3",
+        "text": "one"
+      },
+      {
+        "id": "s-4",
+        "text": "two"
+      },
+      {
+        "id": "s-5",
+        "text": "four"
+      },
+      {
+        "id": "s-6",
+        "text": "five"
+      },
+      {
+        "id": "s-7",
+        "text": "seven"
+      },
+      {
+        "id": "s-8",
+        "text": "eight"
+      },
+      {
+        "id": "s-9",
+        "text": "nine"
+      },
+      {
+        "id": "s-10",
+        "text": "ten"
+      }
+    ],
+    "targetItems": [
+      {
+        "id": "t-1",
+        "label": "A",
+        "text": "French"
+      },
+      {
+        "id": "t-2",
+        "label": "B",
+        "text": "Spanish"
+      },
+      {
+        "id": "t-3",
+        "label": "C",
+        "text": "un"
+      },
+      {
+        "id": "t-4",
+        "label": "D",
+        "text": "dos"
+      },
+      {
+        "id": "t-5",
+        "label": "E",
+        "text": "quatre"
+      },
+      {
+        "id": "t-6",
+        "label": "F",
+        "text": "cinco"
+      },
+      {
+        "id": "t-7",
+        "label": "G",
+        "text": "siete"
+      },
+      {
+        "id": "t-8",
+        "label": "H",
+        "text": "acht"
+      },
+      {
+        "id": "t-9",
+        "label": "I",
+        "text": "neuf"
+      },
+      {
+        "id": "t-10",
+        "label": "J",
+        "text": "diez"
+      }
+    ]
+  },
+  "tasks": [
+    {
+      "id": "t1",
+      "label": "2.1.",
+      "prompt": "The missing French, German and Spanish numbers are listed (in alphabetical order) in the box below. Use them to complete the table. cinq, cuatro, deux, dix, ein, fünf, huit, neun, nueve, ocho, seis, sept, sieben, tres, uno, vier, zehn, zwei"
+    },
+    {
+      "id": "t2",
+      "label": "2.",
+      "prompt": "These four languages are all related to each other (as ‘Indo-European languages’) but they actually belong to two different families, the ‘Germanic’ and the ‘Romance’ (think ‘Roman’)."
+    },
+    {
+      "id": "t3",
+      "label": "3",
+      "prompt": "Write the names of the languages below in their correct families: Germanic: Romance:"
+    },
+    {
+      "id": "t4",
+      "label": "2.",
+      "prompt": "How foreign is foreign? (5 marks) The table shows some words for the numbers from one to ten. Apart from English, the other three languages are all foreign, but they are not all equally different from English. English French German Spanish one un ein uno two deux zwei dos three trois drei tres four quatre vier cuatro"
+    },
+    {
+      "id": "t5",
+      "label": "7",
+      "prompt": "Write the names of the languages below in their correct families: Germanic: German English Romance: French Spanish Scoring: one point for each correct word (max 18+4 = 22) Comments Competitors will probably already know these numbers in one foreign language, but probably not in all three, so this problem gives them a chance to stand back and compare languages. Most of the missing words are fairly obvious even when taken individually, but some of them require"
+    },
+    {
+      "id": "t6",
+      "label": "2..1",
+      "prompt": "Ein and uno are obviously ‘one’, but which is German and which is Spanish (if you don’t know either language at all)? Once you’ve filled in some of the other examples, you’ll notice that it’s only in Spanish that words can end in –o, so uno must be Spanish. So Spanish is more like French (uno – un), but English and German aren’t particularly like each other."
+    },
+    {
+      "id": "t7",
+      "label": "2..2",
+      "prompt": "Deux and zwei are obvious candidates for ‘two’, but in this case the choice is between French and German. You can build on the Spanish-French link emerging in #1 above:"
+    },
+    {
+      "id": "t8",
+      "label": "2..a",
+      "prompt": "Both deux and Spanish duo begin with d-, so maybe deux is French. leaving zwei for German."
+    },
+    {
+      "id": "t9",
+      "label": "2..b",
+      "prompt": "Confirming this, both zwei and two contain -w- after z- or t-, so this time English and German are similar."
+    },
+    {
+      "id": "t10",
+      "label": "2..c",
+      "prompt": "Moreover, zwei begins with z-, which is also found only in zehn, so they belong to the same language: German."
+    },
+    {
+      "id": "t11",
+      "label": "2..3",
+      "prompt": "And so on."
+    }
+  ],
+  "round": "R1 · Breakthrough, Foundation",
+  "problem_number": "2",
+  "pdf_url": "https://www.uklo.org/wp-content/uploads/2022/05/2016_2-Foreign.pdf",
+  "solution_pdf_url": "https://www.uklo.org/wp-content/uploads/2022/05/2016_2-Foreign.pdf"
+}

@@ -1,0 +1,237 @@
+{
+  "id": "uklo-archive-2024-r1-2-warlpiri",
+  "title": "Warlpiri",
+  "olympiad": "UKLO",
+  "year": 2024,
+  "language": "Warlpiri",
+  "type": "rosetta",
+  "difficulty": "Foundation",
+  "source_url": "https://www.uklo.org/past-exam-papers/",
+  "intro": "Problem 2. Warlpiri (5 marks) Warlpiri is a language spoken by about 3,000 people in central Aus- tralia. The Warlpiri people traditionally lived in the Tanami Desert area of the Northern Territory, and most of them still live in communities in that same area. Many Warlpiri-speaking communities have bilingual local schools where children are taught in both Warlpiri and English, and learn to read and write in both languages. Here are some Warlpiri words with their English translations. Note that sometimes two words have the same meanings - these are used in different dialects of Warlpiri. The long vowels aa, ii,uu contrast with the short vowels a, i, u and are twice as long. y is a consonant.\n\nLanguage family: Pama-Nyungan | Author: Mary Laughren | UKLO official level/mean score: Breakthrough / Foundation [41% // 45%]",
+  "corpus": {
+    "sourceLabel": "Warlpiri",
+    "targetLabel": "English / Gloss",
+    "entries": [
+      {
+        "id": "r-1",
+        "source": "wati",
+        "target": "watingka"
+      },
+      {
+        "id": "r-2",
+        "source": "man",
+        "target": "on/in a man"
+      },
+      {
+        "id": "r-3",
+        "source": "ngarrka",
+        "target": "ngarrkangka"
+      },
+      {
+        "id": "r-4",
+        "source": "mardukuja",
+        "target": "mardukujarla"
+      },
+      {
+        "id": "r-5",
+        "source": "woman",
+        "target": "on/in a woman"
+      },
+      {
+        "id": "r-6",
+        "source": "karnta",
+        "target": "karntangka"
+      },
+      {
+        "id": "r-7",
+        "source": "yaparranji",
+        "target": "teenage boy"
+      },
+      {
+        "id": "r-8",
+        "source": "yaparranjirla",
+        "target": "on/in a teenage boy"
+      },
+      {
+        "id": "r-9",
+        "source": "jarntu",
+        "target": "jarntungka"
+      },
+      {
+        "id": "r-10",
+        "source": "dog",
+        "target": "on/in a dog"
+      },
+      {
+        "id": "r-11",
+        "source": "maliki",
+        "target": "malikirla"
+      },
+      {
+        "id": "r-12",
+        "source": "minija",
+        "target": "minijarla"
+      },
+      {
+        "id": "r-13",
+        "source": "cat",
+        "target": "on/in a cat"
+      },
+      {
+        "id": "r-14",
+        "source": "ngaya",
+        "target": "ngayangka"
+      },
+      {
+        "id": "r-15",
+        "source": "luurnpa",
+        "target": "Kingfisher bird"
+      },
+      {
+        "id": "r-16",
+        "source": "luurnparla",
+        "target": "on/in a Kingfisher"
+      },
+      {
+        "id": "r-17",
+        "source": "kamina",
+        "target": "teenage girl"
+      },
+      {
+        "id": "r-18",
+        "source": "kaminarla",
+        "target": "on/in a teenage girl"
+      },
+      {
+        "id": "r-19",
+        "source": "raa",
+        "target": "clearing"
+      },
+      {
+        "id": "r-20",
+        "source": "raangka",
+        "target": "in a clearing"
+      },
+      {
+        "id": "r-21",
+        "source": "rtaka",
+        "target": "hand"
+      },
+      {
+        "id": "r-22",
+        "source": "rtakangka",
+        "target": "on a hand"
+      },
+      {
+        "id": "r-23",
+        "source": "ngurra",
+        "target": "home"
+      },
+      {
+        "id": "r-24",
+        "source": "ngurrangka",
+        "target": "at home"
+      },
+      {
+        "id": "r-25",
+        "source": "yama",
+        "target": "(a)"
+      },
+      {
+        "id": "r-26",
+        "source": "shade",
+        "target": "in the shade"
+      },
+      {
+        "id": "r-27",
+        "source": "malurnpa",
+        "target": "(b)"
+      },
+      {
+        "id": "r-28",
+        "source": "wulpayi",
+        "target": "creek"
+      },
+      {
+        "id": "r-29",
+        "source": "(c)",
+        "target": "on/in the creek"
+      },
+      {
+        "id": "r-30",
+        "source": "jaaji",
+        "target": "(d)"
+      },
+      {
+        "id": "r-31",
+        "source": "church",
+        "target": "on/in a church"
+      },
+      {
+        "id": "r-32",
+        "source": "piipa",
+        "target": "(e)"
+      },
+      {
+        "id": "r-33",
+        "source": "jamalya",
+        "target": "(f)"
+      },
+      {
+        "id": "r-34",
+        "source": "log",
+        "target": "on/in a log"
+      },
+      {
+        "id": "r-35",
+        "source": "rdalyku",
+        "target": "(g)"
+      }
+    ]
+  },
+  "tasks": [
+    {
+      "id": "t1",
+      "label": "Q2.1",
+      "prompt": "Fill in the gaps (a)-(g). Now look at the following Warlpiri words, with their English translations."
+    },
+    {
+      "id": "t2",
+      "label": "Q2.1.15",
+      "prompt": "yali that yalirla there"
+    },
+    {
+      "id": "t3",
+      "label": "Q2.1.16",
+      "prompt": "mirni like this mirnirla somewhere here"
+    },
+    {
+      "id": "t4",
+      "label": "Q2.1.17",
+      "prompt": "nyampu this nyampurla here"
+    },
+    {
+      "id": "t5",
+      "label": "Q2.1.18",
+      "prompt": "yalumpu that there yalumpurla on that there"
+    },
+    {
+      "id": "t6",
+      "label": "Q2.1.19",
+      "prompt": "yinya there yinyarla over there"
+    },
+    {
+      "id": "t7",
+      "label": "Q2.2",
+      "prompt": "For which of the word(s) above does your rule for Q2.1 apply?"
+    }
+  ],
+  "round": "R1 · Breakthrough, Foundation",
+  "problem_number": "2",
+  "pdf_url": "https://www.uklo.org/wp-content/uploads/2024/04/2024_R1_2-Warlpiri.pdf",
+  "solution_pdf_url": "https://www.uklo.org/wp-content/uploads/2024/04/2024_R1_2-Warlpiri.pdf",
+  "solution": {
+    "notes": "2024 – Round 1\n\n Problem 2. Warlpiri Answers\n\n  2.1   (a) yamangka                                     (e) piiparla\n\n\n        (b) malurnparla                                  (f) jamalyarla\n\n\n        (c) wulpayirla                                   (g) rdalykungka\n\n\n        (d) jaajirla\n\n\n                                                   15.    16.     17.     18.     19.\n For Q2.2 tick the word(s) that follow the rule.\n                                                         X \u0003\n                                                   \u0003 \u0003 \u0003 \u0003\nQ 2.1 Max 7. 1 pt per correct word.\n\nQ 2.2 Max 2. 2 pts if correct.\n\n\n Problem 2. Warlpiri Explanations\n     In order to mark the location (at, in, on), Warlpiri uses two suffixes: -ngka and rla.\n\n    • -ngka is used if the word it is attached to has only 2 short vowels or one long vowel;\n\n    • -rla is used for other (longer) words.\n\n     References\n\n    • Laughren, M. A Learner’s Guide to Warlpiri.",
+    "answers": {}
+  }
+}

@@ -1,0 +1,121 @@
+{
+  "id": "uklo-archive-2020-r1-2-cuneiform",
+  "title": "Cuneiform",
+  "olympiad": "UKLO",
+  "year": 2020,
+  "language": "Cuneiform",
+  "type": "kibuzi",
+  "difficulty": "Foundation",
+  "source_url": "https://www.uklo.org/past-exam-papers/",
+  "intro": "Problem 2. Curious Cuneiform (5 marks) Cuneiform is the oldest known writing system, dating back to about 3,400 BC. Its letters look like wedges (in Latin: cuneus) and were made with sharp sticks in clay tablets; they started out as pictures, but quickly became unrecognisable. It was invented in Babylon (in modern Iraq) and (unlike Egyptian hieroglyphs, which developed slightly later) it was used for writing several different languages - Babylonian, Assyrian and Sumerian. The signs shown below were used in the libraries of the seventh-century BC Assyrian king Assurbanipal for writing Babylonian words, but they have been slightly simplified, in that marks of vowel length have been missed out.\n\nNote: š is pronunced ‘sh’. In this table, the columns do not match; so (A) maru is not the pronunciation of Babylonian form 1.\n\nLanguage family: Afro-Asiatic, Semitic | Author: Martin Worthington | UKLO official level/mean score: Breakthrough / Foundation [64% // 77%]",
+  "corpus": {
+    "sourceLabel": "Cuneiform",
+    "targetLabel": "Translations (Scrambled)",
+    "sourceItems": [
+      {
+        "id": "s-1",
+        "text": "(A) maru ‘son’"
+      },
+      {
+        "id": "s-2",
+        "text": "(B) ruqu ‘distance’"
+      },
+      {
+        "id": "s-3",
+        "text": "(C) qulu ‘silence’"
+      },
+      {
+        "id": "s-4",
+        "text": "(D) lušepisamma ‘I will get"
+      },
+      {
+        "id": "s-5",
+        "text": "(E) ubla ‘she brought’"
+      },
+      {
+        "id": "s-6",
+        "text": "(F) lanu ‘form’"
+      },
+      {
+        "id": "s-7",
+        "text": "(G) nubalu ‘chariot’"
+      },
+      {
+        "id": "s-8",
+        "text": "(H) balu ‘without’"
+      }
+    ],
+    "targetItems": [
+      {
+        "id": "t-1",
+        "label": "A",
+        "text": "1. 𒆷 𒉡"
+      },
+      {
+        "id": "t-2",
+        "label": "B",
+        "text": "2. 𒄣 𒇻"
+      },
+      {
+        "id": "t-3",
+        "label": "C",
+        "text": "3. 𒉡 𒁀 𒇻"
+      },
+      {
+        "id": "t-4",
+        "label": "D",
+        "text": "4. 𒊒 𒄣"
+      },
+      {
+        "id": "t-5",
+        "label": "E",
+        "text": "5. 𒌒 𒆷"
+      },
+      {
+        "id": "t-6",
+        "label": "F",
+        "text": "6. 𒁀 𒇻"
+      },
+      {
+        "id": "t-7",
+        "label": "G",
+        "text": "7. 𒈠 𒊒"
+      },
+      {
+        "id": "t-8",
+        "label": "H",
+        "text": "8. 𒇻 𒊺 𒉿 𒌑 𒈠"
+      }
+    ]
+  },
+  "tasks": [
+    {
+      "id": "t1",
+      "label": "Q2",
+      "prompt": "1. Your first task is to work out how each Babylonian form was pronounced and to write the correct letter (A-H) in the third column."
+    },
+    {
+      "id": "t2",
+      "label": "Q2",
+      "prompt": "2. Write the following in cuneiform:"
+    },
+    {
+      "id": "t3",
+      "label": "Q2.9",
+      "prompt": "šeru ‘morning’"
+    },
+    {
+      "id": "t4",
+      "label": "Q2.10",
+      "prompt": "qula ‘shut up!’ (addressed to a man)"
+    }
+  ],
+  "round": "R1 · Breakthrough, Foundation",
+  "problem_number": "2",
+  "pdf_url": "https://www.uklo.org/wp-content/uploads/2022/05/2020_2.-Cuneiform.pdf",
+  "solution_pdf_url": "https://www.uklo.org/wp-content/uploads/2022/05/2020_2.-Cuneiform.pdf",
+  "solution": {
+    "notes": "Your name:\n\n           The UK Linguistics Olympiad 2020\n                                   Round 1\n\nSolution and marking.\nScoring: (max 12)\n\n    •   1-8: 1 point for each correct pairing (max 8)\n            o Accept the transliteration or the translation instead of (or as well as) the letter A-H.\n            o But if the letter conflicts with the trans-literation or -lation, give priority to the letter.\n    •   9-10: 1 point for each correct character (each answer contains two characters). (max 4)\n            o Be lenient over drawing skills, but insist on some indication of the ‘leaves’ as well as the\n                straight ‘twigs’.\n            o Insist on the right order.\n\n\n\n Pronunciation and meaning            Babylonian                         (A-H)\n (A) maru ‘son’                       1. 𒆷 𒉡                             F lanu form\n\n (B) ruqu ‘distance’                  2. 𒄣 𒇻                             C qulu silence\n\n (C) qulu ‘silence’                   3. 𒉡 𒁀 𒇻                           G nubalu chariot\n\n (D) lušepisamma ‘I will get          4. 𒊒 𒄣                             B ruqu distance\n someone to do’\n (E) ubla ‘she brought’               5. 𒌒 𒆷                             E ubla she brought\n\n (F) lanu ‘form’                      6. 𒁀 𒇻                             H balu without\n\n (G) nubalu ‘chariot’                 7. 𒈠 𒊒                             A maru son\n\n (H) balu ‘without’                   8. 𒇻 𒊺 𒉿 𒌑 𒈠                       D lušepisamma I will get\n                                                                         someone to do\n\n\n 9. šeru ‘morning’\n                                             𒊺 𒊒\n 10. qula ‘shut up!’ (addressed to a man)\n                                             𒄣 𒆷\n\nYour name:\n\n            The UK Linguistics Olympiad 2020\n                                     Round 1\n\nCommentary\nThere are several ways into this problem. The first thing to realise is that the cuneiform script cannot be\nwriting letters, like English, because each word would have too few signs – we can deduce, therefore, that\nthe signs must be writing syllables.\n\nPerhaps the easiest way to proceed is to compare nubalu ‘chariot’ with balu ‘without’: if we can find two\nsign sequences which are identical except that one has an extra one at the front, we’ve very probably found\nour two words. On this basis, we can guess that:\n\n        3. 𒉡 𒁀 𒇻                 =      G nubalu ‘chariot’\n\n        6. 𒁀 𒇻                   =      H balu ‘without’\n\nFrom this we have readings of three signs:\n\n𒉡       =        nu\n𒁀       =        ba\n𒇻       =        lu\nA good thing to do next is to look at the longest word in cuneiform and the longest word in Roman script:\nthey very probably match. So we can guess that\n\n        8. 𒇻 𒊺 𒉿 𒌑 𒈠                    =       D lušepisamma ‘I will get someone to do’\n\nOn this basis, we can deduce that\n\n        𒇻 = lu\n        𒊺 = še\n        𒉿 = pi\n        𒌑 = šam\n        𒈠 = ma\nNote how we now have *two* reasons for thinking that 𒇻 = lu. The two things confirm each other, so we\ncan be pretty confident our reasoning was correct.\n\nNow that we have the sign 𒈠 = ma, we can look for ma in the words in Roman script.\n\n        7. 𒈠 𒊒\nstarts with 𒈠, so this must be\n\n        A maru ‘son’\n\nYour name:\n\n          The UK Linguistics Olympiad 2020\n                                     Round 1\n\n(the only word that starts with ma). Which in turn means that 𒊒 must be ru.\n\nLet’s have a provisional recap of our list of words in cuneiform, of which we have already identified several:\n\n 1. 𒆷 𒉡\n 2. 𒄣 𒇻\n…",
+    "answers": {}
+  }
+}

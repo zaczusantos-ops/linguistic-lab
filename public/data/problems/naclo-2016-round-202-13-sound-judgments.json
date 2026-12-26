@@ -4,73 +4,89 @@
   "olympiad": "NACLO",
   "year": 2016,
   "language": "Sound Judgments",
-  "type": "phonology",
+  "type": "rosetta",
   "difficulty": "Intermediate",
   "source_url": "https://olimpicos.net/naclo/#2016",
-  "round": "Problems",
-  "problem_number": "13",
-  "intro": "The Tocharian languages were an extinct branch of the Indo-European language family (including English, French, German, Greek, and many other languages in Europe and Asia). Linguists have reconstructed the an- cestor language, called Proto-Indo-European, from which all the descendant branches descended. A major part of language change is sound change, where a language’s sounds shift around over time. Im- portantly, sound change is regular, and can be encapsulated neatly by writing down rules to describe how one stage of the language proceeds to the next. For example, a rule like t > d / _r means that all instances of ‘t’ change to ‘d’ before ‘r’, so tree would become dree, while: p > Ø / _ # means that all instances of ‘p’ disap- pear (change to ‘zero’) at the end of a word (represented as the hash #), so stop would become sto. Sound changes apply to all sounds, in all words, that fit their criteria. Because many ancient languages were never written down until recent millennia, linguists have to rely on clever deductions to work out the details of their early history. Our only records of Tocharian are some 9th century manuscripts around the Tarim Basin in western China, so our knowledge of its development comes",
+  "intro": "The Tocharian languages were an extinct branch of the Indo-European language family (including English, French, German, Greek, and many other languages in Europe and Asia). Linguists have reconstructed the an- cestor language, called Proto-Indo-European, from which all the descendant branches descended.\n\nA major part of language change is sound change, where a language’s sounds shift around over time. Im- portantly, sound change is regular, and can be encapsulated neatly by writing down rules to describe how one stage of the language proceeds to the next. For example, a rule like t > d / _r means that all instances of ‘t’ change to ‘d’ before ‘r’, so tree would become dree, while: p > Ø / _ # means that all instances of ‘p’ disap- pear (change to ‘zero’) at the end of a word (represented as the hash #), so stop would become sto. Sound changes apply to all sounds, in all words, that fit their criteria.\n\nBecause many ancient languages were never written down until recent millennia, linguists have to rely on clever deductions to work out the details of their early history. Our only records of Tocharian are some 9th century manuscripts around the Tarim Basin in western China, so our knowledge of its development comes from inferences of this type.",
   "corpus": {
-    "formALabel": "Form A",
-    "formBLabel": "Form B",
-    "entries": [
-      {
-        "id": "p-1",
-        "formA": "“they drive”",
-        "formB": "*agonti",
-        "gloss": "*akën"
-      },
-      {
-        "id": "p-2",
-        "formA": "“they are driven”",
-        "formB": "*agontor",
-        "gloss": "*akëntər"
-      },
-      {
-        "id": "p-3",
-        "formA": "“ten”",
-        "formB": "*dékəmt",
-        "gloss": "*śə́kə"
-      },
-      {
-        "id": "p-4",
-        "formA": "“one hundred”",
-        "formB": "*kəmtóm",
-        "gloss": "*kəntë́"
-      },
-      {
-        "id": "p-5",
-        "formA": "“stag hunter”",
-        "formB": "*kēruwos",
-        "gloss": "*śerəwë"
-      },
-      {
-        "id": "p-6",
-        "formA": "“father”",
-        "formB": "*patḗr",
-        "gloss": "*pacér"
-      },
-      {
-        "id": "p-7",
-        "formA": "“running” (later > “river”)",
-        "formB": "*tékʷos",
-        "gloss": "*cə́kʷë"
-      },
-      {
-        "id": "p-8",
-        "formA": "“that”",
-        "formB": "*tód",
-        "gloss": "*të́"
-      }
-    ]
+    "sourceLabel": "Sound Judgments",
+    "targetLabel": "English / Notes",
+    "entries": []
   },
   "tasks": [
     {
       "id": "t1",
-      "label": "1",
-      "prompt": "Solve the tasks in the Official Problem PDF and record your rules and translations here."
+      "label": "M1",
+      "prompt": "Here are some Tocharian words, meaning “share”, “row of teeth”, “knee”, “war”, “one hundred”, “dog”, and “prop” respectively. These groups of words represent seven stages in the very early history of the language, in a random order: stage “share” “row of teeth” “knee” “war” “one hundred” “dog” “prop”"
+    },
+    {
+      "id": "t2",
+      "label": "M1.A",
+      "prompt": "pákos kómos kónu kóro- km̥ tóm kuṓ stema-"
+    },
+    {
+      "id": "t3",
+      "label": "M1.B",
+      "prompt": "págos gómos gónu kóro- km̥ tóm kuṓ stema-"
+    },
+    {
+      "id": "t4",
+      "label": "M1.C",
+      "prompt": "bʰágos jómbʰos jónu kóro- km̥ tóm kuṓ stembʰa-"
+    },
+    {
+      "id": "t5",
+      "label": "M1.D",
+      "prompt": "bʰágos jómbʰos jónu kóro- cm̥ tóm cuṓ stembʰa-"
+    },
+    {
+      "id": "t6",
+      "label": "M1.E",
+      "prompt": "páko kómo kónu kóro- km̥ tóm kuṓ stema-"
+    },
+    {
+      "id": "t7",
+      "label": "M1.F",
+      "prompt": "bʰágos gómos gónu kóro- km̥ tóm kuṓ stema-"
+    },
+    {
+      "id": "t8",
+      "label": "M1.G",
+      "prompt": "bʰágos gómbʰos gónu kóro- km̥ tóm kuṓ stembʰa- As we can see, between these stages of Tocharian, some sound changes have occurred. Put the stages in his- torical order, and write down rules describing the sound changes that happened in between each stage. If you can find different orders, explain which you think is the most likely. (The accent ´ on a vowel can be ig- nored.) Earliest Latest"
+    },
+    {
+      "id": "t9",
+      "label": "M2",
+      "prompt": "Here in alphabetical order are some roots from a slightly later point in the early development of To- charian, and their descendants later on in the history of the family: Early Tocharian Later Tocharian “they drive” *agonti *akën “they are driven” *agontor *akëntər “ten” *dékəmt *śə́kə “one hundred” *kəmtóm *kəntë́"
+    },
+    {
+      "id": "t10",
+      "label": "M2.A",
+      "prompt": "o > ë (B) nt > Ø / __ # (C) e > ə (D) or > ur / __ #"
+    },
+    {
+      "id": "t11",
+      "label": "M2.E",
+      "prompt": "ē, ī, ū > e, i, u (F) m > n / __ # (G) t > c / __ e, ē (H) d > ś / __ e, ē"
+    },
+    {
+      "id": "t12",
+      "label": "M2.I",
+      "prompt": "n > Ø / __ # (J) m > n / __ t (K) u > ə (L) k > ś / __ e, ē"
+    },
+    {
+      "id": "t13",
+      "label": "M2.M",
+      "prompt": "w > wʸ / __ i, ī (N) g > k (O) d > Ø / __ # (P) s > Ø / __ #"
+    },
+    {
+      "id": "t14",
+      "label": "M2.Q",
+      "prompt": "ti > Ø / n __ # Using any diagrams or notation you wish, write down as much as you can deduce about the order in which these changes happened, and explain how you have reached your answer."
     }
   ],
+  "round": "Problems",
+  "problem_number": "13",
   "pdf_url": "https://olimpicos.net/files/naclo/NACLO_2016_2_Q13.pdf",
   "solution_pdf_url": "https://olimpicos.net/files/naclo/NACLO_2016_2_S13.pdf"
 }

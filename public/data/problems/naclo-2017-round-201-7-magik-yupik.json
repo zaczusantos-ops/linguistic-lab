@@ -7,9 +7,7 @@
   "type": "rosetta",
   "difficulty": "Intermediate",
   "source_url": "https://olimpicos.net/naclo/#2017",
-  "round": "Problems",
-  "problem_number": "7",
-  "intro": "Central Alaskan Yup’ik belongs to the Eskimo-Aleut language family. It is spoken in western and southwestern Alaska by around 20,000 speakers. Two other Yup’ik languages are still spoken: the Alutiiq language and the Siberian Yup’ik language. Yup’ik people have an interesting concept when it comes to counting – the words for the numbers can be broken down into meaningful parts which may be related to their body parts. For example, the word for five, talliman, means an arm and the word for six, arvinlegen, means cross over, as you need to change hand to go on counting. The Yup’ik people often include geometry in their Yup’ik parkas, often having border patterns. One such pattern comes in the form of a 3 by 3 square: (a) 9 (b) (c) (d) (e) (f) (g) (h)",
+  "intro": "Central Alaskan Yup’ik belongs to the Eskimo-Aleut language family. It is spoken in western and southwestern Alaska by around 20,000 speakers. Two other Yup’ik languages are still spoken: the Alutiiq language and the Siberian Yup’ik language. Yup’ik people have an interesting concept when it comes to counting – the words for the numbers can be broken down into meaningful parts which may be related to their body parts. For example, the word for five, talliman, means an arm and the word for six, arvinlegen, means cross over, as you need to change hand to go on counting. The Yup’ik people often include geometry in their Yup’ik parkas, often having border patterns. One such pattern comes in the form of a 3 by 3 square: (a) 9 (b) (c) (d) (e) (f) (g) (h) A magic square can be constructed by placing the digits 1 to 9 within the cells such that the sum of all the dig- its in every row, column, and diagonal is the same.",
   "corpus": {
     "sourceLabel": "Magik Yup’ik",
     "targetLabel": "English / Gloss",
@@ -44,10 +42,17 @@
   "tasks": [
     {
       "id": "t1",
-      "label": "1",
-      "prompt": "Solve the tasks in the Official Problem PDF and record your rules and translations here."
+      "label": "G1",
+      "prompt": "Fill in the numbers missing from the magic square above."
+    },
+    {
+      "id": "t2",
+      "label": "G2",
+      "prompt": "In Yup’ik, write the number given in 1-Diagonal (Top left cell to Bottom right cell, shaded)."
     }
   ],
+  "round": "Problems",
+  "problem_number": "7",
   "pdf_url": "https://olimpicos.net/files/naclo/NACLO_2017_1_Q7.pdf",
   "solution_pdf_url": "https://olimpicos.net/files/naclo/NACLO_2017_1_S7.pdf"
 }

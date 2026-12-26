@@ -1,0 +1,87 @@
+{
+  "id": "uklo-archive-2010-r1-5-turkish",
+  "title": "Turkish",
+  "olympiad": "UKLO",
+  "year": 2010,
+  "language": "Turkish",
+  "type": "rosetta",
+  "difficulty": "Advanced",
+  "source_url": "https://www.uklo.org/past-exam-papers/",
+  "intro": "2010\n\nHere are some Turkish words and their English translations. The Turkish words are all formed by a stem and an ending (or suffix); for instance, güreşçi consists of güreş- followed by -çi. isimsiz        nameless                 • e, i are like in pet, pit, with the lips spread. 5.1 (4 marks) Two of the above words are exceptions because they are loanwords from another language, and so don’t follow the same rules that the other words follow. Which two words are they? 5.2 (4 marks)\n\nLanguage family: Turkic | Author: Bozhidar Bozhanov | UKLO official level/mean score: Foundation/Advanced [No Data]",
+  "corpus": {
+    "sourceLabel": "Turkish",
+    "targetLabel": "English / Gloss",
+    "entries": [
+      {
+        "id": "r-1",
+        "source": "Question 5: Turkish delight",
+        "target": "(25 marks)"
+      },
+      {
+        "id": "r-2",
+        "source": "balıkçı",
+        "target": "fisherman"
+      },
+      {
+        "id": "r-3",
+        "source": "parasız",
+        "target": "cashless"
+      },
+      {
+        "id": "r-4",
+        "source": "mumcu",
+        "target": "candlemaker"
+      }
+    ]
+  },
+  "tasks": [
+    {
+      "id": "t1",
+      "label": "1",
+      "prompt": "Translate into Turkish: (a) milkman (b) blind. (NB Make sure you distinguish i and ı in your answer; it is better not to use capital letters.) 5.3 (8 marks) Here are two more Turkish words (which are not loanwords): dil (language), kalıp (form, shape)"
+    },
+    {
+      "id": "t2",
+      "label": "2",
+      "prompt": "Translate into Turkish:"
+    },
+    {
+      "id": "t3",
+      "label": "a",
+      "prompt": "linguist"
+    },
+    {
+      "id": "t4",
+      "label": "b",
+      "prompt": "mute"
+    },
+    {
+      "id": "t5",
+      "label": "c",
+      "prompt": "moulder (i.e someone who makes moulds or shapes things)"
+    },
+    {
+      "id": "t6",
+      "label": "d",
+      "prompt": "shapeless (Again, make sure you distinguish i and ı in your answer; it is better not to use capital letters.) 5.4 (9 marks)"
+    },
+    {
+      "id": "t7",
+      "label": "a",
+      "prompt": "What rules determine how the consonants in these suffixes vary from word to word?"
+    },
+    {
+      "id": "t8",
+      "label": "b",
+      "prompt": "What rules determine how the vowels in these suffixes vary from word to word? 2010 5.1 5.2 a. b. 5.3 a. b. c. d. 5.4a b"
+    }
+  ],
+  "round": "R1 · Foundation, Advanced",
+  "problem_number": "5",
+  "pdf_url": "https://www.uklo.org/wp-content/uploads/2022/09/2010.5-Turkish.pdf",
+  "solution_pdf_url": "https://www.uklo.org/wp-content/uploads/2022/09/2010.5-Turkish.pdf",
+  "solution": {
+    "notes": "2010\n\nSolutions\n\n 5.1   ikbalsiz, takatsiz\n\n 5.2   a. sütçü                                 b. gözsüz\n\n 5.3   a. dilci             b. dilsiz           c. kalıpçı           d. kalıpsız\n\n 5.4a [Give at least half marks for answers showing that the variation is determined\n      by preceding vowel or consonant.]\n      The first consonant of the ‘do-er’ suffix is c after a vowel or voiced consonant\n      (z,l,n,m) and ç after a voiceless consonant (ş, t, k) [accept without terminology\n      of ‘voiced/voiceless’ if link to consonant type is noted].\n\n   b The vowel of either suffix ‘agrees’ with the preceding vowel: i after i or e; u\n     after u or o; ü after ü or ö; ı after ı or a.",
+    "answers": {}
+  }
+}

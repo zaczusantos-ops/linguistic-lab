@@ -1,0 +1,104 @@
+{
+  "id": "uklo-archive-2015-r1-5-runes",
+  "title": "Runes",
+  "olympiad": "UKLO",
+  "year": 2015,
+  "language": "Runes",
+  "type": "kibuzi",
+  "difficulty": "Intermediate",
+  "source_url": "https://www.uklo.org/past-exam-papers/",
+  "intro": "Problem 5: How to read a rune\n\nOld Norse was the language of the Vikings, used for six centuries from about 700 CE in Scandinavia and throughout the Northern Hemisphere. The Old Norse language had a major impact on English, for example through the Viking gods who gave names to most of the days of the week – “Sun day”, “Moon day”, “Tiw’s day”, “Wodan (or Odin)’s day”, “Thor’s day”, “Frigg day” - as well as a great many other words from ado and anger to wrong and yule. For a long time, Old Norse was written using ‘runes’, an alphabet specially devised for carving into stone or wood.\n\nThe table below contains the names of eleven Old Norse gods, written in runes.\n\nf. Nine of these gods are listed below in modern English, using our alphabet (usually called the ‘Roman’ alphabet) and in alphabetical order. The names given below are either based on the gods’ original\n\nLanguage family: Indo-European, Germanic | Author: Catherine Sheard | UKLO official level/mean score: Foundation / Intermediate [63% // 74%]",
+  "corpus": {
+    "sourceLabel": "Runes",
+    "targetLabel": "Translations (Scrambled)",
+    "sourceItems": [
+      {
+        "id": "s-1",
+        "text": "a."
+      },
+      {
+        "id": "s-2",
+        "text": "b."
+      },
+      {
+        "id": "s-3",
+        "text": "c."
+      },
+      {
+        "id": "s-4",
+        "text": "d."
+      },
+      {
+        "id": "s-5",
+        "text": "e."
+      }
+    ],
+    "targetItems": [
+      {
+        "id": "t-1",
+        "label": "A",
+        "text": "g."
+      },
+      {
+        "id": "t-2",
+        "label": "B",
+        "text": "h."
+      },
+      {
+        "id": "t-3",
+        "label": "C",
+        "text": "i."
+      },
+      {
+        "id": "t-4",
+        "label": "D",
+        "text": "j."
+      },
+      {
+        "id": "t-5",
+        "label": "E",
+        "text": "k."
+      }
+    ]
+  },
+  "tasks": [
+    {
+      "id": "t1",
+      "label": "Q.5.1",
+      "prompt": "Write the modern name for each of these nine gods in the table next to the cell containing its rune spelling."
+    },
+    {
+      "id": "t2",
+      "label": "Q.5.2",
+      "prompt": "Using the Roman alphabet, work out the two missing names and write them in the appropriate cell."
+    },
+    {
+      "id": "t3",
+      "label": "Q.5.3",
+      "prompt": "Using runes, write the names of the gods Tyr, Ran and Sif in the table below."
+    },
+    {
+      "id": "t4",
+      "label": "Q.5.3.l",
+      "prompt": "Tyr"
+    },
+    {
+      "id": "t5",
+      "label": "Q.5.3.m",
+      "prompt": "Ran"
+    },
+    {
+      "id": "t6",
+      "label": "Q.5.3.n",
+      "prompt": "Sif"
+    }
+  ],
+  "round": "R1 · Foundation, Intermediate",
+  "problem_number": "5",
+  "pdf_url": "https://www.uklo.org/wp-content/uploads/2022/05/2015_5.-Runes.pdf",
+  "solution_pdf_url": "https://www.uklo.org/wp-content/uploads/2022/05/2015_5.-Runes.pdf",
+  "solution": {
+    "notes": "Your name:\n\nThe UK Linguistics Olympiad 2015\n                       Problem 5: How to read a rune – solution (19 points)\n\nScoring:\n\n   •        Q.5.1. 1 point for each answer except b and j (max 9)\n   •        Q.5.2. 2 points for each of b and j; 1 for a partially right answer (max 4)\n   •        Q.5.3. 2 points for each correct word; 1 for one wrong letter (max 6)\n\n                             Baldur                                           Earth\n       a.                                             g.\n\n                             Thor                                             Dallinger\n       b.                                             h.\n\n                             Ithun                                            Freyr\n       c.                                             i.\n\n                             Day                                              Odin\n       d.                                             j.\n\n                             Night                                            Sun\n       e.                                             k.\n\n                             Freya\n       f.\n\n\n\n                 o. Tyr                          p. Ran                           q. Sif\n\n                                                                                          NB\n\n\n\n\n                                             Commentary\n\nThere are many ways into this problem. Here is one which is quite straightforward.\n\n   •        Let’s call the names a-k ‘rune-names’ and the ones written in our Roman alphabet\n            ‘Roman-names’. How to match rune-names with Roman-names? We can look for two\n            kinds of clue:\n                o We know that the runes are an ‘alphabet’, so let’s assume that each rune\n                    corresponds to one sound; and we know that roughly how many sounds each\n                    Roman-names has, so we can match the rune-names and Roman-names simply\n                    by counting the runes in the rune-names and the sounds in the Roman-names.\n                    But that means that we need to think of the Roman-names in terms of their\n                    sounds rather than in terms of their letters; for instance, Night has five letters\n                    but only three sounds.\n\nYour name:\n\nThe UK Linguistics Olympiad 2015\n           o If we know something about the history of alphabets we know that most\n                alphabets have evolved out of earlier ones, so we may guess that runes and the\n                Roman alphabet actually developed out of the same common ancestor. That\n                being so, we can look for clues in the shapes of the runes. Two stand out\n                immediately: one looking like a capital R, and the other like a capital B. The\n                link may turn out to be spurious, but it’s worth pursuing.\n   •   Following the length clue first, the longest rune-name is (h), with seven runes, and the\n       longest Roman-name is Dallinger, with just six sounds for most speakers in the UK:\n       /daliŋə/. But we also know that some people always pronounce an /r/ at the end (and\n       that everyone inserts /r/ before a vowel, as in Dallinger is dead). So maybe we can\n       recognise seven sounds in the Roman-word: /daliŋər/. Of course, some speakers may\n       feel that the ng spells two separate sounds: /ng/; such speakers will have to think\n       round this, and will certainly be helped by knowing that most speakers have just a\n       single ‘velar nasal’ /ŋ/ for ng. Suppose, then, that Dallinger does indeed have seven\n…",
+    "answers": {}
+  }
+}

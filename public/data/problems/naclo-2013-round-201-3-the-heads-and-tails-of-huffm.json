@@ -7,42 +7,47 @@
   "type": "rosetta",
   "difficulty": "Intermediate",
   "source_url": "https://olimpicos.net/naclo/#2013",
-  "round": "Problems",
-  "problem_number": "3",
   "intro": "When Deb gets mad, she sends her friend Ahab encoded messages using lines of pennies, each of which is either heads up (H) or tails up (T). Example: THHHTHTT HTTTTHTHH Deb also sends a decoding tree, which indicates how to read the message encoded by the pennies. A decod- ing tree starts with two branches, marked (H)eads and (T)ails. Each branch either leads to a letter in the message or another decoding tree. This type of tree is called a Huffman encoding tree, based on the name of its inventor. Pennies are read from left to right, and each penny indicates which branch of the decoding tree to follow. Whenever a letter is reached, the next letter is decoded starting back at the top of the decoding tree. For example, the message above reads \"BAD AHAB\", where individual letters are placed in boxes below: B       A   D        A    H        A   B THH H       THTT     H    TTTT     H   THH",
   "corpus": {
     "sourceLabel": "The Heads and Tails of Huffman",
-    "targetLabel": "English / Gloss",
+    "targetLabel": "English / Notes",
     "entries": [
       {
         "id": "r-1",
-        "source": "YOUR NAME:",
-        "target": "REGISTRATION #"
-      },
-      {
-        "id": "r-2",
-        "source": "YOUR NAME:",
-        "target": "REGISTRATION #"
-      },
-      {
-        "id": "r-3",
-        "source": "Location of the new penny (counting from the left):",
-        "target": "orientation:"
-      },
-      {
-        "id": "r-4",
-        "source": "MISSISSIPPI",
-        "target": "Letter Code"
+        "source": "(C) The Heads and Tails of Huffman (1/2) [10 points]",
+        "target": ""
       }
     ]
   },
   "tasks": [
     {
       "id": "t1",
-      "label": "1",
-      "prompt": "Solve the tasks in the Official Problem PDF and record your rules and translations here."
+      "label": "C1",
+      "prompt": "Decode the following messages using the decoding tree shown above:"
+    },
+    {
+      "id": "t2",
+      "label": "C1.A",
+      "prompt": "TTTTTTHHTTHTTTHHTHTTTHHTTHHTTHHTTHT"
+    },
+    {
+      "id": "t3",
+      "label": "C1.B",
+      "prompt": "HTHTHHTTTHTTHHTHTTTHHTTHHTHTT"
+    },
+    {
+      "id": "t4",
+      "label": "C2",
+      "prompt": "The following English word from Deb is missing a penny somewhere in the middle. Mark the location and orientation (heads or tails) of the missing penny and decode the message. TTTTTTHHTHTTTTHHTHTT Location of the new penny (counting from the left): orientation:"
+    },
+    {
+      "id": "t5",
+      "label": "C3",
+      "prompt": "Deb doesn't want to spend all of her allowance on messages. Design an encoding tree and write the cor- responding encoding for each letter below, such that the encoding requires as few pennies as possible, but still correctly encodes the messages. Assume that the message only contains the letters in the example (e.g., MISP in the first example and ABCDR in the second one). In a Huffman encoding, the encoding of a letter cannot begin with the encoding of another letter. So, for instance, if some letter is encoded as H, then anoth-"
     }
   ],
+  "round": "Problems",
+  "problem_number": "3",
   "pdf_url": "https://olimpicos.net/files/naclo/NACLO_2013_1_Q3.pdf",
   "solution_pdf_url": "https://olimpicos.net/files/naclo/NACLO_2013_1_S3.pdf"
 }

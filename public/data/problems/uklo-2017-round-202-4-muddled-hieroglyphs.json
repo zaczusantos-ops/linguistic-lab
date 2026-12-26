@@ -7,9 +7,7 @@
   "type": "rosetta",
   "difficulty": "Intermediate",
   "source_url": "https://olimpicos.net/uklo/#2017",
-  "round": "Problems",
-  "problem_number": "4",
-  "intro": "Your name:\n\nThe UK Linguistics Olympiad 2017 Round 2 Problem 4. Muddled hieroglyphs Why was it so hard to work out how Egyptian hieroglyphs worked? Here's a taste of the complexities in the system, which explain why it was such a leap forward not only when Champollion deciphered the hieroglyphs in 1822, but even more impressively when the Phoenicians developed their alphabet out of the hieroglyphic system. The Egyptian system was extremely complicated because there were eventually 5,000 different 'glyphs' (shapes) which were combined in complicated and inconsistent ways to represent words. Each hieroglyph-pattern might combine glyphs relating to its meaning, to its grammar, and/or to its pronunciation.\n\nThe first table illustrate all the main possibilities for relating a hieroglyph-pattern (in the first column) to a word (defined by pronunciation and meaning in the second and third columns).",
+  "intro": "Round 2 Problem 4. Muddled hieroglyphs Why was it so hard to work out how Egyptian hieroglyphs worked? Here's a taste of the complexities in the system, which explain why it was such a leap forward not only when Champollion deciphered the hieroglyphs in 1822, but even more impressively when the Phoenicians developed their alphabet out of the hieroglyphic system. The Egyptian system was extremely complicated because there were eventually 5,000 different 'glyphs' (shapes) which were combined in complicated and inconsistent ways to represent words. Each hieroglyph-pattern might combine glyphs relating to its meaning, to its grammar, and/or to its pronunciation.\n\nThe first table illustrate all the main possibilities for relating a hieroglyph-pattern (in the first column) to a word (defined by pronunciation and meaning in the second and third columns).\n\nYou will notice that the pronunciations in the second column don't include any vowels; this is because, although Egyptian (like every other language) had vowels in speech, the vowels weren't",
   "corpus": {
     "sourceLabel": "Muddled hieroglyphs",
     "targetLabel": "English / Gloss",
@@ -33,41 +31,23 @@
         "id": "r-4",
         "source": "/nfrt/",
         "target": "cows"
-      },
-      {
-        "id": "r-5",
-        "source": "2",
-        "target": "3"
-      },
-      {
-        "id": "r-6",
-        "source": "5",
-        "target": "6"
-      },
-      {
-        "id": "r-7",
-        "source": "8",
-        "target": "9"
-      },
-      {
-        "id": "r-8",
-        "source": "11",
-        "target": "12"
-      },
-      {
-        "id": "r-9",
-        "source": "14",
-        "target": "15"
       }
     ]
   },
   "tasks": [
     {
       "id": "t1",
-      "label": "1",
-      "prompt": "Problem 2.4 Muddled hieroglyphs (answer blank) 1     2     3    4    5    6    7    8 9     10    11   12   13   14   15   16"
+      "label": "Q.4",
+      "prompt": "The tables below show more words written in hieroglyphs, but although the words in the second table (A-N) pair pronunciations and meanings correctly, the tables don’t show how the words are paired with the hieroglyph-patterns (1-14) in the first table. The challenge for you is to work out this pairing and enter it in the answer sheet. Only 13 of the hieroglyph patterns can be correctly paired, so you will have one hieroglyph pattern and one word left over."
+    },
+    {
+      "id": "t2",
+      "label": "2.4",
+      "prompt": "Muddled hieroglyphs (answer blank) 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16"
     }
   ],
+  "round": "Problems",
+  "problem_number": "4",
   "pdf_url": "https://olimpicos.net/files/uklo/UKLO_2017_2_Q4.pdf",
   "solution_pdf_url": "https://olimpicos.net/files/uklo/UKLO_2017_2_S4.pdf"
 }

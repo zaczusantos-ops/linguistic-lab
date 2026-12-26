@@ -1,0 +1,112 @@
+{
+  "id": "uklo-archive-2022-r1-3-italian",
+  "title": "Italian",
+  "olympiad": "UKLO",
+  "year": 2022,
+  "language": "Italian",
+  "type": "rosetta",
+  "difficulty": "Foundation",
+  "source_url": "https://www.uklo.org/past-exam-papers/",
+  "intro": "Problem 3. Definitely Italian (10 marks) Q 3.1 Italian has a number of different ways of saying ‘the’. Look at the following examples:\n\nItalian       English      Italian       English      Italian         English       Italian    English l’orso        the bear     l’anima       the soul     la farfalla     the           le         the women i treni       the trains   il gusto      the taste    la gara         the race      le         the souls anime il gatto      the cat      l’agnello     the lamb     i gusti         the tastes    gli        the pupils alunni il tavolo     the table    l’aula        the          le farfalle     the\n\nLanguage family: Indo-European, Italic | Author: Julia Barron | UKLO official level/mean score: Breakthrough / Foundation [38% // 58%]",
+  "corpus": {
+    "sourceLabel": "Italian",
+    "targetLabel": "English / Gloss",
+    "entries": [
+      {
+        "id": "r-1",
+        "source": "butterfly",
+        "target": "donne"
+      },
+      {
+        "id": "r-2",
+        "source": "classroom",
+        "target": "butterflies"
+      }
+    ]
+  },
+  "tasks": [
+    {
+      "id": "t1",
+      "label": "1",
+      "prompt": "How would you translate the following into Italian? English Italian English Italian English Italian English Italian"
+    },
+    {
+      "id": "t2",
+      "label": "1",
+      "prompt": "the"
+    },
+    {
+      "id": "t3",
+      "label": "6",
+      "prompt": "woman tables classrooms bears"
+    },
+    {
+      "id": "t4",
+      "label": "4",
+      "prompt": "the cats"
+    },
+    {
+      "id": "t5",
+      "label": "6",
+      "prompt": "the pupil"
+    },
+    {
+      "id": "t6",
+      "label": "10",
+      "prompt": "train"
+    },
+    {
+      "id": "t7",
+      "label": "Q3.2",
+      "prompt": "Now look at this further set of Italian words lo scopo the i sassi the stones il suono the sound le zie the aunts purpose la scopa the la sala the room le scelte the la history broom choices storia il sarto the tailor la zona the zone gli the spaghetti spaghetti lo sforzo the effort lo storico the gli zii the uncles"
+    },
+    {
+      "id": "t8",
+      "label": "12",
+      "prompt": "Translate the following into Italian: English Italian English Italian"
+    },
+    {
+      "id": "t9",
+      "label": "Q3.2.1",
+      "prompt": "the aunt"
+    },
+    {
+      "id": "t10",
+      "label": "Q3.2.5",
+      "prompt": "the backpacks"
+    },
+    {
+      "id": "t11",
+      "label": "Q3.2.2",
+      "prompt": "the uncle"
+    },
+    {
+      "id": "t12",
+      "label": "Q3.2.6",
+      "prompt": "the success"
+    },
+    {
+      "id": "t13",
+      "label": "Q3.2.3",
+      "prompt": "the stone"
+    },
+    {
+      "id": "t14",
+      "label": "Q3.2.7",
+      "prompt": "the zones"
+    },
+    {
+      "id": "t15",
+      "label": "Q3.2.4",
+      "prompt": "the historians"
+    }
+  ],
+  "round": "R1 · Breakthrough, Foundation",
+  "problem_number": "3",
+  "pdf_url": "https://www.uklo.org/wp-content/uploads/2022/05/3_UKLO-2022-Italian_Definitely-Italian_Complete-Script.pdf",
+  "solution_pdf_url": "https://www.uklo.org/wp-content/uploads/2022/05/3_UKLO-2022-Italian_Definitely-Italian_Complete-Script.pdf",
+  "solution": {
+    "notes": "Your name:\n\n                  The UK Linguistics Olympiad 2022 - Round 1\n\nSolution and marking.\nScoring: (max 28)\n\n   •     1 point per correct word. No half points.\n   •     Treat l'alunno as two words.\nQ 3.1 [Max 14]\n\n English                  Italian                    English             Italian\n\n       1. the woman       la donna                   5. the classrooms   le aule\n       2. the train       il treno                   6. the pupil        l’alunno\n       3. the tables      i tavoli                   7. the bears        gli orsi\n       4. the cats        i gatti\n\n\nQ 3.2 [Max 14]\n\n English                  Italian\n       1. the aunt        la zia                     5. the backpacks    gli zaini\n       2. the uncle       lo zio                     6. the success      il successo\n       3. the stone       il sasso                   7. the zones        le zone\n       4. the historians gli storici\n\nYour name:\n\n                 The UK Linguistics Olympiad 2022 - Round 1\n\n\nCommentary\nThe definite article in Italian depends both on the gender of the noun and the initial sound structure of the\nword following the article (not always the noun as an adjective may intervene).\nMasculine nouns, denoted here by those nouns ending in -o in the singular and -i in the plural (for\npurposes of simplification other possible endings have been omitted from the problem), work as follows:\n\n  Masculine Word beginning            Singular Definite Article    Plural Definite Article\n  z or s+consonant (also x, y, gn lo                               gli\n  and ps not given here)\n  any other consonant                 il                           i\n  vowel                               l’                           gli\n[‘z’ is pronounced /ts/ or /dz/ i.e. as an affricate]\nFeminine nouns are denoted here by those nouns ending in -a in the singular and -e in the plural.\n\n Feminine Word beginning            Singular Definite Article      Plural Definite Article\n vowel                              l’                             le\n any consonant                      la                             le",
+    "answers": {}
+  }
+}

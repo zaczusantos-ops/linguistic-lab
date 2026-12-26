@@ -7,8 +7,6 @@
   "type": "rosetta",
   "difficulty": "Intermediate",
   "source_url": "https://olimpicos.net/hklo/#2023",
-  "round": "Problems",
-  "problem_number": "4",
   "intro": "Problem 4 (25 points). Here are some sentences in Epun and their English translations:",
   "corpus": {
     "sourceLabel": "Epun",
@@ -90,54 +88,76 @@
     {
       "id": "t1",
       "label": "a",
-      "prompt": "Translate into English:                         (b) Translate into Epun:"
+      "prompt": "Translate into English:"
     },
     {
       "id": "t2",
-      "label": "15",
-      "prompt": "Tak haguspat panib?                           18.    The walrusF kisses us."
+      "label": "b",
+      "prompt": "Translate into Epun:"
     },
     {
       "id": "t3",
-      "label": "16",
-      "prompt": "Nisa havetigu guza.                           19.    This king hasn’t come."
+      "label": "15",
+      "prompt": "Tak haguspat panib?"
     },
     {
       "id": "t4",
-      "label": "17",
-      "prompt": "Imnipiz nisa hakakolnis.                      20.    Some catsF don’t look at a childF ."
+      "label": "18",
+      "prompt": "The walrusF kisses us."
     },
     {
       "id": "t5",
+      "label": "16",
+      "prompt": "Nisa havetigu guza."
+    },
+    {
+      "id": "t6",
+      "label": "19",
+      "prompt": "This king hasn’t come."
+    },
+    {
+      "id": "t7",
+      "label": "17",
+      "prompt": "Imnipiz nisa hakakolnis."
+    },
+    {
+      "id": "t8",
+      "label": "20",
+      "prompt": "Some catsF don’t look at a childF ."
+    },
+    {
+      "id": "t9",
       "label": "21",
       "prompt": "The queens have loved the tortoiseM ."
     },
     {
-      "id": "t6",
+      "id": "t10",
       "label": "c",
       "prompt": "Translate into Epun in all possible ways:"
     },
     {
-      "id": "t7",
+      "id": "t11",
       "label": "22",
       "prompt": "What have they loved?"
     },
     {
-      "id": "t8",
+      "id": "t12",
       "label": "23",
       "prompt": "What returns?"
     },
     {
-      "id": "t9",
+      "id": "t13",
       "label": "d",
       "prompt": "Based on the information given, you cannot translate the following sentence into Epun. Why?"
     },
     {
-      "id": "t10",
+      "id": "t14",
       "label": "24",
-      "prompt": "She doesn't see the teacherM . △ !   Epun is an invented language, deliberately devised to contain constructions which violate universal grammatical principles. ch = ch in chop The subscripts M and F refer to masculine and feminine, respectively. —Vlad A. Neacșu, based on a problem by Adina Dragomirescu Editors: Farhan Ishraq, Daria Kryvosheieva, Vlad A. Neacșu, Tung-Le Pan Technical editor: Vlad A. Neacșu Good luck!"
+      "prompt": "She doesn't see the teacherM ."
     }
   ],
+  "round": "Problems",
+  "problem_number": "4",
   "pdf_url": "https://olimpicos.net/files/hklo/HKLO_2023_Q4.pdf",
   "solution_pdf_url": "https://olimpicos.net/files/hklo/HKLO_2023_S4.pdf"
 }

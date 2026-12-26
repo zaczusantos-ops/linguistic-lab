@@ -7,8 +7,6 @@
   "type": "rosetta",
   "difficulty": "Intermediate",
   "source_url": "https://olimpicos.net/uklo/#2016",
-  "round": "Problems",
-  "problem_number": "5",
   "intro": "UKLO Round 2 March 2016\n\nGet edumacated! “Homeric infixation is a morphological construction that has recently gained currency in Vernacular American English. People who are familiar with this construction invariably credit the TV animation series, The Simpsons, particularly the speech of the main character Homer Simpson, for popularizing this construction.” (Yu, A. C. L. 2004. Reduplication in English Homeric infixation. NELS 34)\n\nMany speakers of American English, particularly younger speakers, can insert the syllable “ma” into a word to produce a humorous variant like “edumacation” or “saxomaphone”. For many words, everyone agrees on how the “edumacated” variant should be formed, but there’s some disagreement, too.\n\nBelow, three people give what they feel are the correct “edumacated” versions of twelve words. We’ve underlined the stressed vowels of all the words; you should likewise indicate stress with underlining in your answers.",
   "corpus": {
     "sourceLabel": "Get edumacated!",
@@ -113,26 +111,28 @@
         "id": "r-20",
         "source": "wondermaful",
         "target": "wondermaful"
-      },
-      {
-        "id": "r-21",
-        "source": "purpamaple",
-        "target": "octematet"
-      },
-      {
-        "id": "r-22",
-        "source": "tubamaba",
-        "target": "tuuumaba"
       }
     ]
   },
   "tasks": [
     {
       "id": "t1",
-      "label": "1",
-      "prompt": "Solve the tasks in the Official Problem PDF and record your rules and translations here."
+      "label": "Q.5.1",
+      "prompt": "We’ve left out some of their responses. In the table on the answer sheet, fill in the blanks with the appropriate words from the list below. purpamaple octematet tubamaba tuuumaba purplemaple ocamatet purrrmaple"
+    },
+    {
+      "id": "t2",
+      "label": "Q.5.2",
+      "prompt": "How would each respondent say the words listed? We’ve given you a few to get started."
+    },
+    {
+      "id": "t3",
+      "label": "Q.5.3",
+      "prompt": "What motivates Alan’s, Barbara’s, and Chris’s eventual answers and uncertainties?"
     }
   ],
+  "round": "Problems",
+  "problem_number": "5",
   "pdf_url": "https://olimpicos.net/files/uklo/UKLO_2016_2_Q5.pdf",
   "solution_pdf_url": "https://olimpicos.net/files/uklo/UKLO_2016_2_S5.pdf"
 }

@@ -7,8 +7,6 @@
   "type": "rosetta",
   "difficulty": "Intermediate",
   "source_url": "https://olimpicos.net/hklo/#2022",
-  "round": "Problems",
-  "problem_number": "1",
   "intro": "kwau          to vomit           ropoe    to deceive            ura     to swim kinakina      to think           pako     to be big             yara    to see Now you are given some sentences in Barupu together with their English translation:",
   "corpus": {
     "sourceLabel": "Barupu",
@@ -125,34 +123,61 @@
     {
       "id": "t1",
       "label": "a",
-      "prompt": "Translate into English:                   (b) Translate into Barupu:"
+      "prompt": "Translate into English:"
     },
     {
       "id": "t2",
-      "label": "1",
-      "prompt": "kekonu                                   5.   She will throw them(M)."
+      "label": "b",
+      "prompt": "Translate into Barupu:"
     },
     {
       "id": "t3",
-      "label": "2",
-      "prompt": "nentinew                                 6.   We smelled her."
+      "label": "1",
+      "prompt": "kekonu"
     },
     {
       "id": "t4",
-      "label": "3",
-      "prompt": "karoporere                               7.   You(SG, F) will fight them(M)."
+      "label": "5",
+      "prompt": "She will throw them(M)."
     },
     {
       "id": "t5",
-      "label": "4",
-      "prompt": "nompako                                  8.   She swam."
+      "label": "2",
+      "prompt": "nentinew"
     },
     {
       "id": "t6",
+      "label": "6",
+      "prompt": "We smelled her."
+    },
+    {
+      "id": "t7",
+      "label": "3",
+      "prompt": "karoporere"
+    },
+    {
+      "id": "t8",
+      "label": "7",
+      "prompt": "You(SG, F) will fight them(M)."
+    },
+    {
+      "id": "t9",
+      "label": "4",
+      "prompt": "nompako"
+    },
+    {
+      "id": "t10",
+      "label": "8",
+      "prompt": "She swam."
+    },
+    {
+      "id": "t11",
       "label": "c",
-      "prompt": "You are reading an old grammar book of Barupu, trying to find the root of the verb to fold . On that page, you encounter the sentence nemipori written on the side of a page (which contains the verb to fold ). Nevertheless, both the verb root and the translation of this phrase are missing. What could the root of the verb to fold be and what is the meaning of the sentence you found? Write all posibilities. △ !    Barupu is the name of speakers use to refer to the language Bauni. It belongs to the"
+      "prompt": "You are reading an old grammar book of Barupu, trying to find the root of the verb to fold . On that page, you encounter the sentence nemipori written on the side of a page (which contains the verb to fold ). Nevertheless, both the verb root and the translation of this phrase are missing. What could the root of the verb to fold be and what is the meaning of the sentence you found? Write all posibilities."
     }
   ],
+  "round": "Problems",
+  "problem_number": "1",
   "pdf_url": "https://olimpicos.net/files/hklo/HKLO_2022_Q1.pdf",
   "solution_pdf_url": "https://olimpicos.net/files/hklo/HKLO_2022_S1.pdf"
 }

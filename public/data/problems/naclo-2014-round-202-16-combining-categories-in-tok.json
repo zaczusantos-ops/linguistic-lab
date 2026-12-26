@@ -4,140 +4,180 @@
   "olympiad": "NACLO",
   "year": 2014,
   "language": "Tok Pisin",
-  "type": "kibuzi",
+  "type": "rosetta",
   "difficulty": "Intermediate",
   "source_url": "https://olimpicos.net/naclo/#2014",
-  "round": "Problems",
-  "problem_number": "16",
-  "intro": "This problem is a follow-up to problem O and has to be solved after that problem. Tok Pisin (also referred to as New Guinea Pidgin or Melanesian Pidgin) is a creole language spoken in the northern mainland of Papua New Guinea and surrounding islands. It is an official language and the mostly widely used language in the country, spoken by over 5 million people. Many Tok Pisin words come originally from English – its name comes from “talk” and “pidgin”1 -- but Tok Pisin isn’t just English. It has a distinct grammar and uses these words in different (but systematic!) ways. P1. Below are sentences in Tok Pisin with a scrambled list of English translations. Match each sentence to its English equivalent. P2. Translate the following Tok Pisin sentence into English: Brata bilong mi i stap ritim buk bilong susa bilong mi. _________________________________________________________________ P3. Translate the following English sentence into Tok Pisin:",
+  "intro": "This problem is a follow-up to problem O and has to be solved after that problem. Tok Pisin (also referred to as New Guinea Pidgin or Melanesian Pidgin) is a creole language spoken in the northern mainland of Papua New Guinea and surrounding islands. It is an official language and the mostly widely used language in the country, spoken by over 5 million people. Many Tok Pisin words come originally from English – its name comes from “talk” and “pidgin”1 -- but Tok Pisin isn’t just English. It has a distinct grammar and uses these words in different (but systematic!) ways.",
   "corpus": {
     "sourceLabel": "Tok Pisin",
-    "targetLabel": "Translations (Scrambled)",
-    "sourceItems": [
+    "targetLabel": "English / Notes",
+    "entries": [
       {
-        "id": "s-1",
-        "text": "YOUR NAME:"
-      },
-      {
-        "id": "s-2",
-        "text": "Brata bilong em i stap rit."
-      },
-      {
-        "id": "s-3",
-        "text": "Ol i ken ritim buk bilong mi."
-      },
-      {
-        "id": "s-4",
-        "text": "Em i ritim buk pinis."
-      },
-      {
-        "id": "s-5",
-        "text": "Susa bilong mi i boilim wara."
-      },
-      {
-        "id": "s-6",
-        "text": "Wara i boil pinis."
-      },
-      {
-        "id": "s-7",
-        "text": "YOUR NAME:"
-      }
-    ],
-    "targetItems": [
-      {
-        "id": "t-1",
-        "label": "A",
-        "text": "REGISTRATION #"
-      },
-      {
-        "id": "t-2",
-        "label": "B",
-        "text": "A. He has read the book."
-      },
-      {
-        "id": "t-3",
-        "label": "C",
-        "text": "C. They can read my book."
-      },
-      {
-        "id": "t-4",
-        "label": "D",
-        "text": "D. His sister can write."
-      },
-      {
-        "id": "t-5",
-        "label": "E",
-        "text": "G. He wants to read."
-      },
-      {
-        "id": "t-6",
-        "label": "F",
-        "text": "H. They are drinking water."
-      },
-      {
-        "id": "t-7",
-        "label": "G",
-        "text": "REGISTRATION #"
+        "id": "r-1",
+        "source": "(P) Combining Categories in Tok Pisin (1/2) [15 points]",
+        "target": ""
       }
     ]
   },
   "tasks": [
     {
       "id": "t1",
-      "label": "1",
-      "prompt": "Match each Tok Pisin word to its CCG category. Some categories will be used more than once. The symbol Sb is short for ‘Bare Clause’."
+      "label": "P1",
+      "prompt": "Below are sentences in Tok Pisin with a scrambled list of English translations. Match each sentence to its English equivalent."
     },
     {
       "id": "t2",
-      "label": "1",
-      "prompt": "bilong                    11. mi                             A. NP"
+      "label": "P1.1",
+      "prompt": "Brata bilong em i stap rit. A. He has read the book."
     },
     {
       "id": "t3",
-      "label": "2",
-      "prompt": "brata                     12. ol                             B.   (NP \\ NP) / NP"
+      "label": "P1.2",
+      "prompt": "Ol i stap dringim wara. B. My sister boils the water."
     },
     {
       "id": "t4",
-      "label": "3",
-      "prompt": "boil                      13. pinis                          C. (S \\ NP) / (Sb \\ NP)"
+      "label": "P1.3",
+      "prompt": "Ol i ken ritim buk bilong mi. C. They can read my book."
     },
     {
       "id": "t5",
-      "label": "4",
-      "prompt": "boilim                    14. stap                           D. (Sb \\ NP)"
+      "label": "P1.4",
+      "prompt": "Em i ritim buk pinis. D. His sister can write."
     },
     {
       "id": "t6",
-      "label": "5",
-      "prompt": "buk                       15. raitim                         E.   (Sb \\ NP) / NP"
+      "label": "P1.5",
+      "prompt": "Em i laik rit. E. His brother is reading."
     },
     {
       "id": "t7",
-      "label": "6",
-      "prompt": "dringim                   16. rit                            F.   (Sb \\ NP) \\ (Sb \\ NP)"
+      "label": "P1.6",
+      "prompt": "Susa bilong em i ken rait. F. The water has boiled."
     },
     {
       "id": "t8",
-      "label": "7",
-      "prompt": "em                        17. ritim                          G. (Sb \\ NP) / (Sb \\ NP)"
+      "label": "P1.7",
+      "prompt": "Susa bilong mi i boilim wara. G. He wants to read."
     },
     {
       "id": "t9",
-      "label": "8",
-      "prompt": "i                         18. susa"
+      "label": "P1.8",
+      "prompt": "Wara i boil pinis. H. They are drinking water."
     },
     {
       "id": "t10",
-      "label": "9",
-      "prompt": "ken                       19. wara"
+      "label": "P2",
+      "prompt": "Translate the following Tok Pisin sentence into English: Brata bilong mi i stap ritim buk bilong susa bilong mi. _________________________________________________________________"
     },
     {
       "id": "t11",
-      "label": "10",
-      "prompt": "laik P5. Explain your answer."
+      "label": "P3",
+      "prompt": "Translate the following English sentence into Tok Pisin: Their sister wants to write a book. _________________________________________________________________ A pidgin language is a communicative system developed by two or more groups of people who do not share a common language. Tok Pisin started out as a pidgin but has since developed into a creole, a complex language in its own right."
+    },
+    {
+      "id": "t12",
+      "label": "P4",
+      "prompt": "Describing these words in terms of their CCG categories (introduced in Problem O) highlights that these aren’t English words combined according to English rules, but are Tok Pisin words combined according to Tok Pisin rules."
+    },
+    {
+      "id": "t13",
+      "label": "13",
+      "prompt": "Match each Tok Pisin word to its CCG category. Some categories will be used more than once. The symbol Sb is short for ‘Bare Clause’."
+    },
+    {
+      "id": "t14",
+      "label": "P4.1",
+      "prompt": "bilong"
+    },
+    {
+      "id": "t15",
+      "label": "P4.11",
+      "prompt": "mi                             A. NP"
+    },
+    {
+      "id": "t16",
+      "label": "P4.2",
+      "prompt": "brata"
+    },
+    {
+      "id": "t17",
+      "label": "P4.12",
+      "prompt": "ol                             B.   (NP \\ NP) / NP"
+    },
+    {
+      "id": "t18",
+      "label": "P4.3",
+      "prompt": "boil"
+    },
+    {
+      "id": "t19",
+      "label": "P4.13",
+      "prompt": "pinis                          C. (S \\ NP) / (Sb \\ NP)"
+    },
+    {
+      "id": "t20",
+      "label": "P4.4",
+      "prompt": "boilim"
+    },
+    {
+      "id": "t21",
+      "label": "P4.14",
+      "prompt": "stap                           D. (Sb \\ NP)"
+    },
+    {
+      "id": "t22",
+      "label": "P4.5",
+      "prompt": "buk"
+    },
+    {
+      "id": "t23",
+      "label": "P4.15",
+      "prompt": "raitim                         E.   (Sb \\ NP) / NP"
+    },
+    {
+      "id": "t24",
+      "label": "P4.6",
+      "prompt": "dringim"
+    },
+    {
+      "id": "t25",
+      "label": "P4.16",
+      "prompt": "rit                            F.   (Sb \\ NP) \\ (Sb \\ NP)"
+    },
+    {
+      "id": "t26",
+      "label": "P4.17",
+      "prompt": "ritim                          G. (Sb \\ NP) / (Sb \\ NP)"
+    },
+    {
+      "id": "t27",
+      "label": "P4.18",
+      "prompt": "susa"
+    },
+    {
+      "id": "t28",
+      "label": "P4.9",
+      "prompt": "ken"
+    },
+    {
+      "id": "t29",
+      "label": "P4.19",
+      "prompt": "wara"
+    },
+    {
+      "id": "t30",
+      "label": "P4.10",
+      "prompt": "laik"
+    },
+    {
+      "id": "t31",
+      "label": "P5",
+      "prompt": "Explain your answer."
     }
   ],
+  "round": "Problems",
+  "problem_number": "16",
   "pdf_url": "https://olimpicos.net/files/naclo/NACLO_2014_2_Q16.pdf",
   "solution_pdf_url": "https://olimpicos.net/files/naclo/NACLO_2014_2_S16.pdf"
 }

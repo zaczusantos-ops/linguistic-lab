@@ -1,0 +1,205 @@
+{
+  "id": "uklo-archive-2027-r1-a5-orkhon-script",
+  "title": "Orkhon script",
+  "olympiad": "UKLO",
+  "year": 2027,
+  "language": "Orkhon script",
+  "type": "phonology",
+  "difficulty": "Advanced",
+  "source_url": "https://www.uklo.org/past-exam-papers/",
+  "intro": "Problem 5. Orkhon script (20 marks) In 1889, an expedition into the Orkhon Valley in central Mongo- lia led by the archaeologist Nikolai Yadrintsev unearthed a number of inscriptions in what became known as the Orkhon script. These inscriptions were in the Old Turkic language, and were successfully deciphered a few years afterwards. Below are a number of Old Turkic words, written in both the Orkhon script and a Latin transcription, along with their English meanings (which are not relevant to the problem). Note that ö and ü are similar to o and u, but pronounced at the front of the mouth (similar to German); ɨ is similar to i, but pronounced at the back of the mouth; a is like the “long” southern English a in father, pronounced at the back of the mouth.\n\nOrkhon script Transliteration Meaning\n\nLanguage family: Turkic | Author: Michael Salter | UKLO official level/mean score: Advanced [11%]",
+  "corpus": {
+    "formALabel": "Form A",
+    "formBLabel": "Form B",
+    "entries": [
+      {
+        "id": "p-1",
+        "formA": "𐰞𐰃𐰺𐰑",
+        "formB": "adrɨl",
+        "gloss": "to be separated"
+      },
+      {
+        "id": "p-2",
+        "formA": "𐰃𐰺𐰎",
+        "formB": "agrɨ",
+        "gloss": "to become sick"
+      },
+      {
+        "id": "p-3",
+        "formA": "𐰽𐰉",
+        "formB": "bas",
+        "gloss": "to attack; to press"
+      },
+      {
+        "id": "p-4",
+        "formA": "𐰇𐰼𐰏𐰼𐰃𐰋",
+        "formB": "birgirü",
+        "gloss": "south"
+      },
+      {
+        "id": "p-5",
+        "formA": "𐰃𐰼𐰏",
+        "formB": "egri",
+        "gloss": "bent"
+      },
+      {
+        "id": "p-6",
+        "formA": "𐰤𐰃𐰚𐰼",
+        "formB": "erkin",
+        "gloss": "title"
+      },
+      {
+        "id": "p-7",
+        "formA": "𐰸𐰆𐰑𐰃",
+        "formB": "ɨduq",
+        "gloss": "holy"
+      },
+      {
+        "id": "p-8",
+        "formA": "𐰤𐰠𐰃",
+        "formB": "ilin",
+        "gloss": "to be caught on"
+      },
+      {
+        "id": "p-9",
+        "formA": "𐰏𐰾𐰃",
+        "formB": "isig",
+        "gloss": "work"
+      },
+      {
+        "id": "p-10",
+        "formA": "𐰀𐰺𐰴",
+        "formB": "kara",
+        "gloss": "black"
+      },
+      {
+        "id": "p-11",
+        "formA": "𐰏𐰲𐰃𐰚",
+        "formB": "kičig",
+        "gloss": "young"
+      },
+      {
+        "id": "p-12",
+        "formA": "𐰣𐰃𐰔𐰎𐰞",
+        "formB": "lagzɨn",
+        "gloss": "princess"
+      },
+      {
+        "id": "p-13",
+        "formA": "𐰣𐰞𐰎𐰆",
+        "formB": "oglan",
+        "gloss": "children"
+      },
+      {
+        "id": "p-14",
+        "formA": "𐰠𐰇",
+        "formB": "öl",
+        "gloss": "to die"
+      },
+      {
+        "id": "p-15",
+        "formA": "𐰤𐰃𐰋𐰾",
+        "formB": "sebin",
+        "gloss": "to be happy"
+      },
+      {
+        "id": "p-16",
+        "formA": "𐰔𐰏𐰇",
+        "formB": "ügüz",
+        "gloss": "river"
+      },
+      {
+        "id": "p-17",
+        "formA": "𐰀𐰔𐰇",
+        "formB": "üze",
+        "gloss": "above"
+      },
+      {
+        "id": "p-18",
+        "formA": "𐰃𐰞𐰆𐰖",
+        "formB": "yulɨ",
+        "gloss": "to plunder"
+      }
+    ]
+  },
+  "tasks": [
+    {
+      "id": "t1",
+      "label": "Q5.1",
+      "prompt": "Write the following words in the Orkhon script (remember to write clearly!):"
+    },
+    {
+      "id": "t2",
+      "label": "Q5.1.1",
+      "prompt": "asra (below)"
+    },
+    {
+      "id": "t3",
+      "label": "Q5.1.3",
+      "prompt": "buyruq (order)"
+    },
+    {
+      "id": "t4",
+      "label": "Q5.1.5",
+      "prompt": "kalɨn (thick)"
+    },
+    {
+      "id": "t5",
+      "label": "Q5.1.7",
+      "prompt": "ögsüz (orphan)"
+    },
+    {
+      "id": "t6",
+      "label": "Q5.1.2",
+      "prompt": "bilge (wise)"
+    },
+    {
+      "id": "t7",
+      "label": "Q5.1.4",
+      "prompt": "ingek (cow)"
+    },
+    {
+      "id": "t8",
+      "label": "Q5.1.6",
+      "prompt": "kelür (to bring)"
+    },
+    {
+      "id": "t9",
+      "label": "Q5.1.8",
+      "prompt": "sɨgun (deer, elk)"
+    },
+    {
+      "id": "t10",
+      "label": "Q5.2",
+      "prompt": "The Old Turkic word 𐰖𐰑𐰎 means foot soldier. Give all three possible Latin transcrip- tions for it."
+    },
+    {
+      "id": "t11",
+      "label": "Q5.3",
+      "prompt": "The Old Turkic word 𐰏𐰇 means mother. Give all four possible Latin transcriptions for it."
+    },
+    {
+      "id": "t12",
+      "label": "Q5.4",
+      "prompt": "The Old Turkic word 𐰀𐰣𐰆 means to agree with. Give all possible Latin transcriptions for it."
+    },
+    {
+      "id": "t13",
+      "label": "Q5.5",
+      "prompt": "a. One Orkhon symbol representing a consonant behaves slightly differently to the other Orkhon symbols. Which one? Write one sentence to explain how."
+    },
+    {
+      "id": "t14",
+      "label": "Q5.5.b",
+      "prompt": "One Orkhon symbol representing a vowel/vowels behaves slightly differently to the other Orkhon symbols. Which one? Write one sentence to explain how. For both symbols, you do not need to explain how the other symbols representing consonants/vowels behave."
+    }
+  ],
+  "round": "R1 · Advanced",
+  "problem_number": "A5",
+  "pdf_url": "https://www.uklo.org/wp-content/uploads/2026/12/A5-Orkhon.pdf",
+  "solution_pdf_url": "https://www.uklo.org/wp-content/uploads/2026/12/A5-Orkhon.pdf",
+  "solution": {
+    "notes": "2027 – Round 1\n\n Problem 5. Orkhon script Answers\n  5.1    1. 𐰀𐰺𐰽                                       5. 𐰣𐰃𐰞𐰴\n\n\n         2. 𐰀𐰏𐰠𐰃𐰋                                     6. 𐰼𐰇𐰠𐰚\n\n\n         3. 𐰸𐰺𐰖𐰆𐰉                                     7. 𐰔𐰾𐰏𐰇\n\n\n         4. 𐰚𐰏𐰤𐰃                                      8. 𐰣𐰆𐰎𐰃𐰽\n\n\n  5.2    gaday, agday, agaday\n\n\n\n  5.3    ög, ögö, üg, ügü\n\n\n\n  5.4    una, ona\n\n\n         a. 𐰔 (=z). All other consonants have two Orkhon symbols that represent them.\n  5.5    Accept similar to: doesn’t depend on vowel harmony/the adjacent vowels; only has one\n         form; is always the same.\n\n         b. 𐰀 (=a/e) is only written at the end of a word.\n\n\n Maximum 38 pts.\nQ 5.1 Max 24. For each: 3 pts if correct; 2 pts with one mistake (i.e. one character extra,\n      missing, or incorrect); 1 pt with two mistakes. If the whole word is written backwards,\n      this counts as just one mistake.\nQ 5.2 Max 3. Award 0 pts if more than three options are given. Else, award 1 pt per\n      correct answer. If two or three answers are correct except that e is used instead of a\n      throughout, award 1 pt or 2 pts respectively.\nQ 5.3 Max 4. Award 0 pts if more than four answers are given. Else, award 1 pt per correct\n      answer.\nQ 5.4 Max 3. 3 pts if correct; 1 pt if one correct OR both correct but e is written instead of\n      a. Award 0 pts if more than two options are given.\nQ 5.5 Max 4. For both a and b:\n        2 pts with correct symbol and explanation; 1 pt if just the correct symbol, with either no\n        or an incorrect explanation OR the correct explanation, but no symbol given. Accept\n        correct Latin transcriptions (z and a/e), but do not require them, nor penalise incorrect\n        transcriptions if the correct Orkhon symbol is given.\n\n2027 – Round 1\n\nProblem 5. Orkhon script Commentary\n    Vowels in Old Turkic fall into two classes: front vowels (i, e, ö, ü) and back vowels (ɨ, a,\no, u). A word only contains either front or back vowels.\n    Most consonants (in this problem, all except z) are represented by a different symbol in\nwords containing front vowels and words containing back vowels.\n    All vowel symbols represent two possible vowels: 𐰀 = a/e, 𐰃 = i/ɨ, 𐰇 = ö/ü, 𐰆 = u/o.\nWithin this problem, 𐰀 is only written at the end of words, while all other symbols are\nwritten the first time that the vowel they represent appears.",
+    "answers": {}
+  }
+}

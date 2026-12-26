@@ -7,9 +7,7 @@
   "type": "rosetta",
   "difficulty": "Olympiad",
   "source_url": "https://olimpicos.net/iol/#2017",
-  "round": "Individual Contest",
-  "problem_number": "5",
-  "intro": "Problem 5 (20 points). Here are some words in Madak and their English translations:",
+  "intro": "Problem 5 (20 points). Here are some words in Madak and their English translations: (a) Give a literal translation of the word lavatbungmenemen.",
   "corpus": {
     "sourceLabel": "Madak",
     "targetLabel": "English / Gloss",
@@ -139,50 +137,87 @@
   "tasks": [
     {
       "id": "t1",
-      "label": "a",
-      "prompt": "Give a literal translation of the word lavatbungmenemen."
+      "label": "b",
+      "prompt": "Translate into English:"
     },
     {
       "id": "t2",
-      "label": "b",
-      "prompt": "Translate into English:                       (c) Translate into Madak:"
+      "label": "c",
+      "prompt": "Translate into Madak:"
     },
     {
       "id": "t3",
       "label": "1",
-      "prompt": "laradi                                          8. heart"
+      "prompt": "laradi"
     },
     {
       "id": "t4",
-      "label": "2",
-      "prompt": "lavatkonuna                                     9. gardens"
+      "label": "8",
+      "prompt": "heart"
     },
     {
       "id": "t5",
-      "label": "3",
-      "prompt": "laxantoonan                                    10. many things"
+      "label": "2",
+      "prompt": "lavatkonuna"
     },
     {
       "id": "t6",
-      "label": "4",
-      "prompt": "levengkatli                                    11. grandchildren"
+      "label": "9",
+      "prompt": "gardens"
     },
     {
       "id": "t7",
-      "label": "5",
-      "prompt": "loxot                                          12. two parts of day (two moments)"
+      "label": "3",
+      "prompt": "laxantoonan"
     },
     {
       "id": "t8",
-      "label": "6",
-      "prompt": "lubungkavus                                    13. branches"
+      "label": "10",
+      "prompt": "many things"
     },
     {
       "id": "t9",
+      "label": "4",
+      "prompt": "levengkatli"
+    },
+    {
+      "id": "t10",
+      "label": "11",
+      "prompt": "grandchildren"
+    },
+    {
+      "id": "t11",
+      "label": "5",
+      "prompt": "loxot"
+    },
+    {
+      "id": "t12",
+      "label": "12",
+      "prompt": "two parts of day (two moments)"
+    },
+    {
+      "id": "t13",
+      "label": "6",
+      "prompt": "lubungkavus"
+    },
+    {
+      "id": "t14",
+      "label": "13",
+      "prompt": "branches"
+    },
+    {
+      "id": "t15",
       "label": "7",
-      "prompt": "luvaroos                                       14. big branches △ !    Madak belongs to the Meso-Melanesian group of the Malayo-Polynesian branch of the Austronesian family. It is spoken by approx. 3,000 people in Papua New Guinea (New Ire- land). ng = ng in hang. x is the voiced counterpart of ch in Scottish loch or German Bach. —Ivan Derzhanski Editors: Bozhidar Bozhanov, Qitong Cao, Jeong Yeon Choi, Ivan Derzhanski (technical editor), Hugh Dobbs (editor-in-chief), Dmitry Gerasimov,"
+      "prompt": "luvaroos"
+    },
+    {
+      "id": "t16",
+      "label": "14",
+      "prompt": "big branches"
     }
   ],
+  "round": "Individual Contest",
+  "problem_number": "5",
   "pdf_url": "https://olimpicos.net/files/iol/IOL_2017_Q1-5.pdf",
   "solution_pdf_url": "https://olimpicos.net/files/iol/IOL_2017_S1-5.pdf"
 }

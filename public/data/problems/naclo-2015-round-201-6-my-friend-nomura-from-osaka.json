@@ -4,135 +4,109 @@
   "olympiad": "NACLO",
   "year": 2015,
   "language": "My Friend Nomura from Osaka",
-  "type": "kibuzi",
+  "type": "rosetta",
   "difficulty": "Intermediate",
   "source_url": "https://olimpicos.net/naclo/#2015",
-  "round": "Problems",
-  "problem_number": "6",
-  "intro": "In Japanese as in many languages, proper names (names of people and places) often have a literal translation that describes some local feature (e.g. Littlefield, Whitehill, Longridge). Here are some Japanese personal or place names and their jumbled up literal translations into English. F1. Your task is to match up the names and the translations. Note that Japanese distinguishes long and short vowels, but that vowel length distinction is not shown here. Note also that in these examples, ‘mount’ and ‘mountain’ are different words, as are ‘field’ and ‘rice-field’.",
+  "intro": "In Japanese as in many languages, proper names (names of people and places) often have a literal translation that describes some local feature (e.g. Littlefield, Whitehill, Longridge). Here are some Japanese personal or place names and their jumbled up literal translations into English.",
   "corpus": {
     "sourceLabel": "My Friend Nomura from Osaka",
-    "targetLabel": "Translations (Scrambled)",
-    "sourceItems": [
-      {
-        "id": "s-1",
-        "text": "English spelling of Japanese names"
-      },
-      {
-        "id": "s-2",
-        "text": "Ota"
-      },
-      {
-        "id": "s-3",
-        "text": "Kigawa"
-      },
-      {
-        "id": "s-4",
-        "text": "Kazan"
-      },
-      {
-        "id": "s-5",
-        "text": "Ono"
-      },
-      {
-        "id": "s-6",
-        "text": "Nomura"
-      },
-      {
-        "id": "s-7",
-        "text": "11. Nihon"
-      },
-      {
-        "id": "s-8",
-        "text": "13. Yamazaka"
-      },
-      {
-        "id": "s-9",
-        "text": "14. Kawakami"
-      },
-      {
-        "id": "s-10",
-        "text": "15. Honda"
-      },
-      {
-        "id": "s-11",
-        "text": "12."
-      },
-      {
-        "id": "s-12",
-        "text": "14."
-      }
-    ],
-    "targetItems": [
-      {
-        "id": "t-1",
-        "label": "A",
-        "text": "English"
-      },
-      {
-        "id": "t-2",
-        "label": "B",
-        "text": "A. Big slope"
-      },
-      {
-        "id": "t-3",
-        "label": "C",
-        "text": "C. Slope of the mountain"
-      },
-      {
-        "id": "t-4",
-        "label": "D",
-        "text": "D. Field village"
-      },
-      {
-        "id": "t-5",
-        "label": "E",
-        "text": "G. Middle of the rice-field"
-      },
-      {
-        "id": "t-6",
-        "label": "F",
-        "text": "H. Little field"
-      },
-      {
-        "id": "t-7",
-        "label": "G",
-        "text": "K. Cherry tree"
-      },
-      {
-        "id": "t-8",
-        "label": "H",
-        "text": "M. Big rice-field"
-      },
-      {
-        "id": "t-9",
-        "label": "I",
-        "text": "N. Fire river"
-      },
-      {
-        "id": "t-10",
-        "label": "J",
-        "text": "O. Origin of the sun (= Japan)"
-      },
-      {
-        "id": "t-11",
-        "label": "K",
-        "text": "13."
-      },
-      {
-        "id": "t-12",
-        "label": "L",
-        "text": "15."
-      }
-    ]
+    "targetLabel": "English / Notes",
+    "entries": []
   },
   "tasks": [
     {
       "id": "t1",
-      "label": "1",
-      "prompt": "Solve the tasks in the Official Problem PDF and record your rules and translations here."
+      "label": "F1",
+      "prompt": "Your task is to match up the names and the translations. Note that Japanese distinguishes long and short vowels, but that vowel length distinction is not shown here. Note also that in these examples, ‘mount’ and ‘mountain’ are different words, as are ‘field’ and ‘rice-field’. English spelling of Japanese names English"
+    },
+    {
+      "id": "t2",
+      "label": "F1.1",
+      "prompt": "Ota A. Big slope"
+    },
+    {
+      "id": "t3",
+      "label": "F1.2",
+      "prompt": "Nakayama B. Tree river"
+    },
+    {
+      "id": "t4",
+      "label": "F1.3",
+      "prompt": "Kigawa C. Slope of the mountain"
+    },
+    {
+      "id": "t5",
+      "label": "F1.4",
+      "prompt": "Kazan D. Field village"
+    },
+    {
+      "id": "t6",
+      "label": "F1.5",
+      "prompt": "Murakami E. Above the village"
+    },
+    {
+      "id": "t7",
+      "label": "F1.6",
+      "prompt": "Kagawa F. Above the river"
+    },
+    {
+      "id": "t8",
+      "label": "F1.7",
+      "prompt": "Ono G. Middle of the rice-field"
+    },
+    {
+      "id": "t9",
+      "label": "F1.8",
+      "prompt": "Nomura H. Little field"
+    },
+    {
+      "id": "t10",
+      "label": "F1.9",
+      "prompt": "Tanaka I. Middle mountain"
+    },
+    {
+      "id": "t11",
+      "label": "F1.10",
+      "prompt": "Sakuragi J. Original rice-field"
+    },
+    {
+      "id": "t12",
+      "label": "F1.11",
+      "prompt": "Nihon K. Cherry tree"
+    },
+    {
+      "id": "t13",
+      "label": "F1.12",
+      "prompt": "Osaka L. Fire mount (= volcano)"
+    },
+    {
+      "id": "t14",
+      "label": "F1.13",
+      "prompt": "Yamazaka M. Big rice-field"
+    },
+    {
+      "id": "t15",
+      "label": "F1.14",
+      "prompt": "Kawakami N. Fire river"
+    },
+    {
+      "id": "t16",
+      "label": "F1.15",
+      "prompt": "Honda O. Origin of the sun (= Japan)"
+    },
+    {
+      "id": "t17",
+      "label": "F1.9",
+      "prompt": "10."
+    },
+    {
+      "id": "t18",
+      "label": "F1.14",
+      "prompt": "15."
     }
   ],
+  "round": "Problems",
+  "problem_number": "6",
   "pdf_url": "https://olimpicos.net/files/naclo/NACLO_2015_1_Q6.pdf",
   "solution_pdf_url": "https://olimpicos.net/files/naclo/NACLO_2015_1_S6.pdf"
 }

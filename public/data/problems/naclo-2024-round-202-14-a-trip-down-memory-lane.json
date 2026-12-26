@@ -4,60 +4,44 @@
   "olympiad": "NACLO",
   "year": 2024,
   "language": "A Trip Down Memory Lane",
-  "type": "rosetta",
+  "type": "numerals",
   "difficulty": "Intermediate",
   "source_url": "https://olimpicos.net/naclo/#2024",
-  "round": "Problems",
-  "problem_number": "14",
-  "intro": "the writing system for the purpose of this problem. Make sure you record your answers in your Answer Sheets!\n\nWhen you read a sentence, there’s a lot of information to keep track of. Consider this sentence: The artist who lives in the tower painted a portrait of himself. To understand who himself refers to, you need to remember the word artist from early in the sentence. If you were building a machine that processed language, how would you get it to remember such information? One strategy is to have the system store information in a vector (a list of numbers). In the example below, the system starts out with a vector containing only zeroes (on the far left). It then reads in a sentence, one word at a time. After seeing each word, it updates the vector using some mathematical operations (for this problem, it’s not important to know what those operations are). For instance, after seeing an, the system updates the vector of zeroes so that it becomes [2, -1, .4, 2]. Then,",
+  "intro": "the writing system for the purpose of this problem. Make sure you record your answers in your Answer Sheets!\n\nWhen you read a sentence, there’s a lot of information to keep track of. Consider this sentence: The artist who lives in the tower painted a portrait of himself. To understand who himself refers to, you need to remember the word artist from early in the sentence. If you were building a machine that processed language, how would you get it to remember such information? One strategy is to have the system store information in a vector (a list of numbers). In the example below, the system starts out with a vector containing only zeroes (on the far left). It then reads in a sentence, one word at a time. After seeing each word, it updates the vector using some mathematical operations (for this problem, it’s not important to know what those operations are). For instance, after seeing an, the system updates the vector of zeroes so that it becomes [2, -1, .4, 2]. Then, after seeing apple, it updates [2, -1, .4, 2] so that it now reads [.3, 0, -2, 7]. In this way, the vector acts as a sort of memory that encodes information about everything the system has seen so far.",
   "corpus": {
-    "sourceLabel": "A Trip Down Memory Lane",
-    "targetLabel": "English / Gloss",
+    "kind": "list",
     "entries": [
       {
-        "id": "r-1",
-        "source": "1.",
-        "target": "The dog and the ravens support the happy yaks"
+        "id": "n-1",
+        "expression": "(N) A Trip Down Memory Lane (1/4) [10 Points]"
       },
       {
-        "id": "r-2",
-        "source": "2.",
-        "target": "The American knows the very energetic dog is smart"
+        "id": "n-2",
+        "expression": "This type of system is called a recurrent neural network, and each position"
       },
       {
-        "id": "r-3",
-        "source": "3.",
-        "target": "The raven that the crows admire visits the poet"
+        "id": "n-3",
+        "expression": "in its vector representation is called a unit. Since the system shown above"
       },
       {
-        "id": "r-4",
-        "source": "4.",
-        "target": "This surprised the tall ostriches that supported the horse"
+        "id": "n-4",
+        "expression": "uses a vector of size 4, it has 4 units. Each unit has some value at each point"
       },
       {
-        "id": "r-5",
-        "source": "5.",
-        "target": "The dogs near the owl that sings are Canadian"
+        "id": "n-5",
+        "expression": "in the sentence. For instance, the value of the first unit goes from 0 to 2"
       },
       {
-        "id": "r-6",
-        "source": "6.",
-        "target": "The happy penguins support the zebras that invented this"
+        "id": "n-6",
+        "expression": "to .3 to 3 to –.1 to .6. If we were to plot this unit’s values over time, it"
       },
       {
-        "id": "r-7",
-        "source": "7.",
-        "target": "She supports the horse that the fast zebra entertains"
+        "id": "n-7",
+        "expression": "might look something like the image to the right (we have left out the value"
       },
       {
-        "id": "r-8",
-        "source": "8.",
-        "target": "The speedy sloth knows the dog and the yak"
-      },
-      {
-        "id": "r-9",
-        "source": "9.",
-        "target": "The impressive yaks meet the dog and the gazelles"
+        "id": "n-8",
+        "expression": "of 0 at the start, since no information is available yet at that point)."
       }
     ]
   },
@@ -65,8 +49,95 @@
     {
       "id": "t1",
       "label": "1",
-      "prompt": "Solve the tasks in the Official Problem PDF and record your rules and translations here."
+      "prompt": "What do the numerical values inside a unit mean? It turns out that, most of the time, they don’t have a clear meaning! Recurrent neural networks are designed to learn from data, so whatever they represent in their units is something that they themselves have learned, not something that a human designed. This means that there is no guarantee that a given unit’s values will make sense to humans. Occasionally, however, there is a unit that can be interpreted in a systematic way. In the example above, the"
+    },
+    {
+      "id": "t2",
+      "label": "2",
+      "prompt": "Why might the system encode this information? This particular system was designed for the goal of predicting what word will come next in the sentence. For this goal, it is useful to know whether a or an has just appeared: If we have just seen a, then the next word must be something that starts with a consonant, and if it is an, then the next word must start with a vowel."
+    },
+    {
+      "id": "t3",
+      "label": "N1",
+      "prompt": "What information is represented by system’s fourth unit (the one with the values 0, 2, 7, 9, 10, 15)?"
+    },
+    {
+      "id": "t4",
+      "label": "4",
+      "prompt": "Write your answer in your Answer Sheet. Make sure you record your answers in your Answer Sheets!"
+    },
+    {
+      "id": "t5",
+      "label": "N2",
+      "prompt": "Researchers at NACLO Labs are analyzing a recurrent neural network that uses many units to store information about a sentence. They have identified four units—labeled U1, U2, U3, and U4—that seem to store interesting information. Below are nine sentences, labeled 1 through 9. On the next page are nine plots showing the values of U1 through U4 for these nine sentences—but the plots are in random order! On your Answer Sheets, match each sentence to the plot that goes with it."
+    },
+    {
+      "id": "t6",
+      "label": "N2.1",
+      "prompt": "The dog and the ravens support the happy yaks"
+    },
+    {
+      "id": "t7",
+      "label": "N2.2",
+      "prompt": "The American knows the very energetic dog is smart"
+    },
+    {
+      "id": "t8",
+      "label": "N2.3",
+      "prompt": "The raven that the crows admire visits the poet"
+    },
+    {
+      "id": "t9",
+      "label": "N2.4",
+      "prompt": "This surprised the tall ostriches that supported the horse"
+    },
+    {
+      "id": "t10",
+      "label": "N2.5",
+      "prompt": "The dogs near the owl that sings are Canadian"
+    },
+    {
+      "id": "t11",
+      "label": "N2.6",
+      "prompt": "The happy penguins support the zebras that invented this"
+    },
+    {
+      "id": "t12",
+      "label": "N2.7",
+      "prompt": "She supports the horse that the fast zebra entertains"
+    },
+    {
+      "id": "t13",
+      "label": "N2.8",
+      "prompt": "The speedy sloth knows the dog and the yak"
+    },
+    {
+      "id": "t14",
+      "label": "N2.9",
+      "prompt": "The impressive yaks meet the dog and the gazelles"
+    },
+    {
+      "id": "t15",
+      "label": "N3",
+      "prompt": "Here are three more plots. For each one, write a sentence that could have generated that plot (there are many correct answers; you only need to provide one for each plot)."
+    },
+    {
+      "id": "t16",
+      "label": "N4",
+      "prompt": "For each of the following sentences, complete the plots on your Answer Sheets to indicate the values that U3 would have:"
+    },
+    {
+      "id": "t17",
+      "label": "N4.a",
+      "prompt": "The story that she told my cousin was exciting"
+    },
+    {
+      "id": "t18",
+      "label": "N4.b",
+      "prompt": "The story that she told to my cousin was exciting Make sure you record your answe"
     }
   ],
+  "round": "Problems",
+  "problem_number": "14",
   "pdf_url": "https://olimpicos.net/files/naclo/NACLO_2024_2_Q9-18.pdf"
 }

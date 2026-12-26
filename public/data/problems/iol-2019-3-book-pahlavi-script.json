@@ -7,8 +7,6 @@
   "type": "rosetta",
   "difficulty": "Olympiad",
   "source_url": "https://olimpicos.net/iol/#2019",
-  "round": "Individual Contest",
-  "problem_number": "3",
   "intro": "Problem 3 (20 points). Here are some words in Middle Persian written in the Book Pahlavi script:\n\nn%ss       A    n%ZnZ      B     nnnI      C     ntnbLb   D      nnnLIIA      E         RDXn        F DSMi      G   nTlnbMZnA   H   n%sYMA      I      nnInI    J     abLA         K          n%A        L DfLnZA     M    nknIcnL    N   at%Lx      O      nTlknI    P    nntnngfkn     Q        n%A TfnI     R ntnI      S    n%HrI      T   $          U       inG     V    nnTefnDlW     W         aLPX         X\n\nhTeX       Y      %L       Z    n%LnL     AA     nnIPl    BB     DeF         CC         LAPXn      DD Scholars employ two systems of rendering Middle Persian words using Roman characters. The system that reﬂects the Pahlavi spelling is called scientiﬁc transliteration. In turn, the system that represents the tentative pronunciation of the words is called transcription. Some words could be spelt in multiple ways in the Pahlavi script. For example, the word dīdan ‘to see’ could be alternatively spelt as nntnnTFA (scientiﬁc transliteration: HẔYTWN-tn') or as nnTF (scientiﬁc transliteration: dytn').",
   "corpus": {
     "sourceLabel": "Book Pahlavi script",
@@ -24,99 +22,181 @@
     {
       "id": "t2",
       "label": "1",
-      "prompt": "ʾslwn'      āsrōn     priest     18. whʾl             wahār       spring (season)"
+      "prompt": "ʾslwn'      āsrōn     priest"
     },
     {
       "id": "t3",
-      "label": "2",
-      "prompt": "sydʾ        syā       black      19. APLA             xāk         earth, dust"
+      "label": "18",
+      "prompt": "whʾl             wahār       spring (season)"
     },
     {
       "id": "t4",
-      "label": "3",
-      "prompt": "DMYA        xōn       blood      20. gwn'             gōn         colour"
+      "label": "2",
+      "prompt": "sydʾ        syā       black"
     },
     {
       "id": "t5",
-      "label": "4",
-      "prompt": "AHTE        xwah      sister     21. LCDr'            tar         over, through, across"
+      "label": "19",
+      "prompt": "APLA             xāk         earth, dust"
     },
     {
       "id": "t6",
-      "label": "5",
-      "prompt": "blbwt'      barbut    lyre       22. mng              mang        henbane (type of plant)"
+      "label": "3",
+      "prompt": "DMYA        xōn       blood"
     },
     {
       "id": "t7",
-      "label": "6",
-      "prompt": "gyʾh        giyāh     grass      23. lwlk'            rūrag       medicinal plant, herb"
+      "label": "20",
+      "prompt": "gwn'             gōn         colour"
     },
     {
       "id": "t8",
-      "label": "7",
-      "prompt": "ALBA        čahār     four       24. ẔWẔN'          drahm       drachm (unit of weight)"
+      "label": "4",
+      "prompt": "AHTE        xwah      sister"
     },
     {
       "id": "t9",
-      "label": "8",
-      "prompt": "dwt'        dūd       smoke      25. dlmnk'           dramanag wormwood (type of plant)"
+      "label": "21",
+      "prompt": "LCDr'            tar         over, through, across"
     },
     {
       "id": "t10",
-      "label": "9",
-      "prompt": "mwd         mōy       hair       26. NKSWN-tn' kuštan             to kill"
+      "label": "5",
+      "prompt": "blbwt'      barbut    lyre"
     },
     {
       "id": "t11",
-      "label": "10",
-      "prompt": "gdk'        gēg       thief      27. ʾwzmbwlt'        uzumburd emerald"
+      "label": "22",
+      "prompt": "mng              mang        henbane (type of plant)"
     },
     {
       "id": "t12",
-      "label": "11",
-      "prompt": "hmyšk'      hamēšag always       28. glmwk'           garmōg      warm, hot"
+      "label": "6",
+      "prompt": "gyʾh        giyāh     grass"
     },
     {
       "id": "t13",
-      "label": "12",
-      "prompt": "LK          tō        thou       29. ʾhlmn'           Ahreman     the evil spirit"
+      "label": "23",
+      "prompt": "lwlk'            rūrag       medicinal plant, herb"
     },
     {
       "id": "t14",
-      "label": "13",
-      "prompt": "gwklt'      gōgird    sulphur    30. ʾylʾnštr'        Ērān-šahr land of the Aryans"
+      "label": "7",
+      "prompt": "ALBA        čahār     four"
     },
     {
       "id": "t15",
-      "label": "14",
-      "prompt": "wʾcʾl       wāzār     market     31. ywdtʾk'          ǰudāg       separate, diﬀerent"
+      "label": "24",
+      "prompt": "ẔWẔN'          drahm       drachm (unit of weight)"
     },
     {
       "id": "t16",
-      "label": "15",
-      "prompt": "MLKTA       bāmbišn queen        32. dhšk'            daxšag      mark, sign; memory"
+      "label": "8",
+      "prompt": "dwt'        dūd       smoke"
     },
     {
       "id": "t17",
-      "label": "16",
-      "prompt": "HZWLYA hūg            pig        33. nhʾl             nihāl       sapling, young tree"
+      "label": "25",
+      "prompt": "dlmnk'           dramanag wormwood (type of plant)"
     },
     {
       "id": "t18",
-      "label": "17",
-      "prompt": "zwzk'       zūzag     hedgehog 34. lwcynk'            lawzēnag    almond sweetmeat"
+      "label": "9",
+      "prompt": "mwd         mōy       hair"
     },
     {
       "id": "t19",
+      "label": "26",
+      "prompt": "NKSWN-tn' kuštan             to kill"
+    },
+    {
+      "id": "t20",
+      "label": "10",
+      "prompt": "gdk'        gēg       thief"
+    },
+    {
+      "id": "t21",
+      "label": "27",
+      "prompt": "ʾwzmbwlt'        uzumburd emerald"
+    },
+    {
+      "id": "t22",
+      "label": "11",
+      "prompt": "hmyšk'      hamēšag always"
+    },
+    {
+      "id": "t23",
+      "label": "28",
+      "prompt": "glmwk'           garmōg      warm, hot"
+    },
+    {
+      "id": "t24",
+      "label": "12",
+      "prompt": "LK          tō        thou"
+    },
+    {
+      "id": "t25",
+      "label": "29",
+      "prompt": "ʾhlmn'           Ahreman     the evil spirit"
+    },
+    {
+      "id": "t26",
+      "label": "13",
+      "prompt": "gwklt'      gōgird    sulphur"
+    },
+    {
+      "id": "t27",
+      "label": "30",
+      "prompt": "ʾylʾnštr'        Ērān-šahr land of the Aryans"
+    },
+    {
+      "id": "t28",
+      "label": "14",
+      "prompt": "wʾcʾl       wāzār     market"
+    },
+    {
+      "id": "t29",
+      "label": "31",
+      "prompt": "ywdtʾk'          ǰudāg       separate, diﬀerent"
+    },
+    {
+      "id": "t30",
+      "label": "15",
+      "prompt": "MLKTA       bāmbišn queen"
+    },
+    {
+      "id": "t31",
+      "label": "32",
+      "prompt": "dhšk'            daxšag      mark, sign; memory"
+    },
+    {
+      "id": "t32",
+      "label": "16",
+      "prompt": "HZWLYA hūg            pig"
+    },
+    {
+      "id": "t33",
+      "label": "33",
+      "prompt": "nhʾl             nihāl       sapling, young tree"
+    },
+    {
+      "id": "t34",
+      "label": "17",
+      "prompt": "zwzk' zūzag hedgehog 34. lwcynk' lawzēnag almond sweetmeat"
+    },
+    {
+      "id": "t35",
       "label": "b",
       "prompt": "In Book Pahlavi, one Middle Persian word is usually written with a certain graphic peculiarity. Identify this word."
     },
     {
-      "id": "t20",
+      "id": "t36",
       "label": "c",
-      "prompt": "The following words are alternative spellings of some of the words above. EE. nnsbnAb          FF. LDXc              GG. rt            HH. n%DX          II. nnnA              JJ. nknA Identify them and provide their scientiﬁc transliterations. Individual Contest Problems"
+      "prompt": "The following words are alternative spellings of some of the words above. EE. nnsbnAb FF. LDXc GG. rt HH. n%DX II. nnnA JJ. nknA Identify them and provide their scientiﬁc transliterations. Individual Contest Problems"
     }
   ],
+  "round": "Individual Contest",
+  "problem_number": "3",
   "pdf_url": "https://olimpicos.net/files/iol/IOL_2019_Q1-5.pdf",
   "solution_pdf_url": "https://olimpicos.net/files/iol/IOL_2019_S1-5.pdf"
 }

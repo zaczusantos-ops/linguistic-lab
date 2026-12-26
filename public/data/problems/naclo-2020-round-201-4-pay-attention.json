@@ -7,102 +7,55 @@
   "type": "rosetta",
   "difficulty": "Intermediate",
   "source_url": "https://olimpicos.net/naclo/#2020",
-  "round": "Problems",
-  "problem_number": "4",
-  "intro": "The meaning of a word depends on its context. For example, in the sentence “The farmer seeded the field with corn,” the word seeded means “added seeds to.” However, in the sentence “The chef seeded the tomato,” the word seeded means “took seeds away from.” If you were building a model of language, how would you get it to to recognize the way that a word’s meaning depends on context? One popular technique for achieving this goal is a mechanism called attention. In the way that attention is implemented in current state-of-the-art models of language, the model has a large number of attention heads, each of which is denoted by a pair of numbers (for examples, 8-10). When the model processes a sentence, for every pair of words in the sentence, each head calculates the “relatedness” of the two words. The one wrinkle is that we do not know what exactly “relatedness” should mean, so instead of telling the model how to define “relatedness,” we let the model learn its own definition of relatedness. Recently, computer scientists have started to analyze what these attention heads have learned, and this analysis shows",
+  "intro": "The meaning of a word depends on its context. For example, in the sentence “The farmer seeded the field with corn,” the word seeded means “added seeds to.” However, in the sentence “The chef seeded the tomato,” the word seeded means “took seeds away from.” If you were building a model of language, how would you get it to to recognize the way that a word’s meaning depends on context? One popular technique for achieving this goal is a mechanism called attention. In the way that attention is implemented in current state-of-the-art models of language, the model has a large number of attention heads, each of which is denoted by a pair of numbers (for examples, 8-10). When the model processes a sentence, for every pair of words in the sentence, each head calculates the “relatedness” of the two words. The one wrinkle is that we do not know what exactly “relatedness” should mean, so instead of telling the model how to define “relatedness,” we let the model learn its own definition of relatedness. Recently, computer scientists have started to analyze what these attention heads have learned, and this analysis shows that they often reflect linguistic information! For example, here’s the output of one attention head (head 8-10) when we feed the following sentence into BERT, which is one of the most popular models that",
   "corpus": {
     "sourceLabel": "Pay Attention",
-    "targetLabel": "English / Gloss",
+    "targetLabel": "English / Notes",
     "entries": [
       {
         "id": "r-1",
-        "source": "Sentence 8-11",
-        "target": "7-6"
+        "source": "(D) Pay Attention (1/2) [10 Points]",
+        "target": ""
       },
       {
         "id": "r-2",
-        "source": "9-6",
-        "target": "5-4"
+        "source": "uses attention heads:",
+        "target": ""
       },
       {
         "id": "r-3",
-        "source": "Sentence A 12 → 13",
-        "target": "5→6"
+        "source": "Example: I1 see2 my3 sister4, but5 she6 can’t7 see8 me9 because10 she11 is12 reading13 a14",
+        "target": ""
       },
       {
         "id": "r-4",
-        "source": "14 → 13",
-        "target": "10 → 6"
+        "source": "linguistics15 book16.",
+        "target": ""
       },
       {
         "id": "r-5",
-        "source": "Sentence B (a)",
-        "target": "8 → 9, 11 → 12"
+        "source": "Output: 4 → 2, 9 → 8, 16 → 13",
+        "target": ""
       },
       {
         "id": "r-6",
-        "source": "None",
-        "target": "8 → 2, 11 → 2"
+        "source": "This output signifies that head 8-10 connects word #4 (sister) to word #2 (see), as well as word #9 (me) to",
+        "target": ""
       },
       {
         "id": "r-7",
-        "source": "Sentence C 2 → 3, 10 → 11",
-        "target": "4 → 5, 12 → 13"
+        "source": "word #8 (see) and word #16 (book) to word #13 (reading). If you consider what all of those pairs of words",
+        "target": ""
       },
       {
         "id": "r-8",
-        "source": "(b)",
-        "target": "11 → 3"
+        "source": "It appears that head 8-10 has learn to connect verbs to their objects! (Note that these activations are",
+        "target": ""
       },
       {
         "id": "r-9",
-        "source": "Sentence D (c)",
-        "target": "4→5"
-      },
-      {
-        "id": "r-10",
-        "source": "12 → 13",
-        "target": "None"
-      },
-      {
-        "id": "r-11",
-        "source": "Sentence E 3 → 4, 11 → 12",
-        "target": "(d)"
-      },
-      {
-        "id": "r-12",
-        "source": "10 → 12",
-        "target": "5→1"
-      },
-      {
-        "id": "r-13",
-        "source": "Sentence F (e)",
-        "target": "1 → 2, 5 → 6"
-      },
-      {
-        "id": "r-14",
-        "source": "7→8",
-        "target": "None"
-      },
-      {
-        "id": "r-15",
-        "source": "Sentence G (f)",
-        "target": "(g)"
-      },
-      {
-        "id": "r-16",
-        "source": "(h)",
-        "target": "(i)"
-      },
-      {
-        "id": "r-17",
-        "source": "A",
-        "target": "B"
-      },
-      {
-        "id": "r-18",
-        "source": "C",
-        "target": "D"
+        "source": "directional; for example, word #2 is not connected to word #4.)",
+        "target": ""
       }
     ]
   },
@@ -110,9 +63,56 @@
     {
       "id": "t1",
       "label": "1",
-      "prompt": "Solve the tasks in the Official Problem PDF and record your rules and translations here."
+      "prompt": "Why is this information useful? If we go back to the example with the verb seed, this sort of information can help the model figure out which version of seed is being used: If its direct object is something like field or lawn, then it probably means “to add seeds to;” if its direct object is something like tomato or watermelon, then it probably means “to take seeds away from.” Of course, one sentence isn’t enough to draw strong con- clusions. Instead, computer scientists tend to use a corpus, or a database, of example sentences to find"
+    },
+    {
+      "id": "t2",
+      "label": "1",
+      "prompt": "My1 experience2 with3 Gelda4 's5 House6 of7 Gelbelgarg8 has9 been10 extremely11 wonderful12"
+    },
+    {
+      "id": "t3",
+      "label": "2",
+      "prompt": "We1 use2 Google3 ‘s4 models5 to6 delve7 into8 the9 inner10 workings11 of12 language13"
+    },
+    {
+      "id": "t4",
+      "label": "3",
+      "prompt": "At1 this2 corporation3 's4 meeting5 people6 are7 concerned8 about9 the10 company11 's12 plans13"
+    },
+    {
+      "id": "t5",
+      "label": "4",
+      "prompt": "In1 July2 we3 will4 interview5 the6 candidate7 and8 review9 her10 resumé11 again12"
+    },
+    {
+      "id": "t6",
+      "label": "5",
+      "prompt": "The1 platypus2 is3 a4 strange5 animal,6 with7 its8 eggs9 and10 its11 webbed12 feet13"
+    },
+    {
+      "id": "t7",
+      "label": "6",
+      "prompt": "I1 think2 that3 although4 my5 NACLO6 exam7 was8 difficult,9 it10 was11 a12 lot13 of14 fun15"
+    },
+    {
+      "id": "t8",
+      "label": "7",
+      "prompt": "Linguistics1 is2 a3 beautiful4 science5 that6 provides7 interdisciplinary8 insight9 into10 the11 human12 experience13 Note that the NacloWeb corpus treats the possessive clitic ’s as a separate word. (So in Sentence #1, word #5 is ’s and word #6 is House.) In our experiment on the NacloWeb Corpus, we ran each of the corpus’ sentences through BERT and recorded the outputs of four attention heads (8-11, 7-6, 9-6, and 5-4). Unfortunately, due to some extremely"
+    },
+    {
+      "id": "t9",
+      "label": "D1",
+      "prompt": "Identify sentences A-G. Write one number from 1 to 7 per box. A B C D E F G"
+    },
+    {
+      "id": "t10",
+      "label": "D2",
+      "prompt": "Fill in the missing data, labelled (a) to (i), in the table above."
     }
   ],
+  "round": "Problems",
+  "problem_number": "4",
   "pdf_url": "https://olimpicos.net/files/naclo/NACLO_2020_1_Q4.pdf",
   "solution_pdf_url": "https://olimpicos.net/files/naclo/NACLO_2020_1_S4.pdf"
 }

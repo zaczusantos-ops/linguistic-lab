@@ -7,8 +7,6 @@
   "type": "rosetta",
   "difficulty": "Advanced",
   "source_url": "https://olimpicos.net/aplo/#2020",
-  "round": "Problems",
-  "problem_number": "2",
   "intro": "translations: wary (m).",
   "corpus": {
     "sourceLabel": "Walman",
@@ -155,9 +153,11 @@
     {
       "id": "t12",
       "label": "25",
-      "prompt": "I and you (pl) cooked the piglet. △ !    Walman belongs to the Torricelli family. It is spoken by approx. 1,700 people in Papua New Guinea. w, y and ch are consonants. A cassowary is a flightless bird native to the tropical forests of New Guinea and northeastern Australia. f = feminine, m = masculine, sg = singular, pl = plural.                     —Samuel Ahmed"
+      "prompt": "I and you (pl) cooked the piglet."
     }
   ],
+  "round": "Problems",
+  "problem_number": "2",
   "pdf_url": "https://olimpicos.net/files/aplo/APLO_2020_Q2.pdf",
   "solution_pdf_url": "https://olimpicos.net/files/aplo/APLO_2020_S2.pdf"
 }

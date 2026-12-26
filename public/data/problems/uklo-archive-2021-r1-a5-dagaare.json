@@ -1,0 +1,67 @@
+{
+  "id": "uklo-archive-2021-r1-a5-dagaare",
+  "title": "Dagaare",
+  "olympiad": "UKLO",
+  "year": 2021,
+  "language": "Dagaare",
+  "type": "phonology",
+  "difficulty": "Advanced",
+  "source_url": "https://www.uklo.org/past-exam-papers/",
+  "intro": "Problem A5. Dagaare (25 marks) The Dagaare language is spoken by around a million Dagaaba people in Ghana and Burkina Faso. The Dagaaba are a farming people noted for their sophisticated music, usually performed in the form of xylophone duets accompanied by drums; another common form is solo melodies performed on bamboo flute.\n\nOn the next page is a table of Dagaare nouns in their singular, plural, and interrogative forms. (A noun's interrogative form means 'what X', where X is the noun's normal meaning, e.g. 'what dog?'.) This list uses the standard orthography for Dagaare, with a few modifications mentioned below.\n\nIn this problem, Dagaare vowels can be classified on three dimensions: height, rounding, and tongue root position; these contrasts are explained below. The bracketed characters are the ones that are used just in this problem, as explained below.\n\nLanguage family: Altantic-Congo, Gur | Author: Ethan Chi | UKLO official level/mean score: Advanced_ [31%]",
+  "corpus": {
+    "formALabel": "Form A",
+    "formBLabel": "Form B",
+    "entries": [
+      {
+        "id": "p-1",
+        "formA": "Rounding",
+        "formB": "Retracted",
+        "gloss": "Rounding"
+      },
+      {
+        "id": "p-2",
+        "formA": "Unrounded Rounded",
+        "formB": "tongue root",
+        "gloss": "Unrounded Rounded"
+      },
+      {
+        "id": "p-3",
+        "formA": "biri",
+        "formB": "bi-bo",
+        "gloss": "seed"
+      },
+      {
+        "id": "p-4",
+        "formA": "wulo",
+        "formB": "wuli",
+        "gloss": "bamboo flute"
+      },
+      {
+        "id": "p-5",
+        "formA": "yaga",
+        "formB": "yag-bo",
+        "gloss": "cheek"
+      }
+    ]
+  },
+  "tasks": [
+    {
+      "id": "t1",
+      "label": "1",
+      "prompt": "means 'what X', where X is the noun's normal meaning, e.g. 'what dog?'.) This list uses the"
+    },
+    {
+      "id": "t2",
+      "label": "2",
+      "prompt": "Q.A5. Fill in the shaded blank cells."
+    }
+  ],
+  "round": "R1 · Advanced",
+  "problem_number": "A5",
+  "pdf_url": "https://www.uklo.org/wp-content/uploads/2022/05/2021_A5-Dagaare.pdf",
+  "solution_pdf_url": "https://www.uklo.org/wp-content/uploads/2022/05/2021_A5-Dagaare.pdf",
+  "solution": {
+    "notes": "Your name:\n\n            The UK Linguistics Olympiad 2021\n                                   Round 1\n\nSolution and marking.\nScoring: (max 26):\n\n   •      2 points for each correct word. (max 26)\n   •      1 point with one incorrect or missing letter.\n   •      Count ' as a letter.\n\nQ.5.\n\n Singular        Plural         Interrogative   Definition\n biri            bie            bi-bo           seed\n folongfugri     folongfugo     folongfug-bo    lung\n gbie            gberi          gbe-bo          forehead\n gbe’ri’         gbi'e’         gbe’-bo         leg\n gbe’biri        gbe’bie        gbe’bi-bo       toe\n gyili           gyile          gyil-bo         xylophone\n ire             irri           ir-bo           duiker\n i’li’           i’le’          i’l-bo          drum\n lugri           lugo           lug-bo          pillar\n nimiri          nimie          nimi-bo         eye\n nimisu’go’      nimisu’gri’    nimisu’g-bo     face\n no’ti’ri’       no’ti’e’       no’ti’-bo       shoe\n nyagri’         nyaga          nyag-bo         intestine\n ngmara          ngmarri’       ngmar-bo        moon\n pi’e’           pi’ri’         pi’-bo          roof\n pu’o’           po’ri’         po’-bo          stomach\n sebiri          sebie          sebi-bo         bee\n si’e’           se’ri’         se’-bo          waist\n vali            vala           val-bo          piece of rubbish\n valengvu’o’     valengvu’ri’   valengvu’-bo    a kind of solitary\n                                                wasp\n wulo            wuli           wul-bo          bamboo flute\n yagri’          yaga           yag-bo          cheek\n zupile          zupili         zupil-bo        hat\n\nYour name:\n\n         The UK Linguistics Olympiad 2021\n                                 Round 1\n\nCommentary\nFor every noun, Dagaare has two forms, the marked and unmarked form. Typically, the decision\nof which form to assign to which number is based on inherent plurality, or the most common\nnumber in which something appears in the language.\n\nNouns that are inherently singular are things like body parts that we only have one of (e.g.,\nforeheads), animals that live alone (e.g., duikers), instruments that are played as solos (e.g.,\nbamboo flutes) and clothing worn in individually (e.g., hats).\n\nNouns that are inherently plural are things like body parts that appear in pairs (e.g., eyes), animals\nthat appear in swarms (e.g., bees), instruments that are played in groups (e.g., drums) and clothing\nworn in pairs (e.g., shoes).\n\n\nInherently plural nouns take the unmarked form as the plural, and the marked form as the\nsingular; inherently singular nouns do the opposite.\n\n\n\nMarked form:\n   •   If the root ends in -l, append -I\n   •   Else, append -rI\n           o Where I = i if the last vowel was [+ATR], and I = i’ (ɪ) if the last vowel was [-\n               ATR].\nUnmarked form:\n   •   If the root ends in a consonant:\n           o If the last vowel was a, append -a\n           o If the last vowel was high, append the mid version\n   •   If the root ends in a vowel:\n           o If the vowel is high, add the mid version after it\n           o If the vowel is mid, add the high version before it\nInterrogative form:\n   •   Append -bo",
+    "answers": {}
+  }
+}

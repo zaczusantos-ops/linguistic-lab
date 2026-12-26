@@ -7,9 +7,7 @@
   "type": "numerals",
   "difficulty": "Advanced",
   "source_url": "https://olimpicos.net/aplo/#2022",
-  "round": "Problems",
-  "problem_number": "4",
-  "intro": "(a) Two of the Ngkolmpu numbers above can each be interpreted one additional way not given. − Which are these numbers? − What are their alternative interpretations? (b) Below are some arithmetic equalities expressed in Ngkolmpu. All numbers that appear in the equalities are positive integers. Fill in the blanks (A–C) and write the equalities in numerals. △ (c) Give all possible interpretations of the following number: tarwmpao ylla ptae △ The remainder of this page is intentionally left blank.",
+  "intro": "(a) Two of the Ngkolmpu numbers above can each be interpreted one additional way not given. − Which are these numbers? − What are their alternative interpretations? (b) Below are some arithmetic equalities expressed in Ngkolmpu. All numbers that appear in the equalities are positive integers.",
   "corpus": {
     "kind": "equations",
     "entries": [
@@ -31,9 +29,11 @@
     {
       "id": "t1",
       "label": "1",
-      "prompt": "Solve the tasks in the Official Problem PDF and record your rules and translations here."
+      "prompt": "Fill in the blanks (A–C) and write the equalities in numerals."
     }
   ],
+  "round": "Problems",
+  "problem_number": "4",
   "pdf_url": "https://olimpicos.net/files/aplo/APLO_2022_Q4.pdf",
   "solution_pdf_url": "https://olimpicos.net/files/aplo/APLO_2022_S4.pdf"
 }

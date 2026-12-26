@@ -7,9 +7,7 @@
   "type": "rosetta",
   "difficulty": "Advanced",
   "source_url": "https://olimpicos.net/plo/#2017",
-  "round": "Senior",
-  "problem_number": "8",
-  "intro": "Problem designed by Apoorva Bhagwat and Angikar Ghoshal Lenny was studying number theory from an old Sanskrit tome, when he came across the following curious shloka (left, transcribed using Latin script from the original Devanagari script): Lenny soon realized that the shloka was referring to several Indian poets: Tukaram, Eknath, Kabir, Namdeo, G. D. Madgulkar (gadimā), Gulzar, Ravindranath Thakur, Mirza Galib and Bahinabai Chaudhari. Being a good student of Sanskrit, Lenny promptly translated the shloka, and came up with this slightly nonsensical translation (shown in the right above). Realizing that there was something fishy about this shloka, Lenny took it to Prof Arya Bhat, and asked him what the shloka meant. “Ah, a classic Aryabhata numeration shloka”, said the professor, pulling out a piece of paper from his drawer. “Each poet represents an integer with a different number of distinct prime factors”, he said. Poet         Integer     Number of distinct                  Poet        Integer      Number of distinct",
+  "intro": "Problem designed by Apoorva Bhagwat and Angikar Ghoshal Lenny was studying number theory from an old Sanskrit tome, when he came across the following curious shloka (left, transcribed using Latin script from the original Devanagari script): Lenny soon realized that the shloka was referring to several Indian poets: Tukaram, Eknath, Kabir, Namdeo, G. D. Madgulkar (gadimā), Gulzar, Ravindranath Thakur, Mirza Galib and Bahinabai Chaudhari. Being a good student of Sanskrit, Lenny promptly translated the shloka, and came up with this slightly nonsensical translation (shown in the right above). Realizing that there was something fishy about this shloka, Lenny took it to Prof Arya Bhat, and asked him what the shloka meant. “Ah, a classic Aryabhata numeration shloka”, said the professor, pulling out a piece of paper from his drawer. “Each poet represents an integer with a different number of distinct prime factors”, he said. Poet         Integer     Number of distinct                  Poet        Integer      Number of distinct tukā         160001      1                                   gula        30050        3 nātha        37          1                                   ravi        6040         3",
   "corpus": {
     "sourceLabel": "Aryabhatt's Enigma",
     "targetLabel": "English / Gloss",
@@ -54,7 +52,7 @@
     },
     {
       "id": "t2",
-      "label": "a",
+      "label": "1.a",
       "prompt": "jāveda, b) kāli, c) tulasī, d) dāsa, e) sāhira"
     },
     {
@@ -64,10 +62,17 @@
     },
     {
       "id": "t4",
-      "label": "f",
-      "prompt": "230019, g) 7070, h) 21000017 Assignment 3: Explain the Aryabhata numeration scheme. ------------------------------------------------------END OF QUESTION BOOKLET----------------------------------------------"
+      "label": "2.f",
+      "prompt": "230019, g) 7070, h) 21000017"
+    },
+    {
+      "id": "t5",
+      "label": "3",
+      "prompt": "Explain the Aryabhata numeration scheme. ------------------------------------------------------END OF QUESTION BOOKLET----------------------------------------------"
     }
   ],
+  "round": "Senior",
+  "problem_number": "8",
   "pdf_url": "https://olimpicos.net/files/plo/PLO_2017_Q8.pdf",
   "solution_pdf_url": "https://olimpicos.net/files/plo/PLO_2017_S8.pdf"
 }

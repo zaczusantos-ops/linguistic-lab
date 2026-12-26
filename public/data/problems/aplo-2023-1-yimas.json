@@ -7,9 +7,7 @@
   "type": "rosetta",
   "difficulty": "Advanced",
   "source_url": "https://olimpicos.net/aplo/#2023",
-  "round": "Problems",
-  "problem_number": "1",
-  "intro": "Problem 1 (20 points). Here are some verb forms in Yimas and their English translations:\n\n(a) One of the verb forms above can actually be translated into English in two ways. Indicate which one it is and provide the alternative translation. (b) Translate into English: (c) Translate into Yimas: △ the Yimas village of Papua New Guinea. ŋ = ng in king, w = w in week, y = y in yet. — Vlad A. Neacșu, Tamila Krashtan",
+  "intro": "Problem 1 (20 points). Here are some verb forms in Yimas and their English translations:\n\n(a) One of the verb forms above can actually be translated into English in two ways. Indicate which one it is and provide the alternative translation.",
   "corpus": {
     "sourceLabel": "Yimas",
     "targetLabel": "English / Gloss",
@@ -98,61 +96,63 @@
         "id": "r-17",
         "source": "nananwaykt",
         "target": "You all have bought him."
-      },
-      {
-        "id": "r-18",
-        "source": "18.",
-        "target": "ipapaykiat"
-      },
-      {
-        "id": "r-19",
-        "source": "19.",
-        "target": "antŋkrankrarm"
-      },
-      {
-        "id": "r-20",
-        "source": "20.",
-        "target": "tapuyat"
-      },
-      {
-        "id": "r-21",
-        "source": "21.",
-        "target": "He has almost gone."
-      },
-      {
-        "id": "r-22",
-        "source": "22.",
-        "target": "We two haven’t killed him."
-      },
-      {
-        "id": "r-23",
-        "source": "23.",
-        "target": "They all haven’t bought us two."
-      },
-      {
-        "id": "r-24",
-        "source": "24.",
-        "target": "You two have almost killed them all."
-      },
-      {
-        "id": "r-25",
-        "source": "25.",
-        "target": "They two have cut you all."
-      },
-      {
-        "id": "r-26",
-        "source": "!",
-        "target": "Yimas belongs to the Lower Sepik language family. It is spoken by approx. 300 people in"
       }
     ]
   },
   "tasks": [
     {
       "id": "t1",
-      "label": "1",
-      "prompt": "Solve the tasks in the Official Problem PDF and record your rules and translations here."
+      "label": "b",
+      "prompt": "Translate into English:"
+    },
+    {
+      "id": "t2",
+      "label": "18",
+      "prompt": "ipapaykiat"
+    },
+    {
+      "id": "t3",
+      "label": "19",
+      "prompt": "antŋkrankrarm"
+    },
+    {
+      "id": "t4",
+      "label": "20",
+      "prompt": "tapuyat"
+    },
+    {
+      "id": "t5",
+      "label": "c",
+      "prompt": "Translate into Yimas:"
+    },
+    {
+      "id": "t6",
+      "label": "21",
+      "prompt": "He has almost gone."
+    },
+    {
+      "id": "t7",
+      "label": "22",
+      "prompt": "We two haven’t killed him."
+    },
+    {
+      "id": "t8",
+      "label": "23",
+      "prompt": "They all haven’t bought us two."
+    },
+    {
+      "id": "t9",
+      "label": "24",
+      "prompt": "You two have almost killed them all."
+    },
+    {
+      "id": "t10",
+      "label": "25",
+      "prompt": "They two have cut you all."
     }
   ],
+  "round": "Problems",
+  "problem_number": "1",
   "pdf_url": "https://olimpicos.net/files/aplo/APLO_2023_Q1.pdf",
   "solution_pdf_url": "https://olimpicos.net/files/aplo/APLO_2023_S1.pdf"
 }

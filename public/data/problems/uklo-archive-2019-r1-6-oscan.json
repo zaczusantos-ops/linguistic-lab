@@ -1,0 +1,72 @@
+{
+  "id": "uklo-archive-2019-r1-6-oscan",
+  "title": "Oscan",
+  "olympiad": "UKLO",
+  "year": 2019,
+  "language": "Oscan",
+  "type": "kibuzi",
+  "difficulty": "Advanced",
+  "source_url": "https://www.uklo.org/past-exam-papers/",
+  "intro": "Problem. 6. Cippus Abellanus (15 marks) The Cippus Abellanus is a document carved into stone from the 2 nd century BCE, dealing with a legal dispute between the cities of Abella and Nola in southern Italy. It is one of the most important surviving documents written in the ancient Oscan language. A portion of the Cippus Abellanus is shown below, with its English translation.\n\n“Behind the walls which go around the sanctuary, in this area neither the inhabitants of Abella nor the inhabitants of Nola [are permitted to build] anything.”\n\nBelow are sixteen words which appear in the Cippus Abellanus, transcribed in our alphabet. Some of them appear in the portion of the inscription shown above, and some do not:\n\neisei            fufans       feihúis        amfret         pússtis        terei\n\nsvai             ehtrad       pidum          fisnam         pús            inim\n\nLanguage family: Indo-European, Italic | Author: Michael Salter | UKLO official level/mean score: Intermediate / Advanced [28% // 27%]",
+  "corpus": {
+    "sourceLabel": "Oscan",
+    "targetLabel": "Translations (Scrambled)",
+    "sourceItems": [
+      {
+        "id": "s-1",
+        "text": "púst"
+      },
+      {
+        "id": "s-2",
+        "text": "prúftú"
+      }
+    ],
+    "targetItems": [
+      {
+        "id": "t-1",
+        "label": "A",
+        "text": "anter"
+      },
+      {
+        "id": "t-2",
+        "label": "B",
+        "text": "eisúd"
+      }
+    ]
+  },
+  "tasks": [
+    {
+      "id": "t1",
+      "label": "Q.1",
+      "prompt": "Circle or underline the Oscan words which do appear in the portion of the document shown above."
+    },
+    {
+      "id": "t2",
+      "label": "Q.2",
+      "prompt": "Using our alphabet, give the Oscan words for:"
+    },
+    {
+      "id": "t3",
+      "label": "Q.2.a",
+      "prompt": "neither/nor"
+    },
+    {
+      "id": "t4",
+      "label": "Q.2.b",
+      "prompt": "inhabitants of Abella (one word)"
+    },
+    {
+      "id": "t5",
+      "label": "Q.2.c",
+      "prompt": "inhabitants of Nola (one word)."
+    }
+  ],
+  "round": "R1 · Intermediate, Advanced",
+  "problem_number": "6",
+  "pdf_url": "https://www.uklo.org/wp-content/uploads/2022/05/2019_6-Cippus-Abellanus-I.pdf",
+  "solution_pdf_url": "https://www.uklo.org/wp-content/uploads/2022/05/2019_6-Cippus-Abellanus-I.pdf",
+  "solution": {
+    "notes": "Your name:\n\n         The UK Linguistics Olympiad 2019\n                                 Round 1\n\nSolution and marking.\nScoring (max 14)\n\n   •   Q.1: 1 for each correct word, and deduct 1 for each wrong word. (max 8, min 0)\n   •   Q.2: 2 for each correct word, 1 with a wrong letter. The question asks for our alphabet, so only give 1\n       if the answer is written in Oscan script (also shown in the solution below), with or without the dots\n       for word boundaries. (max 6)\n\n Q.1          eisei          fufans         feihúis        amfret         pússtis       terei\n              svai           ehtrad         pidum          fisnam         pús           inim\n              púst           anter          prúftú         eisúd\n Q.2          a. nep                                       b. Abellanús\n\n              c. Nuclanús (accept Nuvlanús)\n\nYour name:\n\n          The UK Linguistics Olympiad 2019\n                                Round 1\n\nCommentary\n   •    The writing in the inscription runs right-to-left, top-to-bottom, and words run across lines.\n   •    The dots at mid-height indicate gaps between words.\n   •    Many letters are mirror-images of their Roman/English or Greek equivalents.\n   •    Vowels are sometimes joined to their following or preceding consonants. This explains the\n        ei in feihúis.\n   •    A dot above the letter u indicates an accent.\n\nThe eight words appear as follows:\n\n\n\n\neisei                  fufans                 feihúis                amfret\npússtis                terei                  svai                   ehtrad\npidum                  fisnam                 pús                    inim\npúst                   anter                  prúftú                 eisúd\n2. (a) neither/nor - nep\n(b) inhabitants of Abella – Abellanús (the letter l is easily “guessable” by analogy with the other\nmirror-reversed letters)\n(c) inhabitants of Nola – Nuclanús (actually it is Nuvlanús, but again the “reversible” analogy would\nsuggest a letter c).\nSource: http://www.sanniti.info/smcippus.html",
+    "answers": {}
+  }
+}

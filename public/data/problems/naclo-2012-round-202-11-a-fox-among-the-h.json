@@ -7,47 +7,30 @@
   "type": "rosetta",
   "difficulty": "Intermediate",
   "source_url": "https://olimpicos.net/naclo/#2012",
-  "round": "Problems",
-  "problem_number": "11",
-  "intro": "(5 points) Dr. Dumutche is compiling an online biology reference, and he is currently working on the information re- trieval system, so that people can type in things like “What do walruses eat?” or “How much do bees weigh?” and get relevant answers. Part of this task involves a process called stemming – taking text and figuring out what the “stem” of each word is. (The “stem” is the form of the word without any prefixes or suffixes, so dance is the stem of danc- ing, happy is the sum of unhappiness, etc.) The system needs this so that it can determine that a request about “walruses” needs data from the article Walrus, and that one about “fungi” needs data from the article Fungus. So Dumutche writes a series of rules for determining the singular form of plural nouns. He writes a rule “Remove final S” to handle CATS→CAT, a rule “Replace final I with US” to handle FUNGI→FUNGUS, a rule “Remove final E” to handle ALGAE→ALGA, etc.",
+  "intro": "(5 points)\n\nDr. Dumutche is compiling an online biology reference, and he is currently working on the information re- trieval system, so that people can type in things like “What do walruses eat?” or “How much do bees weigh?” and get relevant answers. Part of this task involves a process called stemming – taking text and figuring out what the “stem” of each word is. (The “stem” is the form of the word without any prefixes or suffixes, so dance is the stem of danc- ing, happy is the sum of unhappiness, etc.) The system needs this so that it can determine that a request about “walruses” needs data from the article Walrus, and that one about “fungi” needs data from the article Fungus. So Dumutche writes a series of rules for determining the singular form of plural nouns. He writes a rule “Remove final S” to handle CATS→CAT, a rule “Replace final I with US” to handle FUNGI→FUNGUS, a rule “Remove final E” to handle ALGAE→ALGA, etc. He ends up with the following rules:",
   "corpus": {
     "sourceLabel": "A fox among the h",
     "targetLabel": "English / Gloss",
     "entries": [
       {
         "id": "r-1",
-        "source": "YOUR NAME:",
-        "target": "REGISTRATION #"
-      },
-      {
-        "id": "r-2",
         "source": "Remove final S",
         "target": "Remove final EN"
       },
       {
-        "id": "r-3",
+        "id": "r-2",
         "source": "Replace final ICE with OUSE",
         "target": "Replace final A with UM"
       },
       {
-        "id": "r-4",
+        "id": "r-3",
         "source": "Replace final IES with Y",
         "target": "Replace final I with US"
       },
       {
-        "id": "r-5",
-        "source": "YOUR NAME:",
-        "target": "REGISTRATION #"
-      },
-      {
-        "id": "r-6",
+        "id": "r-4",
         "source": "Input",
         "target": "Actual Output"
-      },
-      {
-        "id": "r-7",
-        "source": "YOUR NAME:",
-        "target": "REGISTRATION #"
       }
     ]
   },
@@ -55,9 +38,11 @@
     {
       "id": "t1",
       "label": "1",
-      "prompt": "Solve the tasks in the Official Problem PDF and record your rules and translations here."
+      "prompt": "K-2 What went wrong with the program? K-3 What can you determine about the order in which Dumutche’s program applied the rules? K-4 Could putting the rules in a different order cause the program to work? What order would produce the intended results? (Or why isn’t there one?)"
     }
   ],
+  "round": "Problems",
+  "problem_number": "11",
   "pdf_url": "https://olimpicos.net/files/naclo/NACLO_2012_2_Q11.pdf",
   "solution_pdf_url": "https://olimpicos.net/files/naclo/NACLO_2012_2_S11.pdf"
 }

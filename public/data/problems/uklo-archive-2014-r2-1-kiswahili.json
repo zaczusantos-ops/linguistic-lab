@@ -1,0 +1,103 @@
+{
+  "id": "uklo-archive-2014-r2-1-kiswahili",
+  "title": "Kiswahili",
+  "olympiad": "UKLO",
+  "year": 2014,
+  "language": "Kiswahili",
+  "type": "kibuzi",
+  "difficulty": "Olympiad",
+  "source_url": "https://www.uklo.org/past-exam-papers/",
+  "intro": "2014 R2\n\nKiswahili is a Bantu language with heavy Arabic influence spoken throughout East Africa. While only about 5 million people speak Kiswahili as their first language, over 60 million people use it in their daily life. Kiswahili is an official language of Tanzania, Kenya, Uganda, the Comoros, and the Democratic Republic of the Congo.\n\nLanguage family: Altantic-Congo, Bantu | Author: Catherine Sheard | UKLO official level/mean score: Round 2 [83%]",
+  "corpus": {
+    "sourceLabel": "Kiswahili",
+    "targetLabel": "Translations (Scrambled)",
+    "sourceItems": [
+      {
+        "id": "s-1",
+        "text": "Kiswahili verbs (10 marks)"
+      }
+    ],
+    "targetItems": []
+  },
+  "tasks": [
+    {
+      "id": "t1",
+      "label": "Q1",
+      "prompt": "1. Match the Kiswahili words 1-14 with their English translations A-N. (Each translation will be used exactly once). Notice that Kiswahili distinguishes singular and plural 'you'. Kiswahili English 1 Alikula A He/she ate 2 Atacheza B He/she will play 3 Mlifahamu C I eat 4 Mnapika D I played"
+    },
+    {
+      "id": "t2",
+      "label": "Q1",
+      "prompt": "2. Now do the same with Kiswahili words 15-27 and their English translations a-m. Kiswahili English 15 Hakucheza a He/she did not play 16 Hamkupika b He/she will not cook 17 Hamli c He/she will not play 18 Hatacheza d I did not play 19 Hatapika e I do not eat"
+    },
+    {
+      "id": "t3",
+      "label": "Q1",
+      "prompt": "3. Now, given that ninatembelea means “I visit” and ninakufa means “I die,” translate the following into Kiswahili:"
+    },
+    {
+      "id": "t4",
+      "label": "Q1.i",
+      "prompt": "You (sg) visit ii. You (sg) do not visit iii. You (sg) did not visit iv. You (sg) will visit"
+    },
+    {
+      "id": "t5",
+      "label": "Q1.v",
+      "prompt": "He/she dies vi. He/she does not die vii. He/she died viii. He/she will not die 2014 R2"
+    },
+    {
+      "id": "t6",
+      "label": "Q1.1.1",
+      "prompt": "1 2 3 4 5 6 7 8 9 10 11 12 13 14"
+    },
+    {
+      "id": "t7",
+      "label": "Q1.1.2",
+      "prompt": "15 16 17 18 19 20 21 22 23 24 25 26 27"
+    },
+    {
+      "id": "t8",
+      "label": "Q1.1.3",
+      "prompt": "i. ii. iii. iv. v. vi. vii. viii. 2014 R2 Kiswahili verbs (10 marks) POINTS: (total 64)"
+    },
+    {
+      "id": "t9",
+      "label": "Q1.1.1",
+      "prompt": "1 each -> 14"
+    },
+    {
+      "id": "t10",
+      "label": "Q1.1.2",
+      "prompt": "2 each -> 26"
+    },
+    {
+      "id": "t11",
+      "label": "Q1.1.3",
+      "prompt": "3 each; 1 with one error (i.e. affecting just one syllable). -> 24"
+    },
+    {
+      "id": "t12",
+      "label": "Q1.1.1",
+      "prompt": "1 2 3 4 5 6 7 8 9 10 11 12 13 14 A B K L D C E F J M N G H I"
+    },
+    {
+      "id": "t13",
+      "label": "Q1.1.2",
+      "prompt": "15 16 17 18 19 20 21 22 23 24 25 26 27 a l k c b i j g h m d e f"
+    },
+    {
+      "id": "t14",
+      "label": "Q1.1.3",
+      "prompt": "i. Unatembelea ii. Hutembelei iii. Hukutembelea iv. Utatembelea"
+    },
+    {
+      "id": "t15",
+      "label": "Q1.v",
+      "prompt": "Anakufa vi. Hafi vii. Alikufa viii. Hatakufa"
+    }
+  ],
+  "round": "R2 · Round 2",
+  "problem_number": "1",
+  "pdf_url": "https://www.uklo.org/wp-content/uploads/2022/08/2014r2.1-Kiswahili.pdf",
+  "solution_pdf_url": "https://www.uklo.org/wp-content/uploads/2022/08/2014r2.1-Kiswahili.pdf"
+}

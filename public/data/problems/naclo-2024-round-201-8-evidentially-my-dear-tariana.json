@@ -7,9 +7,7 @@
   "type": "rosetta",
   "difficulty": "Intermediate",
   "source_url": "https://olimpicos.net/naclo/#2024",
-  "round": "Problems",
-  "problem_number": "8",
-  "intro": "a. 0.1        b. 0.5       c. 0.7         d. 5    e. 10        f. 100\n\nMake sure you record your answers in your Answer Sheets!\n\nTariana is an endangered language spoken in the Vaupés River area in Brazil, close to the border with Colombia. There are about 100 speakers of Tariana today, while there are a further 1,500 Tariana people who do not speak the language. One morning, Antônia, Cândido, Margarida, João, Maria, and Emílio were playing a detective game, in which they had to discover who had just “poisoned” their sleeping friend Ismael! They very quickly decided that he had drunk some poisoned manioc-flour, a mixture of cassava (or tapioca) flour and water. When asked what happened to Ismael, their responses were as follows: First, they suspected José, so they went to his house. They investigated the house and spoke to a key witness",
+  "intro": "a. 0.1        b. 0.5       c. 0.7         d. 5    e. 10        f. 100\n\nMake sure you record your answers in your Answer Sheets!\n\nTariana is an endangered language spoken in the Vaupés River area in Brazil, close to the border with Colombia. There are about 100 speakers of Tariana today, while there are a further 1,500 Tariana people who do not speak the language. One morning, Antônia, Cândido, Margarida, João, Maria, and Emílio were playing a detective game, in which they had to discover who had just “poisoned” their sleeping friend Ismael! They very quickly decided that he had drunk some poisoned manioc-flour, a mixture of cassava (or tapioca) flour and water. When asked what happened to Ismael, their responses were as follows: First, they suspected José, so they went to his house. They investigated the house and spoke to a key witness (José’s mom). They all concluded José was innocent—he had an alibi! When asked what José had been doing, their responses were as follows:",
   "corpus": {
     "sourceLabel": "Tariana",
     "targetLabel": "English / Gloss",
@@ -202,7 +200,7 @@
       {
         "id": "r-38",
         "source": "Olívia was making",
-        "target": "João could smell manioc-flour in the"
+        "target": "João could smell manioc-flour"
       }
     ]
   },
@@ -210,9 +208,11 @@
     {
       "id": "t1",
       "label": "1",
-      "prompt": "Solve the tasks in the Official Problem PDF and record your rules and translations here."
+      "prompt": "dimanikasika          soccer                 weekly soccer match."
     }
   ],
+  "round": "Problems",
+  "problem_number": "8",
   "pdf_url": "https://olimpicos.net/files/naclo/NACLO_2024_1_Q1-8.pdf",
   "solution_pdf_url": "https://olimpicos.net/files/naclo/NACLO_2024_1_S1-8.pdf"
 }

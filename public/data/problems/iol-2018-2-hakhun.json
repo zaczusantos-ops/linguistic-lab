@@ -7,8 +7,6 @@
   "type": "rosetta",
   "difficulty": "Olympiad",
   "source_url": "https://olimpicos.net/iol/#2018",
-  "round": "Individual Contest",
-  "problem_number": "2",
   "intro": "Problem 2 (20 points). Here are some sentences in Hakhun and their English translations:",
   "corpus": {
     "sourceLabel": "Hakhun",
@@ -125,9 +123,11 @@
     {
       "id": "t12",
       "label": "10",
-      "prompt": "Do youpl sleep? ! △    Hakhun belongs to the Sal branch of the Sino-Tibetan family. It is spoken by approx. 10,000 people in the extreme East of India and the neighbouring districts of Myanmar. ə and ɤ are vowels. cʰ, kʰ, ŋ, tʰ, ʒ and ʔ are consonants.             —Peter Arkadiev Sixteenth International Linguistics Olympiad (2018).                                                                                         3"
+      "prompt": "Do youpl sleep?"
     }
   ],
+  "round": "Individual Contest",
+  "problem_number": "2",
   "pdf_url": "https://olimpicos.net/files/iol/IOL_2018_Q1-5.pdf",
   "solution_pdf_url": "https://olimpicos.net/files/iol/IOL_2018_S1-5.pdf"
 }

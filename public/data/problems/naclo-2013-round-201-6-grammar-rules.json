@@ -7,97 +7,177 @@
   "type": "rosetta",
   "difficulty": "Intermediate",
   "source_url": "https://olimpicos.net/naclo/#2013",
-  "round": "Problems",
-  "problem_number": "6",
-  "intro": "Do not scan this page\n\nOne way for computers to understand language is by parsing sentences to figure out the role of each word. A context free grammar (CFG) (also called phrase structure grammar) is a set of rules for forming sentences. Only sentences that can be generated using such a set of rules are then deemed grammatically correct and ‘well-formed’. Computer scientists and linguists use CFGs to define and parse languages, where a “language” is defined as any and all sentences that a given CFG can generate. S is the starting symbol for each sentence. The following rules make up a simple CFG: S→NV                 N → children           N → squirrels          V → sing              V → eat Each rule says that the element to the left of the arrow can be expanded into the elements to the right of the arrow. By repeatedly replacing symbols, this CFG can expand the symbol S into “squirrels sing”, “children sing”, “squirrels eat”, and “children eat”. It cannot, however, generate “children eat squirrels” or “squirrels",
+  "intro": "Do not scan this page\n\nOne way for computers to understand language is by parsing sentences to figure out the role of each word. A context free grammar (CFG) (also called phrase structure grammar) is a set of rules for forming sentences. Only sentences that can be generated using such a set of rules are then deemed grammatically correct and ‘well-formed’. Computer scientists and linguists use CFGs to define and parse languages, where a “language” is defined as any and all sentences that a given CFG can generate. S is the starting symbol for each sentence. The following rules make up a simple CFG: S→NV                 N → children           N → squirrels          V → sing              V → eat Each rule says that the element to the left of the arrow can be expanded into the elements to the right of the arrow. By repeatedly replacing symbols, this CFG can expand the symbol S into “squirrels sing”, “children sing”, “squirrels eat”, and “children eat”. It cannot, however, generate “children eat squirrels” or “squirrels eat children” or just “children” – you can see that there is no possible sequence of replacements that turns S into any of these.",
   "corpus": {
     "sourceLabel": "Grammar Rules!",
     "targetLabel": "English / Gloss",
     "entries": [
       {
         "id": "r-1",
-        "source": "YOUR NAME:",
-        "target": "REGISTRATION #"
-      },
-      {
-        "id": "r-2",
         "source": "1. S → NP VP",
         "target": "2. VP → VP PP"
       },
       {
-        "id": "r-3",
+        "id": "r-2",
         "source": "3. PP → P",
         "target": "4. IV → runs"
       },
       {
-        "id": "r-4",
+        "id": "r-3",
         "source": "5. NP → N",
         "target": "6. VP → VP CONJ VP"
       },
       {
-        "id": "r-5",
+        "id": "r-4",
         "source": "7. PP → P NP",
         "target": "8. C → that"
       },
       {
-        "id": "r-6",
+        "id": "r-5",
         "source": "9. NP → D N",
         "target": "10. N → squirrel"
       },
       {
-        "id": "r-7",
+        "id": "r-6",
         "source": "11. TV → chases",
         "target": "12. P → in"
       },
       {
-        "id": "r-8",
+        "id": "r-7",
         "source": "13. NP → NP CONJ NP",
         "target": "14. N → he"
       },
       {
-        "id": "r-9",
+        "id": "r-8",
         "source": "15. TV → eats",
         "target": "16. P → away"
       },
       {
-        "id": "r-10",
+        "id": "r-9",
         "source": "17. VP → IV",
         "target": "18. N → John"
       },
       {
-        "id": "r-11",
+        "id": "r-10",
         "source": "19. TV → catches",
         "target": "20. CONJ → and"
       },
       {
-        "id": "r-12",
+        "id": "r-11",
         "source": "21. VP → IV PP",
         "target": "22. N → Mary"
       },
       {
-        "id": "r-13",
+        "id": "r-12",
         "source": "23. TV → tells",
         "target": "24. D → the"
-      },
-      {
-        "id": "r-14",
-        "source": "YOUR NAME:",
-        "target": "REGISTRATION #"
-      },
-      {
-        "id": "r-15",
-        "source": "YOUR NAME:",
-        "target": "REGISTRATION #"
       }
     ]
   },
   "tasks": [
     {
       "id": "t1",
-      "label": "1",
-      "prompt": "Solve the tasks in the Official Problem PDF and record your rules and translations here."
+      "label": "F1",
+      "prompt": "Here is a simple story. Several of the following sentences are, according to the above CFG, not well formed, meaning they cannot be derived from S by repeated substitution of symbols. List the sentences that the CFG above can generate in the box below; ignore the periods."
+    },
+    {
+      "id": "t2",
+      "label": "F1.A",
+      "prompt": "John sees the dog and Mary sees the dog."
+    },
+    {
+      "id": "t3",
+      "label": "F1.B",
+      "prompt": "The dog sees John and Mary."
+    },
+    {
+      "id": "t4",
+      "label": "F1.C",
+      "prompt": "The dog sees a squirrel."
+    },
+    {
+      "id": "t5",
+      "label": "F1.D",
+      "prompt": "The squirrel sits in the tree."
+    },
+    {
+      "id": "t6",
+      "label": "F1.E",
+      "prompt": "That squirrel sees the dog."
+    },
+    {
+      "id": "t7",
+      "label": "F1.F",
+      "prompt": "The squirrel was seen by the dog."
+    },
+    {
+      "id": "t8",
+      "label": "F1.G",
+      "prompt": "The dog runs."
+    },
+    {
+      "id": "t9",
+      "label": "F1.H",
+      "prompt": "The squirrel in the tree runs."
+    },
+    {
+      "id": "t10",
+      "label": "F1.I",
+      "prompt": "The dog chases the squirrel and eats the squirrel."
+    },
+    {
+      "id": "t11",
+      "label": "F1.J",
+      "prompt": "The dog eats."
+    },
+    {
+      "id": "t12",
+      "label": "F1.K",
+      "prompt": "John sees that the dog eats the squirrel."
+    },
+    {
+      "id": "t13",
+      "label": "F1.L",
+      "prompt": "John tells Mary that the dog eats the squirrel."
+    },
+    {
+      "id": "t14",
+      "label": "F1.M",
+      "prompt": "The dog sees that John sees that he eats the squirrel."
+    },
+    {
+      "id": "t15",
+      "label": "F1.N",
+      "prompt": "And the dog runs away."
+    },
+    {
+      "id": "t16",
+      "label": "F1.O",
+      "prompt": "Mary and John chase the dog."
+    },
+    {
+      "id": "t17",
+      "label": "F1.P",
+      "prompt": "John chases and catches the dog."
+    },
+    {
+      "id": "t18",
+      "label": "F1.Q",
+      "prompt": "John eats dog."
+    },
+    {
+      "id": "t19",
+      "label": "F2",
+      "prompt": "Not all of the sentences that this CFG can generate are actually sentences of English. For example, “The dog and the squirrel sits” can be generated but this isn’t a correct sentence of English. Give three more examples of sentences that can be generated by this CFG but are not correct English sen- tences; enter one word per box. Skip the periods at the end of the sentences. A. B. C."
+    },
+    {
+      "id": "t20",
+      "label": "F3",
+      "prompt": "One of the rules in the CFG above is redundant: any sentence that can be generated using this rule can already be generated by a combination of other rules. Write the number of the redundant rule below."
     }
   ],
+  "round": "Problems",
+  "problem_number": "6",
   "pdf_url": "https://olimpicos.net/files/naclo/NACLO_2013_1_Q6.pdf",
   "solution_pdf_url": "https://olimpicos.net/files/naclo/NACLO_2013_1_S6.pdf"
 }

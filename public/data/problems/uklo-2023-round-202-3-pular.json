@@ -5,11 +5,9 @@
   "year": 2023,
   "language": "Pular",
   "type": "rosetta",
-  "difficulty": "Intermediate",
-  "source_url": "https://olimpicos.net/uklo/#2023",
-  "round": "Problems",
-  "problem_number": "3",
-  "intro": "Problem 3. Pular (20 marks) Pular is an Atlantic-Congo language spoken by approximately 13.8 million Fula people mostly in the Fouta Djallon region of Guinea. Below are some sentences in Pular with their English translations. Note that Q 3.1 Translate into English: Q 3.2 Translate into Pular: Q 3.3 Explain your solution.",
+  "difficulty": "Olympiad",
+  "source_url": "https://www.uklo.org/past-exam-papers/",
+  "intro": "Problem 3. Pular (20 marks) Pular is an Atlantic-Congo language spoken by approximately 13.8 million Fula people mostly in the Fouta Djallon region of Guinea. Below are some sentences in Pular with their English translations. Note that\n\nLanguage family: Altantic-Congo | Author: Ishraq Farhan, Simi Hellsten | UKLO official level/mean score: Round 2 [56%]",
   "corpus": {
     "sourceLabel": "Pular",
     "targetLabel": "English / Gloss",
@@ -93,61 +91,82 @@
         "id": "r-16",
         "source": "Bootooji ɗin udditii.",
         "target": "The sacks were open / have opened themselves."
-      },
-      {
-        "id": "r-17",
-        "source": "(a)",
-        "target": "Jannooɓe ñawndi jangooɓe ɓen."
-      },
-      {
-        "id": "r-18",
-        "source": "(b)",
-        "target": "Luurooji ɗin lootaa."
-      },
-      {
-        "id": "r-19",
-        "source": "(c)",
-        "target": "Kerooji ɗin jooɗii."
-      },
-      {
-        "id": "r-20",
-        "source": "(d)",
-        "target": "Defoowo on loota puteere nden."
-      },
-      {
-        "id": "r-21",
-        "source": "(a)",
-        "target": "The chimpanzee is hunted."
-      },
-      {
-        "id": "r-22",
-        "source": "(b)",
-        "target": "Farmers eat the aubergines."
-      },
-      {
-        "id": "r-23",
-        "source": "(c)",
-        "target": "Bags are shut / shut themselves."
-      },
-      {
-        "id": "r-24",
-        "source": "(d)",
-        "target": "The gorilla has saved the baobab fruit."
-      },
-      {
-        "id": "r-25",
-        "source": "(e)",
-        "target": "The saviour cooks the sauce."
       }
     ]
   },
   "tasks": [
     {
       "id": "t1",
-      "label": "1",
-      "prompt": "Question 3 Page 1 of 1"
+      "label": "Q3.1",
+      "prompt": "Translate into English:"
+    },
+    {
+      "id": "t2",
+      "label": "Q3.1.a",
+      "prompt": "Jannooɓe ñawndi jangooɓe ɓen."
+    },
+    {
+      "id": "t3",
+      "label": "Q3.1.b",
+      "prompt": "Luurooji ɗin lootaa."
+    },
+    {
+      "id": "t4",
+      "label": "Q3.1.c",
+      "prompt": "Kerooji ɗin jooɗii."
+    },
+    {
+      "id": "t5",
+      "label": "Q3.1.d",
+      "prompt": "Defoowo on loota puteere nden."
+    },
+    {
+      "id": "t6",
+      "label": "Q3.2",
+      "prompt": "Translate into Pular:"
+    },
+    {
+      "id": "t7",
+      "label": "Q3.2.a",
+      "prompt": "The chimpanzee is hunted."
+    },
+    {
+      "id": "t8",
+      "label": "Q3.2.b",
+      "prompt": "Farmers eat the aubergines."
+    },
+    {
+      "id": "t9",
+      "label": "Q3.2.c",
+      "prompt": "Bags are shut / shut themselves."
+    },
+    {
+      "id": "t10",
+      "label": "Q3.2.d",
+      "prompt": "The gorilla has saved the baobab fruit."
+    },
+    {
+      "id": "t11",
+      "label": "Q3.2.e",
+      "prompt": "The saviour cooks the sauce."
+    },
+    {
+      "id": "t12",
+      "label": "Q3.3",
+      "prompt": "Explain your solution."
+    },
+    {
+      "id": "t13",
+      "label": "3",
+      "prompt": "Page 1 of 1"
     }
   ],
-  "pdf_url": "https://olimpicos.net/files/uklo/UKLO_2023_2_Q3.pdf",
-  "solution_pdf_url": "https://olimpicos.net/files/uklo/UKLO_2023_2_S3.pdf"
+  "round": "R2 · Round 2",
+  "problem_number": "3",
+  "pdf_url": "https://www.uklo.org/wp-content/uploads/2023/04/2023_R2_3-Pular.pdf",
+  "solution_pdf_url": "https://olimpicos.net/files/uklo/UKLO_2023_2_S3.pdf",
+  "solution": {
+    "notes": "2023-Round 2\nProblem 3. Pular Answers and Explanation (1/2)\n\n\n                                   Problem 3. Pular\n 3.1   a Teachers have healed the               3.2   a Deemuuru ndun wañee. [2]\n       students.\n\n       b The holes have been washed.                  b Remooɓe ñaama kobokobooje\n                                                      ɗen. [3]\n\n       c The monkeys have sat.                        c Saakuuji luɓoo. [2]\n\n\n\n       d The chef washes the sweet                    d Gookiiru ndun danndi ɓoheere\n       potato.                                        nden. [3]\n\n                                                      e Danndoowo on defa maafe on.\n                                                      [3]\n\n\n\nQ 3.1. Max 8 points. 1pt if all NPs are correct; 1pt if VP is correct. Do not penalise past\nfor perfect. Allow any reasonable translation of heal, e.g. cure, look after.\nQ 3.2. Max 13. 1pt for each NP; 1pt for each verb. Do not penalise b, d, n for ɓ, ɗ, ñ.\nQ 3.3. Max 17. 2pts for syntax; 6pts for verbs; 9pts for nouns.\n\n2023-Round 2\nProblem 3. Pular Answers and Explanation (2/2)\nExplanation\n   ● Word order is SVO, with definite articles following nouns.\n\n   ● Verbs conjugate as follows, where middle = intransitive/reflexive:\n                              Active     Middle       Passive\n      Simple/imperfective -a             -oo          -ee\n      Perfect                 -i         -ii          -aa\n\n   ● Nouns decline as follows, with the definite article (in brackets).\n                              Singular           Plural\n      Human                   -wo (on)           -ɓe (ɓen)\n      Animal                  -ru (ndun)         -ji (ɗin)\n      Fruit/Vegetable         -re (nden)         -je (ɗen)\n      Other                   -Ø (on)            -ji (ɗin)\n        o Human nouns can be derived from verbs by suffixing -o(o)\n        o Vowels are doubled before suffixes – alternatively, the Other-Plural suffix is -Vji.\n\n\nCommentary\nMost verbs have their voice lexically determined, e.g., active verbs have no passive equivalent. Equally,\nmany verbs conjugate according to a voice that is difficult to understand as an English speaker.\nThe actual noun class system of Pular is far more complex. An extract is presented below, although\nother classes exist.\n Article   Ending    Usage\n on        o/Ø       humans; borrowings\n ɓen       ɓe        human plurals\n ɗen       e         other plurals\n ɗin       i\n nden      e         fruits/vegetables; locations; abstract nouns; measures of time;\n                     etc.\n ndin      i         attributes; food\n ndun      u         some animals; body parts\n ngon      o         body parts; circular things\n kin       i         trees; medicine; sharp objects\n ngin      ii        insects; pejoratives\n\nSources:\nPular Resources (ibamba.net)\nTEACHING GRAMMAR OF PULAR, Barrie Evans\nDictionnaire Pular - Votre dictionnaire peul sur la Toile (webonary.org)",
+    "answers": {}
+  }
 }

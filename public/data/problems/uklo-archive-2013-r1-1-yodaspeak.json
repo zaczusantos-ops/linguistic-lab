@@ -1,0 +1,88 @@
+{
+  "id": "uklo-archive-2013-r1-1-yodaspeak",
+  "title": "Yodaspeak",
+  "olympiad": "UKLO",
+  "year": 2013,
+  "language": "Yodaspeak",
+  "type": "rosetta",
+  "difficulty": "Foundation",
+  "source_url": "https://www.uklo.org/past-exam-papers/",
+  "intro": "2013\n\nIn the Star Wars movies, the character Yoda was heard to speak English with a distinctive word order, apparently a deliberate device to make him seem different and special. Here are some examples of Yoda’s English, all genuine examples from the screenplays of the Star Wars movies: However, the script writers are not always consistent. Sometimes Yoda uses ordinary English word order, such as “But now, we must eat” or alternatives such as “A powerful Jedi was he” or “Sick have I become”. Question they should have been said in ‘pure’ Yoda-speak (like the examples listed above). Write your answers in the grid on the separate answer sheet. a. I cannot teach him.\n\nLanguage family: Indo-European, Germanic | Author: Harold Somers | UKLO official level/mean score: Foundation_ [53%]",
+  "corpus": {
+    "sourceLabel": "Yodaspeak",
+    "targetLabel": "English / Gloss",
+    "entries": [
+      {
+        "id": "r-1",
+        "source": "1",
+        "target": "Yodaspeak (5 marks)"
+      },
+      {
+        "id": "r-2",
+        "source": "1",
+        "target": "Yodaspeak [5 marks]"
+      },
+      {
+        "id": "r-3",
+        "source": "a",
+        "target": "Teach him I cannot."
+      },
+      {
+        "id": "r-4",
+        "source": "b",
+        "target": "No patience the boy has."
+      },
+      {
+        "id": "r-5",
+        "source": "c",
+        "target": "From the Force a Jedi’s strength flows."
+      },
+      {
+        "id": "r-6",
+        "source": "d",
+        "target": "A path to the dark side the fear of loss is."
+      },
+      {
+        "id": "r-7",
+        "source": "e",
+        "target": "Take great care we must."
+      },
+      {
+        "id": "r-8",
+        "source": "f",
+        "target": "Disturbing this move by Chancellor Palpatine is."
+      },
+      {
+        "id": "r-9",
+        "source": "g",
+        "target": "End this war the capture of General Grievous will."
+      },
+      {
+        "id": "r-10",
+        "source": "h",
+        "target": "Carry us to a dark place this line of thought will."
+      },
+      {
+        "id": "r-11",
+        "source": "i",
+        "target": "Light our way a little more knowledge might."
+      },
+      {
+        "id": "r-12",
+        "source": "j",
+        "target": "Become sick I have."
+      }
+    ]
+  },
+  "tasks": [
+    {
+      "id": "t1",
+      "label": "1",
+      "prompt": "they should have been said in ‘pure’ Yoda-speak (like the examples listed above). Write your"
+    }
+  ],
+  "round": "R1 · Foundation",
+  "problem_number": "1",
+  "pdf_url": "https://www.uklo.org/wp-content/uploads/2022/09/2013.1-Yodaspeak.pdf",
+  "solution_pdf_url": "https://www.uklo.org/wp-content/uploads/2022/09/2013.1-Yodaspeak.pdf"
+}

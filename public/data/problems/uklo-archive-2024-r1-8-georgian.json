@@ -1,0 +1,67 @@
+{
+  "id": "uklo-archive-2024-r1-8-georgian",
+  "title": "Georgian",
+  "olympiad": "UKLO",
+  "year": 2024,
+  "language": "Georgian",
+  "type": "kibuzi",
+  "difficulty": "Advanced",
+  "source_url": "https://www.uklo.org/past-exam-papers/",
+  "intro": "Problem 8. Georgian (20 marks) Georgian is spoken by about four million people in Georgia, a country in Caucasus mountains and on the Eastern coast of the Black Sea (not to be confused with the American state called Georgia!). It is usually written in the Mkhedruli script, which has existed since the 10th century, although two older scripts are still used in some religious contexts. Below are the numerals 1, 4, 9, 16, 25, 36, 49, 64, and 81 in arbitrary order in Georgian, written using the Mkhedruli script:\n\na. ოცდათექვსმეტი\n\nb. ორმოცდაცხრა\n\nc. ცხრა\n\nd. ოთხმოცდაერთი\n\ne. სამოცდაოთხი\n\nf. ოცდახუთი\n\ng. თექვსმეტი\n\nh. ოთხი\n\ni. ერთი\n\nLanguage family: Kartvelian | Author: Evan Hochstein | UKLO official level/mean score: Advanced_ [17%]",
+  "corpus": {
+    "sourceLabel": "Georgian",
+    "targetLabel": "Translations (Scrambled)",
+    "sourceItems": [],
+    "targetItems": []
+  },
+  "tasks": [
+    {
+      "id": "t1",
+      "label": "Q8.1",
+      "prompt": "Determine the correct correspondences."
+    },
+    {
+      "id": "t2",
+      "label": "Q8.2",
+      "prompt": "Complete the following equalities, giving your answer both in numerals (e.g. 7) and the Mkhe- druli script. Note that every number given below is less than 100."
+    },
+    {
+      "id": "t3",
+      "label": "Q8.2.j",
+      "prompt": "სამი + ორი ="
+    },
+    {
+      "id": "t4",
+      "label": "Q8.2.k",
+      "prompt": "სამი × ორი ="
+    },
+    {
+      "id": "t5",
+      "label": "Q8.2.l",
+      "prompt": "ოცი + ორმოცდასამი + თერთმეტი ="
+    },
+    {
+      "id": "t6",
+      "label": "Q8.2.m",
+      "prompt": "თხუთმეტი + ორი + თორმეტი ="
+    },
+    {
+      "id": "t7",
+      "label": "Q8.2.n",
+      "prompt": "ორი × თოთხმეტი + ოცდასამი ="
+    },
+    {
+      "id": "t8",
+      "label": "Q8.2.o",
+      "prompt": "ოთხმოცდათხუთმეტი – ოთხმოცდაცხრა + ოცდაექვსი ="
+    }
+  ],
+  "round": "R1 · Advanced",
+  "problem_number": "8",
+  "pdf_url": "https://www.uklo.org/wp-content/uploads/2024/04/2024_R1_8-Georgian.pdf",
+  "solution_pdf_url": "https://www.uklo.org/wp-content/uploads/2024/04/2024_R1_8-Georgian.pdf",
+  "solution": {
+    "notes": "2024 – Round 1\n\n Problem 8. Georgian Answers\n     For Q8.1 write the corresponding number under each item.\n                 a.      b.      c.     d.      e.      f.     g.      h.      i.\n\n                 36      49      9      81      64      25     16      4       1\n\n\n  8.2   j. 5, ხუთი\n\n\n        k. 6, ექვსი\n\n\n        l. 74, სამოცდათოთხმეტი\n\n\n        m. 29, ოცდაცხრა\n\n\n        n. 51, ორმოცდათერთმეტი\n\n\n        o. 32, ოცდათორმეტი\n\n\n\n\nQ 8.1 Max 9. 1 pt for each correct numeral.\n\nQ 8.2 Max 18. 1 pt for each correct numeral. 2 pt for each correct Georgian word; 1 pt if only\n      one letter off (i.e. one letter missing, one letter added, or one letter incorrect). Be kind when\n      interpreting handwriting.\n\n2024 – Round 1\n\nProblem 8. Georgian Explanations\n    Unlike English numbers, which are built out of multiples of 10, Georgian numbers are built out\nof multiples of 20 (a vigesimal system).\n\n\n   • ერთი = 1, ორი = 2, სამი = 3, ოთხი = 4, ხუთი = 5, ექვსი = 6,\n     ცხრა = 9; other numbers not shown\n   • თ— a —მეტი = 10+ a                                                               (1 ≤ a ≤ 9)\n\n   • ( b —მ—)ოცი = ( b ×)20                                                           (2 ≤ b ≤ 4)\n\n   • c —და— d = c + d                                           ( c ∈ {20, 40, 60, 80}; 1 ≤ d ≤ 19)\n\n   • Xი—Y → XY; მ—მ → მ;",
+    "answers": {}
+  }
+}

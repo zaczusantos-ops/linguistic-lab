@@ -1,0 +1,137 @@
+{
+  "id": "uklo-archive-2010-r1-3-abma",
+  "title": "Abma",
+  "olympiad": "UKLO",
+  "year": 2010,
+  "language": "Abma",
+  "type": "rosetta",
+  "difficulty": "Advanced",
+  "source_url": "https://www.uklo.org/past-exam-papers/",
+  "intro": "2010\n\nQuestion 3: Say it in Abma (15 marks) Abma is an Austronesian language spoken in parts of the South Pacific island nation of Vanuatu by around 8,000 people. Carefully study these Abma sentences, then use the answer sheet to answer the questions. Note that there is no separate word for ‘the’ or ‘he’ in these Abma sentences.\n\nNow, here are some new words in Abma: sesesrakan (teacher), mwegani (eat), bwet (taro, a kind of sweet potato), muhural (walk), butsukul (palm‐tree) 3.1 (10 marks)\n\nLanguage family: Austronesian, Oceanic | Author: Luda Kedova & Rachel Nordlinger | UKLO official level/mean score: Foundation/Advanced [No Data]",
+  "corpus": {
+    "sourceLabel": "Abma",
+    "targetLabel": "English / Gloss",
+    "entries": [
+      {
+        "id": "r-1",
+        "source": "Mwamni sileng.",
+        "target": "He drinks water."
+      },
+      {
+        "id": "r-2",
+        "source": "Nutsu mwatbo mwamni sileng.",
+        "target": "The child keeps drinking water."
+      },
+      {
+        "id": "r-3",
+        "source": "Nutsu mwegau.",
+        "target": "The child grows."
+      },
+      {
+        "id": "r-4",
+        "source": "Nutsu mwatbo mwegalgal.",
+        "target": "The child keeps crawling."
+      },
+      {
+        "id": "r-5",
+        "source": "Mworob mwabma.",
+        "target": "He runs here."
+      },
+      {
+        "id": "r-6",
+        "source": "Mwerava Mabontare mwisib.",
+        "target": "He pulls Mabontare down."
+      },
+      {
+        "id": "r-7",
+        "source": "Mabontare mwisib.",
+        "target": "Mabontare goes down."
+      },
+      {
+        "id": "r-8",
+        "source": "Mweselkani tela mwesak.",
+        "target": "He carries the axe up."
+      },
+      {
+        "id": "r-9",
+        "source": "Mwelebte sileng mwabma.",
+        "target": "He brings water."
+      },
+      {
+        "id": "r-10",
+        "source": "Mabontare mworob mwesak.",
+        "target": "Mabontare runs up."
+      },
+      {
+        "id": "r-11",
+        "source": "Sileng mworob.",
+        "target": "The water runs."
+      }
+    ]
+  },
+  "tasks": [
+    {
+      "id": "t1",
+      "label": "1",
+      "prompt": "Translate the following sentences into Abma."
+    },
+    {
+      "id": "t2",
+      "label": "a",
+      "prompt": "The teacher carries the water down."
+    },
+    {
+      "id": "t3",
+      "label": "b",
+      "prompt": "The child keeps eating."
+    },
+    {
+      "id": "t4",
+      "label": "c",
+      "prompt": "Mabontare eats taro."
+    },
+    {
+      "id": "t5",
+      "label": "d",
+      "prompt": "The child crawls here."
+    },
+    {
+      "id": "t6",
+      "label": "e",
+      "prompt": "The teacher walks downhill."
+    },
+    {
+      "id": "t7",
+      "label": "f",
+      "prompt": "The palm‐tree keeps growing upwards."
+    },
+    {
+      "id": "t8",
+      "label": "g",
+      "prompt": "He goes up. 3.2 (5 marks) Translate these Abma sentences into English:"
+    },
+    {
+      "id": "t9",
+      "label": "a",
+      "prompt": "Sesesrakan mweselkani bwet mwabma."
+    },
+    {
+      "id": "t10",
+      "label": "b",
+      "prompt": "Sileng mworob mwisib."
+    },
+    {
+      "id": "t11",
+      "label": "c",
+      "prompt": "Mwelebte bwet mwesak. 2010 3.1a b c d e f g 3.2a b c"
+    }
+  ],
+  "round": "R1 · Foundation, Advanced",
+  "problem_number": "3",
+  "pdf_url": "https://www.uklo.org/wp-content/uploads/2022/09/2010.3-Abma.pdf",
+  "solution_pdf_url": "https://www.uklo.org/wp-content/uploads/2022/09/2010.3-Abma.pdf",
+  "solution": {
+    "notes": "2010\n\nSolutions\n\n 3.1a Sesesrakan mweselkani sileng mwisib.\n\n   b Nutsu mwatbo mwegani.\n\n   c Mabontare mwegani bwet.\n\n   d Nutsu mwegalgal mwabma.\n\n   e Sesesrakan muhural mwisib.\n\n    f Butsukul mwatbo mwegau mwesak.\n\n   g Mwesak.\n\n 3.2a The/a teacher carries (the) taro here. Or: The/a teacher brings (the) taro.\n\n   b (The) water runs down/downwards/downhill.\n\n   c He carries (the) taro up/upwards/uphill.",
+    "answers": {}
+  }
+}

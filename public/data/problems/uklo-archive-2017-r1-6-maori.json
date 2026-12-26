@@ -1,0 +1,147 @@
+{
+  "id": "uklo-archive-2017-r1-6-maori",
+  "title": "Maori",
+  "olympiad": "UKLO",
+  "year": 2017,
+  "language": "Maori",
+  "type": "rosetta",
+  "difficulty": "Advanced",
+  "source_url": "https://www.uklo.org/past-exam-papers/",
+  "intro": "Problem 6. Māori for the beach (15 marks) Māori is the indigenous language of New Zealand and is one of the official languages of that country, spoken by about 4% of the population. It is a Polynesian language like many of the languages spoken in the Pacific area.\n\nHere are some examples. Fill cells 1-12. (NB ‘ā’ and ‘ō’ are long vowels; the length matters.)\n\no Haina.\n\nLanguage family: Austronesian, Oceanic | Author: Aleka Blackwell | UKLO official level/mean score: Intermediate / Advanced [38% // 57%]",
+  "corpus": {
+    "sourceLabel": "Maori",
+    "targetLabel": "English / Gloss",
+    "entries": [
+      {
+        "id": "r-1",
+        "source": "Māori",
+        "target": "English"
+      },
+      {
+        "id": "r-2",
+        "source": "Ka moe au ki tātahi.",
+        "target": "I will sleep at the beach."
+      },
+      {
+        "id": "r-3",
+        "source": "Kua kite rātou i Te Maioro Nui Whakaharahara",
+        "target": "They have seen the Great Wall of China."
+      },
+      {
+        "id": "r-4",
+        "source": "Ka patu koe i te pōro.",
+        "target": "You will hit the ball."
+      },
+      {
+        "id": "r-5",
+        "source": "Kua haere au ki te hui.",
+        "target": "I have gone to the meeting."
+      },
+      {
+        "id": "r-6",
+        "source": "I patua te taramu e te tama.",
+        "target": "The drum was hit by the boy."
+      },
+      {
+        "id": "r-7",
+        "source": "Kāore au e haere ki te marae.",
+        "target": "I will not go to the courtyard."
+      },
+      {
+        "id": "r-8",
+        "source": "I korerotia ngā kupu e te tama.",
+        "target": "The words were spoken by the boy."
+      },
+      {
+        "id": "r-9",
+        "source": "Kāore te whare i hangaia e Bob.",
+        "target": "The house was not built by Bob."
+      },
+      {
+        "id": "r-10",
+        "source": "I patu Bob i te taramu.",
+        "target": "Bob hit the drum."
+      },
+      {
+        "id": "r-11",
+        "source": "Kua mahia te mahi e au.",
+        "target": "The work has been done by me."
+      },
+      {
+        "id": "r-12",
+        "source": "I whāia au e te pūru.",
+        "target": "I was chased by the bull."
+      },
+      {
+        "id": "r-13",
+        "source": "Nā te kōtiro te taramu i patu.",
+        "target": "The girl (emphatic) hit the drum."
+      },
+      {
+        "id": "r-14",
+        "source": "Mā te wahine ngā pereti e horoi.",
+        "target": "The woman (emphatic) will wash the plates."
+      },
+      {
+        "id": "r-15",
+        "source": "Ka haere rātou ki tātahi.",
+        "target": "1"
+      },
+      {
+        "id": "r-16",
+        "source": "Kua patu au i te pōro.",
+        "target": "2"
+      },
+      {
+        "id": "r-17",
+        "source": "I hangaia te whare e Bob.",
+        "target": "3"
+      },
+      {
+        "id": "r-18",
+        "source": "7",
+        "target": "They have slept at the meeting."
+      },
+      {
+        "id": "r-19",
+        "source": "8",
+        "target": "You will go to the Great Wall of China."
+      },
+      {
+        "id": "r-20",
+        "source": "9",
+        "target": "I will not sleep at the beach."
+      },
+      {
+        "id": "r-21",
+        "source": "10",
+        "target": "The bull has been washed by you."
+      },
+      {
+        "id": "r-22",
+        "source": "11",
+        "target": "The boy did the work."
+      },
+      {
+        "id": "r-23",
+        "source": "12",
+        "target": "The woman went to the house."
+      }
+    ]
+  },
+  "tasks": [
+    {
+      "id": "t1",
+      "label": "1",
+      "prompt": "10                                                  The bull has been washed by you. 11                                                   The boy did the work. 12                                                   The woman went to the house."
+    }
+  ],
+  "round": "R1 · Intermediate, Advanced",
+  "problem_number": "6",
+  "pdf_url": "https://www.uklo.org/wp-content/uploads/2022/05/2017_6.-Maori.pdf",
+  "solution_pdf_url": "https://www.uklo.org/wp-content/uploads/2022/05/2017_6.-Maori.pdf",
+  "solution": {
+    "notes": "Your name:\n\nThe UK Linguistics Olympiad 2017\nSolution and marking.\nScoring (max. 49)\n\n       1-6: 2 points for each correct sentence. (max. 12)\n            o accept just underlining or just ‘emphatic’ (or even ‘empathetic’!) in #4 and #5.\n            o Ignore minor variations e.g. didn’t for did not.\n       7-12: 1 point for each correct word.) (max. 37)\n            o Treat ‘Great Wall of China’ as a single word.\n            o Ignore vowel length, e.g. a ~ ā.\n       Score positively – 1 for each target word, ignore extra non-target words.\n            o But in Māori insist on correct affixes and order;\n                      if A … B should be B … A, accept A but not B.\n            o Insist on correct number (singular/plural) and tense/aspect in English.\n            o Accept an English noun only if its grammatical function is right.\n            o Reject active-passive exchanges even if the meaning is the same.\n            o But accept minor copying errors e.g. liburua ~ libura\n       Score generously – if different scores are possible, choose the highest.\n\n\n                 Māori                                          English                       points\n Ka haere rātou ki tātahi.               1 They will go to the beach. [not: … go and see …]   2\n Kua patu au i te pōro.                  2 I have hit the ball                                2\n I hangaia te whare e Bob.               3 The house was built by Bob                         2\n Nā te tama te kōtiro i kōrero.          4 The boy (emphatic) spoke to the girl               2\n Mā te pūru ngā tama e whai.             5 The bull (emphatic) will chase the boys            2\n Kāore au i haere ki te marae.           6 I did not go to the courtyard                      2\n\n 7 Kua moe rātou ki te hui               They have slept at the meeting.                      6\n 8 Ka haere koe ki Te Maioro Nui         You will go to the Great Wall of China.              5\n Whakaharahara o Haina\n 9 Kāore au e moe ki tātahi              I will not sleep at the beach.                       6\n 10 Kua horoia te pūru e koe             The bull has been washed by you.                     6\n 11 Nā te tama te mahi i mahi             The boy did the work.                               7\n 12 I haere te wahine ki te whare         The woman went to the house.                        7\n\n\n\n 1 They will go to the beach. [not: … go and    2        7 Kua moe rātou ki te hui               6\n see …]\n 2 I have hit the ball                          2        8 Ka haere koe ki Te Maioro Nui         5\n                                                         Whakaharahara o Haina\n 3 The house was built by Bob                   2        9 Kāore au e moe ki tātahi              6\n 4 The boy (emphatic) spoke to the girl         2        10 Kua horoia te pūru e koe             6\n 5 The bull (emphatic) will chase the boys      2        11 Nā te tama te mahi i mahi            7\n 6 I did not go to the courtyard                2        12 I haere te wahine ki te whare        7\n\nYour name:\n\nThe UK Linguistics Olympiad 2017\nCommentary\nThis is all about syntax except for one small detail about morphology.\n\n    1. Basic sentence structure is Tense + Verb + Subject + X, where\n            a. Tense is ka/i/kuo for future/past/perfect\n            b. X is anything else.\n    2. But X may also be negative (kāore). In that case, the structure is Neg + Subject + Tense +\n       Verb + X, where Tense is e/i for future/past.\n    3. ‘The’ = te/ngā for for singular/plural\n…",
+    "answers": {}
+  }
+}

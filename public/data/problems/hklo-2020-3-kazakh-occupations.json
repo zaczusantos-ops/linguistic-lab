@@ -7,8 +7,6 @@
   "type": "rosetta",
   "difficulty": "Intermediate",
   "source_url": "https://olimpicos.net/hklo/#2020",
-  "round": "Problems",
-  "problem_number": "3",
   "intro": "Individual Contest Problems\n\nProblem 3 (25 points). Kazakh occupations\n\nSeveral Kazakh3 people are talking about their occupations. Look at the following sentences. There are given the following extra words in Kazakh and their translations into English:",
   "corpus": {
     "sourceLabel": "Kazakh occupations",
@@ -160,9 +158,11 @@
     {
       "id": "t12",
       "label": "23",
-      "prompt": "Your (pl.) elder sister is a pupil. a - ä; i - ï and g - ǧ are different letters in Kazakh. Oleg, Marat and Baltabek are Kazakh people’s names. —Anran Nason Cao 3 Kazakh is a Turkic language spoken by around 21 million Kazakh people in East and Central Asia. It is the official language of Kazakhstan. Most speakers of the language are Kazakh people living in Kazakhstan, Russia, Xinjiang of the Northwest China and Western"
+      "prompt": "Your (pl.) elder sister is a pupil. a - ä; i - ï and g - ǧ are different letters in Kazakh. Oleg, Marat and Baltabek are Kazakh people’s names."
     }
   ],
+  "round": "Problems",
+  "problem_number": "3",
   "pdf_url": "https://olimpicos.net/files/hklo/HKLO_2020_Q3.pdf",
   "solution_pdf_url": "https://olimpicos.net/files/hklo/HKLO_2020_S3.pdf"
 }

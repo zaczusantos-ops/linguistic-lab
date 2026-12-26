@@ -1,0 +1,67 @@
+{
+  "id": "uklo-archive-2025-r1-6-colours",
+  "title": "Colours",
+  "olympiad": "UKLO",
+  "year": 2025,
+  "language": "Colours",
+  "type": "rosetta",
+  "difficulty": "Advanced",
+  "source_url": "https://www.uklo.org/past-exam-papers/",
+  "intro": "Problem 6. Colours (15 marks) Languages and their speakers have many ways of describing colours – sometimes by comparing to well-known materials (copper hair, mustard wallpaper); sometimes using very specific terms (crimson ribbon); and sometimes using very broad terms (grey-blue sky). English has 11 “basic colour terms”: white, grey, black, red, orange, yellow, green, blue, purple, pink, and brown. However, other languages can have as few as 2 or as many as 12. Below is a table with 8 objects, and the basic colour term that native speakers of fifteen different languages might use to describe them. Note that colour vision is not necessary to solve this problem. ripe         ripe          ripe         fresh        clear    deep     adult       fresh plum         strawberry banana          grass        sky      ocean    crow        snow Bassa           hui         ziza        ziza        hui         hui        hui        hui         ziza Bété            kp          zeli        zeli        kp          kp         kp         kp          fee Ejagham         ebi         ebi         ebi         enyaga      enyaga     enyaga     enyaga      ebare Karajá          iso         iso         tyre        tyre        tyre       tyre       ilyby       ura Matsés          piu         piu         piu         umu         umu        umu        chëshe      ushu Apinaye         grãgrã      kamrẽk      ràràr       grãgrã      grãgrã     grãgrã     tyk         aka Tsafiki         luban       luban       laqueban    losimban    fiban      paban      paban       fiban Seri            kʔe'el      kʔe'el      kwassool    ko'il       ko'il      ko'il      k'ooppool   ko'oxp Guambiano       piguig      piguig      uscuig      chilga      pillig     pillig     yalig       polig Teribe          dindin      sresren     shoylor     keson       dindin     dindin     sisi        pluplun Tlapanec        minuu       mana        mojmo       maxa        maxa       minuu      skuni       mixa English         purple      red         yellow      green       blue       blue       black       white Yakan           taluk       peat        binaning    gaddung     bilu       bilu       ittem       pole Amuzgo          tsjan'chi   wee         cajan       cachuii'    tsa        tsjo'      ntom        canchii' Hebrew          sagol       adom        tsahov      yarok       t'khelet   kakhol     shakhor    …",
+  "corpus": {
+    "sourceLabel": "Colours",
+    "targetLabel": "Notes",
+    "entries": [
+      {
+        "id": "r-1",
+        "source": "Every language has at least two basic colour terms, which distinguish",
+        "target": ""
+      },
+      {
+        "id": "r-2",
+        "source": "If it has at least three, it uses different words for each of (A), (B) and",
+        "target": ""
+      },
+      {
+        "id": "r-3",
+        "source": "If it has at least five, it distinguishes between (B) and (D), and also has",
+        "target": ""
+      },
+      {
+        "id": "r-4",
+        "source": "If it has at least six, it distinguishes (D) from (F).",
+        "target": ""
+      },
+      {
+        "id": "r-5",
+        "source": "A language only has a unique word for (G) if it has one for (H). Before",
+        "target": ""
+      }
+    ]
+  },
+  "tasks": [
+    {
+      "id": "t1",
+      "label": "Q6.1",
+      "prompt": "Determine which object each of the letters (A) - (H) refers to. Hint : your answers shouldn’t feel especially counterintuitive – languages with fewer basic colour terms will distinguish colours that are more different, and not distinguish colours that are more similar."
+    },
+    {
+      "id": "t2",
+      "label": "Q6.2",
+      "prompt": "Below is a similar table for eight other languages. For each language, indicate whether or not the basic colour words given follow rules 1-5. ripe ripe ripe fresh clear deep adult fresh plum strawberry banana grass sky ocean crow snow Abidji wãwanakoko lebe wãwanakoko fwae fwae gale lobu lofu Ese Ejja huo'o huo'o jahua tahua pohui tahua tehui oshi"
+    },
+    {
+      "id": "t3",
+      "label": "Q6.3",
+      "prompt": "Below is another similar table, but with one word in each row replaced with a letter (a)-(c). ripe ripe ripe fresh clear deep adult fresh plum strawberry banana grass sky ocean crow snow Nafaanra nye nye (a) wɔ wɔ wɔ wɔ finge Tucano sõa'ro sõa'ro ewuro (b) ya'saro ya'saro ñiro butiro"
+    }
+  ],
+  "round": "R1 · Intermediate, Advanced",
+  "problem_number": "6",
+  "pdf_url": "https://www.uklo.org/wp-content/uploads/2025/04/2025R1-6-Colours.pdf",
+  "solution_pdf_url": "https://www.uklo.org/wp-content/uploads/2025/04/2025R1-6-Colours.pdf",
+  "solution": {
+    "notes": "2025 – Round 1\n\n Problem 6. Colours Answers\n\n  6.1    A. fresh snow                                         E. ripe banana\n\n\n         B. adult crow                                         F. deep ocean\n\n\n         C. ripe strawberry                                    G. clear sky\n\n\n         D. fresh grass                                        H. ripe plum\n\n    For Q6.2 tick the boxes corresponding to languages that follow the rules.\n    Abidji    Ese Ejja     Kwerba        Lele      Ocaina       Waorani       Yucuna                   Zapotec\n\n     □              □             ✓\n                                  □             ✓\n                                                □             □               ✓\n                                                                              □           □              ✓\n                                                                                                         □\n  6.3    a. nye, wɔ, finge                   b. ya’saro, butiro, sõa’ro          c. likañ, muk, minj-kimemb\n\n\n\n Maximum 15 pts.\n\nQ 6.1 Max 8. 1 pt each. Allow minor miscopying, e.g. snow for fresh snow, and misspellings, as long as\n      it is clear what is intended.\n\n        Allow the English names of colours: white, black, red, green, yellow, dark blue, light blue, purple. Do not\n        allow blue. Allow numbers 1-8 corresponding to the columns (i.e. 1 = ripe plum, 8 = fresh snow).7\n\nQ 6.2 Max 4. Award 4 pts if completely correct. Award 3 pts if 7/8 boxes are correctly ticked or left\n      blank. Award 2 pts if 6/8 boxes are correctly ticked or left blank. Award 1 pt if 5/8 boxes are\n      correctly ticked or left blank. Award no points if 4 or fewer boxes are correct.\n\n        More succinctly: after four correct boxes, begin awarding 1 pt for a correct box.\n\n        Accept any indication of “correct” and “incorrect”, e.g. writing Yes/No, or crossing out languages\n        that do not follow the rules, instead of leaving them blank.\n\nQ 6.3 Max 3. 1 pt each if correct. No partial marks. Allow answers in any order.\n\n        Allow for minor misspellings, as long as it is clear what is intended.\n\n\n Problem 6. Colours Commentary\n     Berlin & Kay’s original rules could be more accurately summarised as follows.\n\n    1. Every language distinguishes between “warm” red/yellow/white and “cool” green/blue/black.\n\n    2. Next, a language will split “warm” into white and red/yellow.*\n\n    3. Next, red/yellow splits into two words, referring to red and yellow, and green/blue/black splits\n       into two words (either green and blue/black or green/blue and black.) These can happen in\n       either order.\n\n2025 – Round 1\n\n  4. Next, the language evolves a unique word for blue, separate to both green and black.\n\n  5. Finally, the language evolves a word for brown, then purple, pink, grey, and orange in some\n     order. Further distinctions, like light vs dark blue, come later.\n\n   These rules, in particular the last one, have come under a lot of scrutiny, although they seem to\ndescribe most languages.\n   * Note that Karajá and Lele treat most yellows as a shade of green/blue, but are otherwise regular.",
+    "answers": {}
+  }
+}

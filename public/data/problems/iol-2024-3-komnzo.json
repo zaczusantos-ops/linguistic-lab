@@ -7,8 +7,6 @@
   "type": "rosetta",
   "difficulty": "Olympiad",
   "source_url": "https://olimpicos.net/iol/#2024",
-  "round": "Individual Contest",
-  "problem_number": "3",
   "intro": "Problem 3 (20 points). You are given the family tree of a Komnzo-speaking family and statements describing the family members’ relation to each other. Siblings are displayed in descending age order from left to right. The position of one family member, Toko, is known.\n\nToko",
   "corpus": {
     "sourceLabel": "Komnzo",
@@ -115,9 +113,11 @@
     {
       "id": "t4",
       "label": "31",
-      "prompt": "Skri Abiaane ŋäwi yé. △ !      The Komnzo language belongs to the Yam family. It is spoken by approx. 250 people in Rouku village and the town of Morehead in the Western Province of Papua New Guinea. The Farem people – the primary speakers of Komnzo – practice sister exchange, whereby two men from different clans marry each other’s sisters (as seen in the family tree). ä = a in cat. ŋ = ng in hang. th = th in leather. z = ts in cats.            —Aida Davletova"
+      "prompt": "Skri Abiaane ŋäwi yé."
     }
   ],
+  "round": "Individual Contest",
+  "problem_number": "3",
   "pdf_url": "https://olimpicos.net/files/iol/IOL_2024_Q1-5.pdf",
   "solution_pdf_url": "https://olimpicos.net/files/iol/IOL_2024_S1-5.pdf"
 }

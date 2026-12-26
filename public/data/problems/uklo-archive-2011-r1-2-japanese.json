@@ -1,0 +1,142 @@
+{
+  "id": "uklo-archive-2011-r1-2-japanese",
+  "title": "Japanese",
+  "olympiad": "UKLO",
+  "year": 2011,
+  "language": "Japanese",
+  "type": "kibuzi",
+  "difficulty": "Foundation",
+  "source_url": "https://www.uklo.org/past-exam-papers/",
+  "intro": "2011\n\nQuestion 2 Japaneasy (10 marks) Japanese is written using a variety of scripts including Chinese characters. But for the purposes of learning to read, and in the case of unusual words, it is quite common to use a phonetic system, hiragana. Shown below on the left are eight examples of simple Japanese words, with their pronunciation in a random order on the right. English meanings are also given but for information only – they play no part in solving this problem.\n\n2.1. (4 marks) Use the table in the answer sheet to show how the words on the left correspond to the pronunciations on the right.\n\n2.2. (3 marks) How would you pronounce the following Japanese words? 2.3. (3 marks) How would you write the following words in hiragana?\n\nLanguage family: Japonic | Author: Harold Somers | UKLO official level/mean score: Foundation_ [No Data]",
+  "corpus": {
+    "sourceLabel": "Japanese",
+    "targetLabel": "Translations (Scrambled)",
+    "sourceItems": [
+      {
+        "id": "s-1",
+        "text": "1. あか"
+      },
+      {
+        "id": "s-2",
+        "text": "2. さと"
+      },
+      {
+        "id": "s-3",
+        "text": "3. でんき"
+      },
+      {
+        "id": "s-4",
+        "text": "4. あさ"
+      },
+      {
+        "id": "s-5",
+        "text": "5. かつどん"
+      },
+      {
+        "id": "s-6",
+        "text": "6. かお"
+      },
+      {
+        "id": "s-7",
+        "text": "7. きた"
+      },
+      {
+        "id": "s-8",
+        "text": "8. つど"
+      },
+      {
+        "id": "s-9",
+        "text": "(a)"
+      },
+      {
+        "id": "s-10",
+        "text": "(b)"
+      },
+      {
+        "id": "s-11",
+        "text": "(a)"
+      },
+      {
+        "id": "s-12",
+        "text": "(b)"
+      }
+    ],
+    "targetItems": [
+      {
+        "id": "t-1",
+        "label": "A",
+        "text": "A. kita ‘north’"
+      },
+      {
+        "id": "t-2",
+        "label": "B",
+        "text": "B. kao ‘face’"
+      },
+      {
+        "id": "t-3",
+        "label": "C",
+        "text": "C. denki ‘electricity’"
+      },
+      {
+        "id": "t-4",
+        "label": "D",
+        "text": "D. tsudo ‘every time’"
+      },
+      {
+        "id": "t-5",
+        "label": "E",
+        "text": "E. asa ‘morning’"
+      },
+      {
+        "id": "t-6",
+        "label": "F",
+        "text": "F. katsudon ‘pork and rice’"
+      },
+      {
+        "id": "t-7",
+        "label": "G",
+        "text": "G. aka ‘red’"
+      },
+      {
+        "id": "t-8",
+        "label": "H",
+        "text": "H. sato ‘village’"
+      },
+      {
+        "id": "t-9",
+        "label": "I",
+        "text": "おでき ‘eruption’"
+      },
+      {
+        "id": "t-10",
+        "label": "J",
+        "text": "だん ‘group’"
+      },
+      {
+        "id": "t-11",
+        "label": "K",
+        "text": "satsu ‘banknote’"
+      },
+      {
+        "id": "t-12",
+        "label": "L",
+        "text": "kanten ‘point of view’"
+      }
+    ]
+  },
+  "tasks": [
+    {
+      "id": "t1",
+      "label": "2",
+      "prompt": "Japaneasy (10 marks) 2.1 Japanese 1 2 3 4 5 6 7 8 English 2.2 a b 2.3 a b"
+    }
+  ],
+  "round": "R1 · Foundation",
+  "problem_number": "2",
+  "pdf_url": "https://www.uklo.org/wp-content/uploads/2022/09/2011.2-Japanese.pdf",
+  "solution_pdf_url": "https://www.uklo.org/wp-content/uploads/2022/09/2011.2-Japanese.pdf",
+  "solution": {
+    "notes": "2011\n\nSolutions\nQuestion 2 Japaneasy (10 marks)\n 2.1 Japanese        1     2       3      4         5   6   7   8     @0.5\n      English        G     H       C      E         F   B   A   D\n 2.2 a               odeki                                            1\n      b              dan                                              2\n 2.3 a\n                    さつ                                                1\n                    ½ for each character correct.\n      b\n                    かんてん                                              2\n                    ½ for each character correct.",
+    "answers": {}
+  }
+}

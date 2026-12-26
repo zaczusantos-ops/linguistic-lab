@@ -7,102 +7,112 @@
   "type": "rosetta",
   "difficulty": "Intermediate",
   "source_url": "https://olimpicos.net/naclo/#2013",
-  "round": "Problems",
-  "problem_number": "2",
-  "intro": "Do not scan this page\n\nPali is a dead language, like Latin. It was a literary language related to Sanskrit, the ancestor of modern lan- guages spoken in Northern India, such as Hindi. Pali was first written down around 100 BCE in Sri Lanka by Buddhist monks to preserve the teachings of the Buddha. Pali used to be written in the Brāmī script, but it is also written in the Roman alphabet (which we’ll be using here). Pali is still used by Buddhist monks and schol- ars (just as Latin is still used in the Vatican by Catholic priests and theologians). Pali is a highly inflected language, which means that the main words such as nouns and verbs get a range of endings (called “suffixes”) or beginnings (called “prefixes”) attached to make it clear what role the word is playing in the sentence. English also has some inflections, just not as many as Pali. Here are some examples of English inflections:    house – houses. The –s added to the end of a noun like “house” indicates that there is more than one you",
+  "intro": "Do not scan this page\n\nPali is a dead language, like Latin. It was a literary language related to Sanskrit, the ancestor of modern lan- guages spoken in Northern India, such as Hindi. Pali was first written down around 100 BCE in Sri Lanka by Buddhist monks to preserve the teachings of the Buddha. Pali used to be written in the Brāmī script, but it is also written in the Roman alphabet (which we’ll be using here). Pali is still used by Buddhist monks and schol- ars (just as Latin is still used in the Vatican by Catholic priests and theologians). Pali is a highly inflected language, which means that the main words such as nouns and verbs get a range of endings (called “suffixes”) or beginnings (called “prefixes”) attached to make it clear what role the word is playing in the sentence. English also has some inflections, just not as many as Pali. Here are some examples of English inflections:    house – houses. The –s added to the end of a noun like “house” indicates that there is more than one you are talking about.    I walk. You walked. He walks. She has been walking. The suffixes added to the verb “walk” give you sense of",
   "corpus": {
     "sourceLabel": "Pali",
     "targetLabel": "English / Gloss",
     "entries": [
       {
         "id": "r-1",
-        "source": "YOUR NAME:",
-        "target": "REGISTRATION #"
-      },
-      {
-        "id": "r-2",
         "source": "",
         "target": "John – John’s coat. The ’s is used after a noun to indicate possession."
       },
       {
-        "id": "r-3",
+        "id": "r-2",
         "source": "Pali",
         "target": "English Translation"
       },
       {
-        "id": "r-4",
+        "id": "r-3",
         "source": "mahāmatto nisīdati",
         "target": "The minister sits down."
       },
       {
-        "id": "r-5",
+        "id": "r-4",
         "source": "mahāmattaṃ upasaṃkamanti",
         "target": "They visit the minister."
       },
       {
-        "id": "r-6",
+        "id": "r-5",
         "source": "samaṇo tathāgato hoti",
         "target": "The philosopher is enlightened."
       },
       {
-        "id": "r-7",
+        "id": "r-6",
         "source": "samaṇe atthaṃ pucchanti",
         "target": "They ask the philosophers the meaning."
       },
       {
-        "id": "r-8",
+        "id": "r-7",
         "source": "upāsako pucchati",
         "target": "The disciple asks."
       },
       {
-        "id": "r-9",
+        "id": "r-8",
         "source": "loko mahāmattassa",
         "target": "The minister’s world."
-      },
-      {
-        "id": "r-10",
-        "source": "YOUR NAME:",
-        "target": "REGISTRATION #"
-      },
-      {
-        "id": "r-11",
-        "source": "Pali",
-        "target": "English Translation"
-      },
-      {
-        "id": "r-12",
-        "source": "rājo",
-        "target": "king"
-      },
-      {
-        "id": "r-13",
-        "source": "devo",
-        "target": "god"
-      },
-      {
-        "id": "r-14",
-        "source": "gāmo",
-        "target": "village"
-      },
-      {
-        "id": "r-15",
-        "source": "1.",
-        "target": "rājo nisīdati"
-      },
-      {
-        "id": "r-16",
-        "source": "2.",
-        "target": "rājo gāmassa devo hoti"
       }
     ]
   },
   "tasks": [
     {
       "id": "t1",
-      "label": "1",
-      "prompt": "Solve the tasks in the Official Problem PDF and record your rules and translations here."
+      "label": "B1",
+      "prompt": "Translate the following English sentences into Pali:"
+    },
+    {
+      "id": "t2",
+      "label": "B1.1",
+      "prompt": "The minister asks the philosophers."
+    },
+    {
+      "id": "t3",
+      "label": "B1.2",
+      "prompt": "The philosopher sits down."
+    },
+    {
+      "id": "t4",
+      "label": "B1.3",
+      "prompt": "They sit down."
+    },
+    {
+      "id": "t5",
+      "label": "B2",
+      "prompt": "Translate the following into English, using the vocabulary given here in its dictionary form (which is the same as the subject form, without any suffixes): Pali English Translation rājo king devo god gāmo village"
+    },
+    {
+      "id": "t6",
+      "label": "B2.1",
+      "prompt": "rājo nisīdati"
+    },
+    {
+      "id": "t7",
+      "label": "B2.2",
+      "prompt": "rājo gāmassa devo hoti"
+    },
+    {
+      "id": "t8",
+      "label": "B3",
+      "prompt": "Translate the following into Pali, entering one letter in each box, ignoring the diacritics:"
+    },
+    {
+      "id": "t9",
+      "label": "B3.1",
+      "prompt": "The minister asks the kings."
+    },
+    {
+      "id": "t10",
+      "label": "B3.2",
+      "prompt": "The lay disciple’s village."
+    },
+    {
+      "id": "t11",
+      "label": "B3.3",
+      "prompt": "The meaning of the world is god."
     }
   ],
+  "round": "Problems",
+  "problem_number": "2",
   "pdf_url": "https://olimpicos.net/files/naclo/NACLO_2013_1_Q2.pdf",
   "solution_pdf_url": "https://olimpicos.net/files/naclo/NACLO_2013_1_S2.pdf"
 }

@@ -1,0 +1,210 @@
+{
+  "id": "uklo-archive-2022-r1-4-maltese",
+  "title": "Maltese",
+  "olympiad": "UKLO",
+  "year": 2022,
+  "language": "Maltese",
+  "type": "kibuzi",
+  "difficulty": "Intermediate",
+  "source_url": "https://www.uklo.org/past-exam-papers/",
+  "intro": "Problem 4. A Dog’s Breakfast (10 marks) Below are some sentences in the Maltese language, followed by their English translations:\n\nLanguage family: Afro-Asiatic, Semitic | Author: Michael Salter | UKLO official level/mean score: Foundation / Intermediate [58% // 79%]",
+  "corpus": {
+    "sourceLabel": "Maltese",
+    "targetLabel": "Translations (Scrambled)",
+    "sourceItems": [
+      {
+        "id": "s-1",
+        "text": "It-tifel ikanta l-kanzunetta."
+      },
+      {
+        "id": "s-2",
+        "text": "It-tifel ma jinsultax il-ġardinar."
+      },
+      {
+        "id": "s-3",
+        "text": "Il-kelb tat-tifel huwa imqareb."
+      },
+      {
+        "id": "s-4",
+        "text": "Il-ktieb tan-negozjant għani huwa maħmuġ."
+      },
+      {
+        "id": "s-5",
+        "text": "Il-kolazzjon tal-kelb huwa tajjeb."
+      },
+      {
+        "id": "s-6",
+        "text": "It-tifla tal-ġardinar jisma l-qattus imqareb."
+      },
+      {
+        "id": "s-7",
+        "text": "Is-sajjied żgħir jara l-ktieb."
+      },
+      {
+        "id": "s-8",
+        "text": "Il-kantant ma jismax it-tifla."
+      },
+      {
+        "id": "s-9",
+        "text": "Il-farm tal-bidwi huwa kbir."
+      }
+    ],
+    "targetItems": [
+      {
+        "id": "t-1",
+        "label": "A",
+        "text": "The boy sings the song."
+      },
+      {
+        "id": "t-2",
+        "label": "B",
+        "text": "The boy doesn't insult the gardener"
+      },
+      {
+        "id": "t-3",
+        "label": "C",
+        "text": "The boy's dog is naughty."
+      },
+      {
+        "id": "t-4",
+        "label": "D",
+        "text": "The rich merchant's book is dirty."
+      },
+      {
+        "id": "t-5",
+        "label": "E",
+        "text": "The dog's breakfast is good."
+      },
+      {
+        "id": "t-6",
+        "label": "F",
+        "text": "The gardener’s daughter hears the naughty cat."
+      },
+      {
+        "id": "t-7",
+        "label": "G",
+        "text": "The small fisherman sees the book."
+      },
+      {
+        "id": "t-8",
+        "label": "H",
+        "text": "The singer doesn’t hear the girl."
+      },
+      {
+        "id": "t-9",
+        "label": "I",
+        "text": "The farmer’s farm is big."
+      }
+    ]
+  },
+  "tasks": [
+    {
+      "id": "t1",
+      "label": "Q4.1",
+      "prompt": "Translate the following sentences into Maltese:"
+    },
+    {
+      "id": "t2",
+      "label": "Q4.1.a",
+      "prompt": "The girl’s book is small."
+    },
+    {
+      "id": "t3",
+      "label": "Q4.1.b",
+      "prompt": "The dirty dog doesn’t see the gardener’s son."
+    },
+    {
+      "id": "t4",
+      "label": "Q4.1.c",
+      "prompt": "The big farmer’s cat is good."
+    },
+    {
+      "id": "t5",
+      "label": "Q4.1.d",
+      "prompt": "The girl sees the rich boy’s breakfast."
+    },
+    {
+      "id": "t6",
+      "label": "Q4.2",
+      "prompt": "Below are ten more Maltese words, and their English translations on the right in random order."
+    },
+    {
+      "id": "t7",
+      "label": "7",
+      "prompt": "Determine the correct correspondences. Please write the corresponding roman numeral in the grey boxes."
+    },
+    {
+      "id": "t8",
+      "label": "Q4.2.a",
+      "prompt": "biedja"
+    },
+    {
+      "id": "t9",
+      "label": "Q4.2.i",
+      "prompt": "canine (adjective)"
+    },
+    {
+      "id": "t10",
+      "label": "Q4.2.b",
+      "prompt": "negozju"
+    },
+    {
+      "id": "t11",
+      "label": "Q4.2.c",
+      "prompt": "qtates"
+    },
+    {
+      "id": "t12",
+      "label": "Q4.2.d",
+      "prompt": "tjieba"
+    },
+    {
+      "id": "t13",
+      "label": "Q4.2.e",
+      "prompt": "kitba"
+    },
+    {
+      "id": "t14",
+      "label": "Q4.2.v",
+      "prompt": "vastness, immensity"
+    },
+    {
+      "id": "t15",
+      "label": "Q4.2.f",
+      "prompt": "sajd"
+    },
+    {
+      "id": "t16",
+      "label": "Q4.2.g",
+      "prompt": "għana"
+    },
+    {
+      "id": "t17",
+      "label": "Q4.2.h",
+      "prompt": "kbar (viii) business"
+    },
+    {
+      "id": "t18",
+      "label": "Q4.2.i",
+      "prompt": "ħmieġ"
+    },
+    {
+      "id": "t19",
+      "label": "Q4.2.j",
+      "prompt": "klieb"
+    },
+    {
+      "id": "t20",
+      "label": "Q4.2.x",
+      "prompt": "kitten"
+    }
+  ],
+  "round": "R1 · Foundation, Intermediate",
+  "problem_number": "4",
+  "pdf_url": "https://www.uklo.org/wp-content/uploads/2022/06/4_UKLO-2022-Maltese_A-Dogs-Breakfast_-Complete-Script.pdf",
+  "solution_pdf_url": "https://www.uklo.org/wp-content/uploads/2022/06/4_UKLO-2022-Maltese_A-Dogs-Breakfast_-Complete-Script.pdf",
+  "solution": {
+    "notes": "Your name:\n\n                 The UK Linguistics Olympiad 2022 - Round 1\n\nSolution and marking.\nScoring: (max 40)\n\n    •   Q4.1: 1 point per word or word-part in the right place; e.g. il-ktieb = two parts       [Max 30]\n           o Accept answers without hyphen, e.g. il ktieb\n    •   Q4.2: 1 per correct correspondence.                                                     [Max 10]\nQ 4.1\n\n (a) The girl’s book is small.                           Il-ktieb tat-tifla huwa żgħir.                    [6]\n\n (b) The dirty dog doesn’t see the gardener’s son.       Il-kelb maħmuġ ma jarax it-tifel tal-ġardinar. [9]\n\n (c) The big farmer’s cat is good.                       Il-qattus tal-bidwi kbir huwa tajjeb.             [7]\n\n (d) The girl sees the rich boy’s breakfast.             It-tifla jara l-kolazzjon tat-tifel għani.        [8]\n\n\n\nQ 4.2\n\n (a) biedja                                     vii        (i) canine (adjective)\n\n (b) negozju                                    viii       (ii) fishing\n\n (c) qtates                                     x          (iii) wealth\n\n (d) tjieba                                     ix         (iv) dirt, grime\n\n (e) kitba                                      vi         (v) vastness, immensity\n\n (f) sajd                                       ii         (vi) writing, literature\n\n (g) għana                                      iii        (vii) agriculture\n\n (h) kbar                                       v          (viii) business\n\n (i) ħmieġ                                      iv         (ix) virtue, goodness\n\n (j) klieb                                      i          (x) kitten\n\nYour name:\n\n                  The UK Linguistics Olympiad 2022 - Round 1\n\nCommentary\nDefinite Articles in Maltese\nThe definite article in Maltese (IL - the) changes spelling depending on whether the first letter of the next\nword is a sun letter or a moon letter (so called because of the first letters of the Arabic words for 'sun' and\n'moon'). If it is a sun letter, the sun letter is copied and replaces the l in il ( e.g. assimilating to iċ,id,\nin,ir,is,it,ix etc). If it is a moon letter, it maintains the original spelling il, and there is no change.\n\n Sun Letters                                               Moon Letters\n\n Ċ, D, N, R, S, T, X, Ż, Z                                 B,F,Ġ,G,Ħ,J,K,L,M,P,Q,V,W\n\n\n\n Examples from the question data                           Sun Letter Rule\n\n It-tifel                                                  IL > IT - TIFEL\n\n Is-sajjied                                                IL > IS - SAJJIED\n\n\n\nFrom IL to L’ (or generally the removal of i)\nIf the definite article comes after a word ending in a vowel, the I in IL is dropped. This also applies to\nassimilated articles ( IS > S’)\n\n Examples                                                  i Removal Rule\n\n jisma l-qattus (from the data)                            JISMA IL > L’ - QATTUS\n\n dak ir-raġel ra r-raġel (that man saw the man). [Extra    DAK IR-RAĠEL RA IR>R -RAĠEL\n example]\n\nWe also see this rule applied for words starting with vowels, and the letters għ, and h. In those cases, the\ndefinite article would just be L’ (since they would not be sun letters)\n\nYour name:\n\n                  The UK Linguistics Olympiad 2022 - Round 1\n\nLexical Content\nMaltese is derived from late medieval Sicilian Arabic. Here is a table showing the similarity between\nMaltese and Arabic.\n\n                            Siculo-Arabic               Arabic\n Maltese                                                                           English\n…",
+    "answers": {}
+  }
+}

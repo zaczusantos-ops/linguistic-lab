@@ -7,8 +7,6 @@
   "type": "rosetta",
   "difficulty": "Advanced",
   "source_url": "https://olimpicos.net/plo/#2020",
-  "round": "Junior and Senior",
-  "problem_number": "5",
   "intro": "Assignment 3: (8 marks) Translate the following Hindu-Arabic numerals to Bahinemo. When possible, give both the shorthand and the long form of the numbers in Bahinemo.\n\n(c) 81 – Aparna Gupte Here are some sentences in English and their corresponding Altaian5 translations6 : Altai is a Turkic language, spoken officially in the Altai Republic, Russia. a, o, y, ы are back/hard vowels and ӧ, ӱ, e, и are front/soft vowels. All other characters are consonants. Data has been simplified.",
   "corpus": {
     "sourceLabel": "Bahinemo",
@@ -95,49 +93,61 @@
     {
       "id": "t1",
       "label": "1",
-      "prompt": "Assignment 1: (8 marks) Translate the following English sentences to Altai:"
+      "prompt": "(8 marks) Translate the following English sentences to Altai:"
     },
     {
       "id": "t2",
-      "label": "a",
+      "label": "1.a",
       "prompt": "The mother found this book in the school."
     },
     {
       "id": "t3",
-      "label": "b",
+      "label": "1.b",
       "prompt": "We played on the mountain yesterday."
     },
     {
       "id": "t4",
-      "label": "c",
+      "label": "1.c",
       "prompt": "The boy fed a horse on the lawn."
     },
     {
       "id": "t5",
-      "label": "d",
-      "prompt": "You wrote a letter yesterday. Assignment 2: (8 marks) Translate the following Altaian sentences to English:"
+      "label": "1.d",
+      "prompt": "You wrote a letter yesterday."
     },
     {
       "id": "t6",
-      "label": "a",
-      "prompt": "oл oл самарады кычырды."
+      "label": "2",
+      "prompt": "(8 marks) Translate the following Altaian sentences to English:"
     },
     {
       "id": "t7",
-      "label": "b",
-      "prompt": "бала менди сакды."
+      "label": "2.a",
+      "prompt": "oл oл самарады кычырды."
     },
     {
       "id": "t8",
-      "label": "c",
-      "prompt": "oлор кече кӧлдe јӱсгeн."
+      "label": "2.b",
+      "prompt": "бала менди сакды."
     },
     {
       "id": "t9",
-      "label": "d",
-      "prompt": "мен кече школыпды баргaнм. Assignment 3: (4 marks) How are words or parts of words put together to form a valid Altaian sentence? What are their meanings and functions? – Aparna Gupte This is the end. We would like to hear your feedback about this exam! After the exam is over, please visit ?iiT,ffiBMvX++fTHQkykyDmMBQ`@722/# +F."
+      "label": "2.c",
+      "prompt": "oлор кече кӧлдe јӱсгeн."
+    },
+    {
+      "id": "t10",
+      "label": "2.d",
+      "prompt": "мен кече школыпды баргaнм."
+    },
+    {
+      "id": "t11",
+      "label": "3",
+      "prompt": "(4 marks) How are words or parts of words put together to form a valid Altaian sentence? What are their meanings and functions? – Aparna Gupte This is the end. We would like to hear your feedback about this exam! After the exam is over, please visit ?iiT,ffiBMvX++fTHQkykyDmMBQ`@722/# +F."
     }
   ],
+  "round": "Junior and Senior",
+  "problem_number": "5",
   "pdf_url": "https://olimpicos.net/files/plo/PLO_2020_Q5.pdf",
   "solution_pdf_url": "https://olimpicos.net/files/plo/PLO_2020_S5.pdf"
 }

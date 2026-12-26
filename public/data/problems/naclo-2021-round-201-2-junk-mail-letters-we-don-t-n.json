@@ -7,52 +7,42 @@
   "type": "rosetta",
   "difficulty": "Intermediate",
   "source_url": "https://olimpicos.net/naclo/#2021",
-  "round": "Problems",
-  "problem_number": "2",
-  "intro": "Recently, a group of researchers decided that the alphabet had too many letters. The letters could not fit conveniently on cell phone keyboards, there were too many options when filling in crosswords, and children were wasting time chanting all 26 letters in the alphabet song. Luckily, the researchers noticed that many letters were unnecessary. For example, p and b sound a lot alike, so they decided to replace every p with a b (while every b remained unchanged). For example, plug would be rewritten blug, but bug would stay written as bug. They continued this process until they narrowed down the alphabet to just 9 letters. This writing system was named “Duw Ulbubud,” and the media went wild. Here is one of the headlines that ran that day: WURDZ WULL BU ZBULLUD DUVVURUDDLU BUGUUZU UV “DUW ULBUBUD” The article ended with the following words: Vur buddur ur vur wurzu, du drudzvurbud ulbubud wull bugu wrududg luug lugu u buzzludg zubblu uv",
+  "intro": "Recently, a group of researchers decided that the alphabet had too many letters. The letters could not fit conveniently on cell phone keyboards, there were too many options when filling in crosswords, and children were wasting time chanting all 26 letters in the alphabet song. Luckily, the researchers noticed that many letters were unnecessary. For example, p and b sound a lot alike, so they decided to replace every p with a b (while every b remained unchanged). For example, plug would be rewritten blug, but bug would stay written as bug. They continued this process until they narrowed down the alphabet to just 9 letters. This writing system was named “Duw Ulbubud,” and the media went wild. Here is one of the headlines that ran that day: WURDZ WULL BU ZBULLUD DUVVURUDDLU BUGUUZU UV “DUW ULBUBUD” The article ended with the following words: Vur buddur ur vur wurzu, du drudzvurbud ulbubud wull bugu wrududg luug lugu u buzzludg zubblu uv ruddub luddurz. Wu zuzd uvu udu buzur gwuuzduud: uz ud zuzduvuud? Ugzbugd ludz uv gubbluuddz vrub buublu wu gruw ub wud du uld zuzdub.",
   "corpus": {
     "sourceLabel": "Duw Ulbubud",
-    "targetLabel": "English / Gloss",
+    "targetLabel": "English / Notes",
     "entries": [
       {
         "id": "r-1",
-        "source": "words:",
-        "target": "the:"
-      },
-      {
-        "id": "r-2",
-        "source": "fifth:",
-        "target": "squeaky:"
-      },
-      {
-        "id": "r-3",
-        "source": "jazz:",
-        "target": "bagpipes:"
-      },
-      {
-        "id": "r-4",
-        "source": "vertex:",
-        "target": "calming:"
-      },
-      {
-        "id": "r-5",
-        "source": "Title in Duw Ulbubud:",
-        "target": "Misinterpretation:"
-      },
-      {
-        "id": "r-6",
-        "source": "Fruit:",
-        "target": "Vegetable:"
+        "source": "(B) Junk Mail: Letters We Don’t Need (1/1) [10 Points]",
+        "target": ""
       }
     ]
   },
   "tasks": [
     {
       "id": "t1",
-      "label": "1",
-      "prompt": "Solve the tasks in the Official Problem PDF and record your rules and translations here."
+      "label": "B1",
+      "prompt": "Rewrite each of the following words in Duw Ulbubud: words: the: fifth: squeaky: jazz: bagpipes: vertex: calming:"
+    },
+    {
+      "id": "t2",
+      "label": "B2",
+      "prompt": "One major problem with Duw Ulbubud is ambiguity. For example, after Duw Ulbubud was adopted, many people grew up assuming that the book Moby Dick was about a young bird. How is Moby Dick written in Duw Ulbubud? What were people mistakenly interpreting this Duw Ulbubud title to mean? Title in Duw Ulbubud: Misinterpretation:"
+    },
+    {
+      "id": "t3",
+      "label": "B3",
+      "prompt": "TV shows began to use Duw Ulbubud’s ambiguity as a source of humor. In one show, the main character texted two friends a message that was intended to say, “Give me a minute.” But then one friend handed her a fruit, and the other handed her a vegetable. What was the fruit? What was the vegetable? Fruit: Vegetable:"
+    },
+    {
+      "id": "t4",
+      "label": "B4",
+      "prompt": "Although the writing system was initially called Duw Ulbubud, people quickly shifted to a new name, Zduvvu-Duzu Dulg, a name based on how the words sound when read aloud. What does Zduvvu-Duzu Dulg translate to? Translation of new name:"
     }
   ],
+  "round": "Problems",
+  "problem_number": "2",
   "pdf_url": "https://olimpicos.net/files/naclo/NACLO_2021_1_Q2.pdf",
   "solution_pdf_url": "https://olimpicos.net/files/naclo/NACLO_2021_1_S2.pdf"
 }

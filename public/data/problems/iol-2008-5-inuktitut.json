@@ -7,9 +7,7 @@
   "type": "rosetta",
   "difficulty": "Olympiad",
   "source_url": "https://olimpicos.net/iol/#2008",
-  "round": "Individual Contest",
-  "problem_number": "5",
-  "intro": "Problem #5 (20 points). The following are sentences in Inuktitut and their English transla- tions:",
+  "intro": "Problems for the Individual Contest\n\nProblem #5 (20 points). The following are sentences in Inuktitut and their English transla- tions:",
   "corpus": {
     "sourceLabel": "Inuktitut",
     "targetLabel": "English / Gloss",
@@ -140,9 +138,11 @@
     {
       "id": "t13",
       "label": "23",
-      "prompt": "Your dog hurt a teacher. NB: Inuktitut (Canadian Inuit) belongs to the Eskimo-Aleut family of languages. It is spoken by approx. 35 000 people in the northern part of Canada. The letter r denotes a ‘Parisian’ r (pronounced far back in the mouth), and q stands for a k-like sound made in the same place. A shaman is a priest, sorcerer and healer in some cultures.          —Bozhidar Bozhanov Editors: Alexander Berdichevsky, Bozhidar Bozhanov, Svetlana Burlak, Ivan Derzhanski"
+      "prompt": "Your dog hurt a teacher. NB: Inuktitut (Canadian Inuit) belongs to the Eskimo-Aleut family of languages. It is spoken by approx. 35 000 people in the northern part of Canada. The letter r denotes a ‘Parisian’ r (pronounced far back in the mouth), and q stands for a k-like sound made in the same place. A shaman is a priest, sorcerer and healer in some cultures. —Bozhidar Bozhanov Editors: Alexander Berdichevsky, Bozhidar Bozhanov, Svetlana Burlak, Ivan Derzhanski"
     }
   ],
+  "round": "Individual Contest",
+  "problem_number": "5",
   "pdf_url": "https://olimpicos.net/files/iol/IOL_2008_Q1-5.pdf",
   "solution_pdf_url": "https://olimpicos.net/files/iol/IOL_2008_S1-5.pdf"
 }

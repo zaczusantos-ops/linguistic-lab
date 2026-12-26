@@ -7,9 +7,7 @@
   "type": "rosetta",
   "difficulty": "Intermediate",
   "source_url": "https://olimpicos.net/naclo/#2018",
-  "round": "Problems",
-  "problem_number": "4",
-  "intro": "Your job as a linguist in the space federation is to translate between languages for the international team aboard the U.S.S. Enterprise. One day, you see some words flashing on your switchboard: “Houston, we have a problem. Houston, we have a problem.” “The Klingons?” you ask. “Roger that. Klag is frantic. He won’t go back to the Pagh until we answer him,” came the reply. “Copy. We are working on it. We will report back ASAP,” you respond. You know that the Klingons are grammarians, so you must make sure that you accurately translate your mes- sage into the Klingon language to avoid upsetting them further. You think back to the last time you had to translate something. In that case, you needed to translate the Turkish sentence bir kız bir kitap okudu into English. First you looked up all of the Turkish words: By replacing each Turkish word with its English equivalent, you got the translation a girl a book read...which didn’t seem quite right. Luckily, at that point your boss came over. (Your boss is very wise, as are all linguists,",
+  "intro": "Your job as a linguist in the space federation is to translate between languages for the international team aboard the U.S.S. Enterprise. One day, you see some words flashing on your switchboard: “Houston, we have a problem. Houston, we have a problem.” “The Klingons?” you ask. “Roger that. Klag is frantic. He won’t go back to the Pagh until we answer him,” came the reply. “Copy. We are working on it. We will report back ASAP,” you respond. You know that the Klingons are grammarians, so you must make sure that you accurately translate your mes- sage into the Klingon language to avoid upsetting them further. You think back to the last time you had to translate something. In that case, you needed to translate the Turkish sentence bir kız bir kitap okudu into English. First you looked up all of the Turkish words: By replacing each Turkish word with its English equivalent, you got the translation a girl a book read...which didn’t seem quite right. Luckily, at that point your boss came over. (Your boss is very wise, as are all linguists, especially those who organize linguistics Olympiads). She told you that you can’t just translate Turkish to Eng- lish word-for-word because Turkish and English use different word orders. She then handed you a file of Syn-",
   "corpus": {
     "sourceLabel": "Intergalactic Grammars",
     "targetLabel": "English / Gloss",
@@ -38,16 +36,6 @@
         "id": "r-5",
         "source": "okudu",
         "target": "read"
-      },
-      {
-        "id": "r-6",
-        "source": "NP → <bir kedi , saka>",
-        "target": "b. nanenjika saka sokatra"
-      },
-      {
-        "id": "r-7",
-        "source": "V → < kovaladı, nanenjika >",
-        "target": "d. nihinana saka sokatra"
       }
     ]
   },
@@ -55,9 +43,66 @@
     {
       "id": "t1",
       "label": "1",
-      "prompt": "Solve the tasks in the Official Problem PDF and record your rules and translations here."
+      "prompt": "translate in the other direction, for example to translate a turtle saw a cat as bir kaplumbağa bir kedi gördü."
+    },
+    {
+      "id": "t2",
+      "label": "D1",
+      "prompt": "Using only words in the <English, Turkish> SCFG presented above,"
+    },
+    {
+      "id": "t3",
+      "label": "D1.a",
+      "prompt": "Write an English sentence that is exactly 20 letters long (excluding spaces and punctuation)."
+    },
+    {
+      "id": "t4",
+      "label": "D1.b",
+      "prompt": "Translate your sentence into Turkish."
+    },
+    {
+      "id": "t5",
+      "label": "D2",
+      "prompt": "Before you can answer the Klingons, you have to clarify something between the members on board the U.S.S. Enterprise. You have already translated something that Elif, who speaks Turkish, told Tovo, who speaks Malagasy, using the Turkish-Malagasy SCFG below on the left. The Malagasy sentences you generated are shown in the table on the right. Now, you need to translate the sentences for Elisabeth, who speaks English."
+    },
+    {
+      "id": "t6",
+      "label": "6",
+      "prompt": "Write the English translations of the following Malagasy sentences. <Turkish, Malagasy> SCFG S → <NP VP, VP NP > Malagasy English translation: VP → <NP V, V NP >"
+    },
+    {
+      "id": "t7",
+      "label": "D2.a",
+      "prompt": "nahita sokatra saka NP → <bir kaplumbağa, sokatra> NP → <bir kedi , saka> b. nanenjika saka sokatra V → < gördü¸ nahita>"
+    },
+    {
+      "id": "t8",
+      "label": "D2.c",
+      "prompt": "nanaikitra saka sokatra V → < ısırdı, nanaikitra > V → < kovaladı, nanenjika > d. nihinana saka sokatra V → < yedi, nihinana >"
+    },
+    {
+      "id": "t9",
+      "label": "D3",
+      "prompt": "You should probably get around to answering Klag, who is by now even more irate than before because you’ve spent so much time reminiscing about Turkish and Malagasy. Use the SCFG for English to Klingon (on the next page) to translate the following sentences into Klingon. Write your answers next to the associated letters in the answer spaces."
+    },
+    {
+      "id": "t10",
+      "label": "D3.a",
+      "prompt": "The pet bites."
+    },
+    {
+      "id": "t11",
+      "label": "D3.b",
+      "prompt": "The U.S.S. Enterprise will battle the Klingons."
+    },
+    {
+      "id": "t12",
+      "label": "D3.c",
+      "prompt": "The leaders know that the Klingons know that the commander learned that a spy saw that the Klingons have a pet. a. b. c. <English, Klingon> SCFG S → <NP VP, VP NP> S → <Comp S, S Comp> VP → <V NP, NP V > VP → <V S, S V> VP → <bites, chop> Comp → <that, ’e’> NP → <the commander, la’> NP → <the Klingons, tlhInganpu’> NP → <the leaders, DevwI’pu’> NP → <a pet, Saj> NP → <the pet, Saj> NP → <a spy, ghoqwI’> NP → <the U.S.S. Enterprise, 'ejDo' 'entepray'> V → <have, lughaj>"
     }
   ],
+  "round": "Problems",
+  "problem_number": "4",
   "pdf_url": "https://olimpicos.net/files/naclo/NACLO_2018_1_Q4.pdf",
   "solution_pdf_url": "https://olimpicos.net/files/naclo/NACLO_2018_1_S4.pdf"
 }

@@ -7,9 +7,7 @@
   "type": "rosetta",
   "difficulty": "Intermediate",
   "source_url": "https://olimpicos.net/naclo/#2015",
-  "round": "Problems",
-  "problem_number": "1",
-  "intro": "Danish, spoken in Denmark, and Swedish, spoken in Sweden, are closely related languages. This means that they have many similarities. The English words the and a are called articles. The is called a ‘definite article’ and a is called an ‘indefinite ar- ticle’. Read the Danish and Swedish phrases below, and look for patterns, similarities and differences. In particular, look at how articles are used. Then complete the exercise below; write your answers in the Answer Sheets. A1. Which of these phrases are Danish and which are Swedish? Write a ’D’ for Danish or as ’S’ for Swedish. a.       b.        c.          d.               e.    f.         g.       h.",
+  "intro": "Danish, spoken in Denmark, and Swedish, spoken in Sweden, are closely related languages. This means that they have many similarities.\n\nThe English words the and a are called articles. The is called a ‘definite article’ and a is called an ‘indefinite ar- ticle’.\n\nRead the Danish and Swedish phrases below, and look for patterns, similarities and differences. In particular, look at how articles are used. Then complete the exercise below; write your answers in the Answer Sheets.",
   "corpus": {
     "sourceLabel": "The Big Dog and the Young Man",
     "targetLabel": "English / Gloss",
@@ -54,10 +52,52 @@
   "tasks": [
     {
       "id": "t1",
-      "label": "1",
-      "prompt": "Solve the tasks in the Official Problem PDF and record your rules and translations here."
+      "label": "A1",
+      "prompt": "Which of these phrases are Danish and which are Swedish? Write a ’D’ for Danish or as ’S’ for Swedish."
+    },
+    {
+      "id": "t2",
+      "label": "A1.a",
+      "prompt": "en mand a man"
+    },
+    {
+      "id": "t3",
+      "label": "A1.b",
+      "prompt": "en ung man a young man"
+    },
+    {
+      "id": "t4",
+      "label": "A1.c",
+      "prompt": "manden the man"
+    },
+    {
+      "id": "t5",
+      "label": "A1.d",
+      "prompt": "en ung mand a young man"
+    },
+    {
+      "id": "t6",
+      "label": "A1.e",
+      "prompt": "den unge mand the young man"
+    },
+    {
+      "id": "t7",
+      "label": "A1.f",
+      "prompt": "mannen the man"
+    },
+    {
+      "id": "t8",
+      "label": "A1.g",
+      "prompt": "den unge mannen the young man"
+    },
+    {
+      "id": "t9",
+      "label": "A1.h",
+      "prompt": "en man a man"
     }
   ],
+  "round": "Problems",
+  "problem_number": "1",
   "pdf_url": "https://olimpicos.net/files/naclo/NACLO_2015_1_Q1.pdf",
   "solution_pdf_url": "https://olimpicos.net/files/naclo/NACLO_2015_1_S1.pdf"
 }

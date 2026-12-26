@@ -1,0 +1,103 @@
+{
+  "id": "uklo-archive-2016-r1-3-irish",
+  "title": "Irish",
+  "olympiad": "UKLO",
+  "year": 2016,
+  "language": "Irish",
+  "type": "rosetta",
+  "difficulty": "Foundation",
+  "source_url": "https://www.uklo.org/past-exam-papers/",
+  "intro": "Problem 3. Watsonium (10 marks) Or: Eilimintach mo Watson daor (Elementary my dear Watson)\n\nIrish (or “Gaeilge”) is a language spoken by roughly 1.3 million people in Ireland. The earliest examples of written Irish date from the fourth century, but this problem is about modern Irish, which includes foreign loan words based on Latin, Greek or English. The Irish spelling of a loan word follows the pronunciation rather than the spelling of the original.\n\nThe table below shows the Irish names for some of the chemical elements, together with the English names for the same elements. In spite of the different spellings, the Irish words have similar pronunciations to the corresponding English words. The acute accent on a vowel (e.g. é) shows that it is long. Just in case you’re not familiar with the English names and their pronunciation, where ‘e’, ‘o’ and ‘u’ are underlined they have a pronunciation like the ‘ee’ in feet, the ‘o’ in rope and snore and the ‘u’ in rule. The ending ium on English words is always pronounced as in medium.\n\nLanguage family: Indo-European, Celtic | Author: Jane D'Altuin and Harold Somers | UKLO official level/mean score: Breakthrough / Foundation [25% // 48%]",
+  "corpus": {
+    "sourceLabel": "Irish",
+    "targetLabel": "English / Gloss",
+    "entries": [
+      {
+        "id": "r-1",
+        "source": "English",
+        "target": "Irish"
+      },
+      {
+        "id": "r-2",
+        "source": "English",
+        "target": "Irish"
+      },
+      {
+        "id": "r-3",
+        "source": "Beryllium",
+        "target": "Beiriliam"
+      },
+      {
+        "id": "r-4",
+        "source": "Magnesium",
+        "target": "Maignéisiam"
+      },
+      {
+        "id": "r-5",
+        "source": "Carbon",
+        "target": "Carbón"
+      },
+      {
+        "id": "r-6",
+        "source": "Polonium",
+        "target": "Polóiniam"
+      },
+      {
+        "id": "r-7",
+        "source": "Chlorine",
+        "target": "Clóirín"
+      },
+      {
+        "id": "r-8",
+        "source": "Promethium",
+        "target": "Próiméitiam"
+      },
+      {
+        "id": "r-9",
+        "source": "Cobalt",
+        "target": "Cóbalt"
+      },
+      {
+        "id": "r-10",
+        "source": "Thulium",
+        "target": "Túiliam"
+      },
+      {
+        "id": "r-11",
+        "source": "Helium",
+        "target": "Héiliam"
+      }
+    ]
+  },
+  "tasks": [
+    {
+      "id": "t1",
+      "label": "3.1.",
+      "prompt": "What would you expect the Irish names for the following elements to be? Americium Rhenium Boron Ruthenium Bromine Sodium Osmium Ytterbium (‘itter...’) Potassium"
+    },
+    {
+      "id": "t2",
+      "label": "3.2.",
+      "prompt": "What do you think the English names for the following elements are? (Don’t worry if you don’t know many chemical elements – just guess! The Irish words don’t all follow the rules you’ve just discovered.) Ocsaigin Mearcair Fosfar Cailciam Iarann Luaidhe"
+    },
+    {
+      "id": "t3",
+      "label": "3.2..3.",
+      "prompt": "Watsonium (10 marks) Or: Eilimintach mo Watson daor (Elementary my dear Watson) Irish (or “Gaeilge”) is a language spoken by roughly 1.3 million people in Ireland. The earliest examples of written Irish date from the fourth century, but this problem is about modern Irish, which includes foreign loan words based on Latin, Greek or English. The Irish spelling of a loan word follows the pronunciation rather than the spelling of the original. The table below shows the Irish names for some of the chemical elements, together with the English"
+    },
+    {
+      "id": "t4",
+      "label": "3.1.",
+      "prompt": "What would you expect the Irish names for the following elements to be? Americium Aimeiriciam Rhenium Réiniam Boron Bórón Ruthenium Ruitéiniam Bromine Bróimín Sodium Sóidiam Osmium Oismiam Ytterbium (‘itter...’) Itéirbiam Potassium Potaisiam"
+    },
+    {
+      "id": "t5",
+      "label": "3.2.",
+      "prompt": "What do you think the English names for the following elements are? (Don’t worry if you don’t know many chemical elements – just guess! The Irish words don’t all follow the rules you’ve just discovered.) oxygen Ocsaigin mercury Mearcair phosphorus Fosfar calcium Cailciam iron Iarann lead Luaidhe"
+    }
+  ],
+  "round": "R1 · Breakthrough, Foundation",
+  "problem_number": "3",
+  "pdf_url": "https://www.uklo.org/wp-content/uploads/2022/05/2016_3.-Watsonium.pdf",
+  "solution_pdf_url": "https://www.uklo.org/wp-content/uploads/2022/05/2016_3.-Watsonium.pdf"
+}

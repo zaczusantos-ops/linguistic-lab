@@ -7,9 +7,7 @@
   "type": "rosetta",
   "difficulty": "Intermediate",
   "source_url": "https://olimpicos.net/onling/#2023",
-  "round": "Problems",
-  "problem_number": "4",
-  "intro": "OnLing 2023 (Problems) — Problem 4: Tlapanec.\n\nOpen the Official Problem PDF above to inspect any diagrams, scripts, or full formatting.",
+  "intro": "OnLing 2023 — Problem 4: Tlapanec\n\nOnLing 2023 publishes its official analysis booklet for Tlapanec. Work through the language system and use Reveal All Answers in the Tasks panel to compare with the official solution.",
   "corpus": {
     "sourceLabel": "Tlapanec",
     "targetLabel": "English / Notes",
@@ -18,9 +16,20 @@
   "tasks": [
     {
       "id": "t1",
-      "label": "1",
-      "prompt": "Solve the tasks in the Official Problem PDF and record your rules and translations here."
+      "label": "1.",
+      "prompt": "Analyze the grammatical/phonological system of Tlapanec and formulate the governing rules."
+    },
+    {
+      "id": "t2",
+      "label": "2.",
+      "prompt": "Verify your predictions against the official OnLing 2023 solution notes."
     }
   ],
-  "solution_pdf_url": "https://olimpicos.net/files/onling/OnLing_2023_S1-4.pdf"
+  "round": "Problems",
+  "problem_number": "4",
+  "solution_pdf_url": "https://olimpicos.net/files/onling/OnLing_2023_S1-4.pdf",
+  "solution": {
+    "notes": "4. Tlapanec\n\n                                              XA              XB\n\n                                    1                    emba-mo\n\n                                    2        ajma        ijma-mo\n\n                                    3        ajsu         isu-mu\n\n                                    4        ajku        ijku-mu\n\n                                    5                  wisu\n\n                                    6                 majŋu\n\n                                    7                  juan\n\n                                    8               miŋgiyun\n\n                                    9               mijna-guwa\n\n                        10 + X            guwa-XB                    1≤X≤4\n\n                        15 + X         guwa-nisu XB                  1≤X≤4\n\n                        50 + X         ajku-rumi XB                  1≤X≤9\n\n\n\n                                 20X                                 +Y\n\n                                                                Y < 10 → YB\n                       X = 1 → mba-skiyun\n                                                    Y=10 + α → guwa-αB (1 ≤ α ≤ 4)\n                     X > 1 → mba-X*A-skiyun\n                                                    Y=10 + β → guwa βB (5 ≤ β ≤ 9)\n\n        X*A: if XA starts with a vowel, it is deleted.\n\n(a):\n\n                          1 13 × 4 = 52                         6    12 × 3 = 36\n\n                          2 9 × 2 = 18                          7    4 × 4 = 16\n\n                          3 21 + 17 = 38                        8    33 + 11 = 44\n\n                          4 3! = 6                              9    25 + 10 = 35\n\n                          5 29 × 3 = 87                         10   30 × 2 = 60\n\n\n\n (b):                                                    (c):\n               A guwa-emba-mo                                   19 guwa-nisu ijku-mu\n\n               B guwa                                           53 ajku-rumi isu-mu\n\n               C mba-skiyun guwa                                69 mba-jsu-skiyun mijna-guwa\n\n                                                                77 mba-jsu-skiyun guwa juan\n\n                                                                88 mba-jku-skiyun miŋgiyun\n\n\nGrading\n   •    Task (a): 0.5 points are awarded for each correct answer; 0.25 points are awarded for each\n        answer that contains 1 mistake. No points are deduced for any change in the order of\n        writing the equality. However, the terms and operations on each side of the equation should\n        be identical to those in the problem.\n   •    Task (b), A and C: 1.5 point each are awarded for correct answers; 0.5 point each are\n        awarded for an answer containing 1 mistake.\n   •    Task (b), B: 1 point is awarded for the correct answer.\n   •    Task (c): 19, 53 and 88 are worth 2 points each, 77 and 69 are worth 2.5 points each; 1 point\n        is subtracted for each mistake; the minimum score for each numeral is 0.\n   •    An error is a wrong, misplaced, missing or superfluous morpheme.",
+    "answers": {}
+  }
 }

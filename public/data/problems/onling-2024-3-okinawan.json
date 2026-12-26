@@ -7,9 +7,7 @@
   "type": "rosetta",
   "difficulty": "Intermediate",
   "source_url": "https://olimpicos.net/onling/#2024",
-  "round": "Problems",
-  "problem_number": "3",
-  "intro": "OnLing 2024 (Problems) — Problem 3: Okinawan.\n\nOpen the Official Problem PDF above to inspect any diagrams, scripts, or full formatting.",
+  "intro": "OnLing 2024 — Problem 3: Okinawan\n\nOnLing 2024 publishes its official analysis booklet for Okinawan. Work through the language system and use Reveal All Answers in the Tasks panel to compare with the official solution.",
   "corpus": {
     "sourceLabel": "Okinawan",
     "targetLabel": "English / Notes",
@@ -18,9 +16,20 @@
   "tasks": [
     {
       "id": "t1",
-      "label": "1",
-      "prompt": "Solve the tasks in the Official Problem PDF and record your rules and translations here."
+      "label": "1.",
+      "prompt": "Analyze the grammatical/phonological system of Okinawan and formulate the governing rules."
+    },
+    {
+      "id": "t2",
+      "label": "2.",
+      "prompt": "Verify your predictions against the official OnLing 2024 solution notes."
     }
   ],
-  "solution_pdf_url": "https://olimpicos.net/files/onling/OnLing_2024_S1-4.pdf"
+  "round": "Problems",
+  "problem_number": "3",
+  "solution_pdf_url": "https://olimpicos.net/files/onling/OnLing_2024_S1-4.pdf",
+  "solution": {
+    "notes": "3. Okinawan\n\nWord order:\n\n           S     O     V\n\n  TS             O     V\n\n  TO       S           V\n\nS = subject, O = Object, TS = Topicalised subject, TO = Topicalised object, V = Verb.\n\nNoun structure: Root – Case – Focus.\n\n           Case: nominative = -nu, topic = -V\n\n           Focus: before negative verb = -V, focus = -du\n\n                     {a, i, u} + V ⇒ {aa, ee, oo}\n\nVerb suffixes:\n\n                                                    With focus     Without focus\n                                    Present            -ju-ru            -ju-n\n                                    Past               -ja-ru            -ja-n\n                                    Negative                             -an\n\n{k, g} + j > {c, z}\n\n(a):\n\n       7       As for the decoction, *the merchant* poured it.          sinjakoo ʔacoodunudu çizaru\n       8       As for this thing, it does not pour the oil.             kuree ʔandaa çigan\n\n(b):\n\n       9        hwahwaa sinjakoo takan              As for the mother, she does not cook the decoction.\n       10       ʔandaa kurinu tacan                 As for the oil, this thing cooked it.\n       11       ʔacoodoo riicidu ncuru              As for the merchant, he peels *the lychee*.\n\n(c):\n\n  12       The person made the decoction.                                        Qcunu sinjaku hazan\n  13       As for the traditional doctor, he does not stir the poison.           ʔucinaaʔisjaa dukoo kigan\n  14       As for the rice plant, *the snake* stirred it.                        ʔnnee hwiibunudu kizaru\n  15       As for the merchant, he does not poke the rice plant.                 ʔacoodoo ʔnnee çiçikan",
+    "answers": {}
+  }
 }

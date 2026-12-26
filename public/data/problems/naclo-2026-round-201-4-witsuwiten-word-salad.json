@@ -7,9 +7,7 @@
   "type": "rosetta",
   "difficulty": "Intermediate",
   "source_url": "https://olimpicos.net/naclo/#2026",
-  "round": "Problems",
-  "problem_number": "4",
-  "intro": "Witsuwitʼen is a language spoken by around 3,500 people in British Columbia, Canada. Here are some sentences in Witsuwitʼen and their English translations. It may be helpful to know that c’, dz, gh, kw, k’, lh, ts, t’, y, and ’ are consonants, while ë and ï are vowels. turnip c’it’an tsïlhghis yini’alh — He’s eating a head of lettuce. rhubarb hazelnuts cornflakes D1. For each of the following Witsuwit’en sentences, fill in the circle next to the word that completes it: (1)   lemidec nïlhtiz       hildïlh    nildïlh      yini’alh    yi’alh — He’s eating mashed potatoes. (2)      lemidec st’ë       hildïlh    nildïlh      yini’alh    yi’alh — He’s eating french fries. (3)      lemidec sigï       hildïlh    nildïlh      yini’alh    yi’alh — He’s eating a potato chip.",
+  "intro": "Witsuwitʼen is a language spoken by around 3,500 people in British Columbia, Canada. Here are some sentences in Witsuwitʼen and their English translations. It may be helpful to know that c’, dz, gh, kw, k’, lh, ts, t’, y, and ’ are consonants, while ë and ï are vowels. turnip c’it’an tsïlhghis yini’alh — He’s eating a head of lettuce. rhubarb hazelnuts cornflakes",
   "corpus": {
     "sourceLabel": "Witsuwit",
     "targetLabel": "English / Gloss",
@@ -89,10 +87,62 @@
   "tasks": [
     {
       "id": "t1",
+      "label": "D1",
+      "prompt": "For each of the following Witsuwit’en sentences, fill in the circle next to the word that completes it:"
+    },
+    {
+      "id": "t2",
       "label": "1",
-      "prompt": "Solve the tasks in the Official Problem PDF and record your rules and translations here."
+      "prompt": "lemidec nïlhtiz hildïlh nildïlh yini’alh yi’alh — He’s eating mashed potatoes."
+    },
+    {
+      "id": "t3",
+      "label": "2",
+      "prompt": "lemidec st’ë hildïlh nildïlh yini’alh yi’alh — He’s eating french fries."
+    },
+    {
+      "id": "t4",
+      "label": "3",
+      "prompt": "lemidec sigï hildïlh nildïlh yini’alh yi’alh — He’s eating a potato chip."
+    },
+    {
+      "id": "t5",
+      "label": "4",
+      "prompt": "gus hildïlh nildïlh yini’alh yi’alh — He’s eating stalks of rhubarb."
+    },
+    {
+      "id": "t6",
+      "label": "5",
+      "prompt": "c’itsiy dïnïltiz hildïlh nildïlh yini’alh yi’alh — He’s eating sausages."
+    },
+    {
+      "id": "t7",
+      "label": "6",
+      "prompt": "lhës sigï hildïlh nildïlh yini’alh yi’alh — He’s eating a cracker."
+    },
+    {
+      "id": "t8",
+      "label": "7",
+      "prompt": "sniw hildïlh nildïlh yini’alh yi’alh — He’s eating cherries."
+    },
+    {
+      "id": "t9",
+      "label": "8",
+      "prompt": "tsalic këkwin’ hildïlh nildïlh yini’alh yi’alh — He’s eating a hazelnut."
+    },
+    {
+      "id": "t10",
+      "label": "9",
+      "prompt": "mï’o hildïlh nildïlh yini’alh yi’alh — He’s eating cranberries."
+    },
+    {
+      "id": "t11",
+      "label": "10",
+      "prompt": "tselh ghïl hildïlh nildïlh yini’alh yi’alh — He’s eating a tomato."
     }
   ],
+  "round": "Problems",
+  "problem_number": "4",
   "pdf_url": "https://olimpicos.net/files/naclo/NACLO_2026_1_Q4.pdf",
   "solution_pdf_url": "https://olimpicos.net/files/naclo/NACLO_2026_1_S4.pdf"
 }

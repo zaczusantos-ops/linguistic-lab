@@ -7,9 +7,7 @@
   "type": "rosetta",
   "difficulty": "Intermediate",
   "source_url": "https://olimpicos.net/naclo/#2015",
-  "round": "Problems",
-  "problem_number": "13",
-  "intro": "Computing devices are limited by their available memory. One can, however, use clever methods to reduce the amount of memory needed to store a text. If one word is already represented in memory, then a similar word can be represented compactly by recording only the differences from the original word. The German word for \"house\" is \"Haus\". German has multiple ways to say \"the house\" depending on the syn- tactic role (case) it plays in the sentence. \"Das Haus\" is used as the subject or direct object of a sentence (nominative or accusative case): \"Das Haus ist grün\" (The house is green) or \"Tom liebt das Haus\" (Tom loves the house). \"Des Hauses\" is used for possessives (genitive case) as in \"Des Hauses Tür\" (the house's door). \"Dem Haus\" (dative case) is used with indirect objects and some locations as in \"auf dem Haus\" (on the house). In this puzzle, we will just be concerned with the noun Haus itself, not with the articles (das, dem, des). The table below shows the singular and plural forms of Haus in each syntactic role (case). For a computer to remember all of these forms, it must efficiently encode them. To do so, we will encode each of the words in the set based on either an already-encoded word in the set or the empty word, along",
+  "intro": "Computing devices are limited by their available memory. One can, however, use clever methods to reduce the amount of memory needed to store a text. If one word is already represented in memory, then a similar word can be represented compactly by recording only the differences from the original word.\n\nThe German word for \"house\" is \"Haus\". German has multiple ways to say \"the house\" depending on the syn- tactic role (case) it plays in the sentence. \"Das Haus\" is used as the subject or direct object of a sentence (nominative or accusative case): \"Das Haus ist grün\" (The house is green) or \"Tom liebt das Haus\" (Tom loves the house). \"Des Hauses\" is used for possessives (genitive case) as in \"Des Hauses Tür\" (the house's door). \"Dem Haus\" (dative case) is used with indirect objects and some locations as in \"auf dem Haus\" (on the house). In this puzzle, we will just be concerned with the noun Haus itself, not with the articles (das, dem, des). The table below shows the singular and plural forms of Haus in each syntactic role (case). For a computer to remember all of these forms, it must efficiently encode them. To do so, we will encode each of the words in the set based on either an already-encoded word in the set or the empty word, along with a series of changes. The changes specify letters to add or remove, and are the shortest description pos-",
   "corpus": {
     "sourceLabel": "Minimum Spelling Trees",
     "targetLabel": "English / Gloss",
@@ -44,10 +42,27 @@
   "tasks": [
     {
       "id": "t1",
-      "label": "1",
-      "prompt": "Solve the tasks in the Official Problem PDF and record your rules and translations here."
+      "label": "M1",
+      "prompt": "What is the least costly way of encoding the words \"Haus\", \"Hauses\", \"Häuser\", and \"Häusern\"? What is its cost? Cost:"
+    },
+    {
+      "id": "t2",
+      "label": "M2",
+      "prompt": "What is the least costly way of encoding all of these words as well as the archaic form \"Hause\"? What is its cost? Cost:"
+    },
+    {
+      "id": "t3",
+      "label": "M3",
+      "prompt": "There can be several ways to encode the same set of words. Two ways to encode a set of words are considered different if any word in the set is encoded based on different words in the two ways. For exam- ple, if the set of words is {A, B, C}, one way to encode C is based on A and another way to encode C is based on B. Because C is encoded based on different words, these two ways are different. How many differ- ent ways are there to encode the five forms of Haus with a cost less than 12?"
+    },
+    {
+      "id": "t4",
+      "label": "M4",
+      "prompt": "A computer manufacturer just figured out that it will make more money if more memory is required! They ask you: what's the greatest cost encoding of the five forms of Haus? What is its cost? Cost:"
     }
   ],
+  "round": "Problems",
+  "problem_number": "13",
   "pdf_url": "https://olimpicos.net/files/naclo/NACLO_2015_2_Q13.pdf",
   "solution_pdf_url": "https://olimpicos.net/files/naclo/NACLO_2015_2_S13.pdf"
 }

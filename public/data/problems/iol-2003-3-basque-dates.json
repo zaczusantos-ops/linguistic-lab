@@ -7,21 +7,21 @@
   "type": "rosetta",
   "difficulty": "Olympiad",
   "source_url": "https://olimpicos.net/iol/#2003",
-  "round": "Individual Contest",
-  "problem_number": "3",
-  "intro": "IOL 2003 (Individual Contest) — Problem 3: Basque Dates.\n\nOpen the Official Problem PDF above to inspect any diagrams, scripts, or full formatting.",
+  "intro": "IOL 2003 (Individual Contest) — Basque Dates.\n\nThe original PDF for this archival problem uses scanned imagery or non-Unicode font encoding. Use the Problem PDF button above to inspect the original sheet while recording your glossary, rules, and answers here.",
   "corpus": {
     "sourceLabel": "Basque Dates",
-    "targetLabel": "English / Notes",
+    "targetLabel": "English / Gloss",
     "entries": []
   },
   "tasks": [
     {
       "id": "t1",
       "label": "1",
-      "prompt": "Solve the tasks in the Official Problem PDF and record your rules and translations here."
+      "prompt": "Refer to the archival Problem PDF (Basque Dates) and enter your full translation, correspondence, or rules here."
     }
   ],
+  "round": "Individual Contest",
+  "problem_number": "3",
   "pdf_url": "https://olimpicos.net/files/iol/IOL_2003_Q1-5.pdf",
   "solution_pdf_url": "https://olimpicos.net/files/iol/IOL_2003_S1-5.pdf"
 }

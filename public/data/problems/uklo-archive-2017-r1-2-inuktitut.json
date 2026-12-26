@@ -1,0 +1,87 @@
+{
+  "id": "uklo-archive-2017-r1-2-inuktitut",
+  "title": "Inuktitut",
+  "olympiad": "UKLO",
+  "year": 2017,
+  "language": "Inuktitut",
+  "type": "rosetta",
+  "difficulty": "Foundation",
+  "source_url": "https://www.uklo.org/past-exam-papers/",
+  "intro": "Problem 2. Inuit writing (5 marks) Inuktitut is a language spoken by the Inuit people in the north of Canada which has an interesting writing system that was invented by missionaries in the nineteenth century. As you will see from the examples, each character tends to stand for a syllable rather than for a single consonant or vowel sound.\n\nThe table shows some names, including some Inuit mythical creatures, and a few familiar words that we have borrowed. Your task is to fill the empty cells. (A cell with a line through it counts as full.) If this is impossible, give a brief explanation (e.g. ‘No X’, if it’s impossible because you need an X and there isn’t one). ‘q’ is a k-like sound that we don’t use.\n\nInuktitut           sounds          meaning        Inuktitut            sounds            meaning ᒥᑭ                  miki            ‘Mickey’       ᐃᓄᒃᑎᑐᑦ               inuktitut         ‘Inuktitut’ ᓴᕋ                  sara            ‘Sarah’        ᐃᓄᐃᑦ                 inuit             ‘Inuit’ ᓴᒻ                  sam             ‘Sam’          ᖃᔭᖅ                  qayaq             ‘kayak’\n\nLanguage family: Eskimo-Aleut | Author: Ollie Sayeed | UKLO official level/mean score: Breakthrough / Foundation [33% // 44%]",
+  "corpus": {
+    "sourceLabel": "Inuktitut",
+    "targetLabel": "English / Gloss",
+    "entries": [
+      {
+        "id": "r-1",
+        "source": "writing",
+        "target": "writing"
+      }
+    ]
+  },
+  "tasks": [
+    {
+      "id": "t1",
+      "label": "1",
+      "prompt": "Fill in blank (1): ᐊᓇ | ana | ‘Anna’ | ᐸᑦ | 1"
+    },
+    {
+      "id": "t2",
+      "label": "2",
+      "prompt": "Fill in blank (2): ᐅᓇ | una | ‘Una’ | ᓕᓕ | 2"
+    },
+    {
+      "id": "t3",
+      "label": "3",
+      "prompt": "Fill in blank (3): ᑕᒻ | tam | ‘Tam’ | ᓗᓯ | 3"
+    },
+    {
+      "id": "t4",
+      "label": "4",
+      "prompt": "Fill in blank (4): ᑎᒻ | tim | ‘Tim’ | 4 | qalupalik | Qalupalik1"
+    },
+    {
+      "id": "t5",
+      "label": "5",
+      "prompt": "Fill in blank (5): ᓇᓄᖅ | nanuq | ‘Nanook’ | 5 | kigatilik | Kigatilik 2"
+    },
+    {
+      "id": "t6",
+      "label": "6",
+      "prompt": "Fill in blank (6): ᓴᓕ | sali | ‘Sally’ | 6 | tariaksuq | Tariaksuq 3"
+    },
+    {
+      "id": "t7",
+      "label": "7",
+      "prompt": "Fill in blank (7): ᐱᑦ | pit | ‘Pitt’ | 7 | Tom"
+    },
+    {
+      "id": "t8",
+      "label": "8",
+      "prompt": "Fill in blank (8): ᓗᑲᔅ | lukas | ‘Lucas’ | 8 | Anne"
+    },
+    {
+      "id": "t9",
+      "label": "9",
+      "prompt": "Fill in blank (9): ᒥᐊ | mia | ‘Mia’ | 9 | Leela"
+    },
+    {
+      "id": "t10",
+      "label": "10",
+      "prompt": "Fill in blank (10): ᐊᕙ | ava | ‘Ava’ | 10 | Dan"
+    },
+    {
+      "id": "t11",
+      "label": "11",
+      "prompt": "Fill in blank (11): ᓄᓇᕗᑦ | nunavut | ‘Nunavut’ | 11 | Jess"
+    }
+  ],
+  "round": "R1 · Breakthrough, Foundation",
+  "problem_number": "2",
+  "pdf_url": "https://www.uklo.org/wp-content/uploads/2022/05/2017_2.-Inuktitut.pdf",
+  "solution_pdf_url": "https://www.uklo.org/wp-content/uploads/2022/05/2017_2.-Inuktitut.pdf",
+  "solution": {
+    "notes": "Your name:\n\nThe UK Linguistics Olympiad 2017\nSolution and marking.\nScoring: max 25\n\n        #1-3: 2 points for each correct cell. 1 for half right (e.g. …at, Lu…)\n        #4-10: 1 point for each correct character or explanation (e.g. ‘no O’).\n             o Some characters are compounds, with a superscript. Treat as a single character.\n             o Strictly speaking, the answer to #8 is a single character but we can assign a separate point for the the\n                 superscript.\n        #11: by mistake, this was blank in early versions of the test paper, so give everyone 1 point, regardless of\n         performance.\n        Score positively – 1 for each target word, ignore extra non-target words\n        Score generously – if different scores are possible, choose the highest.\n        Accept\n             o any size of Inukititut characters\n             o non-English spellings e.g. Lili.\n\n       Inuktitut   sounds       meaning       Inuktitut            sounds          meaning           points\n\n       ᒥᑭ          miki         ‘Mickey’      ᐃᓄᒃᑎᑐᑦ               inuktitut       ‘Inuktitut’\n\n       ᓴᕋ          sara         ‘Sarah’       ᐃᓄᐃᑦ                 inuit           ‘Inuit’\n\n       ᓴᒻ          sam          ‘Sam’         ᖃᔭᖅ                  qayaq           ‘kayak’\n\n       ᓴᒥ          sami         ‘Sammy’       ᐃᒡᓗ                  iglu            ‘igloo’\n\n       ᐊᓇ          ana          ‘Anna’        ᐸᑦ                                   1 Pat             2\n\n       ᐅᓇ          una          ‘Una’         ᓕᓕ                                   2 Lily            2\n\n       ᑕᒻ          tam          ‘Tam’         ᓗᓯ                                   3 Lucy            2\n\n       ᑎᒻ          tim          ‘Tim’         4 ᖃᓗᐸᓕᒃ              qalupalik       Qalupalik         4\n\n       ᓇᓄᖅ         nanuq        ‘Nanook’      5 ᑭᒐᑎᓕᒃ              kigatilik       Kigatilik         4\n\n       ᓴᓕ          sali         ‘Sally’       6 ᑕᕆᐊᒃᓱᖅ             tariaksuq       Tariaksuq         4\n\n       ᐱᑦ          pit          ‘Pitt’        7 no O                               Tom               1\n\n       ᓗᑲᔅ         lukas        ‘Lucas’       8 ᐊᓐ                                 Anne              2\n\n       ᒥᐊ          mia          ‘Mia’         9 ᓕᓚ                                 Leela             2\n\n       ᐊᕙ          ava          ‘Ava’         10 no D                              Dan               1\n\n       ᓄᓇᕗᑦ        nunavut      ‘Nunavut’     11 no J or E                         Jess              1\n\nYour name:\n\nThe UK Linguistics Olympiad 2017\nCommentary\nHere’s a convenient summary of the Inuktitut writing system (from Omniglot.com):\n\n\n\n\nAs you can see, there’s a great deal more to the system than competitors need to discover in order to solve the\nproblem:\n     It’s basically a syllabary, so most characters correspond to a consonant followed by a vowel.\n     There’s a very limited range of consonants and vowels: 14 consonants and three vowels (which can be either\n        long or short).\n     The long vowels are shown by a raised dot which doesn’t appear in any of the test words.\n     Each consonant has a different shape which appears consistently in all syllables. (Exceptionally, k and n have\n        the same shape but in different orientations.)\n     Vowels are distinguished by the orientation of this shape.\n     When a consonant is at the end of a syllable, without a following vowel, it is written as a superscript (shown\n        in the bottom rows).\n…",
+    "answers": {}
+  }
+}

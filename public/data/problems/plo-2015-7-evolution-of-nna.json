@@ -7,117 +7,15 @@
   "type": "rosetta",
   "difficulty": "Advanced",
   "source_url": "https://olimpicos.net/plo/#2015",
-  "round": "Senior",
-  "problem_number": "7",
-  "intro": "Problem #1: Evolution of Nna (15 marks)\n\nAll the modern Indian language scripts have evolved from an ancient script called Brahmi, which was in use around 3rd century BC. Observe the forms (glyphs) of the letter (grapheme) Nna in 9 modern\n\nIndian scripts: Devanagari: ण , Bengali:\n\nণ , Gujarati: ણ, Gurumukhi (Punjabi): Odiya: ଣ , Tamil: ண, Telugu: ణ.",
+  "intro": "Problem #1: Evolution of Nna (15 marks)\n\nAll the modern Indian language scripts have evolved from an ancient script called Brahmi, which was in use around 3rd century BC. Observe the forms (glyphs) of the letter (grapheme) Nna in 9 modern\n\nIndian scripts: Devanagari: ण , Bengali:\n\nণ , Gujarati: ણ, Gurumukhi (Punjabi): Odiya: ଣ , Tamil: ண, Telugu: ణ. Linguists believe that all these forms have developed from the Brahmi glyph I. Based",
   "corpus": {
     "sourceLabel": "Evolution of Nna",
-    "targetLabel": "English / Notes",
+    "targetLabel": "English / Gloss",
     "entries": [
       {
         "id": "r-1",
-        "source": "ਣ , Kannada: ಣ,          Malayalam:    ണ,",
-        "target": ""
-      },
-      {
-        "id": "r-2",
-        "source": "Linguists believe that all these forms have",
-        "target": ""
-      },
-      {
-        "id": "r-3",
-        "source": "developed from the Brahmi glyph I. Based",
-        "target": ""
-      },
-      {
-        "id": "r-4",
-        "source": "on the several intermediate glyphs of this",
-        "target": ""
-      },
-      {
-        "id": "r-5",
-        "source": "grapheme that has been found in the",
-        "target": ""
-      },
-      {
-        "id": "r-6",
-        "source": "historical documents, linguists have been",
-        "target": ""
-      },
-      {
-        "id": "r-7",
-        "source": "able to create the evolutionary history of",
-        "target": ""
-      },
-      {
-        "id": "r-8",
-        "source": "the grapheme Nna, represented in the",
-        "target": ""
-      },
-      {
-        "id": "r-9",
-        "source": "form of a phylogenetic tree or evolutionary",
-        "target": ""
-      },
-      {
-        "id": "r-10",
-        "source": "tree as shown in the left. In this tree,",
-        "target": ""
-      },
-      {
-        "id": "r-11",
-        "source": "bottom-most boxes denote the glyphs in",
-        "target": ""
-      },
-      {
-        "id": "r-12",
-        "source": "the modern scripts and higher boxes",
-        "target": ""
-      },
-      {
-        "id": "r-13",
-        "source": "denote older forms from which the later",
-        "target": ""
-      },
-      {
-        "id": "r-14",
-        "source": "glyphs have evolved. (Most of the",
-        "target": ""
-      },
-      {
-        "id": "r-15",
-        "source": "intermediate glyphs have been omitted",
-        "target": ""
-      },
-      {
-        "id": "r-16",
-        "source": "and replaced by numbers.) For instance,",
-        "target": ""
-      },
-      {
-        "id": "r-17",
-        "source": "glyph #9 (used in 10th century) has given",
-        "target": ""
-      },
-      {
-        "id": "r-18",
-        "source": "The phylogenetic tree depicting the evolution of the",
-        "target": ""
-      },
-      {
-        "id": "r-19",
-        "source": "rise to glyph #13 (used in 12th century)",
-        "target": ""
-      },
-      {
-        "id": "r-20",
-        "source": "glyphs for the grapheme Nna (retroflex nasal ɳ)           which in turn has led to the development",
-        "target": ""
-      },
-      {
-        "id": "r-21",
-        "source": "of the glyphs used in modern Bengali and",
-        "target": ""
+        "source": "glyphs for the grapheme Nna (retroflex nasal ɳ)",
+        "target": "which in turn has led to the development"
       }
     ]
   },
@@ -125,9 +23,21 @@
     {
       "id": "t1",
       "label": "1",
-      "prompt": "Assignment 1 another language 18. Your task is to complete the above phylogenetic tree by filling the boxes with the appropriate glyphs given below or the modern forms written above. A     B       C      D      E     F     G       H      I       J      K       L    M       N Write down your answer for each box by specifying the letter (A-N) of the glyph that goes in the box. For modern forms, use the language/script name."
+      "prompt": "Assignment 1 another language 18. Your task is to complete the above phylogenetic tree by filling the boxes with the appropriate glyphs given below or the modern forms written above. A B C D E F G H I J K L M N"
+    },
+    {
+      "id": "t2",
+      "label": "2",
+      "prompt": "Write down your answer for each box by specifying the letter (A-N) of the glyph that goes in the box. For modern forms, use the language/script name."
+    },
+    {
+      "id": "t3",
+      "label": "2",
+      "prompt": "Assignment 2 Modern scripts and the glyphs have remained almost fixed for over 300 years now, and are unlikely to change in the future. Invention of which revolutionary technology in the 15th century has led to this situation? Explain how this technology has prevented in further evolution of the structure of letters. Brāhmī is one of the oldest writing systems used in the Indian subcontinent and in Central Asia during the final centuries BCE and the early centuries CE. It is the ancestor of all the modern Indic"
     }
   ],
+  "round": "Senior",
+  "problem_number": "7",
   "pdf_url": "https://olimpicos.net/files/plo/PLO_2015_Q7.pdf",
   "solution_pdf_url": "https://olimpicos.net/files/plo/PLO_2015_S7.pdf"
 }

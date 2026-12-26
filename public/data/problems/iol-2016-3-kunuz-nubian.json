@@ -7,8 +7,6 @@
   "type": "rosetta",
   "difficulty": "Olympiad",
   "source_url": "https://olimpicos.net/iol/#2016",
-  "round": "Individual Contest",
-  "problem_number": "3",
   "intro": "Problem 3 (20 points). Here are some sentences in Kunuz Nubian and their English translations: We bought the camels for the neighbours. The owner repaired the dress. The young men will give the chicken to the dogs. He stole the dresses for the young man. I am buying the necklaces. The dog found the doors for me. The thief gave you (pl.) the dogs. The men gave the camels to the thief. I will strike the donkey. The cowards are giving me the necklaces.",
   "corpus": {
     "sourceLabel": "Kunuz Nubian",
@@ -125,9 +123,11 @@
     {
       "id": "t12",
       "label": "20",
-      "prompt": "The dogs found the chickens for the coward. △ !   Kunuz Nubian belongs to the Eastern Sudanic family. It is spoken by approx. 50,000 people in Egypt. y = y in yum. The mark ː indicates that the preceding vowel is long. —Aleksejs Peguševs Individual Contest Problems"
+      "prompt": "The dogs found the chickens for the coward."
     }
   ],
+  "round": "Individual Contest",
+  "problem_number": "3",
   "pdf_url": "https://olimpicos.net/files/iol/IOL_2016_Q1-5.pdf",
   "solution_pdf_url": "https://olimpicos.net/files/iol/IOL_2016_S1-5.pdf"
 }

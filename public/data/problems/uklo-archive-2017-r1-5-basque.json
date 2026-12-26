@@ -1,0 +1,36 @@
+{
+  "id": "uklo-archive-2017-r1-5-basque",
+  "title": "Basque",
+  "olympiad": "UKLO",
+  "year": 2017,
+  "language": "Basque",
+  "type": "rosetta",
+  "difficulty": "Intermediate",
+  "source_url": "https://www.uklo.org/past-exam-papers/",
+  "intro": "Problem 5. Basquing in the sun (15 marks) The Basque language (whose Basque name is actually ‘Euskara’) is spoken by around 700,000 people in the western Pyrenees, partly in Spain and partly in France. Although this area is within Europe, Basque is not related to Spanish and French except through a number of loan words. In fact, as far as we know it is not related to any other language, anywhere.\n\nLanguage family: Isolate | Author: Aleka Blackwell | UKLO official level/mean score: Foundation / Intermediate [53% // 69%]",
+  "corpus": {
+    "sourceLabel": "Basque",
+    "targetLabel": "English / Notes",
+    "entries": []
+  },
+  "tasks": [
+    {
+      "id": "t1",
+      "label": "Q.5.1",
+      "prompt": "Here are some Basque sentences and their English translations. Fill the gaps 1-5. Emakumeak gizona ikusi du. The woman has seen the man. Zuk umea ikusi duzu kalean. You (singular) have seen the child in the street. Non ikusi duzu umea? Where have you seen the child? Nork ikusi du umea kalean? Who has seen the child in the street? Umeak ez du gizona ikusi. The child has not seen the man. Emakumeak liburua irakurri du. The woman has read the book."
+    },
+    {
+      "id": "t2",
+      "label": "Q.5.2",
+      "prompt": "The order of words in a Basque sentence is actually very free, so the words in the translation of ‘The child has fallen in the street’ can be shuffled into several alternative orders, but not all orders are permitted. In the following sentences, those which are not allowed are marked with *. Umea erori da kalean. *Erori umea da kalean. Kalean erori da umea. *Erori kalean da umea. Erori da umea kalean. *Erori umea kalean da."
+    }
+  ],
+  "round": "R1 · Foundation, Intermediate",
+  "problem_number": "5",
+  "pdf_url": "https://www.uklo.org/wp-content/uploads/2022/05/2017_5.-Basque.pdf",
+  "solution_pdf_url": "https://www.uklo.org/wp-content/uploads/2022/05/2017_5.-Basque.pdf",
+  "solution": {
+    "notes": "Your name:\n\nThe UK Linguistics Olympiad 2017\nSolution and marking.\nScoring (max 22)\n\n        2 for each correct English sentence (max 3 x 2 = 6)\n             o 1 with one mistake. e.g. #6: The woman has come to the child.\n             o accept arrived for come.\n        1 for each correct Basque word (max 3 + 4 + 4 + 5 = 16)\n             o accept any order of words, provided the underlined words are next to each other\n                 and correctly ordered.\n        Score positively – 1 for each target word, ignore extra non-target words.\n             o But insist on correct order; if A … B should be B … A, accept A but not B.\n             o Insist on correct number (singular/plural) and correct affixes.\n             o Accept simple past for perfect (e.g. saw ~ has seen)\n             o But accept an English noun only if its grammatical function is right.\n             o Reject active-passive exchanges even if the meaning is the same.\n             o Accept minor copying errors e.g. liburua ~ libura\n        Score generously – if different scores are possible, choose the highest.\n\n\n\nQ.5.1.\n\nNork ikusi du gizona?                      1 Who has seen the man?                     2\n\n                                           2 The frog has appeared in/on the           2\n                                           street. or: The frog in/on the street has\n                                           appeared. or: The street frog has\nIgela kalean agertu da.                    appeared.\n\n3 Emakumea etorri da.                      The woman has come.                         3\n\n4 Gizonak emakumea ikusi du.               The man has seen the woman.                 4\n\n5 Liburua ez da etorri.                    The book has not arrived.                   4\nQ.5.2.\n Emakumeak umeari etorrarazi dio.           6 The woman has made the child come.       2\n\n 7 Umeak emakumeari igela eman dio.         The child has given the frog to the        5\n                                            woman.\n\nYour name:\n\nThe UK Linguistics Olympiad 2017\nCommentary\n      Basque is an ‘ergative’ language, meaning that the subject of an intransitive sentence (e.g.\n       The child has come) has the same form as the object of a transitive (e.g. the man in ‘The\n       woman has seen the man’), in contrast with English where it has the same form as the\n       transitive subject. Basque nouns have an extra –k added to their basic form when they are\n       the subject of a transitive (e.g. emakumeak in #1).\n      These sentences contain a little word (maybe an auxiliary verb – we’ll just call it ‘v’): du,\n       duzu, da, dio. This shows both the type of subject (second or third person) and whether the\n       verb is intransitive, transitive or ditransitive (i.e. 0, 1 or 2 objects).\n      Word order is free except that v must stand just after one selected other word: the word ez\n       if present, otherwise the verb. (The evidence for ez is indirect: v otherwise has to follow the\n       verb, ez overrides that rule, so by implication the position after ez is obligatory just as it is\n       after the verb.)",
+    "answers": {}
+  }
+}

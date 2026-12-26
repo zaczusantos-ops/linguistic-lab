@@ -7,9 +7,7 @@
   "type": "rosetta",
   "difficulty": "Intermediate",
   "source_url": "https://olimpicos.net/naclo/#2025",
-  "round": "Problems",
-  "problem_number": "15",
-  "intro": "Along the Vaupés River in Brazil and Colombia today are 17 indigenous groups whose languages belong to the Eastern Tukanoan language family, including Kotiria, Tukano, and Tuyuka. The exception is Tariana, which is part of the Arawakan language family. There are around 30,000 people belonging to these groups, but less than half still speak their ethnic language. In this problem, all speakers will only speak their ethnic language. The Vaupés groups are patrilineal, so a child’s native language is their father’s native language, which thereby becomes known as their patrilect. Their mother’s native language becomes their matrilect. Furthermore, the majority of the Vaupés groups practice a marriage system known as exogamy, whereby marriages occur between individuals who speak different patrilects. You are given a family tree showing the patrilect and matrilect of some family members and their relationship to each other. Triangles represent males, and circles represent females. A horizontal line between two people represents marriage, and a vertical line represents offspring. For example, Mateus and",
+  "intro": "Along the Vaupés River in Brazil and Colombia today are 17 indigenous groups whose languages belong to the Eastern Tukanoan language family, including Kotiria, Tukano, and Tuyuka. The exception is Tariana, which is part of the Arawakan language family. There are around 30,000 people belonging to these groups, but less than half still speak their ethnic language. In this problem, all speakers will only speak their ethnic language. The Vaupés groups are patrilineal, so a child’s native language is their father’s native language, which thereby becomes known as their patrilect. Their mother’s native language becomes their matrilect. Furthermore, the majority of the Vaupés groups practice a marriage system known as exogamy, whereby marriages occur between individuals who speak different patrilects. You are given a family tree showing the patrilect and matrilect of some family members and their relationship to each other. Triangles represent males, and circles represent females. A horizontal line between two people represents marriage, and a vertical line represents offspring. For example, Mateus and Sileia’s children are Agostinho, Emília, and Elizabete. For each family member, their patrilect is indicated on the left, while their matrilect is indicated on the right and underlined. Note that K is Kotiria, R is Tariana, T is",
   "corpus": {
     "sourceLabel": "I Speak, Therefore I Am",
     "targetLabel": "English / Gloss",
@@ -63,111 +61,108 @@
         "id": "r-10",
         "source": "Yʉ phukoro Dahsea thʉ’oerara",
         "target": "My dad does not understand Tukano"
-      },
-      {
-        "id": "r-11",
-        "source": "(1)",
-        "target": "(2)"
-      },
-      {
-        "id": "r-12",
-        "source": "(3)",
-        "target": "(4)"
-      },
-      {
-        "id": "r-13",
-        "source": "Kotiria, Tariana, Tukano, or Tuyuka",
-        "target": "English"
-      },
-      {
-        "id": "r-14",
-        "source": "A.",
-        "target": "Yʉ phʉkoro Dahseakoro hira"
-      },
-      {
-        "id": "r-15",
-        "source": "i.",
-        "target": "I speak Kotiria"
-      },
-      {
-        "id": "r-16",
-        "source": "B.",
-        "target": "Nohá Taliá yarupe nu-tsaápeni-noka"
-      },
-      {
-        "id": "r-17",
-        "source": "ii.",
-        "target": "I speak Tariana"
-      },
-      {
-        "id": "r-18",
-        "source": "C.",
-        "target": "Yɨ’î pako Di’î yee uumí"
-      },
-      {
-        "id": "r-19",
-        "source": "iii.",
-        "target": "I speak Tukano"
-      },
-      {
-        "id": "r-20",
-        "source": "D.",
-        "target": "Yʉ Kotiriakoro hiha"
-      },
-      {
-        "id": "r-21",
-        "source": "iv.",
-        "target": "I understand Tuyuka"
-      },
-      {
-        "id": "r-22",
-        "source": "E.",
-        "target": "Yʉ Tuyuka thʉ’oha"
-      },
-      {
-        "id": "r-23",
-        "source": "v.",
-        "target": "My mom speaks Kotiria"
-      },
-      {
-        "id": "r-24",
-        "source": "F.",
-        "target": "Yɨ’î Ye’pâ-masa yee uúku͂"
-      },
-      {
-        "id": "r-25",
-        "source": "vi.",
-        "target": "My mom speaks Tukano"
-      },
-      {
-        "id": "r-26",
-        "source": "G.",
-        "target": "Nohádoa Panumápe yarupe du-tsaápeni-noka"
-      },
-      {
-        "id": "r-27",
-        "source": "vii.",
-        "target": "My mom speaks Tuyuka"
-      },
-      {
-        "id": "r-28",
-        "source": "Cagüü̃cü",
-        "target": "Mayẽ"
-      },
-      {
-        "id": "r-29",
-        "source": "Elizabete",
-        "target": "Fausto"
       }
     ]
   },
   "tasks": [
     {
       "id": "t1",
+      "label": "O1",
+      "prompt": "In the spaces below, fill in the gaps (1) - (4) on the family tree with the correct languages using the above information. Each language is used exactly once."
+    },
+    {
+      "id": "t2",
       "label": "1",
-      "prompt": "Solve the tasks in the Official Problem PDF and record your rules and translations here."
+      "prompt": "(2)"
+    },
+    {
+      "id": "t3",
+      "label": "3",
+      "prompt": "(4) You are given seven more statements, one from each of Cagüü̃cü, Mayẽ, Elizabete, Fausto, Elsa, Lucas, and Kaly in their patrilects. However, you are not told which speaker gives each statement, and their English translations are in scrambled order. Kotiria, Tariana, Tukano, or Tuyuka English"
+    },
+    {
+      "id": "t4",
+      "label": "3.A",
+      "prompt": "Yʉ phʉkoro Dahseakoro hira"
+    },
+    {
+      "id": "t5",
+      "label": "3.i",
+      "prompt": "I speak Kotiria"
+    },
+    {
+      "id": "t6",
+      "label": "3.B",
+      "prompt": "Nohá Taliá yarupe nu-tsaápeni-noka"
+    },
+    {
+      "id": "t7",
+      "label": "3.C",
+      "prompt": "Yɨ’î pako Di’î yee uumí iii. I speak Tukano"
+    },
+    {
+      "id": "t8",
+      "label": "3.D",
+      "prompt": "Yʉ Kotiriakoro hiha"
+    },
+    {
+      "id": "t9",
+      "label": "3.E",
+      "prompt": "Yʉ Tuyuka thʉ’oha"
+    },
+    {
+      "id": "t10",
+      "label": "3.v",
+      "prompt": "My mom speaks Kotiria"
+    },
+    {
+      "id": "t11",
+      "label": "3.F",
+      "prompt": "Yɨ’î Ye’pâ-masa yee uúku͂"
+    },
+    {
+      "id": "t12",
+      "label": "3.G",
+      "prompt": "Nohádoa Panumápe yarupe du-tsaápeni-noka vii. My mom speaks Tuyuka In Kotiria, to \"speak\" is to \"be\"; \"I am Kotiria\" would be a closer translation than \"I speak Kotiria\". If your father is Kotiria you cannot say \"I speak Tukano\", but you could say \"I understand Tukano\"."
+    },
+    {
+      "id": "t13",
+      "label": "O2",
+      "prompt": "Match each statement at the bottom of the previous page to its English translation. Write one number (from i to vii) per box:"
+    },
+    {
+      "id": "t14",
+      "label": "O2.A",
+      "prompt": "B. C. D. E. F. G."
+    },
+    {
+      "id": "t15",
+      "label": "O3",
+      "prompt": "While matching the statements to their speakers, you find that you are stuck. Luckily, Fausto’s twin kids Ricardo and María are reading over your shoulder. María reads aloud, Yʉ Kotiriakoro hiha. Her brother Ricardo repeats after her, but María laughs and tells him he can’t say that. Ricardo agrees and corrects himself, Yʉ Kotiriro hiha. Suddenly, you have an epiphany and realize how to complete the task. Write one letter (A-G) per box to match the statements to their speakers:"
+    },
+    {
+      "id": "t16",
+      "label": "O4",
+      "prompt": "Ricardo needs your help saying, “My mom does not speak Tuyuka.” Write the corresponding sentence in Ricardo’s patrilect:"
+    },
+    {
+      "id": "t17",
+      "label": "O5",
+      "prompt": "There are several ways to convey the same information. For example, “I speak Kotiria” and “My dad speaks Kotiria” convey the same information because a speaker’s patrilect must be the same as their father’s patrilect. Give a sentence in Ricardo’s patrilect that conveys the same information as “My mom does not speak Tuyuka”: Recall that it is generally forbidden to marry a partner who speaks the same patrilect. All of the marriages in this problem conform to this rule. However, there is another condition required for a marriage to be"
+    },
+    {
+      "id": "t18",
+      "label": "O6",
+      "prompt": "Identify the correct correspondences by writing one letter (A-E) per box: Fausto Elsa Lucas Aldine Kaly"
+    },
+    {
+      "id": "t19",
+      "label": "O7",
+      "prompt": "You are told that the marriage between Mateus and Sileia is ideal. Identify Sileia’s matrilineal language, indicated by a ? on the family chart:"
     }
   ],
+  "round": "Problems",
+  "problem_number": "15",
   "pdf_url": "https://olimpicos.net/files/naclo/NACLO_2025_2_Q15.pdf",
   "solution_pdf_url": "https://olimpicos.net/files/naclo/NACLO_2025_2_S15.pdf"
 }

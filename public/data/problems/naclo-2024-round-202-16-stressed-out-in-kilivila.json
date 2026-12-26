@@ -7,9 +7,7 @@
   "type": "phonology",
   "difficulty": "Intermediate",
   "source_url": "https://olimpicos.net/naclo/#2024",
-  "round": "Problems",
-  "problem_number": "16",
-  "intro": "G            G             a green lamppost           G                 (n)     (o)   hipcop/ticop\n\nMake sure you record your answers in your Answer Sheets!\n\nKilivila belongs to the Oceanic branch of the Austronesian family. It is spoken by approximately 20,000 people on the Trobriand islands of Papua New Guinea. Here are some words in Kilivila, along with their pronunciations, presented in a slightly simplified writing system. The mark [.] indicates a syllable boundary, and the mark [´] indicates stress (the syllable that receives the greatest emphasis is said to be stressed). Unfortunately, you notice that some of the data is missing... boundaries, if there are any. P3. The words marked with are missing their pronunciations entirely! Give the correct pronunciations. P4. Explain your observations about the way Kilivila words are pronounced.",
+  "intro": "G            G             a green lamppost           G                 (n)     (o)   hipcop/ticop\n\nMake sure you record your answers in your Answer Sheets!\n\nKilivila belongs to the Oceanic branch of the Austronesian family. It is spoken by approximately 20,000 people on the Trobriand islands of Papua New Guinea. Here are some words in Kilivila, along with their pronunciations, presented in a slightly simplified writing system. The mark [.] indicates a syllable boundary, and the mark [´] indicates stress (the syllable that receives the greatest emphasis is said to be stressed). Unfortunately, you notice that some of the data is missing...",
   "corpus": {
     "formALabel": "Form A",
     "formBLabel": "Form B",
@@ -193,75 +191,77 @@
         "formA": "kilivila",
         "formB": "?",
         "gloss": "the Kilivila language"
-      },
-      {
-        "id": "p-31",
-        "formA": "lahunheb’ yoxk’al",
-        "formB": "A.",
-        "gloss": "1"
-      },
-      {
-        "id": "p-32",
-        "formA": "b’alunheb’",
-        "formB": "B.",
-        "gloss": "4"
-      },
-      {
-        "id": "p-33",
-        "formA": "hunlahunheb’ sb’alunhk’al",
-        "formB": "C.",
-        "gloss": "7"
-      },
-      {
-        "id": "p-34",
-        "formA": "hujeb’",
-        "formB": "D.",
-        "gloss": "9"
-      },
-      {
-        "id": "p-35",
-        "formA": "kanheb’ skab’lahunhk’al",
-        "formB": "E.",
-        "gloss": "16"
-      },
-      {
-        "id": "p-36",
-        "formA": "hujeb’ shujk’al",
-        "formB": "F.",
-        "gloss": "20"
-      },
-      {
-        "id": "p-37",
-        "formA": "oxk’al",
-        "formB": "G.",
-        "gloss": "50"
-      },
-      {
-        "id": "p-38",
-        "formA": "kanhlahunheb’ swajk’al",
-        "formB": "H.",
-        "gloss": "60"
-      },
-      {
-        "id": "p-39",
-        "formA": "oxeb’ slahunhk’al",
-        "formB": "I.",
-        "gloss": "114"
-      },
-      {
-        "id": "p-40",
-        "formA": "hune’",
-        "formB": "J.",
-        "gloss": "127"
       }
     ]
   },
   "tasks": [
     {
       "id": "t1",
-      "label": "1",
-      "prompt": "Solve the tasks in the Official Problem PDF and record your rules and translations here."
+      "label": "P1",
+      "prompt": "The words marked with are missing syllable boundaries! On your Answer Sheets, add syllable boundaries, if there are any."
+    },
+    {
+      "id": "t2",
+      "label": "P2",
+      "prompt": "The words marked with are missing stress! Mark the stressed syllable for each of these words."
+    },
+    {
+      "id": "t3",
+      "label": "P3",
+      "prompt": "The words marked with are missing their pronunciations entirely! Give the correct pronunciations."
+    },
+    {
+      "id": "t4",
+      "label": "P4",
+      "prompt": "Explain your observations about the way Kilivila words are pronounced."
+    },
+    {
+      "id": "t5",
+      "label": "P4.Q",
+      "prompt": "From 1 to 276 (1/1) [10 Points] Below are fifteen numbers from the Jakaltek language, spoken in Guatemala, with their equivalents in digits in random order. Jakaltek Digits"
+    },
+    {
+      "id": "t6",
+      "label": "P4.1",
+      "prompt": "lahunheb’ yoxk’al A. 1"
+    },
+    {
+      "id": "t7",
+      "label": "P4.2",
+      "prompt": "b’alunheb’ B. 4"
+    },
+    {
+      "id": "t8",
+      "label": "P4.3",
+      "prompt": "hunlahunheb’ sb’alunhk’al C. 7"
+    },
+    {
+      "id": "t9",
+      "label": "P4.4",
+      "prompt": "hujeb’ D. 9"
+    },
+    {
+      "id": "t10",
+      "label": "P4.5",
+      "prompt": "kanheb’ skab’lahunhk’al E. 16"
+    },
+    {
+      "id": "t11",
+      "label": "P4.6",
+      "prompt": "hujeb’ shujk’al F. 20"
+    },
+    {
+      "id": "t12",
+      "label": "P4.7",
+      "prompt": "oxk’al G. 50"
+    },
+    {
+      "id": "t13",
+      "label": "P4.8",
+      "prompt": "kanhlahunheb’ swajk’al H. 60"
     }
   ],
+  "round": "Problems",
+  "problem_number": "16",
   "pdf_url": "https://olimpicos.net/files/naclo/NACLO_2024_2_Q9-18.pdf"
 }

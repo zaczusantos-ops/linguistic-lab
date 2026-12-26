@@ -7,9 +7,7 @@
   "type": "phonology",
   "difficulty": "Intermediate",
   "source_url": "https://olimpicos.net/naclo/#2025",
-  "round": "Problems",
-  "problem_number": "10",
-  "intro": "Nganasan is a Uralic language spoken by the Nganasan people. Traditionally they have been the northernmost people in Eurasia, living in the Taimyr Peninsula in Russia. Today approximately 470 Nganasan people live there, about 50 of whom speak the language. Below are some Nganasan words written in a phonetic transcription, with their English translations given in alphabetical order. Note that ð = th as in this, d' ≈ j as in judge, j = y as in yes; č, ń, ŋ, and ʔ are consonants; ə, ü, and ɨ are vowels. Traditional Nganasan mythology includes several ŋuəʔ or gods, such as bəndubtuə ŋuə and ńilɨtɨə ŋuə. The Nganasan people made small wooden idols (religious statues), some of which would be kept in family homes, and offered them gifts to help please the gods. J1. Determine the correct correspondences. Write one letter (A-P) per box: J2. Translate into English: J3. Translate into Nganasan: J4. Suggest a Nganasan translation of the phrase forest fire:",
+  "intro": "Nganasan is a Uralic language spoken by the Nganasan people. Traditionally they have been the northernmost people in Eurasia, living in the Taimyr Peninsula in Russia. Today approximately 470 Nganasan people live there, about 50 of whom speak the language. Below are some Nganasan words written in a phonetic transcription, with their English translations given in alphabetical order. Note that ð = th as in this, d' ≈ j as in judge, j = y as in yes; č, ń, ŋ, and ʔ are consonants; ə, ü, and ɨ are vowels. Traditional Nganasan mythology includes several ŋuəʔ or gods, such as bəndubtuə ŋuə and ńilɨtɨə ŋuə. The Nganasan people made small wooden idols (religious statues), some of which would be kept in family homes, and offered them gifts to help please the gods.",
   "corpus": {
     "formALabel": "Form A",
     "formBLabel": "Form B",
@@ -109,22 +107,63 @@
         "formA": "tuuŋəntuʔ",
         "formB": "P.",
         "gloss": "weapons"
-      },
-      {
-        "id": "p-17",
-        "formA": "17. bəbəʔ",
-        "formB": "18. kojkə",
-        "gloss": "19. kouʔ"
       }
     ]
   },
   "tasks": [
     {
       "id": "t1",
-      "label": "1",
-      "prompt": "Solve the tasks in the Official Problem PDF and record your rules and translations here."
+      "label": "J1",
+      "prompt": "Determine the correct correspondences. Write one letter (A-P) per box:"
+    },
+    {
+      "id": "t2",
+      "label": "J1.15",
+      "prompt": "16."
+    },
+    {
+      "id": "t3",
+      "label": "J2",
+      "prompt": "Translate into English:"
+    },
+    {
+      "id": "t4",
+      "label": "J2.17",
+      "prompt": "bəbəʔ"
+    },
+    {
+      "id": "t5",
+      "label": "J2.18",
+      "prompt": "kojkə"
+    },
+    {
+      "id": "t6",
+      "label": "J2.19",
+      "prompt": "kouʔ"
+    },
+    {
+      "id": "t7",
+      "label": "J3",
+      "prompt": "Translate into Nganasan:"
+    },
+    {
+      "id": "t8",
+      "label": "J3.20",
+      "prompt": "boats"
+    },
+    {
+      "id": "t9",
+      "label": "J3.21",
+      "prompt": "(piece of) metal"
+    },
+    {
+      "id": "t10",
+      "label": "J4",
+      "prompt": "Suggest a Nganasan translation of the phrase forest fire:"
     }
   ],
+  "round": "Problems",
+  "problem_number": "10",
   "pdf_url": "https://olimpicos.net/files/naclo/NACLO_2025_2_Q10.pdf",
   "solution_pdf_url": "https://olimpicos.net/files/naclo/NACLO_2025_2_S10.pdf"
 }

@@ -7,8 +7,6 @@
   "type": "rosetta",
   "difficulty": "Intermediate",
   "source_url": "https://olimpicos.net/hklo/#2025",
-  "round": "Problems",
-  "problem_number": "4",
   "intro": "English translations:",
   "corpus": {
     "sourceLabel": "Classical Tibetan",
@@ -95,29 +93,86 @@
     {
       "id": "t2",
       "label": "1",
-      "prompt": "bkrol                    3. zos               5. gso                     7. phrol"
+      "prompt": "bkrol"
     },
     {
       "id": "t3",
-      "label": "2",
-      "prompt": "btad                     4. dpud              6. ñon All forms only have one possible translation."
+      "label": "3",
+      "prompt": "zos"
     },
     {
       "id": "t4",
+      "label": "5",
+      "prompt": "gso"
+    },
+    {
+      "id": "t5",
+      "label": "7",
+      "prompt": "phrol"
+    },
+    {
+      "id": "t6",
+      "label": "2",
+      "prompt": "btad"
+    },
+    {
+      "id": "t7",
+      "label": "4",
+      "prompt": "dpud"
+    },
+    {
+      "id": "t8",
+      "label": "6",
+      "prompt": "ñon"
+    },
+    {
+      "id": "t9",
+      "label": "9",
+      "prompt": "All forms only have one possible translation."
+    },
+    {
+      "id": "t10",
       "label": "b",
       "prompt": "Translate into Classical Tibetan:"
     },
     {
-      "id": "t5",
+      "id": "t11",
       "label": "8",
-      "prompt": "used as a servant      10. will separate     12. bathe!                 14. scratch!"
+      "prompt": "used as a servant"
     },
     {
-      "id": "t6",
+      "id": "t12",
+      "label": "10",
+      "prompt": "will separate"
+    },
+    {
+      "id": "t13",
+      "label": "12",
+      "prompt": "bathe!"
+    },
+    {
+      "id": "t14",
+      "label": "14",
+      "prompt": "scratch!"
+    },
+    {
+      "id": "t15",
       "label": "9",
-      "prompt": "bathed                 11. will kill         13. lean on! △ !    Classical Tibetan, also known as Written Tibetan, is a Sino-Tibetan language of the Bodic branch. Since the 12th century, it has been the main literary language of Tibet and associated regions. Traditionally, Tibetan is written in the Tibetan script, but in this problem it has been transliterated into Latin script. ñ ≈ ny in canyon; an h after a consonant indicates aspiration."
+      "prompt": "bathed"
+    },
+    {
+      "id": "t16",
+      "label": "11",
+      "prompt": "will kill"
+    },
+    {
+      "id": "t17",
+      "label": "13",
+      "prompt": "lean on!"
     }
   ],
+  "round": "Problems",
+  "problem_number": "4",
   "pdf_url": "https://olimpicos.net/files/hklo/HKLO_2025_Q4.pdf",
   "solution_pdf_url": "https://olimpicos.net/files/hklo/HKLO_2025_S4.pdf"
 }

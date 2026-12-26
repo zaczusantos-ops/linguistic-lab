@@ -4,54 +4,130 @@
   "olympiad": "NACLO",
   "year": 2017,
   "language": "On the Right Track",
-  "type": "kibuzi",
+  "type": "rosetta",
   "difficulty": "Intermediate",
   "source_url": "https://olimpicos.net/naclo/#2017",
-  "round": "Problems",
-  "problem_number": "5",
-  "intro": "Tamil is predominantly spoken by the Tamil people of Tamil Nadu, a state in southern India, and Sri Lanka. Tamil is also one of the official languages of Singapore, along with English, Malay, and Mandarin. Singapore Mass Rapid Transit (SMRT), one of Singapore’s train operators, has translated their station names into two other languages from English, namely Mandarin and Tamil. You have been wrongly issued a list of North-South Line (NSL) train stations in Tamil. These Tamil names are listed below and numbered from 1 to 25. Match the Tamil names to their English names (which have been assigned the letters from (A) to (Y)). Write your answers in the Answer Sheets. E6. இர       ோ சூ கோங்              E15. நக        மண் பம்                E24.     ஷ ீ ூன் ீ 25.",
+  "intro": "Tamil is predominantly spoken by the Tamil people of Tamil Nadu, a state in southern India, and Sri Lanka. Tamil is also one of the official languages of Singapore, along with English, Malay, and Mandarin. Singapore Mass Rapid Transit (SMRT), one of Singapore’s train operators, has translated their station names into two other languages from English, namely Mandarin and Tamil. You have been wrongly issued a list of North-South Line (NSL) train stations in Tamil. These Tamil names are listed below and numbered from 1 to 25. Match the Tamil names to their English names (which have been assigned the letters from (A) to (Y)). Write your answers in the Answer Sheets.",
   "corpus": {
     "sourceLabel": "On the Right Track",
-    "targetLabel": "Translations (Scrambled)",
-    "sourceItems": [
+    "targetLabel": "English / Notes",
+    "entries": [
       {
-        "id": "s-1",
-        "text": "2.    3.     4.     5.     6.        7.    8."
-      },
-      {
-        "id": "s-2",
-        "text": "10.   11.    12.    13.    14.       15.   16."
-      },
-      {
-        "id": "s-3",
-        "text": "18.   19.    20.    21.    22.       23.   24."
-      }
-    ],
-    "targetItems": [
-      {
-        "id": "t-1",
-        "label": "E",
-        "text": "On the Right Track (1/2) [20 points]"
-      },
-      {
-        "id": "t-2",
-        "label": "A",
-        "text": "Jurong East                     (J)   Sembawang                       (S)    Newton"
-      },
-      {
-        "id": "t-3",
-        "label": "E",
-        "text": "On the Right Track (2/2)"
+        "id": "r-1",
+        "source": "(E) On the Right Track (1/2) [20 points]",
+        "target": ""
       }
     ]
   },
   "tasks": [
     {
       "id": "t1",
-      "label": "1",
-      "prompt": "Solve the tasks in the Official Problem PDF and record your rules and translations here."
+      "label": "E1",
+      "prompt": "ஜூர ோங் கிழக்கு E10. சோமர்சசட் E19. பீஷோன்"
+    },
+    {
+      "id": "t2",
+      "label": "E2",
+      "prompt": "அங் ரமோ கிர ோ E11. சுவோ சூ கோங் E20. புக்கிட் சகோம்போக்"
+    },
+    {
+      "id": "t3",
+      "label": "E3",
+      "prompt": "அட்மி ல்டி E12. சசம்போவோங் E21. புக்கிட் போத்ர ோக்"
+    },
+    {
+      "id": "t4",
+      "label": "E4",
+      "prompt": "ஆர்ச்சர்ட் E13. ர ோபி கோட் E22. மரீனோ ரப"
+    },
+    {
+      "id": "t5",
+      "label": "E5",
+      "prompt": "இயூ டீ E14. ர ோ போர ோ E23. மோர்சிலிங்"
+    },
+    {
+      "id": "t6",
+      "label": "E6",
+      "prompt": "இர ோ சூ கோங் E15. நக மண் பம் E24. ஷ ீ ூன்"
+    },
+    {
+      "id": "t7",
+      "label": "E7",
+      "prompt": "உட்லண்ட்ஸ் E16. நியூட் ன் E25. ோஃபிள்ஸ் பிரேஸ்"
+    },
+    {
+      "id": "t8",
+      "label": "E8",
+      "prompt": "கோ ிப் E17. சநோவனோ ீ"
+    },
+    {
+      "id": "t9",
+      "label": "E9",
+      "prompt": "கி ோஞ்சி E18. பிர ல்"
+    },
+    {
+      "id": "t10",
+      "label": "E9.A",
+      "prompt": "Jurong East (J) Sembawang (S) Newton"
+    },
+    {
+      "id": "t11",
+      "label": "E9.B",
+      "prompt": "Bukit Batok (K) Yishun (T) Orchard"
+    },
+    {
+      "id": "t12",
+      "label": "E9.C",
+      "prompt": "Bukit Gombak (L) Khatib (U) Somerset"
+    },
+    {
+      "id": "t13",
+      "label": "E9.D",
+      "prompt": "Choa Chu Kang (M) Yio Chu Kang (V) Dhoby Ghaut"
+    },
+    {
+      "id": "t14",
+      "label": "E9.E",
+      "prompt": "Yew Tee (N) Ang Mo Kio (W) City Hall"
+    },
+    {
+      "id": "t15",
+      "label": "E9.F",
+      "prompt": "Kranji (O) Bishan (X) Raffles Place"
+    },
+    {
+      "id": "t16",
+      "label": "E9.G",
+      "prompt": "Marsling (P) Braddell (Y) Marina Bay"
+    },
+    {
+      "id": "t17",
+      "label": "E9.H",
+      "prompt": "Woodlands (Q) Toa Payoh"
+    },
+    {
+      "id": "t18",
+      "label": "E9.I",
+      "prompt": "Admiralty (R) Novena"
+    },
+    {
+      "id": "t19",
+      "label": "E9.15",
+      "prompt": "16."
+    },
+    {
+      "id": "t20",
+      "label": "E9.23",
+      "prompt": "24."
+    },
+    {
+      "id": "t21",
+      "label": "22",
+      "prompt": "25."
     }
   ],
+  "round": "Problems",
+  "problem_number": "5",
   "pdf_url": "https://olimpicos.net/files/naclo/NACLO_2017_1_Q5.pdf",
   "solution_pdf_url": "https://olimpicos.net/files/naclo/NACLO_2017_1_S5.pdf"
 }

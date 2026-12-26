@@ -1,0 +1,132 @@
+{
+  "id": "uklo-archive-2017-r2-3-vietnamese",
+  "title": "Vietnamese",
+  "olympiad": "UKLO",
+  "year": 2017,
+  "language": "Vietnamese",
+  "type": "kibuzi",
+  "difficulty": "Olympiad",
+  "source_url": "https://www.uklo.org/past-exam-papers/",
+  "intro": "Round 2 Problem 3. Take-away Vietnamese Menus often use non-English names for dishes that originate from other countries, along with descriptions in English. For example, a Vietnamese take-away menu might list Gỏi Cuốn: Salad rolls. On the next page are the names and descriptions of twenty dishes from a Vietnamese take-away menu in arbitrary order. Also note that two of the dishes below come from a section with the following description:\n\nOur Famous Vietnamese Noodle Soup. Choice of rice noodle “Phở” or yellow noodle “Mì” and your selected finest meat in an aromatic beef broth with scallions, onion, and cilantro. Soups are served with a plate of bean sprouts, fresh basil, sliced lime, jalapeno.\n\nLanguage family: Austroasiatic | Author: James Hyett | UKLO official level/mean score: Round 2 [83%]",
+  "corpus": {
+    "sourceLabel": "Vietnamese",
+    "targetLabel": "Translations (Scrambled)",
+    "sourceItems": [],
+    "targetItems": []
+  },
+  "tasks": [
+    {
+      "id": "t1",
+      "label": "Q.3",
+      "prompt": "Using the table in your answer sheet, identify the correct correspondences between the names 1-20 and the descriptions A-T."
+    },
+    {
+      "id": "t2",
+      "label": "Q.3.1",
+      "prompt": "Soup Hoành Thánh"
+    },
+    {
+      "id": "t3",
+      "label": "Q.3.11",
+      "prompt": "Bún Bò Huế"
+    },
+    {
+      "id": "t4",
+      "label": "Q.3.2",
+      "prompt": "Chim Cút Rôti"
+    },
+    {
+      "id": "t5",
+      "label": "Q.3.12",
+      "prompt": "Thịt Lụi"
+    },
+    {
+      "id": "t6",
+      "label": "Q.3.3",
+      "prompt": "Bánh Oai Vạc Chiên Hoặc Hấp (6 pcs.) 13. Bún Thịt Nướng"
+    },
+    {
+      "id": "t7",
+      "label": "Q.3.4",
+      "prompt": "Bánh Bột Chiên Hành (8 pcs.)"
+    },
+    {
+      "id": "t8",
+      "label": "Q.3.14",
+      "prompt": "Bún Chả Giò"
+    },
+    {
+      "id": "t9",
+      "label": "Q.3.5",
+      "prompt": "Bún Xào Đo Biến"
+    },
+    {
+      "id": "t10",
+      "label": "Q.3.15",
+      "prompt": "Chả Giò (2 pcs.)"
+    },
+    {
+      "id": "t11",
+      "label": "Q.3.6",
+      "prompt": "Bánh Xèo"
+    },
+    {
+      "id": "t12",
+      "label": "Q.3.16",
+      "prompt": "Bún Thịt Nướng Chả Giò"
+    },
+    {
+      "id": "t13",
+      "label": "Q.3.7",
+      "prompt": "Gỏi Tôm Hoặc Gỏi Gà"
+    },
+    {
+      "id": "t14",
+      "label": "Q.3.17",
+      "prompt": "Bún Tôm"
+    },
+    {
+      "id": "t15",
+      "label": "Q.3.8",
+      "prompt": "Gỏi Ngo Sen"
+    },
+    {
+      "id": "t16",
+      "label": "Q.3.18",
+      "prompt": "Bún Tôm Thịt Nướng Chả Giò"
+    },
+    {
+      "id": "t17",
+      "label": "Q.3.9",
+      "prompt": "Phở Hoặc Mì Gà"
+    },
+    {
+      "id": "t18",
+      "label": "Q.3.19",
+      "prompt": "Cá Salmon Hoặc Cá Bông Lau Hấp"
+    },
+    {
+      "id": "t19",
+      "label": "Q.3.10",
+      "prompt": "Bò Xào Cà Ry"
+    },
+    {
+      "id": "t20",
+      "label": "Q.3.20",
+      "prompt": "Mì Xào"
+    },
+    {
+      "id": "t21",
+      "label": "21",
+      "prompt": "A Lotus Stem Salad. B Vietnamese Crepe. A traditional mixture of shrimp and pork, bean sprouts and a delicate sauce folded into a rice powder pancake. C Noodle Soup with shredded chicken. D Wonton Soup. Shrimp, pork dumplings, lettuce, onion and scallions in chicken broth. E Beef stew “Huế Style”. Spicy lemon grass beef noodle soup and shrimp. F Scallions Pancake. Fried sweet flour with scallions. G Vermicelli1 with seafood sautéed with lemon grass sauce."
+    }
+  ],
+  "round": "R2 · Round 2",
+  "problem_number": "3",
+  "pdf_url": "https://www.uklo.org/wp-content/uploads/2022/05/2017_R2.3-Viet.pdf",
+  "solution_pdf_url": "https://www.uklo.org/wp-content/uploads/2022/05/2017_R2.3-Viet.pdf",
+  "solution": {
+    "notes": "The UK Linguistics Olympiad 2017\nProblem 2.3 Take-away Vietnamese (answer blank)\nname          1    2      3      4     5      6    7    8    9    10\ndescription\n\nname          11   12    13     14     15     16   17   18   19   20\ndescription\n\nThe UK Linguistics Olympiad 2017\nSolution and marking.\nScoring: 1 point for each correct cell (max 20)\n\n name             1         2         3           4    5    6    7    8    9    10\n description      D         I         O           F    G    B    Q    A    C     L\n\n name            11        12        13           14   15   16   17   18   19   20\n description      E         P         K           H    R    M     S   N     J    T",
+    "answers": {}
+  }
+}

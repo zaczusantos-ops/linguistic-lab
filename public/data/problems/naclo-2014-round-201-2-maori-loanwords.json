@@ -4,77 +4,160 @@
   "olympiad": "NACLO",
   "year": 2014,
   "language": "Māori Loanwords",
-  "type": "kibuzi",
+  "type": "rosetta",
   "difficulty": "Intermediate",
   "source_url": "https://olimpicos.net/naclo/#2014",
-  "round": "Problems",
-  "problem_number": "2",
-  "intro": "The Māori language, or “te reo Māori”, is the language of the Māori, the indigenous people of New Zealand. It is one of the official languages of New Zealand, along with English and New Zealand Sign Language, and over several centuries it has borrowed many English words. These words are often adapted to better fit the sounds of the Māori language. B1. Below are 20 Māori words that have been adapted from English words. Note that Māori uses a line over vowels to mark them as long. Can you match each word below to the picture that illustrates it? B2. Many English loanwords in Māori deal with introduced Western professions and titles. To what English words do the following Māori words correspond? hekeretari pirinihehe pirihimana tiati",
+  "intro": "The Māori language, or “te reo Māori”, is the language of the Māori, the indigenous people of New Zealand. It is one of the official languages of New Zealand, along with English and New Zealand Sign Language, and over several centuries it has borrowed many English words. These words are often adapted to better fit the sounds of the Māori language.",
   "corpus": {
     "sourceLabel": "Māori Loanwords",
-    "targetLabel": "Translations (Scrambled)",
-    "sourceItems": [
+    "targetLabel": "English / Notes",
+    "entries": [
       {
-        "id": "s-1",
-        "text": "hāma             6.   māti                11.     raina              16.     tīhi"
+        "id": "r-1",
+        "source": "(B) Māori Loanwords (1/2) [15 points]",
+        "target": ""
       },
       {
-        "id": "s-2",
-        "text": "hāpa             7.   paipa               12.    taraka              17.    tūru"
+        "id": "r-2",
+        "source": "A.                         B.                  C.                     D.                      E.",
+        "target": ""
       },
       {
-        "id": "s-3",
-        "text": "hū              8.   piriti              13.   terewhono            18.    wāna"
+        "id": "r-3",
+        "source": "F.                         G.                  H.                     I.                      J.",
+        "target": ""
       },
       {
-        "id": "s-4",
-        "text": "hūtu             9.   pūnu                14.      tiā               19.   whurutu"
+        "id": "r-4",
+        "source": "K.                         L.                  M.                     N.                      O.",
+        "target": ""
       },
       {
-        "id": "s-5",
-        "text": "iniki           10.   pūtu                15.     tiaka              20.    wūru"
-      }
-    ],
-    "targetItems": [
-      {
-        "id": "t-1",
-        "label": "B",
-        "text": "Māori Loanwords (1/2) [15 points]"
-      },
-      {
-        "id": "t-2",
-        "label": "A",
-        "text": "B.                  C.                     D.                      E."
-      },
-      {
-        "id": "t-3",
-        "label": "F",
-        "text": "G.                  H.                     I.                      J."
-      },
-      {
-        "id": "t-4",
-        "label": "K",
-        "text": "L.                  M.                     N.                      O."
-      },
-      {
-        "id": "t-5",
-        "label": "P",
-        "text": "Q.                  R.                     S.                      T."
-      },
-      {
-        "id": "t-6",
-        "label": "B",
-        "text": "Māori Loanwords (2/2)"
+        "id": "r-5",
+        "source": "P.                         Q.                  R.                     S.                      T.",
+        "target": ""
       }
     ]
   },
   "tasks": [
     {
       "id": "t1",
-      "label": "1",
-      "prompt": "Solve the tasks in the Official Problem PDF and record your rules and translations here."
+      "label": "B1",
+      "prompt": "Below are 20 Māori words that have been adapted from English words. Note that Māori uses a line over vowels to mark them as long. Can you match each word below to the picture that illustrates it?"
+    },
+    {
+      "id": "t2",
+      "label": "B1.1",
+      "prompt": "hāma"
+    },
+    {
+      "id": "t3",
+      "label": "B1.6",
+      "prompt": "māti"
+    },
+    {
+      "id": "t4",
+      "label": "B1.11",
+      "prompt": "raina"
+    },
+    {
+      "id": "t5",
+      "label": "B1.16",
+      "prompt": "tīhi"
+    },
+    {
+      "id": "t6",
+      "label": "B1.2",
+      "prompt": "hāpa"
+    },
+    {
+      "id": "t7",
+      "label": "B1.7",
+      "prompt": "paipa"
+    },
+    {
+      "id": "t8",
+      "label": "B1.12",
+      "prompt": "taraka"
+    },
+    {
+      "id": "t9",
+      "label": "B1.17",
+      "prompt": "tūru"
+    },
+    {
+      "id": "t10",
+      "label": "B1.8",
+      "prompt": "piriti"
+    },
+    {
+      "id": "t11",
+      "label": "B1.13",
+      "prompt": "terewhono"
+    },
+    {
+      "id": "t12",
+      "label": "B1.18",
+      "prompt": "wāna"
+    },
+    {
+      "id": "t13",
+      "label": "B1.4",
+      "prompt": "hūtu"
+    },
+    {
+      "id": "t14",
+      "label": "B1.9",
+      "prompt": "pūnu"
+    },
+    {
+      "id": "t15",
+      "label": "B1.14",
+      "prompt": "tiā"
+    },
+    {
+      "id": "t16",
+      "label": "B1.19",
+      "prompt": "whurutu"
+    },
+    {
+      "id": "t17",
+      "label": "B1.5",
+      "prompt": "iniki"
+    },
+    {
+      "id": "t18",
+      "label": "B1.10",
+      "prompt": "pūtu"
+    },
+    {
+      "id": "t19",
+      "label": "B1.15",
+      "prompt": "tiaka"
+    },
+    {
+      "id": "t20",
+      "label": "B1.20",
+      "prompt": "wūru"
+    },
+    {
+      "id": "t21",
+      "label": "B2",
+      "prompt": "Many English loanwords in Māori deal with introduced Western professions and titles. To what English words do the following Māori words correspond? hekeretari pirinihehe pirihimana tiati"
+    },
+    {
+      "id": "t22",
+      "label": "B3",
+      "prompt": "What countries are these? Iharaira Kiupa Peina Tiamani Tiapana"
+    },
+    {
+      "id": "t23",
+      "label": "B4",
+      "prompt": "For each of these English words, predict what the Māori form would be: beef bull cart clock lease meat seal street time watch"
     }
   ],
+  "round": "Problems",
+  "problem_number": "2",
   "pdf_url": "https://olimpicos.net/files/naclo/NACLO_2014_1_Q2.pdf",
   "solution_pdf_url": "https://olimpicos.net/files/naclo/NACLO_2014_1_S2.pdf"
 }

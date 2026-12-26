@@ -4,63 +4,120 @@
   "olympiad": "NACLO",
   "year": 2020,
   "language": "Shiva Sutras",
-  "type": "kibuzi",
+  "type": "rosetta",
   "difficulty": "Intermediate",
   "source_url": "https://olimpicos.net/naclo/#2020",
-  "round": "Problems",
-  "problem_number": "12",
-  "intro": "The following 14-line poem is one of the four sections of a grammar of Sanskrit, an ancient Indian language, written by the 4th-century BCE Indian grammarian Pāṇini. It is called the Akṣarasamāmnāya or Śivasūtras, and it functions as an ordering of the sounds of the Sanskrit language 1 – like the English “A, B, C…” with some special properties. NOTE: ṛ and ḷ are vowels; ñ, n̄, ṇ, ḍ, ṭ, ś, and ṣ are consonants. A consonant with a letter h after it (e.g. jh) is considered a separate ‘sound’ from the consonant without the h (e.g. j). The vowels a i u each have a long counterpart, ā ī ū, which for purposes of the Śivasūtras is considered equivalent with the short form. The organization of the Śivasūtras allows us to give names to certain groups of sounds. For example, the sin- gle syllable aC refers to the vowels (a i u ṛ ḷ e o ai au). Similarly, haL refers to the consonants (all the sounds that are not vowels), and yaṆ refers to a specific class of consonants (y v r l). Each of these single-syllable words (and the group of sounds that it describes) is known as a pratyāhāra. L1. To what do the following pratyāhāras refer? List the sounds:",
+  "intro": "The following 14-line poem is one of the four sections of a grammar of Sanskrit, an ancient Indian language, written by the 4th-century BCE Indian grammarian Pāṇini. It is called the Akṣarasamāmnāya or Śivasūtras, and it functions as an ordering of the sounds of the Sanskrit language 1 – like the English “A, B, C…” with some special properties. NOTE: ṛ and ḷ are vowels; ñ, n̄, ṇ, ḍ, ṭ, ś, and ṣ are consonants. A consonant with a letter h after it (e.g. jh) is considered a separate ‘sound’ from the consonant without the h (e.g. j). The vowels a i u each have a long counterpart, ā ī ū, which for purposes of the Śivasūtras is considered equivalent with the short form. The organization of the Śivasūtras allows us to give names to certain groups of sounds. For example, the sin- gle syllable aC refers to the vowels (a i u ṛ ḷ e o ai au). Similarly, haL refers to the consonants (all the sounds that are not vowels), and yaṆ refers to a specific class of consonants (y v r l). Each of these single-syllable words (and the group of sounds that it describes) is known as a pratyāhāra.",
   "corpus": {
     "sourceLabel": "Shiva Sutras",
-    "targetLabel": "Translations (Scrambled)",
-    "sourceItems": [
+    "targetLabel": "English / Gloss",
+    "entries": [
       {
-        "id": "s-1",
-        "text": "h     y      v       r               Ṭ"
+        "id": "r-1",
+        "source": "a",
+        "target": "i"
       },
       {
-        "id": "s-2",
-        "text": "ñ     m      n̄      ṇ       n       M"
+        "id": "r-2",
+        "source": "u",
+        "target": "Ṇ"
       },
       {
-        "id": "s-3",
-        "text": "j     b      g       ḍ       d       Ś"
+        "id": "r-3",
+        "source": "l",
+        "target": "Ṇ"
       },
       {
-        "id": "s-4",
-        "text": "kh    ph     ch      ṭh      th"
-      }
-    ],
-    "targetItems": [
-      {
-        "id": "t-1",
-        "label": "L",
-        "text": "Shiva Sutras (1/4) [5 Points]"
+        "id": "r-4",
+        "source": "gh",
+        "target": "ḍh"
       },
       {
-        "id": "t-2",
-        "label": "L",
-        "text": "Shiva Sutras (2/4)"
+        "id": "r-5",
+        "source": "dh",
+        "target": "Ṣ"
       },
       {
-        "id": "t-3",
-        "label": "L",
-        "text": "Shiva Sutras (3/4)"
+        "id": "r-6",
+        "source": "c",
+        "target": "ṭ"
       },
       {
-        "id": "t-4",
-        "label": "L",
-        "text": "Shiva Sutras (4/4)"
+        "id": "r-7",
+        "source": "t",
+        "target": "V"
+      },
+      {
+        "id": "r-8",
+        "source": "ś",
+        "target": "ṣ"
+      },
+      {
+        "id": "r-9",
+        "source": "s",
+        "target": "R"
+      },
+      {
+        "id": "r-10",
+        "source": "h",
+        "target": "L"
       }
     ]
   },
   "tasks": [
     {
       "id": "t1",
-      "label": "1",
-      "prompt": "Solve the tasks in the Official Problem PDF and record your rules and translations here."
+      "label": "L1",
+      "prompt": "To what do the following pratyāhāras refer? List the sounds: ...iK? ...haṆ? ...khaY? An ancient Indo-European language of India from which many northern Indian languages are derived"
+    },
+    {
+      "id": "t2",
+      "label": "L2",
+      "prompt": "Give the pratyāhāras for the following classes."
+    },
+    {
+      "id": "t3",
+      "label": "L2.i",
+      "prompt": "...ñ m n̄ ṇ n (nasal consonants) (ii) ...ai au (diphthongs) (iii) ...all sounds"
+    },
+    {
+      "id": "t4",
+      "label": "L3",
+      "prompt": "Explain how to form a pratyāhāra. You may have noticed that, in English, the same thing can be pronounced differently in different contexts. For example, the words a and an mean the same thing, but we use a before consonants and an before vowels. Such rules can often be described as a substitution operation performed under a specified set of conditions, such as “substitute an for a before a vowel.” An advantage of the pratyāhāras is that they can be used to efficiently describe such sound change process-"
+    },
+    {
+      "id": "t5",
+      "label": "L3..",
+      "prompt": "Each of these pratyāhāras is followed by an ending (the ending may be empty, in which case it is marked by the symbol ∅): 6.1.77 iK-aḥ yaṆ-∅ aC-i In technical linguistic terminology, groups of sounds that have meaningful linguistic roles, such as the set of consonants or the set of vowels, are known as natural classes; pratyāhāras are generally natural classes. Here are a few of the changes triggered by this rule 6.1.77; the underlying form is the form before the rule"
+    },
+    {
+      "id": "t6",
+      "label": "L4",
+      "prompt": "Express in your own words the meaning of rule 6.1.77."
+    },
+    {
+      "id": "t7",
+      "label": "L5",
+      "prompt": "How would you translate the meaning of the following endings as they are used in the Aṣṭādhyāyī?"
+    },
+    {
+      "id": "t8",
+      "label": "L5.i",
+      "prompt": "…-aḥ? (ii) …-∅? (iii) …-i?"
+    },
+    {
+      "id": "t9",
+      "label": "L6",
+      "prompt": "The following is a simplified version of rule 8.4.53 of the Aṣṭādhyāyī: jhaLaḥ jaŚ jhaŚi. For each of the fol- lowing underlying forms, write the corresponding written form; if the form is unaffected, write “no change.”"
+    },
+    {
+      "id": "t10",
+      "label": "L6.i",
+      "prompt": "jagatdhana ‘the wealth of the universe’ (ii) tatduḥkha ‘that sorrow’ (iii) bhrātṛnāman ‘brother’s name’ Note that the designations of the rules (6.1.77, 8.4.53) refer to book, chapter, and line numbers of the Aṣṭādhyāyī."
     }
   ],
+  "round": "Problems",
+  "problem_number": "12",
   "pdf_url": "https://olimpicos.net/files/naclo/NACLO_2020_2_Q12.pdf",
   "solution_pdf_url": "https://olimpicos.net/files/naclo/NACLO_2020_2_S12.pdf"
 }

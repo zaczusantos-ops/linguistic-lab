@@ -4,38 +4,113 @@
   "olympiad": "NACLO",
   "year": 2018,
   "language": "The Pame Game",
-  "type": "numerals",
+  "type": "rosetta",
   "difficulty": "Intermediate",
   "source_url": "https://olimpicos.net/naclo/#2018",
-  "round": "Problems",
-  "problem_number": "2",
-  "intro": "The languages Northern and Central Pame belong to the Oto-Pamean branch of the Oto-Manguean language family. They are spoken in separate states of Mexico by approximately 5620 and 4350 people, respectively. Like all languages belonging to the same family, they have preserved some features of the proto-language (the common ancestor language of the family) but have changed in other features, making the languages similar yet different from one another. These differences can be in both the structure of the grammar and in the pronunciation of words. To help you know how words in these languages are pronounced, the following key is given to the pronunciation of the symbols: Some numbers from Northern Pame are given below: 9 = kara tenhiuɲ sante 13 = kara tenhiuɲ gitʃ’aḭ 17 = kanuje tenhiuɲ sante 20 = kanuje tenhiuɲ giriuḭ",
+  "intro": "The languages Northern and Central Pame belong to the Oto-Pamean branch of the Oto-Manguean language family. They are spoken in separate states of Mexico by approximately 5620 and 4350 people, respectively. Like all languages belonging to the same family, they have preserved some features of the proto-language (the common ancestor language of the family) but have changed in other features, making the languages similar yet different from one another. These differences can be in both the structure of the grammar and in the pronunciation of words. To help you know how words in these languages are pronounced, the following key is given to the pronunciation of the symbols: Some numbers from Northern Pame are given below: 9 = kara tenhiuɲ sante 13 = kara tenhiuɲ gitʃ’aḭ 17 = kanuje tenhiuɲ sante 20 = kanuje tenhiuɲ giriuḭ 26 = karnuʔ tenhiuɲ nuji 30 = karnuʔ tenhiuɲ tiria",
   "corpus": {
-    "kind": "equations",
+    "sourceLabel": "The Pame Game",
+    "targetLabel": "English / Gloss",
     "entries": [
       {
-        "id": "n-1",
-        "expression": "(1)   nda ntsawʔ + seskaʔai nda ntsawʔ nda = nda lien tiliɲũhũɲ"
+        "id": "r-1",
+        "source": "t",
+        "target": "voiceless alveolar plosive (the first sound in English tea)"
       },
       {
-        "id": "n-2",
-        "expression": "(2)   kiɲui + nda ntsawʔ = seskaʔai nui"
+        "id": "r-2",
+        "source": "d",
+        "target": "voiced alveolar plosive (the first sound in English do)"
       },
       {
-        "id": "n-3",
-        "expression": "(4)   tiliɲũhũɲ + kik’ai = tilija ✕ nui"
+        "id": "r-3",
+        "source": "n",
+        "target": "voiced alveolar nasal (the first sound in English new)"
       },
       {
-        "id": "n-4",
-        "expression": "(6)   seskaʔai kik’ai + kik’ai = nui ✕ seskaʔai"
+        "id": "r-4",
+        "source": "s",
+        "target": "voiceless alveolar fricative (the first sound in English see)"
       },
       {
-        "id": "n-5",
-        "expression": "(7)   kik’ai + ranhũʔ = nda ntsawʔ"
+        "id": "r-5",
+        "source": "r",
+        "target": "voiced alveolar flap (the sound made by the r in the Spanish word pero)"
       },
       {
-        "id": "n-6",
-        "expression": "(8)   nda + nui = ranhũʔ"
+        "id": "r-6",
+        "source": "l",
+        "target": "voiced alveolar lateral (the first sound in English lead)"
+      },
+      {
+        "id": "r-7",
+        "source": "tʃ’",
+        "target": "voiceless alveolo-palatal ejective affricate (similar to the first sound in English chew)"
+      },
+      {
+        "id": "r-8",
+        "source": "ɲ",
+        "target": "voiced alveolo-palatal nasal (similar to the ny sound in canyon)"
+      },
+      {
+        "id": "r-9",
+        "source": "k",
+        "target": "voiceless velar plosive (the first sound in English key)"
+      },
+      {
+        "id": "r-10",
+        "source": "g",
+        "target": "voiced velar plosive (the first sound in English goo)"
+      },
+      {
+        "id": "r-11",
+        "source": "k’",
+        "target": "voiceless velar ejective (similar to the first sound in English key)"
+      },
+      {
+        "id": "r-12",
+        "source": "ʔ",
+        "target": "voiceless glottal plosive (the sound between the vowels in English uh-oh)"
+      },
+      {
+        "id": "r-13",
+        "source": "h",
+        "target": "voiceless glottal fricative (the first sound in English he)"
+      },
+      {
+        "id": "r-14",
+        "source": "a",
+        "target": "low unrounded vowel (similar to the sound in English ah)"
+      },
+      {
+        "id": "r-15",
+        "source": "e",
+        "target": "mid front unrounded vowel (similar to the sound in English eh)"
+      },
+      {
+        "id": "r-16",
+        "source": "i",
+        "target": "high front unrounded vowel (the first sound in English eat)"
+      },
+      {
+        "id": "r-17",
+        "source": "o",
+        "target": "mid back rounded vowel (similar to the sound in English oh)"
+      },
+      {
+        "id": "r-18",
+        "source": "u",
+        "target": "high back rounded vowel (the first sound in English oops)"
+      },
+      {
+        "id": "r-19",
+        "source": "ḭ",
+        "target": "high front unrounded vowel produced with glottal fry"
+      },
+      {
+        "id": "r-20",
+        "source": "ũ",
+        "target": "high back rounded vowel with nasal airflow"
       }
     ]
   },
@@ -43,9 +118,66 @@
     {
       "id": "t1",
       "label": "1",
-      "prompt": "Solve the tasks in the Official Problem PDF and record your rules and translations here."
+      "prompt": "nda ntsawʔ + seskaʔai nda ntsawʔ nda = nda lien tiliɲũhũɲ"
+    },
+    {
+      "id": "t2",
+      "label": "2",
+      "prompt": "kiɲui + nda ntsawʔ = seskaʔai nui"
+    },
+    {
+      "id": "t3",
+      "label": "3",
+      "prompt": "nda lien nda ✕ nui = nui lien nui"
+    },
+    {
+      "id": "t4",
+      "label": "4",
+      "prompt": "tiliɲũhũɲ + kik’ai = tilija ✕ nui"
+    },
+    {
+      "id": "t5",
+      "label": "5",
+      "prompt": "seskaʔai ranhũʔ ✕ ranhũʔ = nda lien seskaʔai nda ntsawʔ nda"
+    },
+    {
+      "id": "t6",
+      "label": "6",
+      "prompt": "seskaʔai kik’ai + kik’ai = nui ✕ seskaʔai"
+    },
+    {
+      "id": "t7",
+      "label": "7",
+      "prompt": "kik’ai + ranhũʔ = nda ntsawʔ"
+    },
+    {
+      "id": "t8",
+      "label": "8",
+      "prompt": "nda + nui = ranhũʔ"
+    },
+    {
+      "id": "t9",
+      "label": "B1",
+      "prompt": "Given that the following equality is satisfied: Northern Pame Central Pame"
+    },
+    {
+      "id": "t10",
+      "label": "9",
+      "prompt": "teriuhiɲ ✕ kara tenhiuɲ nuji = ranhũʔ lien seskaʔai"
+    },
+    {
+      "id": "t11",
+      "label": "9.a",
+      "prompt": "Convert the following Northern Pame numbers to numerals: nuji = karnuʔ tenhiuɲ teriuhiɲ ="
+    },
+    {
+      "id": "t12",
+      "label": "9.b",
+      "prompt": "Write out the following numbers in Central Pame: 1 = 3 = 9 = 56 = 60 ="
     }
   ],
+  "round": "Problems",
+  "problem_number": "2",
   "pdf_url": "https://olimpicos.net/files/naclo/NACLO_2018_1_Q2.pdf",
   "solution_pdf_url": "https://olimpicos.net/files/naclo/NACLO_2018_1_S2.pdf"
 }

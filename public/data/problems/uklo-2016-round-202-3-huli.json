@@ -5,11 +5,9 @@
   "year": 2016,
   "language": "Huli",
   "type": "kibuzi",
-  "difficulty": "Intermediate",
-  "source_url": "https://olimpicos.net/uklo/#2016",
-  "round": "Problems",
-  "problem_number": "3",
-  "intro": "UKLO Round 2 March 2016\n\nHuli The Huli language is a Trans-New Guinea language spoken in Papua New Guinea. Whereas our ‘arabic’ numbers assume 10 as their base, Huli’s numerical system uses a different base from any other known language. The table shows, in random order, how Huli expresses the perfect squares (i.e. the squares of whole numbers: 12 = 1, 22 = 4, and so on) from 1-100.\n\nQ.3.1 Assign each of these Huli numbers its arabic equivalent in the answer sheet. The next table shows four consecutive numbers written in increasing order; so b = a + 1, c = b + 1, and d = c + 1.",
+  "difficulty": "Olympiad",
+  "source_url": "https://www.uklo.org/past-exam-papers/",
+  "intro": "UKLO Round 2 March 2016\n\nHuli The Huli language is a Trans-New Guinea language spoken in Papua New Guinea. Whereas our ‘arabic’ numbers assume 10 as their base, Huli’s numerical system uses a different base from any other known language. The table shows, in random order, how Huli expresses the perfect squares (i.e. the squares of whole numbers: 12 = 1, 22 = 4, and so on) from 1-100.\n\nLanguage family: Trans-New-Guinea | Author: Bill Huang | UKLO official level/mean score: Round 2 [52%]",
   "corpus": {
     "sourceLabel": "Huli",
     "targetLabel": "Translations (Scrambled)",
@@ -53,22 +51,6 @@
       {
         "id": "s-10",
         "text": "J"
-      },
-      {
-        "id": "s-11",
-        "text": "a"
-      },
-      {
-        "id": "s-12",
-        "text": "b"
-      },
-      {
-        "id": "s-13",
-        "text": "c"
-      },
-      {
-        "id": "s-14",
-        "text": "d"
       }
     ],
     "targetItems": [
@@ -121,36 +103,43 @@
         "id": "t-10",
         "label": "J",
         "text": "ngui waraga, ngui kane-gonaga pira"
-      },
-      {
-        "id": "t-11",
-        "label": "K",
-        "text": "ngui ka, ngui haline-gonaga bearia"
-      },
-      {
-        "id": "t-12",
-        "label": "L",
-        "text": "ngui ka, ngui haline-gonaga hombearia"
-      },
-      {
-        "id": "t-13",
-        "label": "M",
-        "text": "ngui ka, ngui haline-gonaga haleria"
-      },
-      {
-        "id": "t-14",
-        "label": "N",
-        "text": "ngui ka, ngui haline-gonaga deria"
       }
     ]
   },
   "tasks": [
     {
       "id": "t1",
-      "label": "1",
-      "prompt": "Solve the tasks in the Official Problem PDF and record your rules and translations here."
+      "label": "Q.3.1",
+      "prompt": "Assign each of these Huli numbers its arabic equivalent in the answer sheet. The next table shows four consecutive numbers written in increasing order; so b = a + 1, c = b + 1, and d = c + 1. a ngui ka, ngui haline-gonaga bearia b ngui ka, ngui haline-gonaga hombearia c ngui ka, ngui haline-gonaga haleria d ngui ka, ngui haline-gonaga deria"
+    },
+    {
+      "id": "t2",
+      "label": "Q.3.2",
+      "prompt": "Assign the first of these Huli numbers (i.e. #a) its arabic equivalent in the answer sheet."
+    },
+    {
+      "id": "t3",
+      "label": "Q.3.3",
+      "prompt": "Supply Huli translations for the arabic numbers in the answer sheet. Scoring (max 21)  3.1 1 point for each correct cell (max 10)  3.2 1 point (max 1)  3.3 1 point for each correct cell (max 10) o accept kira or kiria  Try not to penalise the same error twice."
+    },
+    {
+      "id": "t4",
+      "label": "Q.3.1",
+      "prompt": "A B C D E F G H I J 36 1 81 25 16 9 4 49 64 100"
+    },
+    {
+      "id": "t5",
+      "label": "Q.3.2",
+      "prompt": "a = 116"
+    },
+    {
+      "id": "t6",
+      "label": "Q.3.3",
+      "prompt": "2 kiria 4 maria 6 waragaria 7 karia 22 nguira-ni karia 44 ngui ki, ngui tebone-gonaga deria 66 ngui ma, ngui dauni-gonaga waragaria 77 ngui dau, ngui waragane-gonaga kiria 88 ngui dau, ngui waragane-gonaga haleria 173 ngui bea, ngui hombeane-gonaga haliria (accept halira) ngui bea, ngui hombeane-gonaga halira Comment"
     }
   ],
-  "pdf_url": "https://olimpicos.net/files/uklo/UKLO_2016_2_Q3.pdf",
+  "round": "R2 · Round 2",
+  "problem_number": "3",
+  "pdf_url": "https://www.uklo.org/wp-content/uploads/2022/05/2016_R2.3-Huli.pdf",
   "solution_pdf_url": "https://olimpicos.net/files/uklo/UKLO_2016_2_S3.pdf"
 }

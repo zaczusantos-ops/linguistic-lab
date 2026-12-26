@@ -1,0 +1,111 @@
+{
+  "id": "uklo-archive-2012-r1-3w-welsh",
+  "title": "Welsh",
+  "olympiad": "UKLO",
+  "year": 2012,
+  "language": "Welsh",
+  "type": "rosetta",
+  "difficulty": "Intermediate",
+  "source_url": "https://www.uklo.org/past-exam-papers/",
+  "intro": "UKLO Round 1 2012 3w. Welsh libraries (10 marks) [corrected 2014] [Corrections by Dr Gwen Awbery]\n\nBelow is a leaflet in Welsh, with English translations, about the library service in the Welsh county Gwynedd. Use the leaflet to answer the questions about Welsh.\n\nQuestion 3w. (Write your answers on the separate answer sheet.)\n\nLanguage family: Indo-European, Celtic | Author: Dick Hudson | UKLO official level/mean score: Foundation / Intermediate [42% // 45%]",
+  "corpus": {
+    "sourceLabel": "Welsh",
+    "targetLabel": "English / Notes",
+    "entries": []
+  },
+  "tasks": [
+    {
+      "id": "t1",
+      "label": "1",
+      "prompt": "What is the Welsh for the following?"
+    },
+    {
+      "id": "t2",
+      "label": "1",
+      "prompt": "Anglesey"
+    },
+    {
+      "id": "t3",
+      "label": "2",
+      "prompt": "library (give two alternatives)"
+    },
+    {
+      "id": "t4",
+      "label": "3",
+      "prompt": "service"
+    },
+    {
+      "id": "t5",
+      "label": "4",
+      "prompt": "Wales"
+    },
+    {
+      "id": "t6",
+      "label": "5",
+      "prompt": "Gwynedd (give two alternatives)"
+    },
+    {
+      "id": "t7",
+      "label": "6",
+      "prompt": "within"
+    },
+    {
+      "id": "t8",
+      "label": "7",
+      "prompt": "card"
+    },
+    {
+      "id": "t9",
+      "label": "8",
+      "prompt": "computers (give two alternatives)"
+    },
+    {
+      "id": "t10",
+      "label": "9",
+      "prompt": "requests"
+    },
+    {
+      "id": "t11",
+      "label": "10",
+      "prompt": "your"
+    },
+    {
+      "id": "t12",
+      "label": "11",
+      "prompt": "and (give two alternatives)"
+    },
+    {
+      "id": "t13",
+      "label": "12",
+      "prompt": "only requests"
+    },
+    {
+      "id": "t14",
+      "label": "13",
+      "prompt": "free requests"
+    },
+    {
+      "id": "t15",
+      "label": "14",
+      "prompt": "local"
+    },
+    {
+      "id": "t16",
+      "label": "15",
+      "prompt": "any books"
+    },
+    {
+      "id": "t17",
+      "label": "Q3",
+      "prompt": "w. Welsh libraries (10 marks) 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15"
+    }
+  ],
+  "round": "R1 · Foundation, Intermediate",
+  "problem_number": "3w",
+  "pdf_url": "https://www.uklo.org/wp-content/uploads/2022/09/2012.3w-Welsh.pdf",
+  "solution_pdf_url": "https://www.uklo.org/wp-content/uploads/2022/09/2012.3w-Welsh.pdf",
+  "solution": {
+    "notes": "SOLUTION\nQ3w. Welsh libraries (10 marks, 15 points)\n      •    1 per correct answer\n      •    ½ if the only error is wrong order\n      •    ½ for one correct form when two are requested\n      •    half points for one correct word in two\n      •    no points for right word with wrong mutation (changed first letter) or wrong\n           suffix.\n    1 Ynys Môn           2 llyfrgell, lyfrgell 3 gwasanaeth      4 Cymru\n    5 Gwynedd,           6 oddi fewn            7 cerdyn         8 gyfrifiaduron,\n    Ngwynedd                                                     cyfrifiaduron\n    9 ceisiadau          10 eich                11 a, ac         12 ceisiadau yn unig\n\n    13 ceisiadau am     14 leol                 15 unrhyw\n    ddim                                        lyfr/lyfrau\n\n\nComments:\nComments on Welsh libraries\nGenerally a straightforward problem, but the questions get harder because the later\nquestions build on patterns that emerge while you’re answering earlier questions.\n•     To find the Welsh for Anglesey, find all the places where Anglesey occurs in the\n      English and see what’s special about their Welsh equivalents; and do the same for\n      all the other words 1-10. These questions merely ask you to retrieve information\n      from the data.\n•     11-14: These questions ask you to put words together, which is straightforward so\n      long as you follow the word order of Welsh, not English.\n•     15: This question is about two basic characteristics of Welsh which you can work\n      out from the data:\n•     singular-plural differences. You can find llyfrau translating books in several\n      places, but in Ceisiadau llyfrau it is translated as the singular: book requests. To\n      understand what is going on here you have to first recognise that the English book\n      requests means the same as requests for books (where books is plural), and\n      secondly to recognise that the -au at the end of llyfrau is the same as on the plural\n      ceisiadau ('requests'), and that the remainder of the word, llyfr is also found in\n      llyfrgell, 'library' - i.e. a library is a book-place (gell in fact means 'place'). (You\n      might find it helpful to relate llyfr to the French livre or even to the libr- of\n      English library.) In short, llyfrau is in fact the plural of llyfr, 'book'.\n•     ‘mutation’, a peculiarity of all Celtic languages, whereby initial consonants mutate\n      (change) from one sentence context to another. This is why some words have two\n      forms (e.g. llyfrgell or lyfrgell; cyfrifiaduron or gyfrifiaduron). This question asks\n      you to spot that in the phrase unrhyw lyfrgell, ‘any library’, the ll of llyfrgell\n      changes to l, and to apply the same rule in constructing ‘any books’.",
+    "answers": {}
+  }
+}

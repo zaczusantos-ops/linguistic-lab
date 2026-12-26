@@ -7,9 +7,7 @@
   "type": "kibuzi",
   "difficulty": "Intermediate",
   "source_url": "https://olimpicos.net/naclo/#2017",
-  "round": "Problems",
-  "problem_number": "14",
-  "intro": "Bulgarian is a Slavic language and, along with the closely related Macedonian language, has several character- istics that set it apart from all other Slavic languages. Old Bulgarian was a highly synthetic language; synthetic languages express meaning by building complex words from smaller pieces. Modern day Bulgarian is a typical analytic language, one which expresses meaning more with word order, like English. Bulgarian currently uses the Cyrillic script, created after the older Glagolitic alphabets. In this problem, a Roman transliteration is used. The letter ‘ǎ’ represents the vowel in the English word but. Here are some sentences given in Bulgarian and the translated equivalents (in no particular order) in English. Answer these questions in the Answer Sheets. N1. Match the Bulgarian sentences with their corresponding English translations. a.            b.             c.              d.            e.           f.              g.          h. N2. Translate the following sentences into English: a. Maymunata gleda tvoyata veshtitsa.",
+  "intro": "Bulgarian is a Slavic language and, along with the closely related Macedonian language, has several character- istics that set it apart from all other Slavic languages. Old Bulgarian was a highly synthetic language; synthetic languages express meaning by building complex words from smaller pieces. Modern day Bulgarian is a typical analytic language, one which expresses meaning more with word order, like English. Bulgarian currently uses the Cyrillic script, created after the older Glagolitic alphabets. In this problem, a Roman transliteration is used. The letter ‘ǎ’ represents the vowel in the English word but. Here are some sentences given in Bulgarian and the translated equivalents (in no particular order) in English. Answer these questions in the Answer Sheets.",
   "corpus": {
     "sourceLabel": "Bulgarian",
     "targetLabel": "Translations (Scrambled)",
@@ -33,14 +31,6 @@
       {
         "id": "s-5",
         "text": "(J)"
-      },
-      {
-        "id": "s-6",
-        "text": "i."
-      },
-      {
-        "id": "s-7",
-        "text": "k."
       }
     ],
     "targetItems": [
@@ -68,26 +58,88 @@
         "id": "t-5",
         "label": "E",
         "text": "The son dressed your baby."
-      },
-      {
-        "id": "t-6",
-        "label": "F",
-        "text": "j."
-      },
-      {
-        "id": "t-7",
-        "label": "G",
-        "text": "l."
       }
     ]
   },
   "tasks": [
     {
       "id": "t1",
-      "label": "1",
-      "prompt": "Solve the tasks in the Official Problem PDF and record your rules and translations here."
+      "label": "N1",
+      "prompt": "Match the Bulgarian sentences with their corresponding English translations."
+    },
+    {
+      "id": "t2",
+      "label": "N2",
+      "prompt": "Translate the following sentences into English:"
+    },
+    {
+      "id": "t3",
+      "label": "N2.a",
+      "prompt": "Maymunata gleda tvoyata veshtitsa."
+    },
+    {
+      "id": "t4",
+      "label": "N2.b",
+      "prompt": "Tvoyata kamila obleche edno momiche."
+    },
+    {
+      "id": "t5",
+      "label": "N2.c",
+      "prompt": "Veshterǎt se prokle."
+    },
+    {
+      "id": "t6",
+      "label": "N2.d",
+      "prompt": "Ti pregǎrna bebeto."
+    },
+    {
+      "id": "t7",
+      "label": "N2.e",
+      "prompt": "Ti vǎrvya."
+    },
+    {
+      "id": "t8",
+      "label": "N2.f",
+      "prompt": "Ti prokle edin veshter. a. b. c. d. e. f."
+    },
+    {
+      "id": "t9",
+      "label": "N3",
+      "prompt": "Translate the following sentences into Bulgarian:"
+    },
+    {
+      "id": "t10",
+      "label": "N3.a",
+      "prompt": "The witch dressed you."
+    },
+    {
+      "id": "t11",
+      "label": "N3.b",
+      "prompt": "The baby watched the girl."
+    },
+    {
+      "id": "t12",
+      "label": "N3.c",
+      "prompt": "The monkey jumped."
+    },
+    {
+      "id": "t13",
+      "label": "N3.d",
+      "prompt": "You hugged a son."
+    },
+    {
+      "id": "t14",
+      "label": "N3.e",
+      "prompt": "Your son dressed a baby. a. b. c. d. e."
+    },
+    {
+      "id": "t15",
+      "label": "N4",
+      "prompt": "Explain your answer."
     }
   ],
+  "round": "Problems",
+  "problem_number": "14",
   "pdf_url": "https://olimpicos.net/files/naclo/NACLO_2017_2_Q14.pdf",
   "solution_pdf_url": "https://olimpicos.net/files/naclo/NACLO_2017_2_S14.pdf"
 }

@@ -7,9 +7,7 @@
   "type": "rosetta",
   "difficulty": "Intermediate",
   "source_url": "https://olimpicos.net/naclo/#2018",
-  "round": "Problems",
-  "problem_number": "17",
-  "intro": "The following mini puzzles deal with five different languages from four different continents. They also deal with various sounds from world languages. In linguistics, sounds are grouped together based on some of their properties. For example, the following chart shows some linguistic sounds: Alveolar                          n                       d                        t                      s So, for example, n, d, t, and s are all alveolar sounds, while b, d, and g are all voiced stops. (The meanings of these linguistic terms are not relevant for this problem). For this problem, there are five types of sounds that are especially relevant. These are listed in the chart be- low, along with the sounds used in this problem that fall into each category: Voiceless Consonants p, t, k, f, s, š, h, q, č Q1. Indonesian, spoken by roughly 200 million people, is the official language of Indonesia. Below are some Indonesian words with their English translations. Fill in the blanks from the chart. Indonesian           English                     Indonesian                  English              Indonesian              English",
+  "intro": "The following mini puzzles deal with five different languages from four different continents. They also deal with various sounds from world languages. In linguistics, sounds are grouped together based on some of their properties. For example, the following chart shows some linguistic sounds: Alveolar                          n                       d                        t                      s So, for example, n, d, t, and s are all alveolar sounds, while b, d, and g are all voiced stops. (The meanings of these linguistic terms are not relevant for this problem). For this problem, there are five types of sounds that are especially relevant. These are listed in the chart be- low, along with the sounds used in this problem that fall into each category: Voiceless Consonants p, t, k, f, s, š, h, q, č",
   "corpus": {
     "sourceLabel": "Better Left Unsaid",
     "targetLabel": "English / Gloss",
@@ -78,226 +76,73 @@
         "id": "r-13",
         "source": "Voiced Consonants",
         "target": "b, d, g, j, r, l, ǰ, w, y, m, n, ŋ"
-      },
-      {
-        "id": "r-14",
-        "source": "a.",
-        "target": "b."
-      },
-      {
-        "id": "r-15",
-        "source": "Mandar",
-        "target": "English"
-      },
-      {
-        "id": "r-16",
-        "source": "Mandar",
-        "target": "English"
-      },
-      {
-        "id": "r-17",
-        "source": "mambatta",
-        "target": "to split"
-      },
-      {
-        "id": "r-18",
-        "source": "mattunu",
-        "target": "to burn"
-      },
-      {
-        "id": "r-19",
-        "source": "dibatta",
-        "target": "to be split"
-      },
-      {
-        "id": "r-20",
-        "source": "ditunu",
-        "target": "to be burnt"
-      },
-      {
-        "id": "r-21",
-        "source": "mandeŋŋeq",
-        "target": "to carry on the back"
-      },
-      {
-        "id": "r-22",
-        "source": "massiraq",
-        "target": "to tie"
-      },
-      {
-        "id": "r-23",
-        "source": "dideŋŋeq",
-        "target": "to be carried on the back"
-      },
-      {
-        "id": "r-24",
-        "source": "disiraq",
-        "target": "to be tied"
-      },
-      {
-        "id": "r-25",
-        "source": "maŋidaŋ",
-        "target": "to crave"
-      },
-      {
-        "id": "r-26",
-        "source": "(c)",
-        "target": "to throw"
-      },
-      {
-        "id": "r-27",
-        "source": "diidaŋ",
-        "target": "to be craved"
-      },
-      {
-        "id": "r-28",
-        "source": "ditimbe",
-        "target": "to be thrown"
-      },
-      {
-        "id": "r-29",
-        "source": "mappasuŋ",
-        "target": "to send out"
-      },
-      {
-        "id": "r-30",
-        "source": "(d)",
-        "target": "to feed"
-      },
-      {
-        "id": "r-31",
-        "source": "dipasuŋ",
-        "target": "to be sent out"
-      },
-      {
-        "id": "r-32",
-        "source": "dipande",
-        "target": "to be fed"
-      },
-      {
-        "id": "r-33",
-        "source": "c.",
-        "target": "d."
-      },
-      {
-        "id": "r-34",
-        "source": "Quechua",
-        "target": "English"
-      },
-      {
-        "id": "r-35",
-        "source": "Quechua",
-        "target": "English"
-      },
-      {
-        "id": "r-36",
-        "source": "kam",
-        "target": "you"
-      },
-      {
-        "id": "r-37",
-        "source": "sinik",
-        "target": "porcupine"
-      },
-      {
-        "id": "r-38",
-        "source": "kamba",
-        "target": "yours"
-      },
-      {
-        "id": "r-39",
-        "source": "sinikpa",
-        "target": "porcupine’s"
-      },
-      {
-        "id": "r-40",
-        "source": "atam",
-        "target": "frog"
-      },
-      {
-        "id": "r-41",
-        "source": "čilispa",
-        "target": "streamless region’s"
-      },
-      {
-        "id": "r-42",
-        "source": "atambi",
-        "target": "in the frog"
-      },
-      {
-        "id": "r-43",
-        "source": "čilis",
-        "target": "streamless region"
-      },
-      {
-        "id": "r-44",
-        "source": "hatum",
-        "target": "the big one"
-      },
-      {
-        "id": "r-45",
-        "source": "sača",
-        "target": "jungle"
-      },
-      {
-        "id": "r-46",
-        "source": "(e)",
-        "target": "the big one’s"
-      },
-      {
-        "id": "r-47",
-        "source": "sačapi",
-        "target": "in the jungle"
-      },
-      {
-        "id": "r-48",
-        "source": "(f)",
-        "target": "in the big one"
-      },
-      {
-        "id": "r-49",
-        "source": "punǰa",
-        "target": "day"
-      },
-      {
-        "id": "r-50",
-        "source": "punǰapi",
-        "target": "in the daytime"
-      },
-      {
-        "id": "r-51",
-        "source": "e.",
-        "target": "f."
-      },
-      {
-        "id": "r-52",
-        "source": "Zoque",
-        "target": "English"
-      },
-      {
-        "id": "r-53",
-        "source": "Zoque",
-        "target": "English"
-      },
-      {
-        "id": "r-54",
-        "source": "burru",
-        "target": "burro"
-      },
-      {
-        "id": "r-55",
-        "source": "flawta",
-        "target": "harmonica"
       }
     ]
   },
   "tasks": [
     {
       "id": "t1",
-      "label": "1",
-      "prompt": "Solve the tasks in the Official Problem PDF and record your rules and translations here."
+      "label": "Q1",
+      "prompt": "Indonesian, spoken by roughly 200 million people, is the official language of Indonesia. Below are some Indonesian words with their English translations. Fill in the blanks from the chart. Indonesian English Indonesian English Indonesian English meŋuji to test mendapat to obtain memutus to cut off diuji to be tested didapat to be obtained diputus to be cut off"
+    },
+    {
+      "id": "t2",
+      "label": "Q2",
+      "prompt": "Mandar is one of many local languages spoken in Indonesia. It has about 480,000 speakers. Below are some Mandar words with their English translations. Fill in the blanks from the chart. Mandar English Mandar English mambatta to split mattunu to burn dibatta to be split ditunu to be burnt mandeŋŋeq to carry on the back massiraq to tie"
+    },
+    {
+      "id": "t3",
+      "label": "Q3",
+      "prompt": "The Quechua languages are a group of languages spoken in South America. Below are some words from the variety of Quechua spoken in Puyo Pungo in Eastern Ecuador, along with their English translations. Fill in the blanks from the chart. Quechua English Quechua English kam you sinik porcupine kamba yours sinikpa porcupine’s atam frog čilispa streamless region’s"
+    },
+    {
+      "id": "t4",
+      "label": "Q3.e",
+      "prompt": "the big one’s sačapi in the jungle"
+    },
+    {
+      "id": "t5",
+      "label": "Q3.f",
+      "prompt": "in the big one punǰa day punǰapi in the daytime"
+    },
+    {
+      "id": "t6",
+      "label": "Q4",
+      "prompt": "The Zoque languages are spoken in in southern Mexico. On the next page are some Zoque words with their English translations. Fill in the blanks from the chart. Zoque English Zoque English burru burro flawta harmonica mburru my burro (g) my harmonica g. pama clothing šapun soap mbama my clothing šapun my soap h."
+    },
+    {
+      "id": "t7",
+      "label": "Q5",
+      "prompt": "Below are some words from the language Lunyole, spoken in Uganda, along with their English transla- tions. Fill in the blanks from the chart. Lunyole English Lunyole English oludaalo day olusosi mountain endaalo days (j) mountains j. oluboyooboyo hullabaloo olubafu rib k. emboyooboyo hullabaloos (k) ribs"
+    },
+    {
+      "id": "t8",
+      "label": "Q5.l",
+      "prompt": "spokes (of a bicycle wheel) efudu rainbows m. olukalala list olutambi candle ekalala lists (m) candles"
+    },
+    {
+      "id": "t9",
+      "label": "Q6",
+      "prompt": "Tying it all together"
+    },
+    {
+      "id": "t10",
+      "label": "Q6.a",
+      "prompt": "All five of the languages in this problem display processes that avoid a specific type of sound combina- tion. Fill in the blanks in the following sentence to describe this generalization: (HINT: The blanks should be chosen from the following list: Vowel, Consonant, Nasal, Voiced Consonant, Voiceless Consonant.) Avoid having a _(n):______________ directly followed by a _(o):________________."
+    },
+    {
+      "id": "t11",
+      "label": "Q6.b",
+      "prompt": "English does not obey the rule from Part 6 (a). In fact, there is an English word in this bolded sentence that violates this rule. Write the English word from the previous sentence that violates the rule de- scribed in the box above in 6a. p."
+    },
+    {
+      "id": "t12",
+      "label": "Q7",
+      "prompt": "Explain your answer to (Q6a) by describing how this generalization applies to each of the five languages."
     }
   ],
+  "round": "Problems",
+  "problem_number": "17",
   "pdf_url": "https://olimpicos.net/files/naclo/NACLO_2018_2_Q17.pdf",
   "solution_pdf_url": "https://olimpicos.net/files/naclo/NACLO_2018_2_S17.pdf"
 }

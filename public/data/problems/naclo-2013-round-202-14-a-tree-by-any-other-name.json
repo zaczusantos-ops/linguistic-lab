@@ -7,32 +7,32 @@
   "type": "rosetta",
   "difficulty": "Intermediate",
   "source_url": "https://olimpicos.net/naclo/#2013",
-  "round": "Problems",
-  "problem_number": "14",
   "intro": "A decision tree consists of a pivot word, a positive branch, and a negative branch. Each branch has either a decision tree or a final word. A decision tree is applied to a set of words called a context. If a context con- tains the pivot word (anywhere), then the positive branch is followed. If the context does not, the negative branch is followed. When a final word is reached, the tree has classified the context. Decision trees are used to predict words based on their contexts, and they're useful in automatic text processing applications. For instance, to classify which main verb is used in each phrasal verbs below, based on its context of parti- cles, we could use the following decision tree. take back take up with take to go back on go up to",
   "corpus": {
     "sourceLabel": "A Tree by Any Other Name",
-    "targetLabel": "English / Gloss",
+    "targetLabel": "English / Notes",
     "entries": [
       {
         "id": "r-1",
-        "source": "YOUR NAME:",
-        "target": "REGISTRATION #"
-      },
-      {
-        "id": "r-2",
-        "source": "YOUR NAME:",
-        "target": "REGISTRATION #"
+        "source": "(N) A Tree by Any Other Name (1/2) [10 points]",
+        "target": ""
       }
     ]
   },
   "tasks": [
     {
       "id": "t1",
-      "label": "1",
-      "prompt": "Solve the tasks in the Official Problem PDF and record your rules and translations here."
+      "label": "N1",
+      "prompt": "The depth of a tree is the most number of words on a path to any final word. The depth of the example tree above is 3 (up, back, on). Draw the decision tree of least depth that correctly classifies the main verbs {call, check, come} in the following phrasal verbs, based only on their particles {across, as, down, in, on, out, to, up, with}. call down to call out to check in on check up on come across as come down with come on to come out with come up with"
+    },
+    {
+      "id": "t2",
+      "label": "N2",
+      "prompt": "The size of a tree is the number of final words it contains. The size of the example tree above is 5. Draw the smallest decision tree that distinguishes between \"on\" and \"up\" following \"hold\" in these excerpts from Shakespeare, using any words in the surrounding sentences as context. Does he not hold up his head, as it were, and strut in his gait? Must have a word anon. Lay hold on him. Good people, enter, and lay hold on him. The law hath yet another hold on you."
     }
   ],
+  "round": "Problems",
+  "problem_number": "14",
   "pdf_url": "https://olimpicos.net/files/naclo/NACLO_2013_2_Q14.pdf",
   "solution_pdf_url": "https://olimpicos.net/files/naclo/NACLO_2013_2_S14.pdf"
 }

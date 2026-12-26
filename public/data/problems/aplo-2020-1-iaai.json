@@ -7,9 +7,7 @@
   "type": "phonology",
   "difficulty": "Advanced",
   "source_url": "https://olimpicos.net/aplo/#2020",
-  "round": "Problems",
-  "problem_number": "1",
-  "intro": "Problem 1 (20 points). Here are some phrases spoken by two speakers of Iaai and their English translations in arbitrary order.\n\nSpeaker 1 (male, 50 years old) Speaker 2 (male, 12 years old) (a) For each speaker, determine the correct correspondences. (b) Translate into English: Mention any meaning that is not reflected in the literal translation. (c) Given below are some English words and their Iaai translations:",
+  "intro": "Problem 1 (20 points). Here are some phrases spoken by two speakers of Iaai and their English translations in arbitrary order.\n\nSpeaker 1 (male, 50 years old) Speaker 2 (male, 12 years old) (a) For each speaker, determine the correct correspondences.",
   "corpus": {
     "formALabel": "Form A",
     "formBLabel": "Form B",
@@ -115,42 +113,58 @@
         "formA": "an waajem",
         "formB": "q.",
         "gloss": "your dugout"
-      },
-      {
-        "id": "p-18",
-        "formA": "dog = kuli",
-        "formB": "tea = trii",
-        "gloss": "canoe = ok"
       }
     ]
   },
   "tasks": [
     {
       "id": "t1",
-      "label": "1",
-      "prompt": "Translate into Iaai in all possible ways:"
+      "label": "b",
+      "prompt": "Translate into English:"
     },
     {
       "id": "t2",
+      "label": "18",
+      "prompt": "belem waajem"
+    },
+    {
+      "id": "t3",
+      "label": "19",
+      "prompt": "karopëë hoon hinyö Mention any meaning that is not reflected in the literal translation."
+    },
+    {
+      "id": "t4",
+      "label": "c",
+      "prompt": "Given below are some English words and their Iaai translations: dog = kuli tea = trii canoe = ok"
+    },
+    {
+      "id": "t5",
+      "label": "5",
+      "prompt": "Translate into Iaai in all possible ways:"
+    },
+    {
+      "id": "t6",
       "label": "r",
       "prompt": "the cat’s tea"
     },
     {
-      "id": "t3",
+      "id": "t7",
       "label": "s",
       "prompt": "Kua’s coconut"
     },
     {
-      "id": "t4",
+      "id": "t8",
       "label": "t",
       "prompt": "his canoe"
     },
     {
-      "id": "t5",
+      "id": "t9",
       "label": "u",
-      "prompt": "my dog △ !    Iaai belongs to the Austronesian family. It is spoken by approx. 4,000 people in Ouvéa Island, New Caledonia. â, ë and ö are vowels. A dugout is a long, narrow canoe made of a tree trunk. A yam is a starchy vegetable, similar to a sweet potato. Coke is a carbonated beverage sold around the world by The Coca-Cola Company, an American multinational company. Aiawa and Kua are names of people. —Rujul Gandhi"
+      "prompt": "my dog"
     }
   ],
+  "round": "Problems",
+  "problem_number": "1",
   "pdf_url": "https://olimpicos.net/files/aplo/APLO_2020_Q1.pdf",
   "solution_pdf_url": "https://olimpicos.net/files/aplo/APLO_2020_S1.pdf"
 }

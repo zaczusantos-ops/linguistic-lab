@@ -1,0 +1,189 @@
+{
+  "id": "uklo-archive-2013-r2-5-indonesian-swahili",
+  "title": "Indonesian, Swahili",
+  "olympiad": "UKLO",
+  "year": 2013,
+  "language": "Indonesian, Swahili",
+  "type": "kibuzi",
+  "difficulty": "Olympiad",
+  "source_url": "https://www.uklo.org/past-exam-papers/",
+  "intro": "Round 2 2013 Indonesian (Bahasa Indonesia) is an Austronesian language widely spoken as a first or second language throughout the countries of Indonesia and East Timor. It is closely related to Malay, which is spoken in Malaysia, Brunei, and Singapore. Swahili (Kiswahili) is a Bantu language spoken natively by many groups living on the coast of East Africa and as a second language throughout Kenya, Tanzania, Uganda, the Comoros, Mozambique, Burundi, Somalia, Rwanda, and the Democratic Republic of the Congo. These two languages are lingua francas, used for trade, business, and education among peoples with different mother tongues. Though they originated on different continents and come from different language families, Indonesian and Swahili share a substantial amount of vocabulary, thanks primarily to loans from Arabic, but also from English, Portuguese, and German or Dutch. While many of these loans are related to commonly-loaned domains such as technology, religion, or animals (compare the Swahili word for “lion,” simba, with the\n\nLanguage family: Multiple (Austronesian, Atlantic-Congo) | Author: Catherine Sheard | UKLO official level/mean score: Round 2 [50%]",
+  "corpus": {
+    "sourceLabel": "Indonesian, Swahili",
+    "targetLabel": "Translations (Scrambled)",
+    "sourceItems": [
+      {
+        "id": "s-1",
+        "text": "Swahili"
+      }
+    ],
+    "targetItems": [
+      {
+        "id": "t-1",
+        "label": "A",
+        "text": "Indonesian"
+      }
+    ]
+  },
+  "tasks": [
+    {
+      "id": "t1",
+      "label": "5.1",
+      "prompt": "Match each English sentence in the table on the answer sheet with the number or letter of its Indonesian and Swahili translations."
+    },
+    {
+      "id": "t2",
+      "label": "5.2",
+      "prompt": "There are a number of pairs of ‘misleading cognates’ (or ‘false friends’) – words in Indonesian and Swahili that have the same roots but have different meanings in English. Pick two such pairs, and say what they mean in English."
+    },
+    {
+      "id": "t3",
+      "label": "5.3",
+      "prompt": "Translate the following sentences into Indonesian and Swahili:"
+    },
+    {
+      "id": "t4",
+      "label": "1",
+      "prompt": "I speak Hebrew."
+    },
+    {
+      "id": "t5",
+      "label": "2",
+      "prompt": "I like my sister's shirt."
+    },
+    {
+      "id": "t6",
+      "label": "3",
+      "prompt": "He sold me a flag."
+    },
+    {
+      "id": "t7",
+      "label": "4",
+      "prompt": "Egypt is safe."
+    },
+    {
+      "id": "t8",
+      "label": "5",
+      "prompt": "He sells me a headscarf."
+    },
+    {
+      "id": "t9",
+      "label": "6",
+      "prompt": "Today I am reading a book."
+    },
+    {
+      "id": "t10",
+      "label": "7",
+      "prompt": "In Swahili you can study the Bible."
+    },
+    {
+      "id": "t11",
+      "label": "8",
+      "prompt": "The Dutch are poor."
+    },
+    {
+      "id": "t12",
+      "label": "9",
+      "prompt": "On Thursdays I read books."
+    },
+    {
+      "id": "t13",
+      "label": "10",
+      "prompt": "My brother studies your book."
+    },
+    {
+      "id": "t14",
+      "label": "5",
+      "prompt": "Playing the cognate game (Answer sheet)"
+    },
+    {
+      "id": "t15",
+      "label": "5.1",
+      "prompt": "English Swahili (1-20) Indonesian (a-t) Bring me your notebook. Bring your books to school. He sold me a book. His shirt is on his thigh. I didn't have time on Friday. I have books about Jews. I like the Dutch flag. I speak Swahili. I study biology. In Swahili you can say what's new. My brother's shirt is green My sister studies chemistry. My sister's headscarf is blue. On Fridays I pray. These districts are safe. This list says that you are poor."
+    },
+    {
+      "id": "t16",
+      "label": "5.2",
+      "prompt": "Swahili English meaning of Indonesian English meaning of Indonesian word Swahili word misleading cognate misleading cognate"
+    },
+    {
+      "id": "t17",
+      "label": "5.3",
+      "prompt": "Swahili Indonesian 1. 2. 3. 4. 5. 6. 7. 8. 9. 10."
+    },
+    {
+      "id": "t18",
+      "label": "5",
+      "prompt": "Playing the cognate game (solutions and marking) 5.1: 1 point for each correct answer (total = 40) 5.2: 1 point for each correct pair and an additional point for each correct English translation (total = 4) 5.3: 2 points for each perfect answer, 1 point for getting the basic idea with minor errors (total = 40) Grand total = 84."
+    },
+    {
+      "id": "t19",
+      "label": "5.1",
+      "prompt": "English Swahili (1-20) Indonesian (a-t) Bring me your notebook. 10 A Bring your books to school. 9 B He sold me a book. 1 E His shirt is on his thigh. 17 J I didn't have time on Friday. 19 S I have books about Jews. 11 Q"
+    },
+    {
+      "id": "t20",
+      "label": "5.2",
+      "prompt": "Swahili English meaning of Indonesian English meaning of Indonesian word Swahili word misleading cognate misleading cognate daftari notebook daftar list kaka brother kakak (older) sister (or brother) katika in ketika on kitabu book (al-)kitab the bible"
+    },
+    {
+      "id": "t21",
+      "label": "5.3",
+      "prompt": "Swahili Indonesian"
+    },
+    {
+      "id": "t22",
+      "label": "1",
+      "prompt": "Ninasema Kiyahudi Saya bisa berbahasa Yahudi"
+    },
+    {
+      "id": "t23",
+      "label": "2",
+      "prompt": "Ninapenda shati la dada wangu Saya suka kemeja adikku OR Saya suka kemeja kakakku"
+    },
+    {
+      "id": "t24",
+      "label": "3",
+      "prompt": "Aliniuza bendera Dia menjual saya bendera"
+    },
+    {
+      "id": "t25",
+      "label": "4",
+      "prompt": "Misri ni salama Mesri (adalah) selamat"
+    },
+    {
+      "id": "t26",
+      "label": "5",
+      "prompt": "Ananiuza hijabu Dia menjual saya jilbab"
+    },
+    {
+      "id": "t27",
+      "label": "6",
+      "prompt": "Leo ninasoma kitabu Hari ini saya membaca buku"
+    },
+    {
+      "id": "t28",
+      "label": "7",
+      "prompt": "Katika Kiswahili unaweza Di Bahasa Swahili Anda bisa belajar kujifunza biblia al-kitab"
+    },
+    {
+      "id": "t29",
+      "label": "8",
+      "prompt": "Waholanzi ni meskini Belanda-Belanda (adalah) miskin"
+    },
+    {
+      "id": "t30",
+      "label": "9",
+      "prompt": "Siku za alhamisi ninasoma vitabu Ketika hari kamis saya membaca buku- buku"
+    },
+    {
+      "id": "t31",
+      "label": "10",
+      "prompt": "Kaka wangu anajifunza kitabu Adikku belajar bukumu OR Kakakku chako belajar bukumu"
+    }
+  ],
+  "round": "R2 · Round 2",
+  "problem_number": "5",
+  "pdf_url": "https://www.uklo.org/wp-content/uploads/2022/09/2013r2.5-Indonesian-Swahili-.pdf",
+  "solution_pdf_url": "https://www.uklo.org/wp-content/uploads/2022/09/2013r2.5-Indonesian-Swahili-.pdf"
+}

@@ -1,0 +1,67 @@
+{
+  "id": "uklo-archive-2020-r1-5-mongo",
+  "title": "Mongo",
+  "olympiad": "UKLO",
+  "year": 2020,
+  "language": "Mongo",
+  "type": "rosetta",
+  "difficulty": "Intermediate",
+  "source_url": "https://www.uklo.org/past-exam-papers/",
+  "intro": "Problem 5. Hello Mongo! (15 marks) Mongo (also known as Nkundo or Lomongo) is a Bantu language spoken by the Mongo peoples of the central Democratic Republic of the Congo. Presently, there are around 400,000 native speakers spread out over a large area around the Congo river.\n\nBelow is a table showing for a few Lomongo verbs the different inflections (forms) they take to show grammatical differences. The contrasts are similar to those in our verb to be: imperative (Be good!); with you (You are good); with he/she (She is good); with they (They are good).\n\nNote that\n\nimperative            with you            with he/she         with they           English botɑ                  ootɑ                ɑotɑ                bɑotɑ               ‘beget’ kɑmbɑ                 okɑmbɑ              ɑkɑmbɑ              bɑkɑmbɑ             ‘work’\n\nLanguage family: Altantic-Congo, Bantu | Author: Kevin Liang | UKLO official level/mean score: Foundation / Intermediate [70% // 86%]",
+  "corpus": {
+    "sourceLabel": "Mongo",
+    "targetLabel": "English / Gloss",
+    "entries": [
+      {
+        "id": "r-1",
+        "source": "•",
+        "target": "<d͡ʒ> is a consonant pronounced like the <dge> in the English word edge."
+      },
+      {
+        "id": "r-2",
+        "source": "•",
+        "target": "<ŋ> is a consonant pronounced like the <ng> at the end of the English word sing."
+      },
+      {
+        "id": "r-3",
+        "source": "•",
+        "target": "<e> and <ɛ> are different."
+      },
+      {
+        "id": "r-4",
+        "source": "•",
+        "target": "<o> and <ɑ> are different."
+      }
+    ]
+  },
+  "tasks": [
+    {
+      "id": "t1",
+      "label": "Q5",
+      "prompt": "1. Fill in the blanks in the table below. imperative with you with he/she with they English bɑkisɑ (1) (2) (3) ‘add’"
+    },
+    {
+      "id": "t2",
+      "label": "4",
+      "prompt": "wɑndɑ (5) (6) ‘begin’ sololɑ (7) (8) bɑsololɑ ‘chat’ ponɑmɑ (9) ɑponɑmɑ (10) ‘elect’"
+    },
+    {
+      "id": "t3",
+      "label": "11",
+      "prompt": "oowɑ (12) (13) ‘cure’"
+    },
+    {
+      "id": "t4",
+      "label": "14",
+      "prompt": "(15) ɑɑlusɑ (16) ‘turn’ loŋɡɑ (17) (18) (19) ‘win’"
+    }
+  ],
+  "round": "R1 · Foundation, Intermediate",
+  "problem_number": "5",
+  "pdf_url": "https://www.uklo.org/wp-content/uploads/2022/05/2020_5.-Mongo.pdf",
+  "solution_pdf_url": "https://www.uklo.org/wp-content/uploads/2022/05/2020_5.-Mongo.pdf",
+  "solution": {
+    "notes": "Your name:\n\n            The UK Linguistics Olympiad 2020\n                                      Round 1\n\nSolution and marking.\nScoring: (max 19)\n\n    •     1 point for each correct word. No half marks.\n              o Don’t penalise using <a> for <ɑ>.\n\n\n\n imperative             2nd sg.              3rd sg.                 3rd pl.             English\n\n bɑkisɑ                 (1) oɑkisɑ           (2) ɑɑkisɑ              (3) bɑɑkisɑ         ‘add’\n\n (4) ɑndɑ               wɑndɑ                (5) ɑndɑ                (6) bɑndɑ           ‘begin’\n\n sololɑ                 (7) osololɑ          (8) ɑsololɑ             bɑsololɑ            ‘chat’\n\n ponɑmɑ                 (9) oponɑmɑ          ɑponɑmɑ                 (10) bɑponɑmɑ       ‘elect’\n\n (11) bowɑ              oowɑ                 (12) ɑowɑ               (13) bɑowa          ‘cure’\n\n (14) bɑlusɑ            (15) oɑlusɑ          ɑɑlusɑ                  (16) bɑɑlusɑ        ‘turn’\n\n loŋɡɑ                  (17) oloŋɡɑ          (18) ɑloŋɡɑ             (19) bɑloŋɡɑ        ‘win’\n\n\n\nCommentary\nThe prefixes for the different inflections are as follows:\n\n imperative             with you             with he/she             with they\n\n ∅- (i.e. no prefix)    o-                   ɑ-                      bɑ-\n\n\n\nThere are three rules for changing the word after adding a prefix, but crucially they need to be applied in the\nfollowing order:\n\n1) if there is an [o] before another vowel, change the [o] to a [w]\n\n2) if there are two consecutive vowels, the first vowel is deleted\n\n3) if there is a [b] between two vowels (or more simply if there is a vowel before a [b]), the [b] is deleted\n\nAnother way of thinking about it: distinguish vowel- or consonant-initial stems, and vary the form of the prefix:\n\n    •     vowel-initial: prefix = w-, a-, ba-\n    •     consonant-initial: prefix = o-, a-, ba-\n               o but delete initial b after a prefix\n    •     In all cases, delete a vowel if immediately followed by another vowel.",
+    "answers": {}
+  }
+}

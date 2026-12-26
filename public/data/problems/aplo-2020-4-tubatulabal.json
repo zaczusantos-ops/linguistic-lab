@@ -7,8 +7,6 @@
   "type": "rosetta",
   "difficulty": "Advanced",
   "source_url": "https://olimpicos.net/aplo/#2020",
-  "round": "Problems",
-  "problem_number": "4",
   "intro": "Problem 4 (20 points). Here are some words in Tübatulabal and their English translations. The marks ́ and ̀ on a vowel denote primary and secondary stresses respectively, on the syllable containing that vowel.\n\nBelow are other words in Tübatulabal with all twenty-four (24) stress marks removed. Place the missing stress marks on (9–17), making sure to place primary and secondary stresses correctly. △ Tübatulabal people. It is now extinct. č, ŋ, š, z̨, ž̨ and ʔ are consonants. ɨ is a vowel. ː denotes a long vowel. A willow blind is a piece of equipment used for bird-hunting. —Rujul Gandhi, Shardul Chiplunkar",
   "corpus": {
     "sourceLabel": "Tübatulabal",
@@ -140,9 +138,11 @@
     {
       "id": "t1",
       "label": "1",
-      "prompt": "Solve the tasks in the Official Problem PDF and record your rules and translations here."
+      "prompt": "Tübatulabal people. It is now extinct. č, ŋ, š, z̨, ž̨ and ʔ are consonants. ɨ is a vowel. ː denotes a long vowel. A willow blind is a piece of equipment used for bird-hunting."
     }
   ],
+  "round": "Problems",
+  "problem_number": "4",
   "pdf_url": "https://olimpicos.net/files/aplo/APLO_2020_Q4.pdf",
   "solution_pdf_url": "https://olimpicos.net/files/aplo/APLO_2020_S4.pdf"
 }

@@ -7,9 +7,7 @@
   "type": "rosetta",
   "difficulty": "Intermediate",
   "source_url": "https://olimpicos.net/onling/#2021",
-  "round": "Problems",
-  "problem_number": "3",
-  "intro": "OnLing 2021 (Problems) — Problem 3: Turkish Bird Language.\n\nOpen the Official Problem PDF above to inspect any diagrams, scripts, or full formatting.",
+  "intro": "OnLing 2021 — Problem 3: Turkish Bird Language\n\nOnLing 2021 publishes its official analysis booklet for Turkish Bird Language. Work through the language system and use Reveal All Answers in the Tasks panel to compare with the official solution.",
   "corpus": {
     "sourceLabel": "Turkish Bird Language",
     "targetLabel": "English / Notes",
@@ -18,9 +16,20 @@
   "tasks": [
     {
       "id": "t1",
-      "label": "1",
-      "prompt": "Solve the tasks in the Official Problem PDF and record your rules and translations here."
+      "label": "1.",
+      "prompt": "Analyze the grammatical/phonological system of Turkish Bird Language and formulate the governing rules."
+    },
+    {
+      "id": "t2",
+      "label": "2.",
+      "prompt": "Verify your predictions against the official OnLing 2021 solution notes."
     }
   ],
-  "solution_pdf_url": "https://olimpicos.net/files/onling/OnLing_2021_S1-4.pdf"
+  "round": "Problems",
+  "problem_number": "3",
+  "solution_pdf_url": "https://olimpicos.net/files/onling/OnLing_2021_S1-4.pdf",
+  "solution": {
+    "notes": "3. Turkish Bird Language\n\nThe middle part of each whistle corresponds to the middle part of each word—the vowel. The\nhigher the pitch, the brighter and higher the vowel (i > e > a): that is, the tongue is positioned both\nfurther to the front and closer to the roof of the mouth. However, the vowels in recordings 8 (biz)\nand 9 (geç) are articulated very similarly and are therefore quite hard to distinguish.\n\nThe consonants that occur in the problem can be divided into three categories based on their place\nof articulation: dorsal (k, g), coronal (t, d, n, r, s, z, ç), or labial (b). Each of these categories has its\nown specific “locus”: that is, the initial (for initial consonants) or final (for final consonants) pitch\nlevel relative to the vowel. In other words, consonants determine the pitch contour:\n\n   •     k and g correspond to a flat pitch contour: there is virtually no change in pitch preceding or\n         following the vowel.\n   •     b occurs only as an initial consonant and corresponds to a rising pitch contour.\n   •     t, d, n, r, s, z, and ç correspond to a falling pitch contour when they are initial consonants;\n         when they are final consonants, they correspond to a rising pitch contour. The sibilants s,\n         z, and ç retain their “hissing” sound quality in their whistled form.\n\nThe answers to the problem are given below. For reference, each answer is supplemented by a\nspectrogram (a visual representation of the relevant recording).\n\n\n       #1: kek                                              #2: dar\n\n\n\n\n       #3: siz                                              #4: sen\n\n\n\n\n       #5: git                                              #6: bak\n\n       #7: kar                                           #8: biz\n\n\n\n\n       #9: geç                                           #10: saç\n\n\n\n\nGrading\n   •    Each correct answer is worth 2 points.\n   •    If biz is used instead of geç, 1 point will be awarded.\n   •    If geç is used instead of biz, 1 point will be awarded.",
+    "answers": {}
+  }
 }

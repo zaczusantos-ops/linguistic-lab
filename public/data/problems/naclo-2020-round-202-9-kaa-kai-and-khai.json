@@ -4,108 +4,164 @@
   "olympiad": "NACLO",
   "year": 2020,
   "language": "Thai",
-  "type": "kibuzi",
+  "type": "phonology",
   "difficulty": "Intermediate",
   "source_url": "https://olimpicos.net/naclo/#2020",
-  "round": "Problems",
-  "problem_number": "9",
-  "intro": "Thai is a Kra-Dai language spoken by over 36 million people in Thailand and Cambodia. Below are some phrases in Thai, with their English translations in a different order. Usually, Thai is written in the Thai script: for example, the word ngãam, which means ‘beautiful,’ is written งาม. However, here, all of the words have been written in Roman script for you. Note that diacritic marks (˜, `, ´, ˆ) over vowels represent tones. Chiang Mai (literally “New City”) is a city in Northern Thailand. Hainan chicken rice is a popular Southeast Asian dish, made of rice with chicken fat. Plywood is a composite material made by stacking together thin slices of wood. I1. Determine the correct correspondences. I2. Translate the following into English: khàao; kãa; chiãng. khàao kãa chiãng",
+  "intro": "Thai is a Kra-Dai language spoken by over 36 million people in Thailand and Cambodia. Below are some phrases in Thai, with their English translations in a different order. Usually, Thai is written in the Thai script: for example, the word ngãam, which means ‘beautiful,’ is written งาม. However, here, all of the words have been written in Roman script for you. Note that diacritic marks (˜, `, ´, ˆ) over vowels represent tones. Chiang Mai (literally “New City”) is a city in Northern Thailand. Hainan chicken rice is a popular Southeast Asian dish, made of rice with chicken fat. Plywood is a composite material made by stacking together thin slices of wood.",
   "corpus": {
-    "sourceLabel": "Thai",
-    "targetLabel": "Translations (Scrambled)",
-    "sourceItems": [
+    "formALabel": "Form A",
+    "formBLabel": "Form B",
+    "entries": [
       {
-        "id": "s-1",
-        "text": "13. mãn"
+        "id": "p-1",
+        "formA": "at",
+        "formB": "A.",
+        "gloss": "carbonated drink"
       },
       {
-        "id": "s-2",
-        "text": "2."
+        "id": "p-2",
+        "formA": "chiãng mai",
+        "formB": "B.",
+        "gloss": "Chiang Mai1"
       },
       {
-        "id": "s-3",
-        "text": "4."
+        "id": "p-3",
+        "formA": "dòm",
+        "formB": "C.",
+        "gloss": "chicken egg"
       },
       {
-        "id": "s-4",
-        "text": "7."
+        "id": "p-4",
+        "formA": "kãa dòm",
+        "formB": "D.",
+        "gloss": "coffee pot"
       },
       {
-        "id": "s-5",
-        "text": "9."
+        "id": "p-5",
+        "formA": "kãa kãafãae",
+        "formB": "E.",
+        "gloss": "cold air"
       },
       {
-        "id": "s-6",
-        "text": "12."
+        "id": "p-6",
+        "formA": "khàao mãn kai",
+        "formB": "F.",
+        "gloss": "egg"
       },
       {
-        "id": "s-7",
-        "text": "14."
+        "id": "p-7",
+        "formA": "khai",
+        "formB": "G.",
+        "gloss": "Hainan chicken rice2"
       },
       {
-        "id": "s-8",
-        "text": "17."
+        "id": "p-8",
+        "formA": "khai dòm kháeng",
+        "formB": "H.",
+        "gloss": "hard-boiled egg"
       },
       {
-        "id": "s-9",
-        "text": "19."
-      }
-    ],
-    "targetItems": [
-      {
-        "id": "t-1",
-        "label": "A",
-        "text": "M. new"
+        "id": "p-9",
+        "formA": "khai kai",
+        "formB": "I.",
+        "gloss": "ice"
       },
       {
-        "id": "t-2",
-        "label": "B",
-        "text": "3."
+        "id": "p-10",
+        "formA": "10. lõm nâao",
+        "formB": "J.",
+        "gloss": "kettle (for boiling water)"
       },
       {
-        "id": "t-3",
-        "label": "C",
-        "text": "5."
+        "id": "p-11",
+        "formA": "11. mâai at",
+        "formB": "K.",
+        "gloss": "line"
       },
       {
-        "id": "t-4",
-        "label": "D",
-        "text": "8."
+        "id": "p-12",
+        "formA": "12. mai",
+        "formB": "L.",
+        "gloss": "line of trees"
       },
       {
-        "id": "t-5",
-        "label": "E",
-        "text": "10."
+        "id": "p-13",
+        "formA": "14. nãeo",
+        "formB": "N.",
+        "gloss": "new price"
       },
       {
-        "id": "t-6",
-        "label": "F",
-        "text": "13."
+        "id": "p-14",
+        "formA": "15. nãeo mâai",
+        "formB": "O.",
+        "gloss": "oil, grease"
       },
       {
-        "id": "t-7",
-        "label": "G",
-        "text": "15."
+        "id": "p-15",
+        "formA": "16. nâm",
+        "formB": "P.",
+        "gloss": "plywood3"
       },
       {
-        "id": "t-8",
-        "label": "H",
-        "text": "18."
+        "id": "p-16",
+        "formA": "17. nâm at lõm",
+        "formB": "Q.",
+        "gloss": "the price of gasoline"
       },
       {
-        "id": "t-9",
-        "label": "I",
-        "text": "20."
+        "id": "p-17",
+        "formA": "18. nâm kháeng",
+        "formB": "R.",
+        "gloss": "to boil"
+      },
+      {
+        "id": "p-18",
+        "formA": "19. rãakhãa mai",
+        "formB": "S.",
+        "gloss": "to compress"
+      },
+      {
+        "id": "p-19",
+        "formA": "20. rãakhãa nâm mãn",
+        "formB": "T.",
+        "gloss": "water"
       }
     ]
   },
   "tasks": [
     {
       "id": "t1",
-      "label": "1",
-      "prompt": "Solve the tasks in the Official Problem PDF and record your rules and translations here."
+      "label": "I1",
+      "prompt": "Determine the correct correspondences."
+    },
+    {
+      "id": "t2",
+      "label": "I1.9",
+      "prompt": "10."
+    },
+    {
+      "id": "t3",
+      "label": "I1.14",
+      "prompt": "15."
+    },
+    {
+      "id": "t4",
+      "label": "I1.19",
+      "prompt": "20."
+    },
+    {
+      "id": "t5",
+      "label": "I2",
+      "prompt": "Translate the following into English: khàao; kãa; chiãng. khàao kãa chiãng"
+    },
+    {
+      "id": "t6",
+      "label": "I3",
+      "prompt": "Translate the following into Thai: beautiful line. beautiful line"
     }
   ],
+  "round": "Problems",
+  "problem_number": "9",
   "pdf_url": "https://olimpicos.net/files/naclo/NACLO_2020_2_Q9.pdf",
   "solution_pdf_url": "https://olimpicos.net/files/naclo/NACLO_2020_2_S9.pdf"
 }

@@ -7,80 +7,66 @@
   "type": "kibuzi",
   "difficulty": "Intermediate",
   "source_url": "https://olimpicos.net/naclo/#2010",
-  "round": "Problems",
-  "problem_number": "10",
-  "intro": "(10 points) Cree is the most widely spoken of the Canadian aboriginal languages, with about 117,000 people speaking one of its many varieties. Here are six words in Plains Cree (Nēhiyawēwin), a dialect spoken across much of the Western Canadian prairie and in parts of Minnesota, written using the Roman alphabet: J1 (1 point). Below are six related words, meaning “little hat”, “little nail”, “little door”, “little head”, “minute”, and “little chair”. Which means which? J2 (4 points). Although Cree can be written in the Roman alphabet, it is more frequently written in a writing system known as “Syllabics”. This writing system has been adopted by speakers of other Canadian aboriginal languages as well; Inuktitut Syllabics are in wide use, and speakers of Ojibwe (Anishinaabemowin), Blackfoot, and Carrier (Dakelh) have also written their languages in Syllabics. The twelve words provided above in the Roman alphabet are given below (in random order) in Syllabics. Write their Roman alphabet equivalents in the blanks next to each word.",
+  "intro": "(10 points)\n\nCree is the most widely spoken of the Canadian aboriginal languages, with about 117,000 people speaking one of its many varieties. Here are six words in Plains Cree (Nēhiyawēwin), a dialect spoken across much of the Western Canadian prairie and in parts of Minnesota, written using the Roman alphabet:\n\nJ1 (1 point). Below are six related words, meaning “little hat”, “little nail”, “little door”, “little head”, “minute”, and “little chair”. Which means which? J2 (4 points). Although Cree can be written in the Roman alphabet, it is more frequently written in a writing system known as “Syllabics”. This writing system has been adopted by speakers of other Canadian aboriginal languages as well; Inuktitut Syllabics are in wide use, and speakers of Ojibwe (Anishinaabemowin), Blackfoot, and Carrier (Dakelh) have also written their languages in Syllabics. The twelve words provided above in the Roman alphabet are given below (in random order) in Syllabics. Write their Roman alphabet equivalents in the blanks next to each word.",
   "corpus": {
     "sourceLabel": "Plains Cree",
     "targetLabel": "Translations (Scrambled)",
     "sourceItems": [
       {
         "id": "s-1",
-        "text": "YOUR NAME:"
-      },
-      {
-        "id": "s-2",
         "text": "tehtapiwin “chair”"
       },
       {
-        "id": "s-3",
+        "id": "s-2",
         "text": "cipahikanis"
       },
       {
-        "id": "s-4",
+        "id": "s-3",
         "text": "miscikwanis"
       },
       {
-        "id": "s-5",
+        "id": "s-4",
         "text": "cehcapiwinis"
       },
       {
-        "id": "s-6",
+        "id": "s-5",
         "text": "sakahikanis"
       },
       {
-        "id": "s-7",
+        "id": "s-6",
         "text": "ascocinis"
       },
       {
-        "id": "s-8",
+        "id": "s-7",
         "text": "iskwahcemis"
       },
       {
-        "id": "s-9",
-        "text": "YOUR NAME:"
-      },
-      {
-        "id": "s-10",
+        "id": "s-8",
         "text": "a. ᑎᐸᐦᐃᑲᐣ"
       },
       {
-        "id": "s-11",
+        "id": "s-9",
         "text": "c. ᓴᑲᐦᐃᑲᐣ"
       },
       {
-        "id": "s-12",
+        "id": "s-10",
         "text": "d. ᒥᐢᑎᑲᐧᐣ"
       },
       {
-        "id": "s-13",
+        "id": "s-11",
         "text": "k. ᐊᐢᑐᑎᐣ"
-      },
-      {
-        "id": "s-14",
-        "text": "YOUR NAME:"
       }
     ],
     "targetItems": [
       {
         "id": "t-1",
         "label": "A",
-        "text": "REGISTRATION #:"
+        "text": "mistikwan “head”"
       },
       {
         "id": "t-2",
         "label": "B",
-        "text": "mistikwan “head”"
+        "text": "______________________"
       },
       {
         "id": "t-3",
@@ -115,7 +101,7 @@
       {
         "id": "t-9",
         "label": "I",
-        "text": "REGISTRATION #:"
+        "text": "______________________"
       },
       {
         "id": "t-10",
@@ -126,21 +112,6 @@
         "id": "t-11",
         "label": "K",
         "text": "______________________"
-      },
-      {
-        "id": "t-12",
-        "label": "L",
-        "text": "______________________"
-      },
-      {
-        "id": "t-13",
-        "label": "M",
-        "text": "______________________"
-      },
-      {
-        "id": "t-14",
-        "label": "N",
-        "text": "REGISTRATION #:"
       }
     ]
   },
@@ -148,9 +119,21 @@
     {
       "id": "t1",
       "label": "1",
-      "prompt": "Solve the tasks in the Official Problem PDF and record your rules and translations here."
+      "prompt": "“minute”, and “little chair”. Which means which?"
+    },
+    {
+      "id": "t2",
+      "label": "2",
+      "prompt": "Syllabics. Write their Roman alphabet equivalents in the blanks next to each word."
+    },
+    {
+      "id": "t3",
+      "label": "3",
+      "prompt": "J3 (5 points). Explain your answer."
     }
   ],
+  "round": "Problems",
+  "problem_number": "10",
   "pdf_url": "https://olimpicos.net/files/naclo/NACLO_2010_2_Q10.pdf",
   "solution_pdf_url": "https://olimpicos.net/files/naclo/NACLO_2010_2_S10.pdf"
 }

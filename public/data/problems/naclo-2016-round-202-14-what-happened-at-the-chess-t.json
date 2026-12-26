@@ -7,37 +7,96 @@
   "type": "rosetta",
   "difficulty": "Intermediate",
   "source_url": "https://olimpicos.net/naclo/#2016",
-  "round": "Problems",
-  "problem_number": "14",
   "intro": "Hungarian is a Finno-Ugric language spoken in Hungary by about 10 million speakers and about 2.5 million speakers in the surrounding countries, as well as the diaspora. Hungarian is often called a nonconfigurational language, which means that a) the words are unambiguously marked for their role in the sentence and b) the word order is not rigid but often determined by the conversational context the sentences appear in.",
   "corpus": {
     "sourceLabel": "Hungarian",
     "targetLabel": "English / Notes",
-    "entries": [
-      {
-        "id": "r-1",
-        "source": "(N) What happened at the chess tournament? (1/1)",
-        "target": ""
-      }
-    ]
+    "entries": []
   },
   "tasks": [
     {
       "id": "t1",
       "label": "1",
-      "prompt": "Match the Hungarian sentences with their English translations. N1. Valaki megvert valakit.                    (A) No one beat everyone (at e.g. chess). N2. Kit vert meg valaki?                       (B) Who wasn't beaten by anyone? N3. Senki nem verte meg a Petyát.              (C) No one got beaten. N4. Valakit senki nem vert meg.                (D) Someone beat Martin. N5. Senki nem vert meg mindenkit.              (E) I didn't beat anyone."
+      "prompt": "Match the Hungarian sentences with their English translations."
     },
     {
       "id": "t2",
-      "label": "1",
-      "prompt": "2.             3.           4.              5.           6.           7.            8."
+      "label": "N1",
+      "prompt": "Valaki megvert valakit. (A) No one beat everyone (at e.g. chess)."
     },
     {
       "id": "t3",
-      "label": "9",
-      "prompt": "10.           11.           12.            13. N14. Explain your answers."
+      "label": "N2",
+      "prompt": "Kit vert meg valaki? (B) Who wasn't beaten by anyone?"
+    },
+    {
+      "id": "t4",
+      "label": "N3",
+      "prompt": "Senki nem verte meg a Petyát. (C) No one got beaten."
+    },
+    {
+      "id": "t5",
+      "label": "N4",
+      "prompt": "Valakit senki nem vert meg. (D) Someone beat Martin."
+    },
+    {
+      "id": "t6",
+      "label": "N5",
+      "prompt": "Senki nem vert meg mindenkit. (E) I didn't beat anyone."
+    },
+    {
+      "id": "t7",
+      "label": "N6",
+      "prompt": "Senkit nem vert meg a Petya. (F) No one beat Peter."
+    },
+    {
+      "id": "t8",
+      "label": "N7",
+      "prompt": "Ki nem vert meg senkit? (G) Who got beaten by someone?"
+    },
+    {
+      "id": "t9",
+      "label": "N8",
+      "prompt": "Valaki senkit nem vert meg. (H) Someone beat someone."
+    },
+    {
+      "id": "t10",
+      "label": "N9",
+      "prompt": "Mindenki megvert valakit. (I) Everyone beat someone."
+    },
+    {
+      "id": "t11",
+      "label": "N10",
+      "prompt": "Valaki megverte a Marcit. (J) Who didn't beat anyone?"
+    },
+    {
+      "id": "t12",
+      "label": "N11",
+      "prompt": "Senkit nem vert meg senki. (K) There's someone who didn't beat anyone."
+    },
+    {
+      "id": "t13",
+      "label": "N12",
+      "prompt": "Kit nem vert meg senki? (L) Peter beat no one."
+    },
+    {
+      "id": "t14",
+      "label": "N13",
+      "prompt": "Nem vertem meg senkit. (M) There is someone who didn't get beaten."
+    },
+    {
+      "id": "t15",
+      "label": "N13.12",
+      "prompt": "13."
+    },
+    {
+      "id": "t16",
+      "label": "N14",
+      "prompt": "Explain your answers."
     }
   ],
+  "round": "Problems",
+  "problem_number": "14",
   "pdf_url": "https://olimpicos.net/files/naclo/NACLO_2016_2_Q14.pdf",
   "solution_pdf_url": "https://olimpicos.net/files/naclo/NACLO_2016_2_S14.pdf"
 }

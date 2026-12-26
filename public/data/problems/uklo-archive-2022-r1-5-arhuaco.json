@@ -1,0 +1,182 @@
+{
+  "id": "uklo-archive-2022-r1-5-arhuaco",
+  "title": "Arhuaco",
+  "olympiad": "UKLO",
+  "year": 2022,
+  "language": "Arhuaco",
+  "type": "rosetta",
+  "difficulty": "Intermediate",
+  "source_url": "https://www.uklo.org/past-exam-papers/",
+  "intro": "Problem 5. Arhuaco things & places (15 marks) Arhuaco is a language spoken by the Arhuaco people in Northern Colombia, who still live traditionally and use their language widely. It is estimated that of the 8,000 speakers of Arhuaco, 90% are monolingual, with only a minority also speaking Spanish, Colombia’s main language. The language is also known by a host of other names, including Ica and Bintuk. Arhuaco is written here with some special characters, but these are not relevant for solving the problem.\n\n(e.g., a bag) (e.g., on the table) (e.g., on a wall)\n\nLanguage family: Chibchan | Author: Babette Verhoeven | UKLO official level/mean score: Foundation / Intermediate [41% // 54%]",
+  "corpus": {
+    "sourceLabel": "Arhuaco",
+    "targetLabel": "English / Gloss",
+    "entries": [
+      {
+        "id": "r-1",
+        "source": "Arhuaco",
+        "target": "English translation"
+      },
+      {
+        "id": "r-2",
+        "source": "Arhuaco",
+        "target": "English translation"
+      },
+      {
+        "id": "r-3",
+        "source": "kᴧn gaka",
+        "target": "put the stick down"
+      },
+      {
+        "id": "r-4",
+        "source": "ribru kᴧpas",
+        "target": "put the book in"
+      },
+      {
+        "id": "r-5",
+        "source": "ribru pan",
+        "target": "put the book down"
+      },
+      {
+        "id": "r-6",
+        "source": "pratu pan",
+        "target": "put the plate down"
+      },
+      {
+        "id": "r-7",
+        "source": "ribru itšoɁs1",
+        "target": "put the book up"
+      },
+      {
+        "id": "r-8",
+        "source": "pratu ipan",
+        "target": "put the plate up"
+      },
+      {
+        "id": "r-9",
+        "source": "(e.g., on bookshelf)",
+        "target": "(e.g., on a wall)"
+      },
+      {
+        "id": "r-10",
+        "source": "masite gaka",
+        "target": "put the machete down"
+      },
+      {
+        "id": "r-11",
+        "source": "urakiɨ sa",
+        "target": "put the house down"
+      },
+      {
+        "id": "r-12",
+        "source": "masite igeika",
+        "target": "put the machete up"
+      },
+      {
+        "id": "r-13",
+        "source": "aɁnɨ sa",
+        "target": "put the rock down"
+      },
+      {
+        "id": "r-14",
+        "source": "masite kᴧgaka",
+        "target": "put the machete in"
+      },
+      {
+        "id": "r-15",
+        "source": "aɁnɨ isa",
+        "target": "put the rock up"
+      },
+      {
+        "id": "r-16",
+        "source": "(e.g., the box)",
+        "target": "(e.g., on a shelf)"
+      },
+      {
+        "id": "r-17",
+        "source": "pratu tšoɁs",
+        "target": "put the plate down"
+      }
+    ]
+  },
+  "tasks": [
+    {
+      "id": "t1",
+      "label": "Q5.1",
+      "prompt": "Translate into Arhuaco:"
+    },
+    {
+      "id": "t2",
+      "label": "Q5.1.a",
+      "prompt": "Put the needle down (needle = akusa)"
+    },
+    {
+      "id": "t3",
+      "label": "Q5.1.b",
+      "prompt": "Put the sack of corn up (e.g., on a shelf) (sack of corn = in kintari)"
+    },
+    {
+      "id": "t4",
+      "label": "Q5.1.c",
+      "prompt": "Put the pencil in (e.g., a pencil case) (pencil = rapi)"
+    },
+    {
+      "id": "t5",
+      "label": "Q5.1.d",
+      "prompt": "Put the sword down (sword = oha)"
+    },
+    {
+      "id": "t6",
+      "label": "Q5.1.e",
+      "prompt": "Put the sack of corn down"
+    },
+    {
+      "id": "t7",
+      "label": "Q5.1.f",
+      "prompt": "Put the rock in (e.g., a bag) This should actually be itšo, but itšoɁs is given here for regularity."
+    },
+    {
+      "id": "t8",
+      "label": "Q5.2",
+      "prompt": "Write down the correct Arhuaco verb for the following scenarios:"
+    },
+    {
+      "id": "t9",
+      "label": "Q5.2.a",
+      "prompt": "Put a poster on a wall"
+    },
+    {
+      "id": "t10",
+      "label": "Q5.2.b",
+      "prompt": "Put down a poster rolled up in a carrying tube"
+    },
+    {
+      "id": "t11",
+      "label": "Q5.2.c",
+      "prompt": "Put a poster rolled up in carrying tube in the cupboard Arhuaco men wear very distinctive traditional hats, as you can see in the images."
+    },
+    {
+      "id": "t12",
+      "label": "Q5.3.a",
+      "prompt": "Put down the hat (hat = tutusoma)"
+    },
+    {
+      "id": "t13",
+      "label": "Q5.3.b",
+      "prompt": "Put the hat on (e.g., your head)"
+    },
+    {
+      "id": "t14",
+      "label": "Q5.3.c",
+      "prompt": "Stand the hat upright on the floor"
+    }
+  ],
+  "round": "R1 · Foundation, Intermediate",
+  "problem_number": "5",
+  "pdf_url": "https://www.uklo.org/wp-content/uploads/2022/05/5_UKLO-2022-Arhuaco_Arhuaco-things-places_-Complete-Script.pdf",
+  "solution_pdf_url": "https://www.uklo.org/wp-content/uploads/2022/05/5_UKLO-2022-Arhuaco_Arhuaco-things-places_-Complete-Script.pdf",
+  "solution": {
+    "notes": "Your name:\n\n                 The UK Linguistics Olympiad 2022 - Round 1\n\nSolution and marking.\nScoring: (max 24)\n\n   •   Q5.1: 0 points per correct first word and for in kintari                           [max 12]\n          o 1 point per correct part of the last word (the verb).\n          o Assume every verb has two parts: direction + classification\n          o Parts are separated below by +, and missing parts are shown as _, but + and _ are not\n              expected in the answers!\n          o _+gaka = two parts – i.e. the first part may be zero. So if the correct answer is _+gaka, the\n              following both score 1: _+sa, kᴧ+gaka.\n          o The correct form for (f) is actually aɁnɨ kᴧ+ssa, but the predictable form is aɁnɨ kᴧ+sa.\n   •   Q5.2: 1 point per correct verb-part (as explained above)                           [Max 6]\n   •   Q5.3: 1 point per verb part (as explained above)                                   [Max 6]\n          o 0 points for tutosoma\nQ 5.1. Translate into Arhuaco:\n\n a) Put the needle down (needle = akusa)                                    akusa _+gaka              [Max 2]\n\n b) Put the sack of corn up (e.g. on a shelf) (sack of corn = in kintari)   in kintari i+sa           2\n\n c) Put the pencil in (e.g. a pencil case) (pencil = rapi)                  rapi kᴧ+gaka              2\n\n d) Put the sword down (sword = oha)                                        oha _+gaka                2\n\n e) Put the sack of corn down                                               in kintari _+sa           2\n\n f) Put the rock in (e.g. a bag)                                            aɁnɨ kᴧ+sa                2\n\nQ 5.2. Write down the correct Arhuaco verb for the following scenarios\n\n a) Put a poster on a wall                                                  i+pan                 2\n\n b) Put down a poster rolled up in a carrying tube                          _+gaka                2\n\n c) Put a poster rolled up in carrying tube in the cupboard                 kᴧ+gaka               2\n\nQ 5.3. Translate into Arhuaco:\n\n a) Put down the hat (hat = tutusoma)                            tutusoma _+sa                2\n\n b) Put the hat on (e.g., your head)                             tutusoma i+sa                2\n\n c) Stand the hat upright on the floor                           tutusoma +tšoɁs              2\n\nYour name:\n\n                 The UK Linguistics Olympiad 2022 - Round 1\n\nCommentary\nArhuaco has different verbs for expressing putting objects in a particular place or position. As well as that,\nthe shape of the object being put somewhere also matters for the type of verb that is used.\nIn this puzzle, there are three different types of objects with regard to shape, and there is one position\nused, namely ‘upright’:\n\n Shape        Items                        Arhuaco verb for     Arhuaco verb for Arhuaco verb for\n                                           put down             put in something put up on\n                                                                                 something\n\n flat         book, plate, poster          _+pan                kᴧ+pas               i+pan\n\n long         stick, machete, sword,       _+gaka               kᴧ+gaka              i+geika\n              rolled up poster in tube-\n              shape, needle, pencil\n\n 3D           rock, house, hat, sack of    _+sa                 kᴧ+sa                i+sa\n              corn\n\n upright      book on shelf, plate in      _+tšoɁs              kᴧ+tšoɁs             i+tšo\n              drying rack\n…",
+    "answers": {}
+  }
+}

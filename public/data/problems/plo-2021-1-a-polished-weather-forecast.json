@@ -4,70 +4,68 @@
   "olympiad": "PLO",
   "year": 2021,
   "language": "A Polished Weather Forecast",
-  "type": "rosetta",
+  "type": "numerals",
   "difficulty": "Intermediate",
   "source_url": "https://olimpicos.net/plo/#2021",
-  "round": "Problems",
-  "problem_number": "1",
   "intro": "A Polished Weather Forecast\n\nYou are starting a job as an IT specialist in a weather station. To handle the large number of forecasts every day, the station uses the Polish logical notation1 to store forecasts on their computer systems in a concise and unambiguous manner. To work with these systems, it is essential that you understand how the notation works. In this notation, simple logical statements such as ’it will rain today’ are assigned variables and are connected by logical operators, just like how variables and mathematical operators are used in maths to construct algebraic expressions and equations like 2p/q or 4x + 5y = 7. Here, you are given a list of weather forecasts in English, followed by their ‘translations’ in the logical notation in random order. Variables are arbitrarily assigned to logical statements. Keep in mind that or is inclusive throughout this exercise (i.e. x or y means x or y or both).",
   "corpus": {
-    "sourceLabel": "A Polished Weather Forecast",
-    "targetLabel": "Notes",
+    "kind": "list",
     "entries": [
       {
-        "id": "r-1",
-        "source": "It will rain today but not tomorrow.",
-        "target": ""
+        "id": "n-1",
+        "expression": "1. It will rain today but not tomorrow."
       },
       {
-        "id": "r-2",
-        "source": "If it rains today or there is both cold weather today and no snow tomorrow, it will",
-        "target": ""
+        "id": "n-2",
+        "expression": "2. If it rains today or there is both cold weather today and no snow tomorrow, it will"
       },
       {
-        "id": "r-3",
-        "source": "If it rains today and tomorrow, it will be cold tomorrow but it will not snow.",
-        "target": ""
+        "id": "n-3",
+        "expression": "be warm tomorrow."
       },
       {
-        "id": "r-4",
-        "source": "It will not snow both today and tomorrow (but it might snow one of the days).",
-        "target": ""
+        "id": "n-4",
+        "expression": "3. If it rains today and tomorrow, it will be cold tomorrow but it will not snow."
       },
       {
-        "id": "r-5",
-        "source": "If it rains tomorrow, either it will not snow tomorrow or it will rain today.",
-        "target": ""
+        "id": "n-5",
+        "expression": "4. It will not snow both today and tomorrow (but it might snow one of the days)."
       },
       {
-        "id": "r-6",
-        "source": "It will be warm today or it will be cold and either snow or rain tomorrow.",
-        "target": ""
+        "id": "n-6",
+        "expression": "5. If it rains tomorrow, either it will not snow tomorrow or it will rain today."
       },
       {
-        "id": "r-7",
-        "source": "There will be no snow today or tomorrow.",
-        "target": ""
+        "id": "n-7",
+        "expression": "6. It will be warm today or it will be cold and either snow or rain tomorrow."
       },
       {
-        "id": "r-8",
-        "source": "It is either warm today or it will neither rain today nor tomorrow.",
-        "target": ""
+        "id": "n-8",
+        "expression": "7. There will be no snow today or tomorrow."
       },
       {
-        "id": "r-9",
-        "source": "If it rains or snows today, there will be cold weather tomorrow.",
-        "target": ""
+        "id": "n-9",
+        "expression": "8. It is either warm today or it will neither rain today nor tomorrow."
       },
       {
-        "id": "r-10",
-        "source": "It will not be cold today.",
-        "target": ""
+        "id": "n-10",
+        "expression": "9. If it rains or snows today, there will be cold weather tomorrow."
       },
       {
-        "id": "r-11",
-        "source": "It will be cold today and if it doesn’t rain today, it will snow tomorrow.",
-        "target": ""
+        "id": "n-11",
+        "expression": "10. It will not be cold today."
+      },
+      {
+        "id": "n-12",
+        "expression": "11. It will be cold today and if it doesn’t rain today, it will snow tomorrow."
+      },
+      {
+        "id": "n-13",
+        "expression": "(a) AsNApw       (b) AsKqAtw    (c) CApuq     (d) CApKvNtr     (e) Nv    (f) CKpwKqNt"
+      },
+      {
+        "id": "n-14",
+        "expression": "(g) NKut    (h) KvCNpt     (i) KpNw    (j) CwANtp    (k) NAut"
       }
     ]
   },
@@ -75,44 +73,61 @@
     {
       "id": "t1",
       "label": "1",
-      "prompt": "Assignment 1: Identify the correspondences between the forecasts (1-11) and their representations in logic notation (a-k). Polish notation (PN), also known as normal Polish notation (NPN), Łukasiewicz notation, Warsaw notation, Polish prefix notation or simply prefix notation, is a mathematical notation in which operators precede their operands. When Polish notation is used as a syntax for mathematical expressions by programming language"
+      "prompt": "Assignment 1: Identify the correspondences between the forecasts (1-11) and their representations in logic notation (a-k). Polish notation (PN), also known as normal Polish notation (NPN), Łukasiewicz notation, Warsaw notation, Polish prefix notation or simply prefix notation, is a mathematical notation in which operators precede their operands. When Polish notation is used as a syntax for mathematical expressions by programming language interpreters, it is readily parsed into abstract syntax trees. Because of this, Lisp and related programming"
     },
     {
       "id": "t2",
-      "label": "a",
-      "prompt": "KNpq"
+      "label": "2",
+      "prompt": "Assignment 2: Convert these statements in logic notation to weather forecasts in English:"
     },
     {
       "id": "t3",
-      "label": "b",
-      "prompt": "CAuNrw"
+      "label": "2.a",
+      "prompt": "KNpq"
     },
     {
       "id": "t4",
-      "label": "c",
-      "prompt": "KNsCNpw Assignment 3: Convert these weather forecasts into logic notation."
+      "label": "2.b",
+      "prompt": "CAuNrw"
     },
     {
       "id": "t5",
-      "label": "a",
-      "prompt": "Either it will be neither cold nor warm tomorrow, or it will rain tomorrow."
+      "label": "2.c",
+      "prompt": "KNsCNpw"
     },
     {
       "id": "t6",
-      "label": "b",
-      "prompt": "It will snow today and if it is cold tomorrow, it will snow tomorrow."
+      "label": "3",
+      "prompt": "Assignment 3: Convert these weather forecasts into logic notation."
     },
     {
       "id": "t7",
-      "label": "c",
-      "prompt": "If it rains today but not tomorrow, it will not be cold either today or tomorrow (but it could be cold one of the days). Assignment 4: Explain briefly, in your own words, what the following symbols are used for in the logical notation:"
+      "label": "3.a",
+      "prompt": "Either it will be neither cold nor warm tomorrow, or it will rain tomorrow."
     },
     {
       "id": "t8",
+      "label": "3.b",
+      "prompt": "It will snow today and if it is cold tomorrow, it will snow tomorrow."
+    },
+    {
+      "id": "t9",
+      "label": "3.c",
+      "prompt": "If it rains today but not tomorrow, it will not be cold either today or tomorrow (but it could be cold one of the days)."
+    },
+    {
+      "id": "t10",
+      "label": "4",
+      "prompt": "Assignment 4: Explain briefly, in your own words, what the following symbols are used for in the logical notation:"
+    },
+    {
+      "id": "t11",
       "label": "1",
-      "prompt": "A              (2) C               (3) K               (4) N – Ishan Ganguly Note: Since PLO 2021 Round 1 was held as an online contest, this problem was presented in an obfuscated form, with the real facts about the language modified/omitted."
+      "prompt": "A (2) C (3) K (4) N – Ishan Ganguly"
     }
   ],
+  "round": "Problems",
+  "problem_number": "1",
   "pdf_url": "https://olimpicos.net/files/plo/PLO_2021_Q1.pdf",
   "solution_pdf_url": "https://olimpicos.net/files/plo/PLO_2021_S1.pdf"
 }

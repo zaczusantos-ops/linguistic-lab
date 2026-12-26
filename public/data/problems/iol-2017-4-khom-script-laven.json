@@ -7,9 +7,7 @@
   "type": "rosetta",
   "difficulty": "Olympiad",
   "source_url": "https://olimpicos.net/iol/#2017",
-  "round": "Individual Contest",
-  "problem_number": "4",
-  "intro": "Problem 4 (20 points). Here are some word combinations in Laven written in the Khom script and in phonetic transcription and their English translations:\n\nFill in the cells with the question marks (you don’t have to ﬁll in the shaded ones). △ ! Laven (Jru’) belongs to the Austroasiatic family. It is spoken by approx. 28,000 people in Laos. The Khom script was used for this language from 1924 to 1936.         —Tae Hun Lee Individual Contest Problems",
+  "intro": "Problem 4 (20 points). Here are some word combinations in Laven written in the Khom script and in phonetic transcription and their English translations:",
   "corpus": {
     "sourceLabel": "Khom script/Laven",
     "targetLabel": "English / Gloss",
@@ -95,9 +93,11 @@
     {
       "id": "t1",
       "label": "1",
-      "prompt": "Solve the tasks in the Official Problem PDF and record your rules and translations here."
+      "prompt": "Fill in the cells with the question marks (you don’t have to ﬁll in the shaded ones)."
     }
   ],
+  "round": "Individual Contest",
+  "problem_number": "4",
   "pdf_url": "https://olimpicos.net/files/iol/IOL_2017_Q1-5.pdf",
   "solution_pdf_url": "https://olimpicos.net/files/iol/IOL_2017_S1-5.pdf"
 }

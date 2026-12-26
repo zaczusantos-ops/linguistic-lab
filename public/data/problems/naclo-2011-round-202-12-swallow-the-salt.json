@@ -7,127 +7,157 @@
   "type": "rosetta",
   "difficulty": "Intermediate",
   "source_url": "https://olimpicos.net/naclo/#2011",
-  "round": "Problems",
-  "problem_number": "12",
-  "intro": "(20 points) Tadaksahak is a Songhay language spoken primarily in the Republic of Mali, a landlocked country in Western Africa. There are approximately 32,000 speakers of the Tadaksahak language. Given below are several Tadaksahak phrases and their English translations, given in order: Note: š is pronounced like sh in shoe; ʒ – like s in casual; ɣ – like a voiced h. a. aryen anetišu b. aɣasuswud feji c. cidi atetelmez d. asedini jifa L2.        If you know that the stem1 of the verb “walk” is iʒuwenket, translate the following phrases into Tadaksahak: a. He is having the water taken.",
+  "intro": "(20 points)\n\nTadaksahak is a Songhay language spoken primarily in the Republic of Mali, a landlocked country in Western Africa. There are approximately 32,000 speakers of the Tadaksahak language.\n\nGiven below are several Tadaksahak phrases and their English translations, given in order:\n\nNote: š is pronounced like sh in shoe; ʒ – like s in casual; ɣ – like a voiced h.",
   "corpus": {
     "sourceLabel": "Tadaksahak",
     "targetLabel": "English / Gloss",
     "entries": [
       {
         "id": "r-1",
-        "source": "YOUR NAME:",
-        "target": "REGISTRATION #:"
-      },
-      {
-        "id": "r-2",
         "source": "aɣagon cidi",
         "target": "I swallowed the salt."
       },
       {
-        "id": "r-3",
+        "id": "r-2",
         "source": "atezelmez hamu",
         "target": "He will have the meat swallowed (by somebody)."
       },
       {
-        "id": "r-4",
+        "id": "r-3",
         "source": "atedini a",
         "target": "He will take it."
       },
       {
-        "id": "r-5",
+        "id": "r-4",
         "source": "hamu anetubuz",
         "target": "The meat was not taken."
       },
       {
-        "id": "r-6",
+        "id": "r-5",
         "source": "jifa atetukuš",
         "target": "The corpse will be taken out."
       },
       {
-        "id": "r-7",
+        "id": "r-6",
         "source": "amanokal anešukuš cidi",
         "target": "The chief didn't have the salt taken out."
       },
       {
-        "id": "r-8",
+        "id": "r-7",
         "source": "aɣakaw hamu",
         "target": "I took out the meat."
       },
       {
-        "id": "r-9",
+        "id": "r-8",
         "source": "itegzem",
         "target": "They were slaughtered."
       },
       {
-        "id": "r-10",
+        "id": "r-9",
         "source": "aɣasezegzem a",
         "target": "I'm not having him slaughtered."
       },
       {
-        "id": "r-11",
+        "id": "r-10",
         "source": "anešišu aryen",
         "target": "He didn't have the water drunk (by anybody)."
       },
       {
-        "id": "r-12",
+        "id": "r-11",
         "source": "feji abnin aryen",
         "target": "The sheep is drinking the water."
       },
       {
-        "id": "r-13",
+        "id": "r-12",
         "source": "idumbu feji",
         "target": "They slaughtered the sheep."
       },
       {
-        "id": "r-14",
+        "id": "r-13",
         "source": "cidi atetegmi",
         "target": "The salt will be looked for."
       },
       {
-        "id": "r-15",
+        "id": "r-14",
         "source": "amanokal abtuswud",
         "target": "The chief is being watched."
       },
       {
-        "id": "r-16",
+        "id": "r-15",
         "source": "cidi аsetefred",
         "target": "The salt is not being gathered."
       },
       {
-        "id": "r-17",
+        "id": "r-16",
         "source": "amanokal asegmi i",
         "target": "The chief had them looked for."
-      },
-      {
-        "id": "r-18",
-        "source": "L1.",
-        "target": "Translate the following phrases into English:"
-      },
-      {
-        "id": "r-19",
-        "source": "YOUR NAME:",
-        "target": "REGISTRATION #:"
-      },
-      {
-        "id": "r-20",
-        "source": "YOUR NAME:",
-        "target": "REGISTRATION #:"
-      },
-      {
-        "id": "r-21",
-        "source": "YOUR NAME:",
-        "target": "REGISTRATION #:"
       }
     ]
   },
   "tasks": [
     {
       "id": "t1",
-      "label": "1",
-      "prompt": "Solve the tasks in the Official Problem PDF and record your rules and translations here."
+      "label": "L1",
+      "prompt": "Translate the following phrases into English:"
+    },
+    {
+      "id": "t2",
+      "label": "L1.a",
+      "prompt": "aryen anetišu"
+    },
+    {
+      "id": "t3",
+      "label": "L1.b",
+      "prompt": "aɣasuswud feji"
+    },
+    {
+      "id": "t4",
+      "label": "L1.c",
+      "prompt": "cidi atetelmez"
+    },
+    {
+      "id": "t5",
+      "label": "L1.d",
+      "prompt": "asedini jifa"
+    },
+    {
+      "id": "t6",
+      "label": "L2",
+      "prompt": "If you know that the stem1 of the verb “walk” is iʒuwenket, translate the following phrases into Tadaksahak:"
+    },
+    {
+      "id": "t7",
+      "label": "L2.a",
+      "prompt": "He is having the water taken."
+    },
+    {
+      "id": "t8",
+      "label": "L2.b",
+      "prompt": "I’m having them walked. ______________ The stem is the part of the word which is common to all of its inflected forms (e.g., in English, the stem of the words does and doing is do)."
+    },
+    {
+      "id": "t9",
+      "label": "L2.c",
+      "prompt": "The chief did not drink the water."
+    },
+    {
+      "id": "t10",
+      "label": "L2.d",
+      "prompt": "The salt was not looked for."
+    },
+    {
+      "id": "t11",
+      "label": "L2.e",
+      "prompt": "He will have the salt gathered."
+    },
+    {
+      "id": "t12",
+      "label": "L3",
+      "prompt": "Summarize your findings about Tadaksahak, and explain your answers to L1 and L2. In your answer, make sure to describe the structure of Tadaksahak verbs: how does each segment (affix) of a verb contribute to its meaning? Also, make sure to describe the structure of Tadaksahak phrases. (You may continue your answer on the following page.)"
     }
   ],
+  "round": "Problems",
+  "problem_number": "12",
   "pdf_url": "https://olimpicos.net/files/naclo/NACLO_2011_2_Q12.pdf",
   "solution_pdf_url": "https://olimpicos.net/files/naclo/NACLO_2011_2_S12.pdf"
 }

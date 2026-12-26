@@ -7,172 +7,202 @@
   "type": "rosetta",
   "difficulty": "Intermediate",
   "source_url": "https://olimpicos.net/naclo/#2014",
-  "round": "Problems",
-  "problem_number": "9",
-  "intro": "Kiswahili is a Bantu language with heavy Arabic influence spoken throughout East Africa. While only about 5 million people speak Kiswahili as their first language, over 60 million people use it in their daily life. Kiswahili is an official language of Tanzania, Kenya, Uganda, the Comoros, and the Democratic Republic of the Congo. I1. Match the words in column A with their translations in column B (each translation will be used exactly once): I2. Match the words in column A with their translations in column B (each translation will be used exactly once): Y’all is the plural form of you I3. Now, here is a class of Kiswahili verbs that work slightly differently. Again, match the words in column A with their translations in column B (each translation will be used exactly once): I4. Given that ninatembelea means “I visit” and ninakufa means “I die,” translate the following into Kiswahili:",
+  "intro": "Kiswahili is a Bantu language with heavy Arabic influence spoken throughout East Africa. While only about 5 million people speak Kiswahili as their first language, over 60 million people use it in their daily life. Kiswahili is an official language of Tanzania, Kenya, Uganda, the Comoros, and the Democratic Republic of the Congo.",
   "corpus": {
     "sourceLabel": "Kiswahili",
-    "targetLabel": "English / Gloss",
+    "targetLabel": "English / Notes",
     "entries": [
       {
         "id": "r-1",
-        "source": "YOUR NAME:",
-        "target": "REGISTRATION #"
-      },
-      {
-        "id": "r-2",
-        "source": "Column A (Kiswahili)",
-        "target": "Column B (English)"
-      },
-      {
-        "id": "r-3",
-        "source": "Atacheza",
-        "target": "A He/she will play"
-      },
-      {
-        "id": "r-4",
-        "source": "Mnapika",
-        "target": "C I cook"
-      },
-      {
-        "id": "r-5",
-        "source": "Nilicheza",
-        "target": "D I will cook"
-      },
-      {
-        "id": "r-6",
-        "source": "Tulifahamu",
-        "target": "G They played"
-      },
-      {
-        "id": "r-7",
-        "source": "Unacheza",
-        "target": "H We understood"
-      },
-      {
-        "id": "r-8",
-        "source": "11. Watapika",
-        "target": "K You play"
-      },
-      {
-        "id": "r-9",
-        "source": "Column A (Kiswahili)",
-        "target": "Column B (English)"
-      },
-      {
-        "id": "r-10",
-        "source": "1. Hakucheza",
-        "target": "A He/she did not play"
-      },
-      {
-        "id": "r-11",
-        "source": "3. Hatacheza",
-        "target": "C He/she will not play"
-      },
-      {
-        "id": "r-12",
-        "source": "4. Hatapika",
-        "target": "D I did not play"
-      },
-      {
-        "id": "r-13",
-        "source": "7. Hawafahamu",
-        "target": "G We do not cook"
-      },
-      {
-        "id": "r-14",
-        "source": "8. Huchezi",
-        "target": "H Y'all did not cook"
-      },
-      {
-        "id": "r-15",
-        "source": "YOUR NAME:",
-        "target": "REGISTRATION #"
-      },
-      {
-        "id": "r-16",
-        "source": "Column A (Kiswahili)",
-        "target": "Column B (English)"
-      },
-      {
-        "id": "r-17",
-        "source": "1. Hamtakula",
-        "target": "A I do not eat"
-      },
-      {
-        "id": "r-18",
-        "source": "3. Hawakula",
-        "target": "C They did not give"
-      },
-      {
-        "id": "r-19",
-        "source": "4. Hawakupa",
-        "target": "D They will give"
-      },
-      {
-        "id": "r-20",
-        "source": "7. Sili",
-        "target": "G Y’all will not eat"
-      },
-      {
-        "id": "r-21",
-        "source": "8. Unakucha",
-        "target": "H You do not fear"
-      },
-      {
-        "id": "r-22",
-        "source": "1.",
-        "target": "You visit."
-      },
-      {
-        "id": "r-23",
-        "source": "2.",
-        "target": "I do not visit."
-      },
-      {
-        "id": "r-24",
-        "source": "3.",
-        "target": "Y’all visited."
-      },
-      {
-        "id": "r-25",
-        "source": "4.",
-        "target": "We did not visit."
-      },
-      {
-        "id": "r-26",
-        "source": "5.",
-        "target": "He/she will visit."
-      },
-      {
-        "id": "r-27",
-        "source": "6.",
-        "target": "They will not visit."
-      },
-      {
-        "id": "r-28",
-        "source": "7.",
-        "target": "You die."
-      },
-      {
-        "id": "r-29",
-        "source": "8.",
-        "target": "I do not die."
-      },
-      {
-        "id": "r-30",
-        "source": "9.",
-        "target": "Y’all died."
+        "source": "(I) To play or not to play (1/2) [10 points]",
+        "target": ""
       }
     ]
   },
   "tasks": [
     {
       "id": "t1",
-      "label": "1",
-      "prompt": "Solve the tasks in the Official Problem PDF and record your rules and translations here."
+      "label": "I1",
+      "prompt": "Match the words in column A with their translations in column B (each translation will be used exactly once): Column A (Kiswahili) Column B (English)"
+    },
+    {
+      "id": "t2",
+      "label": "I1.1",
+      "prompt": "Atacheza A He/she will play"
+    },
+    {
+      "id": "t3",
+      "label": "I1.2",
+      "prompt": "Mlifahamu B I played"
+    },
+    {
+      "id": "t4",
+      "label": "I1.3",
+      "prompt": "Mnapika C I cook"
+    },
+    {
+      "id": "t5",
+      "label": "I1.4",
+      "prompt": "Nilicheza D I will cook"
+    },
+    {
+      "id": "t6",
+      "label": "I1.5",
+      "prompt": "Ninapika E They understand"
+    },
+    {
+      "id": "t7",
+      "label": "I1.6",
+      "prompt": "Nitapika F They will cook"
+    },
+    {
+      "id": "t8",
+      "label": "I1.7",
+      "prompt": "Tulifahamu G They played"
+    },
+    {
+      "id": "t9",
+      "label": "I1.8",
+      "prompt": "Unacheza H We understood"
+    },
+    {
+      "id": "t10",
+      "label": "I1.9",
+      "prompt": "Utapika I Y’all1 understood"
+    },
+    {
+      "id": "t11",
+      "label": "I1.10",
+      "prompt": "Wanafahamu J Y'all cook"
+    },
+    {
+      "id": "t12",
+      "label": "I1.11",
+      "prompt": "Watapika K You play"
+    },
+    {
+      "id": "t13",
+      "label": "I1.12",
+      "prompt": "Walicheza L You will cook"
+    },
+    {
+      "id": "t14",
+      "label": "I2.1",
+      "prompt": "Hakucheza A He/she did not play"
+    },
+    {
+      "id": "t15",
+      "label": "I2.2",
+      "prompt": "Hamkupika B He/she will not cook"
+    },
+    {
+      "id": "t16",
+      "label": "I2.3",
+      "prompt": "Hatacheza C He/she will not play"
+    },
+    {
+      "id": "t17",
+      "label": "I2.4",
+      "prompt": "Hatapika D I did not play"
+    },
+    {
+      "id": "t18",
+      "label": "I2.5",
+      "prompt": "Hatukufahamu E They do not understand"
+    },
+    {
+      "id": "t19",
+      "label": "I2.6",
+      "prompt": "Hatupiki F We did not understand"
+    },
+    {
+      "id": "t20",
+      "label": "I2.7",
+      "prompt": "Hawafahamu G We do not cook"
+    },
+    {
+      "id": "t21",
+      "label": "I2.8",
+      "prompt": "Huchezi H Y'all did not cook"
+    },
+    {
+      "id": "t22",
+      "label": "I2.9",
+      "prompt": "Sikucheza I You do not play Y’all is the plural form of you"
+    },
+    {
+      "id": "t23",
+      "label": "I3",
+      "prompt": "Now, here is a class of Kiswahili verbs that work slightly differently. Again, match the words in column A with their translations in column B (each translation will be used exactly once): Column A (Kiswahili) Column B (English)"
+    },
+    {
+      "id": "t24",
+      "label": "I3.1",
+      "prompt": "Hamtakula A I do not eat"
+    },
+    {
+      "id": "t25",
+      "label": "I3.2",
+      "prompt": "Hatupi B They did not eat"
+    },
+    {
+      "id": "t26",
+      "label": "I3.3",
+      "prompt": "Hawakula C They did not give"
+    },
+    {
+      "id": "t27",
+      "label": "I3.4",
+      "prompt": "Hawakupa D They will give"
+    },
+    {
+      "id": "t28",
+      "label": "I3.5",
+      "prompt": "Huchi E We do not give"
+    },
+    {
+      "id": "t29",
+      "label": "I3.6",
+      "prompt": "Mlikucha F Y’all feared"
+    },
+    {
+      "id": "t30",
+      "label": "I3.7",
+      "prompt": "Sili G Y’all will not eat"
+    },
+    {
+      "id": "t31",
+      "label": "I3.8",
+      "prompt": "Unakucha H You do not fear"
+    },
+    {
+      "id": "t32",
+      "label": "I3.9",
+      "prompt": "Watakupa I You fear"
+    },
+    {
+      "id": "t33",
+      "label": "I4",
+      "prompt": "Given that ninatembelea means “I visit” and ninakufa means “I die,” translate the following into Kiswahili:"
+    },
+    {
+      "id": "t34",
+      "label": "I4.1",
+      "prompt": "You visit."
+    },
+    {
+      "id": "t35",
+      "label": "I4.2",
+      "prompt": "I do not visit."
+    },
+    {
+      "id": "t36",
+      "label": "I4.3",
+      "prompt": "Y’all visited."
     }
   ],
+  "round": "Problems",
+  "problem_number": "9",
   "pdf_url": "https://olimpicos.net/files/naclo/NACLO_2014_2_Q9.pdf",
   "solution_pdf_url": "https://olimpicos.net/files/naclo/NACLO_2014_2_S9.pdf"
 }

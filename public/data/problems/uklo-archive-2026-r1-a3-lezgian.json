@@ -1,0 +1,31 @@
+{
+  "id": "uklo-archive-2026-r1-a3-lezgian",
+  "title": "Lezgian",
+  "olympiad": "UKLO",
+  "year": 2026,
+  "language": "Lezgian",
+  "type": "rosetta",
+  "difficulty": "Advanced",
+  "source_url": "https://www.uklo.org/past-exam-papers/",
+  "intro": "Problem 3. Lezgian (20 marks) Lezgian is a Nakh-Daghestani language spoken by the Lezgin peo- ple in southwestern Russia and northeastern Azerbaijan, with about 630,000 speakers as of 2020. Below are some Lezgian nouns given in two forms, along with their English translations. The absolutive form is used for the subject of an intransitive verb or object of a transitive verb, and the ergative form is used for the subject of a transitive verb, but this is not relevant to the solution of the problem. Some absolutive forms are not given, but they do exist. Note that crimson is a colour. ü is a vowel pronounced like i but with rounded lips; c', č, č', ǧ, k', q', š, and ž are consonants.\n\nabsolutive   ergative     meaning                    absolutive    ergative     meaning sew          sewre        bear                                     güzgüjri     legends iwi          iwidi        blood                      c'ap          c'apadi      manure jac          jacra        bull                       nek             (l)        milk (a)        bulls                      ǧüč'          ǧüč're       moth dewe           (b)        camel                      ǧüč'er          (m)        moths dewejar      dewejri      camels                     q'aludi         (n)        muddy thing gazar        gazardi      carrot                                     (o)        muddy things žehredi      žehreda      crimson thing              rang            (p)        paint (c)        žehreburu    crimson things                           lifre        pigeon (d)          (e)        donkey                     lifer         liferi       pigeons (f)        lamari       donkeys                    ǧer           ǧeredi       saliva (g)        sečkidi      election                      (q)        üc'üda       salty thing (h)          (i)        elections                  üc'übur       üc'üburu     salty things makandi      home                       nük'            (r)        small bird makanar      makanri      homes                      gum           gumadi       smoke balk'an      balk'andi    horse                      žiw             (s)        snow (j)          (k)        horses                     buǧ           buǧadi       steam güzgü        güzgüdi      legend                     šeker           (t)        sugar\n\nLanguage family: Northeast Caucasian | Author: Alison Craig-Greene | UKLO…",
+  "corpus": {
+    "sourceLabel": "Lezgian",
+    "targetLabel": "English / Notes",
+    "entries": []
+  },
+  "tasks": [
+    {
+      "id": "t1",
+      "label": "Q3.1",
+      "prompt": "Fill in gaps (a) – (t)."
+    }
+  ],
+  "round": "R1 · Advanced",
+  "problem_number": "A3",
+  "pdf_url": "https://www.uklo.org/wp-content/uploads/2025/12/26.A3-Lezgian.pdf",
+  "solution_pdf_url": "https://www.uklo.org/wp-content/uploads/2025/12/26.A3-Lezgian.pdf",
+  "solution": {
+    "notes": "2026 – Round 1\n\n Problem 3. Lezgian Answers\n  3.1    a. jacari                       h. sečkijar                      o. q'aluburu\n\n\n         b. dewedi                       i. sečkijri                      p. rangadi\n\n\n         c. žehrebur                     j. balk'anar                     q. üc'üdi\n\n\n         d. lam                          k. balk'anri                     r. nük're\n\n\n         e. lamra                        l. nekedi*                       s. žiwedi\n\n\n         f. lamar                        m. ǧüč'eri                       t. šekerdi\n\n\n         g. sečki                         n. q'aluda\n\n * The true form is nek'edi, but nekedi is the expected form.\n\n Maximum 40 pts.\n\nQ 3.1 Max 40. 2 pts each if correct; 1 pt with one mistake. A mistake is any of an extra/missing/incorrect\n      letter (including diacritics). Swapping the order of two letters is not a single mistake. All let-\n      ter+diacritic combinations (e.g. c', č, č') should be counted a single letter.\n\n        E.g. for t., šekerdi scores 2 pts. Any of sekerdi, qekerdi, šakerdi, šekerd, šekerdit all score 1\n        pt. šekredi scores 0 pts, since there are two mistakes.\n\n2026 – Round 1\n\nProblem 3. Lezgian Commentary\n                                           Singular                 Plural\n                                     Absolutive Ergative    Absolutive Ergative\n                 Adjectival nouns       -di         -da       -bur         -buru\n Polysyllabic\n                 Else                    ∅           -di      -(j)ar        -(j)ri\n                 Animals                 ∅           -rA       -Ar           -Ari\n Monosyllabic\n                 Mass nouns              ∅          -Adi\n\n   • (j) is added after a vowel.\n\n   • After back vowels a and u: A = a.\n     After front vowels e, i, and ü: A = e.\n\n     Note: Stress usually falls at some lexically determined position, typically the second syllable.\n     The reason that A exhibits vowel harmony is that it attracts stress and there is vowel harmony\n     until the stressed syllable.",
+    "answers": {}
+  }
+}

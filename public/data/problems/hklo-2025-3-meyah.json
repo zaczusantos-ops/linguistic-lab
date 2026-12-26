@@ -7,8 +7,6 @@
   "type": "numerals",
   "difficulty": "Intermediate",
   "source_url": "https://olimpicos.net/hklo/#2025",
-  "round": "Problems",
-  "problem_number": "3",
   "intro": "eɡéns × setka kuŋkob cinjá erfens + setka eɡeka noba tohkuru",
   "corpus": {
     "kind": "equations",
@@ -69,9 +67,11 @@
     {
       "id": "t7",
       "label": "c",
-      "prompt": "Write in Meyah: 6, 12, 19, 28, 90. △ !    Meyah is an East Bird’s Head language spoken by 16,000-20,000 people in North Manok- wari, Indonesia. ◌́ in á and é denotes rising pitch.                                     —Farhan Ishraq The remainder of this page is intentionally left blank."
+      "prompt": "Write in Meyah: 6, 12, 19, 28, 90."
     }
   ],
+  "round": "Problems",
+  "problem_number": "3",
   "pdf_url": "https://olimpicos.net/files/hklo/HKLO_2025_Q3.pdf",
   "solution_pdf_url": "https://olimpicos.net/files/hklo/HKLO_2025_S3.pdf"
 }

@@ -7,8 +7,6 @@
   "type": "rosetta",
   "difficulty": "Olympiad",
   "source_url": "https://olimpicos.net/iol/#2006",
-  "round": "Individual Contest",
-  "problem_number": "2",
   "intro": "Problem №2 (20 marks) The plural of Catalan2 nouns is usually formed by adding the ending -s. But if the noun ends in one of the letters s, x or ç, more complex rules apply. Here are the singular and the plural forms of some Catalan nouns (in simplified spelling) and their English translations. Some forms are missing. el contumaç els contumaços rebel els tastaolletes frivolous person",
   "corpus": {
     "sourceLabel": "Catalan",
@@ -79,10 +77,42 @@
   "tasks": [
     {
       "id": "t1",
-      "label": "1",
-      "prompt": "Assignment 1. Fill the gaps. Explain your solution. Assignment 2. The marks ` and ´ indicate the stress in certain Catalan words. Find out when they are used. Assignment 3. Which syllable is stressed in those words where there is no ` or ´ mark? Boris Iomdin 2 Catalan is one of the Romance languages. It is spoken by approx. 8 mln people, mostly living in Spain, but also in France and Andorra. Problem №3 (20 marks) Here are several Khmer words written in a special variety of the traditional Khmer"
+      "label": "1.",
+      "prompt": "Fill the gaps. Explain your solution."
+    },
+    {
+      "id": "t2",
+      "label": "2.",
+      "prompt": "The marks ` and ´ indicate the stress in certain Catalan words. Find out when they are used."
+    },
+    {
+      "id": "t3",
+      "label": "3.",
+      "prompt": "Which syllable is stressed in those words where there is no ` or ´ mark? Boris Iomdin 2 Catalan is one of the Romance languages. It is spoken by approx. 8 mln people, mostly living in Spain, but also in France and Andorra. Problem №3 (20 marks) Here are several Khmer words written in a special variety of the traditional Khmer alphabet (the so- called ‘Round Script’), their English translations, as well as Roman transcriptions of these words in arbitrary order:"
+    },
+    {
+      "id": "t4",
+      "label": "1.",
+      "prompt": "Determine the correct correspondences."
+    },
+    {
+      "id": "t5",
+      "label": "2.",
+      "prompt": "Write in the Roman script: A¨Ä ‘spoke (in a wheel)’ A¨A ‘crow’ E¨ÄE ‘bright red’ F¨Y ‘Cham’ T¨Y ‘name’ Y¨Ä ‘robust’ Notes. a, eь, oь are short vowels, a:, iъ are long vowels, ŋ, c are consonants; Cham is an ethnic group in Southeast Asia. Sergey Dmitrenko 3 Khmer is the official language of the Kingdom of Cambodia. It is spoken by approx. 9 mln people. Problem №4 (20 marks) Here you see phrases in the Southern (Bikin) dialect of the Udihe4 language in Roman transcription"
+    },
+    {
+      "id": "t6",
+      "label": "1.",
+      "prompt": "Translate into English: su b’ataŋiu zä:ŋini si teŋku bugdiŋi: si teŋkuŋi: bugdini"
+    },
+    {
+      "id": "t7",
+      "label": "2.",
+      "prompt": "Translate into Udihe: the boy’s thigh our boar my daughter’"
     }
   ],
+  "round": "Individual Contest",
+  "problem_number": "2",
   "pdf_url": "https://olimpicos.net/files/iol/IOL_2006_Q1-5.pdf",
   "solution_pdf_url": "https://olimpicos.net/files/iol/IOL_2006_S1-5.pdf"
 }

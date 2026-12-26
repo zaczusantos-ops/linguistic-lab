@@ -1,0 +1,58 @@
+{
+  "id": "uklo-archive-2013-r1-4a-arabic",
+  "title": "Arabic",
+  "olympiad": "UKLO",
+  "year": 2013,
+  "language": "Arabic",
+  "type": "kibuzi",
+  "difficulty": "Intermediate",
+  "source_url": "https://www.uklo.org/past-exam-papers/",
+  "intro": "2013\n\nArabic script, like our ‘Roman’ script, gives each character a sound, so it allows foreign words such as international brand names to be written phonetically. For example, “Coca Cola” is written: ‫كوكا كول‬ (If you look where the letter for ‘C’ occurs, you will notice an important difference between Arabic and Roman script.) When a letter is joined to the next one, it is usually written in an abbreviated form. For example, a letter with a tail like ‫“( س‬s”) will lose its tail if it is joined on to the next letter: ‫( اديداس‬Adidas) has the full “s” letter at the end, but ‫( سوني‬Sony) starts with the same letter but without its tail. There are some other important differences between the Arabic and Roman scripts, which you can work out for yourself.\n\nLanguage family: Afro-Asiatic, Semitic | Author: David Palfreyman | UKLO official level/mean score: Foundation / Intermediate [38% // 72%]",
+  "corpus": {
+    "sourceLabel": "Arabic",
+    "targetLabel": "Translations (Scrambled)",
+    "sourceItems": [
+      {
+        "id": "s-1",
+        "text": "4a"
+      },
+      {
+        "id": "s-2",
+        "text": "Arabic"
+      }
+    ],
+    "targetItems": [
+      {
+        "id": "t-1",
+        "label": "A",
+        "text": "Arabic script (10 marks)"
+      },
+      {
+        "id": "t-2",
+        "label": "B",
+        "text": "English"
+      }
+    ]
+  },
+  "tasks": [
+    {
+      "id": "t1",
+      "label": "1",
+      "prompt": "4a.2. How do you think “Toyota” would be written in Arabic? 4a.3. How are the following characters pronounced?"
+    },
+    {
+      "id": "t2",
+      "label": "i",
+      "prompt": "‫ز‬"
+    },
+    {
+      "id": "t3",
+      "label": "3",
+      "prompt": "iii. ‫م‬ iv. ‫ه‬ 2013 4a Arabic [10 marks] 14 points: • 4a.1-2: 1 point each for a-f o Accept ‘4 Nike, 2 Marmite, 5 Pepsi, 6 Topshop, 1 Heinz, 3 Nescafe’, with or without numbers. • 4a.2: 1 point each for each of the six characters (separated by red lines). o Accept crude attempts at individual characters in 4a.2 – i.e. ignore minor mis- shapes if they’re recognisable. o But require correct double-dots above or below."
+    }
+  ],
+  "round": "R1 · Foundation, Intermediate",
+  "problem_number": "4a",
+  "pdf_url": "https://www.uklo.org/wp-content/uploads/2022/09/2013.4a-Arabic.pdf",
+  "solution_pdf_url": "https://www.uklo.org/wp-content/uploads/2022/09/2013.4a-Arabic.pdf"
+}

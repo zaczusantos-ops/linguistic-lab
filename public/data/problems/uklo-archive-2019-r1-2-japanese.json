@@ -1,0 +1,122 @@
+{
+  "id": "uklo-archive-2019-r1-2-japanese",
+  "title": "Japanese",
+  "olympiad": "UKLO",
+  "year": 2019,
+  "language": "Japanese",
+  "type": "rosetta",
+  "difficulty": "Foundation",
+  "source_url": "https://www.uklo.org/past-exam-papers/",
+  "intro": "Problem 2. Japanese characters (5 marks) In our alphabet, letters stand for sounds. Japanese is different. Most Japanese words are written in characters called ‘kanji’, which the Japanese adapted from Chinese. Kanji characters represent meanings, not sounds. For example, 火 means ‘fire’ and is generally pronounced hi. In borrowings from Chinese, however, it is pronounced ka: ‘Tuesday’, for instance, is 火曜日 ka-you-bi (‘fire day’, after the Chinese philosophy of the Five Elements). Here are some more Japanese words in kanji with their English translations (and literal translations in quotation marks in brackets). You may like to know that each kanji has just one form, without anything like our distinction between capital (‘upper case’) and small (‘lower case’) letters.\n\nThe questions for you to answer are on the next page.\n\nLanguage family: Japonic | Author: Babette Verhoeven | UKLO official level/mean score: Breakthrough / Foundation [83% // 86%]",
+  "corpus": {
+    "sourceLabel": "Japanese",
+    "targetLabel": "English / Gloss",
+    "entries": [
+      {
+        "id": "r-1",
+        "source": "日",
+        "target": "sun, day"
+      },
+      {
+        "id": "r-2",
+        "source": "京",
+        "target": "capital (of a country)"
+      },
+      {
+        "id": "r-3",
+        "source": "田",
+        "target": "rice field"
+      },
+      {
+        "id": "r-4",
+        "source": "日本語",
+        "target": "Japanese language"
+      },
+      {
+        "id": "r-5",
+        "source": "都",
+        "target": "city, big town"
+      },
+      {
+        "id": "r-6",
+        "source": "英語",
+        "target": "English language"
+      },
+      {
+        "id": "r-7",
+        "source": "人",
+        "target": "person"
+      },
+      {
+        "id": "r-8",
+        "source": "月曜日",
+        "target": "Monday (‘moon-day’)"
+      },
+      {
+        "id": "r-9",
+        "source": "本",
+        "target": "root"
+      },
+      {
+        "id": "r-10",
+        "source": "山",
+        "target": "mountain"
+      },
+      {
+        "id": "r-11",
+        "source": "金",
+        "target": "gold, money"
+      },
+      {
+        "id": "r-12",
+        "source": "先生",
+        "target": "teacher (‘before-student’)"
+      },
+      {
+        "id": "r-13",
+        "source": "東",
+        "target": "east"
+      },
+      {
+        "id": "r-14",
+        "source": "日本語の先生",
+        "target": "Japanese language teacher"
+      },
+      {
+        "id": "r-15",
+        "source": "中",
+        "target": "centre, middle"
+      },
+      {
+        "id": "r-16",
+        "source": "外国",
+        "target": "foreign (‘abroad-country’)"
+      }
+    ]
+  },
+  "tasks": [
+    {
+      "id": "t1",
+      "label": "Q.1",
+      "prompt": "What do these well-known names mean? 山田 (Yamada) 本田 (Honda) 東京(Tokyo) 京都 (Kyoto)"
+    },
+    {
+      "id": "t2",
+      "label": "Q.2",
+      "prompt": "Translate these kanji into English: a. 日本人 b. 英語の先生 c. 外国語 d. 月 e. 国"
+    },
+    {
+      "id": "t3",
+      "label": "Q.3",
+      "prompt": "Write the following words in Japanese kanji: volcano (‘fire mountain’) foreign person (‘abroad-country person’) foreign language teacher (‘abroad-country language teacher’) Friday (this is traditionally pay day in Japan, so it is known as ‘money day’) China (‘centre-country’ [the Chinese name for China]) Middle East"
+    }
+  ],
+  "round": "R1 · Breakthrough, Foundation",
+  "problem_number": "2",
+  "pdf_url": "https://www.uklo.org/wp-content/uploads/2022/05/2019_2-Japanese.pdf",
+  "solution_pdf_url": "https://www.uklo.org/wp-content/uploads/2022/05/2019_2-Japanese.pdf",
+  "solution": {
+    "notes": "Your name:\n\n            The UK Linguistics Olympiad 2019\n                                     Round 1\n\nSolution and marking.\nScoring (max 36)\n\n      •   Q.1: 1 point per correct word, no half marks (max 10)\n              o Ignore order of words\n              o Ignore surplus words, e.g. of in root of rice field.\n              o Ignore English spellings, e.g. capitol.\n      •   Q.2,a-c: 2 points for a correct answer, 1 with one error (max 6)\n      •   Q.2,d-e: 1 point per correct answer, no half marks (max 2)\n      •   Q.3: 1 point for each correct character (max 18)\n              o Be generous in accepting kanji attempts!\n              o Ignore extra incorrect characters.\n\nQ.1. What do these well-known names mean?\n                                mountain rice field (count ricefield as two words)\n 山田 (Yamada)\n                                root rice field (count ricefield as two words)\n 本田 (Honda)\n                                east/East capital\n 東京(Tokyo)\n                                capital city (accept capital, city)\n 京都 (Kyoto)\n\nQ.2. Translate these kanji into English:\n\n a.                                Japanese person (accept Japan person, sun root person, Sun\n           日本人                     Japanese person, Japanese man, Japan root person, …)\n b.                                English language teacher (accept English language of before\n           英語の先生                   student, Englishese teacher, etc.)\n c.                                foreign language (accept abroad country language, foreignese,\n           外国語                     etc.)\n d.                                moon\n           月\n e.                                country (reject abroad country)\n           国\n\nYour name:\n\n          The UK Linguistics Olympiad 2019\n                                  Round 1\n\nQ.3. Write the following words in Japanese kanji:\n\n                                           volcano (‘fire mountain’)\n 火山\n                                           foreign person (‘abroad-country person’)\n 外国人\n                                           foreign language teacher (‘abroad-country\n 外国語の先生                                    language teacher’)\n\n                                           Friday (this is traditionally pay day in Japan, so it is\n 金曜日                                       known as ‘money day’)\n\n                                           China (‘centre-country’ [the Chinese name for\n 中国                                        China])\n\n                                           Middle East\n 中東\n\nYour name:\n\n          The UK Linguistics Olympiad 2019\n                                    Round 1\n\nCommentary\nAll characters represent meaning, but sometimes what is one word in English is represented by two\ncharacters in Japanese:先生‘teacher’ (sen-sei), 曜日‘day [of the week]’.\n\n    •   The kanji for ‘Japan’ is 日本‘sun-root’ (ni-hon) . This is normally more poetically translated as\n        ‘Land of the Rising Sun’.\n    •   Japanese word order is often the reverse of English. For example, 日本語の先生 literally\n        reads in English: ‘Japan-language-of-teacher’ (ni-hon-go-no-sen-sei).\n    •   As well as kanji, Japanese also employs two syllabic scripts, to write foreign words and the\n        grammatical endings of verbs, adjectives, etc. To read in Japanese, it is thought that you\n        need to know about 2,000 characters—most of which have two different meanings and two\n        different pronunciations.\n    •   の, used in the problem, is not kanji but belongs to one of the syllabic scripts. It is a\n…",
+    "answers": {}
+  }
+}

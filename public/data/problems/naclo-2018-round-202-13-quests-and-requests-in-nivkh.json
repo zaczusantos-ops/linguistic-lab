@@ -7,107 +7,202 @@
   "type": "rosetta",
   "difficulty": "Intermediate",
   "source_url": "https://olimpicos.net/naclo/#2018",
-  "round": "Problems",
-  "problem_number": "13",
-  "intro": "Nivkh (also known as Gilyak) is a language isolate, spoken by approximately 1,000 people in Outer Manchu- ria. In the following problem, Balda needs supplies quickly because he must leave for a long journey immedi- ately, where he must accomplish many quests. If he doesn’t have all of these items, he will not be able to complete the quests he has been assigned. Figure out how to say what Balda is asking for so that he can get going in time! Note that p', t', and k' are single sounds in Nivkh and the clusters fx and sx are not permitted in the language. M1. Match the following statements to their English translations: The following are some other nouns: M2. Translate the following into English: M3. Translate the following into Nivkh: M4. Explain your answers by describing the structure of Nivkh words and sentences.",
+  "intro": "Nivkh (also known as Gilyak) is a language isolate, spoken by approximately 1,000 people in Outer Manchu- ria. In the following problem, Balda needs supplies quickly because he must leave for a long journey immedi- ately, where he must accomplish many quests. If he doesn’t have all of these items, he will not be able to complete the quests he has been assigned. Figure out how to say what Balda is asking for so that he can get going in time! Note that p', t', and k' are single sounds in Nivkh and the clusters fx and sx are not permitted in the language.",
   "corpus": {
     "sourceLabel": "Quests and Requests in Nivkh",
-    "targetLabel": "English / Gloss",
+    "targetLabel": "English / Notes",
     "entries": [
       {
         "id": "r-1",
-        "source": "13. ñi ñivrәxekiḑ",
-        "target": "M. I need my own picture"
-      },
-      {
-        "id": "r-2",
-        "source": "23. ñi ţliɣsk’ekiḑ",
-        "target": "W. I need your cap"
-      },
-      {
-        "id": "r-3",
-        "source": "hәjk",
-        "target": "hare"
-      },
-      {
-        "id": "r-4",
-        "source": "ţif",
-        "target": "track"
-      },
-      {
-        "id": "r-5",
-        "source": "ţus",
-        "target": "meat"
-      },
-      {
-        "id": "r-6",
-        "source": "fləŋg",
-        "target": "ash"
-      },
-      {
-        "id": "r-7",
-        "source": "zrovs",
-        "target": "nail"
-      },
-      {
-        "id": "r-8",
-        "source": "a.",
-        "target": "ñi ţpilamuxekiḑ"
-      },
-      {
-        "id": "r-9",
-        "source": "b.",
-        "target": "ñi hәzɣәfk’ekiḑ"
-      },
-      {
-        "id": "r-10",
-        "source": "c.",
-        "target": "ñi tәfləŋgxekiḑ"
-      },
-      {
-        "id": "r-11",
-        "source": "d.",
-        "target": "ñi p’eţusk’ekiḑ"
-      },
-      {
-        "id": "r-12",
-        "source": "e.",
-        "target": "ñi ahaqxekiḑ"
-      },
-      {
-        "id": "r-13",
-        "source": "a.",
-        "target": "I need your big track."
-      },
-      {
-        "id": "r-14",
-        "source": "b.",
-        "target": "I need my knife."
-      },
-      {
-        "id": "r-15",
-        "source": "c.",
-        "target": "I need that cap over there."
-      },
-      {
-        "id": "r-16",
-        "source": "d.",
-        "target": "I need your hare."
-      },
-      {
-        "id": "r-17",
-        "source": "e.",
-        "target": "I need my nail."
+        "source": "(M) Quests and Requests in Nivkh (1/2) [15 points]",
+        "target": ""
       }
     ]
   },
   "tasks": [
     {
       "id": "t1",
-      "label": "1",
-      "prompt": "Solve the tasks in the Official Problem PDF and record your rules and translations here."
+      "label": "M1",
+      "prompt": "Match the following statements to their English translations:"
+    },
+    {
+      "id": "t2",
+      "label": "M1.1",
+      "prompt": "ñi ţoxekiḑ A. I need this big fish"
+    },
+    {
+      "id": "t3",
+      "label": "M1.2",
+      "prompt": "ñi hәhaqxekiḑ B. I need my cap"
+    },
+    {
+      "id": "t4",
+      "label": "M1.3",
+      "prompt": "ñi itәfk’ekiḑ C. I need your branch"
+    },
+    {
+      "id": "t5",
+      "label": "M1.4",
+      "prompt": "ñi ñeflaŋkxekiḑ D. I need my hut"
+    },
+    {
+      "id": "t6",
+      "label": "M1.5",
+      "prompt": "ñi ñaqxekiḑ E. I need my winter cap"
+    },
+    {
+      "id": "t7",
+      "label": "M1.6",
+      "prompt": "ñi p’ezŋaixekiḑ F. I need my boat"
+    },
+    {
+      "id": "t8",
+      "label": "M1.7",
+      "prompt": "ñi ţzɣәfk’ekiḑ G. I need a fish"
+    },
+    {
+      "id": "t9",
+      "label": "M1.8",
+      "prompt": "ñi tәpilaţoxekiḑ H. I need your big bear"
+    },
+    {
+      "id": "t10",
+      "label": "M1.9",
+      "prompt": "ñi hәzaqoxekiḑ I. I need a house"
+    },
+    {
+      "id": "t11",
+      "label": "M1.10",
+      "prompt": "ñi liɣsk’ekiḑ J. I need your wolf"
+    },
+    {
+      "id": "t12",
+      "label": "M1.11",
+      "prompt": "ñi tәfk’ekiḑ K. I need my branch"
+    },
+    {
+      "id": "t13",
+      "label": "M1.12",
+      "prompt": "ñi ţaqxekiḑ L. I need a cap"
+    },
+    {
+      "id": "t14",
+      "label": "M1.13",
+      "prompt": "ñi ñivrәxekiḑ M. I need my own picture"
+    },
+    {
+      "id": "t15",
+      "label": "M1.14",
+      "prompt": "ñi ñmuxekiḑ N. I need a wolf"
+    },
+    {
+      "id": "t16",
+      "label": "M1.15",
+      "prompt": "ñi ţzŋaixekiḑ O. I need that boat over there"
+    },
+    {
+      "id": "t17",
+      "label": "M1.16",
+      "prompt": "ñi aţoxekiḑ P. I need your bear"
+    },
+    {
+      "id": "t18",
+      "label": "M1.17",
+      "prompt": "ñi ñit’ulvhaqxekiḑ Q. I need that cap"
+    },
+    {
+      "id": "t19",
+      "label": "M1.18",
+      "prompt": "ñi ţzaqoxekiḑ R. I need that knife"
+    },
+    {
+      "id": "t20",
+      "label": "M1.19",
+      "prompt": "ñi ţpilazɣәfk’ekiḑ S. I need that fish over there"
+    },
+    {
+      "id": "t21",
+      "label": "M1.20",
+      "prompt": "ñi amuxekiḑ T. I need his/her house"
+    },
+    {
+      "id": "t22",
+      "label": "M1.21",
+      "prompt": "ñi haqxekiḑ U. I need your knife"
+    },
+    {
+      "id": "t23",
+      "label": "M1.22",
+      "prompt": "ñi ţeflaŋkxekiḑ V. I need your picture"
+    },
+    {
+      "id": "t24",
+      "label": "M1.23",
+      "prompt": "ñi ţliɣsk’ekiḑ W. I need your cap"
+    },
+    {
+      "id": "t25",
+      "label": "M1.15",
+      "prompt": "16."
+    },
+    {
+      "id": "t26",
+      "label": "M1.22",
+      "prompt": "23."
+    },
+    {
+      "id": "t27",
+      "label": "28",
+      "prompt": "The following are some other nouns: hәjk hare ţif track ţus meat fləŋg ash zrovs nail"
+    },
+    {
+      "id": "t28",
+      "label": "M2",
+      "prompt": "Translate the following into English:"
+    },
+    {
+      "id": "t29",
+      "label": "M2.a",
+      "prompt": "ñi ţpilamuxekiḑ"
+    },
+    {
+      "id": "t30",
+      "label": "M2.b",
+      "prompt": "ñi hәzɣәfk’ekiḑ"
+    },
+    {
+      "id": "t31",
+      "label": "M2.c",
+      "prompt": "ñi tәfləŋgxekiḑ"
+    },
+    {
+      "id": "t32",
+      "label": "M2.d",
+      "prompt": "ñi p’eţusk’ekiḑ"
+    },
+    {
+      "id": "t33",
+      "label": "M2.e",
+      "prompt": "ñi ahaqxekiḑ"
+    },
+    {
+      "id": "t34",
+      "label": "M3",
+      "prompt": "Translate the following into Nivkh:"
+    },
+    {
+      "id": "t35",
+      "label": "M3.a",
+      "prompt": "I need your big track."
+    },
+    {
+      "id": "t36",
+      "label": "M3.b",
+      "prompt": "I need my knife."
     }
   ],
+  "round": "Problems",
+  "problem_number": "13",
   "pdf_url": "https://olimpicos.net/files/naclo/NACLO_2018_2_Q13.pdf",
   "solution_pdf_url": "https://olimpicos.net/files/naclo/NACLO_2018_2_S13.pdf"
 }

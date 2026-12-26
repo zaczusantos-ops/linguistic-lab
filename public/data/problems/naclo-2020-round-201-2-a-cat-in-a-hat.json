@@ -7,9 +7,7 @@
   "type": "rosetta",
   "difficulty": "Intermediate",
   "source_url": "https://olimpicos.net/naclo/#2020",
-  "round": "Problems",
-  "problem_number": "2",
-  "intro": "Chintang (Chintang: छिन्ताङ् Chintāṅ / Chhintang) is an eastern Kiranti language spoken by 5,000 to 6,000 people in Chhintang and Ahale municipalities of Dhankuta District, Koshi Zone, Nepal. Its dialects are Mulgaun and Sambhugaon. A few of the characters used to represent the words in this language may be unfamiliar. ʔ is a glottal stop, the sound heard in the middle of “uh-oh.” ŋ is the sound made by the ng in sing. ʌ is the sound made by the o in won. Below are 16 sentences in Chintang written in the International Phonetic Alphabet, and their unordered English translations: B1. Match the Chintang sentences (1-16) with their corresponding English translation (a-p). 1        2       3        4      5   6   7     8      9      10     11      12     13     14   15      16 B2. Translate the following into Chintang. Note that some English words may be translated as part of a Chintang word. a. There is a cat in a hat.",
+  "intro": "Chintang (Chintang: छिन्ताङ् Chintāṅ / Chhintang) is an eastern Kiranti language spoken by 5,000 to 6,000 people in Chhintang and Ahale municipalities of Dhankuta District, Koshi Zone, Nepal. Its dialects are Mulgaun and Sambhugaon. A few of the characters used to represent the words in this language may be unfamiliar. ʔ is a glottal stop, the sound heard in the middle of “uh-oh.” ŋ is the sound made by the ng in sing. ʌ is the sound made by the o in won. Below are 16 sentences in Chintang written in the International Phonetic Alphabet, and their unordered English translations:",
   "corpus": {
     "sourceLabel": "Chintang",
     "targetLabel": "English / Gloss",
@@ -59,10 +57,57 @@
   "tasks": [
     {
       "id": "t1",
-      "label": "1",
-      "prompt": "Solve the tasks in the Official Problem PDF and record your rules and translations here."
+      "label": "B1",
+      "prompt": "Match the Chintang sentences (1-16) with their corresponding English translation (a-p). 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16"
+    },
+    {
+      "id": "t2",
+      "label": "B2",
+      "prompt": "Translate the following into Chintang. Note that some English words may be translated as part of a Chintang word."
+    },
+    {
+      "id": "t3",
+      "label": "B2.a",
+      "prompt": "There is a cat in a hat."
+    },
+    {
+      "id": "t4",
+      "label": "B2.b",
+      "prompt": "Joge plays with a chicken."
+    },
+    {
+      "id": "t5",
+      "label": "B2.c",
+      "prompt": "My hen is in the market."
+    },
+    {
+      "id": "t6",
+      "label": "B2.d",
+      "prompt": "parent-in-law"
+    },
+    {
+      "id": "t7",
+      "label": "B3",
+      "prompt": "Translate the following into English. Your answers should be structurally similar to the English translations given in the data."
+    },
+    {
+      "id": "t8",
+      "label": "B3.a",
+      "prompt": "athurumbeʔ kok yuŋno"
+    },
+    {
+      "id": "t9",
+      "label": "B3.b",
+      "prompt": "appa khade"
+    },
+    {
+      "id": "t10",
+      "label": "B3.c",
+      "prompt": "anamma ammanɨŋ yuŋno"
     }
   ],
+  "round": "Problems",
+  "problem_number": "2",
   "pdf_url": "https://olimpicos.net/files/naclo/NACLO_2020_1_Q2.pdf",
   "solution_pdf_url": "https://olimpicos.net/files/naclo/NACLO_2020_1_S2.pdf"
 }

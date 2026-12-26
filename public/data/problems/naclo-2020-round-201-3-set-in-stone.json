@@ -7,9 +7,7 @@
   "type": "kibuzi",
   "difficulty": "Intermediate",
   "source_url": "https://olimpicos.net/naclo/#2020",
-  "round": "Problems",
-  "problem_number": "3",
-  "intro": "Old Persian, one of the two attested Old Iranian languages, was spoken from 600-300 BCE in Achaemenid Persia. Old Persian was written in cuneiform, a writing system produced using wedge-shaped marks in clay tablets inherited from the Sumerian Empire. Below are some words written in Old Persian Cuneiform. On the next page are their transcriptions and English translations in no particular order. Note that one word can be written in two different ways in cuneiform! Here are the transcriptions and English translations of the words on the previous page in no particular order. Note that y, š and č are consonants; ā, ī, and ū are long versions of their corresponding vowels (a, i, and u). Capitalization in transcription is not reflected in the Persian script. C1. Determine the correct correspondences. 26. Equivalent to the Greek name Theodoros (“God-given”)",
+  "intro": "Old Persian, one of the two attested Old Iranian languages, was spoken from 600-300 BCE in Achaemenid Persia. Old Persian was written in cuneiform, a writing system produced using wedge-shaped marks in clay tablets inherited from the Sumerian Empire. Below are some words written in Old Persian Cuneiform. On the next page are their transcriptions and English translations in no particular order. Note that one word can be written in two different ways in cuneiform! Here are the transcriptions and English translations of the words on the previous page in no particular order. Note that y, š and č are consonants; ā, ī, and ū are long versions of their corresponding vowels (a, i, and u). Capitalization in transcription is not reflected in the Persian script.",
   "corpus": {
     "sourceLabel": "Set in Stone",
     "targetLabel": "Translations (Scrambled)",
@@ -69,46 +67,6 @@
       {
         "id": "s-14",
         "text": "M. radīy"
-      },
-      {
-        "id": "s-15",
-        "text": "2."
-      },
-      {
-        "id": "s-16",
-        "text": "4."
-      },
-      {
-        "id": "s-17",
-        "text": "7."
-      },
-      {
-        "id": "s-18",
-        "text": "9."
-      },
-      {
-        "id": "s-19",
-        "text": "12."
-      },
-      {
-        "id": "s-20",
-        "text": "14."
-      },
-      {
-        "id": "s-21",
-        "text": "17."
-      },
-      {
-        "id": "s-22",
-        "text": "19."
-      },
-      {
-        "id": "s-23",
-        "text": "22."
-      },
-      {
-        "id": "s-24",
-        "text": "24."
       }
     ],
     "targetItems": [
@@ -181,66 +139,43 @@
         "id": "t-14",
         "label": "N",
         "text": "because of"
-      },
-      {
-        "id": "t-15",
-        "label": "O",
-        "text": "3."
-      },
-      {
-        "id": "t-16",
-        "label": "P",
-        "text": "5."
-      },
-      {
-        "id": "t-17",
-        "label": "Q",
-        "text": "8."
-      },
-      {
-        "id": "t-18",
-        "label": "R",
-        "text": "10."
-      },
-      {
-        "id": "t-19",
-        "label": "S",
-        "text": "13."
-      },
-      {
-        "id": "t-20",
-        "label": "T",
-        "text": "15."
-      },
-      {
-        "id": "t-21",
-        "label": "U",
-        "text": "18."
-      },
-      {
-        "id": "t-22",
-        "label": "V",
-        "text": "20."
-      },
-      {
-        "id": "t-23",
-        "label": "W",
-        "text": "23."
-      },
-      {
-        "id": "t-24",
-        "label": "X",
-        "text": "25."
       }
     ]
   },
   "tasks": [
     {
       "id": "t1",
-      "label": "1",
-      "prompt": "Solve the tasks in the Official Problem PDF and record your rules and translations here."
+      "label": "C1",
+      "prompt": "Determine the correct correspondences."
+    },
+    {
+      "id": "t2",
+      "label": "C1.9",
+      "prompt": "10."
+    },
+    {
+      "id": "t3",
+      "label": "C1.14",
+      "prompt": "15."
+    },
+    {
+      "id": "t4",
+      "label": "C1.19",
+      "prompt": "20."
+    },
+    {
+      "id": "t5",
+      "label": "C1.24",
+      "prompt": "25."
+    },
+    {
+      "id": "t6",
+      "label": "7",
+      "prompt": "26. Equivalent to the Greek name Theodoros (“God-given”)"
     }
   ],
+  "round": "Problems",
+  "problem_number": "3",
   "pdf_url": "https://olimpicos.net/files/naclo/NACLO_2020_1_Q3.pdf",
   "solution_pdf_url": "https://olimpicos.net/files/naclo/NACLO_2020_1_S3.pdf"
 }

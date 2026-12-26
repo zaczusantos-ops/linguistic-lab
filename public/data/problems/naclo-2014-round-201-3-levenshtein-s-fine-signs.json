@@ -7,62 +7,60 @@
   "type": "rosetta",
   "difficulty": "Intermediate",
   "source_url": "https://olimpicos.net/naclo/#2014",
-  "round": "Problems",
-  "problem_number": "3",
-  "intro": "Levenshtein’s Fine Signs, a commercial signage company, is a favorite of new business owners for its ability to cheaply adjust a location’s existing signage to reflect the new business name. Instead of replacing the entire sign, Mr. Levenshtein replaces signs letter-by-letter whenever possible. Since Mr. Levenshtein offers “by-the- letter” pricing, he can offer very low prices when the name of the new business is very similar to the name of the old business. Here, for example, are two recent jobs that Mr. Levenshtein completed: C1. How much does Mr. Levenshtein charge for each of the following changes? C2. How much would Mr. Levenshtein charge to change this sign? C3. Each month next summer, Mr. Levenshtein will try out a new pricing scheme, where he discounts partic- ular kinds of changes or offers additional kinds of changes beyond just addition and deletion. Here are the May, June, and July prices for particular changes. Original Name                     New Name                     May        June         July",
+  "intro": "Levenshtein’s Fine Signs, a commercial signage company, is a favorite of new business owners for its ability to cheaply adjust a location’s existing signage to reflect the new business name. Instead of replacing the entire sign, Mr. Levenshtein replaces signs letter-by-letter whenever possible. Since Mr. Levenshtein offers “by-the- letter” pricing, he can offer very low prices when the name of the new business is very similar to the name of the old business. Here, for example, are two recent jobs that Mr. Levenshtein completed:",
   "corpus": {
     "sourceLabel": "Levenshtein's Fine Signs",
-    "targetLabel": "English / Gloss",
+    "targetLabel": "Translation",
     "entries": [
       {
         "id": "r-1",
-        "source": "YOUR NAME:",
-        "target": "REGISTRATION #"
+        "source": "Original Name",
+        "target": "New Name",
+        "note": "Price:"
       },
       {
         "id": "r-2",
-        "source": "Adding a letter:",
-        "target": "$"
+        "source": "BOB’S RAFTS",
+        "target": "BARB’S CRAFTS",
+        "note": "$17"
       },
       {
         "id": "r-3",
-        "source": "Removing a letter:",
-        "target": "$"
-      },
-      {
-        "id": "r-4",
-        "source": "RICH’S HARDWARE",
-        "target": "KOICHI’S KARAOKE $"
-      },
-      {
-        "id": "r-5",
-        "source": "YOUR NAME:",
-        "target": "REGISTRATION #"
-      },
-      {
-        "id": "r-6",
-        "source": "FROZEN YOGURT",
-        "target": "FREE YOGA"
-      },
-      {
-        "id": "r-7",
-        "source": "ITALIAN FOOD",
-        "target": "IRANIAN FOOD"
-      },
-      {
-        "id": "r-8",
-        "source": "CORNER MALL",
-        "target": "ORNERY LLAMAS"
+        "source": "FRESH SALSA",
+        "target": "FIRE SALE",
+        "note": "$18"
       }
     ]
   },
   "tasks": [
     {
       "id": "t1",
-      "label": "1",
-      "prompt": "Solve the tasks in the Official Problem PDF and record your rules and translations here."
+      "label": "C1",
+      "prompt": "How much does Mr. Levenshtein charge for each of the following changes? Adding a letter: $ Removing a letter: $"
+    },
+    {
+      "id": "t2",
+      "label": "C2",
+      "prompt": "How much would Mr. Levenshtein charge to change this sign? Original Name New Name Price: RICH’S HARDWARE KOICHI’S KARAOKE $"
+    },
+    {
+      "id": "t3",
+      "label": "C3",
+      "prompt": "Each month next summer, Mr. Levenshtein will try out a new pricing scheme, where he discounts partic- ular kinds of changes or offers additional kinds of changes beyond just addition and deletion. Here are the May, June, and July prices for particular changes. Original Name New Name May June July BOB’S RAFTS BARB’S CRAFTS $15 $17 $20 FRESH SALSA FIRE SALE $16 $18 $10"
+    },
+    {
+      "id": "t4",
+      "label": "C3.A",
+      "prompt": "How much would Mr. Levenshtein charge to make the following change, in each month? Original Name New Name May June July DEADEYE SALOON PAYDAY LOANS $ $ $"
+    },
+    {
+      "id": "t5",
+      "label": "C3.B",
+      "prompt": "Three new business owners are looking to change their signage. For each business, in what month should they buy their sign in order to minimize costs? Original Name New Name Best month to buy: FROZEN YOGURT FREE YOGA ITALIAN FOOD IRANIAN FOOD CORNER MALL ORNERY LLAMAS"
     }
   ],
+  "round": "Problems",
+  "problem_number": "3",
   "pdf_url": "https://olimpicos.net/files/naclo/NACLO_2014_1_Q3.pdf",
   "solution_pdf_url": "https://olimpicos.net/files/naclo/NACLO_2014_1_S3.pdf"
 }

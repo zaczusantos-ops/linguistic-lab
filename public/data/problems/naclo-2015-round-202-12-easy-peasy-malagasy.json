@@ -7,9 +7,7 @@
   "type": "rosetta",
   "difficulty": "Intermediate",
   "source_url": "https://olimpicos.net/naclo/#2015",
-  "round": "Problems",
-  "problem_number": "12",
-  "intro": "Below is an example of a crossnumber puzzle. This type of puzzle is much like a crossword, except that each square in the grid is meant to hold a single digit rather than a single letter. Also note that the clues are not given in the order that the answers appear in the grid. English Crossnumber Puzzle Example Clues ninety-three four seventy-five The answer to this example puzzle is given here: Here is another crossnumber puzzle; this time, all of the numbers are written in Malagasy, an Austronesian language and one of the official languages of Madagascar. Your task is to complete this puzzle and answer the",
+  "intro": "Below is an example of a crossnumber puzzle. This type of puzzle is much like a crossword, except that each square in the grid is meant to hold a single digit rather than a single letter. Also note that the clues are not given in the order that the answers appear in the grid.\n\nEnglish Crossnumber Puzzle Example Clues ninety-three four seventy-five The answer to this example puzzle is given here: Here is another crossnumber puzzle; this time, all of the numbers are written in Malagasy, an Austronesian language and one of the official languages of Madagascar. Your task is to complete this puzzle and answer the questions that follow it. Remember, the clues are not given in the same order as the answers in the grid. Al- so, note that no answer has zero as its first digit. Note that you will only be graded on your answers to ques-",
   "corpus": {
     "sourceLabel": "Easy-Peasy-Malagasy",
     "targetLabel": "English / Gloss",
@@ -148,6 +146,21 @@
         "id": "r-27",
         "source": "10",
         "target": "11"
+      },
+      {
+        "id": "r-28",
+        "source": "5",
+        "target": "6"
+      },
+      {
+        "id": "r-29",
+        "source": "9",
+        "target": "10"
+      },
+      {
+        "id": "r-30",
+        "source": "Across",
+        "target": "Down"
       }
     ]
   },
@@ -155,39 +168,36 @@
     {
       "id": "t1",
       "label": "1",
-      "prompt": "questions that follow it. Remember, the clues are not given in the same order as the answers in the grid. Al- so, note that no answer has zero as its first digit. Note that you will only be graded on your answers to ques- tions 1a through 1e; you will not be graded on the filled-in grid. Malagasy Crossnumber Puzzle 1    2          3       4 5          6 9               10 Across                                                    Down"
+      "prompt": "Answer # Answer Answer # Answer Dimy Efatra amby enimpolo sy telonjato sy Efatra Iraika amby valopolo sy dimanjato sy sivy alina efatra arivo sy fito alina Fito Dimy ambin’ny folo sy roanjato sy arivo Enina Sivy amby roapolo sy telonjato sy fito alina Folo Iraika amby fitopolo Iray Iraika ambin’ny folo sy fitonjato sy sivy"
     },
     {
       "id": "t2",
-      "label": "L",
-      "prompt": "Easy-Peasy-Malagasy (3/3) L1."
+      "label": "L1",
+      "prompt": "L1."
     },
     {
       "id": "t3",
-      "label": "a",
-      "prompt": "7"
-    },
-    {
-      "id": "t4",
-      "label": "b",
+      "label": "L1.b",
       "prompt": "15,968"
     },
     {
-      "id": "t5",
-      "label": "c",
+      "id": "t4",
+      "label": "L1.c",
       "prompt": "99,573"
     },
     {
-      "id": "t6",
-      "label": "d",
+      "id": "t5",
+      "label": "L1.d",
       "prompt": "80,638"
     },
     {
-      "id": "t7",
-      "label": "e",
+      "id": "t6",
+      "label": "L1.e",
       "prompt": "817"
     }
   ],
+  "round": "Problems",
+  "problem_number": "12",
   "pdf_url": "https://olimpicos.net/files/naclo/NACLO_2015_2_Q12.pdf",
   "solution_pdf_url": "https://olimpicos.net/files/naclo/NACLO_2015_2_S12.pdf"
 }

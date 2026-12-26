@@ -1,0 +1,214 @@
+{
+  "id": "uklo-archive-2026-r1-5-romanian",
+  "title": "Romanian",
+  "olympiad": "UKLO",
+  "year": 2026,
+  "language": "Romanian",
+  "type": "numerals",
+  "difficulty": "Intermediate",
+  "source_url": "https://www.uklo.org/past-exam-papers/",
+  "intro": "Problem 5. Romanian (15 marks) Romanian is the official and main language of Romania and Moldova. Romanian is part of the Eastern Romance sub-branch of Romance lan- guages. It is also spoken as a minority language by stable communities in the countries surrounding Romania (Bulgaria, Hungary, Serbia, and Ukraine), and by the large Romanian diaspora. In total, it is spoken by 25 million people as a first language. Here are some phrases in Romanian and their English translations. ă = ea in pearl, â ≈ u in but, ș = sh in shop, ț = ts in cats. The letter i in the end of words is not a full vowel, but it marks the palatalisation of the previous sound. [This problem continues on the next page.]\n\nLanguage family: Indo-European, Italic | Author: Vlad Neacşu | UKLO official level/mean score: Foundation/Intermediate [50% // 67%]",
+  "corpus": {
+    "kind": "list",
+    "entries": [
+      {
+        "id": "n-1",
+        "expression": "albină = bee"
+      },
+      {
+        "id": "n-2",
+        "expression": "un an = 1 year"
+      },
+      {
+        "id": "n-3",
+        "expression": "o pâine = 1 loaf of bread"
+      },
+      {
+        "id": "n-4",
+        "expression": "un actor = 1 actor"
+      },
+      {
+        "id": "n-5",
+        "expression": "o capră = 1 goat"
+      },
+      {
+        "id": "n-6",
+        "expression": "două nopți = 2 nights"
+      },
+      {
+        "id": "n-7",
+        "expression": "zece ani = 10 years"
+      },
+      {
+        "id": "n-8",
+        "expression": "o mie patruzeci de lupi = 1040 wolves"
+      },
+      {
+        "id": "n-9",
+        "expression": "o mie două sute nouăsprezece gândaci = 1219 cockroaches"
+      },
+      {
+        "id": "n-10",
+        "expression": "două sute una plăceri = 201 pleasures"
+      },
+      {
+        "id": "n-11",
+        "expression": "două mii optzeci și una de case = 2081 houses"
+      },
+      {
+        "id": "n-12",
+        "expression": "douăzeci și trei de pâini = 23 loaves of bread"
+      },
+      {
+        "id": "n-13",
+        "expression": "două mii patru sute șase ore = 2406 hours"
+      },
+      {
+        "id": "n-14",
+        "expression": "treizeci și unu de ani = 31 years"
+      },
+      {
+        "id": "n-15",
+        "expression": "trei sute optzeci și doi de lupi = 382 wolves"
+      },
+      {
+        "id": "n-16",
+        "expression": "patru mii trei case = 4003 houses"
+      },
+      {
+        "id": "n-17",
+        "expression": "patru sute cincizeci și una de capre = 451 goats"
+      },
+      {
+        "id": "n-18",
+        "expression": "patru mii șapte sute nouăzeci și unu de englezi = 4791 Englishmen"
+      },
+      {
+        "id": "n-19",
+        "expression": "cinci sute doisprezece actori = 512 actors"
+      },
+      {
+        "id": "n-20",
+        "expression": "cinci sute douăzeci de capre = 520 goats"
+      },
+      {
+        "id": "n-21",
+        "expression": "șase mii cincizeci și cinci de salate = 6055 salads"
+      },
+      {
+        "id": "n-22",
+        "expression": "șase sute cincizeci și patru de minuni = 654 wonders"
+      },
+      {
+        "id": "n-23",
+        "expression": "șaptezeci și două de pâini = 72 loaves of bread"
+      },
+      {
+        "id": "n-24",
+        "expression": "opt mii trei sute cincisprezece albine = 8315 bees"
+      },
+      {
+        "id": "n-25",
+        "expression": "nouăzeci și doi de gândaci = 92 cockroaches"
+      },
+      {
+        "id": "n-26",
+        "expression": "nouă mii șase sute treizeci și două de albine = 9632 bees"
+      },
+      {
+        "id": "n-27",
+        "expression": "nouă sute șaptezeci de actori = 970 actors"
+      }
+    ]
+  },
+  "tasks": [
+    {
+      "id": "t1",
+      "label": "Q5.1",
+      "prompt": "Translate into English:"
+    },
+    {
+      "id": "t2",
+      "label": "Q5.1.1",
+      "prompt": "șase capre"
+    },
+    {
+      "id": "t3",
+      "label": "Q5.1.3",
+      "prompt": "șapte sute de actori"
+    },
+    {
+      "id": "t4",
+      "label": "Q5.1.2",
+      "prompt": "treizeci și opt de salate"
+    },
+    {
+      "id": "t5",
+      "label": "Q5.1.4",
+      "prompt": "șase mii una minuni"
+    },
+    {
+      "id": "t6",
+      "label": "Q5.2",
+      "prompt": "Translate into Romanian:"
+    },
+    {
+      "id": "t7",
+      "label": "Q5.2.5",
+      "prompt": "1 house"
+    },
+    {
+      "id": "t8",
+      "label": "Q5.2.8",
+      "prompt": "218 hours"
+    },
+    {
+      "id": "t9",
+      "label": "Q5.2.6",
+      "prompt": "17 years"
+    },
+    {
+      "id": "t10",
+      "label": "Q5.2.9",
+      "prompt": "3601 bees"
+    },
+    {
+      "id": "t11",
+      "label": "Q5.2.7",
+      "prompt": "152 Englishmen"
+    },
+    {
+      "id": "t12",
+      "label": "Q5.2.10",
+      "prompt": "5127 salads"
+    },
+    {
+      "id": "t13",
+      "label": "Q5.3",
+      "prompt": "Here are two more plural nouns in Romanian. For each of them, write the singular form. If you think multiple options are possible, provide them all."
+    },
+    {
+      "id": "t14",
+      "label": "Q5.3.11",
+      "prompt": "pilote (duvets)"
+    },
+    {
+      "id": "t15",
+      "label": "Q5.3.12",
+      "prompt": "pitici (dwarfs)"
+    },
+    {
+      "id": "t16",
+      "label": "Q5.4",
+      "prompt": "The Romanian title of the famous One Thousand and One Nights is O mie și una de nopți. However, this title is not grammatically correct. What would the correct form be?"
+    }
+  ],
+  "round": "R1 · Foundation, Intermediate",
+  "problem_number": "5",
+  "pdf_url": "https://www.uklo.org/wp-content/uploads/2026/08/UKLO___R1_2026___5-Romanian.pdf",
+  "solution_pdf_url": "https://www.uklo.org/wp-content/uploads/2026/08/UKLO___R1_2026___5-Romanian.pdf",
+  "solution": {
+    "notes": "2026 – Round 1\n\n Problem 5. Romanian Answers\n\n  5.1    1. 6 goats                                     3. 700 actors\n\n\n         2. 38 salads                                   4. 6001 wonders\n\n\n\n  5.2    5. o + casă                                    8. două sute + optsprezece + ore\n\n\n         6. șaptesprezece + ani                         9. trei mii + șase sute + una + albine\n\n\n                                                        10. cinci mii + o sută + douăzeci + și șapte + de\n         7. o sută + cincizeci + și doi + de englezi\n                                                        salate\n\n\n                                                        12. pitic, pitice (we don’t know if the noun\n  5.3    11. pilotă\n                                                        is masculine or feminine\n\n\n  5.4    O mie + una + nopți\n\n\n Maximum 33 pts.\n\nQ 5.1 Max 4. 1 pt each. Allow minor miscopying, e.g. 6 goat for 6 goats, and misspellings, as long as\n      it is clear what is intended.\n\nQ 5.2 Max 20. 1 pt for each correct region separated by + in the correct order. Insist on fully correct\n      spellings, including diacritics. Additional words such as de or și count as a mistake in the\n      following region.\n\n        E.g. saptesprezece de ani scores 0 pts.\n\nQ 5.3 Max 6. For both: 3 pts if correct; 1 pt if at least one correct answer is given, and at most one\n      incorrect answer is given. Insist on correct spellings.\n\nQ 5.4 Max 3. 1 pt for each correct region separated by + in the correct order. Insist on fully correct\n      spellings, including diacritics. Additional words such as de or și count as a mistake in the\n      following region.\n\n2026 – Round 1\n\nProblem 5. Romanian Commentary\n   • Nouns in the problem can be classified into two classes:\n\n       – Masculine: actor, Englishman, cockroach;\n       – Feminine: pleasure, house, goat, bread, bee, wonders\n       – In reality, Romanian has a third gender, the neuter gender, in which singular nouns behave\n         as masculine and plural as feminine. However, this gender is not featured in this problem.\n\n   • Plural formation:\n\n       – Masculine: add -i\n       – Feminine:\n            ∗ if the singular form ends in ă, change it to e\n            ∗ if the singular form ends in e, change it to i\n\n   • Numerals 1 and 2 have different forms depending on gender:\n\n                              Masculine    Feminine\n       – 1: number 1             un           o\n            numbers > 1         unu          una\n       – 2: doi (masculine), două (feminine)\n\n   • All the other numbers are invariable: 3 = trei, 4 = patru, 5 = cinci, 6 = șase, 7 = șapte, 8 =\n     opt, 9 = nouă.\n\n   • Forming large numbers:\n\n       – 10 + X = X –sprezece\n       – 10X(+Y ) = X –zeci (și Y )\n       – 100X + Y = X sute Y\n       – 1000X + Y = X mii Y\n\n   • The words for 10, 100, 1000 act as nouns and the numeral before agrees with these. They are\n     all feminine.\n\n   • Particle de connects the numeral and the noun for numbers whose last two digits are > 19.\n\n    Image credits: Abhijitsathe, CC BY-SA 2.5 <https://creativecommons.org/licenses/by-sa/2.5>,\nvia Wikimedia Commons",
+    "answers": {}
+  }
+}

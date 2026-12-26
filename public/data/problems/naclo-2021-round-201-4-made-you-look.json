@@ -7,42 +7,67 @@
   "type": "rosetta",
   "difficulty": "Intermediate",
   "source_url": "https://olimpicos.net/naclo/#2021",
-  "round": "Problems",
-  "problem_number": "4",
-  "intro": "How do humans process language? One way to study this question is with eye tracking, a technique that allows scientists to monitor where an experimental participant is looking while they listen to a sentence. Suppose that a person has been familiarized with this grid of images: The person is then read the sentences in the table below, and we track where their eyes fall as they listen to the bolded words.1 The table shows what the person’s predicted eye trajectory is for each of five different hypotheses about how humans might process language (note that the question mark means “not looking at any particular image”). For example, for the first sentence, Hypothesis 4 predicts the listener starts out looking at no specific image, then looks at Image U, then T, then Image E. Hypothesis 1 Hypothesis 2 Hypothesis 3 Hypothesis 4 Hypothesis 5 Mary had a little *lamp*                                          ?,E                 U                  ?,U,E               ?,U,T,E             (a) The guitar needs an *amp*                                         ?,T                 T                  ?,T                 ?,T                 T The flour is from a *mill*                                        ?,P                 P                  ?,P                 ?,P                 P",
+  "intro": "How do humans process language? One way to study this question is with eye tracking, a technique that allows scientists to monitor where an experimental participant is looking while they listen to a sentence. Suppose that a person has been familiarized with this grid of images: The person is then read the sentences in the table below, and we track where their eyes fall as they listen to the bolded words.1 The table shows what the person’s predicted eye trajectory is for each of five different hypotheses about how humans might process language (note that the question mark means “not looking at any particular image”). For example, for the first sentence, Hypothesis 4 predicts the listener starts out looking at no specific image, then looks at Image U, then T, then Image E. Hypothesis 1 Hypothesis 2 Hypothesis 3 Hypothesis 4 Hypothesis 5 Mary had a little *lamp*                                          ?,E                 U                  ?,U,E               ?,U,T,E             (a) The guitar needs an *amp*                                         ?,T                 T                  ?,T                 ?,T                 T The flour is from a *mill*                                        ?,P                 P                  ?,P                 ?,P                 P I drive a *rocking chair*                                         ?,F                 L                  ?,J,F               ?,J,N,F             L,A,F This bird is a *cardinal*                                         ?,H                 H                  ?,L,R,H             ?,L,R,H             H",
   "corpus": {
     "sourceLabel": "Made You Look!",
-    "targetLabel": "English / Gloss",
+    "targetLabel": "English / Notes",
     "entries": [
       {
         "id": "r-1",
-        "source": "As a rabbit:",
-        "target": "As a duck:"
+        "source": "(D) Made You Look! (1/4) [10 Points]",
+        "target": ""
       },
       {
         "id": "r-2",
-        "source": "pop",
-        "target": "soda"
+        "source": "save space, we use the shorter prompts shown here.",
+        "target": ""
       },
       {
         "id": "r-3",
-        "source": "coke",
-        "target": "fizzy drink"
-      },
-      {
-        "id": "r-4",
-        "source": "Sentence",
-        "target": "Trajectory"
+        "source": "holding items together. The Milky Way is the galaxy containing the Earth.",
+        "target": ""
       }
     ]
   },
   "tasks": [
     {
       "id": "t1",
-      "label": "1",
-      "prompt": "Solve the tasks in the Official Problem PDF and record your rules and translations here."
+      "label": "D1",
+      "prompt": "Fill in the missing slots in the table on the previous page. For the rest of this problem we will assume that Hypothesis 5 is correct. Of course, actual human sentence processing is more complex than Hypothesis 5, but Hypothesis 5 is still a better description of human sentence processing than the other four hypotheses. Suppose that we now use this grid of images for an experiment:"
+    },
+    {
+      "id": "t2",
+      "label": "icipants",
+      "prompt": "are read the following sentence: My cousin has a pet *dolphin*"
+    },
+    {
+      "id": "t3",
+      "label": "D2",
+      "prompt": "Image HH is ambiguous: it can be viewed as a rabbit or as a duck. What trajectory will a participant’s eyes follow if they view Image HH as a rabbit? What trajectory will their eyes follow if they view Image HH as a duck? As a rabbit: As a duck: Another participant is read this sentence, and her eyes follow the trajectory EE, DD, FF, LL: Alice was thirsty after her run, so she ordered some *sushi*"
+    },
+    {
+      "id": "t4",
+      "label": "D3",
+      "prompt": "Image DD depicts a carbonated beverage. Does this participant refer to carbonated beverages as pop, soda, coke, or fizzy drink? Circle one: pop soda coke fizzy drink"
+    },
+    {
+      "id": "t5",
+      "label": "D4",
+      "prompt": "After the experiment, we somehow lost Image FF! What is Image FF? Your answer should be one word. Answer: In a final experiment, participants are familiarized with this array of images:"
+    },
+    {
+      "id": "t6",
+      "label": "D5",
+      "prompt": "The table below, when completed, encodes a secret message which could serve as an alternate title for this problem. This message is 7 letters long (a 3-letter word followed by a 4-letter word). Fill in the missing slots in the table so that the intended secret message is still communicated. Hint: Every image is used at least once. Remember: we are assuming that participants behave according to Hypothesis 5. When you write the sen- tences, you should include asterisks, but you don’t need to include bolding. You can still get partial credit for"
+    },
+    {
+      "id": "t7",
+      "label": "D6",
+      "prompt": "What is the secret message mentioned in D5? Enter one letter per box:"
     }
   ],
+  "round": "Problems",
+  "problem_number": "4",
   "pdf_url": "https://olimpicos.net/files/naclo/NACLO_2021_1_Q4.pdf",
   "solution_pdf_url": "https://olimpicos.net/files/naclo/NACLO_2021_1_S4.pdf"
 }

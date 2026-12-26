@@ -1,0 +1,118 @@
+{
+  "id": "uklo-archive-2016-r1-1-alphabet",
+  "title": "Alphabet",
+  "olympiad": "UKLO",
+  "year": 2016,
+  "language": "Alphabet",
+  "type": "kibuzi",
+  "difficulty": "Foundation",
+  "source_url": "https://www.uklo.org/past-exam-papers/",
+  "intro": "Problem 1. Alphabet (5 marks)\n\nOur alphabet (often called the ‘Roman’ alphabet) is the grandchild of the Greek alphabet, which was first used 2,800 years ago. The Greeks based their alphabet on that of the Phoenicians, which in turn had grown out of the Egyptian hieroglyphs. The Romans then adapted the Greek alphabet to suit their language, Latin, and we adapted the Romans’ alphabet for our language. As in our alphabet, the letters were always listed in the same fixed order, but surprisingly, the order of letters in our alphabet still follows that of the Greek alphabet.\n\nThe table below lists:\n\nit’s only in the last 700 years that we’ve used them for indicating names and sentence boundaries. continuous ‘k’ sound at the end of loch).\n\nLanguage family: Indo-European, Hellenic | Author: Dick Hudson | UKLO official level/mean score: Breakthrough_ [50%]",
+  "corpus": {
+    "sourceLabel": "Alphabet",
+    "targetLabel": "Translations (Scrambled)",
+    "sourceItems": [
+      {
+        "id": "s-1",
+        "text": ""
+      },
+      {
+        "id": "s-2",
+        "text": ""
+      },
+      {
+        "id": "s-3",
+        "text": ""
+      },
+      {
+        "id": "s-4",
+        "text": "capital"
+      },
+      {
+        "id": "s-5",
+        "text": "Greeek name"
+      },
+      {
+        "id": "s-6",
+        "text": "Α"
+      },
+      {
+        "id": "s-7",
+        "text": "alpha"
+      }
+    ],
+    "targetItems": [
+      {
+        "id": "t-1",
+        "label": "A",
+        "text": "the capital and small shapes of the Greek letters; these double forms are ancient, but"
+      },
+      {
+        "id": "t-2",
+        "label": "B",
+        "text": "the names of the letters (written, for your convenience, in Roman; ‘ch’ is the"
+      },
+      {
+        "id": "t-3",
+        "label": "C",
+        "text": "the Roman shape derived from one of the Greek letters."
+      },
+      {
+        "id": "t-4",
+        "label": "D",
+        "text": "small"
+      },
+      {
+        "id": "t-5",
+        "label": "E",
+        "text": "Roman capital"
+      },
+      {
+        "id": "t-6",
+        "label": "F",
+        "text": "α"
+      },
+      {
+        "id": "t-7",
+        "label": "G",
+        "text": "A"
+      }
+    ]
+  },
+  "tasks": [
+    {
+      "id": "t1",
+      "label": "1.1.",
+      "prompt": "Complete the column headed ‘Roman shapes’. Remember: you’re only looking for the shapes of the letters, so you should ignore their values (the sounds they represent). You can use either upper- or lower-case Roman letters. Don’t expect to fill every space – some Greek letters didn’t give us any letter shapes."
+    },
+    {
+      "id": "t2",
+      "label": "1.2.",
+      "prompt": "Most of the Roman letters have the same values as the Greek letters from which they get their shapes; but four have different values. Based on the names of the letters given above, which of the Roman letters have different values from their Greek ancestors?"
+    },
+    {
+      "id": "t3",
+      "label": "1.3.",
+      "prompt": "Here are some Greek words written in the Greek alphabet. Write (in the Roman alphabet!) an English word that is derived from each Greek word. αλφαβετα ατομος θεωρια αρχιτεκτον"
+    },
+    {
+      "id": "t4",
+      "label": "1.3..1.",
+      "prompt": "Alphabet (5 marks) Our alphabet (often called the ‘Roman’ alphabet) is the grandchild of the Greek alphabet, which was first used 2,800 years ago. The Greeks based their alphabet on that of the Phoenicians, which in turn had grown out of the Egyptian hieroglyphs. The Romans then adapted the Greek alphabet to suit their language, Latin, and we adapted the Romans’ alphabet for our language. As in our alphabet, the letters were always listed in the same fixed order, but surprisingly, the order of letters in our"
+    },
+    {
+      "id": "t5",
+      "label": "1.2.",
+      "prompt": "Most of the Roman letters have the same values as the Greek letters from which they get their shapes; but four have different values. Based on the names of the letters given above, which of the Roman letters have different values from their Greek ancestors? C H P X"
+    },
+    {
+      "id": "t6",
+      "label": "1.3.",
+      "prompt": "Here are some Greek words written in the Greek alphabet. Write (in the Roman alphabet!) an English word that is derived from each Greek word. αλφαβετα alphabet ατομος atom θεωρια theory αρχιτεκτον architect Scoring: max 29  1.1, 1.2: one point for each correct answer (max 17 + 4 =21). o Ignore any entries in cells that should be blank. o No mark for w (from omega) because it’s out of order, and factually wrong."
+    }
+  ],
+  "round": "R1 · Breakthrough",
+  "problem_number": "1",
+  "pdf_url": "https://www.uklo.org/wp-content/uploads/2022/05/2016_1.-Alphabet.pdf",
+  "solution_pdf_url": "https://www.uklo.org/wp-content/uploads/2022/05/2016_1.-Alphabet.pdf"
+}

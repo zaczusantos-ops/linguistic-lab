@@ -1,0 +1,151 @@
+{
+  "id": "uklo-archive-2014-r1-1-estonian",
+  "title": "Estonian",
+  "olympiad": "UKLO",
+  "year": 2014,
+  "language": "Estonian",
+  "type": "numerals",
+  "difficulty": "Foundation",
+  "source_url": "https://www.uklo.org/past-exam-papers/",
+  "intro": "2014\n\nTallinn is the capital of Estonia, where about 1 million people speak Estonian, a non-Indo- European language closely related to Finnish. The following expressions show how to tell the time in Estonian: Here are some numbers in English and Estonian: 6 kuus 7 seitse 8 kaheksa 9 üheksa 10 kümme\n\nLanguage family: Uralic | Author: Babette Verhoeven | UKLO official level/mean score: Foundation_ [41%]",
+  "corpus": {
+    "kind": "list",
+    "entries": [
+      {
+        "id": "n-1",
+        "expression": "Pool neli '3:30' = Kolmveerand üksteist '10:45' Viis minutit üks läbi '1:05'"
+      }
+    ]
+  },
+  "tasks": [
+    {
+      "id": "t1",
+      "label": "Q1",
+      "prompt": "1. Translate the following times into Estonian:"
+    },
+    {
+      "id": "t2",
+      "label": "Q1.a",
+      "prompt": "8:45"
+    },
+    {
+      "id": "t3",
+      "label": "Q1.b",
+      "prompt": "4:15"
+    },
+    {
+      "id": "t4",
+      "label": "Q1.c",
+      "prompt": "11:30"
+    },
+    {
+      "id": "t5",
+      "label": "Q1.d",
+      "prompt": "7:05"
+    },
+    {
+      "id": "t6",
+      "label": "Q1.e",
+      "prompt": "12:30"
+    },
+    {
+      "id": "t7",
+      "label": "Q1",
+      "prompt": "2 Translate the following Estonian words into digital times:"
+    },
+    {
+      "id": "t8",
+      "label": "Q1.a",
+      "prompt": "Kakskümmend viis minutit üheksa läbi"
+    },
+    {
+      "id": "t9",
+      "label": "Q1.b",
+      "prompt": "Veerand neli"
+    },
+    {
+      "id": "t10",
+      "label": "Q1.c",
+      "prompt": "Pool kolm"
+    },
+    {
+      "id": "t11",
+      "label": "Q1.d",
+      "prompt": "Kolmveerand kaksteist"
+    },
+    {
+      "id": "t12",
+      "label": "Q1.e",
+      "prompt": "Kolmkümmend viis minutit kuus läbi 2014"
+    },
+    {
+      "id": "t13",
+      "label": "Q1.d",
+      "prompt": "e. 2014"
+    },
+    {
+      "id": "t14",
+      "label": "Q1.2",
+      "prompt": "Estonian (5 marks, 20 points) Assigning points: • 2 points per correct answer. • 1 point with one error. • ignore trivial miscopying e.g. veerland, uks"
+    },
+    {
+      "id": "t15",
+      "label": "Q1.1.1",
+      "prompt": "a. kolmveerand üheksa"
+    },
+    {
+      "id": "t16",
+      "label": "Q1.b",
+      "prompt": "veerand viis"
+    },
+    {
+      "id": "t17",
+      "label": "Q1.c",
+      "prompt": "pool kaksteist"
+    },
+    {
+      "id": "t18",
+      "label": "Q1.d",
+      "prompt": "viis minutit seitse läbi"
+    },
+    {
+      "id": "t19",
+      "label": "Q1.e",
+      "prompt": "pool üks"
+    },
+    {
+      "id": "t20",
+      "label": "Q1.1.2",
+      "prompt": "a 9:25"
+    },
+    {
+      "id": "t21",
+      "label": "Q1.b",
+      "prompt": "3:15"
+    },
+    {
+      "id": "t22",
+      "label": "Q1.c",
+      "prompt": "2:30 [or 14:30]"
+    },
+    {
+      "id": "t23",
+      "label": "Q1.d",
+      "prompt": "11:45"
+    },
+    {
+      "id": "t24",
+      "label": "Q1.e",
+      "prompt": "6:35"
+    },
+    {
+      "id": "t25",
+      "label": "29",
+      "prompt": "Comment In Estonian, minutes are counted from the preceding hour, but quarters and halves are counted as steps towards the next hour, so that instead of “quarter past the previous hour” (which is what English does), Estonian thinks it is a quarter on the way to the next hour. This also means that instead of half past the hour, Estonian thinks is it is half an hour to the next hour, and quarter to the next hour is simply ¾ on the way to the next hour."
+    }
+  ],
+  "round": "R1 · Foundation",
+  "problem_number": "1",
+  "pdf_url": "https://www.uklo.org/wp-content/uploads/2022/08/2014.1-Estonian.pdf",
+  "solution_pdf_url": "https://www.uklo.org/wp-content/uploads/2022/08/2014.1-Estonian.pdf"
+}

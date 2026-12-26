@@ -7,202 +7,152 @@
   "type": "rosetta",
   "difficulty": "Intermediate",
   "source_url": "https://olimpicos.net/naclo/#2014",
-  "round": "Problems",
-  "problem_number": "12",
-  "intro": "Before the Roman alphabet was introduced to Northern Europe, much of Scandinavia and what is now Great Britain used a writing system called Runic. These symbols have recently gained increasing popular- ity because the fantasy author J.R.R. Tolkien adapted an Anglo-Saxon Runic writing called Futhorc in his series Lord of the Rings (and The Hobbit). This problem is about mathematical constructs that we can use to turn Roman text (i.e., what English is written in) into runes. This is not a simple substitution, however, because there is not a one-to-one con- nection between Roman letters and runes. For example, these words become the following runes. To make things cleaner, we're assuming that every word written in Roman characters is followed by a # to mark the end of the word. You can assume that every input Latin word will be terminated by a #, and that this be- sat# eat# heat#",
+  "intro": "Before the Roman alphabet was introduced to Northern Europe, much of Scandinavia and what is now Great Britain used a writing system called Runic. These symbols have recently gained increasing popular- ity because the fantasy author J.R.R. Tolkien adapted an Anglo-Saxon Runic writing called Futhorc in his series Lord of the Rings (and The Hobbit). This problem is about mathematical constructs that we can use to turn Roman text (i.e., what English is written in) into runes. This is not a simple substitution, however, because there is not a one-to-one con- nection between Roman letters and runes. For example, these words become the following runes. To make things cleaner, we're assuming that every word written in Roman characters is followed by a # to mark the end of the word. You can assume that every input Latin word will be terminated by a #, and that this be- sat# eat# heat# east# Specifically, there are a number of runes that are equivalent to two Roman characters. To keep things",
   "corpus": {
     "sourceLabel": "Transducing Runes",
     "targetLabel": "English / Gloss",
     "entries": [
       {
         "id": "r-1",
-        "source": "YOUR NAME:",
-        "target": "REGISTRATION #"
-      },
-      {
-        "id": "r-2",
         "source": "comes",
         "target": "in runes."
       },
       {
-        "id": "r-3",
+        "id": "r-2",
         "source": "Roman",
         "target": "Runic"
       },
       {
-        "id": "r-4",
+        "id": "r-3",
         "source": "a",
         "target": "ea"
       },
       {
-        "id": "r-5",
+        "id": "r-4",
         "source": "e",
         "target": "ee"
       },
       {
-        "id": "r-6",
+        "id": "r-5",
         "source": "h",
         "target": "th"
       },
       {
-        "id": "r-7",
+        "id": "r-6",
         "source": "s",
         "target": "st"
       },
       {
-        "id": "r-8",
+        "id": "r-7",
         "source": "t",
         "target": "#"
       },
       {
-        "id": "r-9",
-        "source": "YOUR NAME:",
-        "target": "REGISTRATION #"
-      },
-      {
-        "id": "r-10",
+        "id": "r-8",
         "source": "",
         "target": "but if we see e we output nothing."
       },
       {
-        "id": "r-11",
+        "id": "r-9",
         "source": "for example, if we then see a, we output",
         "target": ", which allows us to turn the input of e followed by a into the"
-      },
-      {
-        "id": "r-12",
-        "source": "YOUR NAME:",
-        "target": "REGISTRATION #"
-      },
-      {
-        "id": "r-13",
-        "source": "D) thee#",
-        "target": "start"
-      },
-      {
-        "id": "r-14",
-        "source": "YOUR NAME:",
-        "target": "REGISTRATION #"
-      },
-      {
-        "id": "r-15",
-        "source": "YOUR NAME:",
-        "target": "REGISTRATION #"
-      },
-      {
-        "id": "r-16",
-        "source": "(a) g : A",
-        "target": "_____"
-      },
-      {
-        "id": "r-17",
-        "source": "(e) n : E",
-        "target": "_____"
-      },
-      {
-        "id": "r-18",
-        "source": "(b) g : B",
-        "target": "_____"
-      },
-      {
-        "id": "r-19",
-        "source": "(f) t : G",
-        "target": "_____"
-      },
-      {
-        "id": "r-20",
-        "source": "(c) h : C",
-        "target": "_____"
-      },
-      {
-        "id": "r-21",
-        "source": "(g) n : H",
-        "target": "_____"
-      },
-      {
-        "id": "r-22",
-        "source": "(d) a : D",
-        "target": "_____"
-      },
-      {
-        "id": "r-23",
-        "source": "Transducer Single Runes",
-        "target": "Double Runes"
-      },
-      {
-        "id": "r-24",
-        "source": "States",
-        "target": "Transitions"
-      },
-      {
-        "id": "r-25",
-        "source": "(h),",
-        "target": "(t)"
-      },
-      {
-        "id": "r-26",
-        "source": "(h),",
-        "target": "(s),"
-      },
-      {
-        "id": "r-27",
-        "source": "(st),",
-        "target": "(th)"
-      },
-      {
-        "id": "r-28",
-        "source": "(h),",
-        "target": "(g),"
-      },
-      {
-        "id": "r-29",
-        "source": "(ng),",
-        "target": "(st),"
-      },
-      {
-        "id": "r-30",
-        "source": "(e),",
-        "target": "(h),"
-      },
-      {
-        "id": "r-31",
-        "source": "(nd),",
-        "target": "(ng),"
-      },
-      {
-        "id": "r-32",
-        "source": "(g),",
-        "target": "(n),"
-      },
-      {
-        "id": "r-33",
-        "source": "(st),",
-        "target": "(th)"
-      },
-      {
-        "id": "r-34",
-        "source": "(s),",
-        "target": "(t)"
       }
     ]
   },
   "tasks": [
     {
       "id": "t1",
-      "label": "A",
-      "prompt": "How many transitions does transducer C have?"
+      "label": "L1",
+      "prompt": "Below is a transducer for the letters a, e, h, s, t, and #. Given a sequence of Roman characters, give the states that you would visit while transducing those characters. The first is done as an example."
     },
     {
       "id": "t2",
-      "label": "B",
-      "prompt": "How many states does transducer D have?"
+      "label": "L1.A",
+      "prompt": "he# start start 1 start"
     },
     {
       "id": "t3",
-      "label": "C",
+      "label": "L1.B",
+      "prompt": "stash# start"
+    },
+    {
+      "id": "t4",
+      "label": "L1.C",
+      "prompt": "heath# start"
+    },
+    {
+      "id": "t5",
+      "label": "L1.D",
+      "prompt": "thee# start"
+    },
+    {
+      "id": "t6",
+      "label": "L2",
+      "prompt": "We're going to make our transducer a little more complicated, by adding additional runes. The additional runes we'll add correspond to the letters n, g, and ng. n g ng Below is what this transducer looks like. It's getting more complex, so we're not going to show all of it. Instead, we'll show transitions that were in the previous transducer in gray without the inputs and outputs. We also won't give the outputs for some of the transitions; some of the outputs have been replaced by bold,"
+    },
+    {
+      "id": "t7",
+      "label": "7",
+      "prompt": "What is the correct output for the transitions in the above transducer? Use the numbered runes be- low. CAUTION: Answers can be repeated, outputs may require more than one rune, and order matters."
+    },
+    {
+      "id": "t8",
+      "label": "L2.a",
+      "prompt": "g : A             _____"
+    },
+    {
+      "id": "t9",
+      "label": "L2.e",
+      "prompt": "n : E                   _____"
+    },
+    {
+      "id": "t10",
+      "label": "L2.b",
+      "prompt": "g : B             _____"
+    },
+    {
+      "id": "t11",
+      "label": "L2.f",
+      "prompt": "t : G                   _____"
+    },
+    {
+      "id": "t12",
+      "label": "L2.c",
+      "prompt": "h : C             _____"
+    },
+    {
+      "id": "t13",
+      "label": "L2.g",
+      "prompt": "n : H                   _____"
+    },
+    {
+      "id": "t14",
+      "label": "L2.d",
+      "prompt": "a : D _____"
+    },
+    {
+      "id": "t15",
+      "label": "L3",
+      "prompt": "Consider the number of states and transitions in a transducer needed to represent different alphabets. The table has the number of states and transitions for the transducers previously shown (don’t forget about the end of the word marked #). Transducer Single Runes Double Runes States Transitions A (a), (e), (ea), (ee) 2 10 (h), (t)"
+    },
+    {
+      "id": "t16",
+      "label": "L3.A",
+      "prompt": "How many transitions does transducer C have?"
+    },
+    {
+      "id": "t17",
+      "label": "L3.B",
+      "prompt": "How many states does transducer D have?"
+    },
+    {
+      "id": "t18",
+      "label": "L3.C",
       "prompt": "How many transitions does transducer D have?"
     }
   ],
+  "round": "Problems",
+  "problem_number": "12",
   "pdf_url": "https://olimpicos.net/files/naclo/NACLO_2014_2_Q12.pdf",
   "solution_pdf_url": "https://olimpicos.net/files/naclo/NACLO_2014_2_S12.pdf"
 }

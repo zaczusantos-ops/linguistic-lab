@@ -7,72 +7,15 @@
   "type": "rosetta",
   "difficulty": "Foundation",
   "source_url": "https://olimpicos.net/plo/#2019",
-  "round": "Junior",
-  "problem_number": "6",
-  "intro": "(c) dark blue building\n\n(d) green onion\n\n(e) dark red dome\n\n– Monojit Choudhury\n\nOne way that languages develop is through the evolution and gradual change of existing languages. Because of this process, like many other words, the word for the number 2 (“two”) is similar in many related languages. Research shows that the evolution chart may look like this (some words are missing):",
+  "intro": "(c) dark blue building\n\n(d) green onion\n\n(e) dark red dome\n\n– Monojit Choudhury\n\nOne way that languages develop is through the evolution and gradual change of existing languages. Because of this process, like many other words, the word for the number 2 (“two”) is similar in many related languages. Research shows that the evolution chart may look like this (some words are missing): In the chart, all words are spelled according to how they are pronounced. For example, GR in Persian rhymes with ‘show’, unlike the English word ‘do’. The only exception to this",
   "corpus": {
     "sourceLabel": "From Two to Two, Too",
-    "targetLabel": "English / Notes",
+    "targetLabel": "English / Gloss",
     "entries": [
       {
         "id": "r-1",
-        "source": "Problem 4: From Two to Two, Too                                                (14 marks)",
-        "target": ""
-      },
-      {
-        "id": "r-2",
-        "source": "In the chart, all words are spelled according to how they are pronounced. For example,",
-        "target": ""
-      },
-      {
-        "id": "r-3",
-        "source": "GR in Persian rhymes with ‘show’, unlike the English word ‘do’. The only exception to this",
-        "target": ""
-      },
-      {
-        "id": "r-4",
-        "source": "is the English word ‘WZR’ which is spelled as normal but it is not pronounced with a ‘w’",
-        "target": ""
-      },
-      {
-        "id": "r-5",
-        "source": "sound. (Fun fact: around 1,000 years ago, the ‘w’ sound was actually present in English!)",
-        "target": ""
-      },
-      {
-        "id": "r-6",
-        "source": "The character ‘‫ ’׻‬indicates a ‘d’ sound produced near the teeth rather than the roof of the",
-        "target": ""
-      },
-      {
-        "id": "r-7",
-        "source": "mouth, and the character ‘ə’ is the sound when you say ‘uhhh’.",
-        "target": ""
-      },
-      {
-        "id": "r-8",
-        "source": "Some languages have ‘proto-’ before them and the words are marked with ⇤ . This",
-        "target": ""
-      },
-      {
-        "id": "r-9",
-        "source": "is because they are hypothetical languages that linguists have tried to reconstruct from",
-        "target": ""
-      },
-      {
-        "id": "r-10",
-        "source": "historial evidence, and we are not sure about the words or the pronunciations; ‘proto-’",
-        "target": ""
-      },
-      {
-        "id": "r-11",
-        "source": "means something that came before, or the original form of something. ‘Slavic’, ‘Baltic’,",
-        "target": ""
-      },
-      {
-        "id": "r-12",
-        "source": "‘Celtic’, ‘Germanic’, ‘Iranian’, ‘Indic’, etc. are names of large language families.",
-        "target": ""
+        "source": "Problem 4: From Two to Two, Too",
+        "target": "(14 marks)"
       }
     ]
   },
@@ -80,8 +23,10 @@
     {
       "id": "t1",
       "label": "1",
-      "prompt": "Assignment 1: (14 marks) Fill in the missing words numbered (1)–(16) in the chart above from the following list: Word        Language                            Word            Language GYD         Serbo-Croatian                      ⇤ GZDZ          Proto-Celtic GYD         Polish                              WVYH\\           Yiddish GYD         Czech                               ⇤ GYD           Proto-Slavic WRR         Norwegian                           GX              Lithuanian"
+      "prompt": "(14 marks) Fill in the missing words numbered (1)–(16) in the chart above from the following list: Word Language Word Language GYD Serbo-Croatian ⇤ GZDZ Proto-Celtic GYD Polish WVYH\\ Yiddish GYD Czech ⇤ GYD Proto-Slavic WRR Norwegian GX Lithuanian"
     }
   ],
+  "round": "Junior",
+  "problem_number": "6",
   "pdf_url": "https://olimpicos.net/files/plo/PLO_2019_Q6.pdf"
 }

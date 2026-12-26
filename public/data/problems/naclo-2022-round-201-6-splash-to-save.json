@@ -4,197 +4,18 @@
   "olympiad": "NACLO",
   "year": 2022,
   "language": "Ende",
-  "type": "kibuzi",
+  "type": "rosetta",
   "difficulty": "Intermediate",
   "source_url": "https://olimpicos.net/naclo/#2022",
-  "round": "Problems",
-  "problem_number": "6",
-  "intro": "Ende is a Pahoturi River language spoken by 600 to 1,000 people in Western Province, Papua New Guinea. Ende speakers are often multilingual due to marriages with speakers of other languages (e.g., Taeme and Kawam). However, in this problem we focus only on Ende. The first part of an Ende story is given below, with the English translation of each sentence directly below the Ende.1 Ant and Small Fish, they were really very good friends. Ant was in his house on top of a tree. Small Fish was in the river with some fish friends. One morning that place was about to rain. Clouds covered the sun. It wasn’t long before a big wind began. F1. On the next page, the English translation for the rest of the story is presented. The Ende sentences follow, in scrambled order. Match the sentences with their translations by writing the letter of the Ende",
+  "intro": "Ende is a Pahoturi River language spoken by 600 to 1,000 people in Western Province, Papua New Guinea. Ende speakers are often multilingual due to marriages with speakers of other languages (e.g., Taeme and Kawam). However, in this problem we focus only on Ende. The first part of an Ende story is given below, with the English translation of each sentence directly below the Ende.1",
   "corpus": {
     "sourceLabel": "Ende",
-    "targetLabel": "Translations (Scrambled)",
-    "sourceItems": [
+    "targetLabel": "English / Notes",
+    "entries": [
       {
-        "id": "s-1",
-        "text": "(1)"
-      },
-      {
-        "id": "s-2",
-        "text": "(2)"
-      },
-      {
-        "id": "s-3",
-        "text": "(3)"
-      },
-      {
-        "id": "s-4",
-        "text": "(4)"
-      },
-      {
-        "id": "s-5",
-        "text": "(5)"
-      },
-      {
-        "id": "s-6",
-        "text": "(6)"
-      },
-      {
-        "id": "s-7",
-        "text": "(7)"
-      },
-      {
-        "id": "s-8",
-        "text": "(8)"
-      },
-      {
-        "id": "s-9",
-        "text": "(9)"
-      },
-      {
-        "id": "s-10",
-        "text": "(10)"
-      },
-      {
-        "id": "s-11",
-        "text": "(11)"
-      },
-      {
-        "id": "s-12",
-        "text": "(A)"
-      },
-      {
-        "id": "s-13",
-        "text": "(C)"
-      },
-      {
-        "id": "s-14",
-        "text": "(D)"
-      },
-      {
-        "id": "s-15",
-        "text": "(E)"
-      },
-      {
-        "id": "s-16",
-        "text": "(F)"
-      },
-      {
-        "id": "s-17",
-        "text": "a. tärko"
-      },
-      {
-        "id": "s-18",
-        "text": "c. daspunän"
-      },
-      {
-        "id": "s-19",
-        "text": "a. Ant"
-      },
-      {
-        "id": "s-20",
-        "text": "c. tree"
-      }
-    ],
-    "targetItems": [
-      {
-        "id": "t-1",
-        "label": "A",
-        "text": "Ankom a tärko ubi eragwaeya ddobae ai abal nag dagwaeya."
-      },
-      {
-        "id": "t-2",
-        "label": "B",
-        "text": "Ankom obo ma me daeya llo toko me."
-      },
-      {
-        "id": "t-3",
-        "label": "C",
-        "text": "Tärko walle me daeya ddob kollba nagnag oba peyang."
-      },
-      {
-        "id": "t-4",
-        "label": "D",
-        "text": "Ttongo ag me däbe ttängäm a säresäremang gogon."
-      },
-      {
-        "id": "t-5",
-        "label": "E",
-        "text": "Yäbäd de ddapall käkan da dakonewän."
-      },
-      {
-        "id": "t-6",
-        "label": "F",
-        "text": "Malla wätali gogon, wel ulle da gongkamän."
-      },
-      {
-        "id": "t-7",
-        "label": "G",
-        "text": "It blew down and broke the tree."
-      },
-      {
-        "id": "t-8",
-        "label": "H",
-        "text": "The wind tore Ant’s house and threw Ant into the river."
-      },
-      {
-        "id": "t-9",
-        "label": "I",
-        "text": "When Small Fish saw, he moved closer to him."
-      },
-      {
-        "id": "t-10",
-        "label": "J",
-        "text": "But some big fish were trying to kill him."
-      },
-      {
-        "id": "t-11",
-        "label": "K",
-        "text": "A catfish was about to swallow him."
-      },
-      {
-        "id": "t-12",
-        "label": "L",
-        "text": "Bunkuttang a mäse ngänygäny e dängkamän."
-      },
-      {
-        "id": "t-13",
-        "label": "M",
-        "text": "Ankom bo ma de wel a dapisamän a ankom bom daspunän walle we."
-      },
-      {
-        "id": "t-14",
-        "label": "N",
-        "text": "Be ddob kollba ulleulle da gäz e de ada däganeyo."
-      },
-      {
-        "id": "t-15",
-        "label": "O",
-        "text": "Llo de duduaibnegnän a dattkaemnegnän."
-      },
-      {
-        "id": "t-16",
-        "label": "P",
-        "text": "Tärko da angde ikop dägagän, obo dowae e guinggolän."
-      },
-      {
-        "id": "t-17",
-        "label": "Q",
-        "text": "b. walle"
-      },
-      {
-        "id": "t-18",
-        "label": "R",
-        "text": "d. gongkamän"
-      },
-      {
-        "id": "t-19",
-        "label": "S",
-        "text": "b. and"
-      },
-      {
-        "id": "t-20",
-        "label": "T",
-        "text": "d. catfish"
+        "id": "r-1",
+        "source": "(F) Splash to Save (1/2) [10 Points]",
+        "target": ""
       }
     ]
   },
@@ -202,9 +23,171 @@
     {
       "id": "t1",
       "label": "1",
-      "prompt": "Solve the tasks in the Official Problem PDF and record your rules and translations here."
+      "prompt": "Ankom a tärko ubi eragwaeya ddobae ai abal nag dagwaeya. Ant and Small Fish, they were really very good friends."
+    },
+    {
+      "id": "t2",
+      "label": "2",
+      "prompt": "Ankom obo ma me daeya llo toko me. Ant was in his house on top of a tree."
+    },
+    {
+      "id": "t3",
+      "label": "3",
+      "prompt": "Tärko walle me daeya ddob kollba nagnag oba peyang. Small Fish was in the river with some fish friends."
+    },
+    {
+      "id": "t4",
+      "label": "4",
+      "prompt": "Ttongo ag me däbe ttängäm a säresäremang gogon. One morning that place was about to rain."
+    },
+    {
+      "id": "t5",
+      "label": "5",
+      "prompt": "Yäbäd de ddapall käkan da dakonewän. Clouds covered the sun."
+    },
+    {
+      "id": "t6",
+      "label": "6",
+      "prompt": "Malla wätali gogon, wel ulle da gongkamän. It wasn’t long before a big wind began."
+    },
+    {
+      "id": "t7",
+      "label": "F1",
+      "prompt": "On the next page, the English translation for the rest of the story is presented. The Ende sentences follow, in scrambled order. Match the sentences with their translations by writing the letter of the Ende sentence in the blank by the number for the corresponding English translation."
+    },
+    {
+      "id": "t8",
+      "label": "F1.11",
+      "prompt": "12."
+    },
+    {
+      "id": "t9",
+      "label": "F1.1",
+      "prompt": "Pronunciation notes: ‐ä is a vowel similar to the first syllable of the English word about. ‐tt is similar to ch in English (as in church), except that tt is retroflex, meaning that it is pronounced with the tip of the tongue facing the back of the mouth. ‐dd is similar to the first and last sounds of the English word judge, except that dd is retroflex. ‐ll is similar to English r (as in read)."
+    },
+    {
+      "id": "t10",
+      "label": "7",
+      "prompt": "It blew down and broke the tree."
+    },
+    {
+      "id": "t11",
+      "label": "8",
+      "prompt": "The wind tore Ant’s house and threw Ant into the river."
+    },
+    {
+      "id": "t12",
+      "label": "9",
+      "prompt": "When Small Fish saw, he moved closer to him."
+    },
+    {
+      "id": "t13",
+      "label": "10",
+      "prompt": "But some big fish were trying to kill him."
+    },
+    {
+      "id": "t14",
+      "label": "11",
+      "prompt": "A catfish was about to swallow him."
+    },
+    {
+      "id": "t15",
+      "label": "12",
+      "prompt": "Small Fish quickly splashed with his tail, and with water threw Ant on top of the grass, and he was saved."
+    },
+    {
+      "id": "t16",
+      "label": "12.A",
+      "prompt": "Bunkuttang a mäse ngänygäny e dängkamän."
+    },
+    {
+      "id": "t17",
+      "label": "12.B",
+      "prompt": "Tärko da mängalae källa gokätaemän a ine peyang ankom bom towall toko we daspunän a ttam gogän."
+    },
+    {
+      "id": "t18",
+      "label": "12.C",
+      "prompt": "Ankom bo ma de wel a dapisamän a ankom bom daspunän walle we."
+    },
+    {
+      "id": "t19",
+      "label": "12.D",
+      "prompt": "Be ddob kollba ulleulle da gäz e de ada däganeyo."
+    },
+    {
+      "id": "t20",
+      "label": "12.E",
+      "prompt": "Llo de duduaibnegnän a dattkaemnegnän."
+    },
+    {
+      "id": "t21",
+      "label": "12.F",
+      "prompt": "Tärko da angde ikop dägagän, obo dowae e guinggolän."
+    },
+    {
+      "id": "t22",
+      "label": "F2",
+      "prompt": "Please provide English translations for the following Ende words:"
+    },
+    {
+      "id": "t23",
+      "label": "F2.a",
+      "prompt": "tärko"
+    },
+    {
+      "id": "t24",
+      "label": "F2.b",
+      "prompt": "walle"
+    },
+    {
+      "id": "t25",
+      "label": "F2.c",
+      "prompt": "daspunän"
+    },
+    {
+      "id": "t26",
+      "label": "F2.d",
+      "prompt": "gongkamän"
+    },
+    {
+      "id": "t27",
+      "label": "F2.e",
+      "prompt": "yäbäd"
+    },
+    {
+      "id": "t28",
+      "label": "F3",
+      "prompt": "Please provide Ende translations for the following words:"
+    },
+    {
+      "id": "t29",
+      "label": "F3.a",
+      "prompt": "Ant"
+    },
+    {
+      "id": "t30",
+      "label": "F3.b",
+      "prompt": "and"
+    },
+    {
+      "id": "t31",
+      "label": "F3.c",
+      "prompt": "tree"
+    },
+    {
+      "id": "t32",
+      "label": "F3.d",
+      "prompt": "catfish"
+    },
+    {
+      "id": "t33",
+      "label": "F4",
+      "prompt": "Circle all of the words from the following list that would appear in the Ende translation for “Ant got on top of his house.” You should circle at least one word. tärko kollba llo me toko towall ulleulle we wel"
     }
   ],
+  "round": "Problems",
+  "problem_number": "6",
   "pdf_url": "https://olimpicos.net/files/naclo/NACLO_2022_1_Q6.pdf",
   "solution_pdf_url": "https://olimpicos.net/files/naclo/NACLO_2022_1_S6.pdf"
 }

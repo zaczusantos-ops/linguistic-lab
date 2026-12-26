@@ -4,189 +4,145 @@
   "olympiad": "NACLO",
   "year": 2021,
   "language": "Sauk",
-  "type": "kibuzi",
+  "type": "rosetta",
   "difficulty": "Intermediate",
   "source_url": "https://olimpicos.net/naclo/#2021",
-  "round": "Problems",
-  "problem_number": "7",
-  "intro": "Here are some words in Sauk1 and their unmatched English translations in alphabetical order. G1. Determine the correct correspondences. Write one letter (A-R) per square: Sauk is an Algonquian language spoken in Iowa, Kansas, and Oklahoma. Like many Indigenous languages of North America, Sauk was negatively impacted by European colonization and is now at risk of extinction. Today, Sauk is spoken by several hundred people; of these people, only a handful speak Sauk monolingually (i.e., as their only language). However, recent revitalization efforts, including courses on Sauk offered in schools, may help slow or reverse its decline. A foal is a young horse. Oklahoma City is Oklahoma’s capital and largest city. G2. Translate the following into English: tôskashâ kôkenêwa G3. Translate the following into Sauk: brain",
+  "intro": "Here are some words in Sauk1 and their unmatched English translations in alphabetical order.",
   "corpus": {
     "sourceLabel": "Sauk",
-    "targetLabel": "Translations (Scrambled)",
-    "sourceItems": [
+    "targetLabel": "English / Gloss",
+    "entries": [
       {
-        "id": "s-1",
-        "text": "1. âchimowa"
+        "id": "r-1",
+        "source": "1. âchimowa",
+        "target": "A. computer"
       },
       {
-        "id": "s-2",
-        "text": "2. anemôha"
+        "id": "r-2",
+        "source": "2. anemôha",
+        "target": "B. dog"
       },
       {
-        "id": "s-3",
-        "text": "3. anemôhêha"
+        "id": "r-3",
+        "source": "3. anemôhêha",
+        "target": "C. Ferris wheel"
       },
       {
-        "id": "s-4",
-        "text": "4. chîtapikâneki"
+        "id": "r-4",
+        "source": "4. chîtapikâneki",
+        "target": "D. foal2"
       },
       {
-        "id": "s-5",
-        "text": "5. chîtapiwa"
+        "id": "r-5",
+        "source": "5. chîtapiwa",
+        "target": "E. laundromat"
       },
       {
-        "id": "s-6",
-        "text": "6. kôkenikâneki"
+        "id": "r-6",
+        "source": "6. kôkenikâneki",
+        "target": "F. library"
       },
       {
-        "id": "s-7",
-        "text": "7. mehikowîthenikâneki"
+        "id": "r-7",
+        "source": "7. mehikowîthenikâneki",
+        "target": "G. living room"
       },
       {
-        "id": "s-8",
-        "text": "8. meshitêtêpithoni"
+        "id": "r-8",
+        "source": "8. meshitêtêpithoni",
+        "target": "H. metal"
       },
       {
-        "id": "s-9",
-        "text": "9. meshotêneki"
+        "id": "r-9",
+        "source": "9. meshotêneki",
+        "target": "I. Mexican restaurant"
       },
       {
-        "id": "s-10",
-        "text": "10. methenahikanani âchimôni"
+        "id": "r-10",
+        "source": "10. methenahikanani âchimôni",
+        "target": "J. newspaper"
       },
       {
-        "id": "s-11",
-        "text": "11. methenahikani"
+        "id": "r-11",
+        "source": "11. methenahikani",
+        "target": "K. oats / hay"
       },
       {
-        "id": "s-12",
-        "text": "12. methenahikanikâneki"
+        "id": "r-12",
+        "source": "12. methenahikanikâneki",
+        "target": "L. Oklahoma City2"
       },
       {
-        "id": "s-13",
-        "text": "13. pîwâpehkwi"
+        "id": "r-13",
+        "source": "13. pîwâpehkwi",
+        "target": "M. paper"
       },
       {
-        "id": "s-14",
-        "text": "14. pîwâpehkwi âchimôni"
+        "id": "r-14",
+        "source": "14. pîwâpehkwi âchimôni",
+        "target": "N. puppy"
       },
       {
-        "id": "s-15",
-        "text": "15. pîwâpehkwi wînêtepi"
+        "id": "r-15",
+        "source": "15. pîwâpehkwi wînêtepi",
+        "target": "O. roller skates"
       },
       {
-        "id": "s-16",
-        "text": "16. têtêpithonani mahkathêhani"
+        "id": "r-16",
+        "source": "16. têtêpithonani mahkathêhani",
+        "target": "P. telephone"
       },
       {
-        "id": "s-17",
-        "text": "17. tôskashi wîtheniweni"
+        "id": "r-17",
+        "source": "17. tôskashi wîtheniweni",
+        "target": "Q. to sit"
       },
       {
-        "id": "s-18",
-        "text": "18. tôskashêhâ"
-      }
-    ],
-    "targetItems": [
-      {
-        "id": "t-1",
-        "label": "A",
-        "text": "A. computer"
-      },
-      {
-        "id": "t-2",
-        "label": "B",
-        "text": "B. dog"
-      },
-      {
-        "id": "t-3",
-        "label": "C",
-        "text": "C. Ferris wheel"
-      },
-      {
-        "id": "t-4",
-        "label": "D",
-        "text": "D. foal2"
-      },
-      {
-        "id": "t-5",
-        "label": "E",
-        "text": "E. laundromat"
-      },
-      {
-        "id": "t-6",
-        "label": "F",
-        "text": "F. library"
-      },
-      {
-        "id": "t-7",
-        "label": "G",
-        "text": "G. living room"
-      },
-      {
-        "id": "t-8",
-        "label": "H",
-        "text": "H. metal"
-      },
-      {
-        "id": "t-9",
-        "label": "I",
-        "text": "I. Mexican restaurant"
-      },
-      {
-        "id": "t-10",
-        "label": "J",
-        "text": "J. newspaper"
-      },
-      {
-        "id": "t-11",
-        "label": "K",
-        "text": "K. oats / hay"
-      },
-      {
-        "id": "t-12",
-        "label": "L",
-        "text": "L. Oklahoma City2"
-      },
-      {
-        "id": "t-13",
-        "label": "M",
-        "text": "M. paper"
-      },
-      {
-        "id": "t-14",
-        "label": "N",
-        "text": "N. puppy"
-      },
-      {
-        "id": "t-15",
-        "label": "O",
-        "text": "O. roller skates"
-      },
-      {
-        "id": "t-16",
-        "label": "P",
-        "text": "P. telephone"
-      },
-      {
-        "id": "t-17",
-        "label": "Q",
-        "text": "Q. to sit"
-      },
-      {
-        "id": "t-18",
-        "label": "R",
-        "text": "R. to tell"
+        "id": "r-18",
+        "source": "18. tôskashêhâ",
+        "target": "R. to tell"
       }
     ]
   },
   "tasks": [
     {
       "id": "t1",
-      "label": "1",
-      "prompt": "Solve the tasks in the Official Problem PDF and record your rules and translations here."
+      "label": "G1",
+      "prompt": "Determine the correct correspondences. Write one letter (A-R) per square:"
+    },
+    {
+      "id": "t2",
+      "label": "G1.11",
+      "prompt": "12."
+    },
+    {
+      "id": "t3",
+      "label": "G1.17",
+      "prompt": "18."
+    },
+    {
+      "id": "t4",
+      "label": "5",
+      "prompt": "Sauk is an Algonquian language spoken in Iowa, Kansas, and Oklahoma. Like many Indigenous languages of North America, Sauk was negatively impacted by European colonization and is now at risk of extinction. Today, Sauk is spoken by several hundred people; of these people, only a handful speak Sauk monolingually (i.e., as their only language). However, recent revitalization efforts, including courses on Sauk offered in schools, may help slow or reverse its decline."
+    },
+    {
+      "id": "t5",
+      "label": "G1.G",
+      "prompt": "The Skates of Wrath (2/2) [15 Points]"
+    },
+    {
+      "id": "t6",
+      "label": "G2",
+      "prompt": "Translate the following into English: tôskashâ kôkenêwa"
+    },
+    {
+      "id": "t7",
+      "label": "G3",
+      "prompt": "Translate the following into Sauk: brain shoe store town"
     }
   ],
+  "round": "Problems",
+  "problem_number": "7",
   "pdf_url": "https://olimpicos.net/files/naclo/NACLO_2021_1_Q7.pdf",
   "solution_pdf_url": "https://olimpicos.net/files/naclo/NACLO_2021_1_S7.pdf"
 }

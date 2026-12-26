@@ -4,56 +4,133 @@
   "olympiad": "NACLO",
   "year": 2012,
   "language": "Waanyi",
-  "type": "kibuzi",
+  "type": "rosetta",
   "difficulty": "Intermediate",
   "source_url": "https://olimpicos.net/naclo/#2012",
-  "round": "Problems",
-  "problem_number": "14",
-  "intro": "(10 points) Waanyi is an Australian language that used to be spoken south of the Gulf of Carpentaria in country that straddles the border between the state of Queensland and the Northern Territory. Few fluent speakers re- main and our knowledge of this language relies mainly on audio recordings made between the 1960s and 2008. The following is a transcribed and translated story told by a Waanyi speaker. 10   Jarrba barri nyulu, balikajini, nanangkani kirriyaa,   Then that woman hungrily eats that meat, standing jarrba? yanyba ngawu. manangkawurru. -yanykurru. (Continued on Next Page) bilikijawurru, bungkuna.",
+  "intro": "(10 points)\n\nWaanyi is an Australian language that used to be spoken south of the Gulf of Carpentaria in country that straddles the border between the state of Queensland and the Northern Territory. Few fluent speakers re- main and our knowledge of this language relies mainly on audio recordings made between the 1960s and 2008. The following is a transcribed and translated story told by a Waanyi speaker. 10   Jarrba barri nyulu, balikajini, nanangkani kirriyaa,   Then that woman hungrily eats that meat, standing jarrba? yanyba ngawu. manangkawurru. -yanykurru. (Continued on Next Page)",
   "corpus": {
     "sourceLabel": "Waanyi",
-    "targetLabel": "Translations (Scrambled)",
-    "sourceItems": [
+    "targetLabel": "English / Gloss",
+    "entries": [
       {
-        "id": "s-1",
-        "text": "Jungku ngawu rajini."
+        "id": "r-1",
+        "source": "Karrinja nyulu kirriya barrawunu.",
+        "target": "The woman is standing in the house."
       },
       {
-        "id": "s-2",
-        "text": "Jawikajba barri bula nayi burrurri."
+        "id": "r-2",
+        "source": "Jungku nyulu burrurri kundana.",
+        "target": "The man is sitting under a tree."
       },
       {
-        "id": "s-3",
-        "text": "Budangku ngawu balikajba jalanya."
+        "id": "r-3",
+        "source": "Jungku bula nawunu rajini.",
+        "target": "They are here in the camp."
       },
       {
-        "id": "s-4",
-        "text": "The man and the woman are sitting here."
+        "id": "r-4",
+        "source": "Dabarraba nyulu waliji, nangkani burrurrii.",
+        "target": "This man is cooking meat."
       },
       {
-        "id": "s-5",
-        "text": "That woman eats fish."
+        "id": "r-5",
+        "source": "Balikajba nyulu, walijiyanyi, nana kirriya.",
+        "target": "She is hungry for meat, that woman."
       },
       {
-        "id": "s-6",
-        "text": "This man cooks that meat standing under a tree."
-      }
-    ],
-    "targetItems": [
-      {
-        "id": "t-1",
-        "label": "N",
-        "text": "Waanyi (1/3)"
+        "id": "r-6",
+        "source": "Nayi burrurri, lalujbu nyulu.",
+        "target": "This man, he gets up."
       },
       {
-        "id": "t-2",
-        "label": "N",
-        "text": "Waanyi (2/3)"
+        "id": "r-7",
+        "source": "Kanungku barri nyulu jilaba kirriyawurru.",
+        "target": "He then goes up to the woman."
       },
       {
-        "id": "t-3",
-        "label": "N",
-        "text": "Waanyi (3/3)"
+        "id": "r-8",
+        "source": "Wijbi barri nyulu kirriya walijiyanyi jangkaranyi-",
+        "target": "Then he gives some cooked meat to the woman"
+      },
+      {
+        "id": "r-9",
+        "source": "yanyi, karrinjawurru.",
+        "target": "who’s standing."
+      },
+      {
+        "id": "r-10",
+        "source": "Nanangkani kirriyaa, nanganja barri nyulu manii",
+        "target": "That woman, she then takes that meat with her"
+      },
+      {
+        "id": "r-11",
+        "source": "nana waliji burrurrinanja.",
+        "target": "hand from the man."
+      },
+      {
+        "id": "r-12",
+        "source": "nana waliji, karrinjana nanawunu barrawunu.",
+        "target": "there in the house."
+      },
+      {
+        "id": "r-13",
+        "source": "Jawikajba barri nyulu burrurri: Ninji, wanyi ninji",
+        "target": "She then asks the man. What are you eating?"
+      },
+      {
+        "id": "r-14",
+        "source": "Budangku ngawu jarrba jalanya.",
+        "target": "I’m not eating now."
+      },
+      {
+        "id": "r-15",
+        "source": "Jilakanyi ngawu kakuwanyi nanganjaanyi. Karubu-",
+        "target": "I’ll go and catch some fish. I’m going fishing."
+      },
+      {
+        "id": "r-16",
+        "source": "Wunjuku ninji jilaba?",
+        "target": "Where are you going?"
+      },
+      {
+        "id": "r-17",
+        "source": "Kularra ngawu jilaba, nanangkurru",
+        "target": "I’m going south, to that river."
+      },
+      {
+        "id": "r-18",
+        "source": "Ngabungabu, malijibi nyulu kirriyaa, banjana nyulu",
+        "target": "Late afternoon, the woman followed him, she"
+      },
+      {
+        "id": "r-19",
+        "source": "jilaba.",
+        "target": "went after."
+      },
+      {
+        "id": "r-20",
+        "source": "Najba barri nyulu, burrurri, jungkuwurru, karubu",
+        "target": "Then she saw the man sitting fishing."
+      },
+      {
+        "id": "r-21",
+        "source": "Manangkana nyulu jungku, nana burrurri.",
+        "target": "That man was sitting by the river."
+      },
+      {
+        "id": "r-22",
+        "source": "Najba nyulu kirriya, kanungkuwurru.",
+        "target": "He saw the woman approaching."
+      },
+      {
+        "id": "r-23",
+        "source": "Kawa! Jilanji nangkurru.",
+        "target": "Come! Come here!"
+      },
+      {
+        "id": "r-24",
+        "source": "Jawikajba nyulu burrurri kanungkunu.",
+        "target": "She asked the man as she approached."
       }
     ]
   },
@@ -61,9 +138,46 @@
     {
       "id": "t1",
       "label": "1",
-      "prompt": "Solve the tasks in the Official Problem PDF and record your rules and translations here."
+      "prompt": "22 Kaku ninji nanganja? Have you caught any fish? 23 Budangku ngawu kakuwanyi. I’ve got no fish. 24 Budangku nayi kakuwanyi. There’s no fish here. 25 Ngamuyu-kiya ninji nanganja kaku nawunu. Kaja. I thought you would have caught fish here. Lots. 26 Yanyba nyulu nangangi. He said to her: 27 Najba ngawu kaku nawunu wanamini, I saw fish swimming here in the water yesterday."
+    },
+    {
+      "id": "t2",
+      "label": "1",
+      "prompt": "Jungku ngawu rajini."
+    },
+    {
+      "id": "t3",
+      "label": "2",
+      "prompt": "Jawikajba barri bula nayi burrurri."
+    },
+    {
+      "id": "t4",
+      "label": "3",
+      "prompt": "Budangku ngawu balikajba jalanya."
+    },
+    {
+      "id": "t5",
+      "label": "N",
+      "prompt": "Waanyi (3/3) N-2 Translate these English sentences into Waanyi:"
+    },
+    {
+      "id": "t6",
+      "label": "4",
+      "prompt": "The man and the woman are sitting here."
+    },
+    {
+      "id": "t7",
+      "label": "5",
+      "prompt": "That woman eats fish."
+    },
+    {
+      "id": "t8",
+      "label": "6",
+      "prompt": "This man cooks that meat standing under a tree. N-3 Explain your answers to N-1 and N2 here."
     }
   ],
+  "round": "Problems",
+  "problem_number": "14",
   "pdf_url": "https://olimpicos.net/files/naclo/NACLO_2012_2_Q14.pdf",
   "solution_pdf_url": "https://olimpicos.net/files/naclo/NACLO_2012_2_S14.pdf"
 }

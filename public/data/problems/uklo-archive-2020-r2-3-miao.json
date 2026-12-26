@@ -1,0 +1,43 @@
+{
+  "id": "uklo-archive-2020-r2-3-miao",
+  "title": "Miao",
+  "olympiad": "UKLO",
+  "year": 2020,
+  "language": "Miao",
+  "type": "kibuzi",
+  "difficulty": "Olympiad",
+  "source_url": "https://www.uklo.org/past-exam-papers/",
+  "intro": "Problem 3. A toad’s miao (20 marks) Below is a famous Miao folk tale, “The Pimpled Toad who was Wise,” written in the Large Flowery Miao language, which is spoken by about 300,000 people in Weining Autonomous County, Guizhou, China. Large Flowery Miao is generally written in two different scripts: either in the Pollard script, created in 1904 by the English missionary Samuel Pollard, or in Miao Pinyin, which uses Roman script. The version below is in the Pollard script.\n\nThe next version is an English translation of the “The Pimpled Toad.” Of course, not every word in the English translation has an equivalent word in Miao; on the other hand, some English words may be translated by more than one Miao word. Also, note that constructions of the\n\nform “I want to eat you / you want to eat me” are written in Miao as “I want to eat your flesh / you want to eat my flesh.”\n\nThe Pimpled Toad that was Wise. They say that a crow went to meet a pimpled toad. The crow said, “Toad, I want to eat you.” The toad said, “You want to eat me, but my flesh is very bitter. If you want to eat me, you want to carry me over there, to the stream, to the bank of the pool of water. Wash me in water, then eat to get my flesh.” The crow replied, “Toad, I want to eat you, so there!” The crow stretched his head upwards, laughing ha-ha. The toad jumped, hopped down to the pool water, and was gone. The crow waded in the water to seek the toad, sought him, but did not get him. The crow simply stretched his head, cawed, and said, “Ah-ah, all for nothing! Ah-ah, all for nothing!”\n\nFinally, here is the Miao Pinyin transcription. However, there are some changes: • The sentences, including the title, are in random order. • Five of the sentences have been divided into two parts. • Punctuation has been removed. • The numbered blanks (e.g. 18 ) mark places where one or more words are missing.\n\nLanguage family: Hmong-Mien | Author: Ethan Chi | UKLO official level/mean score: Round 2 [12%]",
+  "corpus": {
+    "sourceLabel": "Miao",
+    "targetLabel": "Translations (Scrambled)",
+    "sourceItems": [
+      {
+        "id": "s-1",
+        "text": "I. á-jìeu lú-lì 9"
+      }
+    ],
+    "targetItems": [
+      {
+        "id": "t-1",
+        "label": "A",
+        "text": "báo-táng"
+      }
+    ]
+  },
+  "tasks": [
+    {
+      "id": "t1",
+      "label": "Q3",
+      "prompt": "On your answer sheet, write the word or words missing from gaps 1-17."
+    }
+  ],
+  "round": "R2 · Round 2",
+  "problem_number": "3",
+  "pdf_url": "https://www.uklo.org/wp-content/uploads/2022/05/2020_R2_3-Miao.pdf",
+  "solution_pdf_url": "https://www.uklo.org/wp-content/uploads/2022/05/2020_R2_3-Miao.pdf",
+  "solution": {
+    "notes": "Your name:\n\n            The UK Linguistics Olympiad 2020\n                                 Round 2\n\nSolution and marking.\nMarking (max 34)\n   • 2 for each correct answer, 1 with one wrong letter\n   • accept ɑ or a\n   • accept n for n\n   • insist on correct tones\n   • reject extra words, e.g. jáng lái for 14\n\n\n 1     lí-á                      7     áo                         13     bè-lá-lá á á\n 2     já                        8     não                        14     jáng\n 3     lí-á                      9     gù                         15     yā\n 4     lài                       10    dráo                       16     ⁿghãi\n 5     hì                        11    bào                        17     ⁿtú-dlĩ\n 6     mào                       12    jáng\n\n\nCommentary\n\nPollard Script:\n• Consonants are written with large letters, vowels with small diacritics.\n• The position of the diacritic around the letter gives the tone: directly above = ¯, top right =\n´, right = ˜, bottom left = `.\n• Nasalization is marked with the letter C (n) before the consonant.\n• The components of compounds are written separately.\nMiao Grammar:\n• Word order is generally SVO, modifiers after modified\n• Zero copula\n• Tense not explicitly marked—past tense generally assumed\n• tai and tu both used to mark noun phrases",
+    "answers": {}
+  }
+}

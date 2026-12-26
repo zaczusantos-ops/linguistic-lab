@@ -5,11 +5,9 @@
   "year": 2024,
   "language": "Maonan",
   "type": "kibuzi",
-  "difficulty": "Intermediate",
-  "source_url": "https://olimpicos.net/uklo/#2024",
-  "round": "Problems",
-  "problem_number": "5",
-  "intro": "Problem 5. Maonan (25 marks) Maonan is a Kra-Dai language spoken by around 75,000 people in the border area of Guangxi and Guizhou provinces of China. They refer to themselves as kjɔŋ⁵na:n⁶ Maonan people. Below are some words and phrases in Maonan, written in a simplified phonetic transcription, with their English translations given in a random order. Note that pheasants and mallards are species of wild birds, pictured be- low. Male/female chickens, pigs, and buffalo are referred to as roosters/hens, boars/sows, and bulls/cows respectively. Molars are the largest teeth, found at the back of the mouth. Tears here refer to the clear liquid released when crying. Water sprayers are tools for spraying water, for example onto plants. a:i, a:, i:u, ɛ, and ɔ are vowels; ɲ, ŋ and ʔ are consonants. Raised numbers such as ¹ indicate the tone of the preceding syllable.",
+  "difficulty": "Olympiad",
+  "source_url": "https://www.uklo.org/past-exam-papers/",
+  "intro": "Problem 5. Maonan (25 marks) Maonan is a Kra-Dai language spoken by around 75,000 people in the border area of Guangxi and Guizhou provinces of China. They refer to themselves as kjɔŋ⁵na:n⁶ Maonan people. Below are some words and phrases in Maonan, written in a simplified phonetic transcription, with their English translations given in a random order. Note that pheasants and mallards are species of wild birds, pictured be- low. Male/female chickens, pigs, and buffalo are referred to as roosters/hens, boars/sows, and bulls/cows respectively. Molars are the largest teeth, found at the back of the mouth. Tears here refer to the clear liquid released when crying. Water sprayers are tools for spraying water, for example onto plants. a:i, a:, i:u, ɛ, and ɔ are vowels; ɲ, ŋ and ʔ are consonants. Raised numbers such as ¹ indicate the tone of the preceding syllable.\n\nLanguage family: Kra-Dai | Author: Daniel Titmas | UKLO official level/mean score: Round 2 [5%]",
   "corpus": {
     "sourceLabel": "Maonan",
     "targetLabel": "Translations (Scrambled)",
@@ -17,26 +15,6 @@
       {
         "id": "s-1",
         "text": "pheasant"
-      },
-      {
-        "id": "s-2",
-        "text": "Q 5.2 Translate into English:"
-      },
-      {
-        "id": "s-3",
-        "text": "21. kjɔŋ⁵mu⁵dak⁸"
-      },
-      {
-        "id": "s-4",
-        "text": "22. nda¹da:i²"
-      },
-      {
-        "id": "s-5",
-        "text": "23. tan³tɔk⁸"
-      },
-      {
-        "id": "s-6",
-        "text": "24. ɲa:m¹tan³"
       }
     ],
     "targetItems": [
@@ -44,41 +22,87 @@
         "id": "t-1",
         "label": "A",
         "text": "mallard"
-      },
-      {
-        "id": "t-2",
-        "label": "B",
-        "text": "Q 5.3 Translate into Maonan:"
-      },
-      {
-        "id": "t-3",
-        "label": "C",
-        "text": "25. eyes"
-      },
-      {
-        "id": "t-4",
-        "label": "D",
-        "text": "26. to spray"
-      },
-      {
-        "id": "t-5",
-        "label": "E",
-        "text": "27. buffalo cows"
-      },
-      {
-        "id": "t-6",
-        "label": "F",
-        "text": "28. domestic/farmyard duck"
       }
     ]
   },
   "tasks": [
     {
       "id": "t1",
-      "label": "1",
-      "prompt": "Solve the tasks in the Official Problem PDF and record your rules and translations here."
+      "label": "Q5.1",
+      "prompt": "Determine the correct correspondences."
+    },
+    {
+      "id": "t2",
+      "label": "Q5.2",
+      "prompt": "Translate into English: Q 5.3 Translate into Maonan:"
+    },
+    {
+      "id": "t3",
+      "label": "Q5.2.21",
+      "prompt": "kjɔŋ⁵mu⁵dak⁸"
+    },
+    {
+      "id": "t4",
+      "label": "Q5.2.25",
+      "prompt": "eyes"
+    },
+    {
+      "id": "t5",
+      "label": "Q5.2.22",
+      "prompt": "nda¹da:i²"
+    },
+    {
+      "id": "t6",
+      "label": "Q5.2.26",
+      "prompt": "to spray"
+    },
+    {
+      "id": "t7",
+      "label": "Q5.2.23",
+      "prompt": "tan³tɔk⁸"
+    },
+    {
+      "id": "t8",
+      "label": "Q5.2.27",
+      "prompt": "buffalo cows"
+    },
+    {
+      "id": "t9",
+      "label": "Q5.2.24",
+      "prompt": "ɲa:m¹tan³"
+    },
+    {
+      "id": "t10",
+      "label": "Q5.2.28",
+      "prompt": "domestic/farmyard duck"
+    },
+    {
+      "id": "t11",
+      "label": "Q5.2.29",
+      "prompt": "wearer"
+    },
+    {
+      "id": "t12",
+      "label": "Q5.4",
+      "prompt": "The Maonan phrase gjuŋ²na⁴nam³ means rainbow. What is its literal translation?"
+    },
+    {
+      "id": "t13",
+      "label": "Q5.5",
+      "prompt": "In a Maonan village, you see both dɔ²ŋa:n⁶ and nɔk⁸ŋa:n⁶. What is the difference between them? Suggest a possible English translation for nɔk⁸ŋa:n⁶."
+    },
+    {
+      "id": "t14",
+      "label": "Q5.6",
+      "prompt": "Explain your solution."
     }
   ],
-  "pdf_url": "https://olimpicos.net/files/uklo/UKLO_2024_2_Q5.pdf",
-  "solution_pdf_url": "https://olimpicos.net/files/uklo/UKLO_2024_2_S5.pdf"
+  "round": "R2 · Round 2",
+  "problem_number": "5",
+  "pdf_url": "https://www.uklo.org/wp-content/uploads/2024/03/2024_R2_5-Maonan.pdf",
+  "solution_pdf_url": "https://olimpicos.net/files/uklo/UKLO_2024_2_S5.pdf",
+  "solution": {
+    "notes": "2024 – Round 2\n\n Problem 5. Maonan Answers\n       For Q5.1 write the corresponding letter under each item.\n  1.     2.   3.      4.   5.   6.   7.     8.   9.   10. 11. 12. 13. 14. 15. 16. 17. 18. 19. 20.\n\n  E      H    D       T    J    A    N      I    P    F   S   G     C     D    B     O     L    R     M    K\n\n\n  5.2     21. boars                                           23. wear resolutely\n\n\n          22. good eye                                        24. bad to wear (e.g. ugly, uncomfortable)\n\n\n\n  5.3     25. kjɔŋ⁵nda¹                                       28. dɔ²Ɂɛp⁷\n\n\n          26. put⁷                                            29. ʔai¹tan³\n\n\n          27. kjɔŋ⁵gwi²ni⁴\n\n\n\n  5.4     a grasshopper that drinks water\n\n\n\n  5.5     They are domesticated and wild versions of some bird.\n\n\n          nɔk⁸ŋa:n⁶ = wild goose\n\n\n\n\nQ 5.1 Max 20. 1 pt per correct letter.\n\nQ 5.2 Max 8. 2p per correct translation.\n\nQ 5.3 Max 10. 2p per correct translation.\n\nQ 5.4 Max 3. 3pt if all morphemes translated (grasshopper-eat water), 1pt with one missing/mistranslated.\n      Accept any reasonable translation.\n\nQ 5.5 Max 5. 3p for both prefixes described correctly; 1p for just one. 2p for a valid translation of\n      ŋa:n⁶ (any bird).\n\nQ 5.6 Max 18. 2p for word order; 5p for verbs; 11p for prefixes.\n\n2024 – Round 2\n\nProblem 5. Maonan Explanations\n\n  1. Order: Head – Modifier\n\n  2. Animates take one of the following prefixes:\n\n        • ʔai¹- = humans\n        • ni⁴- = large animals\n        • nɔk⁸- = wild birds\n        • dɔ²- = else\n\n  3. The plural is marked by kjɔŋ⁵-.\n\n        • This replaces any other prefix.\n\n  4. The suffix meaning resolutely is -Cɔk⁸, with C copying the onset consonant of the previous syllable.\n\n  5. dat⁸- nominalises a verb. (This can also be treated as a classifier in a solution.)",
+    "answers": {}
+  }
 }

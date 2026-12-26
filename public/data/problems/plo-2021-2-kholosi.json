@@ -7,9 +7,7 @@
   "type": "rosetta",
   "difficulty": "Intermediate",
   "source_url": "https://olimpicos.net/plo/#2021",
-  "round": "Problems",
-  "problem_number": "2",
-  "intro": "Kholosi\n\nThe following is a scrambled list of Kholosi1 sentences and their English translations.\n\n(a) Nilufar is able to see apples. (b) I am looking at one car. (c) My horse is black. (d) The three young boys gave Ali two books. (e) The girl saw cars. (f) one white rope (g) The boy cut the ropes with his finger. (h) Nilufar’s horse is white.",
+  "intro": "Kholosi\n\nThe following is a scrambled list of Kholosi1 sentences and their English translations.\n\n(a) Nilufar is able to see apples. (b) I am looking at one car. (c) My horse is black. (d) The three young boys gave Ali two books. (e) The girl saw cars. (f) one white rope (g) The boy cut the ropes with his finger. (h) Nilufar’s horse is white. (i) He is cutting the apples. (j) Three girls saw three cars.",
   "corpus": {
     "sourceLabel": "Kholosi",
     "targetLabel": "Notes",
@@ -75,49 +73,56 @@
     {
       "id": "t1",
       "label": "1",
-      "prompt": "Assignment 1: Match the Kholosi sentences with their correct English translations. Kholosi is an Indo-Aryan language spoken in two villages (Kholus and Gotav) in Hormozgan, Iran. Assignment 2: Translate into Kholosi."
+      "prompt": "Assignment 1: Match the Kholosi sentences with their correct English translations. Kholosi is an Indo-Aryan language spoken in two villages (Kholus and Gotav) in Hormozgan, Iran."
     },
     {
       "id": "t2",
-      "label": "a",
-      "prompt": "their horse"
+      "label": "2",
+      "prompt": "Assignment 2: Translate into Kholosi."
     },
     {
       "id": "t3",
-      "label": "b",
-      "prompt": "Three girls cut the ropes."
+      "label": "2.a",
+      "prompt": "their horse"
     },
     {
       "id": "t4",
-      "label": "c",
-      "prompt": "Three boys cut the ropes."
+      "label": "2.b",
+      "prompt": "Three girls cut the ropes."
     },
     {
       "id": "t5",
-      "label": "d",
-      "prompt": "Ali’s apple is white."
+      "label": "2.c",
+      "prompt": "Three boys cut the ropes."
     },
     {
       "id": "t6",
-      "label": "e",
-      "prompt": "He cut the apples."
+      "label": "2.d",
+      "prompt": "Ali’s apple is white."
     },
     {
       "id": "t7",
-      "label": "f",
-      "prompt": "The girl saw the rope."
+      "label": "2.e",
+      "prompt": "He cut the apples."
     },
     {
       "id": "t8",
-      "label": "g",
-      "prompt": "The girls saw the apples."
+      "label": "2.f",
+      "prompt": "The girl saw the rope."
     },
     {
       "id": "t9",
-      "label": "h",
-      "prompt": "The girls gave the rope to Nilufar. – Aryaman Arora Note: Since PLO 2021 Round 1 was held as an online contest, this problem was presented in an obfuscated form, with the real facts about the language modified/omitted."
+      "label": "2.g",
+      "prompt": "The girls saw the apples."
+    },
+    {
+      "id": "t10",
+      "label": "2.h",
+      "prompt": "The girls gave the rope to Nilufar. – Aryaman Arora"
     }
   ],
+  "round": "Problems",
+  "problem_number": "2",
   "pdf_url": "https://olimpicos.net/files/plo/PLO_2021_Q2.pdf",
   "solution_pdf_url": "https://olimpicos.net/files/plo/PLO_2021_S2.pdf"
 }

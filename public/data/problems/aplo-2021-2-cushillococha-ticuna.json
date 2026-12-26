@@ -4,67 +4,160 @@
   "olympiad": "APLO",
   "year": 2021,
   "language": "Cushillococha Ticuna",
-  "type": "phonology",
+  "type": "rosetta",
   "difficulty": "Advanced",
   "source_url": "https://olimpicos.net/aplo/#2021",
-  "round": "Problems",
-  "problem_number": "2",
-  "intro": "translations: (a) What is the literal translation of ˈŋo3 ʔo1 ̰ a1 ne1 ? ̰ ʔo4 ne1 △ is spoken by approx. 7,000 people in Peru. tʃ, ɟ, ŋ and ʔ are consonants. ɨ is a vowel. au is a diphthong; consider it as one vowel. The mark ˈ indicates that the following syllable is stressed. 1 , 2 , 3 , 4 , 5 and 43 denote tones of the preceding syllable. Pitch of the tones: low = 1 < 2 < 3 < 4 < 5 = high; 43 = 4 ↘ 3. A tilde below a vowel (e.g. a̰) denotes a creaky voice (a type of phonation that is often perceived as low-pitched and ‘rough’). A tilde over a vowel (e.g. ã) denotes nasal sound.",
+  "intro": "translations:",
   "corpus": {
-    "formALabel": "Form A",
-    "formBLabel": "Form B",
+    "sourceLabel": "Cushillococha Ticuna",
+    "targetLabel": "English / Gloss",
     "entries": [
       {
-        "id": "p-1",
-        "formA": "ˈku43 ʔa̰1",
-        "formB": "your mouth",
-        "gloss": "ˈto1 ʔo1"
+        "id": "r-1",
+        "source": "Problem 2 (20 points).",
+        "target": "Here are some words in Cushillococha Ticuna and their English"
       },
       {
-        "id": "p-2",
-        "formA": "na4 ˈme43 ʔe5 tʃi1 it is really good",
-        "formB": "ˈtʃau1 ʔtʃi5 ru1",
-        "gloss": "my clothes"
+        "id": "r-2",
+        "source": "ˈka̰1 a5 tɨ3",
+        "target": "ka̰1 tree leaves"
       },
       {
-        "id": "p-3",
-        "formA": "ˈto5 ne1",
-        "formB": "owl monkey’s tree trunk",
-        "gloss": "ˈtʃo1 me4 na2 ʔã2 my stick"
+        "id": "r-3",
+        "source": "ˈtɨ2 ʔe1 a1 ne1",
+        "target": "cassava garden"
       },
       {
-        "id": "p-4",
-        "formA": "ˈka5 ne1",
-        "formB": "7.",
-        "gloss": "it is sort of delicious"
+        "id": "r-4",
+        "source": "ˈku43 te4 e3 ɟa̰1",
+        "target": "your husband’s sister"
       },
       {
-        "id": "p-5",
-        "formA": "na4 ˈtʃo̰1 o5 tɨ3",
-        "formB": "8.",
-        "gloss": "its clothes are really white"
+        "id": "r-5",
+        "source": "ˈto̰1 ʔtʃi5 ru1",
+        "target": "owl monkey’s clothes"
       },
       {
-        "id": "p-6",
-        "formA": "̰ ʔɨ5 tʃi1",
-        "formB": "9.",
-        "gloss": "my husband’s entire body"
+        "id": "r-6",
+        "source": "̰",
+        "target": "other one’s mouth"
       },
       {
-        "id": "p-7",
-        "formA": "ˈto1 o1 ne1",
-        "formB": "10.",
-        "gloss": "my high-starch food"
+        "id": "r-7",
+        "source": "ˈku43 ʔu4 ne1",
+        "target": "your entire body"
+      },
+      {
+        "id": "r-8",
+        "source": "ˈto̰1 ʔo5 tʃi1",
+        "target": "really an owl monkey"
+      },
+      {
+        "id": "r-9",
+        "source": "na4 ˈbu3 ʔu1 ra1",
+        "target": "it is sort of immature"
+      },
+      {
+        "id": "r-10",
+        "source": "ˈtʃo1 ʔma̰1 ne1",
+        "target": "my wife’s tree trunk"
+      },
+      {
+        "id": "r-11",
+        "source": "ˈto1 bɨ2",
+        "target": "other one’s high-starch food"
+      },
+      {
+        "id": "r-12",
+        "source": "ˈtʃo1 pa3 tɨ4",
+        "target": "my fingernail"
+      },
+      {
+        "id": "r-13",
+        "source": "ˈtʃau1 e3 ɟa̰1 te4",
+        "target": "my sister’s husband"
+      },
+      {
+        "id": "r-14",
+        "source": "na4 ˈtʃḭ1 bɨ2",
+        "target": "its high-starch food is delicious"
+      },
+      {
+        "id": "r-15",
+        "source": "na4 ˈtʃo5 o1 ne1 ʔɨ1 ra1",
+        "target": "its garden is sort of white"
+      },
+      {
+        "id": "r-16",
+        "source": "ˈŋo3 ʔo̰1 a1 ne1",
+        "target": "place where there are lots of ŋo3 ʔo̰1’s"
       }
     ]
   },
   "tasks": [
     {
       "id": "t1",
+      "label": "a",
+      "prompt": "What is the literal translation of ˈŋo3 ʔo1 ̰ a1 ne1 ?"
+    },
+    {
+      "id": "t2",
+      "label": "b",
+      "prompt": "Translate into English:"
+    },
+    {
+      "id": "t3",
+      "label": "c",
+      "prompt": "Translate into Cushillococha Ticuna:"
+    },
+    {
+      "id": "t4",
       "label": "1",
-      "prompt": "Solve the tasks in the Official Problem PDF and record your rules and translations here."
+      "prompt": "ˈka5 ne1"
+    },
+    {
+      "id": "t5",
+      "label": "7",
+      "prompt": "it is sort of delicious"
+    },
+    {
+      "id": "t6",
+      "label": "2",
+      "prompt": "na4 ˈtʃo̰1 o5 tɨ3"
+    },
+    {
+      "id": "t7",
+      "label": "8",
+      "prompt": "its clothes are really white"
+    },
+    {
+      "id": "t8",
+      "label": "3",
+      "prompt": "ˈŋo3 ʔo1 ̰ ʔɨ5 tʃi1 9. my husband’s entire body"
+    },
+    {
+      "id": "t9",
+      "label": "4",
+      "prompt": "ˈto1 o1 ne1"
+    },
+    {
+      "id": "t10",
+      "label": "10",
+      "prompt": "my high-starch food"
+    },
+    {
+      "id": "t11",
+      "label": "5",
+      "prompt": "ˈto1 ̰ ʔo4 ne1"
+    },
+    {
+      "id": "t12",
+      "label": "6",
+      "prompt": "ˈtʃau1 ne1"
     }
   ],
+  "round": "Problems",
+  "problem_number": "2",
   "pdf_url": "https://olimpicos.net/files/aplo/APLO_2021_Q2.pdf",
   "solution_pdf_url": "https://olimpicos.net/files/aplo/APLO_2021_S2.pdf"
 }

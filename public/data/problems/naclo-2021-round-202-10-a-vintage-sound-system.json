@@ -4,237 +4,18 @@
   "olympiad": "NACLO",
   "year": 2021,
   "language": "Chinese",
-  "type": "phonology",
+  "type": "rosetta",
   "difficulty": "Intermediate",
   "source_url": "https://olimpicos.net/naclo/#2021",
-  "round": "Problems",
-  "problem_number": "10",
-  "intro": "The Chinese language was first spoken in a small area in Henan, China, around 1000 BCE, during the Zhou Dynasty. However, by the time of the Tang Dynasty (700 CE), many words had changed significantly. For ex- ample, the sound -aj lost its final -j. Below is a table of some words in Chinese, according to a recent histori- cal reconstruction of the language. Each word has two pronunciations: those of the Zhou era (Old Chinese) and those of the Tang era (Middle Chinese). (A pronunciation guide is provided on the final page.) However, some pronunciations in the table are missing. Old Chinese (Zhou) Middle Chinese (Tang) English Translation lˤek                  dẽk                       (name of an ancient tribe, the Beidi, to the north of China) J1. Fill in the missing pronunciations (1-7) in the table on the previous page from the following choices: dā, dzō, sǝ, põk, lˤǝʔ, bˤak, pãt. J2. Match the Old Chinese words on the left to the Middle Chinese words on the right: J3. Give the Middle Chinese pronunciations of the following Old Chinese words:",
+  "intro": "The Chinese language was first spoken in a small area in Henan, China, around 1000 BCE, during the Zhou Dynasty. However, by the time of the Tang Dynasty (700 CE), many words had changed significantly. For ex- ample, the sound -aj lost its final -j. Below is a table of some words in Chinese, according to a recent histori- cal reconstruction of the language. Each word has two pronunciations: those of the Zhou era (Old Chinese) and those of the Tang era (Middle Chinese). (A pronunciation guide is provided on the final page.) However, some pronunciations in the table are missing. Old Chinese (Zhou) Middle Chinese (Tang) English Translation",
   "corpus": {
-    "formALabel": "Form A",
-    "formBLabel": "Form B",
+    "sourceLabel": "Chinese",
+    "targetLabel": "English / Notes",
     "entries": [
       {
-        "id": "p-1",
-        "formA": "(1)",
-        "formB": "dó",
-        "gloss": "‘to come to’"
-      },
-      {
-        "id": "p-2",
-        "formA": "mˤǝ",
-        "formB": "mō",
-        "gloss": "‘soot’"
-      },
-      {
-        "id": "p-3",
-        "formA": "rajs",
-        "formB": "ljè",
-        "gloss": "‘to revile’"
-      },
-      {
-        "id": "p-4",
-        "formA": "pˤǝk",
-        "formB": "(2)",
-        "gloss": "‘north’"
-      },
-      {
-        "id": "p-5",
-        "formA": "pˤat",
-        "formB": "(3)",
-        "gloss": "‘to stop in the open’"
-      },
-      {
-        "id": "p-6",
-        "formA": "lˤep",
-        "formB": "dẽp",
-        "gloss": "‘butterfly’"
-      },
-      {
-        "id": "p-7",
-        "formA": "(4)",
-        "formB": "bãk",
-        "gloss": "‘calm, still’"
-      },
-      {
-        "id": "p-8",
-        "formA": "dzak",
-        "formB": "dzjẽk",
-        "gloss": "‘stone’"
-      },
-      {
-        "id": "p-9",
-        "formA": "braj",
-        "formB": "bjē",
-        "gloss": "‘to exhaust’"
-      },
-      {
-        "id": "p-10",
-        "formA": "ŋˤajs",
-        "formB": "ŋà",
-        "gloss": "‘hungry’"
-      },
-      {
-        "id": "p-11",
-        "formA": "pˤeks",
-        "formB": "pè",
-        "gloss": "‘favorite’"
-      },
-      {
-        "id": "p-12",
-        "formA": "pˤaj",
-        "formB": "pā",
-        "gloss": "‘wave’"
-      },
-      {
-        "id": "p-13",
-        "formA": "dzˤǝ",
-        "formB": "(5)",
-        "gloss": "‘wealth’"
-      },
-      {
-        "id": "p-14",
-        "formA": "tˤep",
-        "formB": "tẽp",
-        "gloss": "‘paralyzed’"
-      },
-      {
-        "id": "p-15",
-        "formA": "kˤe",
-        "formB": "kē",
-        "gloss": "‘chicken’"
-      },
-      {
-        "id": "p-16",
-        "formA": "nǝʔ",
-        "formB": "ní",
-        "gloss": "‘ear’"
-      },
-      {
-        "id": "p-17",
-        "formA": "gres",
-        "formB": "gjè",
-        "gloss": "‘water-chestnut’"
-      },
-      {
-        "id": "p-18",
-        "formA": "prǝʔ",
-        "formB": "pí",
-        "gloss": "‘border town’"
-      },
-      {
-        "id": "p-19",
-        "formA": "gǝ",
-        "formB": "gī",
-        "gloss": "‘his’"
-      },
-      {
-        "id": "p-20",
-        "formA": "lˤaj",
-        "formB": "(6)",
-        "gloss": "‘to flow’"
-      },
-      {
-        "id": "p-21",
-        "formA": "grajʔ",
-        "formB": "gjé",
-        "gloss": "‘to stand’"
-      },
-      {
-        "id": "p-22",
-        "formA": "tǝk",
-        "formB": "tĩk",
-        "gloss": "‘to go to’"
-      },
-      {
-        "id": "p-23",
-        "formA": "sˤǝks",
-        "formB": "sò",
-        "gloss": "‘frontier’"
-      },
-      {
-        "id": "p-24",
-        "formA": "mrajʔ",
-        "formB": "mjé",
-        "gloss": "‘to share with’"
-      },
-      {
-        "id": "p-25",
-        "formA": "beʔ",
-        "formB": "bjé",
-        "gloss": "‘female servant’"
-      },
-      {
-        "id": "p-26",
-        "formA": "raj",
-        "formB": "ljē",
-        "gloss": "‘to drag into’"
-      },
-      {
-        "id": "p-27",
-        "formA": "(7)",
-        "formB": "sī",
-        "gloss": "‘silk’"
-      },
-      {
-        "id": "p-28",
-        "formA": "Old Chinese",
-        "formB": "Middle Chinese",
-        "gloss": "English Translation"
-      },
-      {
-        "id": "p-29",
-        "formA": "kraj",
-        "formB": "(1)",
-        "gloss": "‘bridle’"
-      },
-      {
-        "id": "p-30",
-        "formA": "nˤǝ",
-        "formB": "(2)",
-        "gloss": "‘violent’"
-      },
-      {
-        "id": "p-31",
-        "formA": "rak",
-        "formB": "(3)",
-        "gloss": "‘female servant’"
-      },
-      {
-        "id": "p-32",
-        "formA": "pre",
-        "formB": "(4)",
-        "gloss": "‘pole’"
-      },
-      {
-        "id": "p-33",
-        "formA": "bˤǝʔ",
-        "formB": "(5)",
-        "gloss": "‘double’"
-      },
-      {
-        "id": "p-34",
-        "formA": "mˤajs",
-        "formB": "(6)",
-        "gloss": "‘dust’"
-      },
-      {
-        "id": "p-35",
-        "formA": "Old Chinese",
-        "formB": "Middle Chinese",
-        "gloss": "English Translation"
-      },
-      {
-        "id": "p-36",
-        "formA": "(7)",
-        "formB": "ŋjē",
-        "gloss": "‘to make a sacrifice to the deity of the soil’"
-      },
-      {
-        "id": "p-37",
-        "formA": "(8)",
-        "formB": "tõk",
-        "gloss": "‘to obtain’"
+        "id": "r-1",
+        "source": "(J) A Vintage Sound System (1/2) [10 points]",
+        "target": ""
       }
     ]
   },
@@ -242,9 +23,86 @@
     {
       "id": "t1",
       "label": "1",
-      "prompt": "Solve the tasks in the Official Problem PDF and record your rules and translations here."
+      "prompt": "dó ‘to come to’ mˤǝ mō ‘soot’ rajs ljè ‘to revile’ pˤǝk (2) ‘north’ pˤat (3) ‘to stop in the open’ lˤep dẽp ‘butterfly’"
+    },
+    {
+      "id": "t2",
+      "label": "4",
+      "prompt": "bãk ‘calm, still’ dzak dzjẽk ‘stone’ braj bjē ‘to exhaust’ ŋˤajs ŋà ‘hungry’ pˤeks pè ‘favorite’ pˤaj pā ‘wave’ dzˤǝ (5) ‘wealth’ tˤep tẽp ‘paralyzed’ kˤe kē ‘chicken’"
+    },
+    {
+      "id": "t3",
+      "label": "7",
+      "prompt": "sī ‘silk’ lˤek dẽk (name of an ancient tribe, the Beidi, to the north of China)"
+    },
+    {
+      "id": "t4",
+      "label": "J1",
+      "prompt": "Fill in the missing pronunciations (1-7) in the table on the previous page from the following choices: dā, dzō, sǝ, põk, lˤǝʔ, bˤak, pãt."
+    },
+    {
+      "id": "t5",
+      "label": "J2",
+      "prompt": "Match the Old Chinese words on the left to the Middle Chinese words on the right: Old Chinese Middle Chinese"
+    },
+    {
+      "id": "t6",
+      "label": "J2.1",
+      "prompt": "pˤajʔs A. pjē ‘humble’"
+    },
+    {
+      "id": "t7",
+      "label": "J2.2",
+      "prompt": "pˤajʔ B. pà ‘to winnow’"
+    },
+    {
+      "id": "t8",
+      "label": "J2.3",
+      "prompt": "pajʔ C. mjē ‘rice gruel’"
+    },
+    {
+      "id": "t9",
+      "label": "J2.4",
+      "prompt": "pe D. pẽk ‘wall (of a house)’"
+    },
+    {
+      "id": "t10",
+      "label": "J2.5",
+      "prompt": "pˤek E. pjé ‘that’"
+    },
+    {
+      "id": "t11",
+      "label": "J2.6",
+      "prompt": "mraj F. pá ‘to limp’"
+    },
+    {
+      "id": "t12",
+      "label": "J3",
+      "prompt": "Give the Middle Chinese pronunciations of the following Old Chinese words: Old Chinese Middle Chinese English Translation kraj (1) ‘bridle’ nˤǝ (2) ‘violent’ rak (3) ‘female servant’ pre (4) ‘pole’ bˤǝʔ (5) ‘double’ mˤajs (6) ‘dust’"
+    },
+    {
+      "id": "t13",
+      "label": "J4",
+      "prompt": "Give the Old Chinese pronunciations of the following Middle Chinese words. If there are multiple possi- bilities, write all of them, separated by commas. Old Chinese Middle Chinese English Translation"
+    },
+    {
+      "id": "t14",
+      "label": "7",
+      "prompt": "ŋjē ‘to make a sacrifice to the deity of the soil’"
+    },
+    {
+      "id": "t15",
+      "label": "8",
+      "prompt": "tõk ‘to obtain’"
+    },
+    {
+      "id": "t16",
+      "label": "J5",
+      "prompt": "Explain the sound changes that occurred between Old and Middle Chinese: Pronunciation Notes: • The letter ˤ after a consonant marks pharyngealization of the preceding consonant (constriction of the throat). • j is pronounced like y in English yes. • ʔ is the so-called glottal stop (the sound between the two syllables of uh-oh). • ǝ is the vowel of English cut. • ŋ is the final sound of English hang. • The symbols ¯, ´, ` and ˜ mark tones."
     }
   ],
+  "round": "Problems",
+  "problem_number": "10",
   "pdf_url": "https://olimpicos.net/files/naclo/NACLO_2021_2_Q10.pdf",
   "solution_pdf_url": "https://olimpicos.net/files/naclo/NACLO_2021_2_S10.pdf"
 }

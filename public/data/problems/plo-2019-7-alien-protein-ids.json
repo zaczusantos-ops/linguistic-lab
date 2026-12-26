@@ -7,9 +7,7 @@
   "type": "rosetta",
   "difficulty": "Foundation",
   "source_url": "https://olimpicos.net/plo/#2019",
-  "round": "Junior",
-  "problem_number": "7",
-  "intro": "Dr. Muzabique figured out how to manipulate six alien proteins to do three functions: construct, cut, and pack. The alien genetic code used to manipulate the proteins was found to have 6 “alphabet letters”: \u001b, h, :, *, ., L. Only he knew the top-secret algorithm, and two weeks ago, he was mysteriously found dead in his apartment. The top-secret project is now in a fund crunch but the government decides to give it one more chance if the algorithm can be decoded. They send you the only page that was recovered from Dr. Muzabique’s notebook, with one set of input instructions and output genetic codes, and ask you to decode the algorithm: “Today was a great breakthrough! I found that large and small proteins inherently behave in different ways. The way they operate under different cellular functions…” M/ +mi h2`` FBQM",
+  "intro": "Dr. Muzabique figured out how to manipulate six alien proteins to do three functions: construct, cut, and pack. The alien genetic code used to manipulate the proteins was found to have 6 “alphabet letters”: \u001b, h, :, *, ., L. Only he knew the top-secret algorithm, and two weeks ago, he was mysteriously found dead in his apartment. The top-secret project is now in a fund crunch but the government decides to give it one more chance if the algorithm can be decoded. They send you the only page that was recovered from Dr. Muzabique’s notebook, with one set of input instructions and output genetic codes, and ask you to decode the algorithm: “Today was a great breakthrough! I found that large and small proteins inherently behave in different ways. The way they operate under different cellular functions…” M/ +mi h2`` FBQM *LLL*L. FBQM- +QMbi`m+i",
   "corpus": {
     "sourceLabel": "Alien Protein ids",
     "targetLabel": "English / Gloss",
@@ -105,8 +103,10 @@
     {
       "id": "t1",
       "label": "1",
-      "prompt": "Assignment 1: (13 marks) Preserve the legacy of Dr. Muzabique! Explain how the algorithm converts input commands into output genetic codes. – Anshuman Swain"
+      "prompt": "(13 marks) Preserve the legacy of Dr. Muzabique! Explain how the algorithm converts input commands into output genetic codes. – Anshuman Swain"
     }
   ],
+  "round": "Junior",
+  "problem_number": "7",
   "pdf_url": "https://olimpicos.net/files/plo/PLO_2019_Q7.pdf"
 }

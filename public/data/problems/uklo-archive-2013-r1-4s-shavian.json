@@ -1,0 +1,117 @@
+{
+  "id": "uklo-archive-2013-r1-4s-shavian",
+  "title": "Shavian",
+  "olympiad": "UKLO",
+  "year": 2013,
+  "language": "Shavian",
+  "type": "kibuzi",
+  "difficulty": "Intermediate",
+  "source_url": "https://www.uklo.org/past-exam-papers/",
+  "intro": "2013\n\nThe author G.B. Shaw (author of Pygmalion, which became the musical My Fair Lady) saw the use of the Latin (or Roman) alphabet for English as a waste of time – the alphabet simply was not suited to write English. He left money in his will to the inventor of a new (and better) script for English. Kingsley Read, among many others, entered the competition, and his alphabet was chosen in 1958 as the best response to Shaw’s challenge. Read named his invention the “Shavian Alphabet” in honor of Shaw. Here are some of the rules of Shavian: a few can be used as abbreviations for a whole word. pronounced (such as West-country accents where the word “farmer” is pronounced with two ‘r’ sounds). (otherwise called ‘upper-case’ and ‘lower-case’ letters). The table below contains some English phrases and their appearance in Shavian, but not in the same order.\n\nLanguage family: Indo-European, Germanic | Author: Babette Verhoeven | UKLO official level/mean score: Foundation / Intermediate [24% // 35%]",
+  "corpus": {
+    "sourceLabel": "Shavian",
+    "targetLabel": "Translations (Scrambled)",
+    "sourceItems": [
+      {
+        "id": "s-1",
+        "text": "4s"
+      },
+      {
+        "id": "s-2",
+        "text": "•"
+      },
+      {
+        "id": "s-3",
+        "text": "•"
+      },
+      {
+        "id": "s-4",
+        "text": "•"
+      },
+      {
+        "id": "s-5",
+        "text": "Shavian alphabet"
+      },
+      {
+        "id": "s-6",
+        "text": "tall"
+      },
+      {
+        "id": "s-7",
+        "text": "s"
+      },
+      {
+        "id": "s-8",
+        "text": "f"
+      }
+    ],
+    "targetItems": [
+      {
+        "id": "t-1",
+        "label": "A",
+        "text": "The Shavian Alphabet (10 marks)"
+      },
+      {
+        "id": "t-2",
+        "label": "B",
+        "text": "The majority of its characters simply represent an individual English sound. However,"
+      },
+      {
+        "id": "t-3",
+        "label": "C",
+        "text": "The spelling is based on an English accent in which all the ‘r’ symbols are"
+      },
+      {
+        "id": "t-4",
+        "label": "D",
+        "text": "Each letter has just one shape, rather than one for capitals and another for small"
+      },
+      {
+        "id": "t-5",
+        "label": "E",
+        "text": "Roman alphabet"
+      },
+      {
+        "id": "t-6",
+        "label": "F",
+        "text": "deep"
+      },
+      {
+        "id": "t-7",
+        "label": "G",
+        "text": "z"
+      },
+      {
+        "id": "t-8",
+        "label": "H",
+        "text": "v"
+      }
+    ]
+  },
+  "tasks": [
+    {
+      "id": "t1",
+      "label": "1",
+      "prompt": "symbol for our letter ‘b’? 2013 4s Shavian [10 marks] 38 points: • 4s.1: 1 point for each pairing. • 4s.2: 1 point per character. o Ignore minor mis-shapes, missing spaces and mis-ordering due to omitted characters (e.g. ‘G’ for capital letter). o Otherwise require strictly correct order based on spelling. • 4s.3: 6 points, ignore extra information even if wrong (e.g. ‘tall’). • No half points. 4s.1. 1 2 3 4 5"
+    },
+    {
+      "id": "t2",
+      "label": "b",
+      "prompt": "G W n"
+    },
+    {
+      "id": "t3",
+      "label": "c",
+      "prompt": "t x n l e f t t s (cont) i t"
+    },
+    {
+      "id": "t4",
+      "label": "d",
+      "prompt": "s l I p f G s t I v 4s.3. b Comment For Shavian, the big clue is the number of words, because Shavian uses the conventional word space. The two 2-word examples are 3 and 5, where there's a single letter for a very short word (to or for). One of those letters ('1') is also found at the end of one of the longer examples (example 1), so it must be t (as in to, slept). That's confirmed by the fact that 'C' is"
+    }
+  ],
+  "round": "R1 · Foundation, Intermediate",
+  "problem_number": "4s",
+  "pdf_url": "https://www.uklo.org/wp-content/uploads/2022/09/2013.4s-Shavian.pdf",
+  "solution_pdf_url": "https://www.uklo.org/wp-content/uploads/2022/09/2013.4s-Shavian.pdf"
+}

@@ -1,0 +1,87 @@
+{
+  "id": "uklo-archive-2015-r2-5-romance",
+  "title": "Romance",
+  "olympiad": "UKLO",
+  "year": 2015,
+  "language": "Romance",
+  "type": "kibuzi",
+  "difficulty": "Olympiad",
+  "source_url": "https://www.uklo.org/past-exam-papers/",
+  "intro": "UKLO Round 2 March 2014\n\nData and questions\n\nVulgar Latin and the Romance languages From 100-300 CE the Roman Empire included much of Europe, and the use of Latin spread through this empire, mainly in a spoken version called “Vulgar [= colloquial] Latin”. Later, as the empire declined, different dialects of Vulgar Latin changed and diverged so much that they became different languages: the “Romance” languages of today’s Europe, including Italian, Spanish, Catalan (spoken in the north-east of Spain), French and Romanian. English is distantly related to Latin, so there are many basic words in the two languages that have a vague resemblance; and later (in the Middle Ages) English borrowed many more words directly from Latin and from the Romance languages. The following tables show pronunciations rather than spellings, so each letter indicates one sound only (e.g. g is always pronounced as in ‘get’, and never as in ‘gem’); some special symbols are used to show particular sounds: • u = the sound of “oo” in “boot”. • ə = the sound of the “a” in “about”. • ɨ = a sound between ə and i. • j = the sound of “y” in “yes”. • ʎ = like the “lli” sound in “million”. • ʃ= the sound of “sh” in “ship”. • dʒ = the first sound of “jump”. • œ = similar to ə but with the lips rounded like an “o”. • ŋ = the sound of “ng” in “bang” (where some speakers of English also pronounce a distinct g). • tʃ = the sound of “ch” in “chip”. • y = like the sound of “ee” in “bee”, but with the lips rounded . • ɥ = a quick version of y. • ð = the sound of “th” in “other”. • The symbol ~ above a vowel means that the vowel is nasalized (sounds through the nose). • For words of more than one syllable, the symbol ꞌ means that the stress is on the following syllable. Note that changes in the Romance pronunciations are not always predictable; and also that occasionally a Romance language has used a different Latin word, or even one from another language clearly not related to Latin.\n\nTable 1 shows the pronunciation of some corresponding words in Vulgar Latin and in three modern Romance languages.\n\nTable 1\n\nLanguage family: Indo-European, Italic | Author: David Palfreyman | UKLO official level/mean score: Round 2 [77%]",
+  "corpus": {
+    "sourceLabel": "Romance",
+    "targetLabel": "Translations (Scrambled)",
+    "sourceItems": [
+      {
+        "id": "s-1",
+        "text": "Table 1Vulgar Latin A"
+      },
+      {
+        "id": "s-2",
+        "text": "C"
+      },
+      {
+        "id": "s-3",
+        "text": "sœr dʒərꞌmanə ꞌsora"
+      }
+    ],
+    "targetItems": [
+      {
+        "id": "t-1",
+        "label": "A",
+        "text": "B"
+      },
+      {
+        "id": "t-2",
+        "label": "B",
+        "text": "English translation"
+      },
+      {
+        "id": "t-3",
+        "label": "C",
+        "text": "sister"
+      }
+    ]
+  },
+  "tasks": [
+    {
+      "id": "t1",
+      "label": "Q.5.1",
+      "prompt": "Put the words listed below into their correct places in table 2. bin, ꞌdekem, dew, dœ, dos, ꞌdowə, katr, ꞌkentum, ꞌkwatrə, ꞌkwatuor, nœf, ꞌnovem, ꞌnowə, ꞌokto, opt, sã, sẽk, seks, sen, ꞌseptem, set, siŋ, sis, sis, ꞌʃapte, tres, tres, ꞌtʃintʃi, u, ꞌunum, ɥit, vẽ, ꞌzetʃe Table 2 Vulgar A B C Latin œ̃ ꞌunul ꞌdues trwa trej ꞌpatru ꞌkwinkwe ꞌʃase set bwit now dis ꞌviginti dowəꞌzetʃi"
+    },
+    {
+      "id": "t2",
+      "label": "Q.5.2",
+      "prompt": "Put the words below into their correct places in table 3: Romance words ꞌapə, beʎ, əꞌskriwrə, flœr, ꞌfloare, ꞌhominem, kəntꞌa, ꞌluna, ꞌʎunə, o, om, ꞌskribere, ʃɑ̃ꞌte, ꞌveki, vi, ꞌviatsə English words flower, life, man, moon, sing, water, write Table 3 Vulgar A B C English Latin translation ꞌakwa ꞌajgwə kanꞌtare kɨnꞌta"
+    },
+    {
+      "id": "t3",
+      "label": "Q.5.3",
+      "prompt": "Write the missing pronunciations or meanings in table 4: Table 4 Vulgar A B C English Latin translation ꞌpanem pẽ bread eꞌtwal əꞌstreʎə ꞌstele star ꞌvekla vjej ꞌveke œj uʎ ꞌoki eye ꞌvidet vwa bew sees"
+    },
+    {
+      "id": "t4",
+      "label": "Q.5.4",
+      "prompt": "Explain as clearly and concisely as you can how pronunciations changed between Vulgar Latin and the three languages. Vulgar Latin and the Romance languages 66 points, 10 marks 5.1: 33 5.2: 23 5.3: 10"
+    },
+    {
+      "id": "t5",
+      "label": "Q.5.1",
+      "prompt": "Q.5.1. Vulgar A B C Latin ꞌunum œ̃ u ꞌunul ꞌdues dœ dos ꞌdowə tres trwa tres trej ꞌkwatuor katr kwatrə ꞌpatru kwinkwe sẽk siŋ tʃintʃi seks sis sis ʃase ꞌseptem set set ꞌʃapte ꞌokto ɥit bwit opt ꞌnovem nœf now ꞌnowə ꞌdekem dis dew ꞌzetʃe"
+    },
+    {
+      "id": "t6",
+      "label": "Q.5.2",
+      "prompt": "Q.5.2. Vulgar A B C English Latin translation ꞌakwa o ꞌajgwə ꞌapə water kanꞌtare ʃɑ̃ꞌte kəntꞌa kɨnꞌta sing ꞌflorem flœr flo ꞌfloare flower ꞌskribere eꞌkrir əꞌskriwrə ꞌskrie write ꞌhominem om ꞌomə om man ꞌvita vi ꞌbiðə ꞌviatsə life"
+    },
+    {
+      "id": "t7",
+      "label": "Q.5.3",
+      "prompt": "Q.5.3. Vulgar A B C English Latin translation ꞌpanem pẽ pa pɨjne bread stella(m) eꞌtwal əsꞌtreʎə ꞌstele star ꞌvekla vjej ꞌbeʎə ꞌveke old (feminine) ꞌok(u)lum œj uʎ ꞌoki eye ꞌvidet vwa bew ꞌvede sees ꞌvidere vwar ꞌbewrə veꞌdea see"
+    }
+  ],
+  "round": "R2 · Round 2",
+  "problem_number": "5",
+  "pdf_url": "https://www.uklo.org/wp-content/uploads/2022/05/2015_2.5-Romance.pdf",
+  "solution_pdf_url": "https://www.uklo.org/wp-content/uploads/2022/05/2015_2.5-Romance.pdf"
+}

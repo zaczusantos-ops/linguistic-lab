@@ -1,0 +1,138 @@
+{
+  "id": "uklo-archive-2014-r1-3-mokilese",
+  "title": "Mokilese",
+  "olympiad": "UKLO",
+  "year": 2014,
+  "language": "Mokilese",
+  "type": "rosetta",
+  "difficulty": "Intermediate",
+  "source_url": "https://www.uklo.org/past-exam-papers/",
+  "intro": "2014\n\nMokilese is spoken by about 500 people on the atoll of Mokil, in the Pacific state of Micronesia. Each example below contains a number, a noun ('dog', 'pencil', and so on) and one of three different types of 'classifier'. Classifiers are used to classify objects (things, people and so on) according to criteria that the language's speakers consider important (in much the same way that English uses who and what to distinguish humans from everything else). doahk           ‘three dogs’     doahk           ‘four dogs’    doahk         ‘five dogs' peipa jilkij    ‘three pieces    peipa pahkij    ‘four pieces     peipa limkij     ‘five pieces suhkoa          ‘three trees’   suhkoa           ‘four trees’     suhkoa           ‘five trees’ woal jilmen     ‘three men’     woal             ‘four men’       woal limmen ‘five men’ pahmen alek jilpas     ‘three reeds’ alek pahpas        ‘four reeds’     alek limpas      ‘five reeds’\n\nLanguage family: Austronesian, Oceanic | Author: Jeff Siegel | UKLO official level/mean score: Foundation / Intermediate [51% // 72%]",
+  "corpus": {
+    "sourceLabel": "Mokilese",
+    "targetLabel": "English / Gloss",
+    "entries": [
+      {
+        "id": "r-1",
+        "source": "pinjel jilpas",
+        "target": "‘three"
+      },
+      {
+        "id": "r-2",
+        "source": "pinjel",
+        "target": "‘four pencils’ pinjel limpas ‘five pencils’"
+      },
+      {
+        "id": "r-3",
+        "source": "pencils’",
+        "target": "pahpas"
+      },
+      {
+        "id": "r-4",
+        "source": "woi jilmen",
+        "target": "‘three turtles’ woi pahmen"
+      },
+      {
+        "id": "r-5",
+        "source": "‘four turtles’",
+        "target": "woi limmen ‘five turtles’"
+      }
+    ]
+  },
+  "tasks": [
+    {
+      "id": "t1",
+      "label": "Q3",
+      "prompt": "1. First identify the words or word-parts that mean"
+    },
+    {
+      "id": "t2",
+      "label": "Q3.a",
+      "prompt": "‘three’"
+    },
+    {
+      "id": "t3",
+      "label": "Q3.b",
+      "prompt": "‘four’"
+    },
+    {
+      "id": "t4",
+      "label": "Q3.c",
+      "prompt": "‘five’"
+    },
+    {
+      "id": "t5",
+      "label": "Q3",
+      "prompt": "2. List (in any order) the three classifiers, and their meanings (i.e. the way in which they classify objects)."
+    },
+    {
+      "id": "t6",
+      "label": "Q3",
+      "prompt": "3. List the order in which the number, the noun, and the classifier appear in each example. Use the abbreviations ‘NUMB’ for number, ‘N’ for noun, and ‘CL’ for classifier. If any of these is always part of the same word as the next one, write '+' after it. 2014"
+    },
+    {
+      "id": "t7",
+      "label": "8",
+      "prompt": "3.2. 3.3. 2014"
+    },
+    {
+      "id": "t8",
+      "label": "Q3.1",
+      "prompt": "Mokilese (10 marks, 12 points) Assigning points: • 3.1: 1 point each for a, b, and c. (3 points maximum) • 3.2: 1 point each for correctly identifying each form (3 points), plus o -men: 1 point for 'animal' or any alternative that includes people, dogs and turtles - so 'animate being', but not 'mammal' (1 point) o -pas, -kij: 2 points; 1 for a partial answer (2 points) • 3.3: 3 points for correct order; ignore '+'."
+    },
+    {
+      "id": "t9",
+      "label": "Q3.a",
+      "prompt": "jil-"
+    },
+    {
+      "id": "t10",
+      "label": "Q3.b",
+      "prompt": "pah-"
+    },
+    {
+      "id": "t11",
+      "label": "Q3.c",
+      "prompt": "lim-"
+    },
+    {
+      "id": "t12",
+      "label": "Q3.3.2",
+      "prompt": "-men - any of: animals, animate (being) (but not: living) -pas - any of: long, thin, wood, objects, inanimate, 'plant or object made of a plant' -kij - any of: flat, 'piece of thing', 'amount of something', 'contains the word of, e.g. 5 blocks of wood', 'processed natural object'"
+    },
+    {
+      "id": "t13",
+      "label": "Q3.3.3",
+      "prompt": "N NUMB+ CL Comment"
+    },
+    {
+      "id": "t14",
+      "label": "Q3.3.1",
+      "prompt": "a. All the phrases that refer to 3 have the component “jil”"
+    },
+    {
+      "id": "t15",
+      "label": "Q3.b",
+      "prompt": "All the phrases that refer to 4 have the component “pah”."
+    },
+    {
+      "id": "t16",
+      "label": "Q3.c",
+      "prompt": "All the phrases that refer to 5 have the component “lim”. All these components are numbers."
+    },
+    {
+      "id": "t17",
+      "label": "Q3.3.2",
+      "prompt": "All the words referring to living animals (dog, man, child, turtle) have the component “men” in them, so this must refer to living animal; all the words referring to flat objects (bread, blocks of land) have “kij”, which must refer to flat inanimate objects. On closer inspection both the bread and land are smaller parcels (slices and blocks respectively) of larger things, so we might also guess that the noun classifier “kij” refers to flat inanimate objects that can be divided into smaller parts; but we have no evidence that that divisibility i"
+    },
+    {
+      "id": "t18",
+      "label": "Q3.3.3",
+      "prompt": "Looking at how the phrases are made up in Mokilese, e.g. “doahk jilmen”, we see that the noun “doahk” comes first in the row describing “dogs”, this is followed by the number e.g. “jil” and this is followed by the classifier, e.g. “men”."
+    }
+  ],
+  "round": "R1 · Foundation, Intermediate",
+  "problem_number": "3",
+  "pdf_url": "https://www.uklo.org/wp-content/uploads/2022/08/2014.3-Mokilese.pdf",
+  "solution_pdf_url": "https://www.uklo.org/wp-content/uploads/2022/08/2014.3-Mokilese.pdf"
+}

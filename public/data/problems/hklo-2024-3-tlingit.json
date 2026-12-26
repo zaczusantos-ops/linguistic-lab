@@ -7,8 +7,6 @@
   "type": "phonology",
   "difficulty": "Intermediate",
   "source_url": "https://olimpicos.net/hklo/#2024",
-  "round": "Problems",
-  "problem_number": "3",
   "intro": "Problem 3 (25 points). Here are some words and word combinations in Tlingit and their English translations in random order:",
   "corpus": {
     "formALabel": "Form A",
@@ -180,9 +178,11 @@
     {
       "id": "t9",
       "label": "25",
-      "prompt": "On The Water House △ !    Tlingit belongs to the Na-Dene language family. It is spoken by approx. 500 people of the “Tlingit Aani” district, which constitutes the majority of Southwestern Alaska and Western Canada. g̲, k̲, k’, s’, t’, x’, x̲, x̲’, and . are consonants; á, é, ú, and í are vowels. Vowel doubling denotes length. Raven House, Sun House, and On The Water House are names of Tlingit clans. Winter Village is a"
+      "prompt": "On The Water House"
     }
   ],
+  "round": "Problems",
+  "problem_number": "3",
   "pdf_url": "https://olimpicos.net/files/hklo/HKLO_2024_Q3.pdf",
   "solution_pdf_url": "https://olimpicos.net/files/hklo/HKLO_2024_S3.pdf"
 }

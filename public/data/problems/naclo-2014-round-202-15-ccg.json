@@ -7,62 +7,62 @@
   "type": "rosetta",
   "difficulty": "Intermediate",
   "source_url": "https://olimpicos.net/naclo/#2014",
-  "round": "Problems",
-  "problem_number": "15",
-  "intro": "One way for computers to understand language is by forming a structure that represents the relationships between words using a technique called Combinatorial Categorial Grammar (CCG). Computer scientists and linguists can use CCG to parse sentences (that is, try to figure out their structure) and then extract meaning from the structure. As the name suggests, Combinatorial Categorial Grammar parses sentences by combining categories. Each word in a sentence is assigned a particular category; note that / and \\ are two different symbols: These categories are then combined in systematic ways. We will not explain how, but we will give you two successful parses… I                sleep                        I             enjoy             books NP               S \\ NP                       NP          (S \\ NP) / NP         NP S ...and four unsuccessful parses…",
+  "intro": "One way for computers to understand language is by forming a structure that represents the relationships between words using a technique called Combinatorial Categorial Grammar (CCG). Computer scientists and linguists can use CCG to parse sentences (that is, try to figure out their structure) and then extract meaning from the structure. As the name suggests, Combinatorial Categorial Grammar parses sentences by combining categories. Each word in a sentence is assigned a particular category; note that / and \\ are two different symbols: These categories are then combined in systematic ways. We will not explain how, but we will give you two successful parses… I                sleep                        I             enjoy             books NP               S \\ NP                       NP          (S \\ NP) / NP         NP S ...and four unsuccessful parses… enjoy              books                         I             sleep             books (S \\ NP) / NP            NP                         NP             S \\ NP             NP",
   "corpus": {
     "sourceLabel": "Ccg",
     "targetLabel": "English / Gloss",
     "entries": [
       {
         "id": "r-1",
-        "source": "YOUR NAME:",
-        "target": "REGISTRATION #"
-      },
-      {
-        "id": "r-2",
         "source": "I",
         "target": "NP"
       },
       {
-        "id": "r-3",
+        "id": "r-2",
         "source": "books",
         "target": "NP"
       },
       {
-        "id": "r-4",
+        "id": "r-3",
         "source": "sleep",
         "target": "S \\ NP"
       },
       {
-        "id": "r-5",
+        "id": "r-4",
         "source": "enjoy",
         "target": "(S \\ NP) / NP"
       },
       {
-        "id": "r-6",
+        "id": "r-5",
         "source": "S",
         "target": "S \\ NP"
       },
       {
-        "id": "r-7",
+        "id": "r-6",
         "source": "S \\ NP",
         "target": "S"
-      },
-      {
-        "id": "r-8",
-        "source": "YOUR NAME:",
-        "target": "REGISTRATION #"
       }
     ]
   },
   "tasks": [
     {
       "id": "t1",
-      "label": "1",
-      "prompt": "Solve the tasks in the Official Problem PDF and record your rules and translations here."
+      "label": "O1",
+      "prompt": "Using the above examples as evidence, figure out how CCG parses sentences, and describe it briefly here:"
+    },
+    {
+      "id": "t2",
+      "label": "O2",
+      "prompt": "In the sentence “I enjoy long books”, list all of the categories that, if assigned to “long”, make the sen- tence have a successful parse."
+    },
+    {
+      "id": "t3",
+      "label": "O3",
+      "prompt": "Not every grammatical sentence of English will be declared “grammatical” by the process above. Using only the words “I”, “books”, “sleep”, and “enjoy”, form a grammatically correct English sentence that will fail to parse given the categories above. You don’t have to use all four of the words."
     }
   ],
+  "round": "Problems",
+  "problem_number": "15",
   "pdf_url": "https://olimpicos.net/files/naclo/NACLO_2014_2_Q15.pdf",
   "solution_pdf_url": "https://olimpicos.net/files/naclo/NACLO_2014_2_S15.pdf"
 }

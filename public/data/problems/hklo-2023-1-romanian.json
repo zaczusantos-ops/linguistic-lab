@@ -7,9 +7,7 @@
   "type": "rosetta",
   "difficulty": "Intermediate",
   "source_url": "https://olimpicos.net/hklo/#2023",
-  "round": "Problems",
-  "problem_number": "1",
-  "intro": "HKLO 2023 (Problems) — Problem 1: Romanian.\n\nOpen the Official Problem PDF above to inspect any diagrams, scripts, or full formatting.",
+  "intro": "HKLO 2023 — Romanian.",
   "corpus": {
     "sourceLabel": "Romanian",
     "targetLabel": "English / Gloss",
@@ -135,9 +133,11 @@
     {
       "id": "t11",
       "label": "d",
-      "prompt": "In the last centuries, one consonant (that used to exist in Romanian) disappeared by merging with another consonant. Which sound was that and how is it pronounced nowa- days? △ !    Romanian belongs to the Romance branch of the Indo-European family. It is spoken by approx. 24 million people primarily in Romania and the Republic of Moldova. A foal is a baby horse. j = s in vision; ș = sh in shop; ț = ts in cats; z = z in zap; ă = a in about ; â and î are vowels."
+      "prompt": "In the last centuries, one consonant (that used to exist in Romanian) disappeared by merging with another consonant. Which sound was that and how is it pronounced nowa- days?"
     }
   ],
+  "round": "Problems",
+  "problem_number": "1",
   "pdf_url": "https://olimpicos.net/files/hklo/HKLO_2023_Q1.pdf",
   "solution_pdf_url": "https://olimpicos.net/files/hklo/HKLO_2023_S1.pdf"
 }

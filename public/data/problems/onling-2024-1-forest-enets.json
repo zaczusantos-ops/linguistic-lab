@@ -7,9 +7,7 @@
   "type": "rosetta",
   "difficulty": "Intermediate",
   "source_url": "https://olimpicos.net/onling/#2024",
-  "round": "Problems",
-  "problem_number": "1",
-  "intro": "OnLing 2024 (Problems) — Problem 1: Forest Enets.\n\nOpen the Official Problem PDF above to inspect any diagrams, scripts, or full formatting.",
+  "intro": "OnLing 2024 — Problem 1: Forest Enets\n\nOnLing 2024 publishes its official analysis booklet for Forest Enets. Work through the language system and use Reveal All Answers in the Tasks panel to compare with the official solution.",
   "corpus": {
     "sourceLabel": "Forest Enets",
     "targetLabel": "English / Notes",
@@ -18,9 +16,20 @@
   "tasks": [
     {
       "id": "t1",
-      "label": "1",
-      "prompt": "Solve the tasks in the Official Problem PDF and record your rules and translations here."
+      "label": "1.",
+      "prompt": "Analyze the grammatical/phonological system of Forest Enets and formulate the governing rules."
+    },
+    {
+      "id": "t2",
+      "label": "2.",
+      "prompt": "Verify your predictions against the official OnLing 2024 solution notes."
     }
   ],
-  "solution_pdf_url": "https://olimpicos.net/files/onling/OnLing_2024_S1-4.pdf"
+  "round": "Problems",
+  "problem_number": "1",
+  "solution_pdf_url": "https://olimpicos.net/files/onling/OnLing_2024_S1-4.pdf",
+  "solution": {
+    "notes": "1. Forest Enets\n\nWord order: Subject – Object – Locative – Verb. Adjective precedes the noun.\n\nNoun structure: Root – Number – Case.\n\n       Number: sg = Ø, pl = -’ (exception: people = entʃu’)\n\n       Case: in = -n, to = -d, from = -xuth (-’ + xuth > guth)\n\nVerb structure: Root—Auditive—S—Tense\n\n       Auditive: munu (the subject hearing is marked on the verb; pronoun subject is not written)\n\n       Subject:\n\n                                                 1       2       3\n                                        sg    -th’     -d     Ø\n                                        pl    -ba’     -ra’   -’\n\n       Tense: present = Ø, past = -bi        (-’ + bi > pi)\n\n\n(a) “Real people”.\n\n(b):\n\n 13 Bodu soitha sɛsur katha.                         The tundra kills the good fox.\n 14 Mudyna’ bodud kanyimunu’.                        They hear us going to the tundra.\n 15 Kothu’ aga entʃi’ aga oduguth mopi.              The snowstorms took the big person from the big\n                                                     boats.\n 16 Uuda’ mudy dyurirapi odu onai                    You (pl) told me that he hears the boat coming to\n    dyotud tomunu.                                   the real goose.\n 17 Uu budu’ dyurimunuth’ aga entʃi’                 I hear you (sg) telling them that the big person\n    onai bathan dyuriŋa.                             speaks Enets.\n\n(b):\n\n 18 You (sg) speak the language.                     Uu bathan dyuriŋad.\n 19 The geese hear me running to the good\n    reindeer (sg).                                   DYotu’ mudy soitha ted nɛbimunu’.\n 20 We tell them that you (pl) took the              Mudyna’ budu’ dyuriba’ uuda’ dyotu aga\n    goose from the big fox.                          sɛsurxuth morapi.\n 21 They took the boat from the real                 Budu’ odu onai teguth mopi.\n    reindeer (pl).\n 22 He heard the snowstorm coming from               Kothu boduxuth tomunubi.\n    the tundra.",
+    "answers": {}
+  }
 }

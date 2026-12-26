@@ -7,9 +7,7 @@
   "type": "kibuzi",
   "difficulty": "Intermediate",
   "source_url": "https://olimpicos.net/naclo/#2018",
-  "round": "Problems",
-  "problem_number": "16",
-  "intro": "This problem considers data from Beja (Bidhaawyeet), an Afroasiatic language of the Cushitic branch spoken on the western coast of the Red Sea by the Beja people. Its speakers number around 2 million, and inhabit parts of Egypt, Sudan and Eritrea. Here are some Beja sentences and their translations, but in a random order: P1. Match up the Beja sentences with their translations. You will use one translation (letter) twice. Here are some more words from the Beja language with their translations: P2. Translate the following sentences into Beja. If there are different ways to translate the sentence, show all the alternatives. a. I saw a donkey. b. I saw a happy man. c. I saw a friend that is happy. d. I know a strong donkey.",
+  "intro": "This problem considers data from Beja (Bidhaawyeet), an Afroasiatic language of the Cushitic branch spoken on the western coast of the Red Sea by the Beja people. Its speakers number around 2 million, and inhabit parts of Egypt, Sudan and Eritrea. Here are some Beja sentences and their translations, but in a random order:",
   "corpus": {
     "sourceLabel": "Beja",
     "targetLabel": "Translations (Scrambled)",
@@ -45,22 +43,6 @@
       {
         "id": "s-8",
         "text": "8. Rihane tak akteen"
-      },
-      {
-        "id": "s-9",
-        "text": "8."
-      },
-      {
-        "id": "s-10",
-        "text": "araw"
-      },
-      {
-        "id": "s-11",
-        "text": "mek"
-      },
-      {
-        "id": "s-12",
-        "text": "kwati"
       }
     ],
     "targetItems": [
@@ -103,36 +85,88 @@
         "id": "t-8",
         "label": "H",
         "text": "H. I know a man"
-      },
-      {
-        "id": "t-9",
-        "label": "I",
-        "text": "9."
-      },
-      {
-        "id": "t-10",
-        "label": "J",
-        "text": "friend"
-      },
-      {
-        "id": "t-11",
-        "label": "K",
-        "text": "donkey"
-      },
-      {
-        "id": "t-12",
-        "label": "L",
-        "text": "happy"
       }
     ]
   },
   "tasks": [
     {
       "id": "t1",
-      "label": "1",
-      "prompt": "Solve the tasks in the Official Problem PDF and record your rules and translations here."
+      "label": "P1",
+      "prompt": "Match up the Beja sentences with their translations. You will use one translation (letter) twice."
+    },
+    {
+      "id": "t2",
+      "label": "4",
+      "prompt": "Here are some more words from the Beja language with their translations: araw friend mek donkey kwati happy"
+    },
+    {
+      "id": "t3",
+      "label": "P2",
+      "prompt": "Translate the following sentences into Beja. If there are different ways to translate the sentence, show all the alternatives."
+    },
+    {
+      "id": "t4",
+      "label": "P2.a",
+      "prompt": "I saw a donkey."
+    },
+    {
+      "id": "t5",
+      "label": "P2.b",
+      "prompt": "I saw a happy man."
+    },
+    {
+      "id": "t6",
+      "label": "P2.c",
+      "prompt": "I saw a friend that is happy."
+    },
+    {
+      "id": "t7",
+      "label": "P2.d",
+      "prompt": "I know a strong donkey."
+    },
+    {
+      "id": "t8",
+      "label": "P2.e",
+      "prompt": "I know a dog that is small."
+    },
+    {
+      "id": "t9",
+      "label": "P2.f",
+      "prompt": "I saw a donkey that I know."
+    },
+    {
+      "id": "t10",
+      "label": "P3",
+      "prompt": "Translate the following sentences into English. One of them has a mistake. Write the correct version of this sentence in Beja next to letter (e)."
+    },
+    {
+      "id": "t11",
+      "label": "P3.a",
+      "prompt": "Kwati mek rihan."
+    },
+    {
+      "id": "t12",
+      "label": "P3.b",
+      "prompt": "Akraab araw akteen."
+    },
+    {
+      "id": "t13",
+      "label": "P3.c",
+      "prompt": "Akteene yaas rihan."
+    },
+    {
+      "id": "t14",
+      "label": "P3.d",
+      "prompt": "Mek dabaloob akteen. e."
+    },
+    {
+      "id": "t15",
+      "label": "P4",
+      "prompt": "Explain your answers by describing the structure of Beja words and phrases."
     }
   ],
+  "round": "Problems",
+  "problem_number": "16",
   "pdf_url": "https://olimpicos.net/files/naclo/NACLO_2018_2_Q16.pdf",
   "solution_pdf_url": "https://olimpicos.net/files/naclo/NACLO_2018_2_S16.pdf"
 }

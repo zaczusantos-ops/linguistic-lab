@@ -7,9 +7,7 @@
   "type": "rosetta",
   "difficulty": "Intermediate",
   "source_url": "https://olimpicos.net/naclo/#2020",
-  "round": "Problems",
-  "problem_number": "10",
-  "intro": "Iñapari is a critically endangered language of the Arawakan family, spoken by only 4 people in the town of the same name on the border of Peru, Bolivia and Brazil. Below are some verbs in Iñapari with their transla- tions into English. Note that (sg., pl., m., f.) after pronouns represent the singular, plural, masculine, and fem- inine versions of those pronouns, respectively. J1. Translate the following Iñapari verbs into English. pijamamâî aaipinipiramanahanana aaawechaparachajimâî isa J2. Translate the following English phrases into Iñapari. She wants to visit you (pl.) again. I made him hear. You (sg.) did not heal them (f.).",
+  "intro": "Iñapari is a critically endangered language of the Arawakan family, spoken by only 4 people in the town of the same name on the border of Peru, Bolivia and Brazil. Below are some verbs in Iñapari with their transla- tions into English. Note that (sg., pl., m., f.) after pronouns represent the singular, plural, masculine, and fem- inine versions of those pronouns, respectively.",
   "corpus": {
     "sourceLabel": "Iñapari",
     "targetLabel": "English / Gloss",
@@ -89,10 +87,22 @@
   "tasks": [
     {
       "id": "t1",
-      "label": "1",
-      "prompt": "Solve the tasks in the Official Problem PDF and record your rules and translations here."
+      "label": "J1",
+      "prompt": "Translate the following Iñapari verbs into English. pijamamâî aaipinipiramanahanana aaawechaparachajimâî isa"
+    },
+    {
+      "id": "t2",
+      "label": "J2",
+      "prompt": "Translate the following English phrases into Iñapari. She wants to visit you (pl.) again. I made him hear. You (sg.) did not heal them (f.)."
+    },
+    {
+      "id": "t3",
+      "label": "J3",
+      "prompt": "Explain your solution."
     }
   ],
+  "round": "Problems",
+  "problem_number": "10",
   "pdf_url": "https://olimpicos.net/files/naclo/NACLO_2020_2_Q10.pdf",
   "solution_pdf_url": "https://olimpicos.net/files/naclo/NACLO_2020_2_S10.pdf"
 }

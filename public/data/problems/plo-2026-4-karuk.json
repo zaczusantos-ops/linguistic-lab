@@ -7,8 +7,6 @@
   "type": "phonology",
   "difficulty": "Advanced",
   "source_url": "https://olimpicos.net/plo/#2026",
-  "round": "Junior and Senior",
-  "problem_number": "4",
   "intro": "Here are some words in Karuk and their translations in English, in arbitrary order:",
   "corpus": {
     "formALabel": "Form A",
@@ -141,24 +139,26 @@
     },
     {
       "id": "t5",
-      "label": "18",
+      "label": "4.18",
       "prompt": "axaktak"
     },
     {
       "id": "t6",
-      "label": "19",
+      "label": "4.19",
       "prompt": "itroopa'ahar"
     },
     {
       "id": "t7",
-      "label": "20",
+      "label": "4.20",
       "prompt": "kuyraktak"
     },
     {
       "id": "t8",
-      "label": "21",
-      "prompt": "pithvathip Tobacco tar refers to specifically the sticky, resinous substance produced when tobacco is burned. Wildcats are closely related to domestic cats and are known for their vertical yellow eyes. Panthers, also known as cougars, are related cats known for their round green eyes. An apostrophe represents the sound in the middle of uh-oh. The Karuk language has tone and vowel length distinctions, which were not shown in this problem for simplicity."
+      "label": "4.21",
+      "prompt": "pithvathip Tobacco tar refers to specifically the sticky, resinous substance produced when tobacco is burned. Wildcats are closely related to domestic cats and are known for their vertical yellow eyes. Panthers, also known as cougars, are related cats known for their round green eyes. An apostrophe represents the sound in the middle of uh-oh. The Karuk language has tone and vowel length distinctions, which were not shown in this problem for simplicity. Karuk or Ararahih’uripih is the traditional language of the Karuk people in the region surrou"
     }
   ],
+  "round": "Junior and Senior",
+  "problem_number": "4",
   "pdf_url": "https://olimpicos.net/files/plo/PLO_2026_Q4.pdf"
 }

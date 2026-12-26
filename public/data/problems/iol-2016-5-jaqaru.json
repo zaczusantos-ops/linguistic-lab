@@ -7,8 +7,6 @@
   "type": "rosetta",
   "difficulty": "Olympiad",
   "source_url": "https://olimpicos.net/iol/#2016",
-  "round": "Individual Contest",
-  "problem_number": "5",
   "intro": "Problem 5 (20 points). Here are some words in Jaqaru and their English translations:",
   "corpus": {
     "sourceLabel": "Jaqaru",
@@ -111,58 +109,10 @@
       "id": "t1",
       "label": "a",
       "prompt": "Translate into English:"
-    },
-    {
-      "id": "t2",
-      "label": "1",
-      "prompt": "utnhantxi"
-    },
-    {
-      "id": "t3",
-      "label": "2",
-      "prompt": "yapp”psa"
-    },
-    {
-      "id": "t4",
-      "label": "3",
-      "prompt": "yapup”psa"
-    },
-    {
-      "id": "t5",
-      "label": "b",
-      "prompt": "Translate into Jaqaru:"
-    },
-    {
-      "id": "t6",
-      "label": "4",
-      "prompt": "our1+2 cliﬀ"
-    },
-    {
-      "id": "t7",
-      "label": "5",
-      "prompt": "in your corner"
-    },
-    {
-      "id": "t8",
-      "label": "6",
-      "prompt": "in your corner too"
-    },
-    {
-      "id": "t9",
-      "label": "7",
-      "prompt": "from your corner too"
-    },
-    {
-      "id": "t10",
-      "label": "8",
-      "prompt": "is it from the cave?"
-    },
-    {
-      "id": "t11",
-      "label": "9",
-      "prompt": "is it the house? △ !    Jaqaru belongs to the Aymaran family. It is spoken by approx. 730 people in Peru. nh = ng in hang. ch, cx, q, sh, tx are consonants. The mark ” indicates aspiration. our 1+2 = ‘mine and yours’.                                         —Ivan Derzhanski Editors: Bozhidar Bozhanov, Qitong Cao, Jeong Yeon Choi, Ivan Derzhanski (technical editor), Hugh Dobbs, Dmitry Gerasimov, Ksenia Gilyarova, Stanislav Gurevich, Gabrijela Hladnik, Boris Iomdin (editor-in-chief), Bruno L’Astor"
     }
   ],
+  "round": "Individual Contest",
+  "problem_number": "5",
   "pdf_url": "https://olimpicos.net/files/iol/IOL_2016_Q1-5.pdf",
   "solution_pdf_url": "https://olimpicos.net/files/iol/IOL_2016_S1-5.pdf"
 }

@@ -7,9 +7,7 @@
   "type": "rosetta",
   "difficulty": "Advanced",
   "source_url": "https://olimpicos.net/aplo/#2021",
-  "round": "Problems",
-  "problem_number": "1",
-  "intro": "translations: Emanuel ate their (PL) egg for the father. The kangaroo eats them (PL). The father’s dog killed Maria for you (DU). We (DU) came for you (PL). We (PL) liked you (PL). We (PL) killed the dog’s mother. The mother’s kangaroo runs for our (DU) child. The mother’s father likes them (PL). You (SG) like our (PL) dog. You (SG) saw their (DU) father. They (DU) give the father’s kangaroo.",
+  "intro": "translations: Emanuel ate their (PL) egg for the father. The kangaroo eats them (PL). The father’s dog killed Maria for you (DU). We (DU) came for you (PL). We (PL) liked you (PL). We (PL) killed the dog’s mother. The mother’s kangaroo runs for our (DU) child. The mother’s father likes them (PL). You (SG) like our (PL) dog. You (SG) saw their (DU) father. They (DU) give the father’s kangaroo. Naomi came. Naomi kills them (PL).",
   "corpus": {
     "sourceLabel": "Pitjantjatjara",
     "targetLabel": "English / Gloss",
@@ -155,9 +153,11 @@
     {
       "id": "t12",
       "label": "24",
-      "prompt": "Maria gave your (SG) egg for the dog. △ !   Pitjantjatjara is a variety of the Western Desert language, which belongs to the Pama– Nyungan family. It is spoken by approx. 3,125 people in Central Australia. ɭ , ŋ, ɳ and ɲ are consonants. (NB: l ̸= ɭ ; n ̸= ŋ ̸= ɳ ̸= ɲ.) SG = singular (one person); DU = dual (two persons); PL = plural (more than two persons). Emanuel , Naomi and Maria are names of people.                           —Vlad A. Neacșu"
+      "prompt": "Maria gave your (SG) egg for the dog."
     }
   ],
+  "round": "Problems",
+  "problem_number": "1",
   "pdf_url": "https://olimpicos.net/files/aplo/APLO_2021_Q1.pdf",
   "solution_pdf_url": "https://olimpicos.net/files/aplo/APLO_2021_S1.pdf"
 }

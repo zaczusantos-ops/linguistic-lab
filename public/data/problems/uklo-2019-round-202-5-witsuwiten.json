@@ -1,103 +1,112 @@
 {
   "id": "uklo-2019-round-202-5-witsuwiten",
-  "title": "Witsuwit’en",
+  "title": "Witsuwiten",
   "olympiad": "UKLO",
   "year": 2019,
-  "language": "Witsuwit’en",
-  "type": "rosetta",
-  "difficulty": "Intermediate",
-  "source_url": "https://olimpicos.net/uklo/#2019",
-  "round": "Problems",
-  "problem_number": "5",
-  "intro": "Your name:\n\nThe UK Linguistics Olympiad 2019 Round 2\n\nProblem 5. Witsuwit’en (10 marks) There are many First Nations peoples living in British Columbia, Canada’s westernmost province. Land is critically important to these peoples’ cultures and ways of life – in one language of the Wet’suwet’en people, the word for First Nations person is “Yənqadəniʔ”, which literally translates to “man of the land”. The languages of these First Nations peoples reflect the complex interactions of land with other natural elements like water, plants (including the broadleaf plantain, Plantago major, whose leaves provide shelter for many small reptiles and amphibians), and animals (including wolves, bats, ducks, frogs of varying sizes and colours). In early 2019, First Nations communities in British Columbia made international headlines when energy corporation Coastal GasLink began constructing a natural gas pipeline through Wet’suwet’en territory. The project threatened Wet’suwet’en land, waters, plants, and animals, so the community organised a non-violent resistance campaign. In response, the Royal Canadian Mounted Police intervened and arrested or forcibly removed dozens of demonstrators. The project continued until two arrowheads were uncovered in the pipeline’s path, and Coastal GasLink agreed to halt construction to preserve Wet’suwet’en artefacts. Yet even before the arrowheads were found, the pipeline project already threatened the most valuable Wet’suwet’en “artefacts” – their culture and their languages. Witsuwit’en, an Athabaskan language with about 130 speakers, is one of several languages spoken by Wet’suwet’en people. On the next page are some words and phrases in Witsuwit’en and their English translations. Your task is to work out how the words’ forms interrelate their meanings.\n\nYour name:\n\nThe UK Linguistics Olympiad 2019 Round 2",
+  "language": "Witsuwiten",
+  "type": "kibuzi",
+  "difficulty": "Olympiad",
+  "source_url": "https://www.uklo.org/past-exam-papers/",
+  "intro": "Problem 5. Witsuwit’en (10 marks) There are many First Nations peoples living in British Columbia, Canada’s westernmost province. Land is critically important to these peoples’ cultures and ways of life – in one language of the Wet’suwet’en people, the word for First Nations person is “Yənqadəniʔ”, which literally translates to “man of the land”. The languages of these First Nations peoples reflect the complex interactions of land with other natural elements like water, plants (including the broadleaf plantain, Plantago major, whose leaves provide shelter for many small reptiles and amphibians), and animals (including wolves, bats, ducks, frogs of varying sizes and colours). In early 2019, First Nations communities in British Columbia made international headlines when energy corporation Coastal GasLink began constructing a natural gas pipeline through Wet’suwet’en territory. The project threatened Wet’suwet’en land, waters, plants, and animals, so the community organised a non-violent resistance campaign. In response, the Royal Canadian Mounted Police intervened and arrested or forcibly removed dozens of demonstrators. The project continued until two arrowheads were uncovered in the pipeline’s path, and Coastal GasLink agreed to halt construction to preserve Wet’suwet’en artefacts. Yet even before the arrowheads were found, the pipeline project already threatened the most valuable Wet’suwet’en “artefacts” – their culture and their languages. Witsuwit’en, an Athabaskan language with about 130 speakers, is one of several languages spoken by Wet’suwet’en people. On the next page are some words and phrases in Witsuwit’en and their English translations.\n\nLanguage family: Na-Dene | Author: Daniel Lovsted, Sam Ahmed, Ellie Warner | UKLO official level/mean score: Round 2 [56%]",
   "corpus": {
-    "sourceLabel": "Witsuwit’en",
-    "targetLabel": "English / Gloss",
-    "entries": [
-      {
-        "id": "r-1",
-        "source": "Witsuwit’en",
-        "target": "English"
-      },
-      {
-        "id": "r-2",
-        "source": "1. bət",
-        "target": "A. abdomen, belly"
-      },
-      {
-        "id": "r-3",
-        "source": "2. bətdeꭓ",
-        "target": "B. bat (animal)"
-      },
-      {
-        "id": "r-4",
-        "source": "3. dəlkw’aꭓ",
-        "target": "C. blanket"
-      },
-      {
-        "id": "r-5",
-        "source": "4. dəlkw’aꭓbət",
-        "target": "D. broadleaf plantain"
-      },
-      {
-        "id": "r-6",
-        "source": "5. dəlkw’aꭓdət’ay",
-        "target": "E. dog harness"
-      },
-      {
-        "id": "r-7",
-        "source": "6. dəlkw’aꭓneɬdəc",
-        "target": "F. duck"
-      },
-      {
-        "id": "r-8",
-        "source": "7. dət’ay",
-        "target": "G. duck feather"
-      },
-      {
-        "id": "r-9",
-        "source": "8. dət’ay cəs",
-        "target": "H. frog"
-      },
-      {
-        "id": "r-10",
-        "source": "9. ɬəctl’ol",
-        "target": "I. light blue"
-      },
-      {
-        "id": "r-11",
-        "source": "10. ɬəcyəs",
-        "target": "J. my rope"
-      },
-      {
-        "id": "r-12",
-        "source": "11. neɬdəc",
-        "target": "K. snow"
-      },
-      {
-        "id": "r-13",
-        "source": "12. sətl'ol",
-        "target": "L. snowflake"
-      },
-      {
-        "id": "r-14",
-        "source": "13. yəs",
-        "target": "M. upper part of stomach"
-      },
-      {
-        "id": "r-15",
-        "source": "14. yəscəs",
-        "target": "N. wolf"
-      }
-    ]
+    "sourceLabel": "Witsuwiten",
+    "targetLabel": "Translations (Scrambled)",
+    "sourceItems": [],
+    "targetItems": []
   },
   "tasks": [
     {
       "id": "t1",
       "label": "1",
-      "prompt": "Solve the tasks in the Official Problem PDF and record your rules and translations here."
+      "prompt": "Your task is to work out how the words’ forms interrelate their meanings. Witsuwit’en English"
+    },
+    {
+      "id": "t2",
+      "label": "1",
+      "prompt": "bət A. abdomen, belly"
+    },
+    {
+      "id": "t3",
+      "label": "2",
+      "prompt": "bətdeꭓ B. bat (animal)"
+    },
+    {
+      "id": "t4",
+      "label": "3",
+      "prompt": "dəlkw’aꭓ C. blanket"
+    },
+    {
+      "id": "t5",
+      "label": "4",
+      "prompt": "dəlkw’aꭓbət D. broadleaf plantain"
+    },
+    {
+      "id": "t6",
+      "label": "5",
+      "prompt": "dəlkw’aꭓdət’ay E. dog harness"
+    },
+    {
+      "id": "t7",
+      "label": "6",
+      "prompt": "dəlkw’aꭓneɬdəc F. duck"
+    },
+    {
+      "id": "t8",
+      "label": "7",
+      "prompt": "dət’ay G. duck feather"
+    },
+    {
+      "id": "t9",
+      "label": "8",
+      "prompt": "dət’ay cəs H. frog"
+    },
+    {
+      "id": "t10",
+      "label": "9",
+      "prompt": "ɬəctl’ol I. light blue"
+    },
+    {
+      "id": "t11",
+      "label": "10",
+      "prompt": "ɬəcyəs J. my rope"
+    },
+    {
+      "id": "t12",
+      "label": "11",
+      "prompt": "neɬdəc K. snow"
+    },
+    {
+      "id": "t13",
+      "label": "12",
+      "prompt": "sətl'ol L. snowflake"
+    },
+    {
+      "id": "t14",
+      "label": "13",
+      "prompt": "yəs M. upper part of stomach"
+    },
+    {
+      "id": "t15",
+      "label": "14",
+      "prompt": "yəscəs N. wolf"
+    },
+    {
+      "id": "t16",
+      "label": "Q.5.1",
+      "prompt": "Match the Witsuwit’en forms 1-14 with their English translation A-N."
+    },
+    {
+      "id": "t17",
+      "label": "Q.5.2",
+      "prompt": "Translate the following into English: ɬəc, cəs, deꭓ"
     }
   ],
-  "pdf_url": "https://olimpicos.net/files/uklo/UKLO_2019_2_Q5.pdf",
-  "solution_pdf_url": "https://olimpicos.net/files/uklo/UKLO_2019_2_S5.pdf"
+  "round": "R2 · Round 2",
+  "problem_number": "5",
+  "pdf_url": "https://www.uklo.org/wp-content/uploads/2022/05/2019_R2_5.-Witsuwiten.pdf",
+  "solution_pdf_url": "https://olimpicos.net/files/uklo/UKLO_2019_2_S5.pdf",
+  "solution": {
+    "notes": "Your name:\n\n         The UK Linguistics Olympiad 2019\n                                  Round 2\n\nSolution and marking.\nScoring (max 17)\n\n   •   5.1: 1 point for each correct letter (max 14)\n   •   5.2: 1 point for each correct translation (max 3)\n\n  5.1. 1      2      3       4     5      6      7     8     9   10     11      12   13   14\n\n        A     M      H       I     B      D      F     G     E   N      C       J    K    L\n\n  5.2. ɬəc               dog                               cəs        feather\n\n        deꭓ              top, upper part\n\nYour name:\n\n            The UK Linguistics Olympiad 2019\n                               Round 2\n\nCommentary\nThe challenge in this problem is to see semantic connections between the English\ntranslations which might motivate formal similarities in the Witsuwit’en. These connections\nare hinted at in the literal meanings in the middle column.\n\n\n  Witsuwit’en                  literal meaning              English\n\n  1. bət                       belly                        A. abdomen, belly\n\n  5. dəlkw’aꭓ + dət’ay         frog + duck                  B. bat (animal)\n\n  11. neɬdəc                   blanket                      C. blanket\n\n  6. dəlkw’aꭓ + neɬdəc         frog + blanket               D. broad leaf plantain\n\n  9. ɬəc + tl’ol               dog + rope                   E. dog harness\n\n  7. dət’ay                    duck                         F. duck\n\n  8. dət’ay cəs                duck + feather               G. duck feather\n\n  3. dəlkw’aꭓ                  frog                         H. frog\n\n  4. dəlkw’aꭓ + bət            frog + belly                 I. light blue\n\n  12. tl’oɬ                    rope                         J. rope\n\n  13. yəs                      snow                         K. snow\n\n  14. yəs + cəs                snow + feather               L. snowflake\n\n  2. bətdeꭓ                    belly + top                  M. upper part of stomach\n\n  10. ɬəc + yəs                dog + snow                   N. wolf",
+    "answers": {}
+  }
 }

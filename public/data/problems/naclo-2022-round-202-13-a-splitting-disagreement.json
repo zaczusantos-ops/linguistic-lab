@@ -4,75 +4,184 @@
   "olympiad": "NACLO",
   "year": 2022,
   "language": "A Splitting Disagreement",
-  "type": "rosetta",
+  "type": "numerals",
   "difficulty": "Intermediate",
   "source_url": "https://olimpicos.net/naclo/#2022",
-  "round": "Problems",
-  "problem_number": "13",
-  "intro": "Note: This problem builds upon the previous problem, (L) Stopping for a Spell, so we recommend solving that one first. There are parts of this problem that you may not be able to solve unless you have first completed (L) Stopping for a Spell. Thai, the official language of Thailand and a member of the Kra-Dai family, uses a writing system derived from the Old Khmer script. Unlike in English, in Thai writing there are no spaces between words. Thus, Thai word segmentation — the task of breaking a piece of Thai text into words — is a complex problem in computational linguistics. Pavan and Arun are both computer scientists who are trying to develop a word segmentation model for Thai. To evaluate the performance of their model, they use the F1-score which is calculated using the following equation: TP represents the number of true positives, FP represents the number of false positives, and FN represents the number of false negatives. A true positive is a case where the correct answer is a positive label, and the",
+  "intro": "Note: This problem builds upon the previous problem, (L) Stopping for a Spell, so we recommend solving that one first. There are parts of this problem that you may not be able to solve unless you have first completed (L) Stopping for a Spell. Thai, the official language of Thailand and a member of the Kra-Dai family, uses a writing system derived from the Old Khmer script. Unlike in English, in Thai writing there are no spaces between words. Thus, Thai word segmentation — the task of breaking a piece of Thai text into words — is a complex problem in computational linguistics. Pavan and Arun are both computer scientists who are trying to develop a word segmentation model for Thai. To evaluate the performance of their model, they use the F1-score which is calculated using the following equation: TP represents the number of true positives, FP represents the number of false positives, and FN represents the number of false negatives. A true positive is a case where the correct answer is a positive label, and the model returns a positive label; a false positive is a case where the correct answer is a negative label, but the model returns a positive label; and a false negative is a case where the correct answer is a positive label, but",
   "corpus": {
-    "sourceLabel": "A Splitting Disagreement",
-    "targetLabel": "English / Gloss",
+    "kind": "list",
     "entries": [
       {
-        "id": "r-1",
-        "source": "added)",
-        "target": "Alg A Alg B Alg C"
+        "id": "n-1",
+        "expression": "(M) A Splitting Disagreement (1/5) [10 Points]"
       },
       {
-        "id": "r-2",
-        "source": "(1)",
-        "target": "“Thai”"
+        "id": "n-2",
+        "expression": "the model returns a negative label."
       },
       {
-        "id": "r-3",
-        "source": "(2)",
-        "target": "“language”"
+        "id": "n-3",
+        "expression": "In order to segment a piece of Thai text into words, Pavan and Arun’s models take in the Thai text and assign"
       },
       {
-        "id": "r-4",
-        "source": "(3)",
-        "target": "“Thai”"
+        "id": "n-4",
+        "expression": "or 0 otherwise. As an example, consider the following sentence:"
       },
       {
-        "id": "r-5",
-        "source": "•",
-        "target": "Punctuation:"
+        "id": "n-5",
+        "expression": "(“What is the time?”)"
       },
       {
-        "id": "r-6",
-        "source": "•",
-        "target": "Tone:"
+        "id": "n-6",
+        "expression": "This sentence has 4 words (counting the question mark as a “word”), which we can separate using vertical"
       },
       {
-        "id": "r-7",
-        "source": "•",
-        "target": "Vowel:"
+        "id": "n-7",
+        "expression": "bars:"
       },
       {
-        "id": "r-8",
-        "source": "•",
-        "target": "Initial consonant:"
+        "id": "n-8",
+        "expression": "We can further break the sentence into 13 characters. Some characters contain a dotted circle, indicating"
       },
       {
-        "id": "r-9",
-        "source": "•",
-        "target": "Final consonant:"
+        "id": "n-9",
+        "expression": "that the character combines with some other character that goes in the place of the dotted circle:"
       },
       {
-        "id": "r-10",
-        "source": "•",
-        "target": "Any: Can match any character from any of the 5 categories above"
+        "id": "n-10",
+        "expression": "Based on the word boundaries indicated before, a perfect word segmentation output would be:"
+      },
+      {
+        "id": "n-11",
+        "expression": "[0,0,0,1,0,0,0,0,0,0,0,1,0,0,0,1,1]"
+      },
+      {
+        "id": "n-12",
+        "expression": "Initially, Pavan and Arun develop a simple baseline approach. Soon, they learn a bit more about the Thai"
+      },
+      {
+        "id": "n-13",
+        "expression": "writing system. Based on this knowledge, they group Thai characters into several groups: They label some as"
+      },
+      {
+        "id": "n-14",
+        "expression": "vowels (listed as Vowel at the end of the problem), some as consonants that can appear at the start of a"
+      },
+      {
+        "id": "n-15",
+        "expression": "syllable (listed as Initial consonant at the end of the problem), and some as consonants that can appear at"
+      },
+      {
+        "id": "n-16",
+        "expression": "the end of a syllable (listed as Final consonant at the end of the problem). Note that some characters appear"
+      },
+      {
+        "id": "n-17",
+        "expression": "in more than one category. Using these categories, Pavan and Arun each develop a new algorithm. All three"
+      },
+      {
+        "id": "n-18",
+        "expression": "of these algorithms are described below:"
+      },
+      {
+        "id": "n-19",
+        "expression": "Baseline algorithm:"
+      },
+      {
+        "id": "n-20",
+        "expression": "• Label the last character of the sentence with a 1."
+      },
+      {
+        "id": "n-21",
+        "expression": "• Label all other characters with a 0."
+      },
+      {
+        "id": "n-22",
+        "expression": "Pavan’s algorithm:"
+      },
+      {
+        "id": "n-23",
+        "expression": "• For all characters that appear in the Final consonant list at the end of the problem, label them with a"
+      },
+      {
+        "id": "n-24",
+        "expression": "1."
+      },
+      {
+        "id": "n-25",
+        "expression": "• Label the last character of the sentence with a 1."
+      },
+      {
+        "id": "n-26",
+        "expression": "• Label all other characters with a 0."
+      },
+      {
+        "id": "n-27",
+        "expression": "Arun’s algorithm:"
+      },
+      {
+        "id": "n-28",
+        "expression": "• Assign a label of 1 to all characters that satisfy the following criteria:"
+      },
+      {
+        "id": "n-29",
+        "expression": "• The character is in the Final consonant list"
+      },
+      {
+        "id": "n-30",
+        "expression": "• The character is preceded by a Vowel"
       }
     ]
   },
   "tasks": [
     {
       "id": "t1",
+      "label": "M1",
+      "prompt": "Match each algorithm name above (“Baseline algorithm”, “Pavan’s algorithm”, or “Arun’s algorithm”) to its label in the table on the next page (“Alg A” to “Alg C”). Write one letter (A-C) per box: Baseline algorithm: Pavan’s algorithm: Arun’s algorithm: Thai sentence (with word boundaries Character array F1: F1: F1: added) Alg A Alg B Alg C"
+    },
+    {
+      "id": "t2",
       "label": "1",
-      "prompt": "Solve the tasks in the Official Problem PDF and record your rules and translations here."
+      "prompt": "“Thai”"
+    },
+    {
+      "id": "t3",
+      "label": "2",
+      "prompt": "“language”"
+    },
+    {
+      "id": "t4",
+      "label": "4",
+      "prompt": "(4)"
+    },
+    {
+      "id": "t5",
+      "label": "M2",
+      "prompt": "What F1-score would Arun’s algorithm get in the last row of the table above if we used (4) as the intended segmentation, rather than the segmentation shown in the table? If you want, you can leave your answer as a fraction — e.g., 19.4/51.7 — rather than simplifying it into a decimal. Here is a finite-state transducer that implements the Baseline Algorithm:"
+    },
+    {
+      "id": "t6",
+      "label": "M3",
+      "prompt": "Draw (a) a finite-state transducer that implements Pavan’s algorithm and (b) a finite-state transducer that implements Arun’s algorithm. (See the previous problem, (L), for a definition of finite-state transducers.) It may be helpful to use the category labels listed below; in an FST, one of these category labels can match any character that is a member of that category. For example, in the transducer above, we have used Any to"
+    },
+    {
+      "id": "t7",
+      "label": "8",
+      "prompt": "match any single character. If you wish, you can abbreviate these terms — just make sure to include a key for any abbreviations. Space is provided on the next page. List of character categories: • Punctuation: • Tone: • Vowel: • Initial consonant: • Final consonant: • Any: Can match any character from any of the 5 categories above • Not [CATEGORY]: Can match any character that does not belong to the category [CATEGORY], where [CATEGORY] can be replaced with any of the category names above (Punctuation, Tone, Vowel, etc.). For"
+    },
+    {
+      "id": "t8",
+      "label": "M3.a",
+      "prompt": "Pavan’s algorithm:"
+    },
+    {
+      "id": "t9",
+      "label": "M3.b",
+      "prompt": "Arun’s algorithm:"
     }
   ],
+  "round": "Problems",
+  "problem_number": "13",
   "pdf_url": "https://olimpicos.net/files/naclo/NACLO_2022_2_Q13.pdf",
   "solution_pdf_url": "https://olimpicos.net/files/naclo/NACLO_2022_2_S13.pdf"
 }

@@ -7,57 +7,86 @@
   "type": "rosetta",
   "difficulty": "Intermediate",
   "source_url": "https://olimpicos.net/naclo/#2008",
-  "round": "Problems",
-  "problem_number": "4",
-  "intro": "( 25 points ) An excerpt from a well known text is shown below. It is in two languages (X and Y) that are closely linguistically related to each other and also to English. However the two versions are not perfect translations of one another. Text in language X X1. Rödluvan: Men mormor, varför har du så stora ögon? X2. \"Mormor\": Det är bara för att jag skall se dig bättre, mitt barn. X3. Rödluvan: Men mormor, varför har du så stora öron? X4. \"Mormor\": Det är bara för att jag skall höra dig bättre, mitt barn. X5. Rödluvan: Men mormor, varför har du så stora tänder? X6. \"Mormor\": Det är bara för att jag skall kunna äta upp dig! (almost) the same text in language Y",
+  "intro": "( 25 points )\n\nAn excerpt from a well known text is shown below. It is in two languages (X and Y) that are closely linguistically related to each other and also to English. However the two versions are not perfect translations of one another.\n\nText in language X",
   "corpus": {
     "sourceLabel": "Spare the Rod",
-    "targetLabel": "English / Gloss",
-    "entries": [
-      {
-        "id": "r-1",
-        "source": "YOUR NAME:",
-        "target": "REGISTRATION #:"
-      },
-      {
-        "id": "r-2",
-        "source": "__________ Y1",
-        "target": "__________ Y5"
-      },
-      {
-        "id": "r-3",
-        "source": "__________ Y2",
-        "target": "__________ Y6"
-      },
-      {
-        "id": "r-4",
-        "source": "__________ Y3",
-        "target": "__________ Y7"
-      },
-      {
-        "id": "r-5",
-        "source": "__________ Y4",
-        "target": "__________ Y8"
-      },
-      {
-        "id": "r-6",
-        "source": "YOUR NAME:",
-        "target": "REGISTRATION #:"
-      },
-      {
-        "id": "r-7",
-        "source": "YOUR NAME:",
-        "target": "REGISTRATION #:"
-      }
-    ]
+    "targetLabel": "English / Notes",
+    "entries": []
   },
   "tasks": [
     {
       "id": "t1",
-      "label": "1",
-      "prompt": "Solve the tasks in the Official Problem PDF and record your rules and translations here."
+      "label": "X1",
+      "prompt": "Rödluvan: Men mormor, varför har du så stora ögon?"
+    },
+    {
+      "id": "t2",
+      "label": "X2",
+      "prompt": "\"Mormor\": Det är bara för att jag skall se dig bättre, mitt barn."
+    },
+    {
+      "id": "t3",
+      "label": "X3",
+      "prompt": "Rödluvan: Men mormor, varför har du så stora öron?"
+    },
+    {
+      "id": "t4",
+      "label": "X4",
+      "prompt": "\"Mormor\": Det är bara för att jag skall höra dig bättre, mitt barn."
+    },
+    {
+      "id": "t5",
+      "label": "X5",
+      "prompt": "Rödluvan: Men mormor, varför har du så stora tänder?"
+    },
+    {
+      "id": "t6",
+      "label": "X6",
+      "prompt": "\"Mormor\": Det är bara för att jag skall kunna äta upp dig! (almost) the same text in language Y"
+    },
+    {
+      "id": "t7",
+      "label": "Y1",
+      "prompt": "- Så store ører du har, bestemor, sa Rødhette."
+    },
+    {
+      "id": "t8",
+      "label": "Y2",
+      "prompt": "- Det er fordi jeg skal kunne høre deg bedre, svarte ulven."
+    },
+    {
+      "id": "t9",
+      "label": "Y3",
+      "prompt": "- Så store øyne du har, bestemor, sa Rødhette."
+    },
+    {
+      "id": "t10",
+      "label": "Y4",
+      "prompt": "- Det er fordi jeg skal kunne se deg bedre, svarte ulven."
+    },
+    {
+      "id": "t11",
+      "label": "Y5",
+      "prompt": "- Så store hender du har, bestemor, sa Rødhette."
+    },
+    {
+      "id": "t12",
+      "label": "Y6",
+      "prompt": "- Det er fordi jeg skal kunne klemme deg bedre, svarte ulven."
+    },
+    {
+      "id": "t13",
+      "label": "Y7",
+      "prompt": "- Så stor munn du har, bestemor, sa Rødhette."
+    },
+    {
+      "id": "t14",
+      "label": "Y8",
+      "prompt": "- Det er fordi jeg skal kunne ete deg bedre, svarte ulven. D1 (practical). Translate sentences X1 and X2 into grammatical English using your own words and word order. D2 (practical). Align the eight sentences in text Y with the six sentences in text X by content. Which two sentences in Y remain unaligned? __________ Y1 __________ Y5 __________ Y2 __________ Y6 __________ Y3 __________ Y7 __________ Y4 __________ Y8"
     }
   ],
+  "round": "Problems",
+  "problem_number": "4",
   "pdf_url": "https://olimpicos.net/files/naclo/NACLO_2008_1_Q4.pdf",
   "solution_pdf_url": "https://olimpicos.net/files/naclo/NACLO_2008_1_S4.pdf"
 }

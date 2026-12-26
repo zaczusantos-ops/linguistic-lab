@@ -4,297 +4,320 @@
   "olympiad": "NACLO",
   "year": 2025,
   "language": "Nancowry",
-  "type": "kibuzi",
+  "type": "rosetta",
   "difficulty": "Intermediate",
   "source_url": "https://olimpicos.net/naclo/#2025",
-  "round": "Problems",
-  "problem_number": "14",
-  "intro": "Nancowry (also known as Mūöt) is an Austroasiatic language spoken by around 950 people in the Nicobar Islands, India, specifically on the islands of Nancowry, Katchal and Kamorta. Below are some words in Nancowry with possible English translations, given in a phonetic transcription. Note that ɯ, ə, ɛ, ia, ua, ɯa, uã, ã, and ɛ̃ are vowels; ŋ, y, and ʔ are consonants. ̃ ̃ N1. Fill in the gaps (a) - (q) in the table on the previous page. In exactly one answer, you should be unable to deduce a particular letter. In this case, replace it with an X, e.g. “anXwer”. N2. Below are four more Nancowry words, and their English translations in a random order. Determine the correct correspondences. Write one letter (A-D) in each box below. N3. Explain your observations about how words are formed in Nancowry. You do not need to justify your explanation (that is, you don’t need to say why you think your explanation is correct).",
+  "intro": "Nancowry (also known as Mūöt) is an Austroasiatic language spoken by around 950 people in the Nicobar Islands, India, specifically on the islands of Nancowry, Katchal and Kamorta. Below are some words in Nancowry with possible English translations, given in a phonetic transcription. Note that ɯ, ə, ɛ, ia, ua, ɯa, uã, ã, and ɛ̃ are vowels; ŋ, y, and ʔ are consonants. ̃ ̃",
   "corpus": {
     "sourceLabel": "Nancowry",
-    "targetLabel": "Translations (Scrambled)",
-    "sourceItems": [
+    "targetLabel": "English / Gloss",
+    "entries": [
       {
-        "id": "s-1",
-        "text": "calɯak"
+        "id": "r-1",
+        "source": "calɯak",
+        "target": "to swallow"
       },
       {
-        "id": "s-2",
-        "text": "ta"
+        "id": "r-2",
+        "source": "ta",
+        "target": "level, flat"
       },
       {
-        "id": "s-3",
-        "text": "fanue"
+        "id": "r-3",
+        "source": "fanue",
+        "target": "string"
       },
       {
-        "id": "s-4",
-        "text": "teh"
+        "id": "r-4",
+        "source": "teh",
+        "target": "to float"
       },
       {
-        "id": "s-5",
-        "text": "hakuãt"
+        "id": "r-5",
+        "source": "hakuãt",
+        "target": "to hang (something) up"
       },
       {
-        "id": "s-6",
-        "text": "tikoʔa"
+        "id": "r-6",
+        "source": "tikoʔa",
+        "target": "something that is prodded"
       },
       {
-        "id": "s-7",
-        "text": "haneh"
+        "id": "r-7",
+        "source": "haneh",
+        "target": "an airplane"
       },
       {
-        "id": "s-8",
-        "text": "tinkoʔ"
+        "id": "r-8",
+        "source": "tinkoʔ",
+        "target": "a prodding stick"
       },
       {
-        "id": "s-9",
-        "text": "harac"
+        "id": "r-9",
+        "source": "harac",
+        "target": "to heat (something)"
       },
       {
-        "id": "s-10",
-        "text": "tiyəh"
+        "id": "r-10",
+        "source": "tiyəh",
+        "target": "new"
       },
       {
-        "id": "s-11",
-        "text": "hata"
+        "id": "r-11",
+        "source": "hata",
+        "target": "to level (something) out"
       },
       {
-        "id": "s-12",
-        "text": "top"
+        "id": "r-12",
+        "source": "top",
+        "target": "to drink (something)"
       },
       {
-        "id": "s-13",
-        "text": "hateha"
+        "id": "r-13",
+        "source": "hateha",
+        "target": "something that is floated"
       },
       {
-        "id": "s-14",
-        "text": "tumyəh"
+        "id": "r-14",
+        "source": "tumyəh",
+        "target": "to renew (something)"
       },
       {
-        "id": "s-15",
-        "text": "haʔɛh"
+        "id": "r-15",
+        "source": "haʔɛh",
+        "target": "to approach (something)"
       },
       {
-        "id": "s-16",
-        "text": "ʔinttət"
+        "id": "r-16",
+        "source": "ʔinttət",
+        "target": "a wipe"
       },
       {
-        "id": "s-17",
-        "text": "hinkuãt"
+        "id": "r-17",
+        "source": "hinkuãt",
+        "target": "a hook (e.g. on a wall)"
       },
       {
-        "id": "s-18",
-        "text": "ʔittət"
+        "id": "r-18",
+        "source": "ʔittət",
+        "target": "to wipe (something)"
       },
       {
-        "id": "s-19",
-        "text": "humʔɛh"
+        "id": "r-19",
+        "source": "humʔɛh",
+        "target": "to cause (something) to approach"
       },
       {
-        "id": "s-20",
-        "text": "fue"
+        "id": "r-20",
+        "source": "fue",
+        "target": "(a)"
       },
       {
-        "id": "s-21",
-        "text": "kanap"
+        "id": "r-21",
+        "source": "kanap",
+        "target": "a tooth"
       },
       {
-        "id": "s-22",
-        "text": "fuea"
+        "id": "r-22",
+        "source": "fuea",
+        "target": "(b)"
       },
       {
-        "id": "s-23",
-        "text": "kapa"
+        "id": "r-23",
+        "source": "kapa",
+        "target": "something that is bitten"
       },
       {
-        "id": "s-24",
-        "text": "hapin"
+        "id": "r-24",
+        "source": "hapin",
+        "target": "(c)"
       },
       {
-        "id": "s-25",
-        "text": "kasɯ"
+        "id": "r-25",
+        "source": "kasɯ",
+        "target": "to trap (something)"
       },
       {
-        "id": "s-26",
-        "text": "kuãt"
+        "id": "r-26",
+        "source": "kuãt",
+        "target": "(d)"
       },
       {
-        "id": "s-27",
-        "text": "kintal"
+        "id": "r-27",
+        "source": "kintal",
+        "target": "a saw"
       },
       {
-        "id": "s-28",
-        "text": "harɯk"
+        "id": "r-28",
+        "source": "harɯk",
+        "target": "(e)"
       },
       {
-        "id": "s-29",
-        "text": "kuah"
+        "id": "r-29",
+        "source": "kuah",
+        "target": "to shave"
       },
       {
-        "id": "s-30",
-        "text": "(f)"
-      }
-    ],
-    "targetItems": [
-      {
-        "id": "t-1",
-        "label": "A",
-        "text": "to swallow"
+        "id": "r-30",
+        "source": "(f)",
+        "target": "a beverage"
       },
       {
-        "id": "t-2",
-        "label": "B",
-        "text": "level, flat"
+        "id": "r-31",
+        "source": "pahuaʔ",
+        "target": "to fear, be scared"
       },
       {
-        "id": "t-3",
-        "label": "C",
-        "text": "string"
+        "id": "r-32",
+        "source": "(g)",
+        "target": "a cup"
       },
       {
-        "id": "t-4",
-        "label": "D",
-        "text": "to float"
+        "id": "r-33",
+        "source": "paloʔ",
+        "target": "loose"
       },
       {
-        "id": "t-5",
-        "label": "E",
-        "text": "to hang (something) up"
+        "id": "r-34",
+        "source": "(h)",
+        "target": "to float (something)"
       },
       {
-        "id": "t-6",
-        "label": "F",
-        "text": "something that is prodded"
+        "id": "r-35",
+        "source": "pin",
+        "target": "thick"
       },
       {
-        "id": "t-7",
-        "label": "G",
-        "text": "an airplane"
+        "id": "r-36",
+        "source": "(i)",
+        "target": "to fly"
       },
       {
-        "id": "t-8",
-        "label": "H",
-        "text": "a prodding stick"
+        "id": "r-37",
+        "source": "pumhuaʔa",
+        "target": "a scared person"
       },
       {
-        "id": "t-9",
-        "label": "I",
-        "text": "to heat (something)"
+        "id": "r-38",
+        "source": "(j)",
+        "target": "a knife"
       },
       {
-        "id": "t-10",
-        "label": "J",
-        "text": "new"
+        "id": "r-39",
+        "source": "pumloʔ",
+        "target": "to loosen (something)"
       },
       {
-        "id": "t-11",
-        "label": "K",
-        "text": "to level (something) out"
+        "id": "r-40",
+        "source": "(k)",
+        "target": "to make (something) prod"
       },
       {
-        "id": "t-12",
-        "label": "L",
-        "text": "to drink (something)"
+        "id": "r-41",
+        "source": "rac",
+        "target": "hot"
       },
       {
-        "id": "t-13",
-        "label": "M",
-        "text": "something that is floated"
+        "id": "r-42",
+        "source": "(l)",
+        "target": "near"
       },
       {
-        "id": "t-14",
-        "label": "N",
-        "text": "to renew (something)"
+        "id": "r-43",
+        "source": "ranɯk",
+        "target": "a vehicle"
       },
       {
-        "id": "t-15",
-        "label": "O",
-        "text": "to approach (something)"
+        "id": "r-44",
+        "source": "(m)",
+        "target": "to saw (e.g. wood)"
       },
       {
-        "id": "t-16",
-        "label": "P",
-        "text": "a wipe"
+        "id": "r-45",
+        "source": "rɯk",
+        "target": "to arrive"
       },
       {
-        "id": "t-17",
-        "label": "Q",
-        "text": "a hook (e.g. on a wall)"
+        "id": "r-46",
+        "source": "(n)",
+        "target": "something loose"
       },
       {
-        "id": "t-18",
-        "label": "R",
-        "text": "to wipe (something)"
+        "id": "r-47",
+        "source": "sahuaŋ",
+        "target": "cool"
       },
       {
-        "id": "t-19",
-        "label": "S",
-        "text": "to cause (something) to approach"
+        "id": "r-48",
+        "source": "(o)",
+        "target": "a throat"
       },
       {
-        "id": "t-20",
-        "label": "T",
-        "text": "(a)"
+        "id": "r-49",
+        "source": "saput",
+        "target": "to turn (oneself) over"
       },
       {
-        "id": "t-21",
-        "label": "U",
-        "text": "a tooth"
+        "id": "r-50",
+        "source": "(p)",
+        "target": "a trap"
       },
       {
-        "id": "t-22",
-        "label": "V",
-        "text": "(b)"
+        "id": "r-51",
+        "source": "sinhuaŋ",
+        "target": "(some) ice"
       },
       {
-        "id": "t-23",
-        "label": "W",
-        "text": "something that is bitten"
+        "id": "r-52",
+        "source": "(q)",
+        "target": "to turn (something) over"
       },
       {
-        "id": "t-24",
-        "label": "X",
-        "text": "(c)"
-      },
-      {
-        "id": "t-25",
-        "label": "Y",
-        "text": "to trap (something)"
-      },
-      {
-        "id": "t-26",
-        "label": "Z",
-        "text": "(d)"
-      },
-      {
-        "id": "t-27",
-        "label": "A",
-        "text": "a saw"
-      },
-      {
-        "id": "t-28",
-        "label": "B",
-        "text": "(e)"
-      },
-      {
-        "id": "t-29",
-        "label": "C",
-        "text": "to shave"
-      },
-      {
-        "id": "t-30",
-        "label": "D",
-        "text": "a beverage"
+        "id": "r-53",
+        "source": "sumhuaŋ",
+        "target": "to cool (something) down"
       }
     ]
   },
   "tasks": [
     {
       "id": "t1",
-      "label": "1",
-      "prompt": "Solve the tasks in the Official Problem PDF and record your rules and translations here."
+      "label": "N1",
+      "prompt": "Fill in the gaps (a) - (q) in the table on the previous page. In exactly one answer, you should be unable to deduce a particular letter. In this case, replace it with an X, e.g. “anXwer”."
+    },
+    {
+      "id": "t2",
+      "label": "N2",
+      "prompt": "Below are four more Nancowry words, and their English translations in a random order. Determine the correct correspondences. Write one letter (A-D) in each box below."
+    },
+    {
+      "id": "t3",
+      "label": "N2.1",
+      "prompt": "kahay A. to feel empty (in the heart)"
+    },
+    {
+      "id": "t4",
+      "label": "N2.2",
+      "prompt": "kumfec B. a file (tool)"
+    },
+    {
+      "id": "t5",
+      "label": "N2.3",
+      "prompt": "mahelepa C. to make (something) tiny"
+    },
+    {
+      "id": "t6",
+      "label": "N2.4",
+      "prompt": "tanian D. something that is made to fit"
+    },
+    {
+      "id": "t7",
+      "label": "N3",
+      "prompt": "Explain your observations about how words are formed in Nancowry. You do not need to justify your explanation (that is, you don’t need to say why you think your explanation is correct)."
     }
   ],
+  "round": "Problems",
+  "problem_number": "14",
   "pdf_url": "https://olimpicos.net/files/naclo/NACLO_2025_2_Q14.pdf",
   "solution_pdf_url": "https://olimpicos.net/files/naclo/NACLO_2025_2_S14.pdf"
 }

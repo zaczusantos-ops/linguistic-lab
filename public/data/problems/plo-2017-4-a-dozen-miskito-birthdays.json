@@ -7,8 +7,6 @@
   "type": "kibuzi",
   "difficulty": "Foundation",
   "source_url": "https://olimpicos.net/plo/#2017",
-  "round": "Junior",
-  "problem_number": "4",
   "intro": "Problem designed by Shinjini Ghosh Sumu has 12 friends; let’s denote them by the letters from A to L. One day Sumu’s friends decided to play a prank on her. They swapped their names, photographs and all other information on their Facebook profiles randomly among themselves. Sumu had no way to recognize who was who. However, her friends did not change one information – their birthdays. It was a clue that Sumu could use to identify her friends, if she remembered all of their birthdays. Fortunately, Sumu did remember her friends’ birthdays. But to her surprise, her friends had listed their birthdays not in English, but in an unknown language called Miskito. Sumu listed down the birthdays of her 12 friends, A to L, and the Miskito dates mentioned in her friends profiles (in random order): Can you help Sumu to find out who is who by matching the Miskito dates to the English ones?",
   "corpus": {
     "sourceLabel": "A Dozen Miskito Birthdays",
@@ -153,10 +151,12 @@
     },
     {
       "id": "t4",
-      "label": "a",
-      "prompt": "6th July, (b) 9th April, (c) 10th January, (d) 5th May, (e) 7th September Note: Miskito is spoken by the Miskito people who live in Northeastern Nicaragua. There are approximately 150000 Miskito speakers."
+      "label": "3.a",
+      "prompt": "6th July, (b) 9th April, (c) 10th January, (d) 5th May, (e) 7th September"
     }
   ],
+  "round": "Junior",
+  "problem_number": "4",
   "pdf_url": "https://olimpicos.net/files/plo/PLO_2017_Q4.pdf",
   "solution_pdf_url": "https://olimpicos.net/files/plo/PLO_2017_S4.pdf"
 }

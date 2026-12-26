@@ -7,9 +7,7 @@
   "type": "rosetta",
   "difficulty": "Olympiad",
   "source_url": "https://olimpicos.net/iol/#2014",
-  "round": "Individual Contest",
-  "problem_number": "5",
-  "intro": "\u0016Arturs Semenuks\n\nProblem #5 (20 points). Here are some words and word combinations in Northwest Gbaya and their English translations in arbitrary order:\n\nPáá, Páá náng nú kò, Páá sèè, búmá yı́k, búmá zù yı́k, dáng gòk, dı́ fò, dı́ sèè, kò yı́k, kò zòk, náng wı́, nú fò, nú lébé, sèè wı́, yı́k, yı́k wı́, zù at the surface; eye socket; eyebrow; eyelash; eyes/face;\n\neld edge; foot; happiness; liver; good eld; nostril; above, on; poisonous snake; tip of the tongue; to be dying; to envy; to put",
+  "intro": "Problem #5 (20 points). Here are some words and word combinations in Northwest Gbaya and their English translations in arbitrary order:\n\nPáá, Páá náng nú kò, Páá sèè, búmá yı́k, búmá zù yı́k, dáng gòk, dı́ fò, dı́ sèè, kò yı́k, kò zòk, náng wı́, nú fò, nú lébé, sèè wı́, yı́k, yı́k wı́, zù at the surface; eye socket; eyebrow; eyelash; eyes/face;\n\neld edge; foot; happiness; liver; good eld; nostril; above, on; poisonous snake; tip of the tongue; to be dying; to envy; to put",
   "corpus": {
     "sourceLabel": "Gbaya",
     "targetLabel": "English / Notes",
@@ -29,9 +27,11 @@
     {
       "id": "t3",
       "label": "c",
-      "prompt": "Translate into Northwest Gbaya: at the centre; head; displeasure; nose. △ !    The Northwest Gbaya language belongs to the Ubangian family. It is spoken by approx. 200,000 people in the Central African Republic. The Northwest Gbaya words are given in a simpli ed transcription. P is a consonant. \u0016Boris Iomdin Editors: Bozhidar Bozhanov, Ivan Derzhanski, Hugh Dobbs, Dmitry Gerasimov, Ksenia Gilyarova, Stanislav Gurevich, Gabrijela Hladnik, Boris Iomdin, Bruno L'Astorina,"
+      "prompt": "Translate into Northwest Gbaya: at the centre; head; displeasure; nose."
     }
   ],
+  "round": "Individual Contest",
+  "problem_number": "5",
   "pdf_url": "https://olimpicos.net/files/iol/IOL_2014_Q1-5.pdf",
   "solution_pdf_url": "https://olimpicos.net/files/iol/IOL_2014_S1-5.pdf"
 }

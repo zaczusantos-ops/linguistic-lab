@@ -7,9 +7,7 @@
   "type": "rosetta",
   "difficulty": "Olympiad",
   "source_url": "https://olimpicos.net/iol/#2010",
-  "round": "Individual Contest",
-  "problem_number": "3",
-  "intro": "which); tr ≈ English t in art, uttered with the tip of the tongue turned back. —Ksenia Gilyarova\n\nProblem #3 (20 points). Blissymbolics is a universal system of symbols devised by Charles K. Bliss (1897–1985), an Australian of Austrian origin, who thought it should be understandable to all people, regardless of their native tongue. Given are words written in Blissymbolics and their English translations in arbitrary order:\n\nwaist; active; ill, sick; lips; activity; to blow; western; merry; to weep; saliva; to breathe.",
+  "intro": "—Ksenia Gilyarova\n\nProblem #3 (20 points). Blissymbolics is a universal system of symbols devised by Charles K. Bliss (1897–1985), an Australian of Austrian origin, who thought it should be understandable to all people, regardless of their native tongue. Given are words written in Blissymbolics and their English translations in arbitrary order:\n\nwaist; active; ill, sick; lips; activity; to blow; western; merry; to weep; saliva; to breathe.",
   "corpus": {
     "sourceLabel": "Blissymbolics",
     "targetLabel": "English / Notes",
@@ -29,44 +27,11 @@
     {
       "id": "t3",
       "label": "c",
-      "prompt": "Write in Blissymbolics: air; body (torso); to rise; east; sad. —Alexander Piperski Individual Contest Problems Problem #4 (20 points). One of the major achievements in genetics was the decipherment of the genetic code—the creation of an mRNA–polypeptide dictionary. Polypeptides (proteins) are building blocks of all living organisms. Polypeptide molecules are chains that consist of amino acids (denoted as Arg, Leu, Phe etc.), and it is the sequence of amino acids in the"
-    },
-    {
-      "id": "t4",
-      "label": "a",
-      "prompt": "A cell uses the following mRNA sequence: AUGUUAACGUUCUAAAUGUGGGGGGGACACCAG What polypeptide(s) will it synthesize?"
-    },
-    {
-      "id": "t5",
-      "label": "b",
-      "prompt": "A cell synthesized the following polypeptide: Met-Lys-Cys-Ile What mRNA sequence(s) could it have used?"
-    },
-    {
-      "id": "t6",
-      "label": "c",
-      "prompt": "The nucleotide pairs are sometimes called roots and classified into two groups: strong roots and weak roots. Examples of strong roots are CU, GU, AC, GG. Examples of weak roots are AU, UA, UG, AA. Classify all the other roots. ! !    The data presented here are slightly simplified. —Alexander Berdichevsky Individual Contest Problems Problem #5 (20 points). Given are words of two dialects of the Romansh language and their English translations. Some cells have been left blank:"
-    },
-    {
-      "id": "t7",
-      "label": "a",
-      "prompt": "Fill in the gaps."
-    },
-    {
-      "id": "t8",
-      "label": "b",
-      "prompt": "What is ‘labour’ in Sursilvan, lavur or lavuor ? And in Engadine?"
-    },
-    {
-      "id": "t9",
-      "label": "c",
-      "prompt": "In Engadine ‘flowers’ is fluors and ‘parents’ is genituors. You may think that it is the same in Sursilvan, but in fact the words there are flurs and geniturs. How can this be explained?"
-    },
-    {
-      "id": "t10",
-      "label": "d",
-      "prompt": "Translate into both dialects: ‘elms’, ‘angles’. ! !    Romansh belongs to the Rhaeto-Romance subgroup of Rom"
+      "prompt": "Write in Blissymbolics: air; body (torso); to rise; east; sad."
     }
   ],
+  "round": "Individual Contest",
+  "problem_number": "3",
   "pdf_url": "https://olimpicos.net/files/iol/IOL_2010_Q1-5.pdf",
   "solution_pdf_url": "https://olimpicos.net/files/iol/IOL_2010_S1-5.pdf"
 }

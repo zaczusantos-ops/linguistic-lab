@@ -4,139 +4,210 @@
   "olympiad": "NACLO",
   "year": 2020,
   "language": "Adjupectiheaval!",
-  "type": "phonology",
+  "type": "rosetta",
   "difficulty": "Intermediate",
   "source_url": "https://olimpicos.net/naclo/#2020",
-  "round": "Problems",
-  "problem_number": "13",
-  "intro": "You are the administrator of the newest and greatest restaurant review site, whelp.com, which compiles reviews from the most noted gastronomical connoisseurs from around the world. Recently, you’ve discovered that dishonest restaurants have been sneakily trying to increase their rating on Whelp! To do this, they’re posting thousands of reviews written by spambots, small computer programs that pretend to be human reviewers. To ensure quality, you need to constantly delete these fake reviews. However, being just one administrator, you obviously can’t read all of them manually. Thankfully, spambots make some common mistakes in their fake reviews. Even if a review is grammatically correct, the review still might not make sense; some errors of this category can easily be spotted by anti- spam programs. For example, consider the following two reviews: One of these was probably written by a spambot, while the other could plausibly be a real review. Sometimes, the mistakes made by a spambot may be more subtle. For example, the following sentence is quite reasonable:",
+  "intro": "You are the administrator of the newest and greatest restaurant review site, whelp.com, which compiles reviews from the most noted gastronomical connoisseurs from around the world. Recently, you’ve discovered that dishonest restaurants have been sneakily trying to increase their rating on Whelp! To do this, they’re posting thousands of reviews written by spambots, small computer programs that pretend to be human reviewers. To ensure quality, you need to constantly delete these fake reviews. However, being just one administrator, you obviously can’t read all of them manually. Thankfully, spambots make some common mistakes in their fake reviews. Even if a review is grammatically correct, the review still might not make sense; some errors of this category can easily be spotted by anti- spam programs. For example, consider the following two reviews: One of these was probably written by a spambot, while the other could plausibly be a real review.",
   "corpus": {
-    "formALabel": "Form A",
-    "formBLabel": "Form B",
+    "sourceLabel": "Adjupectiheaval!",
+    "targetLabel": "English / Notes",
     "entries": [
       {
-        "id": "p-1",
-        "formA": "Kemplang manis namun berminyak.",
-        "formB": "7.",
-        "gloss": "Poffertjes baik namun mahal."
+        "id": "r-1",
+        "source": "(M) Adjupectiheaval! (1/3) [10 Points]",
+        "target": ""
       },
       {
-        "id": "p-2",
-        "formA": "Rengginang manis dan lezat.",
-        "formB": "8.",
-        "gloss": "Kemplang baik dan sehat."
+        "id": "r-2",
+        "source": "(A) At this restaurant, the cake is delicious yet satisfying.",
+        "target": ""
       },
       {
-        "id": "p-3",
-        "formA": "Poffertjes manis serta lezat.",
-        "formB": "9.",
-        "gloss": "Lemang sehat serta manis."
-      },
-      {
-        "id": "p-4",
-        "formA": "Rempeyek lezat dan menggugah selera.",
-        "formB": "10.",
-        "gloss": "Rempeyek berminyak dan hambar."
-      },
-      {
-        "id": "p-5",
-        "formA": "Lemang menggugah selera dan manis.",
-        "formB": "11.",
-        "gloss": "Rengginang tidak sehat serta mahal."
-      },
-      {
-        "id": "p-6",
-        "formA": "Onde-onde lezat namun mahal.",
-        "formB": "12.",
-        "gloss": "Onde-onde berminyak dan tidak sehat."
-      },
-      {
-        "id": "p-7",
-        "formA": "13. Kemplang menggugah selera serta baik.",
-        "formB": "real",
-        "gloss": "/ spam"
-      },
-      {
-        "id": "p-8",
-        "formA": "14. Rengginang hambar namun sehat.",
-        "formB": "real",
-        "gloss": "/ spam"
-      },
-      {
-        "id": "p-9",
-        "formA": "15. Poffertjes baik namun tidak berminyak.",
-        "formB": "real",
-        "gloss": "/ spam"
-      },
-      {
-        "id": "p-10",
-        "formA": "16. Rempeyek tidak manis serta berminyak.",
-        "formB": "real",
-        "gloss": "/ spam"
-      },
-      {
-        "id": "p-11",
-        "formA": "17. Lemang manis dan sehat.",
-        "formB": "real",
-        "gloss": "/ spam"
-      },
-      {
-        "id": "p-12",
-        "formA": "Onde-onde halus dan manis.",
-        "formB": "24.",
-        "gloss": "Onde-onde berminyak dan garing."
-      },
-      {
-        "id": "p-13",
-        "formA": "Rengginang halus serta hambar.",
-        "formB": "25.",
-        "gloss": "Renggingang lembut namun lezat."
-      },
-      {
-        "id": "p-14",
-        "formA": "Rempeyek garing serta baik.",
-        "formB": "26.",
-        "gloss": "Lemang lembut namun mahal."
-      },
-      {
-        "id": "p-15",
-        "formA": "Lemang tidak mahal namun garing.",
-        "formB": "27.",
-        "gloss": "Rempeyek garing dan sehat."
-      },
-      {
-        "id": "p-16",
-        "formA": "28. Onde-onde halus serta mahal.",
-        "formB": "real",
-        "gloss": "/ spam"
-      },
-      {
-        "id": "p-17",
-        "formA": "29. Rempeyek lembut namun tidak sehat.",
-        "formB": "real",
-        "gloss": "/ spam"
-      },
-      {
-        "id": "p-18",
-        "formA": "30. Kemplang garing dan tidak berminyak.",
-        "formB": "real",
-        "gloss": "/ spam"
-      },
-      {
-        "id": "p-19",
-        "formA": "31. Poffertjes garing serta hambar.",
-        "formB": "real",
-        "gloss": "/ spam"
+        "id": "r-3",
+        "source": "(B) At this restaurant, the cake is delicious and satisfying.",
+        "target": ""
       }
     ]
   },
   "tasks": [
     {
       "id": "t1",
-      "label": "1",
-      "prompt": "Solve the tasks in the Official Problem PDF and record your rules and translations here."
+      "label": "M1",
+      "prompt": "Identify which sentence is spam: Sentence is spam. Sometimes, the mistakes made by a spambot may be more subtle. For example, the following sentence is quite reasonable: The cracker is crunchy and delicious. But the following sentence is probably not written by a human (or, if so, one with bad taste): The pudding is crunchy and delicious. Of course, being able to make these judgements requires some knowledge of the foods involved. 1 More generally, this form of reasoning aided by human real-world knowledge is termed knowledge-aware"
+    },
+    {
+      "id": "t2",
+      "label": "M1.1",
+      "prompt": "Kemplang manis namun berminyak."
+    },
+    {
+      "id": "t3",
+      "label": "M1.7",
+      "prompt": "Poffertjes baik namun mahal."
+    },
+    {
+      "id": "t4",
+      "label": "M1.2",
+      "prompt": "Rengginang manis dan lezat."
+    },
+    {
+      "id": "t5",
+      "label": "M1.8",
+      "prompt": "Kemplang baik dan sehat."
+    },
+    {
+      "id": "t6",
+      "label": "M1.3",
+      "prompt": "Poffertjes manis serta lezat."
+    },
+    {
+      "id": "t7",
+      "label": "M1.9",
+      "prompt": "Lemang sehat serta manis."
+    },
+    {
+      "id": "t8",
+      "label": "M1.4",
+      "prompt": "Rempeyek lezat dan menggugah selera."
+    },
+    {
+      "id": "t9",
+      "label": "M1.10",
+      "prompt": "Rempeyek berminyak dan hambar."
+    },
+    {
+      "id": "t10",
+      "label": "M1.5",
+      "prompt": "Lemang menggugah selera dan manis."
+    },
+    {
+      "id": "t11",
+      "label": "M1.11",
+      "prompt": "Rengginang tidak sehat serta mahal."
+    },
+    {
+      "id": "t12",
+      "label": "M1.6",
+      "prompt": "Onde-onde lezat namun mahal."
+    },
+    {
+      "id": "t13",
+      "label": "M1.12",
+      "prompt": "Onde-onde berminyak dan tidak sehat."
+    },
+    {
+      "id": "t14",
+      "label": "14",
+      "prompt": "Despite not knowing anything about the food items mentioned in the reviews, or anything about the Indonesian language itself, you realize that this is enough to filter out some spam reviews!"
+    },
+    {
+      "id": "t15",
+      "label": "M2",
+      "prompt": "Below are six reviews. Three of them are almost certainly spam, while the other three could have been written by a human. Indicate whether the review is real or spam, where “real” means it could be a real re- view and “spam” means it’s probably spam."
+    },
+    {
+      "id": "t16",
+      "label": "M2.13",
+      "prompt": "Kemplang menggugah selera serta baik. real / spam"
+    },
+    {
+      "id": "t17",
+      "label": "M2.14",
+      "prompt": "Rengginang hambar namun sehat. real / spam"
+    },
+    {
+      "id": "t18",
+      "label": "M2.15",
+      "prompt": "Poffertjes baik namun tidak berminyak. real / spam"
+    },
+    {
+      "id": "t19",
+      "label": "M2.16",
+      "prompt": "Rempeyek tidak manis serta berminyak. real / spam"
+    },
+    {
+      "id": "t20",
+      "label": "M2.17",
+      "prompt": "Lemang manis dan sehat. real / spam"
+    },
+    {
+      "id": "t21",
+      "label": "M2.18",
+      "prompt": "Onde-onde sehat namun tidak menggugah selera. real / spam The algorithm you’ve designed using this knowledge works well, but you find that there are still some words and reviews that stump it. Here are some examples of real (non-spam) sentences in Indonesian that confuse your algorithm:"
+    },
+    {
+      "id": "t22",
+      "label": "M2.19",
+      "prompt": "Onde-onde halus dan manis."
+    },
+    {
+      "id": "t23",
+      "label": "M2.24",
+      "prompt": "Onde-onde berminyak dan garing."
+    },
+    {
+      "id": "t24",
+      "label": "M2.20",
+      "prompt": "Rengginang halus serta hambar."
+    },
+    {
+      "id": "t25",
+      "label": "M2.25",
+      "prompt": "Renggingang lembut namun lezat."
+    },
+    {
+      "id": "t26",
+      "label": "M2.21",
+      "prompt": "Rempeyek garing serta baik."
+    },
+    {
+      "id": "t27",
+      "label": "M2.26",
+      "prompt": "Lemang lembut namun mahal."
+    },
+    {
+      "id": "t28",
+      "label": "M2.22",
+      "prompt": "Lemang tidak mahal namun garing."
+    },
+    {
+      "id": "t29",
+      "label": "M2.27",
+      "prompt": "Rempeyek garing dan sehat."
+    },
+    {
+      "id": "t30",
+      "label": "M2.23",
+      "prompt": "Lemang halus dan tidak mahal. You quickly realize that to fully understand these sentences, you’re going to have to read up more about these food items. Unfortunately, you only have access to a monolingual Indonesian dictionary (entries below): 2 • Kemplang adalah sebuah kerupuk ikan yang umum ditemukan di belahan selatan Sumatra, Indonesia. Kerupuk kemplang dikeringkan dan kemudian dipanggang atau digoreng. • Lemang adalah kue dari beras ketan yang dimasak dalam seruas bambu, setelah sebelumnya digulung"
+    },
+    {
+      "id": "t31",
+      "label": "M3",
+      "prompt": "For each of reviews 28-31, indicate whether the review is real or spam, where “real” means it could be a real review and “spam” means it’s probably spam."
+    },
+    {
+      "id": "t32",
+      "label": "M3.28",
+      "prompt": "Onde-onde halus serta mahal. real / spam"
+    },
+    {
+      "id": "t33",
+      "label": "M3.29",
+      "prompt": "Rempeyek lembut namun tidak sehat. real / spam"
+    },
+    {
+      "id": "t34",
+      "label": "M3.30",
+      "prompt": "Kemplang garing dan tidak berminyak. real / spam"
+    },
+    {
+      "id": "t35",
+      "label": "M3.31",
+      "prompt": "Poffertjes garing serta hambar. real / spam Adapted from Bahasa Indonesia Wikipedia."
     }
   ],
+  "round": "Problems",
+  "problem_number": "13",
   "pdf_url": "https://olimpicos.net/files/naclo/NACLO_2020_2_Q13.pdf",
   "solution_pdf_url": "https://olimpicos.net/files/naclo/NACLO_2020_2_S13.pdf"
 }

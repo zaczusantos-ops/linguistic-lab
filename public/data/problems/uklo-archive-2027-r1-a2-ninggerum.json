@@ -1,0 +1,114 @@
+{
+  "id": "uklo-archive-2027-r1-a2-ninggerum",
+  "title": "Ninggerum",
+  "olympiad": "UKLO",
+  "year": 2027,
+  "language": "Ninggerum",
+  "type": "numerals",
+  "difficulty": "Advanced",
+  "source_url": "https://www.uklo.org/past-exam-papers/",
+  "intro": "Problem 2. Ninggerum (20 marks) When you want to say a number in English, we usually break it down into 10s - for example, the number sixty seven breaks down as six-tens (and) seven, or fourty nine is four-tens (and) nine. Linguists would say that English uses “base-10” numbers. But not all languages work like this! One such language is Ninggerum, spoken by approxi- mately 3,500 people in western Papua New Guinea. Al- though nowadays speakers only use English numbers, Ninggerum traditionally had a native number system as well. Below are some Ninggerum phrases using this traditional system.\n\nLanguage family: Trans-New-Guinea | Author: Arul Kolla | UKLO official level/mean score: Advanced [23%]",
+  "corpus": {
+    "kind": "list",
+    "entries": [
+      {
+        "id": "n-1",
+        "expression": "kʷandin mʷim = 1 index finger"
+      },
+      {
+        "id": "n-2",
+        "expression": "buŋup kum = 13 elbows"
+      },
+      {
+        "id": "n-3",
+        "expression": "mentō harop = 2 biceps"
+      },
+      {
+        "id": "n-4",
+        "expression": "minuː haŋena kʲop = 17 noses"
+      },
+      {
+        "id": "n-5",
+        "expression": "guŋ kʷandin = 4 wrists"
+      },
+      {
+        "id": "n-6",
+        "expression": "guŋ haŋena buŋup = 23 wrists"
+      },
+      {
+        "id": "n-7",
+        "expression": "mak buŋup = 9 shoulders"
+      },
+      {
+        "id": "n-8",
+        "expression": "kʲop haŋena guŋ = 26 eyes"
+      },
+      {
+        "id": "n-9",
+        "expression": "kʲop mentō = 10 eyes"
+      },
+      {
+        "id": "n-10",
+        "expression": "minuː haŋena ɐŋɔː = 27 noses"
+      },
+      {
+        "id": "n-11",
+        "expression": "ɐŋɔː mentō kop = 11 thumbs"
+      },
+      {
+        "id": "n-12",
+        "expression": "buŋup haŋena harop = 30 elbows"
+      }
+    ]
+  },
+  "tasks": [
+    {
+      "id": "t1",
+      "label": "Q2.1",
+      "prompt": "a. What is the Ninggerum word for forearm? Your answer should be a single word."
+    },
+    {
+      "id": "t2",
+      "label": "Q2.1.b",
+      "prompt": "That same Ninggerum word also represents a number in the traditional system. Which number?"
+    },
+    {
+      "id": "t3",
+      "label": "Q2.2",
+      "prompt": "Translate the following into English. For four of the words/phrases i–viii, two transla- tions are possible: give both."
+    },
+    {
+      "id": "t4",
+      "label": "Q2.2.i",
+      "prompt": "ɐŋɔː"
+    },
+    {
+      "id": "t5",
+      "label": "Q2.2.v",
+      "prompt": "kum het kop"
+    },
+    {
+      "id": "t6",
+      "label": "6",
+      "prompt": "ii. buŋup haŋena kʷandin vi. mak iii. haŋena kiroŋ vii. minuː iv. haŋena mʷim viii. mʷim"
+    },
+    {
+      "id": "t7",
+      "label": "Q2.3",
+      "prompt": "Write, using the traditional Ninggerum system: ix. 7 ring fingers xii. 22 bones under ear"
+    },
+    {
+      "id": "t8",
+      "label": "Q2.3.x",
+      "prompt": "15 eyes xiii. 29 forearms xi. 19 noses"
+    }
+  ],
+  "round": "R1 · Advanced",
+  "problem_number": "A2",
+  "pdf_url": "https://www.uklo.org/wp-content/uploads/2026/12/A2-Ninggerum.pdf",
+  "solution_pdf_url": "https://www.uklo.org/wp-content/uploads/2026/12/A2-Ninggerum.pdf",
+  "solution": {
+    "notes": "2027 – Round 1\n\n Problem 2. Ninggerum Answers\n  2.1   a. het                                      b. 7\n\n\n  2.2   i. 5 or thumb(s)                            v. 8 sides of neck\n\n\n        ii. 28 elbows                               vi. 12 or shoulder(s)\n\n\n        iii. 18                                     vii. 16 or nose(s)\n\n\n        iv. 31                                      viii. 1 or little/pinky finger(s)\n\n\n  2.3   ix. harop + het                             xii. kiroŋ + haŋena + mentō\n\n\n        x. kʲop + kʲop                              xiii. het + haŋena + harop mʷim\n\n\n        xi. minuː + haŋena + kum\n\n\n Maximum 31 pts. Throughout, ignore plurality on nouns, and accept minor misspellings,\n e.g. minu for minuː or kiroŋ for kiron. Accept e.g. side(s) of a neck for sides of neck.\n\nQ 2.1 Max 4. 2 pts each if correct.\n\nQ 2.2 Max 14. For i & vi–viii: award 2 pts if completely correct, or 1 pt if one correct option\n      given. Ignore plurality on the nouns, and accept any description of the first/smallest\n      finger on the hand.\n      For ii & v: award 2 pts if completely correct. Award 1 pt if either just one option is\n      given with either the numeral or the body part correct, or if the correct answer and\n      one incorrect answer are given.\n      For iii & iv: 1 pt if correct.\n\nQ 2.3 Max 13. 1 pt per correct region separated by + signs.\n      To mark: separate each answer into 2–3 regions as indicated above. Regions may be\n      empty. Award 1 pt per correct region. Break the answer into regions to maximise the\n      score.\n      E.g. for xi, hanena kum na = + hanena + kum na is 1 pt.\n\n2027 – Round 1\n\nProblem 2. Ninggerum Commentary\n    Word order is noun+numeral. We have the following ‘basic’ numerals, which correspond\nto the following body parts:\n    1 = mʷim       = little finger           9 = buŋup      = elbow\n    2 = harop      = ring finger             10 = mentō     = (lower) upper arm\n    3 = harop mʷim = middle finger           11 = mentō kop = upper upper arm\n    4 = kʷandin    = index finger            12 = mak       = shoulder\n    5 = ɐŋɔː       = thumb                   13 = kum       = side of neck\n    6 = guŋ        = wrist                   14 = kiroŋ     = bone under ear\n    7 = het        = (lower) forearm         15 = kʲop      = (left) eye\n    8 = het kop    = upper forearm           16 = minuː     = nose\n    Then to write numerals between greater than 16, use the construction haŋena α = 32−α,\nfor 1 ≤ α ≤ 15.",
+    "answers": {}
+  }
+}

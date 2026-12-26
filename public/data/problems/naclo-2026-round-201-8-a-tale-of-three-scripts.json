@@ -4,207 +4,145 @@
   "olympiad": "NACLO",
   "year": 2026,
   "language": "Albanian",
-  "type": "kibuzi",
+  "type": "rosetta",
   "difficulty": "Intermediate",
   "source_url": "https://olimpicos.net/naclo/#2026",
-  "round": "Problems",
-  "problem_number": "8",
-  "intro": "Albanian is a language spoken by around 7.5 million people, primarily in Albania and neighboring regions. The modern language is written in a standardized Latin‐based alphabet (using many of the same letters English does), but this was not always the case. Earlier writers used several different scripts, including scripts created for Alba‐ nian in the 18th century such as Elbasan, created for a single document known as the Elbasan Gospel Manuscript, and Todhri, invented by Albanian teacher Theodhor Haxhifilipi. Below are fifteen Albanian words. Each word appears exactly twice: once in the left column and once in the right column. The two instances of each word are in different scripts (Elbasan, Todhri, or the modern Albanian Latin script), and the columns are arranged in arbitrary order. H1. Write one capital letter (A–O) per box to match each Albanian word in the left column to its corresponding word in the right column: H3. Write the following words in the Elbasan script. Please write clearly! Use the dotted lines provided as a guide: the tops and/or bottoms of some symbols should touch the dotted line, and other symbols should have",
+  "intro": "Albanian is a language spoken by around 7.5 million people, primarily in Albania and neighboring regions. The modern language is written in a standardized Latin‐based alphabet (using many of the same letters English does), but this was not always the case. Earlier writers used several different scripts, including scripts created for Alba‐ nian in the 18th century such as Elbasan, created for a single document known as the Elbasan Gospel Manuscript, and Todhri, invented by Albanian teacher Theodhor Haxhifilipi. Below are fifteen Albanian words. Each word appears exactly twice: once in the left column and once in the right column. The two instances of each word are in different scripts (Elbasan, Todhri, or the modern Albanian Latin script), and the columns are arranged in arbitrary order.",
   "corpus": {
     "sourceLabel": "Albanian",
-    "targetLabel": "Translations (Scrambled)",
-    "sourceItems": [
+    "targetLabel": "English / Gloss",
+    "entries": [
       {
-        "id": "s-1",
-        "text": "1. mbasi"
+        "id": "r-1",
+        "source": "1. mbasi",
+        "target": "A. njohja"
       },
       {
-        "id": "s-2",
-        "text": "2. 𐔁𐔟𐔚𐔀𐔠𐔇"
+        "id": "r-2",
+        "source": "2. 𐔁𐔟𐔚𐔀𐔠𐔇",
+        "target": "B. 𐔓𐔡𐔍𐔝𐔇𐔝"
       },
       {
-        "id": "s-3",
-        "text": "3. njeriu"
+        "id": "r-3",
+        "source": "3. njeriu",
+        "target": "C. lindur"
       },
       {
-        "id": "s-4",
-        "text": "4. 𐔐𐔍𐔅𐔟𐔙"
+        "id": "r-4",
+        "source": "4. 𐔐𐔍𐔅𐔟𐔙",
+        "target": "D. kundër"
       },
       {
-        "id": "s-5",
-        "text": "5. 𐗔𐗚𐗃𐗉𐗥𐗉"
+        "id": "r-5",
+        "source": "5. 𐗔𐗚𐗃𐗉𐗥𐗉",
+        "target": "E. shtetet"
       },
       {
-        "id": "s-6",
-        "text": "6. 𐗔𐗤𐗇𐗊𐗝"
+        "id": "r-6",
+        "source": "6. 𐗔𐗤𐗇𐗊𐗝",
+        "target": "F. 𐔕𐔇𐔙𐔍𐔟"
       },
       {
-        "id": "s-7",
-        "text": "7. 𐗎𐗒𐗣𐗊"
+        "id": "r-7",
+        "source": "7. 𐗎𐗒𐗣𐗊",
+        "target": "G. 𐔊𐔈𐔣𐔖𐔎𐔓𐔈"
       },
       {
-        "id": "s-8",
-        "text": "8. 𐔒𐔁𐔙𐔖𐔌𐔇𐔓"
+        "id": "r-8",
+        "source": "8. 𐔒𐔁𐔙𐔖𐔌𐔇𐔓",
+        "target": "H. 𐗃𐗁𐗒"
       },
       {
-        "id": "s-9",
-        "text": "9. 𐗙𐗚𐗑𐗀"
+        "id": "r-9",
+        "source": "9. 𐗙𐗚𐗑𐗀",
+        "target": "Ɪ. burrave"
       },
       {
-        "id": "s-10",
-        "text": "10. është"
+        "id": "r-10",
+        "source": "10. është",
+        "target": "J. 𐗃𐗝𐗚𐗐𐗉𐗘"
       },
       {
-        "id": "s-11",
-        "text": "11. 𐗧𐗒𐗢𐗉𐗢"
+        "id": "r-11",
+        "source": "11. 𐗧𐗒𐗢𐗉𐗢",
+        "target": "K. 𐗔𐗚𐗐𐗊𐗘"
       },
       {
-        "id": "s-12",
-        "text": "12. 𐗡𐗉𐗢𐗉𐗢"
+        "id": "r-12",
+        "source": "12. 𐗡𐗉𐗢𐗉𐗢",
+        "target": "L. gjithë"
       },
       {
-        "id": "s-13",
-        "text": "13. gëzojnë"
+        "id": "r-13",
+        "source": "13. gëzojnë",
+        "target": "M. 𐔏𐔖𐔒𐔁𐔇𐔠𐔇"
       },
       {
-        "id": "s-14",
-        "text": "14. kohën"
+        "id": "r-14",
+        "source": "14. kohën",
+        "target": "N. 𐗛𐗊𐗝𐗟𐗀"
       },
       {
-        "id": "s-15",
-        "text": "15. përsa"
-      },
-      {
-        "id": "s-16",
-        "text": "H2. Write in the modern script: (a) 𐗎𐗒𐗇𐗉𐗢"
-      },
-      {
-        "id": "s-17",
-        "text": "(a)"
-      },
-      {
-        "id": "s-18",
-        "text": "(b)"
-      },
-      {
-        "id": "s-19",
-        "text": "(a)"
-      },
-      {
-        "id": "s-20",
-        "text": "(b)"
-      }
-    ],
-    "targetItems": [
-      {
-        "id": "t-1",
-        "label": "A",
-        "text": "A. njohja"
-      },
-      {
-        "id": "t-2",
-        "label": "B",
-        "text": "B. 𐔓𐔡𐔍𐔝𐔇𐔝"
-      },
-      {
-        "id": "t-3",
-        "label": "C",
-        "text": "C. lindur"
-      },
-      {
-        "id": "t-4",
-        "label": "D",
-        "text": "D. kundër"
-      },
-      {
-        "id": "t-5",
-        "label": "E",
-        "text": "E. shtetet"
-      },
-      {
-        "id": "t-6",
-        "label": "F",
-        "text": "F. 𐔕𐔇𐔙𐔍𐔟"
-      },
-      {
-        "id": "t-7",
-        "label": "G",
-        "text": "G. 𐔊𐔈𐔣𐔖𐔎𐔓𐔈"
-      },
-      {
-        "id": "t-8",
-        "label": "H",
-        "text": "H. 𐗃𐗁𐗒"
-      },
-      {
-        "id": "t-9",
-        "label": "I",
-        "text": "Ɪ. burrave"
-      },
-      {
-        "id": "t-10",
-        "label": "J",
-        "text": "J. 𐗃𐗝𐗚𐗐𐗉𐗘"
-      },
-      {
-        "id": "t-11",
-        "label": "K",
-        "text": "K. 𐗔𐗚𐗐𐗊𐗘"
-      },
-      {
-        "id": "t-12",
-        "label": "L",
-        "text": "L. gjithë"
-      },
-      {
-        "id": "t-13",
-        "label": "M",
-        "text": "M. 𐔏𐔖𐔒𐔁𐔇𐔠𐔇"
-      },
-      {
-        "id": "t-14",
-        "label": "N",
-        "text": "N. 𐗛𐗊𐗝𐗟𐗀"
-      },
-      {
-        "id": "t-15",
-        "label": "O",
-        "text": "O. 𐔈𐔜𐔝𐔈"
-      },
-      {
-        "id": "t-16",
-        "label": "P",
-        "text": "(b) 𐔀𐔚𐔍𐔎𐔓𐔈"
-      },
-      {
-        "id": "t-17",
-        "label": "Q",
-        "text": "kështu"
-      },
-      {
-        "id": "t-18",
-        "label": "R",
-        "text": "njerëzit"
-      },
-      {
-        "id": "t-19",
-        "label": "S",
-        "text": "gjatë"
-      },
-      {
-        "id": "t-20",
-        "label": "T",
-        "text": "nënshtrohet"
+        "id": "r-15",
+        "source": "15. përsa",
+        "target": "O. 𐔈𐔜𐔝𐔈"
       }
     ]
   },
   "tasks": [
     {
       "id": "t1",
-      "label": "1",
-      "prompt": "Solve the tasks in the Official Problem PDF and record your rules and translations here."
+      "label": "H1",
+      "prompt": "Write one capital letter (A–O) per box to match each Albanian word in the left column to its corresponding word in the right column:"
+    },
+    {
+      "id": "t2",
+      "label": "H1.14",
+      "prompt": "15."
+    },
+    {
+      "id": "t3",
+      "label": "H2",
+      "prompt": "Write in the modern script: (a) 𐗎𐗒𐗇𐗉𐗢 (b) 𐔀𐔚𐔍𐔎𐔓𐔈"
+    },
+    {
+      "id": "t4",
+      "label": "H3",
+      "prompt": "Write the following words in the Elbasan script. Please write clearly! Use the dotted lines provided as a guide: the tops and/or bottoms of some symbols should touch the dotted line, and other symbols should have"
+    },
+    {
+      "id": "t5",
+      "label": "H3.s",
+      "prompt": "that extend above or below the dotted line. As an example, here is the Elbasan word from H2, as it would be written within the dotted lines: 𐔀𐔚𐔍𐔎𐔓𐔈 Your writing does not need to be picture‐perfect, but it does need to clearly distinguish the symbol you are writing from other symbols. The dotted lines should help you do this."
+    },
+    {
+      "id": "t6",
+      "label": "H3.a",
+      "prompt": "kështu"
+    },
+    {
+      "id": "t7",
+      "label": "H3.b",
+      "prompt": "njerëzit"
+    },
+    {
+      "id": "t8",
+      "label": "H4",
+      "prompt": "Write the following words in the Todhri script. Please write clearly! Follow the same guidelines as before; as an example, here is the Todhri word from H2, as it would be written within the dotted lines: 𐗎𐗒𐗇𐗉𐗢"
+    },
+    {
+      "id": "t9",
+      "label": "H4.a",
+      "prompt": "gjatë"
+    },
+    {
+      "id": "t10",
+      "label": "H4.b",
+      "prompt": "nënshtrohet"
     }
   ],
+  "round": "Problems",
+  "problem_number": "8",
   "pdf_url": "https://olimpicos.net/files/naclo/NACLO_2026_1_Q8.pdf",
   "solution_pdf_url": "https://olimpicos.net/files/naclo/NACLO_2026_1_S8.pdf"
 }

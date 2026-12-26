@@ -4,99 +4,115 @@
   "olympiad": "APLO",
   "year": 2024,
   "language": "Tutuba",
-  "type": "kibuzi",
+  "type": "rosetta",
   "difficulty": "Advanced",
   "source_url": "https://olimpicos.net/aplo/#2024",
-  "round": "Problems",
-  "problem_number": "1",
-  "intro": "Problem 1 (20 points). Here are some sentences in Tutuba and their English translations: (a) On Tutuba Island, where the Tutuba language is spoken, one particular animal is regarded as property and an object. This animal is considered a symbol of wealth and power. Which animal is this? (d) Determine the correct correspondences: △ prox. 500 people in Vanuatu. ŋ is a consonant. Laplap is a traditional dish in Vanuatu. Coconuts have various uses: the shell is used as a cup, the inside of the seed as feed (known as coconut meal), and the liquid inside as drinking water (known as coconut water). sg = singular; pl = plural; we (incl) = we including you; we (excl) = we without you.",
+  "intro": "Problem 1 (20 points). Here are some sentences in Tutuba and their English translations: (a) On Tutuba Island, where the Tutuba language is spoken, one particular animal is regarded as property and an object. This animal is considered a symbol of wealth and power. Which animal is this?",
   "corpus": {
     "sourceLabel": "Tutuba",
-    "targetLabel": "Translations (Scrambled)",
-    "sourceItems": [
+    "targetLabel": "English / Gloss",
+    "entries": [
       {
-        "id": "s-1",
-        "text": "He made your (sg) laplap."
+        "id": "r-1",
+        "source": "He made your (sg) laplap.",
+        "target": "You (sg) will bring my doctor’s coconut water."
       },
       {
-        "id": "s-2",
-        "text": "My chief will give away his pig."
+        "id": "r-2",
+        "source": "My chief will give away his pig.",
+        "target": "I brought the pig’s coconut meal."
       },
       {
-        "id": "s-3",
-        "text": "You (sg) made your (sg) brother’s tea."
+        "id": "r-3",
+        "source": "You (sg) made your (sg) brother’s tea.",
+        "target": "His cat bit the pig’s tail."
       },
       {
-        "id": "s-4",
-        "text": "The dog ate my hen."
+        "id": "r-4",
+        "source": "The dog ate my hen.",
+        "target": "My wife looked at my orange."
       },
       {
-        "id": "s-5",
-        "text": "He ate the chicken meat."
+        "id": "r-5",
+        "source": "He ate the chicken meat.",
+        "target": "My boyfriend’s cat will eat the fish (sg)."
       },
       {
-        "id": "s-6",
-        "text": "I will look at his head."
-      },
-      {
-        "id": "s-7",
-        "text": "(b) Translate into English:"
-      },
-      {
-        "id": "s-8",
-        "text": "!"
-      }
-    ],
-    "targetItems": [
-      {
-        "id": "t-1",
-        "label": "A",
-        "text": "You (sg) will bring my doctor’s coconut water."
-      },
-      {
-        "id": "t-2",
-        "label": "B",
-        "text": "I brought the pig’s coconut meal."
-      },
-      {
-        "id": "t-3",
-        "label": "C",
-        "text": "His cat bit the pig’s tail."
-      },
-      {
-        "id": "t-4",
-        "label": "D",
-        "text": "My wife looked at my orange."
-      },
-      {
-        "id": "t-5",
-        "label": "E",
-        "text": "My boyfriend’s cat will eat the fish (sg)."
-      },
-      {
-        "id": "t-6",
-        "label": "F",
-        "text": "I made his father’s bag."
-      },
-      {
-        "id": "t-7",
-        "label": "G",
-        "text": "(c) Translate into Tutuba:"
-      },
-      {
-        "id": "t-8",
-        "label": "H",
-        "text": "Tutuba belongs to the Oceanic branch of the Austronesian family. It is spoken by ap-"
+        "id": "r-6",
+        "source": "I will look at his head.",
+        "target": "I made his father’s bag."
       }
     ]
   },
   "tasks": [
     {
       "id": "t1",
-      "label": "1",
-      "prompt": "Solve the tasks in the Official Problem PDF and record your rules and translations here."
+      "label": "b",
+      "prompt": "Translate into English:"
+    },
+    {
+      "id": "t2",
+      "label": "c",
+      "prompt": "Translate into Tutuba:"
+    },
+    {
+      "id": "t3",
+      "label": "13",
+      "prompt": "nno an boe non sube"
+    },
+    {
+      "id": "t4",
+      "label": "16",
+      "prompt": "Your (sg) dog ate the fish (sg)’s head."
+    },
+    {
+      "id": "t5",
+      "label": "14",
+      "prompt": "a ati toa ana"
+    },
+    {
+      "id": "t6",
+      "label": "17",
+      "prompt": "He brought your (sg) coconut shell."
+    },
+    {
+      "id": "t7",
+      "label": "15",
+      "prompt": "o sor arivitamaute"
+    },
+    {
+      "id": "t8",
+      "label": "18",
+      "prompt": "I will give away my orange juice."
+    },
+    {
+      "id": "t9",
+      "label": "d",
+      "prompt": "Determine the correct correspondences:"
+    },
+    {
+      "id": "t10",
+      "label": "19",
+      "prompt": "baheo amiu A. our (incl) guest"
+    },
+    {
+      "id": "t11",
+      "label": "20",
+      "prompt": "nani bulara B. our (excl) mother"
+    },
+    {
+      "id": "t12",
+      "label": "21",
+      "prompt": "tinamam C. their goat"
+    },
+    {
+      "id": "t13",
+      "label": "22",
+      "prompt": "voi noda D. your (pl) shark meat"
     }
   ],
+  "round": "Problems",
+  "problem_number": "1",
   "pdf_url": "https://olimpicos.net/files/aplo/APLO_2024_Q1.pdf",
   "solution_pdf_url": "https://olimpicos.net/files/aplo/APLO_2024_S1.pdf"
 }

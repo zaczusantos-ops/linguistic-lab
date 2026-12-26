@@ -1,0 +1,273 @@
+{
+  "id": "uklo-archive-2016-r1-9-nhanda",
+  "title": "Nhanda",
+  "olympiad": "UKLO",
+  "year": 2016,
+  "language": "Nhanda",
+  "type": "rosetta",
+  "difficulty": "Advanced",
+  "source_url": "https://www.uklo.org/past-exam-papers/",
+  "intro": "Problem 9. Who does what to who in Nhanda? (25 marks) Nhanda is an aboriginal language from Western Australia, which is almost extinct as only a handful of speakers survive. It is one of the least studied languages in the Pama-Nyungan language family, Australia’s largest group of almost 300 indigenous languages thought to be related to each other.\n\nHere are six Nhanda sentences with their English translations:\n\nAnd here is some more Nhanda vocabulary:\n\nLanguage family: Pama-Nyungan | Author: Babette Verhoeven | UKLO official level/mean score: Advanced_ [80%]",
+  "corpus": {
+    "sourceLabel": "Nhanda",
+    "targetLabel": "English / Gloss",
+    "entries": [
+      {
+        "id": "r-1",
+        "source": "Nhanda sentences:",
+        "target": "English Translations:"
+      },
+      {
+        "id": "r-2",
+        "source": "Nyarlunggu yawarda nha’i.",
+        "target": "The woman saw a kangaroo."
+      },
+      {
+        "id": "r-3",
+        "source": "Maacalu arnmanunha nha’i.",
+        "target": "The boss saw the man."
+      },
+      {
+        "id": "r-4",
+        "source": "Yawardalu badgutunha ngala’i.",
+        "target": "The kangaroo ate the bread."
+      },
+      {
+        "id": "r-5",
+        "source": "Nyarlu ngaditii.",
+        "target": "The woman slept."
+      },
+      {
+        "id": "r-6",
+        "source": "Arnmanu yatkayu.",
+        "target": "The man is coming."
+      },
+      {
+        "id": "r-7",
+        "source": "Yawardalu nyarlunha nha’i.",
+        "target": "The kangaroo saw the woman."
+      },
+      {
+        "id": "r-8",
+        "source": "Arnmanulu badgutu wumba’i.",
+        "target": "The man stole some bread."
+      },
+      {
+        "id": "r-9",
+        "source": "Nhanda words / phrases:",
+        "target": "English Translation:"
+      },
+      {
+        "id": "r-10",
+        "source": "ngardayi",
+        "target": "(he / she / it) chased"
+      },
+      {
+        "id": "r-11",
+        "source": "wirda’i",
+        "target": "(he /she / it) waited for"
+      },
+      {
+        "id": "r-12",
+        "source": "wirdatii",
+        "target": "(he / she / it) kicked"
+      },
+      {
+        "id": "r-13",
+        "source": "wanyjida’i",
+        "target": "(he / she / it) knew"
+      },
+      {
+        "id": "r-14",
+        "source": "wadaditii",
+        "target": "(he / she / it) jumped"
+      },
+      {
+        "id": "r-15",
+        "source": "iciba’i",
+        "target": "(he / she / it) hurt"
+      },
+      {
+        "id": "r-16",
+        "source": "ngutijada’i",
+        "target": "(he / she / it) washed"
+      },
+      {
+        "id": "r-17",
+        "source": "ngubanu",
+        "target": "wild dog, dingo"
+      },
+      {
+        "id": "r-18",
+        "source": "nguutu",
+        "target": "horse"
+      },
+      {
+        "id": "r-19",
+        "source": "atkajadi",
+        "target": "cream"
+      },
+      {
+        "id": "r-20",
+        "source": "coopu",
+        "target": "soap"
+      },
+      {
+        "id": "r-21",
+        "source": "niilu",
+        "target": "needle"
+      },
+      {
+        "id": "r-22",
+        "source": "acijadi",
+        "target": "clothing"
+      }
+    ]
+  },
+  "tasks": [
+    {
+      "id": "t1",
+      "label": "9.1.",
+      "prompt": "Translate the following into Nhanda, using the table in the answer paper."
+    },
+    {
+      "id": "t2",
+      "label": "9.1..a",
+      "prompt": "The man saw the kangaroo."
+    },
+    {
+      "id": "t3",
+      "label": "9.1..b",
+      "prompt": "The dingo chased a kangaroo."
+    },
+    {
+      "id": "t4",
+      "label": "9.1..c",
+      "prompt": "The dingo chased the man."
+    },
+    {
+      "id": "t5",
+      "label": "9.1..d",
+      "prompt": "The dingo ate some cream."
+    },
+    {
+      "id": "t6",
+      "label": "9.1..e",
+      "prompt": "The woman ate the cream."
+    },
+    {
+      "id": "t7",
+      "label": "9.1..f",
+      "prompt": "The woman knew the man."
+    },
+    {
+      "id": "t8",
+      "label": "9.1..g",
+      "prompt": "The man waited for the dingo."
+    },
+    {
+      "id": "t9",
+      "label": "9.1..h",
+      "prompt": "The horse jumped."
+    },
+    {
+      "id": "t10",
+      "label": "9.2.",
+      "prompt": "Some of the sentences below are not correct Nhanda. Write ‘yes’ or ‘no’ in the table in the answer paper to show whether the following sentences are correct."
+    },
+    {
+      "id": "t11",
+      "label": "9.2..j",
+      "prompt": "Nguutulu arnmanunha wirdatii."
+    },
+    {
+      "id": "t12",
+      "label": "9.2..k",
+      "prompt": "Niilulu nguutu iciciba’i."
+    },
+    {
+      "id": "t13",
+      "label": "9.2..l",
+      "prompt": "Coopulu acijadinha ngutijada’i."
+    },
+    {
+      "id": "t14",
+      "label": "9.2..m",
+      "prompt": "Maacanggu badgutunha ngala’i."
+    },
+    {
+      "id": "t15",
+      "label": "9.2..n",
+      "prompt": "Niilunggu nguutunggunha iciciba’i."
+    },
+    {
+      "id": "t16",
+      "label": "9.2..9.",
+      "prompt": "Who does what to who in Nhanda? (25 marks) 9.1."
+    },
+    {
+      "id": "t17",
+      "label": "9.2..g",
+      "prompt": "h. 9.2."
+    },
+    {
+      "id": "t18",
+      "label": "19",
+      "prompt": "correct?"
+    },
+    {
+      "id": "t19",
+      "label": "9.2..a",
+      "prompt": "Arnmanulu yawardanha nha’i."
+    },
+    {
+      "id": "t20",
+      "label": "9.2..b",
+      "prompt": "Ngubanulu yawarda ngardayi."
+    },
+    {
+      "id": "t21",
+      "label": "9.2..c",
+      "prompt": "Ngubanulu arnmanunha ngardayi."
+    },
+    {
+      "id": "t22",
+      "label": "9.2..d",
+      "prompt": "Ngubanulu atkajadi ngala’i."
+    },
+    {
+      "id": "t23",
+      "label": "9.2..e",
+      "prompt": "Nyarlunggu atkajadinha ngala’i."
+    },
+    {
+      "id": "t24",
+      "label": "9.2..f",
+      "prompt": "Nyarlunggu arnmanunha wanyjida’i."
+    },
+    {
+      "id": "t25",
+      "label": "9.2..g",
+      "prompt": "Arnmanulu ngubanunha wirda’i."
+    },
+    {
+      "id": "t26",
+      "label": "9.2..h",
+      "prompt": "Nguutu wadaditii."
+    },
+    {
+      "id": "t27",
+      "label": "29",
+      "prompt": "9.2."
+    },
+    {
+      "id": "t28",
+      "label": "31",
+      "prompt": "correct? yes no yes no no Scoring: 9.1 One point for each correct word; no half marks. (Max 23)  Ignore word order  only penalise recurrent minor errors once (e.g. repeated ay’i)  be generous with ambiguous handwriting 9.2 Two points for each correct judgement. (Max 10) Comment This problem combines challenges in both syntax and morphology. Syntax  The word order is SOV – i.e. subject – object – verb."
+    }
+  ],
+  "round": "R1 · Advanced",
+  "problem_number": "9",
+  "pdf_url": "https://www.uklo.org/wp-content/uploads/2022/05/2016_9.-Nhanda.pdf",
+  "solution_pdf_url": "https://www.uklo.org/wp-content/uploads/2022/05/2016_9.-Nhanda.pdf"
+}

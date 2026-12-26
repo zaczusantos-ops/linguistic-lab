@@ -7,9 +7,7 @@
   "type": "rosetta",
   "difficulty": "Advanced",
   "source_url": "https://olimpicos.net/plo/#2013",
-  "round": "Senior",
-  "problem_number": "8",
-  "intro": "Problem no 4. Tangkhul Adjectives\n\nStudy the following sentences or phrases from Tangkhul-Naga language, spoken in Manipur, India. A] Translate the following in Tangkhul: B] Can you find any pattern in the forms that the adjectives and verbs of Tangkhul- Naga language take according to where they occur in a sentence? Explain the pattern, if there is any. What can you say about the categories of verbs and adjectives in this language?",
+  "intro": "Problem no 4. Tangkhul Adjectives\n\nStudy the following sentences or phrases from Tangkhul-Naga language, spoken in Manipur, India. A] Translate the following in Tangkhul: B] Can you find any pattern in the forms that the adjectives and verbs of Tangkhul- Naga language take according to where they occur in a sentence? Explain the pattern, if there is any. What can you say about the categories of verbs and adjectives in this",
   "corpus": {
     "sourceLabel": "Tangkhul-Naga",
     "targetLabel": "English / Gloss",
@@ -135,9 +133,11 @@
     {
       "id": "t1",
       "label": "1",
-      "prompt": "Solve the tasks in the Official Problem PDF and record your rules and translations here."
+      "prompt": "language?"
     }
   ],
+  "round": "Senior",
+  "problem_number": "8",
   "pdf_url": "https://olimpicos.net/files/plo/PLO_2013_Q8.pdf",
   "solution_pdf_url": "https://olimpicos.net/files/plo/PLO_2013_S8.pdf"
 }

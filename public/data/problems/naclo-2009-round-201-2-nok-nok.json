@@ -4,55 +4,115 @@
   "olympiad": "NACLO",
   "year": 2009,
   "language": "Nok-nok!",
-  "type": "rosetta",
+  "type": "phonology",
   "difficulty": "Intermediate",
   "source_url": "https://olimpicos.net/naclo/#2009",
-  "round": "Problems",
-  "problem_number": "2",
-  "intro": "(5 points) Christopher Robin is the most educated friend of Winnie-the-Pooh, and he can spell a lot of simple words, and even some long and delicate words, but unfortunately he of- ten spells them incorrectly. For example, he has helped Owl to write the following two notices on the door of Owl’s residence at The Chestnuts: Although Owl is very proud of these notices, he is also concerned that some of his friends may not understand them; in fact, even Owl himself finds the notices a bit confusing. To help Christopher Robin with his spelling, Winnie-the-Pooh and Owl have bought him an electronic spelling tutor, which pronounces various words and asks the user to spell them. If the user makes a mistake, the tutor shows the correct spelling, along with a comment on the accuracy of the user’s spelling; it uses four comments: almost",
+  "intro": "(5 points)\n\nChristopher Robin is the most educated friend of Winnie-the-Pooh, and he can spell a lot of simple words, and even some long and delicate words, but unfortunately he of- ten spells them incorrectly. For example, he has helped Owl to write the following two notices on the door of Owl’s residence at The Chestnuts:\n\nAlthough Owl is very proud of these notices, he is also concerned that some of his friends may not understand them; in fact, even Owl himself finds the notices a bit confusing. To help Christopher Robin with his spelling, Winnie-the-Pooh and Owl have bought him an electronic spelling tutor, which pronounces various words and asks the user to spell them. If the user makes a mistake, the tutor shows the correct spelling, along with a comment on the accuracy of the user’s spelling; it uses four comments: almost",
   "corpus": {
-    "sourceLabel": "Nok-nok!",
-    "targetLabel": "English / Gloss",
+    "formALabel": "Form A",
+    "formBLabel": "Form B",
     "entries": [
       {
-        "id": "r-1",
-        "source": "YOUR NAME:",
-        "target": "REGISTRATION #:"
+        "id": "p-1",
+        "formA": "Spelling by",
+        "formB": "Correct",
+        "gloss": "Comment"
       },
       {
-        "id": "r-2",
-        "source": "Ples ring if an rnser is reqird.",
-        "target": "Plez cnoke if an rnsr is not reqid."
+        "id": "p-2",
+        "formA": "flocinaucinihilipilification",
+        "formB": "floccinaucinihilipilification",
+        "gloss": "almost right"
       },
       {
-        "id": "r-3",
-        "source": "Christopher Robin",
-        "target": "Spelling"
+        "id": "p-3",
+        "formA": "owll",
+        "formB": "owl",
+        "gloss": "almost right"
       },
       {
-        "id": "r-4",
-        "source": "cilikovolkanokoniosis",
-        "target": "silicovolcanokoniosis"
+        "id": "p-4",
+        "formA": "pseudopseudohipoparathyroidism",
+        "formB": "pseudopseudohypoparathyroidism",
+        "gloss": "almost right"
       },
       {
-        "id": "r-5",
-        "source": "YOUR NAME:",
-        "target": "REGISTRATION #:"
+        "id": "p-5",
+        "formA": "ples",
+        "formB": "please",
+        "gloss": "quite close"
       },
       {
-        "id": "r-6",
-        "source": "Misspelling of “typo”",
-        "target": "Comment by the Tutor"
+        "id": "p-6",
+        "formA": "reqird",
+        "formB": "required",
+        "gloss": "quite close"
       },
       {
-        "id": "r-7",
-        "source": "Almost right",
-        "target": "Quite close"
+        "id": "p-7",
+        "formA": "rnser",
+        "formB": "answer",
+        "gloss": "quite close"
       },
       {
-        "id": "r-8",
-        "source": "A bit confusing",
-        "target": "Very confusing"
+        "id": "p-8",
+        "formA": "antidisestablishmentaraniasm",
+        "formB": "antidisestablishmentarianism",
+        "gloss": "quite close"
+      },
+      {
+        "id": "p-9",
+        "formA": "wol",
+        "formB": "owl",
+        "gloss": "quite close"
+      },
+      {
+        "id": "p-10",
+        "formA": "humuhumunukunukuapuaua‘a",
+        "formB": "humuhumunukunukuapua‘a",
+        "gloss": "quite close"
+      },
+      {
+        "id": "p-11",
+        "formA": "plez",
+        "formB": "please",
+        "gloss": "a bit confusing"
+      },
+      {
+        "id": "p-12",
+        "formA": "cnoke",
+        "formB": "knock",
+        "gloss": "a bit confusing"
+      },
+      {
+        "id": "p-13",
+        "formA": "rnsr",
+        "formB": "answer",
+        "gloss": "a bit confusing"
+      },
+      {
+        "id": "p-14",
+        "formA": "reqid",
+        "formB": "required",
+        "gloss": "a bit confusing"
+      },
+      {
+        "id": "p-15",
+        "formA": "pneumonoultramicroscopic-",
+        "formB": "pneumonoultramicroscopic-",
+        "gloss": "a bit confusing"
+      },
+      {
+        "id": "p-16",
+        "formA": "mispeln",
+        "formB": "misspelling",
+        "gloss": "very confusing"
+      },
+      {
+        "id": "p-17",
+        "formA": "mestipenk",
+        "formB": "mistyping",
+        "gloss": "very confusing"
       }
     ]
   },
@@ -60,9 +120,11 @@
     {
       "id": "t1",
       "label": "1",
-      "prompt": "Solve the tasks in the Official Problem PDF and record your rules and translations here."
+      "prompt": "Your task is to determine how the tutor chooses its comments and give the appropri- ate comment for each of the following six misspellings of the word “typo”. You do not need to explain your answers; just indicate the right comments. For each misspelling, put the “X” sign in the column with the appropriate comment. Please note that each row in the table must have exactly one “X sign. If you mark multi- ple comments for the same misspelling, it will be graded as a wrong answer. Also"
     }
   ],
+  "round": "Problems",
+  "problem_number": "2",
   "pdf_url": "https://olimpicos.net/files/naclo/NACLO_2009_1_Q2.pdf",
   "solution_pdf_url": "https://olimpicos.net/files/naclo/NACLO_2009_1_S2.pdf"
 }

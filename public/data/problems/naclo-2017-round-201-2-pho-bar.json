@@ -7,102 +7,202 @@
   "type": "rosetta",
   "difficulty": "Intermediate",
   "source_url": "https://olimpicos.net/naclo/#2017",
-  "round": "Problems",
-  "problem_number": "2",
-  "intro": "Menus often use non-English names for dishes that originate from other countries, along with descriptions in English. For example, a Vietnamese take-out menu might list Gỏi Cuốn: Salad rolls. Below are the names and descriptions of twenty dishes from a Vietnamese take-out menu in arbitrary order. Identify the correct corre- spondences; write your answers in the Answer Sheets. Also note that two of the below dishes come from a section with the following description: Our Famous Vietnamese Noodle Soup. Choice of rice noodle “Phở” or yellow noodle “Mì” and your select- ed finest meat in an aromatic beef broth with scallions, onion, and cilantro. Soups are served with a plate of bean sprouts, fresh basil, sliced lime, jalapeno. B10. Bò Xào Cà Ry B11. Bún Bò Huế B12. Thịt Lụi B13. Bún Thịt Nướng",
+  "intro": "Menus often use non-English names for dishes that originate from other countries, along with descriptions in English. For example, a Vietnamese take-out menu might list Gỏi Cuốn: Salad rolls. Below are the names and descriptions of twenty dishes from a Vietnamese take-out menu in arbitrary order. Identify the correct corre- spondences; write your answers in the Answer Sheets. Also note that two of the below dishes come from a section with the following description: Our Famous Vietnamese Noodle Soup. Choice of rice noodle “Phở” or yellow noodle “Mì” and your select- ed finest meat in an aromatic beef broth with scallions, onion, and cilantro. Soups are served with a plate of bean sprouts, fresh basil, sliced lime, jalapeno.",
   "corpus": {
     "sourceLabel": "Pho Bar",
-    "targetLabel": "English / Gloss",
+    "targetLabel": "English / Notes",
     "entries": [
       {
         "id": "r-1",
-        "source": "B1.",
-        "target": "Soup Hoành Thánh"
-      },
-      {
-        "id": "r-2",
-        "source": "B2.",
-        "target": "Chim Cút Rôti"
-      },
-      {
-        "id": "r-3",
-        "source": "B3.",
-        "target": "Bánh Oai Vạc Chiên Hoặc Hấp (6 pcs.)"
-      },
-      {
-        "id": "r-4",
-        "source": "B4.",
-        "target": "Bánh Bột Chiên Hành (8 pcs.)"
-      },
-      {
-        "id": "r-5",
-        "source": "B5.",
-        "target": "Bún Xào Đo Biến"
-      },
-      {
-        "id": "r-6",
-        "source": "B6.",
-        "target": "Bánh Xèo"
-      },
-      {
-        "id": "r-7",
-        "source": "B7.",
-        "target": "Gỏi Tôm Hoặc Gỏi Gà"
-      },
-      {
-        "id": "r-8",
-        "source": "B8.",
-        "target": "Gỏi Ngo Sen"
-      },
-      {
-        "id": "r-9",
-        "source": "B9.",
-        "target": "Phở Hoặc Mì Gà"
-      },
-      {
-        "id": "r-10",
-        "source": "(E)",
-        "target": "Beef stew “Huế Style”. Spicy lemon grass beef noodle soup and shrimp."
-      },
-      {
-        "id": "r-11",
-        "source": "(F)",
-        "target": "Scallions Pancake. Fried sweet flour with scallions."
-      },
-      {
-        "id": "r-12",
-        "source": "(I)",
-        "target": "Roasted Quail."
-      },
-      {
-        "id": "r-13",
-        "source": "(J)",
-        "target": "Filet of salmon or catfish steamed with ginger, scallions, and Chef’s special sauce."
-      },
-      {
-        "id": "r-14",
-        "source": "(L)",
-        "target": "Beef sautéed in curry sauce."
-      },
-      {
-        "id": "r-15",
-        "source": "(S)",
-        "target": "Vermicelli with grilled shrimp."
-      },
-      {
-        "id": "r-16",
-        "source": "(T)",
-        "target": "Sautéed crispy yellow noodle."
+        "source": "(B) Phở Bar (1/3) [15 points]",
+        "target": ""
       }
     ]
   },
   "tasks": [
     {
       "id": "t1",
-      "label": "1",
-      "prompt": "Solve the tasks in the Official Problem PDF and record your rules and translations here."
+      "label": "B1",
+      "prompt": "Soup Hoành Thánh"
+    },
+    {
+      "id": "t2",
+      "label": "B2",
+      "prompt": "Chim Cút Rôti"
+    },
+    {
+      "id": "t3",
+      "label": "B3",
+      "prompt": "Bánh Oai Vạc Chiên Hoặc Hấp (6 pcs.)"
+    },
+    {
+      "id": "t4",
+      "label": "B4",
+      "prompt": "Bánh Bột Chiên Hành (8 pcs.)"
+    },
+    {
+      "id": "t5",
+      "label": "B5",
+      "prompt": "Bún Xào Đo Biến"
+    },
+    {
+      "id": "t6",
+      "label": "B6",
+      "prompt": "Bánh Xèo"
+    },
+    {
+      "id": "t7",
+      "label": "B7",
+      "prompt": "Gỏi Tôm Hoặc Gỏi Gà"
+    },
+    {
+      "id": "t8",
+      "label": "B8",
+      "prompt": "Gỏi Ngo Sen"
+    },
+    {
+      "id": "t9",
+      "label": "B9",
+      "prompt": "Phở Hoặc Mì Gà"
+    },
+    {
+      "id": "t10",
+      "label": "B10",
+      "prompt": "Bò Xào Cà Ry"
+    },
+    {
+      "id": "t11",
+      "label": "B11",
+      "prompt": "Bún Bò Huế"
+    },
+    {
+      "id": "t12",
+      "label": "B12",
+      "prompt": "Thịt Lụi"
+    },
+    {
+      "id": "t13",
+      "label": "B13",
+      "prompt": "Bún Thịt Nướng"
+    },
+    {
+      "id": "t14",
+      "label": "B14",
+      "prompt": "Bún Chả Giò"
+    },
+    {
+      "id": "t15",
+      "label": "B15",
+      "prompt": "Chả Giò (2 pcs.)"
+    },
+    {
+      "id": "t16",
+      "label": "B16",
+      "prompt": "Bún Thịt Nướng Chả Giò"
+    },
+    {
+      "id": "t17",
+      "label": "B17",
+      "prompt": "Bún Tôm"
+    },
+    {
+      "id": "t18",
+      "label": "B18",
+      "prompt": "Bún Tôm Thịt Nướng Chả Giò"
+    },
+    {
+      "id": "t19",
+      "label": "B19",
+      "prompt": "Cá Salmon Hoặc Cá Bông Lau Hấp"
+    },
+    {
+      "id": "t20",
+      "label": "B20",
+      "prompt": "Mì Xào"
+    },
+    {
+      "id": "t21",
+      "label": "B20.A",
+      "prompt": "Lotus Stem Salad."
+    },
+    {
+      "id": "t22",
+      "label": "B20.B",
+      "prompt": "Vietnamese Crepe. A traditional mixture of shrimp and pork, bean sprouts and a delicate sauce folded into a rice powder pancake."
+    },
+    {
+      "id": "t23",
+      "label": "B20.C",
+      "prompt": "Noodle Soup with shredded chicken."
+    },
+    {
+      "id": "t24",
+      "label": "B20.D",
+      "prompt": "Wonton Soup. Shrimp, pork dumplings, lettuce, onion and scallions in chicken broth."
+    },
+    {
+      "id": "t25",
+      "label": "B20.E",
+      "prompt": "Beef stew “Huế Style”. Spicy lemon grass beef noodle soup and shrimp."
+    },
+    {
+      "id": "t26",
+      "label": "B20.F",
+      "prompt": "Scallions Pancake. Fried sweet flour with scallions."
+    },
+    {
+      "id": "t27",
+      "label": "B20.G",
+      "prompt": "Vermicelli1 with seafood sautéed with lemon grass sauce."
+    },
+    {
+      "id": "t28",
+      "label": "B20.H",
+      "prompt": "Vermicelli with crispy spring rolls."
+    },
+    {
+      "id": "t29",
+      "label": "B20.I",
+      "prompt": "Roasted Quail."
+    },
+    {
+      "id": "t30",
+      "label": "B20.J",
+      "prompt": "Filet of salmon or catfish steamed with ginger, scallions, and Chef’s special sauce."
+    },
+    {
+      "id": "t31",
+      "label": "B20.K",
+      "prompt": "Vermicelli with choice of grilled meat."
+    },
+    {
+      "id": "t32",
+      "label": "B20.L",
+      "prompt": "Beef sautéed in curry sauce."
+    },
+    {
+      "id": "t33",
+      "label": "B20.M",
+      "prompt": "Vermicelli with a choice of grilled meat with crispy spring rolls."
+    },
+    {
+      "id": "t34",
+      "label": "B20.N",
+      "prompt": "Vermicelli with shrimp, choice of grilled meat, and crispy spring rolls."
+    },
+    {
+      "id": "t35",
+      "label": "B20.O",
+      "prompt": "Saigon Ravioli Fried or Steamed. Homemade dumplings filled with a mixture of chicken, pork, and vege- table. Served with ginger dipping sauce."
+    },
+    {
+      "id": "t36",
+      "label": "B20.P",
+      "prompt": "Teriyaki with choice of meat."
     }
   ],
+  "round": "Problems",
+  "problem_number": "2",
   "pdf_url": "https://olimpicos.net/files/naclo/NACLO_2017_1_Q2.pdf",
   "solution_pdf_url": "https://olimpicos.net/files/naclo/NACLO_2017_1_S2.pdf"
 }

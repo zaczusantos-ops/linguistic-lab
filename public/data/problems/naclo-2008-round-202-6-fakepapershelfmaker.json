@@ -7,72 +7,82 @@
   "type": "rosetta",
   "difficulty": "Intermediate",
   "source_url": "https://olimpicos.net/naclo/#2008",
-  "round": "Problems",
-  "problem_number": "6",
-  "intro": "( 10 points ) In English, we can combine two nouns to get a compound noun, such as in ‘mailbox’ or ‘sandcastle’. We can do this in Japanese as well, but just sticking the two words together isn’t enough. Instead, the words themselves undergo predictable changes: ike                 hana                 asa                   kiri               hoshi                   sora ‘arrange’             ‘flower’         ‘morning’               ‘fog’                 ‘star’                  ‘sky’ Compound words can then be compounded again, creating compounds with three or more members. Study the diagrams below carefully. You’ll notice that the order in which the com- pound is built affects both the meaning and the final form of the word. nuri                 hashi               hako                nuri                  hashi                   hako ‘lacquered’        ‘chopsticks’             ‘box’           ‘lacquered’           ‘chopsticks’                ‘box’ F1. The following is a list of several Japanese words with their English meanings. Use this",
+  "intro": "( 10 points )\n\nIn English, we can combine two nouns to get a compound noun, such as in ‘mailbox’ or ‘sandcastle’. We can do this in Japanese as well, but just sticking the two words together isn’t enough. Instead, the words themselves undergo predictable changes: ike                 hana                 asa                   kiri               hoshi                   sora ‘arrange’             ‘flower’         ‘morning’               ‘fog’                 ‘star’                  ‘sky’ Compound words can then be compounded again, creating compounds with three or more members. Study the diagrams below carefully. You’ll notice that the order in which the com- pound is built affects both the meaning and the final form of the word. nuri                 hashi               hako                nuri                  hashi                   hako ‘lacquered’        ‘chopsticks’             ‘box’           ‘lacquered’           ‘chopsticks’                ‘box’",
   "corpus": {
     "sourceLabel": "Fakepapershelfmaker",
     "targetLabel": "English / Gloss",
     "entries": [
       {
         "id": "r-1",
-        "source": "YOUR NAME:",
-        "target": "REGISTRATION #:"
-      },
-      {
-        "id": "r-2",
         "source": "nurihashibako",
         "target": "nuribashibako"
       },
       {
-        "id": "r-3",
+        "id": "r-2",
         "source": "‘lacquered box for chopsticks’",
         "target": "‘box for lacquered chopsticks’"
       },
       {
-        "id": "r-4",
+        "id": "r-3",
         "source": "hashibako",
         "target": "nuribashi"
       },
       {
-        "id": "r-5",
+        "id": "r-4",
         "source": "‘box for chopsticks’",
         "target": "‘lacquered chopsticks’"
-      },
-      {
-        "id": "r-6",
-        "source": "YOUR NAME:",
-        "target": "REGISTRATION #:"
-      },
-      {
-        "id": "r-7",
-        "source": "____ (1) a fake (fraudulent) shelf-maker made of paper",
-        "target": "(A) nisegamidanadzukuri"
-      },
-      {
-        "id": "r-8",
-        "source": "____ (2) a maker of fake shelves for paper",
-        "target": "(B) nisekamitanadzukuri"
-      },
-      {
-        "id": "r-9",
-        "source": "____ (3) a fake (fraudulent) maker of shelves for paper",
-        "target": "(C) nisegamitanadzukuri"
-      },
-      {
-        "id": "r-10",
-        "source": "____ (4) a shelf-maker made of fake paper",
-        "target": "(D) nisekamidanadzukuri"
       }
     ]
   },
   "tasks": [
     {
       "id": "t1",
-      "label": "1",
-      "prompt": "Solve the tasks in the Official Problem PDF and record your rules and translations here."
+      "label": "F1",
+      "prompt": "The following is a list of several Japanese words with their English meanings. Use this word bank to write definitions of the Japanese compounds (a)-(f). Be very specific with how you phrase your definition. If your definition is ambiguous (has two meanings), it will not be counted. sakura cherry blossom kami paper nise fake shiru soup tana shelf tsukuri maker"
+    },
+    {
+      "id": "t2",
+      "label": "F1.a",
+      "prompt": "nisetanukijiru"
+    },
+    {
+      "id": "t3",
+      "label": "F1.b",
+      "prompt": "nisedanukijiru"
+    },
+    {
+      "id": "t4",
+      "label": "F1.c",
+      "prompt": "irogamibako"
+    },
+    {
+      "id": "t5",
+      "label": "F1.d",
+      "prompt": "irokamibako"
+    },
+    {
+      "id": "t6",
+      "label": "F1.e",
+      "prompt": "nisezakuradana"
+    },
+    {
+      "id": "t7",
+      "label": "F1.f",
+      "prompt": "nisesakuradana"
+    },
+    {
+      "id": "t8",
+      "label": "F2",
+      "prompt": "Match the following four-member Japanese compound words on the left with their English meanings on the right. (Some will require you to stretch your imagination a bit!) One of the Japanese words will correspond to two possible English meanings. ____ (1) a fake (fraudulent) shelf-maker made of paper (A) nisegamidanadzukuri ____ (2) a maker of fake shelves for paper (B) nisekamitanadzukuri ____ (3) a fake (fraudulent) maker of shelves for paper (C) nisegamitanadzukuri"
+    },
+    {
+      "id": "t9",
+      "label": "F3",
+      "prompt": "Explain your answers to F1 and F2 in the space provided below."
     }
   ],
+  "round": "Problems",
+  "problem_number": "6",
   "pdf_url": "https://olimpicos.net/files/naclo/NACLO_2008_2_Q6.pdf",
   "solution_pdf_url": "https://olimpicos.net/files/naclo/NACLO_2008_2_S6.pdf"
 }

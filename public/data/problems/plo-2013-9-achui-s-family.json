@@ -7,8 +7,6 @@
   "type": "rosetta",
   "difficulty": "Advanced",
   "source_url": "https://olimpicos.net/plo/#2013",
-  "round": "Senior",
-  "problem_number": "9",
   "intro": "Problem no 4. Tangkhul Kinship Terms\n\nHere is a partial tree diagram representing the family of Achui, a Tangkhul- Naga speaker female. The tree shows Achui’s generation and her parents. Achui is explaining the family tree to Tsimik, her son. Accordingly, Tsimik has to complete the tree by adding his generation in the tree. There are five people to be added: Tsimik, G, H, I and J. Can you help him? (Note: In Achui’s family, Achui, X, E, C, G, H, I are females, while Tsimik, Y, B, D, F and J are males).\n\nX=Y",
   "corpus": {
     "sourceLabel": "Achui's Family",
@@ -18,81 +16,6 @@
         "id": "r-1",
         "source": "Achui =D",
         "target": "B"
-      },
-      {
-        "id": "r-2",
-        "source": "=E",
-        "target": "C =F [ ? ] [ ? ] [ ?"
-      },
-      {
-        "id": "r-3",
-        "source": "X iwi aavu.",
-        "target": "][?][?]"
-      },
-      {
-        "id": "r-4",
-        "source": "2.",
-        "target": "i Cwi aachon."
-      },
-      {
-        "id": "r-5",
-        "source": "3.",
-        "target": "C iwi atsarvu."
-      },
-      {
-        "id": "r-6",
-        "source": "4.",
-        "target": "C Ywi naaongalaavu."
-      },
-      {
-        "id": "r-7",
-        "source": "5.",
-        "target": "B Xwi naaomayarri."
-      },
-      {
-        "id": "r-8",
-        "source": "6.",
-        "target": "Y iwi aavaa."
-      },
-      {
-        "id": "r-9",
-        "source": "7.",
-        "target": "X Dwi aanyi."
-      },
-      {
-        "id": "r-10",
-        "source": "8.",
-        "target": "Y Fwi aawo."
-      },
-      {
-        "id": "r-11",
-        "source": "9.",
-        "target": "i nawi aavu."
-      },
-      {
-        "id": "r-12",
-        "source": "G iwi",
-        "target": "."
-      },
-      {
-        "id": "r-13",
-        "source": "D Hwi",
-        "target": "."
-      },
-      {
-        "id": "r-14",
-        "source": "Y Ewi",
-        "target": "."
-      },
-      {
-        "id": "r-15",
-        "source": "C Tsimikwi",
-        "target": "."
-      },
-      {
-        "id": "r-16",
-        "source": "Tsimik Fwi",
-        "target": "."
       }
     ]
   },
@@ -100,9 +23,136 @@
     {
       "id": "t1",
       "label": "1",
-      "prompt": "Solve the tasks in the Official Problem PDF and record your rules and translations here."
+      "prompt": "=E C =F [ ? ] [ ? ] [ ?"
+    },
+    {
+      "id": "t2",
+      "label": "1",
+      "prompt": "X iwi aavu. ][?][?]"
+    },
+    {
+      "id": "t3",
+      "label": "2",
+      "prompt": "i Cwi aachon."
+    },
+    {
+      "id": "t4",
+      "label": "3",
+      "prompt": "C iwi atsarvu."
+    },
+    {
+      "id": "t5",
+      "label": "4",
+      "prompt": "C Ywi naaongalaavu."
+    },
+    {
+      "id": "t6",
+      "label": "5",
+      "prompt": "B Xwi naaomayarri."
+    },
+    {
+      "id": "t7",
+      "label": "6",
+      "prompt": "Y iwi aavaa."
+    },
+    {
+      "id": "t8",
+      "label": "7",
+      "prompt": "X Dwi aanyi."
+    },
+    {
+      "id": "t9",
+      "label": "8",
+      "prompt": "Y Fwi aawo."
+    },
+    {
+      "id": "t10",
+      "label": "9",
+      "prompt": "i nawi aavu."
+    },
+    {
+      "id": "t11",
+      "label": "10",
+      "prompt": "i Hwi aavu."
+    },
+    {
+      "id": "t12",
+      "label": "11",
+      "prompt": "H Dwi irri."
+    },
+    {
+      "id": "t13",
+      "label": "12",
+      "prompt": "G nawi atsarvu."
+    },
+    {
+      "id": "t14",
+      "label": "13",
+      "prompt": "H Iwi aachon."
+    },
+    {
+      "id": "t15",
+      "label": "14",
+      "prompt": "I Cwi naaongalaavu."
+    },
+    {
+      "id": "t16",
+      "label": "15",
+      "prompt": "na Bwi aarri."
+    },
+    {
+      "id": "t17",
+      "label": "16",
+      "prompt": "J Cwi irri."
+    },
+    {
+      "id": "t18",
+      "label": "17",
+      "prompt": "D Iwi aavaa."
+    },
+    {
+      "id": "t19",
+      "label": "18",
+      "prompt": "B nawi aawo."
+    },
+    {
+      "id": "t20",
+      "label": "19",
+      "prompt": "E Hwi aanyi."
+    },
+    {
+      "id": "t21",
+      "label": "20",
+      "prompt": "J iwi irri. B] Fill in the blanks."
+    },
+    {
+      "id": "t22",
+      "label": "1",
+      "prompt": "G iwi ."
+    },
+    {
+      "id": "t23",
+      "label": "2",
+      "prompt": "D Hwi ."
+    },
+    {
+      "id": "t24",
+      "label": "3",
+      "prompt": "Y Ewi ."
+    },
+    {
+      "id": "t25",
+      "label": "4",
+      "prompt": "C Tsimikwi ."
+    },
+    {
+      "id": "t26",
+      "label": "5",
+      "prompt": "Tsimik Fwi ."
     }
   ],
+  "round": "Senior",
+  "problem_number": "9",
   "pdf_url": "https://olimpicos.net/files/plo/PLO_2013_Q9.pdf",
   "solution_pdf_url": "https://olimpicos.net/files/plo/PLO_2013_S9.pdf"
 }

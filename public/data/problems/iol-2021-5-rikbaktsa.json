@@ -7,8 +7,6 @@
   "type": "rosetta",
   "difficulty": "Olympiad",
   "source_url": "https://olimpicos.net/iol/#2021",
-  "round": "Individual Contest",
-  "problem_number": "5",
   "intro": "Problem 5 (20 points). Here are some words in Rikbaktsa and their English translations: [ puru piksi [ mywak myzomo [ piwy",
   "corpus": {
     "sourceLabel": "Rikbaktsa",
@@ -95,9 +93,21 @@
     {
       "id": "t1",
       "label": "a",
-      "prompt": "Translate into English:                        (b) Translate into Rikbaktsa: • aharapyryk                                      • we will fall • mymyboro                                        • I bathed • uru                                             • yousg bit us [ • tsiksiwynaha                                            I will wait for them • • ikwak                                                   he will wait for them"
+      "prompt": "Translate into English:"
+    },
+    {
+      "id": "t2",
+      "label": "b",
+      "prompt": "Translate into Rikbaktsa:"
+    },
+    {
+      "id": "t3",
+      "label": "3",
+      "prompt": "• aharapyryk • we will fall • mymyboro • I bathed • uru • yousg bit us [ • tsiksiwynaha I will wait for them • • ikwak he will wait for them [ • ziksi I will hug youpl • he will hug youpl • yousg will leave"
     }
   ],
+  "round": "Individual Contest",
+  "problem_number": "5",
   "pdf_url": "https://olimpicos.net/files/iol/IOL_2021_Q1-5.pdf",
   "solution_pdf_url": "https://olimpicos.net/files/iol/IOL_2021_S1-5.pdf"
 }

@@ -5,11 +5,9 @@
   "year": 2021,
   "language": "Tawala",
   "type": "rosetta",
-  "difficulty": "Intermediate",
-  "source_url": "https://olimpicos.net/uklo/#2021",
-  "round": "Problems",
-  "problem_number": "5",
-  "intro": "Your name:\n\nThe UK Linguistics Olympiad 2021 Round 2\n\nProblem 5. Tawala (30 marks) Tawala is an Oceanic language spoken in Papua New Guinea by 10,000 people who live in hamlets and small villages on the East Cape peninsula.\n\nHere are some Tawala sentences and their translations. (Plural (pl) and singular (sg) are shown in the translation.)",
+  "difficulty": "Olympiad",
+  "source_url": "https://www.uklo.org/past-exam-papers/",
+  "intro": "Problem 5. Tawala (30 marks) Tawala is an Oceanic language spoken in Papua New Guinea by 10,000 people who live in hamlets and small villages on the East Cape peninsula.\n\nHere are some Tawala sentences and their translations. (Plural (pl) and singular (sg) are shown in the translation.)\n\nsettled children. swampy. end the distance will be long dirty.\n\nLanguage family: Austronesian, Oceanic | Author: Simi Hellsten | UKLO official level/mean score: Round 2 [19%]",
   "corpus": {
     "sourceLabel": "Tawala",
     "targetLabel": "English / Gloss",
@@ -114,10 +112,21 @@
   "tasks": [
     {
       "id": "t1",
-      "label": "1",
-      "prompt": "Solve the tasks in the Official Problem PDF and record your rules and translations here."
+      "label": "Q5",
+      "prompt": "1. Fill the gaps in the table in your answer booklet."
+    },
+    {
+      "id": "t2",
+      "label": "Q5",
+      "prompt": "2. Explain your solution in your answer booklet."
     }
   ],
-  "pdf_url": "https://olimpicos.net/files/uklo/UKLO_2021_2_Q5.pdf",
-  "solution_pdf_url": "https://olimpicos.net/files/uklo/UKLO_2021_2_S5.pdf"
+  "round": "R2 · Round 2",
+  "problem_number": "5",
+  "pdf_url": "https://www.uklo.org/wp-content/uploads/2022/05/2021_R2_5-Tawala.pdf",
+  "solution_pdf_url": "https://olimpicos.net/files/uklo/UKLO_2021_2_S5.pdf",
+  "solution": {
+    "notes": "Your name:\n\n         The UK Linguistics Olympiad 2021\n                              Round 2\n\nSolution and marking.\nScoring: (max 51)\n\n   •   Q5.1. (max 28)\n          o A-D: 1 for each correct item separated by +. (max 10)\n                   ▪ #A: accept sit for sit down\n                   ▪ #A: accept you(pl) .... your snake\n                   ▪ #B: accept stand up for stand – but not are standing\n                   ▪ #B: accept you(sg) ... you will...\n                   ▪ #C: accept baby for child.\n                   ▪ #D: accept down for to – but not will go for are going\n          o E-H: 1 for each completely correct word. No half marks. (max 18)\n                   ▪ ignore hyphens in the solution below.\n                   ▪ insist on correct order of words\n   •   Q5.2. Assign marks as shown in the explanation (max 23)\n          o Any solution which includes the correct information should be given marks,\n               regardless of organisation.\n\nYour name:\n\n       The UK Linguistics Olympiad 2021\n                                 Round 2\n\n     Tawala                                            English\n\nA    Apo onaduhuna babana motami igobu                 You (pl) will sit down + because + your (pl)\n                                                       snake is dirty.\n\n\n\nB    Inapa unatowolo apo unamae                        If + you (sg) stand, + you (sg) will stay/be\n                                                       staying.\n\n\n\nC    Tewela hidewadewa ma natum dewadewana             The children are (being) good + but + your\n                                                       (sg) child is (always) (being) good.\n\n\n\nD    Unenae nu tahaya daodaona                         You (sg) are going to the long path.\n\n\n\nE    Ginouli bigabiga-na o-danena-ya                   You (pl) steal a swampy thing.\n\n\n\nF    Inapa tahaya i-na-dao apo u-na-gobu               If the path is long, you (sg) will be dirty.\n\n\n\nG    Limi natu-na meme-na i-hilage ma ega hilhilage-   Limi’s settled child is dying but is not\n     na.                                               dead.\n\n\n\nH    Tewela daladala-hi ano-hi                         The crawling children have substance.\n\nYour name:\n\n         The UK Linguistics Olympiad 2021\n                                 Round 2\n\nCommentary\nHow to solve it.\nMost of the problem is fairly routine (e.g. the syntax and affixes). The main difficulty is the\nreduplication (doubling), which affects both verbs and equivalents of English adjectives, which we\ncan treat as verbs in Tawala. However, the key is to draw up a table of how the reduplicated forms of\nverbs behave. At the foot of this explanation is an example of such a table showing all the verbs in\nthe data classified according to whether they are reduplicated or not, and whether they have\nprefixes for the subject.\n\nExplanation and mark scheme\nNouns. 4 marks\n    •   Nouns are not marked for number. [1]\n    •   They can be marked for possessor with a suffix: [1]\n\n                                    2s      -m\n                                    3s      -na\n                                    2p      -mi\n                                    3p      -hi [1 if all correct]\n    •   Note that natu means son/daughter, so is always possessed; tewela means child more\n        generally, so is not possessed. [1]\n\nVerbs. 10 marks\n    •   All verbs fall into one of two [in reality more] categories:\n             o “active”, which here all have a sense of motion or activity: towolo stand, dala crawl,\n…",
+    "answers": {}
+  }
 }

@@ -7,8 +7,6 @@
   "type": "rosetta",
   "difficulty": "Advanced",
   "source_url": "https://olimpicos.net/aplo/#2025",
-  "round": "Problems",
-  "problem_number": "1",
   "intro": "Problem 1 (20 points). Here are some words in Misantla Totonac and their English trans- lations. The stressed syllable is indicated with an acute accent ( ́ ), e.g. a → á, i → í.\n\nka̰ːkčıːn puːlaqsɔ̰χ",
   "corpus": {
     "sourceLabel": "Misantla Totonac",
@@ -135,34 +133,66 @@
     {
       "id": "t2",
       "label": "1",
-      "prompt": "čḭːňǰu      very                      7.   maqɬtiːɬ           he took (it) from (him)"
+      "prompt": "čḭːňǰu      very"
     },
     {
       "id": "t3",
-      "label": "2",
-      "prompt": "čuču        he toasts (it)            8.   paqaȼa̰ɴqa̰ː you lose (it)"
+      "label": "7",
+      "prompt": "maqɬtiːɬ           he took (it) from (him)"
     },
     {
       "id": "t4",
-      "label": "3",
-      "prompt": "ȼama̰χ      scar                      9.   siksi              sweet (adjective)"
+      "label": "2",
+      "prompt": "čuču        he toasts (it)"
     },
     {
       "id": "t5",
-      "label": "4",
-      "prompt": "ȼḭ ya̰      you laughed          10.       skitiniːt          salsahuate"
+      "label": "8",
+      "prompt": "paqaȼa̰ɴqa̰ː you lose (it)"
     },
     {
       "id": "t6",
-      "label": "5",
-      "prompt": "ɬkukɔhɔɬ    it all burned        11.       špaːpiːnan         he sprays"
+      "label": "3",
+      "prompt": "ȼama̰χ      scar"
     },
     {
       "id": "t7",
+      "label": "9",
+      "prompt": "siksi              sweet (adjective)"
+    },
+    {
+      "id": "t8",
+      "label": "4",
+      "prompt": "ȼḭ ya̰      you laughed"
+    },
+    {
+      "id": "t9",
+      "label": "10",
+      "prompt": "skitiniːt          salsahuate"
+    },
+    {
+      "id": "t10",
+      "label": "5",
+      "prompt": "ɬkukɔhɔɬ    it all burned"
+    },
+    {
+      "id": "t11",
+      "label": "11",
+      "prompt": "špaːpiːnan         he sprays"
+    },
+    {
+      "id": "t12",
       "label": "6",
-      "prompt": "maːkiȼis    five                 12.       šya̰ːhkuš          hair of an ear of maize △ !     Misantla Totonac belongs to the Totonacan family. It is spoken by several hundred people in central Mexico. č ≈ ch in which, ǰ ≈ j in judge, ȼ = ts in cats, š ≈ sh in ship, ň = ny in canyon, y = y in yet, χ = ch in German Bach or j in Spanish jalapeño. ɬ is hissing sound produced without vocal cord vibration, similar to the English s (in sing) or sh (in ship), but with the tongue positioned"
+      "prompt": "maːkiȼis    five"
+    },
+    {
+      "id": "t13",
+      "label": "12",
+      "prompt": "šya̰ːhkuš          hair of an ear of maize"
     }
   ],
+  "round": "Problems",
+  "problem_number": "1",
   "pdf_url": "https://olimpicos.net/files/aplo/APLO_2025_Q1.pdf",
   "solution_pdf_url": "https://olimpicos.net/files/aplo/APLO_2025_S1.pdf"
 }

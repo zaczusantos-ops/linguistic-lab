@@ -7,9 +7,7 @@
   "type": "rosetta",
   "difficulty": "Olympiad",
   "source_url": "https://olimpicos.net/iol/#2009",
-  "round": "Individual Contest",
-  "problem_number": "1",
-  "intro": "score unless accompanied by an explanation.\n\nProblem #1 (20 points). The following are phrases in English and their translations into the Sulka language:",
+  "intro": "Problem #1 (20 points). The following are phrases in English and their translations into the Sulka language:",
   "corpus": {
     "sourceLabel": "Sulka",
     "targetLabel": "English / Gloss",
@@ -110,9 +108,21 @@
     {
       "id": "t1",
       "label": "a",
-      "prompt": "Translate into English:                                            (b) Translate into Sulka: a ksie a tgiang                                                       2 yams o ngaitegaap a korlotge                                               14 yams o ngausmia a ktiëk                                                   15 breadfruits o vuo a lo ktiëk hori orom a tgiang                                  20 betel nuts ! ! Sulka belongs to the East Papuan language family. It is spoken by approx. 3500 "
+      "prompt": "Translate into English:"
+    },
+    {
+      "id": "t2",
+      "label": "b",
+      "prompt": "Translate into Sulka:"
+    },
+    {
+      "id": "t3",
+      "label": "3",
+      "prompt": "a ksie a tgiang 2 yams o ngaitegaap a korlotge 14 yams o ngausmia a ktiëk 15 breadfruits o vuo a lo ktiëk hori orom a tgiang 20 betel nuts"
     }
   ],
+  "round": "Individual Contest",
+  "problem_number": "1",
   "pdf_url": "https://olimpicos.net/files/iol/IOL_2009_Q1-5.pdf",
   "solution_pdf_url": "https://olimpicos.net/files/iol/IOL_2009_S1-5.pdf"
 }

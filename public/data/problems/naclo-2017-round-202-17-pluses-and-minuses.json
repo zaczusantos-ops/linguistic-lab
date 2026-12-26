@@ -3,49 +3,86 @@
   "title": "Pluses and Minuses",
   "olympiad": "NACLO",
   "year": 2017,
-  "language": "Pluses and Minuses",
-  "type": "numerals",
+  "language": "Khakas",
+  "type": "rosetta",
   "difficulty": "Intermediate",
   "source_url": "https://olimpicos.net/naclo/#2017",
-  "round": "Problems",
-  "problem_number": "17",
   "intro": "The Khakas language is a Siberian Turkic language that is spoken by about 52,000 people in the southern Si- berian autonomous Russian republics of Khakassia and Tuva. It is normally written in Cyrillic, but has been transliterated here. The unfamiliar symbols are pronounced roughly as follows:  č is like the ch in ‘church’ (IPA [ʧ])  ğ is like the ch in ‘loch’ or German ‘Bach’, but voiced, as in Dutch (IPA [ɣ])  ŋ is like the ng in ‘sing’  y is like the vowel in ‘see’  ÿ is like the French vowel ‘u’ or German ‘ü’, pronounced like ‘ee’ but with the lips rounded  ɯ is a vowel pronounced like ‘urgh’, like ‘oo’ but with the lips spread  ö is somewhat like the first vowel in ‘colonel’ (IPA [ø]) Answer these questions in the Answer Sheets.",
   "corpus": {
-    "kind": "equations",
+    "sourceLabel": "Khakas",
+    "targetLabel": "English / Notes",
     "entries": [
       {
-        "id": "n-1",
-        "expression": "a. sygizniŋ piri + iki sygistig = sygizniŋ ÿzi"
-      },
-      {
-        "id": "n-2",
-        "expression": "b. čyti ÿstig + altɯnɯŋ piri = iki pÿdin pir ikilig"
-      },
-      {
-        "id": "n-3",
-        "expression": "c. iki toğɯstɯğ + toğɯznɯŋ piri = iki altɯlɯğ"
-      },
-      {
-        "id": "n-4",
-        "expression": "d. pys pystig + čytiniŋ piri = pir pÿdin pir čytilig"
-      },
-      {
-        "id": "n-5",
-        "expression": "e. čytiniŋ ikizi + iki pystig = 24/35"
-      },
-      {
-        "id": "n-6",
-        "expression": "f. altɯnɯŋ ikizi + toğɯznɯŋ piri = sygis on sygistig"
+        "id": "r-1",
+        "source": "(Q) Pluses and Minuses (1/2) [15 points]",
+        "target": ""
       }
     ]
   },
   "tasks": [
     {
       "id": "t1",
-      "label": "1",
-      "prompt": "Solve the tasks in the Official Problem PDF and record your rules and translations here."
+      "label": "Q1",
+      "prompt": "Given are arithmetic equations in the Khakas language written in transliteration. All numbers are given as fractions in which no numerator or denominator is greater than 20, and no denominator is equal to 1. All the numbers are positive. Rewrite the equations using numbers."
+    },
+    {
+      "id": "t2",
+      "label": "Q1.a",
+      "prompt": "sygizniŋ piri + iki sygistig = sygizniŋ ÿzi"
+    },
+    {
+      "id": "t3",
+      "label": "Q1.b",
+      "prompt": "čyti ÿstig + altɯnɯŋ piri = iki pÿdin pir ikilig"
+    },
+    {
+      "id": "t4",
+      "label": "Q1.c",
+      "prompt": "iki toğɯstɯğ + toğɯznɯŋ piri = iki altɯlɯğ"
+    },
+    {
+      "id": "t5",
+      "label": "Q1.d",
+      "prompt": "pys pystig + čytiniŋ piri = pir pÿdin pir čytilig"
+    },
+    {
+      "id": "t6",
+      "label": "Q1.e",
+      "prompt": "čytiniŋ ikizi + iki pystig = 24/35"
+    },
+    {
+      "id": "t7",
+      "label": "Q1.f",
+      "prompt": "altɯnɯŋ ikizi + toğɯznɯŋ piri = sygis on sygistig"
+    },
+    {
+      "id": "t8",
+      "label": "Q1.g",
+      "prompt": "pir törttig ‒ ÿs čybirgilig = pir onnɯğ a. b. c. d. e. f. g."
+    },
+    {
+      "id": "t9",
+      "label": "Q2",
+      "prompt": "Write the following numbers in Khakas:"
+    },
+    {
+      "id": "t10",
+      "label": "Q2.c",
+      "prompt": "23 a. b. c."
+    },
+    {
+      "id": "t11",
+      "label": "Q3",
+      "prompt": "What is the meaning of the Khakas word pÿdin?"
+    },
+    {
+      "id": "t12",
+      "label": "Q4",
+      "prompt": "Explain your answer."
     }
   ],
+  "round": "Problems",
+  "problem_number": "17",
   "pdf_url": "https://olimpicos.net/files/naclo/NACLO_2017_2_Q17.pdf",
   "solution_pdf_url": "https://olimpicos.net/files/naclo/NACLO_2017_2_S17.pdf"
 }

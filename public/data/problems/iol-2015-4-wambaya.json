@@ -7,8 +7,6 @@
   "type": "rosetta",
   "difficulty": "Olympiad",
   "source_url": "https://olimpicos.net/iol/#2015",
-  "round": "Individual Contest",
-  "problem_number": "4",
   "intro": "Problem 4 (20 points). Here are some sentences in Wambaya and their English transla- tions:",
   "corpus": {
     "sourceLabel": "Wambaya",
@@ -165,9 +163,11 @@
     {
       "id": "t13",
       "label": "28",
-      "prompt": "The girl saw you (sg.). △ !   The Wambaya language belongs to the West Barkly family. It is spoken by approx. 50 people in the Northern Territory, Australia. —Ksenia Gilyarova Individual Contest Problems"
+      "prompt": "The girl saw you (sg.)."
     }
   ],
+  "round": "Individual Contest",
+  "problem_number": "4",
   "pdf_url": "https://olimpicos.net/files/iol/IOL_2015_Q1-5.pdf",
   "solution_pdf_url": "https://olimpicos.net/files/iol/IOL_2015_S1-5.pdf"
 }

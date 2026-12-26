@@ -1,0 +1,173 @@
+{
+  "id": "uklo-archive-2014-r1-7-ilokano",
+  "title": "Ilokano",
+  "olympiad": "UKLO",
+  "year": 2014,
+  "language": "Ilokano",
+  "type": "rosetta",
+  "difficulty": "Advanced",
+  "source_url": "https://www.uklo.org/past-exam-papers/",
+  "intro": "2014\n\nIlokano is a member of the Austronesian language family, spoken by about 10 million people in the Philippines. The table below contains Ilokano verb forms and their English translations\n\nLanguage family: Austronesian, Malayo-Polynesian | Author: Bozhidar Bozhanov | UKLO official level/mean score: Intermediate / Advanced [21% // 31%]",
+  "corpus": {
+    "sourceLabel": "Ilokano",
+    "targetLabel": "English / Gloss",
+    "entries": [
+      {
+        "id": "r-1",
+        "source": "1. dinaldalusanda",
+        "target": "they were cleaning it"
+      },
+      {
+        "id": "r-2",
+        "source": "2. bimmasata",
+        "target": "we (with you) were reading"
+      },
+      {
+        "id": "r-3",
+        "source": "3. linablabaanyo",
+        "target": "you (pl.) were laundering it"
+      },
+      {
+        "id": "r-4",
+        "source": "4. gimmatingda",
+        "target": "they were shopping"
+      },
+      {
+        "id": "r-5",
+        "source": "5. dinalusanta ida",
+        "target": "we (with you) cleaned them"
+      },
+      {
+        "id": "r-6",
+        "source": "6. pinukkawyo ida",
+        "target": "you (pl.) called them"
+      },
+      {
+        "id": "r-7",
+        "source": "7. simmagadda",
+        "target": "they were sweeping"
+      },
+      {
+        "id": "r-8",
+        "source": "9. ginatgatingta ida",
+        "target": "we (with you) were buying them"
+      },
+      {
+        "id": "r-9",
+        "source": "10. pinunaanda",
+        "target": "they wiped it"
+      },
+      {
+        "id": "r-10",
+        "source": "11. timmakawta",
+        "target": "we (with you) were stealing"
+      },
+      {
+        "id": "r-11",
+        "source": "12. limmabakami",
+        "target": "we (with them) were laundering"
+      },
+      {
+        "id": "r-12",
+        "source": "13. dimmaluskayo",
+        "target": "you (pl.) were cleaning"
+      },
+      {
+        "id": "r-13",
+        "source": "14. tinakawmi",
+        "target": "we (with them) stole it"
+      }
+    ]
+  },
+  "tasks": [
+    {
+      "id": "t1",
+      "label": "Q7",
+      "prompt": "1 Translate into English:"
+    },
+    {
+      "id": "t2",
+      "label": "Q7.a",
+      "prompt": "binasayo"
+    },
+    {
+      "id": "t3",
+      "label": "Q7.b",
+      "prompt": "sinagsagadanta"
+    },
+    {
+      "id": "t4",
+      "label": "Q7.c",
+      "prompt": "pimmukkawkami"
+    },
+    {
+      "id": "t5",
+      "label": "Q7",
+      "prompt": "2 Translate into Ilokano:"
+    },
+    {
+      "id": "t6",
+      "label": "Q7.a",
+      "prompt": "they were stealing them"
+    },
+    {
+      "id": "t7",
+      "label": "Q7.b",
+      "prompt": "we (with them) laundered it"
+    },
+    {
+      "id": "t8",
+      "label": "Q7.c",
+      "prompt": "you (pl.) were wiping 2014"
+    },
+    {
+      "id": "t9",
+      "label": "Q7.7.1",
+      "prompt": "a. b. c."
+    },
+    {
+      "id": "t10",
+      "label": "Q7.7.2",
+      "prompt": "a. b. c. 2014"
+    },
+    {
+      "id": "t11",
+      "label": "Q7.5",
+      "prompt": "Ilokano (20 marks, 24 points) Assigning points: • 7.1 - 3 points each (with one mistake, e.g. stem or affix: 1 point) (total 9) • 7.2 - 5 points each (with one mistake: 3 points; with two mistakes: 1 point). Mistake = one morpheme wrong or missing (total 15)"
+    },
+    {
+      "id": "t12",
+      "label": "Q7.7.1",
+      "prompt": "a. you (pl.) read it [or: you read it]"
+    },
+    {
+      "id": "t13",
+      "label": "Q7.b",
+      "prompt": "we (with you) were sweeping it [or: ... it with you]"
+    },
+    {
+      "id": "t14",
+      "label": "Q7.c",
+      "prompt": "we (with them) were calling [or: ... calling with them]"
+    },
+    {
+      "id": "t15",
+      "label": "Q7.7.2",
+      "prompt": "a. tinaktakawda ida [= t(in)ak+takaw+da ida]"
+    },
+    {
+      "id": "t16",
+      "label": "Q7.b",
+      "prompt": "linabaanmi [= l(in)aba+an+mi]"
+    },
+    {
+      "id": "t17",
+      "label": "Q7.c",
+      "prompt": "pimmunakayo [= p(imm)una+kayo] Comments Ilokano verb forms are divided into three groups: • intransitive (with no direct object): -imm- is added in the root, after the first consonant. The subject is denoted by -ta (‘we (with you)’), -kami (‘we (with them)’), -kayo (‘you (pl.)) or -da (‘they); • transitive (with a direct object), translated with past simple: -in-, is added at the same place in the root. Verbs with “sanitary” semantics (cleaning, washing, etc) get the –an"
+    }
+  ],
+  "round": "R1 · Intermediate, Advanced",
+  "problem_number": "7",
+  "pdf_url": "https://www.uklo.org/wp-content/uploads/2022/08/2014.7-Ilokano.pdf",
+  "solution_pdf_url": "https://www.uklo.org/wp-content/uploads/2022/08/2014.7-Ilokano.pdf"
+}

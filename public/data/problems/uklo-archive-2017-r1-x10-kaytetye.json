@@ -1,0 +1,51 @@
+{
+  "id": "uklo-archive-2017-r1-x10-kaytetye",
+  "title": "Kaytetye",
+  "olympiad": "UKLO",
+  "year": 2017,
+  "language": "Kaytetye",
+  "type": "rosetta",
+  "difficulty": "Advanced",
+  "source_url": "https://www.uklo.org/past-exam-papers/",
+  "intro": "Problem 10. Kaytetye kinship The Kaytetye language is spoken in Nothern Australia by a dwindling number of speakers – only 145 were counted in 2006. This problem focuses on the language’s treatment of family relationships. Its pronouns distinguish singular (one person), dual (two people) and plural (more than two), and, as in English, three persons (first: I/we; second: you; third: he/she/it/they). Unlike English, however, the dual and plural pronouns, which refer to a group of people, also show the family relationships among the members of this group. (Every group is assumed to consist of family members.) For instance, the pronoun ayleme refers to a group of two people which includes the speaker, so we could translate it as ‘we two’; but these two people must be related according to precise rules which would allow one of them to be the other’s brother (for example) but not the other’s father. The rules only allow a single pronoun choice for any given group of people.\n\nTo help in talking about these relationships, we can call one member X, where X may be the speaker or the addressee (the person addressed), but need not be. This allows us to define the relationship of the other person to X, so ayleme means ‘a group of two people including the speaker and X’s …’ (where the dots allow ‘brother’ among many other possibilities). This classification yields nine dual pronouns, distinguished by three persons and three relationship-types.\n\nLanguage family: Pama-Nyungan | Author: Myfany Turpin | UKLO official level/mean score: Advanced_ [31%]",
+  "corpus": {
+    "sourceLabel": "Kaytetye",
+    "targetLabel": "English / Notes",
+    "entries": []
+  },
+  "tasks": [
+    {
+      "id": "t1",
+      "label": "Q.10.1",
+      "prompt": "Use the answer sheet to fill the empty cells (A-G) in the following table of forms and relationships. Most of the forms are built regularly. form person relationship ayleme 1 X’s sister aylake 1 X’s father A 1 X’s mother elweme 3 X’s father’s father mpwele 2 X’s father’s father’s brother’s son’s daughter B 3 X’s father mpwelake C X’s daughter (where X is a man)"
+    },
+    {
+      "id": "t2",
+      "label": "Q.10.2",
+      "prompt": "Plural pronouns follow similar rules. Use the answer sheet to fill gaps H-J in the next table. form person relationship aynangke 1 X’s brother’s son’s son atake 3 X’s father’s sister H 3 X’s father’s father’s father’s father atanthe 3 X’s mother I 1 X’s daughter (where X is a man) errwangke 2 X’s sister J 1 X’s spouse’s sister errwake 2 X’s father’s brother"
+    },
+    {
+      "id": "t3",
+      "label": "Q.10.3",
+      "prompt": "Explain the word structure (morphology) and meaning of the Kaytetye pronouns. Feel free to use diagrams or formulae. (This question will not be marked unless your scores for other questions put you in the top few.) Answer sheet for Problem 10. Kaytetye Q.10.1-2"
+    },
+    {
+      "id": "t4",
+      "label": "Q.10.3.A",
+      "prompt": "B. C. D."
+    },
+    {
+      "id": "t5",
+      "label": "Q.10.3.E",
+      "prompt": "F. G. H."
+    }
+  ],
+  "round": "R1 · Advanced",
+  "problem_number": "x10",
+  "pdf_url": "https://www.uklo.org/wp-content/uploads/2022/05/2017_10.-Kaytetye.pdf",
+  "solution_pdf_url": "https://www.uklo.org/wp-content/uploads/2022/05/2017_10.-Kaytetye.pdf",
+  "solution": {
+    "notes": "Your name:\n\nThe UK Linguistics Olympiad 2017\nSolution and marking.\nScoring (max 20 + 10)\n\n      Q.10.1-2: 2 points for each correct cell A-J. (max 20)\n           o ‘+’ separates morphemes, but (of course) is not expected in the answers.\n           o 1 point for one correct morpheme\n           o Ignore minor copying errors e.g. anthe ~ athe\n      Q.10.3. Don’t mark this question! It will be marked centrally as a tie-breaker for borderline candidates (max\n       10)\n           o 3 points for a good account of morphology\n           o 3 points for a good diagram of kinship\n           o 3 points for a good definition of the three kinship sets\n           o 1 point for overall clarity of presentation\n\nQ.10.1-2\n\n A. ayl+anthe            B. elw+ake                C. 2                     D. mpwel+anthe\n\n E. elw+ake              F. ayl+eme                G. mpwel+anthe           H. at+angke\n\n I. ayn+ake              J. ayn+anthe\n\nYour name:\n\nThe UK Linguistics Olympiad 2017\nCommentary\n\nMorphology\n\nThe full set of pronouns, distributed by person and ‘set’, is shown in this table.\n\n                      Set A                Set B                Set C                 morphology\n\n ‘we two’             ayleme               aylake               aylanthe              ayl-\n\n ‘they two’           elweme               elwake               elwanthe              elw-\n\n ‘you two’            mpwele               mpwelake             mpwelanthe            mpwel-\n\n ‘we plural’          aynangke             aynake               aynanthe              ayn-\n\n ‘they plural’        atangke              atake                atanthe               at-\n\n ‘you plural’         errwangke            errwake              errwanthe             errw-\n\n morphology           -eme/e/angke         -ake                 -anthe\n\nThe only irregularity is in Set A.\n\nSemantics\n\nThe three sets are based ultimately on the complex system of social divisions whereby each person is assigned\nautomatically to one of two ‘moieties’ (‘halves’ of society) and to one of two ‘generations’ so that\n\n        their moiety is the same as their father’s (but not their mother’s); they must marry someone from the other\n         moiety.\n        their generation is different from their father’s, but the same as their grandfather’s.\n\nHowever, to solve this problem a candidate doesn’t need to know about moieties and generations because the rules\ncan simply refer to the geometrical patterns in a genealogical diagram, like this (with triangles for males and circles\nfor females):\n\n\n\n     A\n\n     B\n                                               ?\n     C\n\n\n\n                                                   x\n\n\n\nThe sets can be defined in relation to this diagram:\n\n        A: X + Y, where X and Y are linked by an even number of paternal links (i.e. links with a triangle at the top)\n        B: X + Y, where X and Y are linked by an odd number of paternal links\n        C: other\n\nYour name:\n\nThe UK Linguistics Olympiad 2017\nFor information, the sets for the presented data are the following:\n\nDUAL PRONOUNS\n\n     form          person                              relationship            set\n ayleme            1         X’s sister                                    A\n aylake            1         X’s father                                    B\n                   1         X’s mother                                    C\n elweme            3         X’s father’s father                           A\n mpwele            2         X’s father’s father’s son’s daughter          A\n…",
+    "answers": {}
+  }
+}

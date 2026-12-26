@@ -7,9 +7,7 @@
   "type": "rosetta",
   "difficulty": "Intermediate",
   "source_url": "https://olimpicos.net/hklo/#2019",
-  "round": "Problems",
-  "problem_number": "6",
-  "intro": "Individual Contest Problems\n\nProblem 6 (20 points). Skolt Sami\n\nBelow are ten Skolt Sami sentences and their translations: Hint: Definiteness need not be considered in this problem.\n\n(1) Translate the following Skolt Sami sentences into English: (2) Translate the following English sentences into Skolt Sami: (3) Here’s a Skolt Sami word in its dictionary form: norddâd “to smash”, translate: (4) Please write down your observations about Skolt Sami language.",
+  "intro": "Individual Contest Problems\n\nProblem 6 (20 points). Skolt Sami\n\nBelow are ten Skolt Sami sentences and their translations: Hint: Definiteness need not be considered in this problem.",
   "corpus": {
     "sourceLabel": "Skolt Sámi",
     "targetLabel": "English / Gloss",
@@ -75,9 +73,76 @@
     {
       "id": "t1",
       "label": "1",
-      "prompt": "Solve the tasks in the Official Problem PDF and record your rules and translations here."
+      "prompt": "Translate the following Skolt Sami sentences into English:"
+    },
+    {
+      "id": "t2",
+      "label": "1",
+      "prompt": "sää´lt ta´nccem"
+    },
+    {
+      "id": "t3",
+      "label": "1.2",
+      "prompt": "lå´dd ää´rb kaauni smaa´ttivui´m"
+    },
+    {
+      "id": "t4",
+      "label": "1.3",
+      "prompt": "smä´tt poo´rdid täncc"
+    },
+    {
+      "id": "t5",
+      "label": "1.4",
+      "prompt": "õõ´ljid taancam"
+    },
+    {
+      "id": "t6",
+      "label": "2",
+      "prompt": "Translate the following English sentences into Skolt Sami:"
+    },
+    {
+      "id": "t7",
+      "label": "2.5",
+      "prompt": "A bird kicks salt."
+    },
+    {
+      "id": "t8",
+      "label": "2.6",
+      "prompt": "I found a table with a flake."
+    },
+    {
+      "id": "t9",
+      "label": "2.7",
+      "prompt": "A lizard stepped on the birds."
+    },
+    {
+      "id": "t10",
+      "label": "2.8",
+      "prompt": "I find a bird with a lizard."
+    },
+    {
+      "id": "t11",
+      "label": "3",
+      "prompt": "Here’s a Skolt Sami word in its dictionary form: norddâd “to smash”, translate:"
+    },
+    {
+      "id": "t12",
+      "label": "3.9",
+      "prompt": "I smashed the floors."
+    },
+    {
+      "id": "t13",
+      "label": "3.10",
+      "prompt": "The boys smash a lizard with a table."
+    },
+    {
+      "id": "t14",
+      "label": "4",
+      "prompt": "Please write down your observations about Skolt Sami language."
     }
   ],
+  "round": "Problems",
+  "problem_number": "6",
   "pdf_url": "https://olimpicos.net/files/hklo/HKLO_2019_Q6.pdf",
   "solution_pdf_url": "https://olimpicos.net/files/hklo/HKLO_2019_S6.pdf"
 }

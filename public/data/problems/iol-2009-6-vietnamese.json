@@ -7,121 +7,20 @@
   "type": "numerals",
   "difficulty": "Olympiad",
   "source_url": "https://olimpicos.net/iol/#2009",
-  "round": "Team Contest",
-  "problem_number": "6",
-  "intro": "Mathematical and Applied Linguistics Wroc!law (Poland), 26–31 July 2009 Team Contest Problem\n\nHere is a list of the 50 most frequent words of the Vietnamese language with their occurrences in a corpus (text collection) of one million words: Từ         Số        Từ        Số         Từ       Số         Từ        Số         Từ         Số 1       và      13076   11   được    6620    21   ông    4224    31   làm     3762   41    nước     3176 2       của     12313   12   người   6434    22   công   4210    32   đó      3724   42    thế      3166 3       một     10587   13   những   6065    23   như    4088    33   phải    3637   43    quốc     3139 4       có      10488   14   với     5396    24   cũng   4068    34   tôi     3484   44    tại      3105 5       là      10303   15   để      4984    25   về     4025    35   chính   3413   45    thể      3032 6       không    8451   16   ra      4881    26   ở      4005    36   năm     3360   46    nói      3007 7       cho      8387   17   con     4685    27   nhà    3942    37   đi      3290   47    trên     2991 8       các      8383   18   đến     4645    28   khi    3890    38   sẽ      3268   48    thì      2941 9       trong    8149   19   vào     4548    29   dân    3811    39   bị      3218   49    thành    2899 10       đã       7585   20   này     4403    30   lại    3806    40   từ      3195   50    nhưng    2895 Translate as much as you can from the first ten reading units of a Vietnamese course for advanced beginners given below. You will find all of the above words except five in the reading units. These words are highlighted in the texts.\n\nBài một. My Room Đây là phòng của tôi. 2 Trong phòng có nhiều đồ đạc. 3 Đây là bàn và ghế. 4 Trên bàn có một cái máy vi tính, một vài đĩa CD, một vài quyển sách, một cuốn từ điển Anh–Việt và rất nhiều bút. 5 Đây là giường của tôi. 6 Trên giường có gối, chăn và một cái điều khiển ti vi. 7 Kia là tủ quần áo của tôi. 8 Tôi có nhiều quần jean và áo thun. 9 Tôi không có nhiều áo sơ mi. 10 Dưới tủ là giày và dép. 11 Đây là điện thoại di động của tôi. 12 Điện thoại này rất mới và đẹp. 13 Kia là lò sưởi điện. 14 Trên tường phòng tôi có một cái máy lạnh và cái quạt máy và một…",
+  "intro": "Mathematical and Applied Linguistics Wroc!law (Poland), 26–31 July 2009 Team Contest Problem\n\nHere is a list of the 50 most frequent words of the Vietnamese language with their occurrences in a corpus (text collection) of one million words: Từ         Số        Từ        Số         Từ       Số         Từ        Số         Từ         Số 1       và      13076   11   được    6620    21   ông    4224    31   làm     3762   41    nước     3176 2       của     12313   12   người   6434    22   công   4210    32   đó      3724   42    thế      3166 3       một     10587   13   những   6065    23   như    4088    33   phải    3637   43    quốc     3139 4       có      10488   14   với     5396    24   cũng   4068    34   tôi     3484   44    tại      3105 5       là      10303   15   để      4984    25   về     4025    35   chính   3413   45    thể      3032 6       không    8451   16   ra      4881    26   ở      4005    36   năm     3360   46    nói      3007 7       cho      8387   17   con     4685    27   nhà    3942    37   đi      3290   47    trên     2991 8       các      8383   18   đến     4645    28   khi    3890    38   sẽ      3268   48    thì      2941 9       trong    8149   19   vào     4548    29   dân    3811    39   bị      3218   49    thành    2899 10       đã       7585   20   này     4403    30   lại    3806    40   từ      3195   50    nhưng    2895",
   "corpus": {
     "kind": "list",
-    "entries": [
-      {
-        "id": "n-1",
-        "expression": "phòng tôi có một cái máy lạnh và cái quạt máy và một tấm gương. 15 Phòng tôi có"
-      },
-      {
-        "id": "n-2",
-        "expression": "một cái ti vi nhỏ và một đầu đĩa DVD. 16 Đây là cái tủ lạnh của tôi. 17 Trong tủ"
-      },
-      {
-        "id": "n-3",
-        "expression": "lạnh có nhiều trái cây, nước ngọt và bia. 18 Trên tủ lạnh có nhiều ly cốc. 19 Phòng"
-      },
-      {
-        "id": "n-4",
-        "expression": "của tôi nhỏ, nhưng tôi rất thích nó."
-      },
-      {
-        "id": "n-5",
-        "expression": "Bài hai. Mr Nam Studies Korean at Hanoi University"
-      },
-      {
-        "id": "n-6",
-        "expression": "Anh Nam là sinh viên. 2 Anh ấy học tiếng Hàn ở trường Đại học Ngoại ngữ Hà Nội."
-      },
-      {
-        "id": "n-7",
-        "expression": "Sáng nay, anh Nam thức dậy lúc 6 giờ. 4 Anh ấy ăn sáng lúc 6 giờ 30 phút. 5 Anh ấy"
-      },
-      {
-        "id": "n-8",
-        "expression": "đến trường lúc 7 giờ. 6 Buổi sáng, anh Nam học Hội thoại tiếng Hàn. 7 Anh ấy học"
-      },
-      {
-        "id": "n-9",
-        "expression": "với một giáo sư người Hàn từ 7 giờ đến 10 giờ. 8 Lúc 10 giờ rưỡi, anh Nam đi gặp"
-      },
-      {
-        "id": "n-10",
-        "expression": "bạn. 9 Bạn anh ấy cũng là sinh viên ở trường đại học. 10 Buổi trưa, anh ấy và bạn"
-      },
-      {
-        "id": "n-11",
-        "expression": "ăn trưa ở căn tin trong trường Đại học. 11 Buổi chiều, anh Nam học từ 1 giờ rưỡi"
-      },
-      {
-        "id": "n-12",
-        "expression": "đến 4 giờ. 12 Sau đó, anh Nam đi uống cà phê với bạn. 13 Buổi tối anh Nam học"
-      },
-      {
-        "id": "n-13",
-        "expression": "tiếng Anh ở một trung tâm ngoại ngữ."
-      },
-      {
-        "id": "n-14",
-        "expression": "Bài ba. Mr Lee Comes to Vietnam"
-      },
-      {
-        "id": "n-15",
-        "expression": "Anh Lee đã đi Việt Nam hai lần, một lần để du lịch, một lần để học tiếng Việt."
-      },
-      {
-        "id": "n-16",
-        "expression": "Anh Lee đi Việt Nam lần đầu tiên vào năm 2003. 3 Anh ấy đã đi du lịch ở các thành"
-      },
-      {
-        "id": "n-17",
-        "expression": "phố lớn của Việt Nam: Hà Nội, TP. Hồ Chí Minh, Nha Trang, Đà Lạt. 4 Anh Lee đi"
-      },
-      {
-        "id": "n-18",
-        "expression": "Việt Nam lần thứ hai cách đây 6 tháng. 5 Lần này, anh Lee đã đi TP. Hồ Chí Minh"
-      },
-      {
-        "id": "n-19",
-        "expression": "để học tiếng Việt. 6 Ở đó, anh Lee đã gặp nhiều giáo viên và sinh viên Việt Nam."
-      },
-      {
-        "id": "n-20",
-        "expression": "Anh Lee thích nói tiếng Việt với sinh viên Việt Nam. 8 Ở TP. Hồ Chí Minh có"
-      },
-      {
-        "id": "n-21",
-        "expression": "nhiều người Hàn Quốc. 9 Họ làm việc ở công ty Hàn Quốc. 10 Ở trường đại học, anh"
-      },
-      {
-        "id": "n-22",
-        "expression": "Lee cũng gặp nhiều sinh viên Hàn Quốc. 11 Anh Lee rất thích TP. Hồ Chí Minh"
-      },
-      {
-        "id": "n-23",
-        "expression": "và rất thích tiếng Việt. 12 Anh Lee có nhiều bạn Việt Nam. 13 Họ không biết tiếng"
-      },
-      {
-        "id": "n-24",
-        "expression": "Hàn, vì vậy, anh Lee nói tiếng Việt với họ. 14 Bây giờ, anh Lee đã trở về Hàn Quốc,"
-      },
-      {
-        "id": "n-25",
-        "expression": "nhưng anh Lee muốn năm sau trở lại Việt Nam."
-      }
-    ]
+    "entries": []
   },
   "tasks": [
     {
       "id": "t1",
       "label": "1",
-      "prompt": "Solve the tasks in the Official Problem PDF and record your rules and translations here."
+      "prompt": "Translate as much as you can from the first ten reading units of a Vietnamese course for advanced beginners given below. You will find all of the above words except five in the reading units. These words are highlighted in the texts. Bài một. My Room Đây là phòng của tôi. 2 Trong phòng có nhiều đồ đạc. 3 Đây là bàn và ghế. 4 Trên bàn có một cái máy vi tính, một vài đĩa CD, một vài quyển sách, một cuốn từ điển Anh–Việt và rất nhiều bút. 5 Đây là giường của tôi. 6 Trên giường có gối, chăn và"
     }
   ],
+  "round": "Team Contest",
+  "problem_number": "6",
   "pdf_url": "https://olimpicos.net/files/iol/IOL_2009_Q6.pdf",
   "solution_pdf_url": "https://olimpicos.net/files/iol/IOL_2009_S6.pdf"
 }

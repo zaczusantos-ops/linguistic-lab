@@ -7,42 +7,37 @@
   "type": "rosetta",
   "difficulty": "Intermediate",
   "source_url": "https://olimpicos.net/naclo/#2012",
-  "round": "Problems",
-  "problem_number": "17",
-  "intro": "(20 points) When the Mongol Emperor Kublai Khan initiated the Yuan dynasty (1271–1368) in China, he commissioned Lama ´Gro-mgon Chos-rgyal ´Phags-paa to create a unified script to write all the major languages under his rule. Although the resulting system (now called ´Phags-pa) never caught on beyond official use, some classic Chinese texts survive in a ´Phags-pa version. The Băijiāxìng (Hundred Surnames) is a Song Dynasty (960–1279) poem listing over 400 classical Chinese family names. Although originally written in Chinese characters, during the Yuan dynasty this poem was written in ´Phags-pa characters as well. Pictured above are two consecutive pages of the Băijiāxìng Mĕnggŭwén (The Hundred Surnames in Mongol Script), from a 1340 manuscript. Below are twenty lines (9-28) from the Yuan-era Băijiāxìng, with some names missing. The two pages given on the previous page correspond to a portion of the poem below. Your task is to figure out which portion of",
+  "intro": "(20 points)\n\nWhen the Mongol Emperor Kublai Khan initiated the Yuan dynasty (1271–1368) in China, he commissioned Lama ´Gro-mgon Chos-rgyal ´Phags-paa to create a unified script to write all the major languages under his rule. Although the resulting system (now called ´Phags-pa) never caught on beyond official use, some classic Chinese texts survive in a ´Phags-pa version. The Băijiāxìng (Hundred Surnames) is a Song Dynasty (960–1279) poem listing over 400 classical Chinese family names. Although originally written in Chinese characters, during the Yuan dynasty this poem was written in ´Phags-pa characters as well. Pictured above are two consecutive pages of the Băijiāxìng Mĕnggŭwén (The Hundred Surnames in Mongol Script), from a 1340 manuscript.",
   "corpus": {
     "sourceLabel": "100 Surnames",
-    "targetLabel": "English / Gloss",
+    "targetLabel": "English / Notes",
     "entries": [
       {
         "id": "r-1",
-        "source": "YOUR NAME:",
-        "target": "REGISTRATION #"
-      },
-      {
-        "id": "r-2",
-        "source": "YOUR NAME:",
-        "target": "REGISTRATION #"
-      },
-      {
-        "id": "r-3",
-        "source": "YOUR NAME:",
-        "target": "REGISTRATION #"
-      },
-      {
-        "id": "r-4",
-        "source": "YOUR NAME:",
-        "target": "REGISTRATION #"
+        "source": "Q. 100 Surnames (1/4)",
+        "target": ""
       }
     ]
   },
   "tasks": [
     {
       "id": "t1",
-      "label": "1",
-      "prompt": "Solve the tasks in the Official Problem PDF and record your rules and translations here."
+      "label": "Q.100",
+      "prompt": "Surnames (2/4) Below are twenty lines (9-28) from the Yuan-era Băijiāxìng, with some names missing. The two pages given on the previous page correspond to a portion of the poem below. Your task is to figure out which portion of this poem the pages represent, and use this to figure out what the missing names must be. a b c d e f g h 9 Fi Lem Drxim Sĭa, Lue Ho Yi Thang"
+    },
+    {
+      "id": "t2",
+      "label": "Q.100",
+      "prompt": "Surnames (3/4) Q-1 Eighteen names are missing from the table on the previous page. Write them below. 13a 15f 19e 13g 15g 20b 14c 16g 20c 14e 17a 22c 15b 18b 23d"
+    },
+    {
+      "id": "t3",
+      "label": "Q.100",
+      "prompt": "Surnames (4/4) Q-3 How does the ´Phags-pa writing system work?"
     }
   ],
+  "round": "Problems",
+  "problem_number": "17",
   "pdf_url": "https://olimpicos.net/files/naclo/NACLO_2012_2_Q17.pdf",
   "solution_pdf_url": "https://olimpicos.net/files/naclo/NACLO_2012_2_S17.pdf"
 }

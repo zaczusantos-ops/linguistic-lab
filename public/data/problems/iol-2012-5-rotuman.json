@@ -7,9 +7,7 @@
   "type": "kibuzi",
   "difficulty": "Olympiad",
   "source_url": "https://olimpicos.net/iol/#2012",
-  "round": "Individual Contest",
-  "problem_number": "5",
-  "intro": "Individual Contest Problems\n\nProblem #5 (20 points). Here are some words and word combinations in Rotuman as well as their English translations: hül ha  . fu    to blow (of a hurricane)        poagpoga = palpala       covered with holes huli            to turn over                    puhra  . ki              to boil, to bubble up (a) Here are the Rotuman names of seven body parts as well as their English translations in arbitrary order. Determine the correct correspondences: ‘u‘u, isu, kia, leva, mafa, susu, huga breast, eye, arm/hand, hair, heart, neck, nose (b) Translate into English: tiro, poga (noun), huag lala, ha",
+  "intro": "Individual Contest Problems\n\nProblem #5 (20 points). Here are some words and word combinations in Rotuman as well as their English translations: hül ha  . fu    to blow (of a hurricane)        poagpoga = palpala       covered with holes huli            to turn over                    puhra  . ki              to boil, to bubble up (a) Here are the Rotuman names of seven body parts as well as their English translations in arbitrary order. Determine the correct correspondences: ‘u‘u, isu, kia, leva, mafa, susu, huga breast, eye, arm/hand, hair, heart, neck, nose",
   "corpus": {
     "sourceLabel": "Rotuman",
     "targetLabel": "Translations (Scrambled)",
@@ -129,10 +127,6 @@
       {
         "id": "s-29",
         "text": "to‘a"
-      },
-      {
-        "id": "s-30",
-        "text": "!"
       }
     ],
     "targetItems": [
@@ -280,21 +274,28 @@
         "id": "t-29",
         "label": "C",
         "text": "hero"
-      },
-      {
-        "id": "t-30",
-        "label": "D",
-        "text": "Rotuman belongs to the Austronesian family. It is spoken by approx. 9000 people in Fiji."
       }
     ]
   },
   "tasks": [
     {
       "id": "t1",
-      "label": "1",
-      "prompt": "Solve the tasks in the Official Problem PDF and record your rules and translations here."
+      "label": "b",
+      "prompt": "Translate into English: tiro, poga (noun), huag lala, ha . f puhra . ki, maf pogi = maf pala."
+    },
+    {
+      "id": "t2",
+      "label": "c",
+      "prompt": "Translate into Rotuman: round; to cut copra; curly hair; sticky; to flash; rubbish."
+    },
+    {
+      "id": "t3",
+      "label": "d",
+      "prompt": "Using the material given above you cannot translate ‘word’ and ‘to exhaust’ into Rotu- man with certainty. What would the theoretically possible translations of these words into Rotuman be?"
     }
   ],
+  "round": "Individual Contest",
+  "problem_number": "5",
   "pdf_url": "https://olimpicos.net/files/iol/IOL_2012_Q1-5.pdf",
   "solution_pdf_url": "https://olimpicos.net/files/iol/IOL_2012_S1-5.pdf"
 }

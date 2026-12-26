@@ -7,72 +7,15 @@
   "type": "rosetta",
   "difficulty": "Advanced",
   "source_url": "https://olimpicos.net/plo/#2019",
-  "round": "Junior and Senior",
-  "problem_number": "4",
-  "intro": "Have you ever wondered about how language might be represented in our brain? Recent work done at the University of California, Berkeley found that words with similar meanings or connotations seem to be represented in similar regions of the brain (called “voxels” which are like two-dimensional “pixels” but in three dimensions), in the form of high activity in those regions when those words are processsed. Given below are some words some brain activity patterns in five distinct voxels. Word       Voxel 1   Voxel 2   Voxel 3    Voxel 4   Voxel 5 insult      low       high       high       low         high illusion     (1)       (2)       low        (3)         (4) murder       low        (5)        (6)       low         (7) blood       high      high        (8)       (9)         (10) helpful     (11)       (12)      high       (13)        (14)",
+  "intro": "Have you ever wondered about how language might be represented in our brain? Recent work done at the University of California, Berkeley found that words with similar meanings or connotations seem to be represented in similar regions of the brain (called “voxels” which are like two-dimensional “pixels” but in three dimensions), in the form of high activity in those regions when those words are processsed. Given below are some words some brain activity patterns in five distinct voxels. Word       Voxel 1   Voxel 2   Voxel 3    Voxel 4   Voxel 5 insult      low       high       high       low         high illusion     (1)       (2)       low        (3)         (4) murder       low        (5)        (6)       low         (7) blood       high      high        (8)       (9)         (10) helpful     (11)       (12)      high       (13)        (14) belief      (15)       (16)      low        (17)        (18)",
   "corpus": {
     "sourceLabel": "Semantic Atlas",
-    "targetLabel": "English / Notes",
+    "targetLabel": "English / Gloss",
     "entries": [
       {
         "id": "r-1",
-        "source": "Problem 6: Semantic Atlas                                                         (13 marks)",
-        "target": ""
-      },
-      {
-        "id": "r-2",
-        "source": "(A)       high      high       high       low         low",
-        "target": ""
-      },
-      {
-        "id": "r-3",
-        "source": "(B)       low       high       low       high         low",
-        "target": ""
-      },
-      {
-        "id": "r-4",
-        "source": "(C)       high      high       low       high         low",
-        "target": ""
-      },
-      {
-        "id": "r-5",
-        "source": "(D)       low       high       high      high         high",
-        "target": ""
-      },
-      {
-        "id": "r-6",
-        "source": "(E)       high       low       low        low         low",
-        "target": ""
-      },
-      {
-        "id": "r-7",
-        "source": "(F)       high       low       low       high         low",
-        "target": ""
-      },
-      {
-        "id": "r-8",
-        "source": "(G)       low       high       low        low         high",
-        "target": ""
-      },
-      {
-        "id": "r-9",
-        "source": "(H)       low        low       low        low         high",
-        "target": ""
-      },
-      {
-        "id": "r-10",
-        "source": "(I)       low        low       high       low         high",
-        "target": ""
-      },
-      {
-        "id": "r-11",
-        "source": "(J)       high       low       high       low         low",
-        "target": ""
-      },
-      {
-        "id": "r-12",
-        "source": "belief      (15)       (16)      low        (17)        (18)",
-        "target": ""
+        "source": "Problem 6: Semantic Atlas",
+        "target": "(13 marks)"
       }
     ]
   },
@@ -80,8 +23,15 @@
     {
       "id": "t1",
       "label": "1",
-      "prompt": "Assignment 1: (8 marks) Match words from the following list to the appropriate spaces labelled (A)–(J) above: fracture, stripes, depression, philosophy, torture, cut (wound/injury), eyes, love, war film, telephone Assignment 2: (5 marks) Fill in the spaces numbered (1)–(18) above. – Abhishek Dedhe"
+      "prompt": "(8 marks) Match words from the following list to the appropriate spaces labelled (A)–(J) above: fracture, stripes, depression, philosophy, torture, cut (wound/injury), eyes, love, war film, telephone"
+    },
+    {
+      "id": "t2",
+      "label": "2",
+      "prompt": "(5 marks) Fill in the spaces numbered (1)–(18) above. – Abhishek Dedhe"
     }
   ],
+  "round": "Junior and Senior",
+  "problem_number": "4",
   "pdf_url": "https://olimpicos.net/files/plo/PLO_2019_Q4.pdf"
 }

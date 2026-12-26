@@ -7,32 +7,47 @@
   "type": "rosetta",
   "difficulty": "Intermediate",
   "source_url": "https://olimpicos.net/naclo/#2025",
-  "round": "Problems",
-  "problem_number": "11",
-  "intro": "In artificial intelligence, it is common to represent a word with a vector — that is, a list of numbers. For example, the word wandered might be represented with the vector shown below: How can we make sense of this vector? One approach is to use something called a classifier, which takes in a vector and determines whether that vector belongs to a particular category. As a starting example, we will consider a classifier that makes the following decisions: Words that are labeled YES by the classifier: wandered, thought, noticed, cheered Words that are labeled NO by the classifier: wandering, thinking, noticing, cheering, wanders, thinks, notices, cheers K1. What is the category of words that receive a label of YES from this classifier? Let's take a closer look at how the classifier makes its decisions. The classifier is defined by another vector that we will call w. For our example, w looks like this: A classifier uses its vector w to make a decision as follows:",
+  "intro": "In artificial intelligence, it is common to represent a word with a vector — that is, a list of numbers. For example, the word wandered might be represented with the vector shown below: How can we make sense of this vector? One approach is to use something called a classifier, which takes in a vector and determines whether that vector belongs to a particular category. As a starting example, we will consider a classifier that makes the following decisions: Words that are labeled YES by the classifier: wandered, thought, noticed, cheered Words that are labeled NO by the classifier: wandering, thinking, noticing, cheering, wanders, thinks, notices, cheers",
   "corpus": {
     "sourceLabel": "Going By the Numbers",
-    "targetLabel": "English / Gloss",
+    "targetLabel": "English / Notes",
     "entries": [
       {
         "id": "r-1",
-        "source": "Classifier...",
-        "target": "Returns YES for words that are likely in the context..."
-      },
-      {
-        "id": "r-2",
-        "source": "w1",
-        "target": "I found these _______"
+        "source": "(K) Going By the Numbers (1/4) [15 Points]",
+        "target": ""
       }
     ]
   },
   "tasks": [
     {
       "id": "t1",
-      "label": "1",
-      "prompt": "Solve the tasks in the Official Problem PDF and record your rules and translations here."
+      "label": "K1",
+      "prompt": "What is the category of words that receive a label of YES from this classifier? Let's take a closer look at how the classifier makes its decisions. The classifier is defined by another vector that we will call w. For our example, w looks like this: A classifier uses its vector w to make a decision as follows: If w · word > 0, say YES. Otherwise, say NO. The dot inside \"w · word\" stands for an operation that takes in two vectors and returns a single number. It's"
+    },
+    {
+      "id": "t2",
+      "label": "3",
+      "prompt": ", plus the second number of the first vector (-2) times the second number of the second vector (1), plus the third number of the first vector (0) times the third number of the second vector (-1), which gives the number 1 (if the vectors were longer than 3 numbers, we would keep going until we had used up all the numbers in the vectors). Since 1 is greater than 0, the classifier would say YES. On the last page of this problem, we have listed word vectors for 22 words (alligators through visited). These"
+    },
+    {
+      "id": "t3",
+      "label": "K2",
+      "prompt": "What is w4 · squirrel? Your answer should be a single number: Your task will now be to figure out what type of information each of these nine classifiers (w1 through w9) focuses on. But before we get into that, we should say a little more about where our word vectors came from. These vectors were produced by a computer system that was trained to predict the next word in a piece of text. For example, given the input the books on the ____, it should try to guess what word could go"
+    },
+    {
+      "id": "t4",
+      "label": "K3",
+      "prompt": "Fill in the blanks (a) - (h) in the table below. Notes: - In many cases, there are multiple possible answers. You only need to provide one. - Each classifier (w1 through w9) will be used exactly once. - When providing potential contexts (in the right column), you should focus on which types of words are most likely, rather than which ones are possible. For instance, for w1, the provided context of I found these ____ is most likely to be followed by a plural noun (which is the correct category that"
+    },
+    {
+      "id": "t5",
+      "label": "K4",
+      "prompt": "Below are the vectors for a few more words. For each one, provide a single word that the vector could potentially stand for, assuming that these vectors can also be correctly classified by w1 through w9. There might be multiple right answers; you only need to provide one. Write one word in each blank: Image credit, alligator on page (2/4): Wikimedia Commons, https://commons.wikimedia.org/wiki/ File:Alligator_(PSF).svg"
     }
   ],
+  "round": "Problems",
+  "problem_number": "11",
   "pdf_url": "https://olimpicos.net/files/naclo/NACLO_2025_2_Q11.pdf",
   "solution_pdf_url": "https://olimpicos.net/files/naclo/NACLO_2025_2_S11.pdf"
 }

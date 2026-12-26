@@ -7,9 +7,7 @@
   "type": "rosetta",
   "difficulty": "Intermediate",
   "source_url": "https://olimpicos.net/naclo/#2020",
-  "round": "Problems",
-  "problem_number": "11",
-  "intro": "Below is a famous Miao folk tale, “The Pimpled Toad who was Wise,” written in the Large Flowery Miao language, which is spoken by about 300,000 people in Weining Autonomous County, Guizhou, China. Large Flowery Miao is generally written in two different scripts: the Pollard script, created in 1904 by the English missionary Samuel Pollard, as well as Miao Pinyin, which uses Roman script. Below is the Pollard script ver- sion.                                       ,  .      .  .",
+  "intro": "Below is a famous Miao folk tale, “The Pimpled Toad who was Wise,” written in the Large Flowery Miao language, which is spoken by about 300,000 people in Weining Autonomous County, Guizhou, China. Large Flowery Miao is generally written in two different scripts: the Pollard script, created in 1904 by the English missionary Samuel Pollard, as well as Miao Pinyin, which uses Roman script. Below is the Pollard script ver- sion.                                       ,  .      .  .           ",
   "corpus": {
     "sourceLabel": "The Pimpled Toad",
     "targetLabel": "English / Gloss",
@@ -38,66 +36,28 @@
         "id": "r-5",
         "source": "H. ⁿzā 7 drài 8 táo gū ⁿghãi",
         "target": "Q. lái 17 lái á-ⁿtú bào áo"
-      },
-      {
-        "id": "r-6",
-        "source": "Missing Miao Pinyin",
-        "target": "English"
-      },
-      {
-        "id": "r-7",
-        "source": "Missing Miao Pinyin",
-        "target": "English"
-      },
-      {
-        "id": "r-8",
-        "source": "1",
-        "target": "10"
-      },
-      {
-        "id": "r-9",
-        "source": "2",
-        "target": "11"
-      },
-      {
-        "id": "r-10",
-        "source": "3",
-        "target": "12"
-      },
-      {
-        "id": "r-11",
-        "source": "4",
-        "target": "13"
-      },
-      {
-        "id": "r-12",
-        "source": "5",
-        "target": "14"
-      },
-      {
-        "id": "r-13",
-        "source": "6",
-        "target": "15"
-      },
-      {
-        "id": "r-14",
-        "source": "7",
-        "target": "16"
-      },
-      {
-        "id": "r-15",
-        "source": "8",
-        "target": "17"
       }
     ]
   },
   "tasks": [
     {
       "id": "t1",
-      "label": "1",
-      "prompt": "Solve the tasks in the Official Problem PDF and record your rules and translations here."
+      "label": "K1",
+      "prompt": "Restore the missing blanks, and translate each of the missing sections into English. Missing Miao Pinyin English Missing Miao Pinyin English 1 10 2 11 3 12 4 13 5 14 6 15"
+    },
+    {
+      "id": "t2",
+      "label": "K2",
+      "prompt": "Write the following line from another Miao story in Pollard script. If there are multiple ways to write a word, any choice is acceptable. nỳ hì, á bõ lào jỳ yā xāo jỳ tá ghái ndrìh. (‘They said, “Old woman, you must look after your chicken carefully.”’)"
+    },
+    {
+      "id": "t3",
+      "label": "K3",
+      "prompt": "Describe your observations on the structure of Pollard script and Large Flowery Miao grammar."
     }
   ],
+  "round": "Problems",
+  "problem_number": "11",
   "pdf_url": "https://olimpicos.net/files/naclo/NACLO_2020_2_Q11.pdf",
   "solution_pdf_url": "https://olimpicos.net/files/naclo/NACLO_2020_2_S11.pdf"
 }

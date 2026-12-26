@@ -1,0 +1,208 @@
+{
+  "id": "uklo-archive-2014-r2-3-yidiny",
+  "title": "Yidiny",
+  "olympiad": "UKLO",
+  "year": 2014,
+  "language": "Yidiny",
+  "type": "rosetta",
+  "difficulty": "Olympiad",
+  "source_url": "https://www.uklo.org/past-exam-papers/",
+  "intro": "2014 R2\n\nYidiny is the language of people whose ancestral lands are in the rain forest country of north eastern Queensland, Australia. It is almost extinct, with only 150 native speakers recorded in the 2006 census. Here are some Yidiny sentences recorded from mother tongue (or first language) speakers of this language.\n\nLanguage family: Pama-Nyungan | Author: Mary Laughren | UKLO official level/mean score: Round 2 [47%]",
+  "corpus": {
+    "sourceLabel": "Yidiny",
+    "targetLabel": "Notes",
+    "entries": [
+      {
+        "id": "r-1",
+        "source": "Learning Yidiny (15 marks)",
+        "target": ""
+      }
+    ]
+  },
+  "tasks": [
+    {
+      "id": "t1",
+      "label": "1",
+      "prompt": "Nganji jarral dunggul guluguluugu. We set up a fish-trap for black bream."
+    },
+    {
+      "id": "t2",
+      "label": "2",
+      "prompt": "Nganjiiny bamaal gugaal mayiigu The people called us for food."
+    },
+    {
+      "id": "t3",
+      "label": "3",
+      "prompt": "Wanjiirr nyuniinda mayi? How much food have you got?"
+    },
+    {
+      "id": "t4",
+      "label": "4",
+      "prompt": "Ngayu banjaar gabay. I followed the road."
+    },
+    {
+      "id": "t5",
+      "label": "5",
+      "prompt": "Ngayu biwuuda minya jaban bagaal. I speared an eel with a fish-spear."
+    },
+    {
+      "id": "t6",
+      "label": "6",
+      "prompt": "Nganji dugur balgaal jirrgaada. We made a hut with grass."
+    },
+    {
+      "id": "t7",
+      "label": "7",
+      "prompt": "Nganyany jina banggaaldu The axe happened to cut my foot. gundaajinyu."
+    },
+    {
+      "id": "t8",
+      "label": "8",
+      "prompt": "Ngayu waguuja banggaalda gundaal. I cut the man with an axe."
+    },
+    {
+      "id": "t9",
+      "label": "9",
+      "prompt": "Nganyany wagujanggu banggaalda The man cut me with an axe. gundaal."
+    },
+    {
+      "id": "t10",
+      "label": "10",
+      "prompt": "Nyundu gana nganda guman wiwin. You just give me one."
+    },
+    {
+      "id": "t11",
+      "label": "11",
+      "prompt": "Ngayu nyuniny wawaal. I saw you."
+    },
+    {
+      "id": "t12",
+      "label": "12",
+      "prompt": "Nganyany bamaal wawaal. A person saw me."
+    },
+    {
+      "id": "t13",
+      "label": "13",
+      "prompt": "Ngayu bama wawaajinyu jambuul. I happened to see two people."
+    },
+    {
+      "id": "t14",
+      "label": "14",
+      "prompt": "Minyaagu yingu gadang jabaangu. This (one) is coming for eels."
+    },
+    {
+      "id": "t15",
+      "label": "15",
+      "prompt": "Ngayu bama bunya barrgandanyu. I passed the woman by."
+    },
+    {
+      "id": "t16",
+      "label": "16",
+      "prompt": "Nganyany bamaal bunyaang The woman passed me by. barrgandanyu."
+    },
+    {
+      "id": "t17",
+      "label": "17",
+      "prompt": "Ngungu bunya gabaanja janaany. That woman was standing on the road."
+    },
+    {
+      "id": "t18",
+      "label": "18",
+      "prompt": "Nganjiinda jaja ngunjuung That woman showed us the baby. ngurrangurraal bunyaang."
+    },
+    {
+      "id": "t19",
+      "label": "19",
+      "prompt": "Waguuja dungu bunyaang jinaa The woman kicked the man in the head. baraal."
+    },
+    {
+      "id": "t20",
+      "label": "20",
+      "prompt": "Bunya wagujanda dunguu jinaa The woman happened to kick the man in baraajinyu. the head."
+    },
+    {
+      "id": "t21",
+      "label": "21",
+      "prompt": "Ngayu bama mandii baraal. I punched the person. 2014 R2 The sentences (a-l) below were spoken by a person who was trying to learn Yidiny as a second language. This speaker makes grammatical mistakes, as in the following sentences, each of which bears an asterisk (*) to show that it is ungrammatical. In each case just one word is wrong."
+    },
+    {
+      "id": "t22",
+      "label": "21.a",
+      "prompt": "*Nyuniny gabay mijil. You are blocking the road."
+    },
+    {
+      "id": "t23",
+      "label": "21.b",
+      "prompt": "*Ngayu nyuniny jina banggaaldu I cut your foot with an axe. gundaal."
+    },
+    {
+      "id": "t24",
+      "label": "21.c",
+      "prompt": "*Nganjiiny bama bunyaang wawaal. The woman saw us."
+    },
+    {
+      "id": "t25",
+      "label": "21.d",
+      "prompt": "*Wanjiirr ngayu minya? How much meat do I have?"
+    },
+    {
+      "id": "t26",
+      "label": "21.e",
+      "prompt": "*Bamaal waguuja gabaanja janaany. The man was standing on the road."
+    },
+    {
+      "id": "t27",
+      "label": "21.f",
+      "prompt": "*Nganji ngungu guluguluugu bagaal. We speared that black bream."
+    },
+    {
+      "id": "t28",
+      "label": "21.g",
+      "prompt": "*Bama ngungu dugur balgaal A person made that hut near the road. gabaanja."
+    },
+    {
+      "id": "t29",
+      "label": "21.h",
+      "prompt": "*Nganjiiny ngungu mayi wiwin. Give us that food."
+    },
+    {
+      "id": "t30",
+      "label": "21.i",
+      "prompt": "*Nyundu bama bunya mandi bagaal You stabbed the woman's hand with a biwuudu. fishing-spear."
+    },
+    {
+      "id": "t31",
+      "label": "21.j",
+      "prompt": "*Nyundu jina bagaajinyu biwuudu. You happened to get stabbed in the foot by a fishing-spear."
+    },
+    {
+      "id": "t32",
+      "label": "21.k",
+      "prompt": "*Nganji jaja dunguu wawaal. We saw the child's head."
+    },
+    {
+      "id": "t33",
+      "label": "21.l",
+      "prompt": "*Ngayu ngungu bunyaang mandii I punched that woman. baraal."
+    },
+    {
+      "id": "t34",
+      "label": "Q3",
+      "prompt": "Your job is to locate the ungrammatical word in each sentence. Copy it into the appropriate column of the table in the answer sheet, and then write the correct form of the word in the column to the right of the incorrect word form. (Don't worry about the Yidiny word order.) 2014 R2"
+    },
+    {
+      "id": "t35",
+      "label": "Q3.3",
+      "prompt": "Sentence Incorrect word Corrected word (a) (b) (c) (d) (e) (f) (g) (h) (i) (j) (k) (l) 2014 R2 Learning Yidiny (15 marks) POINTS: 1 each (total 24). No partial marks but ignore typos in copied 'incorrect word'"
+    },
+    {
+      "id": "t36",
+      "label": "Q3.3",
+      "prompt": "Sentence Incorrect word Corrected word"
+    }
+  ],
+  "round": "R2 · Round 2",
+  "problem_number": "3",
+  "pdf_url": "https://www.uklo.org/wp-content/uploads/2022/08/2014r2.3-Yidiny.pdf",
+  "solution_pdf_url": "https://www.uklo.org/wp-content/uploads/2022/08/2014r2.3-Yidiny.pdf"
+}

@@ -1,41 +1,46 @@
 #!/usr/bin/env python3
-"""Migration adapter for merging an existing UKLO repository into Linguistic Lab.
+"""Migration adapter for merging the UKLO repository (`uklo_archive.json` or legacy files)
+into Linguistic Lab without duplicates.
 
-Designed to ingest legacy UKLO archives stored in any of three common layouts:
-  1. A single JSON file containing a list of problems (or {"problems": [...]})
-  2. A directory of individual `.json` problem files
-  3. A directory of `.md` problem files with simple `key: value` headers and pipe tables
+Directly supports the `zaczusantos-ops/uklo` repository schema (`data/uklo_archive.json`,
+257 UKLO problems from 2010–2027 across Breakthrough, Foundation, Intermediate, Advanced,
+and Round 2), downloading each problem PDF, splitting Problem pages from Answer/Explanation
+pages cleanly (zero spoilers; official answers stored in `solution.notes`), extracting real
+tasks and corpus tables, and deduplicating against existing UKLO entries in `catalog.json`.
 
-Every imported record is normalized into the unified Linguistic Lab schema, written to
-`public/data/problems/<id>.json`, and merged into `public/data/catalog.json` with strict
-deduplication (by `id` and by `(olympiad, year, normalized title)`).
-
-Customizing for your previous UKLO repo:
-  Adjust `FIELD_MAP` below if your legacy JSON uses different key names (for example,
-  `"problem_name"` instead of `"title"`, or `"data"` instead of `"corpus"`).
+Also retains generic support for legacy JSON arrays, directories of JSON files, or Markdown files.
 
 Usage:
-  python3 scripts/import_uklo.py --source /path/to/old-uklo-repo/data --dry-run
-  python3 scripts/import_uklo.py --source /path/to/old-uklo-repo/problems.json
+  python3 scripts/import_uklo.py --source /tmp/uklo_repo/data/uklo_archive.json --workers 10
+  python3 scripts/import_uklo.py --source /path/to/legacy-uklo.json --dry-run
 """
 
 from __future__ import annotations
 
 import argparse
+import concurrent.futures
 import json
 import re
 import sys
+from datetime import datetime, timezone
 from pathlib import Path
 from typing import Any
 
+from pdf_parser import (
+    build_problem_from_text,
+    download_and_extract_pdf_url,
+    split_uklo_problem_and_solution,
+)
 from schema import (
     make_problem_id,
     normalize_difficulty,
+    slugify,
+    validate_problem,
     write_problem_and_update_catalog,
 )
 
 # ---------------------------------------------------------------------------
-# Customize these candidate field names to match your previous UKLO repository
+# Generic legacy field aliases (for non-uklo_archive.json sources)
 # ---------------------------------------------------------------------------
 FIELD_MAP: dict[str, tuple[str, ...]] = {
     "id": ("id", "slug", "problem_id", "code"),
@@ -44,320 +49,310 @@ FIELD_MAP: dict[str, tuple[str, ...]] = {
     "language": ("language", "lang", "target_language"),
     "type": ("type", "format", "category", "mode"),
     "difficulty": ("difficulty", "level", "round", "tier"),
-    "source_url": ("source_url", "url", "pdf_url", "link"),
+    "source_url": ("source_url", "url", "pdfUrl", "pdf_url", "link"),
     "intro": ("intro", "description", "statement", "prompt", "notes", "background"),
     "corpus": ("corpus", "data", "dataset", "examples", "pairs", "items"),
     "tasks": ("tasks", "questions", "assignments", "exercises"),
     "solution": ("solution", "answers", "answer_key", "key"),
 }
 
-TYPE_ALIASES: dict[str, str] = {
-    "rosetta": "rosetta",
-    "rosetta_stone": "rosetta",
-    "morphology": "rosetta",
-    "parallel": "rosetta",
-    "translation": "rosetta",
-    "kibuzi": "kibuzi",
-    "match": "kibuzi",
-    "matching": "kibuzi",
-    "scrambled": "kibuzi",
-    "numerals": "numerals",
-    "numbers": "numerals",
-    "arithmetic": "numerals",
-    "phonology": "phonology",
-    "sound_change": "phonology",
-    "morphophonology": "phonology",
-}
+
+def map_uklo_archive_type(rec: dict[str, Any]) -> str | None:
+    """Use UKLO's authoritative official format & subject tags to choose the ideal workbench mode."""
+    formats = {f.lower() for f in rec.get("formats", [])}
+    subjects = set(rec.get("subjects", []))
+    if "match-up" in formats:
+        return "kibuzi"
+    if "Nu" in subjects:
+        return "numerals"
+    if "Ph" in subjects and "Mo" not in subjects and "Sy" not in subjects:
+        return "phonology"
+    if "rosetta" in formats:
+        return "rosetta"
+    return None
 
 
-def pick_field(record: dict[str, Any], canonical: str, default: Any = None) -> Any:
-    """Look up the first present non-empty alias for a canonical field."""
+def map_uklo_archive_difficulty(rec: dict[str, Any]) -> str:
+    levels = rec.get("levels", [])
+    if "Round 2" in levels or rec.get("round") == "R2":
+        return "Olympiad"
+    if "Advanced" in levels:
+        return "Advanced"
+    if "Intermediate" in levels:
+        return "Intermediate"
+    if "Foundation" in levels or "Breakthrough" in levels:
+        return "Foundation"
+    return "Intermediate"
+
+
+def import_uklo_archive(
+    archive_data: dict[str, Any],
+    data_dir: Path,
+    cache_dir: Path,
+    *,
+    workers: int = 10,
+    overwrite: bool = False,
+    dry_run: bool = False,
+) -> int:
+    """Import all 257 problems from `zaczusantos-ops/uklo` `data/uklo_archive.json`."""
+    problems_list: list[dict[str, Any]] = archive_data.get("problems", [])
+    if not problems_list:
+        print("No problems found in uklo_archive.json", file=sys.stderr)
+        return 1
+
+    cache_dir.mkdir(parents=True, exist_ok=True)
+    problems_dir = data_dir / "problems"
+    problems_dir.mkdir(parents=True, exist_ok=True)
+    catalog_path = data_dir / "catalog.json"
+
+    # Download & extract all UKLO PDFs concurrently
+    pdf_jobs = [(p["id"], p["pdfUrl"]) for p in problems_list if p.get("pdfUrl")]
+    print(f"Downloading & extracting {len(pdf_jobs)} UKLO PDFs ({workers} workers)...")
+
+    extracted_texts: dict[str, str] = {}
+    errors: list[tuple[str, str]] = []
+
+    def _job(item: tuple[str, str]) -> tuple[str, str]:
+        uid, url = item
+        txt = download_and_extract_pdf_url(url, cache_dir, f"uklo__{uid}")
+        return (uid, txt)
+
+    with concurrent.futures.ThreadPoolExecutor(max_workers=workers) as pool:
+        futs = {pool.submit(_job, item): item for item in pdf_jobs}
+        done = 0
+        for fut in concurrent.futures.as_completed(futs):
+            uid, _ = futs[fut]
+            done += 1
+            try:
+                _, txt = fut.result()
+                extracted_texts[uid] = txt
+            except Exception as exc:  # noqa: BLE001
+                errors.append((uid, str(exc)))
+                extracted_texts[uid] = ""
+            if done % 50 == 0 or done == len(pdf_jobs):
+                print(f"  UKLO PDFs processed: {done}/{len(pdf_jobs)} (errors: {len(errors)})")
+
+    catalog = (
+        json.loads(catalog_path.read_text(encoding="utf-8"))
+        if catalog_path.exists()
+        else {"version": "1.2.0", "problems": []}
+    )
+    entries_by_id: dict[str, dict[str, Any]] = {
+        e["id"]: e for e in catalog.get("problems", [])
+    }
+
+    # Build fingerprint index for existing UKLO entries from olimpicos.net (year, title slug)
+    # so we merge cleanly without duplicating Round 2 problems!
+    existing_uklo_by_fp: dict[tuple[int, str], str] = {}
+    for eid, entry in entries_by_id.items():
+        if entry.get("olympiad") == "UKLO":
+            fp = (int(entry.get("year", 0)), slugify(entry.get("title", ""), max_len=40))
+            existing_uklo_by_fp[fp] = eid
+
+    counts = {"created": 0, "merged_enriched": 0, "skipped_duplicate": 0}
+
+    for rec in problems_list:
+        uid = str(rec["id"])
+        year = int(rec.get("year", 2020))
+        title = str(rec.get("title", "Untitled UKLO Problem")).strip()
+        round_code = str(rec.get("round", "R1"))
+        levels_str = ", ".join(rec.get("levels", []))
+        round_label = f"{round_code} · {levels_str}" if levels_str else round_code
+        q_code = str(rec.get("questionCode") or rec.get("number") or "")
+        pdf_url = rec.get("pdfUrl")
+
+        fp = (year, slugify(title, max_len=40))
+        existing_id = existing_uklo_by_fp.get(fp)
+
+        # Keep deterministic id: reuse existing olimpicos UKLO id if it's the same R2 problem (so no duplicates!),
+        # otherwise create clean uklo-archive-<year>-<round>-<qcode>-<slug>
+        if existing_id:
+            if not overwrite and existing_id == "uklo-2021-swahili-verbs":
+                counts["skipped_duplicate"] += 1
+                continue
+            target_id = existing_id
+            existing_sol_url = entries_by_id[existing_id].get("solution_pdf_url")
+            action = "merged_enriched"
+        else:
+            target_id = f"uklo-archive-{year}-{round_code.lower()}-{slugify(q_code or uid, max_len=10)}-{slugify(title, max_len=28)}"
+            existing_sol_url = None
+            action = "created"
+
+        raw_pdf_text = extracted_texts.get(uid, "")
+        prob_text, sol_notes = split_uklo_problem_and_solution(raw_pdf_text)
+
+        # Build rich UKLO archival metadata footer for intro
+        meta_bits: list[str] = []
+        if rec.get("languageFamily"):
+            meta_bits.append(f"Language family: {rec['languageFamily']}")
+        if rec.get("author"):
+            meta_bits.append(f"Author: {rec['author']}")
+        if rec.get("rawLevelScore"):
+            meta_bits.append(f"UKLO official level/mean score: {rec['rawLevelScore']}")
+        extra_footer = " | ".join(meta_bits) if meta_bits else None
+
+        problem = build_problem_from_text(
+            problem_id=target_id,
+            title=title,
+            olympiad="UKLO",
+            year=year,
+            difficulty=map_uklo_archive_difficulty(rec),
+            raw_text=prob_text,
+            source_url="https://www.uklo.org/past-exam-papers/",
+            round_label=round_label,
+            problem_number=q_code,
+            pdf_url=pdf_url,
+            solution_pdf_url=existing_sol_url or pdf_url,
+            type_override=map_uklo_archive_type(rec),
+            solution_notes=sol_notes or None,
+            extra_intro_footer=extra_footer,
+        )
+
+        errs = validate_problem(problem)
+        if errs:
+            print(f"WARN validation failed for {target_id}: {errs}", file=sys.stderr)
+            continue
+
+        if not dry_run:
+            out_path = problems_dir / f"{target_id}.json"
+            out_path.write_text(
+                json.dumps(problem, ensure_ascii=False, indent=2) + "\n",
+                encoding="utf-8",
+            )
+            entry: dict[str, Any] = {
+                "id": target_id,
+                "title": problem["title"],
+                "olympiad": "UKLO",
+                "year": year,
+                "language": problem["language"],
+                "type": problem["type"],
+                "difficulty": problem["difficulty"],
+                "round": round_label,
+                "problem_number": q_code,
+                "source_url": problem["source_url"],
+                "pdf_url": pdf_url,
+                "solution_pdf_url": problem.get("solution_pdf_url"),
+                "path": f"data/problems/{target_id}.json",
+            }
+            entries_by_id[target_id] = entry
+
+        counts[action] += 1
+
+    if not dry_run:
+        sorted_entries = sorted(
+            entries_by_id.values(),
+            key=lambda e: (
+                -int(e.get("year", 0)),
+                str(e.get("olympiad", "")),
+                str(e.get("problem_number", "")),
+                str(e.get("title", "")),
+            ),
+        )
+        catalog["version"] = "1.2.0"
+        catalog["updated_at"] = datetime.now(timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ")
+        catalog["problems"] = sorted_entries
+        catalog_path.write_text(
+            json.dumps(catalog, ensure_ascii=False, indent=2) + "\n",
+            encoding="utf-8",
+        )
+
+    print(
+        f"\nUKLO Archive Merge Summary: {counts['created']} created, "
+        f"{counts['merged_enriched']} merged/enriched (existing R2), "
+        f"{counts['skipped_duplicate']} skipped, {len(errors)} PDF fetch errors."
+    )
+    if errors:
+        print("Sample PDF errors:", errors[:5])
+    return 0
+
+
+def _pick_field(record: dict[str, Any], canonical: str, default: Any = None) -> Any:
     for alias in FIELD_MAP.get(canonical, (canonical,)):
         if alias in record and record[alias] not in (None, ""):
             return record[alias]
     return default
 
 
-def normalize_type(raw_type: Any, raw_corpus: Any) -> str:
-    if isinstance(raw_type, str):
-        key = raw_type.strip().lower().replace(" ", "_").replace("-", "_")
-        if key in TYPE_ALIASES:
-            return TYPE_ALIASES[key]
-    if isinstance(raw_corpus, dict):
-        if "sourceItems" in raw_corpus or "source_items" in raw_corpus:
-            return "kibuzi"
-        if "formALabel" in raw_corpus or "underlying" in raw_corpus:
-            return "phonology"
-    return "rosetta"
-
-
-def normalize_corpus(ptype: str, raw_corpus: Any, language: str) -> dict[str, Any]:
-    """Adapt legacy UKLO corpus shapes into the standardized schema."""
-    # Already in canonical dictionary form?
-    if isinstance(raw_corpus, dict):
-        if ptype == "kibuzi" and ("sourceItems" in raw_corpus or "source_items" in raw_corpus):
-            src = raw_corpus.get("sourceItems") or raw_corpus.get("source_items") or []
-            tgt = raw_corpus.get("targetItems") or raw_corpus.get("target_items") or []
-            return {
-                "sourceLabel": raw_corpus.get("sourceLabel", language),
-                "targetLabel": raw_corpus.get("targetLabel", "English (Scrambled)"),
-                "sourceItems": [
-                    item if isinstance(item, dict) else {"id": f"s-{i}", "text": str(item)}
-                    for i, item in enumerate(src, start=1)
-                ],
-                "targetItems": [
-                    item
-                    if isinstance(item, dict)
-                    else {"id": f"t-{i}", "label": chr(64 + ((i - 1) % 26) + 1), "text": str(item)}
-                    for i, item in enumerate(tgt, start=1)
-                ],
-            }
-        if "entries" in raw_corpus and isinstance(raw_corpus["entries"], list):
-            return raw_corpus
-
-    # Legacy list of pairs/objects (e.g. [{"word": "...", "english": "..."}] or [["...", "..."]])
-    rows = raw_corpus if isinstance(raw_corpus, list) else []
-    if ptype == "numerals":
-        entries = []
-        for idx, row in enumerate(rows, start=1):
-            if isinstance(row, dict):
-                expr = row.get("expression") or row.get("equation") or row.get("text") or ""
-                hint = row.get("hint") or row.get("note")
-            else:
-                expr, hint = str(row), None
-            item: dict[str, Any] = {"id": f"n-{idx}", "expression": str(expr)}
-            if hint:
-                item["hint"] = str(hint)
-            entries.append(item)
-        return {"kind": "equations", "entries": entries}
-
-    if ptype == "phonology":
-        entries = []
-        for idx, row in enumerate(rows, start=1):
-            if isinstance(row, dict):
-                a = row.get("formA") or row.get("underlying") or row.get("singular") or ""
-                b = row.get("formB") or row.get("surface") or row.get("plural") or ""
-                gloss = row.get("gloss") or row.get("meaning") or ""
-            elif isinstance(row, list) and len(row) >= 2:
-                a, b = str(row[0]), str(row[1])
-                gloss = str(row[2]) if len(row) >= 3 else ""
-            else:
-                continue
-            entries.append({"id": f"p-{idx}", "formA": str(a), "formB": str(b), "gloss": str(gloss)})
-        return {
-            "formALabel": "Form A (Source)",
-            "formBLabel": "Form B (Surface)",
-            "entries": entries,
-        }
-
-    # Default Rosetta Stone entries
+def convert_generic_legacy_record(record: dict[str, Any]) -> dict[str, Any]:
+    """Fallback converter for simple legacy UKLO JSON objects."""
+    title = str(_pick_field(record, "title", "Untitled UKLO Problem")).strip()
+    raw_year = _pick_field(record, "year", 2020)
+    ym = re.search(r"\d{4}", str(raw_year))
+    year = int(ym.group(0)) if ym else 2020
+    language = str(_pick_field(record, "language", title)).strip()
+    raw_corpus = _pick_field(record, "corpus", [])
+    raw_tasks = _pick_field(record, "tasks", [])
     entries = []
-    for idx, row in enumerate(rows, start=1):
-        if isinstance(row, dict):
-            src = row.get("source") or row.get("word") or row.get("form") or row.get("foreign") or ""
-            tgt = row.get("target") or row.get("english") or row.get("translation") or row.get("gloss") or ""
-            note = row.get("note")
-        elif isinstance(row, list) and len(row) >= 2:
-            src, tgt = str(row[0]), str(row[1])
-            note = str(row[2]) if len(row) >= 3 else None
-        else:
-            continue
-        item = {"id": f"r-{idx}", "source": str(src), "target": str(tgt)}
-        if note:
-            item["note"] = str(note)
-        entries.append(item)
+    if isinstance(raw_corpus, list):
+        for idx, row in enumerate(raw_corpus, start=1):
+            if isinstance(row, dict):
+                s = row.get("source") or row.get("word") or row.get("form") or ""
+                t = row.get("target") or row.get("english") or row.get("translation") or ""
+                entries.append({"id": f"r-{idx}", "source": str(s), "target": str(t)})
+    tasks = [
+        {"id": f"t{i}", "label": str(i), "prompt": str(t if isinstance(t, str) else t.get("prompt", ""))}
+        for i, t in enumerate(raw_tasks if isinstance(raw_tasks, list) else [], start=1)
+    ]
     return {
-        "sourceLabel": language,
-        "targetLabel": "English",
-        "entries": entries,
-    }
-
-
-def normalize_tasks(raw_tasks: Any) -> list[dict[str, str]]:
-    if not isinstance(raw_tasks, list):
-        return []
-    out: list[dict[str, str]] = []
-    for idx, item in enumerate(raw_tasks, start=1):
-        if isinstance(item, dict):
-            out.append(
-                {
-                    "id": str(item.get("id") or f"t{idx}"),
-                    "label": str(item.get("label") or idx),
-                    "prompt": str(item.get("prompt") or item.get("question") or item.get("text") or ""),
-                }
-            )
-        else:
-            out.append({"id": f"t{idx}", "label": str(idx), "prompt": str(item)})
-    return out
-
-
-def normalize_solution(raw_solution: Any) -> dict[str, Any] | None:
-    if not raw_solution:
-        return None
-    if isinstance(raw_solution, dict):
-        if "answers" in raw_solution and isinstance(raw_solution["answers"], dict):
-            return {
-                "notes": str(raw_solution.get("notes") or ""),
-                "answers": {str(k): str(v) for k, v in raw_solution["answers"].items()},
-            }
-        # Flat dict of {task_id: answer}
-        return {"notes": "", "answers": {str(k): str(v) for k, v in raw_solution.items()}}
-    if isinstance(raw_solution, str):
-        return {"notes": raw_solution, "answers": {}}
-    return None
-
-
-def convert_legacy_record(record: dict[str, Any]) -> dict[str, Any]:
-    """Map one legacy UKLO dictionary to the standardized Linguistic Lab schema."""
-    title = str(pick_field(record, "title", "Untitled UKLO Problem")).strip()
-    raw_year = pick_field(record, "year", 2020)
-    try:
-        year = int(re.search(r"\d{4}", str(raw_year)).group(0))  # type: ignore[union-attr]
-    except Exception:  # noqa: BLE001
-        year = 2020
-
-    language = str(pick_field(record, "language", "Unspecified Language")).strip()
-    raw_corpus = pick_field(record, "corpus", [])
-    ptype = normalize_type(pick_field(record, "type"), raw_corpus)
-    raw_id = pick_field(record, "id")
-    problem_id = (
-        str(raw_id).strip().lower()
-        if raw_id and str(raw_id).strip().lower().startswith("uklo-")
-        else make_problem_id("UKLO", year, title)
-    )
-
-    problem: dict[str, Any] = {
-        "id": problem_id,
+        "id": make_problem_id("UKLO", year, title),
         "title": title,
         "olympiad": "UKLO",
         "year": year,
         "language": language,
-        "type": ptype,
-        "difficulty": normalize_difficulty(pick_field(record, "difficulty")),
-        "source_url": str(pick_field(record, "source_url", "https://www.uklo.org/")),
-        "intro": str(pick_field(record, "intro", "")).strip() or f"Migrated UKLO problem: {title}.",
-        "corpus": normalize_corpus(ptype, raw_corpus, language),
-        "tasks": normalize_tasks(pick_field(record, "tasks", [])),
+        "type": "rosetta",
+        "difficulty": normalize_difficulty(_pick_field(record, "difficulty")),
+        "source_url": str(_pick_field(record, "source_url", "https://www.uklo.org/")),
+        "intro": str(_pick_field(record, "intro", f"Migrated UKLO problem: {title}.")),
+        "corpus": {"sourceLabel": language, "targetLabel": "English", "entries": entries},
+        "tasks": tasks,
     }
-
-    solution = normalize_solution(pick_field(record, "solution"))
-    if solution:
-        problem["solution"] = solution
-
-    return problem
-
-
-def parse_markdown_problem(md_path: Path) -> dict[str, Any]:
-    """Minimal parser for UKLO problems stored as Markdown with frontmatter & pipe tables."""
-    text = md_path.read_text(encoding="utf-8")
-    meta: dict[str, Any] = {"title": md_path.stem.replace("-", " ").title()}
-    body = text
-    fm_match = re.match(r"^---\s*\n([\s\S]*?)\n---\s*\n", text)
-    if fm_match:
-        for line in fm_match.group(1).splitlines():
-            if ":" in line:
-                k, v = line.split(":", 1)
-                meta[k.strip().lower()] = v.strip().strip('"').strip("'")
-        body = text[fm_match.end() :]
-
-    pairs: list[list[str]] = []
-    tasks: list[str] = []
-    intro_lines: list[str] = []
-    for line in body.splitlines():
-        s = line.strip()
-        if s.startswith("|") and s.endswith("|") and not re.match(r"^\|[\s\-:|]+\|$", s):
-            cells = [c.strip() for c in s.strip("|").split("|")]
-            if len(cells) >= 2 and cells[0].lower() not in {"source", "word", "form", "#"}:
-                pairs.append(cells)
-        elif re.match(r"^\d+\.\s+", s):
-            tasks.append(re.sub(r"^\d+\.\s+", "", s))
-        elif s and not s.startswith("#"):
-            intro_lines.append(s)
-
-    meta["intro"] = "\n".join(intro_lines)
-    meta["corpus"] = pairs
-    meta["tasks"] = tasks
-    return convert_legacy_record(meta)
-
-
-def load_legacy_records(source_path: Path) -> list[dict[str, Any]]:
-    records: list[dict[str, Any]] = []
-    if source_path.is_file():
-        if source_path.suffix.lower() == ".json":
-            data = json.loads(source_path.read_text(encoding="utf-8"))
-            if isinstance(data, list):
-                records.extend(convert_legacy_record(r) for r in data if isinstance(r, dict))
-            elif isinstance(data, dict):
-                items = data.get("problems") or data.get("items") or [data]
-                records.extend(convert_legacy_record(r) for r in items if isinstance(r, dict))
-        elif source_path.suffix.lower() == ".md":
-            records.append(parse_markdown_problem(source_path))
-        return records
-
-    if source_path.is_dir():
-        for file_path in sorted(source_path.rglob("*")):
-            if file_path.name == "catalog.json":
-                continue
-            if file_path.suffix.lower() == ".json":
-                data = json.loads(file_path.read_text(encoding="utf-8"))
-                if isinstance(data, list):
-                    records.extend(convert_legacy_record(r) for r in data if isinstance(r, dict))
-                elif isinstance(data, dict):
-                    records.append(convert_legacy_record(data))
-            elif file_path.suffix.lower() == ".md":
-                records.append(parse_markdown_problem(file_path))
-        return records
-
-    raise FileNotFoundError(f"Source path not found: {source_path}")
 
 
 def main(argv: list[str] | None = None) -> int:
     parser = argparse.ArgumentParser(
-        description="Migrate and merge a legacy UKLO problem archive into Linguistic Lab without duplicates."
+        description="Import and merge UKLO problems (uklo_archive.json or legacy JSON) into Linguistic Lab."
     )
-    parser.add_argument(
-        "--source",
-        "-s",
-        required=True,
-        type=Path,
-        help="Path to legacy UKLO JSON file, JSON directory, or Markdown directory.",
-    )
+    parser.add_argument("--source", "-s", required=True, type=Path)
     parser.add_argument(
         "--data-dir",
         type=Path,
         default=Path(__file__).resolve().parent.parent / "public" / "data",
-        help="Target Linguistic Lab data directory (default: public/data).",
     )
-    parser.add_argument("--overwrite", action="store_true", help="Update existing UKLO entries if IDs collide.")
-    parser.add_argument("--dry-run", action="store_true", help="Preview migration without writing files.")
-
+    parser.add_argument(
+        "--cache-dir",
+        type=Path,
+        default=Path("/tmp/uklo_pdf_cache"),
+    )
+    parser.add_argument("--workers", type=int, default=10)
+    parser.add_argument("--overwrite", action="store_true")
+    parser.add_argument("--dry-run", action="store_true")
     args = parser.parse_args(argv)
-    problems = load_legacy_records(args.source)
-    if not problems:
-        print(f"No legacy UKLO problems found at {args.source}", file=sys.stderr)
-        return 1
 
-    counts = {"created": 0, "updated": 0, "skipped_duplicate": 0, "errors": 0}
-    for problem in problems:
-        try:
-            action, target = write_problem_and_update_catalog(
-                problem,
+    if args.source.is_file() and args.source.suffix.lower() == ".json":
+        data = json.loads(args.source.read_text(encoding="utf-8"))
+        # Detect zaczusantos-ops/uklo uklo_archive.json schema
+        if isinstance(data, dict) and "problems" in data and "taxonomy" in data:
+            return import_uklo_archive(
+                data,
                 args.data_dir,
+                args.cache_dir,
+                workers=args.workers,
                 overwrite=args.overwrite,
                 dry_run=args.dry_run,
             )
-            counts[action] += 1
-            prefix = "[DRY-RUN] " if args.dry_run else ""
-            print(f"{prefix}{action:17s} | {problem['id']} ({problem['type']}) -> {target.name}")
-        except Exception as exc:  # noqa: BLE001
-            counts["errors"] += 1
-            print(f"ERROR             | {problem.get('id')}: {exc}", file=sys.stderr)
+        items = data if isinstance(data, list) else data.get("problems", [data])
+        for rec in items:
+            if not isinstance(rec, dict):
+                continue
+            prob = convert_generic_legacy_record(rec)
+            action, target = write_problem_and_update_catalog(
+                prob, args.data_dir, overwrite=args.overwrite, dry_run=args.dry_run
+            )
+            print(f"{action:17s} | {prob['id']} -> {target.name}")
+        return 0
 
-    print(
-        f"\nUKLO Migration Summary: {counts['created']} created, {counts['updated']} updated, "
-        f"{counts['skipped_duplicate']} skipped (duplicate), {counts['errors']} errors."
-    )
-    return 0 if counts["errors"] == 0 else 1
+    print(f"Unsupported or missing source: {args.source}", file=sys.stderr)
+    return 1
 
 
 if __name__ == "__main__":

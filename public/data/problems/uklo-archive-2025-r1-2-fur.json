@@ -1,0 +1,112 @@
+{
+  "id": "uklo-archive-2025-r1-2-fur",
+  "title": "Fur",
+  "olympiad": "UKLO",
+  "year": 2025,
+  "language": "Fur",
+  "type": "rosetta",
+  "difficulty": "Foundation",
+  "source_url": "https://www.uklo.org/past-exam-papers/",
+  "intro": "Problem 2. Fur (5 marks) Fur is the language of the Fur people of Darfur, in western Sudan, and has nearly 800,000 native speakers. Below are some sentences in Fur, along with their English translations. Note that the diacritics ˊ and ˋ mark high and low tone respectively; ñ marks the same sound as in Spanish, similar to the n in onion. You always indicates the singular pronoun. You are also told that the verb ruñèl means to lift.\n\nLanguage family: Furan | Author: Joakim Colpier | UKLO official level/mean score: Breakthrough / Foundation [44%//55% ]",
+  "corpus": {
+    "sourceLabel": "Fur",
+    "targetLabel": "English / Gloss",
+    "entries": [
+      {
+        "id": "r-1",
+        "source": "Kòrò jabèl.",
+        "target": "You drink the water."
+      },
+      {
+        "id": "r-2",
+        "source": "Yáà tòn tuumèl.",
+        "target": "The woman builds the house."
+      },
+      {
+        "id": "r-3",
+        "source": "Bàin kòrò lemèl.",
+        "target": "The elder licks the water."
+      },
+      {
+        "id": "r-4",
+        "source": "Tònà jutumèl.",
+        "target": "You build the houses."
+      },
+      {
+        "id": "r-5",
+        "source": "Kàrabà kòrò kelmèlà.",
+        "target": "The animals lick the water."
+      },
+      {
+        "id": "r-6",
+        "source": "Tòn yáà bauèl.",
+        "target": "The house holds the woman."
+      },
+      {
+        "id": "r-7",
+        "source": "Bàinà tòn kutumèlà.",
+        "target": "The elders build the house."
+      },
+      {
+        "id": "r-8",
+        "source": "Yáà dèl baèl.",
+        "target": "The woman drinks the oil."
+      },
+      {
+        "id": "r-9",
+        "source": "Jirgèl.",
+        "target": "You tie."
+      }
+    ]
+  },
+  "tasks": [
+    {
+      "id": "t1",
+      "label": "Q2.1",
+      "prompt": "Translate into English: Q 2.2 Translate into Fur:"
+    },
+    {
+      "id": "t2",
+      "label": "Q2.1.10",
+      "prompt": "Yáà bàin ruñèl."
+    },
+    {
+      "id": "t3",
+      "label": "Q2.1.13",
+      "prompt": "The animal ties."
+    },
+    {
+      "id": "t4",
+      "label": "Q2.1.11",
+      "prompt": "Kòrò jelmèl."
+    },
+    {
+      "id": "t5",
+      "label": "Q2.1.14",
+      "prompt": "The elders lift the house."
+    },
+    {
+      "id": "t6",
+      "label": "Q2.1.12",
+      "prompt": "Yáà rigèl."
+    },
+    {
+      "id": "t7",
+      "label": "Q2.1.15",
+      "prompt": "You hold the woman."
+    },
+    {
+      "id": "t8",
+      "label": "Q2.1.16",
+      "prompt": "The animal licks the oil. Map credit: Пакко; this derivative image: Idaltu, CC BY-SA 3.0, https://commons.wikimedia.org/w/index.php?curid=15742605"
+    }
+  ],
+  "round": "R1 · Breakthrough, Foundation",
+  "problem_number": "2",
+  "pdf_url": "https://www.uklo.org/wp-content/uploads/2025/04/2025R1-2-Fur.pdf",
+  "solution_pdf_url": "https://www.uklo.org/wp-content/uploads/2025/04/2025R1-2-Fur.pdf",
+  "solution": {
+    "notes": "2025 – Round 1\n\n Problem 2. Fur Answers\n\n  2.2    10. The woman lifts the elder.\n\n\n         11. You lick the water.\n\n\n         12. The woman ties.\n\n\n\n  2.2    13. Kàrab + rigèl.\n\n\n         14. Bàinà tòn + kurñèlà.\n\n\n         15. Yáà + jabuèl.\n\n\n         16. Kàrab dèl + lemèl.\n\n\n Maximum 11 pts.\n\nQ 2.1 Max 3. 1 pt for a correct translation. Allow English misspellings, as long as it is clear what is\n      intended.\n\nQ 2.2 Max 8. 1 pt per correct component separated by +, in the correct order. If at least part is\n      correct but not in the correct order, award 1 pt. E.g. both Jabuèl yáà and Yáà kab score 1\n      pt for 15. Allow up to one extra/missing diacritic per sentence, but penalise a second. Ignore\n      punctuation and capital letters.\n\n\n Problem 2. Fur Commentary\n     • Word order is Subject – Object – Verb.\n\n     • Plural is marked with -à, both on nouns and verbs with plural subjects. (Students could believe\n       that the suffix is -a, and that the final tone of any noun is low, hence the leniency in marking\n       diacritics.)\n\n     • Verbs with 2sg or 3pl subjects receive the prefixes j- and k- respectively, and the first two sounds\n       of the root swap places (metathesise).\n\n     References\n\n     • Jakobi, A. (1990). A Fur grammar: phonology, morphophonology and morphology (N.A.).\n       Hamburg: Buske.",
+    "answers": {}
+  }
+}

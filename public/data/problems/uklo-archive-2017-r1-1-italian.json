@@ -1,0 +1,92 @@
+{
+  "id": "uklo-archive-2017-r1-1-italian",
+  "title": "Italian",
+  "olympiad": "UKLO",
+  "year": 2017,
+  "language": "Italian",
+  "type": "rosetta",
+  "difficulty": "Foundation",
+  "source_url": "https://www.uklo.org/past-exam-papers/",
+  "intro": "Problem 1. My Italian family (5 marks) How do Italian families work? How does Italian work? Use these examples to find out, then fill in the blank cells.\n\nour house the ticket my bicycle your brother your Italian sister our sister our cousins our jobs our grandmothers mio nonno\n\nLanguage family: Indo-European, Italic | Author: Dick Hudson | UKLO official level/mean score: Breakthrough_ [47%]",
+  "corpus": {
+    "sourceLabel": "Italian",
+    "targetLabel": "English / Gloss",
+    "entries": [
+      {
+        "id": "r-1",
+        "source": "my house",
+        "target": "la mia casa"
+      },
+      {
+        "id": "r-2",
+        "source": "the houses",
+        "target": "le case"
+      },
+      {
+        "id": "r-3",
+        "source": "your bicycles",
+        "target": "le tue biciclette"
+      },
+      {
+        "id": "r-4",
+        "source": "our tickets",
+        "target": "i nostri biglietti"
+      },
+      {
+        "id": "r-5",
+        "source": "my job",
+        "target": "il mio lavoro"
+      },
+      {
+        "id": "r-6",
+        "source": "my sister",
+        "target": "mia sorella"
+      },
+      {
+        "id": "r-7",
+        "source": "our brother",
+        "target": "nostro fratello"
+      },
+      {
+        "id": "r-8",
+        "source": "your cousin",
+        "target": "tuo cugino"
+      },
+      {
+        "id": "r-9",
+        "source": "my sisters",
+        "target": "le mie sorelle"
+      },
+      {
+        "id": "r-10",
+        "source": "our Italian grandmother",
+        "target": "la nostra nonna italiana"
+      },
+      {
+        "id": "r-11",
+        "source": "my cousins",
+        "target": "i miei cugini"
+      },
+      {
+        "id": "r-12",
+        "source": "our Italian cousin",
+        "target": "il nostro cugino italiano"
+      }
+    ]
+  },
+  "tasks": [
+    {
+      "id": "t1",
+      "label": "1",
+      "prompt": "How do Italian families work? How does Italian work? Use these examples to find out, then fill in the"
+    }
+  ],
+  "round": "R1 · Breakthrough",
+  "problem_number": "1",
+  "pdf_url": "https://www.uklo.org/wp-content/uploads/2022/05/2017_1.-Italian.pdf",
+  "solution_pdf_url": "https://www.uklo.org/wp-content/uploads/2022/05/2017_1.-Italian.pdf",
+  "solution": {
+    "notes": "Your name:\n\nThe UK Linguistics Olympiad 2017\nSolution and marking\nScoring:\n\n          1 point for each correct word (max 27)\n          Score positively – 1 for each target word, ignore extra non-target words\n          Score generously – if different scores are possible, choose the highest.\n          But give no credit for partially right words, e.g. right root but wrong suffix.\n\n my house                          la mia casa                                               points\n the houses                        le case\n your bicycles                     le tue biciclette\n our tickets                       i nostri biglietti\n my job                            il mio lavoro\n my sister                         mia sorella\n our brother                       nostro fratello\n your cousin                       tuo cugino\n my sisters                        le mie sorelle\n our Italian                       la nostra nonna italiana\n grandmother\n my cousins                        i miei cugini\n our Italian cousin                il nostro cugino italiano\n our house                         la nostra casa                                            3\n\n the ticket                        il biglietto                                              2\n\n my bicycle                        la mia bicicletta                                         3\n\n your brother                      tuo fratello                                              2\n\n your Italian sister               la tua sorella italiana                                   4\n\n our sister                        nostra sorella                                            2\n\n our cousins                       i nostri cugini                                           3\n\n our jobs                          i nostri lavori                                           3\n our grandmothers                  le nostre nonne                                           3\n my grandfather                    mio nonno                                                 2\n\nYour name:\n\nThe UK Linguistics Olympiad 2017\nCommentary\nThe point of this problem is to analyse a small area of Italian grammar that deals with endings,\nagreement and the use of ‘the’.\n\n       Gender and number are shown very regularly – at least in these examples, though not\n        throughout the entire language – by the endings:\n            o -o for masculine singular\n            o -a for feminine singular\n            o -i for masculine plural\n            o -e for feminine plural.\n       The gender and number are fixed by the noun, but they extend to attached words:\n            o possessive pronouns\n                      mio/mia/miei/mie for ‘my’\n                      tuo/tua/tui/tue for ‘your’\n                      nostro/nostra/nostri/nostre for ‘our’\n            o ‘the’: il/la/i/le\n            o adjectives: italiano/italiana/italiani/italiane\n       In general, and unlike English, a possessive pronoun combines with ‘the’ (e.g. la mia casa)\n            o but ‘the’ is omitted with family members (e.g. mia sorella)\n            o unless the noun is in some sense ‘modified’, i.e. if it is:\n                      plural or\n                      combined with an adjective",
+    "answers": {}
+  }
+}

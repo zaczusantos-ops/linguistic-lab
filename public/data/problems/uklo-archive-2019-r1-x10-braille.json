@@ -1,0 +1,102 @@
+{
+  "id": "uklo-archive-2019-r1-x10-braille",
+  "title": "Braille",
+  "olympiad": "UKLO",
+  "year": 2019,
+  "language": "Braille",
+  "type": "rosetta",
+  "difficulty": "Advanced",
+  "source_url": "https://www.uklo.org/past-exam-papers/",
+  "intro": "Problem 10. Going dotty about Braille = g+ dotty ab,braille (25 marks) Braille is a tactile writing system, consisting of raised dots, used by visually impaired people. A Braille character consists of a combination of raised dots arranged in two columns of three rows, as in the example on the right (where the lighter dots are mere place holders for potential raised dots).\n\nWhile it is possible to write a Braille character for every letter and punctuation sign, this makes Braille texts cumbersomely large and slow to read. Braille users have designed an advanced Braille code (called ‘Grade 2’) for individual languages to create shorter forms. Grade 2 Braille codes usually have one Braille symbol substituting for two or more letters, often showing combinations that are very frequent in that particular language (for example, Spanish Grade 2 Braille has one symbol to stand in for “ll”, which is a common letter combination in Spanish). The title of the problem is written in Grade 2 English Braille, as are all the Braille texts below.\n\nMoreover, because only 62 distinct Braille symbols are possible, most symbols are “recycled” and can be used to represent mathematical symbols or musical notation if needed. Usually, if a text changes from Braille-as-letters to Braille-as-mathematical symbols, this is indicated, so that a Braille reader knows how to read the symbols.\n\nBelow are some more examples of Roman-Braille pairs, as well as some where one of the pair is missing. The challenge for you is to use your answer sheet to fill in the blanks 5 and 7-13 as required, including punctuation signs. For Braille transcriptions,\n\n•   write them from left to write using one box per Braille character and as many rows as necessary.\n\nLanguage family: Indo-European, Germanic | Author: Babette Verhoeven | UKLO official level/mean score: Advanced_ [34%]",
+  "corpus": {
+    "sourceLabel": "Braille",
+    "targetLabel": "English / Gloss",
+    "entries": [
+      {
+        "id": "r-1",
+        "source": "•",
+        "target": "leave a blank box between words."
+      },
+      {
+        "id": "r-2",
+        "source": "1",
+        "target": "New York is the most populous city in the United States."
+      },
+      {
+        "id": "r-3",
+        "source": "2",
+        "target": "Toronto is the largest city in Canada."
+      },
+      {
+        "id": "r-4",
+        "source": "3",
+        "target": "Ottawa is not no. 3 after Calgary and Montreal."
+      },
+      {
+        "id": "r-5",
+        "source": "4",
+        "target": "Sydney has 4 million people."
+      },
+      {
+        "id": "r-6",
+        "source": "5",
+        "target": "[blank]"
+      },
+      {
+        "id": "r-7",
+        "source": "6",
+        "target": "It is not as large as Mexico City."
+      },
+      {
+        "id": "r-8",
+        "source": "7",
+        "target": "a b c is as easy as 1 2 3"
+      },
+      {
+        "id": "r-9",
+        "source": "8",
+        "target": "[blank]"
+      },
+      {
+        "id": "r-10",
+        "source": "9",
+        "target": "[blank]"
+      }
+    ]
+  },
+  "tasks": [
+    {
+      "id": "t1",
+      "label": "1",
+      "prompt": "While it is possible to write a Braille character for every letter and punctuation sign, this makes Braille texts"
+    },
+    {
+      "id": "t2",
+      "label": "2",
+      "prompt": "challenge for you is to use your answer sheet to fill in the blanks 5 and 7-13 as required, including"
+    },
+    {
+      "id": "t3",
+      "label": "3",
+      "prompt": "•   write them from left to write using one box per Braille character and as many rows as necessary."
+    },
+    {
+      "id": "t4",
+      "label": "4",
+      "prompt": "•   let each cell define the two columns and three rows; for example, to write a single dot in the first"
+    },
+    {
+      "id": "t5",
+      "label": "5",
+      "prompt": "row and first column you write it in the top left corner of the cell. The markers will not accept"
+    }
+  ],
+  "round": "R1 · Advanced",
+  "problem_number": "x10",
+  "pdf_url": "https://www.uklo.org/2019_10-braille/",
+  "solution_pdf_url": "https://www.uklo.org/2019_10-braille/",
+  "solution": {
+    "notes": "Your name:\n\n         The UK Linguistics Olympiad 2019\n                                Round 1\n\nSolution and marking.\nScoring (max 114)\n\n   •   5: 1 point for each correct word. No half marks. (max 5)\n   •   7: 1 for each correct Braille character, plus 1 for all correct empty cells in between. (max 17)\n            o Score only 1 for a string that could have been replaced by a single character, e.g. <ea>,\n                <people>. The answers given here are the minimum, but expanded versions are also\n                possible.\n            o No extra penalties for omitted letters.\n            o The alphabetical correspondences shown below the Braille character are just to help you,\n                and not expected from the competitors.\n   •   8: as for #5 (max 6)\n   •   9: as for #5 (max 6)\n   •   10: as for #7 (max 21)\n   •   11: as for #7 (max 31)\n   •   12: as for #7 (max 13)\n   •   13: as for #7 (max 15)\n\nYour name:\n\n              The UK Linguistics Olympiad 2019\n                                       Round 1\n\n\n5   Canberra is not in Canada.\n7   a     b     c           i    s          z              \"    s   y        z        #    a        #   b\n    a     b     c           i    s          as             ea   s   y        as            1            2\n\n          #     c\n                3\n8   It is the best in Belfast.\n\n9   Dublin is the capital in Ireland. (Don’t accept of.)\n\n1\n0\n    , l o n d o n                                 i s               a        g r \" t                p l\n          L     o     n     d    o     n          i        s        a        g    r   ea   t        p   l\n\n    a c e 4\n    a     c     e     .\n1                                                                                                       #\n1\n    , g r \" t                          , b r i t a i n                                h a s\n          G     r     ea    t               B     r        i    t   a    i   n        h    a    s\n\n    c           c a p i t a l                                   c ; i e s\n    3           c     a     p    i     t    a     l             c   it   i   e    s\n1\n2\n    &           !           , u , k                        h a s             # d 4\n    an          th               U          K              h    a   s             4   .\n    d           e\n1\n3\n    , s o                   m a n y                        p        9        a        c ; Y 4\n          S     o           m    a     n    y              pe       in       a        c    it   y   .\n                                                           op\n                                                           le\n\nYour name:\n\n          The UK Linguistics Olympiad 2019\n                                  Round 1\n\nCommentary\nBraille Code: symbols for letters\n\n\n\n\nPunctuation symbols\n\n        ,marks capital letter (the next Braille symbol should be read as Upper Case)\n        4full stop\nGrade 2 Braille symbols in this text\nHere is a sample of the grade 2 symbols, with one Braille character for two or more letters or even for a\nwhole short word.\n\n !       /           \\              ;         9         $          /\n the     (mo)st      (popul)ou(s) (c)it(y)    in        (Unit)ed St(ates)\n\n n       #           f              &         p         X          Z         >\n not     [number] (a)fter           and       people    it         as        (l)ar(ge)",
+    "answers": {}
+  }
+}

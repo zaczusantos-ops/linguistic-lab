@@ -1,0 +1,177 @@
+{
+  "id": "uklo-archive-2015-r1-x10-georgian",
+  "title": "Georgian",
+  "olympiad": "UKLO",
+  "year": 2015,
+  "language": "Georgian",
+  "type": "rosetta",
+  "difficulty": "Advanced",
+  "source_url": "https://www.uklo.org/past-exam-papers/",
+  "intro": "Advanced level Problem 10. Georgian verbs (25 marks) Georgian is spoken by about four million people in Georgia, a country on the Eastern coast of the Black Sea, south of the Caucasus mountains (not to be confused with the American state called Georgia!). The modern Georgian alphabet has been in use for about four centuries. Below are twelve Georgian sentences with their English translations. All of the verbs in the sentences below follow a regular pattern.\n\nI am opening the door კარს ვაღებ You (sing) are building a house სახლს აშენებ Eduard is receiving a letter ედუარდ წერილს იღებს We are building a barn ფარდულს ვაშენებთ You (pl) are opening a gift საჩუქარს აღებთ Andria and his mother are receiving a ანდრია და მისი დედა package. პაკეტს იღებენ I have made khachapuri 1. ხაჭაპური გავაკეთე You (singular) have repaired the door. კარი შეაკეთე Andria has written a poem. ანდრიამ პოემა დაწერა Levan and I have repaired the car. ლევან და მე აკტომობილი შევაკეთეთ You (plural) have made dinner. სადილი გააკეთეთ Eduard and Ekaterine have written a letter. ედუარდ და ეკატერინემ წერილი დაწერეს\n\n1 Khachapuri is a traditional Georgian dish of cheese‐filled bread.\n\nAdvanced level\n\nLanguage family: Kartvelian | Author: Dorottya Demszky | UKLO official level/mean score: Advanced_ [11%]",
+  "corpus": {
+    "sourceLabel": "Georgian",
+    "targetLabel": "English / Notes",
+    "entries": []
+  },
+  "tasks": [
+    {
+      "id": "t1",
+      "label": "Q.10.1",
+      "prompt": "Translate the following sentences into English (and write them in the answer sheet):"
+    },
+    {
+      "id": "t2",
+      "label": "Q.10.1.1",
+      "prompt": "წ ე რი ლს ა ღე ბ ე ნ"
+    },
+    {
+      "id": "t3",
+      "label": "Q.10.1.2",
+      "prompt": "კ ომ პ უტე რი შ ე ა კ ე თე თ."
+    },
+    {
+      "id": "t4",
+      "label": "Q.10.1.3",
+      "prompt": "ა და მ მ უზე უმ ს ა შ ე ნ ე ბ ს"
+    },
+    {
+      "id": "t5",
+      "label": "Q.10.1.4",
+      "prompt": "ი ს ტორი ა და ვ წ ე რე თ."
+    },
+    {
+      "id": "t6",
+      "label": "Q.10.2",
+      "prompt": "Translate the following sentences into Georgian:"
+    },
+    {
+      "id": "t7",
+      "label": "Q.10.2.5",
+      "prompt": "You (singular) are opening the barn."
+    },
+    {
+      "id": "t8",
+      "label": "Q.10.2.6",
+      "prompt": "I have repaired the car."
+    },
+    {
+      "id": "t9",
+      "label": "Q.10.2.7",
+      "prompt": "We are receiving dinner."
+    },
+    {
+      "id": "t10",
+      "label": "Q.10.2.8",
+      "prompt": "They have made a gift."
+    },
+    {
+      "id": "t11",
+      "label": "Q.10.3",
+      "prompt": "Explain, as clearly and as concisely as you can, the main features of Georgian grammar that emerge from the data presented above. (Please don’t try to explain the alphabet!) Advanced level"
+    },
+    {
+      "id": "t12",
+      "label": "Q.10.3.10.",
+      "prompt": "Georgian verbs (25 marks)"
+    },
+    {
+      "id": "t13",
+      "label": "Q.10.1",
+      "prompt": "1. 2. 3. 4."
+    },
+    {
+      "id": "t14",
+      "label": "Q.10.2",
+      "prompt": "5. 6. 7. 8."
+    },
+    {
+      "id": "t15",
+      "label": "Q.10.3",
+      "prompt": "Q.10.3 Advanced level"
+    },
+    {
+      "id": "t16",
+      "label": "Q.10.3.10",
+      "prompt": "Georgian verbs – solution (25 points) Scoring:"
+    },
+    {
+      "id": "t17",
+      "label": "Q.10.1",
+      "prompt": "2 for each correct translation; 1 for just one gap or error. Accept either ‘a’ or ‘the’. (max 8)"
+    },
+    {
+      "id": "t18",
+      "label": "Q.10.2",
+      "prompt": "2 for each correct translation; 1 for up to 5 letters missing or wrong. Be generous in accepting attempts at Georgian script! (max 8)"
+    },
+    {
+      "id": "t19",
+      "label": "Q.10.3",
+      "prompt": "(See the commentary in Appendix C) (max 9) • for a clear and accurate explanation of the morphology of o present-tense verbs (3 points, 1 for partial success) o past-tense verbs (3 points, 1 for partial success) • for accurate and relevant comments on noun forms (2 points, 1 for partial success) • for SOV word order (1 point) • accept explanations using either Georgian or Roman alphabet"
+    },
+    {
+      "id": "t20",
+      "label": "Q.10.1",
+      "prompt": "Q.10.1"
+    },
+    {
+      "id": "t21",
+      "label": "Q.10.1.1",
+      "prompt": "They are opening the letter."
+    },
+    {
+      "id": "t22",
+      "label": "Q.10.1.2",
+      "prompt": "You (pl.) have repaired the computer."
+    },
+    {
+      "id": "t23",
+      "label": "Q.10.1.3",
+      "prompt": "Adam is building a museum."
+    },
+    {
+      "id": "t24",
+      "label": "Q.10.1.4",
+      "prompt": "We have written a story/ history."
+    },
+    {
+      "id": "t25",
+      "label": "Q.10.2",
+      "prompt": "Q.10.2"
+    },
+    {
+      "id": "t26",
+      "label": "Q.10.2.5",
+      "prompt": "ფარდულს აღებ."
+    },
+    {
+      "id": "t27",
+      "label": "Q.10.2.6",
+      "prompt": "აკტომობილი შევაკეთე."
+    },
+    {
+      "id": "t28",
+      "label": "Q.10.2.7",
+      "prompt": "სადილს ვიღებთ."
+    },
+    {
+      "id": "t29",
+      "label": "Q.10.2.8",
+      "prompt": "საჩუქარი გააკეთეს. Advanced level Appendix C. Commentary on Georgian (based on notes by the problem author, Dorottya Demszky) Verb morphological structure summarised Present tense (VR = verb root) Past tense (PV = pre-verb) 1st sing. ვ-/v + VR PV+ -ვ-/v + VR 2nd sing. VR PV+VR 3rd sing. VR + -ს/s PV+ VR + -აა/a 1st pl. ვ- + VR + -თ /t PV + -ვ-/v +VR + -თ/t"
+    },
+    {
+      "id": "t30",
+      "label": "Q.10.2.A",
+      "prompt": "with present tense კარს ს წერილს ს"
+    },
+    {
+      "id": "t31",
+      "label": "Q.10.2.B",
+      "prompt": "with past tense კარი ი წერილი ი Nouns as subjects At least one subject noun has two forms: Andria is ანდრია in ‘Andria and his mother are receiving a package’ but ანდრიამ მ (with an extra final მ/m) /m in ‘Andria has written a poem’. This variation is presumably due to the verb’s tense (and we see the same extra letter on Ekaterine ეკატერინემ მ in a past-tense sentence) but it is not found on the first of two coordinated subjects, as in ‘Levan and I’"
+    }
+  ],
+  "round": "R1 · Advanced",
+  "problem_number": "x10",
+  "pdf_url": "https://www.uklo.org/wp-content/uploads/2022/05/2015_10-Georgian.pdf",
+  "solution_pdf_url": "https://www.uklo.org/wp-content/uploads/2022/05/2015_10-Georgian.pdf"
+}

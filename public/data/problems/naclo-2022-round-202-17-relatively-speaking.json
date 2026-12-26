@@ -7,9 +7,7 @@
   "type": "rosetta",
   "difficulty": "Intermediate",
   "source_url": "https://olimpicos.net/naclo/#2022",
-  "round": "Problems",
-  "problem_number": "17",
-  "intro": "Niuean is a Polynesian language spoken by nearly 8,000 people around the world. It is the official language of Niue, a self-governing island in the Pacific, although most speakers of Niuean live in other countries, such as New Zealand. Below are some sentences in Niuean. For each one, we have also listed one possible translation into English; some sentences have additional possible translations that are not shown. Note that ā and ū are long vowels, and that g represents the ng sound in sing. 10    To holoholo foki he tama e vaka ne tā he kāmuta.    The child will also wash the canoe that the carpenter built. Q1. Translate the following sentences into English. For sentence (c), there are two possible translations; give them both. (a) Fai moa noa. (b) Kua holoholo foki he faiaoga ne takafaga e au a ia. (c) To muhu vaka e tama ka holoholo he moa. Q2. Translate the following sentences into Niuean.",
+  "intro": "Niuean is a Polynesian language spoken by nearly 8,000 people around the world. It is the official language of Niue, a self-governing island in the Pacific, although most speakers of Niuean live in other countries, such as New Zealand. Below are some sentences in Niuean. For each one, we have also listed one possible translation into English; some sentences have additional possible translations that are not shown. Note that ā and ū are long vowels, and that g represents the ng sound in sing. 10    To holoholo foki he tama e vaka ne tā he kāmuta.    The child will also wash the canoe that the carpenter built.",
   "corpus": {
     "sourceLabel": "Niuean",
     "targetLabel": "English / Gloss",
@@ -84,10 +82,57 @@
   "tasks": [
     {
       "id": "t1",
-      "label": "1",
-      "prompt": "Solve the tasks in the Official Problem PDF and record your rules and translations here."
+      "label": "Q1",
+      "prompt": "Translate the following sentences into English. For sentence (c), there are two possible translations; give them both."
+    },
+    {
+      "id": "t2",
+      "label": "Q1.a",
+      "prompt": "Fai moa noa."
+    },
+    {
+      "id": "t3",
+      "label": "Q1.b",
+      "prompt": "Kua holoholo foki he faiaoga ne takafaga e au a ia."
+    },
+    {
+      "id": "t4",
+      "label": "Q1.c",
+      "prompt": "To muhu vaka e tama ka holoholo he moa."
+    },
+    {
+      "id": "t5",
+      "label": "Q2",
+      "prompt": "Translate the following sentences into Niuean."
+    },
+    {
+      "id": "t6",
+      "label": "Q2.a",
+      "prompt": "He will also read."
+    },
+    {
+      "id": "t7",
+      "label": "Q2.b",
+      "prompt": "Sione has only had fish that the teacher will eat."
+    },
+    {
+      "id": "t8",
+      "label": "Q2.c",
+      "prompt": "The teacher that Mele saw built the canoe."
+    },
+    {
+      "id": "t9",
+      "label": "Q2.d",
+      "prompt": "There have always been plenty of carpenters."
+    },
+    {
+      "id": "t10",
+      "label": "Q3",
+      "prompt": "Describe what you have observed about Niuean grammar from the data in this problem."
     }
   ],
+  "round": "Problems",
+  "problem_number": "17",
   "pdf_url": "https://olimpicos.net/files/naclo/NACLO_2022_2_Q17.pdf",
   "solution_pdf_url": "https://olimpicos.net/files/naclo/NACLO_2022_2_S17.pdf"
 }

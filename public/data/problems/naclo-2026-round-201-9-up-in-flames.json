@@ -7,8 +7,6 @@
   "type": "phonology",
   "difficulty": "Intermediate",
   "source_url": "https://olimpicos.net/naclo/#2026",
-  "round": "Problems",
-  "problem_number": "9",
   "intro": "(Ɪ) Up in Flames (1/1) [5 Points] Ik is a language spoken by around 14,000 people in Uganda. Below are some nouns in Ik in their singular and plural forms, along with their English translations. It may be helpful to know that ɛ, ɨ, ɔ, and ʉ are vowels pronounced similarly to e, i, o, and u, respectively, but with the base of the tongue positioned farther back1 . All of ɓ, ɗ, ʝ, ƙ, ŋ, ɲ, and tsʼ are consonants.\n\nꞮ1. Fill in the gaps (1)–(8). Ik is usually written with tones, but they have been ignored for the purposes of this problem.",
   "corpus": {
     "formALabel": "Form A",
@@ -134,9 +132,11 @@
     {
       "id": "t1",
       "label": "1",
-      "prompt": "Solve the tasks in the Official Problem PDF and record your rules and translations here."
+      "prompt": "Ɪ1. Fill in the gaps (1)–(8)."
     }
   ],
+  "round": "Problems",
+  "problem_number": "9",
   "pdf_url": "https://olimpicos.net/files/naclo/NACLO_2026_1_Q9.pdf",
   "solution_pdf_url": "https://olimpicos.net/files/naclo/NACLO_2026_1_S9.pdf"
 }

@@ -1,0 +1,87 @@
+{
+  "id": "uklo-archive-2012-r1-6-bardi",
+  "title": "Bardi",
+  "olympiad": "UKLO",
+  "year": 2012,
+  "language": "Bardi",
+  "type": "kibuzi",
+  "difficulty": "Advanced",
+  "source_url": "https://www.uklo.org/past-exam-papers/",
+  "intro": "UKLO Round 1 2012 Bardi is part of the Nyulnyulan language family and is the traditional language of the Bardi people, who live in and around One Arm Point and the Lombadina/Djarrindjin Aboriginal Communities, along the coast of Australia’s Kimberley Region. Although about a thousand people identify as Bardi, only a handful of people can be considered fluent speakers of the Bardi language. Here is a diagram of a scene showing a bird, a cat, a child, a woman, a dog, a man, a horse and a kangaroo. Both you and the speaker are standing at the bottom of the diagram, facing the scene; that is, \"right\" is your right, and \"in front of\" is closer to the bottom of the page. Here are some Bardi sentences describing the diagram:\n\nLanguage family: Nyulnyulan | Author: Catherine Sheard | UKLO official level/mean score: Intermediate / Advanced [77% // 87%]",
+  "corpus": {
+    "sourceLabel": "Bardi",
+    "targetLabel": "Translations (Scrambled)",
+    "sourceItems": [
+      {
+        "id": "s-1",
+        "text": "Crocodile Bardi (15 marks)"
+      }
+    ],
+    "targetItems": []
+  },
+  "tasks": [
+    {
+      "id": "t1",
+      "label": "1",
+      "prompt": "Aamba bornkony yaawardon."
+    },
+    {
+      "id": "t2",
+      "label": "2",
+      "prompt": "Baawa joorroonggony garrabalgoon."
+    },
+    {
+      "id": "t3",
+      "label": "3",
+      "prompt": "Boorroo alaboor yaawardon."
+    },
+    {
+      "id": "t4",
+      "label": "4",
+      "prompt": "Iila alaboor ooranygoon."
+    },
+    {
+      "id": "t5",
+      "label": "5",
+      "prompt": "Iila baybirrony aambon."
+    },
+    {
+      "id": "t6",
+      "label": "6",
+      "prompt": "Minyaw baybirrony baawon."
+    },
+    {
+      "id": "t7",
+      "label": "7",
+      "prompt": "Oorany joorroonggony baawon."
+    },
+    {
+      "id": "t8",
+      "label": "8",
+      "prompt": "Yaawarda bornkony aambon."
+    },
+    {
+      "id": "t9",
+      "label": "6.",
+      "prompt": "(Write your answers on the separate answer sheet.) The question is on the next page. Pair the English words 1-13 with one word each from the list of 13 Bardi words, A-"
+    },
+    {
+      "id": "t10",
+      "label": "6..M",
+      "prompt": "To get you started, 1=H and 2 = D. 1 bird A aarlgoodony 2 child B aamba 3 cat C alaboor 4 dog D baawa 5 horse E baybirrony 6 kangaroo F boorroo 7 man G bornkony 8 woman H garrabal"
+    },
+    {
+      "id": "t11",
+      "label": "6..6",
+      "prompt": "Crocodile Bardi (15 marks) 1 2 3 4 5 6 7 8 9 10 11 12 13 H D"
+    }
+  ],
+  "round": "R1 · Intermediate, Advanced",
+  "problem_number": "6",
+  "pdf_url": "https://www.uklo.org/wp-content/uploads/2022/09/2012.6-Bardi.pdf",
+  "solution_pdf_url": "https://www.uklo.org/wp-content/uploads/2022/09/2012.6-Bardi.pdf",
+  "solution": {
+    "notes": "SOLUTION\n                     How to mark an UKLO script\nTerminology\n    •   target: the correct answer; e.g. ‘A B C d’ (where X, Y and Z are wrong)\n    •   script answer: the answer in the script you’re marking; e.g. ‘A X C D’.\n    •   point: a number that you assign, which the spreadsheet eventually translates\n        into a ‘mark’; e.g. 1 for A\n    •   unit: a part of the target that carries a point; e.g. A, X and C. Typically a unit\n        is a word, a phrase or a word-part.\n    •   sign: a ‘mark’ that you make on each unit in the script.\n             o tick: on a completely right unit; e.g. on A and C\n             o cross: on a completely wrong unit; e.g. on X\n             o half: on a partly right unit; e.g. on D (for d)\n\nExample:\n\n                                                                      ½\nA                       X                      C                      d\n\n    •   score: the number you assign to the entire script, following the directions in\n        the marking scheme.\n\nPrinciples\n    •   Each correct unit or partly right unit in the script answer increases the score.\n    •   Completely wrong units in the script answer are penalised simply by not\n        increasing the score.\n            o e.g. A X C d scores 3 because X scores 0.\n    •   Similarly, units in the target that are missing from the script answer are\n        penalised simply by not increasing the score.\n            o e.g. A C d scores 3 because only A, C and d score anything.\n    •   But if the script answer contains more units than the target, the surplus units\n        should be penalised.\n            o e.g. A B C d X scores 3 because X scores -1, though A B C d score 4.\n    •   No score should be worse than a completely blank answer, so there are no\n        negative scores.\n            o e.g. A B C d X Y Z Z Z scores 0, because althought each X, Y and Z\n                reduces the score by 1, the effect stops when the score reaches 0.\n\nHow to score\n    1. Follow the marking sheet for\n           a. recognising units\n           b. assigning ticks and halves\n           c. assigning points for ticks and halves.\n\n2. Count the units in the script answer and compare this number with the\n     number of units in the target. If the script answer contains more units than the\n     target, go to 4. Otherwise (i.e. in the vast majority of cases) go to 3.\n  3. Add up all the points for ticks and halves. That’s the score.\n  4. As in 3, but then deduct the number of surplus units, i.e. the difference\n     between the numbers of units in the script answer and in the target.\n\n\n\n\n6. Crocodile Bardi (15 marks, 11 points)\n  •   Units: pairing of a number with a letter.\n  •   Points per unit: 1. No ½ marks.\n\n1     2     3    4     5       6     7     8      9     10     11    12    13    1\n(H)   (D)   K    I     M       F     B     L      G     E      C     A     J",
+    "answers": {}
+  }
+}

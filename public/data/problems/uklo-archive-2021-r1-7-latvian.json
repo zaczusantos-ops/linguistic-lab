@@ -1,0 +1,86 @@
+{
+  "id": "uklo-archive-2021-r1-7-latvian",
+  "title": "Latvian",
+  "olympiad": "UKLO",
+  "year": 2021,
+  "language": "Latvian",
+  "type": "kibuzi",
+  "difficulty": "Intermediate",
+  "source_url": "https://www.uklo.org/past-exam-papers/",
+  "intro": "Problem 7. Latvian (20 marks) Winnie-the-Pooh is one of the most popular children’s book in the world with translations into more than 30 languages, including Armenian, Greek, Bulgarian, Icelandic, Croatian, Urdu, and even Latin. Below is an excerpt from Winnie-the-Pooh in English.\n\nEdward Bear, known to his friends as Winnie-the-Pooh, or Pooh for short, was walking through the forest one day, humming proudly to himself. He had made a little hum that very morning, as he was doing his Stoutness Exercises in front of the glass: Tra-la-la, tra-la-la, as he stretched up as high as he could go, and then Tra-la- la, tra-la – oh, help! – la, as he tried to reach his toes. Then he suddenly came to a sandy bank, and in the bank was a large hole. “Aha!” said Pooh. “If I know anything about anything, that hole means Rabbit,” he said, “and Rabbit means Company,” he said, “and Company means Food.” So he bent down, put his head in the hole, and called out: “Is anybody at home?” There was a sudden scuffling noise from inside the hole, and then silence. “What I said was, ‘Is anybody at home?’” called out Pooh very loudly. “No!” said a voice; and then added, “You needn’t shout so loud. I heard you quite well the first time.” “Bother!” said Pooh. “Isn’t there anybody here at all?” “Nobody.” Winnie-the-Pooh took his head out of the hole, and thought for a little, and he thought to himself, “There must be somebody there, because somebody must have said ‘Nobody.’” And again he put his head back in the hole, and said: “Hallo, Rabbit, isn’t that you?” “No,” said Rabbit, in a difference sort of voice this time. “But isn’t that Rabbit’s voice?” “I don’t think so,” said Rabbit. “It isn’t meant to be.” “Oh!” said Pooh.\n\n“Oh!” said Pooh.\n\nLatvian is an Indo-European language spoken by over a million inhabitants of Latvia, which is on the East of the Baltic Sea. The Latvian passage is a translation of the same excerpt, but some Latvian words have been replaced by little boxes containing a letter A-K.\n\nEdvards Lācis, pazīstams starp draugiem kā Lācītis Pū jeb, īsākī Pū, kādu dienu gāja pa mežu un lielīgi pie sevis dziedāja. Šo pašu rītu, spoguļa priekšā mēģinādams savus attaukošanās vingrojumus, A bija izdomājis vienkārši meldiju: Tra-la-la, tra-la-la, kad izdomājis vienkāršu meldiju: Tra-la-la, tra-la-la, kad vai! – la, kad pūlējās aizsniegt kāju pirkstu galus. Tad pēkšņi tas iznāca uz…",
+  "corpus": {
+    "sourceLabel": "Latvian",
+    "targetLabel": "Translations (Scrambled)",
+    "sourceItems": [
+      {
+        "id": "s-1",
+        "text": "Viņš piecēlās, iebāza"
+      },
+      {
+        "id": "s-2",
+        "text": "Un viņš"
+      },
+      {
+        "id": "s-3",
+        "text": "“Es nedomāju vis,” J atbildēja. “Tai nav jāiklausās pēc"
+      }
+    ],
+    "targetItems": [
+      {
+        "id": "t-1",
+        "label": "A",
+        "text": "D alā un sauca:"
+      },
+      {
+        "id": "t-2",
+        "label": "B",
+        "text": "H iebāza galvu alā un sauca:"
+      },
+      {
+        "id": "t-3",
+        "label": "C",
+        "text": "K balss.”"
+      }
+    ]
+  },
+  "tasks": [
+    {
+      "id": "t1",
+      "label": "Q7",
+      "prompt": "1. The table below shows all the missing words, as well as four extra words. Your task is to"
+    },
+    {
+      "id": "t2",
+      "label": "2",
+      "prompt": "write one of the letters A-K beneath each Latvian word that is missing from the excerpt to show where it was before it was removed. alā alas atkal balss galvu hallo kāds kāda kādam sabiedriba teica Trusīti Trusītis Trusīša viņš"
+    },
+    {
+      "id": "t3",
+      "label": "Q7",
+      "prompt": "2. Answer the following questions about Latvian based on what can be concluded from the translation of this excerpt from English to Latvian."
+    },
+    {
+      "id": "t4",
+      "label": "Q7.a",
+      "prompt": "What is the Latvian word for and?"
+    },
+    {
+      "id": "t5",
+      "label": "Q7.b",
+      "prompt": "What does the Latvian word atkal mean? Are the words iekliedzās and kliegt two grammatical forms of the same c. word? (Write yes or no.)"
+    },
+    {
+      "id": "t6",
+      "label": "Q7.d",
+      "prompt": "What is the Latvian word for then? The words klusi and skaļi are antonyms. What are their klusi e. likely meanings? skaļi"
+    }
+  ],
+  "round": "R1 · Intermediate",
+  "problem_number": "7",
+  "pdf_url": "https://www.uklo.org/wp-content/uploads/2022/05/2021_7-Latvian.pdf",
+  "solution_pdf_url": "https://www.uklo.org/wp-content/uploads/2022/05/2021_7-Latvian.pdf",
+  "solution": {
+    "notes": "Your name:\n\n            The UK Linguistics Olympiad 2021\n                                   Round 1\n\nSolution and marking.\nScoring: (max 16)\n\n      •   5.1. 1 point for each correct letter. (max 11)\n              o Ignore case, e.g. a for A.\n      •   5.2. 1 point for each correct answer. (max 5)\n              o Accept soft, silent or silence for quiet/quietly.\n              o Accept loud, loudly or noise for loud/loudly.\n\n\nQ7.1.\n\n alā            alas         atkal       balss       galvu          hallo   kāds             kāda\n                F            H           E           D              I       G\n  kādam         sabiedriba teica         Trusīti     Trusītis Trusīša           viņš\n                C            B                       J              K       A\n\n\nQ7.2.\n\n a.       What is the Latvian word for and?                                            un\n b.       What does the Latvian word atkal mean?                                       again\n          Are the words iekliedzās and kliegt two grammatical forms of the same        yes\n c.\n          word? (Write yes or no.)\n d.       What is the Latvian word for then?                                           tad\n\n          The words klusi and skaļi are antonyms. What are their klusi                 quiet/quietly\n e.\n          likely meanings?                                       skaļi                 loud/loudly\n\nYour name:\n\n         The UK Linguistics Olympiad 2021\n                                 Round 1\n\nCommentary\n\n\n\n\na. What is the Latvian word for and?                                                                un\n\n   The word appears in red in Latvian text for reference.\n\nb. What does the Latvian word atkal mean?\n       again\n   The word appears in green in the Latvian text for reference. The tricky thing is that they have\n   to recognize that in the English translation, the word isn’t translated in its first instance (tad\n\nYour name:\n\n         The UK Linguistics Olympiad 2021\n                                Round 1\n\n   palika atkal klusi = then remained again silent), but it is translated in its second instance (Un\n   viņš atkal iebāza galvu alā un sauca = And he again put (his) head cave-in and called)\nc. Are the words iekliedzās and kliegt two grammatical forms of the same word?\n       Yes\n   The words appear in blue in the Latvian text for reference. The students must\n   notice that the same word is used (in two different forms) in “Pooh called out” and in\n   “You needn’t shout.” The first form is “shouted” and the next form is “shout.” The words in\n   the Latvian text share a common verb stem.\n\nd. What is the Latvian word for then?\n      tad\n   The word appears in orange in the Latvian text. The clearest context for identifying it is in the\n   phrase tad palika atkal klusi = then remained again quiet/silent.\ne. The words klusi and skaļi are antonyms. What are their likely meanings?\n   This question follows from d above. If they have sorted out the meaning of klusi, they can\n   answer the question. The answer can be either the adjective or the adverb. The Latvian forms\n   stand for both.\n                                              klusi          quiet/quietly (silent)\n                                              skaļi          loud/loudly\n\nYour name:\n\n       The UK Linguistics Olympiad 2021\n                   Round 1",
+    "answers": {}
+  }
+}

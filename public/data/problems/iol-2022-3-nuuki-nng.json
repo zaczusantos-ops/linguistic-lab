@@ -7,8 +7,6 @@
   "type": "rosetta",
   "difficulty": "Olympiad",
   "source_url": "https://olimpicos.net/iol/#2022",
-  "round": "Individual Contest",
-  "problem_number": "3",
   "intro": "Problem 3 (20 points). Here are some sentences in Nǀuuki and their English translations:",
   "corpus": {
     "sourceLabel": "Nǀuuki (Nǁng)",
@@ -95,44 +93,76 @@
     {
       "id": "t1",
       "label": "a",
-      "prompt": "Translate into English:                (b) Translate into Nǀuuki:"
+      "prompt": "Translate into English:"
     },
     {
       "id": "t2",
-      "label": "17",
-      "prompt": "na kacuuʔi ŋ ɡǀu xae ŋ ǃuu ǃʔai        23. Our mother will not call yoursg brother."
+      "label": "b",
+      "prompt": "Translate into Nǀuuki:"
     },
     {
       "id": "t3",
-      "label": "18",
-      "prompt": "na ǁu si sĩisen ŋ ɡǃari                24. It is yousg whom my dog is afraid of."
+      "label": "17",
+      "prompt": "na kacuuʔi ŋ ɡǀu xae ŋ ǃuu ǃʔai"
     },
     {
       "id": "t4",
-      "label": "19",
-      "prompt": "ǀeeki ke ǃaukea ŋ ŋǀŋ ǂhun             25. Where will youpl sing?"
+      "label": "23",
+      "prompt": "Our mother will not call yoursg brother."
     },
     {
       "id": "t5",
-      "label": "20",
-      "prompt": "ŋ kee si ǃʔai a                        26. I ask if it is our grandfather whom yousg think"
+      "label": "18",
+      "prompt": "na ǁu si sĩisen ŋ ɡǃari"
     },
     {
       "id": "t6",
-      "label": "21",
-      "prompt": "cuu xae u ŋǀii                                about."
+      "label": "24",
+      "prompt": "It is yousg whom my dog is afraid of."
     },
     {
       "id": "t7",
-      "label": "22",
-      "prompt": "cuu xae ts’aaʔa ŋ                      27. Who will dance tomorrow?"
+      "label": "19",
+      "prompt": "ǀeeki ke ǃaukea ŋ ŋǀŋ ǂhun"
     },
     {
       "id": "t8",
+      "label": "25",
+      "prompt": "Where will youpl sing?"
+    },
+    {
+      "id": "t9",
+      "label": "20",
+      "prompt": "ŋ kee si ǃʔai a"
+    },
+    {
+      "id": "t10",
+      "label": "26",
+      "prompt": "I ask if it is our grandfather whom yousg think"
+    },
+    {
+      "id": "t11",
+      "label": "21",
+      "prompt": "cuu xae u ŋǀii about."
+    },
+    {
+      "id": "t12",
+      "label": "22",
+      "prompt": "cuu xae ts’aaʔa ŋ"
+    },
+    {
+      "id": "t13",
+      "label": "27",
+      "prompt": "Who will dance tomorrow?"
+    },
+    {
+      "id": "t14",
       "label": "28",
-      "prompt": "Do youpl see us? △ !     Nǀuuki (or Nǁng) belongs to the Tuu family. It is spoken in and around Upington (ɡǃari) in the Northern Cape province of South Africa. As of 2021, it has only one remaining native speaker. ã, ĩi and õʕo are vowels. ɟ, ŋ, ts’ and ʔ are consonants. ǀ, ǃ, ǁ, ǂ and the combinations ɡǀ, ɡǃ, ŋǀ, ŋǁ, ǃh, ǁh, ǂh, ǀqh, ǂqh, ǃʔ and ǂʔ denote click consonants (in particular, ŋǀ and ŋǁ are nasal clicks).                                                     —Eimear McKnight, Samuel Ah"
+      "prompt": "Do youpl see us?"
     }
   ],
+  "round": "Individual Contest",
+  "problem_number": "3",
   "pdf_url": "https://olimpicos.net/files/iol/IOL_2022_Q1-5.pdf",
   "solution_pdf_url": "https://olimpicos.net/files/iol/IOL_2022_S1-5.pdf"
 }

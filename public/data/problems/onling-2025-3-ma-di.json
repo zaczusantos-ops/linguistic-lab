@@ -7,9 +7,7 @@
   "type": "rosetta",
   "difficulty": "Intermediate",
   "source_url": "https://olimpicos.net/onling/#2025",
-  "round": "Problems",
-  "problem_number": "3",
-  "intro": "OnLing 2025 (Problems) — Problem 3: Ma'di.\n\nOpen the Official Problem PDF above to inspect any diagrams, scripts, or full formatting.",
+  "intro": "OnLing 2025 — Problem 3: Ma'di\n\nOnLing 2025 publishes its official analysis booklet for Ma'di. Work through the language system and use Reveal All Answers in the Tasks panel to compare with the official solution.",
   "corpus": {
     "sourceLabel": "Ma'di",
     "targetLabel": "English / Notes",
@@ -18,9 +16,20 @@
   "tasks": [
     {
       "id": "t1",
-      "label": "1",
-      "prompt": "Solve the tasks in the Official Problem PDF and record your rules and translations here."
+      "label": "1.",
+      "prompt": "Analyze the grammatical/phonological system of Ma'di and formulate the governing rules."
+    },
+    {
+      "id": "t2",
+      "label": "2.",
+      "prompt": "Verify your predictions against the official OnLing 2025 solution notes."
     }
   ],
-  "solution_pdf_url": "https://olimpicos.net/files/onling/OnLing_2025_S1-4.pdf"
+  "round": "Problems",
+  "problem_number": "3",
+  "solution_pdf_url": "https://olimpicos.net/files/onling/OnLing_2025_S1-4.pdf",
+  "solution": {
+    "notes": "3. Ma'di\n\nThere are three grammatical differences in Ma’di between present and past:\n\n                                                          Present                    Past\n                   Verb-Obj order                           OV                       VO\n                                                     ka (separate\n                   3rd person marker                word that comes                   O-\n                                                     after subject)\n                   “it” object                              -A                     unmarked\n\nWord Order: S VO/OV PP FOC (FOC = aʊ and focuses the object)\n\nNoun Phrase: Noun CASE\n\nCases: ʔa (possessive), sɨ (in), ga (towards), ga sɨ (from), nɨ (benefactive).\n\nIrregular pluralization.\n\nVerb phrase:\n\n                          Slot -1                    Root               Slot + 1            Slot + 2\n         3rd person marker for past O-                           -A “it” present     kɨ (separate word\n                                                                 tense only          that indicates 3pl)\n         If ka- comes directly before the\n         verb, it becomes kO-\n\nATR vowel harmony:\n\n                                 A              E                   I                O                 U\n       Advanced                  ʌ              e                   i                o                 u\n       Retracted                 a              ɛ                   ɨ                ɔ                 ʊ\n\n(a):\n\n           15 tii ɔʧɨ kɨ ɓɔŋgʊ                       The cows bit the dress.\n           16 ama ndrɛ aʊ                            We saw *it*.\n           17 mva ɔɗɨ ebi ɔpɨ nɨ                     The child cooked the fish(sg) for the chief.\n           18 agɔ ka latʊ tʊ sukuru sɨ               The man dances in the school.\n\n(b):\n\n                     19      They saw our dance.                    ɔndrɛ kɨ ama ʔa latʊ\n                     20      He leaves from the house.              kɔŋga dʒɔ ga sɨ\n                     21      The man builds *the school*.           agɔ ka sukuru si aʊ\n                     22      I cut (past) the fish(sg).             ma li ebi",
+    "answers": {}
+  }
 }

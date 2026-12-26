@@ -4,110 +4,156 @@
   "olympiad": "NACLO",
   "year": 2020,
   "language": "Nakanai",
-  "type": "rosetta",
+  "type": "phonology",
   "difficulty": "Intermediate",
   "source_url": "https://olimpicos.net/naclo/#2020",
-  "round": "Problems",
-  "problem_number": "16",
-  "intro": "Nakanai (Lakalai) is a language spoken by around 13,000 people of the Nakanai tribe in West New Britain, Papua New Guinea. Below are some words in Nakanai given along with their so-called “reduplicated form,” a grammatical form which has a large number of different uses (e.g. plural verb marking, habituative mood 1, and collective plurals). However, these uses are irrelevant to the derivation of the reduplicated form. A verbal feature denoting that the action takes place habitually; e.g. English “I usually go on walks” P1. Provide the reduplicated forms of the following words in the table below. P2. Explain your solution.",
+  "intro": "Nakanai (Lakalai) is a language spoken by around 13,000 people of the Nakanai tribe in West New Britain, Papua New Guinea. Below are some words in Nakanai given along with their so-called “reduplicated form,” a grammatical form which has a large number of different uses (e.g. plural verb marking, habituative mood 1, and collective plurals). However, these uses are irrelevant to the derivation of the reduplicated form. A verbal feature denoting that the action takes place habitually; e.g. English “I usually go on walks”",
   "corpus": {
-    "sourceLabel": "Nakanai",
-    "targetLabel": "English / Gloss",
+    "formALabel": "Form A",
+    "formBLabel": "Form B",
     "entries": [
       {
-        "id": "r-1",
-        "source": "tahalo",
-        "target": "‘man’"
+        "id": "p-1",
+        "formA": "Underlying Form",
+        "formB": "Reduplicated Form",
+        "gloss": "Meaning"
       },
       {
-        "id": "r-2",
-        "source": "sekela",
-        "target": "‘one at a time’"
+        "id": "p-2",
+        "formA": "basi",
+        "formB": "baibasi",
+        "gloss": "‘bandicoot (a small animal)’"
       },
       {
-        "id": "r-3",
-        "source": "pita",
-        "target": "‘muddy’"
+        "id": "p-3",
+        "formA": "beta",
+        "formB": "babeta",
+        "gloss": "‘wet’"
       },
       {
-        "id": "r-4",
-        "source": "bake",
-        "target": "(a kind of fish)"
+        "id": "p-4",
+        "formA": "galolo",
+        "formB": "galololo",
+        "gloss": "‘constantly’"
       },
       {
-        "id": "r-5",
-        "source": "loke",
-        "target": "‘to break (a rope)’"
+        "id": "p-5",
+        "formA": "gove",
+        "formB": "goegove",
+        "gloss": "‘mountain’"
       },
       {
-        "id": "r-6",
-        "source": "voro",
-        "target": "‘to pound’"
+        "id": "p-6",
+        "formA": "Kise",
+        "formB": "Kekise",
+        "gloss": "(a name)"
       },
       {
-        "id": "r-7",
-        "source": "valolohoka",
-        "target": "‘to warn someone of trouble’"
+        "id": "p-7",
+        "formA": "baimopu",
+        "formB": "baimoumopu",
+        "gloss": "(a kind of fish)"
       },
       {
-        "id": "r-8",
-        "source": "pasi",
-        "target": "‘extremely’"
+        "id": "p-8",
+        "formA": "seku",
+        "formB": "seuseku",
+        "gloss": "‘to scoop up’"
       },
       {
-        "id": "r-9",
-        "source": "kusa",
-        "target": "‘to shout’"
+        "id": "p-9",
+        "formA": "hugu",
+        "formB": "hugugu",
+        "gloss": "‘to carry’"
       },
       {
-        "id": "r-10",
-        "source": "bebe",
-        "target": "‘butterfly’"
+        "id": "p-10",
+        "formA": "sasa",
+        "formB": "sasasa",
+        "gloss": "‘one’"
       },
       {
-        "id": "r-11",
-        "source": "hilo",
-        "target": "‘to see’"
+        "id": "p-11",
+        "formA": "mari",
+        "formB": "marimari",
+        "gloss": "‘to know’"
       },
       {
-        "id": "r-12",
-        "source": "sivo",
-        "target": "‘to descend’"
+        "id": "p-12",
+        "formA": "toa",
+        "formB": "tatoa",
+        "gloss": "‘to tread, to kick’"
       },
       {
-        "id": "r-13",
-        "source": "rabu",
-        "target": "‘charred wood’"
+        "id": "p-13",
+        "formA": "kirosi",
+        "formB": "kirosirosi",
+        "gloss": "‘angry’"
       },
       {
-        "id": "r-14",
-        "source": "tarile",
-        "target": "‘tree’"
+        "id": "p-14",
+        "formA": "ligi",
+        "formB": "ligiligi",
+        "gloss": "‘to hurt’"
       },
       {
-        "id": "r-15",
-        "source": "sobe",
-        "target": "‘young woman’"
+        "id": "p-15",
+        "formA": "kebo",
+        "formB": "kokebo",
+        "gloss": "‘weak, exhausted’"
       },
       {
-        "id": "r-16",
-        "source": "vitaumetari",
-        "target": "‘younger sibling’"
+        "id": "p-16",
+        "formA": "kevemuki",
+        "formB": "kevemuimuki",
+        "gloss": "(a name)"
       },
       {
-        "id": "r-17",
-        "source": "vituga",
-        "target": "‘to walk’"
+        "id": "p-17",
+        "formA": "baharu",
+        "formB": "bahararu",
+        "gloss": "‘widow’"
+      },
+      {
+        "id": "p-18",
+        "formA": "golu",
+        "formB": "golugolu",
+        "gloss": "‘thing’"
+      },
+      {
+        "id": "p-19",
+        "formA": "mota",
+        "formB": "mamota",
+        "gloss": "‘vine’"
+      },
+      {
+        "id": "p-20",
+        "formA": "kedi",
+        "formB": "keikedi",
+        "gloss": "‘to be careful’"
+      },
+      {
+        "id": "p-21",
+        "formA": "vigilemuli",
+        "formB": "vigilemulimuli",
+        "gloss": "‘to tell a story’"
       }
     ]
   },
   "tasks": [
     {
       "id": "t1",
-      "label": "1",
-      "prompt": "Solve the tasks in the Official Problem PDF and record your rules and translations here."
+      "label": "P1",
+      "prompt": "Provide the reduplicated forms of the following words in the table below. Underlying Form Reduplicated Form Meaning tahalo ‘man’ sekela ‘one at a time’ pita ‘muddy’ bake (a kind of fish)"
+    },
+    {
+      "id": "t2",
+      "label": "P2",
+      "prompt": "Explain your solution."
     }
   ],
+  "round": "Problems",
+  "problem_number": "16",
   "pdf_url": "https://olimpicos.net/files/naclo/NACLO_2020_2_Q16.pdf",
   "solution_pdf_url": "https://olimpicos.net/files/naclo/NACLO_2020_2_S16.pdf"
 }

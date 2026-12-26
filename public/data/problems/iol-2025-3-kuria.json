@@ -7,9 +7,7 @@
   "type": "rosetta",
   "difficulty": "Olympiad",
   "source_url": "https://olimpicos.net/iol/#2025",
-  "round": "Individual Contest",
-  "problem_number": "3",
-  "intro": "Problem 3 (20 points). Here are some sentences in Kuria and their English translations: (a) In (20) is a Kuria sentence with tone marking removed, and with its translation. Mark the correct tones. △ !    The Kuria language belongs to the Eastern Bantu group of the Atlantic-Congo family. It is spoken by approx. 500,000 people in Migori County in southwest Kenya and in the Mara Region in northwest Tanzania. Signs above a vowel indicate tone: ˊ = high, ˇ = rising. All other vowels have low tone. Two consecutive vowels are treated as separate, rather than as one long vowel, for the purpose of tone assignment. ꞵ is like v in vine, but pronounced with the lips held together. ɣ is like ch in Bach, but pronounced with vibration of the vocal folds. ŋ = ng in sing. ʧ = ch in church. y = y in yacht. ɛ and ɔ are vowels.",
+  "intro": "Problem 3 (20 points). Here are some sentences in Kuria and their English translations: (a) In (20) is a Kuria sentence with tone marking removed, and with its translation. Mark the correct tones.",
   "corpus": {
     "sourceLabel": "Kuria",
     "targetLabel": "English / Gloss",
@@ -98,46 +96,68 @@
         "id": "r-17",
         "source": "17. ndarya iritáárákímúra",
         "target": "— I am about to eat the secretary bird."
-      },
-      {
-        "id": "r-18",
-        "source": "(b) Translate to English:",
-        "target": "(c) Translate to Kuria:"
-      },
-      {
-        "id": "r-19",
-        "source": "21. ꞵaasukurá",
-        "target": "25. We are about to eat the seeds."
-      },
-      {
-        "id": "r-20",
-        "source": "22. toosya iʧíímbéɣo",
-        "target": "26. I sing (something)."
-      },
-      {
-        "id": "r-21",
-        "source": "23. ndóma",
-        "target": "27. Indeed, we have measured the secretary bird."
-      },
-      {
-        "id": "r-22",
-        "source": "24. naaꞵína",
-        "target": "28. We are about to burn (something)."
-      },
-      {
-        "id": "r-23",
-        "source": "A secretary bird is a bird found in sub-Saharan Africa.",
-        "target": "—Eimear McKnight"
       }
     ]
   },
   "tasks": [
     {
       "id": "t1",
-      "label": "1",
-      "prompt": "Solve the tasks in the Official Problem PDF and record your rules and translations here."
+      "label": "b",
+      "prompt": "Translate to English:"
+    },
+    {
+      "id": "t2",
+      "label": "c",
+      "prompt": "Translate to Kuria:"
+    },
+    {
+      "id": "t3",
+      "label": "21",
+      "prompt": "ꞵaasukurá"
+    },
+    {
+      "id": "t4",
+      "label": "25",
+      "prompt": "We are about to eat the seeds."
+    },
+    {
+      "id": "t5",
+      "label": "22",
+      "prompt": "toosya iʧíímbéɣo"
+    },
+    {
+      "id": "t6",
+      "label": "26",
+      "prompt": "I sing (something)."
+    },
+    {
+      "id": "t7",
+      "label": "23",
+      "prompt": "ndóma"
+    },
+    {
+      "id": "t8",
+      "label": "27",
+      "prompt": "Indeed, we have measured the secretary bird."
+    },
+    {
+      "id": "t9",
+      "label": "24",
+      "prompt": "naaꞵína"
+    },
+    {
+      "id": "t10",
+      "label": "28",
+      "prompt": "We are about to burn (something)."
+    },
+    {
+      "id": "t11",
+      "label": "29",
+      "prompt": "He has remembered (something)."
     }
   ],
+  "round": "Individual Contest",
+  "problem_number": "3",
   "pdf_url": "https://olimpicos.net/files/iol/IOL_2025_Q1-5.pdf",
   "solution_pdf_url": "https://olimpicos.net/files/iol/IOL_2025_S1-5.pdf"
 }

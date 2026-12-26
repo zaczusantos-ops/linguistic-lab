@@ -7,9 +7,7 @@
   "type": "rosetta",
   "difficulty": "Intermediate",
   "source_url": "https://olimpicos.net/uklo/#2019",
-  "round": "Problems",
-  "problem_number": "2",
-  "intro": "Your name:\n\nThe UK Linguistics Olympiad 2019 Round 2\n\nProblem 2. Two Róngs Don’t Make a Right (10 marks) According to legend, the Lepcha script was devised in the early 18th century by Prince Chakdor Namgyal of Tibet. Today, it is still used to write the Róng (   ) language, which is spoken by around 50,000 people in Sikkim, India. Róng is distantly related to Tibetan, Burmese, and Chinese.\n\nBelow are some words (1-18) written in Lepcha script, followed by their transcriptions and meanings (A-R) in a different order. Note that ó and ú are distinct vowels from o and u.",
+  "intro": "Problem 2. Two Róngs Don’t Make a Right (10 marks) According to legend, the Lepcha script was devised in the early 18th century by Prince Chakdor Namgyal of Tibet. Today, it is still used to write the Róng (   ) language, which is spoken by around 50,000 people in Sikkim, India. Róng is distantly related to Tibetan, Burmese, and Chinese.\n\nBelow are some words (1-18) written in Lepcha script, followed by their transcriptions and meanings (A-R) in a different order. Note that ó and ú are distinct vowels from o and u.\n\nA   bakto            'grain'                     J       lali             'a kind of laurel tree' B   bi               'vegetable'                 K       món              'pig' C   bik              'cow'                       L       radi             'blanket' D   chik             'to weigh'                  M       thúk             'season' E   chung            'little'                    N       tsung kóng       'a kind of sorghum' F   dú               'umbrella'                  O       tsúk             'to bite'",
   "corpus": {
     "sourceLabel": "Two Róngs Don’t Make a Right",
     "targetLabel": "English / Gloss",
@@ -23,26 +21,28 @@
         "id": "r-2",
         "source": "10",
         "target": "15"
-      },
-      {
-        "id": "r-3",
-        "source": "Q.2.3. Transcribe the following Róng words:",
-        "target": "‘to crack’,"
-      },
-      {
-        "id": "r-4",
-        "source": "‘to read’,",
-        "target": "’elephant’."
       }
     ]
   },
   "tasks": [
     {
       "id": "t1",
-      "label": "1",
-      "prompt": "Solve the tasks in the Official Problem PDF and record your rules and translations here."
+      "label": "Q.2.1",
+      "prompt": "Determine the correct correspondences between 1-18 and A-R."
+    },
+    {
+      "id": "t2",
+      "label": "Q.2.2",
+      "prompt": "Write in Lepcha: chóng ‘hand’, jik ‘native land’, thikúng ‘great-grandfather’."
+    },
+    {
+      "id": "t3",
+      "label": "Q.2.3",
+      "prompt": "Transcribe the following Róng words: ‘to crack’, ‘to read’, ’elephant’."
     }
   ],
+  "round": "Problems",
+  "problem_number": "2",
   "pdf_url": "https://olimpicos.net/files/uklo/UKLO_2019_2_Q2.pdf",
   "solution_pdf_url": "https://olimpicos.net/files/uklo/UKLO_2019_2_S2.pdf"
 }

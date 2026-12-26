@@ -7,9 +7,7 @@
   "type": "phonology",
   "difficulty": "Intermediate",
   "source_url": "https://olimpicos.net/naclo/#2022",
-  "round": "Problems",
-  "problem_number": "18",
-  "intro": "One common task in developing technologies for human languages is grapheme-to-phoneme conversion (or G2P).1 In G2P, you convert words written in orthography (the practical writing systems that people use day- to-day) to a standardized phonetic transcription that can be used for recognizing and synthesizing speech, among other things. In this problem, you will help develop G2P for Carib (Karìnja), a Cariban language spoken by about 7,400 Carib people in Venezuela, Guyana, Suriname, French Guiana, and Brazil. Below are some words in Carib with their pronunciations and meanings (a guide to the phonetic symbols is provided on the next page). Here are some words to get you started: (Table is continued on the next page.) 1. G2P also showed up in problem (L), Stopping for a Spell. However, solving problem (L) will give you no advantage in solving this problem, and vice versa. (Table continued from the previous page.) As you can see, some consonants in the phonetic transcription of Carib are different from those of",
+  "intro": "One common task in developing technologies for human languages is grapheme-to-phoneme conversion (or G2P).1 In G2P, you convert words written in orthography (the practical writing systems that people use day- to-day) to a standardized phonetic transcription that can be used for recognizing and synthesizing speech, among other things. In this problem, you will help develop G2P for Carib (Karìnja), a Cariban language spoken by about 7,400 Carib people in Venezuela, Guyana, Suriname, French Guiana, and Brazil. Below are some words in Carib with their pronunciations and meanings (a guide to the phonetic symbols is provided on the next page). Here are some words to get you started: (Table is continued on the next page.) 1. G2P also showed up in problem (L), Stopping for a Spell. However, solving problem (L) will give you no advantage in solving this problem, and vice versa. (Table continued from the previous page.) As you can see, some consonants in the phonetic transcription of Carib are different from those of English. To help you understand how these consonants are pronounced, here is some information on their location in the mouth and manner of articulation (ɽ is pronounced farther back in the mouth than ɾ).",
   "corpus": {
     "formALabel": "Form A",
     "formBLabel": "Form B",
@@ -193,51 +191,23 @@
         "formA": "mouth)",
         "formB": "hard palate)",
         "gloss": "palate)"
-      },
-      {
-        "id": "p-31",
-        "formA": "Grapheme",
-        "formB": "Environment",
-        "gloss": "Phoneme"
-      },
-      {
-        "id": "p-32",
-        "formA": "if y (a)",
-        "formB": "it is silent",
-        "gloss": "—"
-      },
-      {
-        "id": "p-33",
-        "formA": "but if y (b)",
-        "formB": "it is pronounced as",
-        "gloss": "(c)"
-      },
-      {
-        "id": "p-34",
-        "formA": "but if y (d)",
-        "formB": "it is pronounced as",
-        "gloss": "(e)"
-      },
-      {
-        "id": "p-35",
-        "formA": "but if y (f)",
-        "formB": "it is pronounced as",
-        "gloss": "(g)"
       }
     ]
   },
   "tasks": [
     {
       "id": "t1",
-      "label": "1",
-      "prompt": "question, you should ignore palatalization (none of your answers in the “Phonemes” column should include the j symbol). Note that for each entry you fill in the “Phonemes” column (i.e., (c), (e), and (f)), you should provide three answers of one or more phonemes each, and you should order your answers respectively, separated by commas (i.e., with the pronunciation of p first, then t, then k). Multiple correct answers are"
+      "label": "R1",
+      "prompt": "Fill in the following table to provide rules for the pronunciation of orthographic y. Note that for each answer you provide in the “Phoneme” column (i.e., answers (c), (e), (g), and (h)), you should answer with a single phoneme (i.e., a single character used in the phonetic transcriptions). Multiple correct answers are possible. Grapheme Environment Phoneme if y (a) it is silent —"
     },
     {
       "id": "t2",
-      "label": "R",
-      "prompt": "I Stop Being Afraid of This Problem (4/4) R3. Fill in the blanks in the following table, using the G2P rules you developed based on the data (including, but not limited to, the rules from R1 and R2). Word (orthography)          Phonetic transcription                                          Meaning makopamy                    (a)                                                             to grow dark aitopòma                    (b)                                                             hom"
+      "label": "R2",
+      "prompt": "Fill in the following table to provide rules for the pronunciation of orthographic p, t, and k. For this question, you should ignore palatalization (none of your answers in the “Phonemes” column should include the j symbol). Note that for each entry you fill in the “Phonemes” column (i.e., (c), (e), and (f)), you should provide three answers of one or more phonemes each, and you should order your answers respectively, separated by commas (i.e., with the pronunciation of p first, then t, then k). Multiple correct answers are"
     }
   ],
+  "round": "Problems",
+  "problem_number": "18",
   "pdf_url": "https://olimpicos.net/files/naclo/NACLO_2022_2_Q18.pdf",
   "solution_pdf_url": "https://olimpicos.net/files/naclo/NACLO_2022_2_S18.pdf"
 }

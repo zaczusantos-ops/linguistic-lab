@@ -1,0 +1,68 @@
+{
+  "id": "uklo-archive-2016-r1-8-somali",
+  "title": "Somali",
+  "olympiad": "UKLO",
+  "year": 2016,
+  "language": "Somali",
+  "type": "rosetta",
+  "difficulty": "Advanced",
+  "source_url": "https://www.uklo.org/past-exam-papers/",
+  "intro": "Problem 8. Somali verbs (20 marks) Somali is spoken by approximately 16.6 million people in Somalia and neighbouring countries in East Africa.\n\nThe table on the next page shows two past-tense forms for a number of Somali verbs. These forms show whether the verb’s subject is ‘I’ or ‘he’. The challenge for you is to work out how these forms are related to each other. To help you, here are some notes on how the letters are pronounced:\n\no A double vowel indicates that the vowel is long. o the ‘guttural’ consonants produced at the back of the mouth (in Latin, guttur means ‘throat’):  <q>1: a voiced uvular plosive, like a ‘g’ but pronounced at the back of the throat.  <kh>: a bit like the ‘ch’ in Scottish loch but pronounced at the back of the\n\nLanguage family: Afro-Asiatic | Author: Harold Somers | UKLO official level/mean score: Advanced_ [77%]",
+  "corpus": {
+    "sourceLabel": "Somali",
+    "targetLabel": "English / Gloss",
+    "entries": [
+      {
+        "id": "r-1",
+        "source": "",
+        "target": "Vowel sounds are much as in English."
+      },
+      {
+        "id": "r-2",
+        "source": "",
+        "target": "Consonants are also as in English except for"
+      }
+    ]
+  },
+  "tasks": [
+    {
+      "id": "t1",
+      "label": "8.",
+      "prompt": "Some cells in this table are empty except for a row-column identifier (e.g. ‘3a’). Fill the corresponding cells in the table on the answer paper. <...> is the standard notation for letters, in contrast with /.../ or [...] for sounds."
+    },
+    {
+      "id": "t2",
+      "label": "8..a",
+      "prompt": "‘I read’, etc."
+    },
+    {
+      "id": "t3",
+      "label": "8..b",
+      "prompt": "‘He read’, etc."
+    },
+    {
+      "id": "t4",
+      "label": "8..c",
+      "prompt": "meaning"
+    },
+    {
+      "id": "t5",
+      "label": "5",
+      "prompt": "1 akhriyay akhriday read 2 aragay aragtay saw 3 3a bartay taught 4 ba’ay ba’day was destroyed 5 baajiyay 5b prevented 6 baaqay baaqday announced 7 baxay baxday left 8 bi’iyay 8b destroyed 9 bilaabay 9b began"
+    },
+    {
+      "id": "t6",
+      "label": "8..8",
+      "prompt": "Somali verbs (20 marks) 3a 5b 8b 9b 10a 13b 14b 18b 20b 21b 22a 24b 27b 29b 30b"
+    },
+    {
+      "id": "t7",
+      "label": "8..8",
+      "prompt": "Somali verbs (20 marks) 3a baray 5b baajiday 8b bi’iday 9b bilaabtay 10a cunay 13b daaqday 14b dhacday 18b faraxday 20b gashay 21b go’day 22a helay 24b kacday 27b qaaday 29b xidhay 30b walaaqday Scoring: one point for each completely correct form. No half marks. (max 15)"
+    }
+  ],
+  "round": "R1 · Advanced",
+  "problem_number": "8",
+  "pdf_url": "https://www.uklo.org/wp-content/uploads/2022/05/2016_8.-Somali.pdf",
+  "solution_pdf_url": "https://www.uklo.org/wp-content/uploads/2022/05/2016_8.-Somali.pdf"
+}

@@ -7,9 +7,7 @@
   "type": "rosetta",
   "difficulty": "Intermediate",
   "source_url": "https://olimpicos.net/onling/#2021",
-  "round": "Problems",
-  "problem_number": "1",
-  "intro": "OnLing 2021 (Problems) — Problem 1: Thai.\n\nOpen the Official Problem PDF above to inspect any diagrams, scripts, or full formatting.",
+  "intro": "OnLing 2021 — Problem 1: Thai\n\nOnLing 2021 publishes its official analysis booklet for Thai. Work through the language system and use Reveal All Answers in the Tasks panel to compare with the official solution.",
   "corpus": {
     "sourceLabel": "Thai",
     "targetLabel": "English / Notes",
@@ -18,9 +16,20 @@
   "tasks": [
     {
       "id": "t1",
-      "label": "1",
-      "prompt": "Solve the tasks in the Official Problem PDF and record your rules and translations here."
+      "label": "1.",
+      "prompt": "Analyze the grammatical/phonological system of Thai and formulate the governing rules."
+    },
+    {
+      "id": "t2",
+      "label": "2.",
+      "prompt": "Verify your predictions against the official OnLing 2021 solution notes."
     }
   ],
-  "solution_pdf_url": "https://olimpicos.net/files/onling/OnLing_2021_S1-4.pdf"
+  "round": "Problems",
+  "problem_number": "1",
+  "solution_pdf_url": "https://olimpicos.net/files/onling/OnLing_2021_S1-4.pdf",
+  "solution": {
+    "notes": "1. Thai\n\nIn the clips featured in this problem, the Thai pronouns are used as follows:\n\n   •   gae is used derogatorily.\n   •   kun is used in a professional context.\n   •   taan is used to address a person of higher status.\n   •   ter is used informally.\n\n                                           Clip                                   Answer\n\n               A judge talks to a person in court                                 kun\n\n               A man talks to a high-ranking official                             taan\n\n               A person aggressively challenges another person to a fight         gae\n\n               A reporter attempts to revive a woman who has collapsed            kun\n\n               A woman says something to a man in an informal setting             ter\n\n               A monk makes a request of a person of high standing                taan\n\n\nGrading\nEach correct answer is worth 4 points. Total score is capped at 20 points.",
+    "answers": {}
+  }
 }

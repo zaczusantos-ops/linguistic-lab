@@ -7,9 +7,7 @@
   "type": "rosetta",
   "difficulty": "Intermediate",
   "source_url": "https://olimpicos.net/naclo/#2022",
-  "round": "Problems",
-  "problem_number": "16",
-  "intro": "To understand a piece of text, it can be extremely helpful to have some background knowledge about the items discussed in the text: What properties do the items have, and how are they related to each other? This problem deals with the important question of how we can represent such information in a way that a computer can use. As part of an initiative to increase their nation’s health, the Yaldish government has decided to list the mineral potassium (which is abbreviated as K) on their nutrition labels. To ensure proper labeling, the Yaldish Unified Ministry (YUM) maintains a Food Database of Compositions (FDC), but prior to the recent update in requirements, they were not tracking potassium. Obtaining this information for each food listed in the database through lab testing would be time-intensive and costly. The Yaldish have thus hired NacLabs to develop a method to supplement the YUM FDC with the English-Language (EL) FDC, which has more complete nutritional information. The main challenge that NacLabs faces is that the food descriptions in the YUM FDC are written in Yaldish.",
+  "intro": "To understand a piece of text, it can be extremely helpful to have some background knowledge about the items discussed in the text: What properties do the items have, and how are they related to each other? This problem deals with the important question of how we can represent such information in a way that a computer can use. As part of an initiative to increase their nation’s health, the Yaldish government has decided to list the mineral potassium (which is abbreviated as K) on their nutrition labels. To ensure proper labeling, the Yaldish Unified Ministry (YUM) maintains a Food Database of Compositions (FDC), but prior to the recent update in requirements, they were not tracking potassium. Obtaining this information for each food listed in the database through lab testing would be time-intensive and costly. The Yaldish have thus hired NacLabs to develop a method to supplement the YUM FDC with the English-Language (EL) FDC, which has more complete nutritional information. The main challenge that NacLabs faces is that the food descriptions in the YUM FDC are written in Yaldish. Even though they are also translated into English, the descriptions are not exactly the same as the descriptions of similar foods in the EL FDC (which are described only in English). The following demonstrates",
   "corpus": {
     "sourceLabel": "Yumology",
     "targetLabel": "English / Gloss",
@@ -23,201 +21,88 @@
         "id": "r-2",
         "source": "Puréed vine tomatoes, pasteurized and packaged",
         "target": "Tomato sauce, canned"
-      },
-      {
-        "id": "r-3",
-        "source": "E02",
-        "target": "778"
-      },
-      {
-        "id": "r-4",
-        "source": "B1484; C0126; E0133; F0013",
-        "target": "A2001"
-      },
-      {
-        "id": "r-5",
-        "source": "E03",
-        "target": "74"
-      },
-      {
-        "id": "r-6",
-        "source": "B1245; C0126; E0215; F0013",
-        "target": "A2003"
-      },
-      {
-        "id": "r-7",
-        "source": "YUM ID",
-        "target": "Estimated K mg/100g"
-      },
-      {
-        "id": "r-8",
-        "source": "Facets",
-        "target": "Extra facet"
-      },
-      {
-        "id": "r-9",
-        "source": "Y1",
-        "target": "201"
-      },
-      {
-        "id": "r-10",
-        "source": "B1136; C4545; E0133; F0003",
-        "target": "A2003"
-      },
-      {
-        "id": "r-11",
-        "source": "Y2",
-        "target": "250"
-      },
-      {
-        "id": "r-12",
-        "source": "B1530; C0339; E0115; F0003",
-        "target": "A2003"
-      },
-      {
-        "id": "r-13",
-        "source": "Y3",
-        "target": "250"
-      },
-      {
-        "id": "r-14",
-        "source": "B1484; C0339; E0114; F0013",
-        "target": "A2003"
-      },
-      {
-        "id": "r-15",
-        "source": "Y4",
-        "target": "107"
-      },
-      {
-        "id": "r-16",
-        "source": "B1245; C0126; E0133; F0003",
-        "target": "A2001"
-      },
-      {
-        "id": "r-17",
-        "source": "Y5",
-        "target": "189.5"
-      },
-      {
-        "id": "r-18",
-        "source": "B1430; C0120; E0215; F0013",
-        "target": "A2002"
-      },
-      {
-        "id": "r-19",
-        "source": "Y6",
-        "target": "170"
-      },
-      {
-        "id": "r-20",
-        "source": "B1430; C0120; E0310; F0013",
-        "target": "A2002"
-      },
-      {
-        "id": "r-21",
-        "source": "Y7",
-        "target": "(c)"
-      },
-      {
-        "id": "r-22",
-        "source": "B1423; C0140; E1152; F0001",
-        "target": "A2001"
-      },
-      {
-        "id": "r-23",
-        "source": "Y8",
-        "target": "(d)"
-      },
-      {
-        "id": "r-24",
-        "source": "B1245; C0121; E0151; F0013",
-        "target": "A2003"
-      },
-      {
-        "id": "r-25",
-        "source": "Y9",
-        "target": "(e)"
-      },
-      {
-        "id": "r-26",
-        "source": "B2530; C0126; E0215; F0013",
-        "target": "A2003"
       }
     ]
   },
   "tasks": [
     {
       "id": "t1",
-      "label": "1",
-      "prompt": "question, you do not need to describe what any specific facets mean. As noted above, your answer to this question should not involve the “extra facets.”"
+      "label": "P1",
+      "prompt": "Two foods in the EL FDC are missing part of their description ((a) and (b)). Fill in the missing information. Word order does not matter as long as the desired meaning is clear."
     },
     {
       "id": "t2",
-      "label": "P",
-      "prompt": "Yumology (4/6) P4. Each facet starts with a letter (B, C, E, F, or A). The facets that start with F describe whether the food is cooked. What type of information does each other letter correspond to? B: C: E: F:      whether the food is cooked A: P5. For each of the following facets, briefly describe what that facet means:"
+      "label": "P2",
+      "prompt": "Three foods in the YUM FDC are missing their “Estimated K mg/100g” values ((c), (d), and (e)). Fill in the missing values. Note that the “extra facet” is not involved in determining these values. EL FDC EL ID Description K mg/100 grams Facets Extra facet E01 Apple, raw, with skin 107 B1245; C0121; E0151; F0003 A2003 Pineapple rings, homemade, oven-dried"
     },
     {
       "id": "t3",
-      "label": "a",
-      "prompt": "B1245"
+      "label": "P3",
+      "prompt": "Briefly describe how the “Estimated K mg/100g” values are determined in the YUM FDC. For this question, you do not need to describe what any specific facets mean. As noted above, your answer to this"
     },
     {
       "id": "t4",
-      "label": "b",
-      "prompt": "B1530"
+      "label": "should",
+      "prompt": "not involve the “extra facets.”"
     },
     {
       "id": "t5",
-      "label": "c",
-      "prompt": "C0240"
+      "label": "P4",
+      "prompt": "Each facet starts with a letter (B, C, E, F, or A). The facets that start with F describe whether the food is cooked. What type of information does each other letter correspond to? B: C: E: F: whether the food is cooked A:"
     },
     {
       "id": "t6",
-      "label": "d",
-      "prompt": "E0310"
+      "label": "P5",
+      "prompt": "For each of the following facets, briefly describe what that facet means:"
     },
     {
       "id": "t7",
-      "label": "e",
-      "prompt": "F0013"
+      "label": "P5.a",
+      "prompt": "B1245"
     },
     {
       "id": "t8",
-      "label": "f",
-      "prompt": "F0001 P6. Name a food ingredient that might have the facet B1438."
+      "label": "P5.b",
+      "prompt": "B1530"
     },
     {
       "id": "t9",
-      "label": "P",
-      "prompt": "Yumology (5/6) P7. For each of the following YUM IDs from the YUM FDC, give a food description that could be associated with that ID (in the style of the descriptions in the EL FDC). There are many possible answers. For full credit, make sure that your answers cover all of the facets listed with each YUM ID:"
+      "label": "P5.c",
+      "prompt": "C0240"
     },
     {
       "id": "t10",
-      "label": "a",
-      "prompt": "Y4"
+      "label": "P5.d",
+      "prompt": "E0310"
     },
     {
       "id": "t11",
-      "label": "b",
-      "prompt": "Y5"
+      "label": "P5.e",
+      "prompt": "F0013"
     },
     {
       "id": "t12",
-      "label": "c",
-      "prompt": "Y6"
+      "label": "P5.f",
+      "prompt": "F0001"
     },
     {
       "id": "t13",
-      "label": "d",
-      "prompt": "Y9 P8. Even though they were not previously using it, NacLabs has decided to now include the “extra facet” in determining the “Estimated K mg/100g” values in the YUM FDC. Will this decision make the estimated values more accurate or less accurate? Explain your answer. Glossary of food terms: Apples are a fruit grown on a tree, available in red, green, and yellow varieties. Applesauce is a dish made of apples (with their seeds and skin removed) blended until smooth."
+      "label": "P6",
+      "prompt": "Name a food ingredient that might have the facet B1438."
     },
     {
       "id": "t14",
-      "label": "P",
-      "prompt": "Yumology (6/6) (glossary of food terms, continued from the previous page) Mincing refers to chopping food into very small pieces. Pasteurization is a process of heating food before packaging it in order to increase its shelf life. Pan-frying is a method of cooking vegetables and other foods in a pan. Pineapples are a fruit grown in a shrub. Potatoes are a root vegetable. They are often served either baked (in which case the whole potato is baked"
+      "label": "P7",
+      "prompt": "For each of the following YUM IDs from the YUM FDC, give a food description that could be associated with that ID (in the style of the descriptions in the EL FDC). There are many possible answers. For full credit, make sure that your answers cover all of the facets listed with each YUM ID:"
+    },
+    {
+      "id": "t15",
+      "label": "P8",
+      "prompt": "Even though they were not previously using it, NacLabs has decided to now include the “extra facet” in determining the “Estimated K mg/100g” values in the YUM FDC. Will this decision make the estimated values more accurate or less accurate? Explain your answer. Glossary of food terms: Apples are a fruit grown on a tree, available in red, green, and yellow varieties. Applesauce is a dish made of apples (with their seeds and skin removed) blended until smooth."
     }
   ],
+  "round": "Problems",
+  "problem_number": "16",
   "pdf_url": "https://olimpicos.net/files/naclo/NACLO_2022_2_Q16.pdf",
   "solution_pdf_url": "https://olimpicos.net/files/naclo/NACLO_2022_2_S16.pdf"
 }

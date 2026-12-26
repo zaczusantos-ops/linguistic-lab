@@ -1,0 +1,163 @@
+{
+  "id": "uklo-archive-2012-r2-3-english",
+  "title": "English",
+  "olympiad": "UKLO",
+  "year": 2012,
+  "language": "English",
+  "type": "rosetta",
+  "difficulty": "Olympiad",
+  "source_url": "https://www.uklo.org/past-exam-papers/",
+  "intro": "UKLO Round 2 2012\n\nProfessor Monotone’s “Astounding Linguistic Knowledge Engine for Making Inferences” (ALKEMI) can, when given a list of true statements, deduce further true statements from it. For example, if it knows that “Professor Monotone can read Russian”, it can deduce that “Professor Monotone can read”. We represent this as: Professor Monotone can read Russian  Professor Monotone can read This means that whenever the first statement is true, the second has to be true, too; there’s no way for the first to be true while the second is false. We call this a legitimate inference. The Professor’s machine can go through statements and, by making particular sorts of changes, generate further statements that follow from them. However, it’s not as easy as replacing “can read Russian” with “can read” anywhere you find it. For example, funny things happen when the statement contains one of a set of words called\n\nLanguage family: Indo-European, Germanic | Author: James Pustejovsky, Patrick Littell | UKLO official level/mean score: Round 2 [71%]",
+  "corpus": {
+    "sourceLabel": "English",
+    "targetLabel": "English / Gloss",
+    "entries": [
+      {
+        "id": "r-1",
+        "source": "No student can read Russian  No student can read",
+        "target": "WRONG!"
+      },
+      {
+        "id": "r-2",
+        "source": "A",
+        "target": "Every"
+      },
+      {
+        "id": "r-3",
+        "source": "Left",
+        "target": "Downward"
+      },
+      {
+        "id": "r-4",
+        "source": "B",
+        "target": "Every"
+      },
+      {
+        "id": "r-5",
+        "source": "Right",
+        "target": "Upward"
+      },
+      {
+        "id": "r-6",
+        "source": "C",
+        "target": "No"
+      },
+      {
+        "id": "r-7",
+        "source": "Left",
+        "target": "Upward"
+      },
+      {
+        "id": "r-8",
+        "source": "D",
+        "target": "No"
+      },
+      {
+        "id": "r-9",
+        "source": "Right",
+        "target": "Downward"
+      },
+      {
+        "id": "r-10",
+        "source": "E",
+        "target": "Some"
+      },
+      {
+        "id": "r-11",
+        "source": "Left",
+        "target": "Upward"
+      },
+      {
+        "id": "r-12",
+        "source": "F",
+        "target": "Some"
+      },
+      {
+        "id": "r-13",
+        "source": "Right",
+        "target": "Upward"
+      },
+      {
+        "id": "r-14",
+        "source": "•",
+        "target": "Every teacher can read English  Every English teacher can read English"
+      },
+      {
+        "id": "r-15",
+        "source": "•",
+        "target": "Some English students can read English  Some English students can read"
+      },
+      {
+        "id": "r-16",
+        "source": "•",
+        "target": "No English student can read Russian  No student can read Russian"
+      },
+      {
+        "id": "r-17",
+        "source": "•",
+        "target": "Every teacher can read English and Russian  Every teacher can read Russian"
+      },
+      {
+        "id": "r-18",
+        "source": "•",
+        "target": "No student can read Russian  No student can read English and Russian"
+      },
+      {
+        "id": "r-19",
+        "source": "•",
+        "target": "Every teacher can read English  Every Russian teacher can read English"
+      },
+      {
+        "id": "r-20",
+        "source": "•",
+        "target": "Some Russian students can read English  Some students can read English"
+      },
+      {
+        "id": "r-21",
+        "source": "•",
+        "target": "No English student can read  No English student can read English"
+      }
+    ]
+  },
+  "tasks": [
+    {
+      "id": "t1",
+      "label": "Q3",
+      "prompt": "1. Which table row (A-F) contains a mistake and caused the machine to draw one or more illegitimate inferences? (2 points)"
+    },
+    {
+      "id": "t2",
+      "label": "Q3",
+      "prompt": "2.The list of inferences isn’t complete. The professor’s machine could draw additional inferences as well. Using only words that appear in the list of valid inferences above, generate another legitimate inference that the machine could have drawn from “Every teacher can read English”. (4 points)"
+    },
+    {
+      "id": "t3",
+      "label": "Q3",
+      "prompt": "3. The professor’s machine doesn’t yet understand every quantifier. Help it learn the quantifiers at least three, at most three, and not all by completing the table below in your answer book: put “Upward” or “Downward” in the appropriate cells. (9 points) Quantifier Side Direction G At least three Left H At least three Right I At most three Left J At most three Right"
+    },
+    {
+      "id": "t4",
+      "label": "Q3",
+      "prompt": "The little engine that could .... read 3 G. H. I. J. K. L."
+    },
+    {
+      "id": "t5",
+      "label": "Q3",
+      "prompt": "The little engine that could .... read 15 1 C 1 2 Every teacher can read. 2 3 G. Upward 2"
+    },
+    {
+      "id": "t6",
+      "label": "Q3.H",
+      "prompt": "Upward 2"
+    },
+    {
+      "id": "t7",
+      "label": "Q3.I",
+      "prompt": "Downward 2"
+    }
+  ],
+  "round": "R2 · Round 2",
+  "problem_number": "3",
+  "pdf_url": "https://www.uklo.org/wp-content/uploads/2022/09/2012r2.3-English.pdf",
+  "solution_pdf_url": "https://www.uklo.org/wp-content/uploads/2022/09/2012r2.3-English.pdf"
+}

@@ -7,9 +7,7 @@
   "type": "rosetta",
   "difficulty": "Intermediate",
   "source_url": "https://olimpicos.net/onling/#2025",
-  "round": "Problems",
-  "problem_number": "4",
-  "intro": "OnLing 2025 (Problems) — Problem 4: Swahili.\n\nOpen the Official Problem PDF above to inspect any diagrams, scripts, or full formatting.",
+  "intro": "OnLing 2025 — Problem 4: Swahili\n\nOnLing 2025 publishes its official analysis booklet for Swahili. Work through the language system and use Reveal All Answers in the Tasks panel to compare with the official solution.",
   "corpus": {
     "sourceLabel": "Swahili",
     "targetLabel": "English / Notes",
@@ -18,9 +16,20 @@
   "tasks": [
     {
       "id": "t1",
-      "label": "1",
-      "prompt": "Solve the tasks in the Official Problem PDF and record your rules and translations here."
+      "label": "1.",
+      "prompt": "Analyze the grammatical/phonological system of Swahili and formulate the governing rules."
+    },
+    {
+      "id": "t2",
+      "label": "2.",
+      "prompt": "Verify your predictions against the official OnLing 2025 solution notes."
     }
   ],
-  "solution_pdf_url": "https://olimpicos.net/files/onling/OnLing_2025_S1-4.pdf"
+  "round": "Problems",
+  "problem_number": "4",
+  "solution_pdf_url": "https://olimpicos.net/files/onling/OnLing_2025_S1-4.pdf",
+  "solution": {
+    "notes": "4. Swahili\n\nDictionary:\n\n                                 Word             Meaning\n\n                           zaa          hour\n\n                           dakyka       minute\n\n                           modja        1\n\n                           mbyly        2\n\n                           tatu         3\n\n                           nne          4\n\n                           tano         5\n\n                           zyta         6\n\n                           zaba         7\n\n                           nane         8\n\n                           tyza         9\n\n                           kumy         10\n\n                           yxyryny      20\n\n                           thelathini   30*\n\n                           robo         quarter\n\n                           nusu         half\n\n                           na           and\n\n                           kazoro       to / minus\n\n                           uzyku        night (18:01—3:59)\n\n                           alfadjyry    dawn (4:00—6:00)\n\n                           azubuhy      morning (6:01—11:59)\n\n                           mcana        day (12:00—15:00)\n\n                           djyony       evening (15:01—18:00)\n\nNumeral structure: tens [na units].\n\n Structure of the standard time notation:\n\n  :00                                                         —\n\n:01—:14​\n                                                dakyka      minutes from the last hour\n:16—:29              last hour\n                                        na\n  :15                                                             robo\n           zaa                                                                               daypart\n  :30                                                             nusu\n\n:31—:44\n                                                dakyka       minutes till the next hour\n:46—:59              next hour       kazoro\n  :45                                                             robo*\n\n Hours lie between 1 and 12 inclusively; counting starts from 6:00/18:00.\n\n * kazoro + robo are merged into a single word kazorobo, which is the answer for task (b).\n\n The script used in the contest contained a typo and did not correctly display the answers that\n contained number 11. This will be taken into account during the grading.",
+    "answers": {}
+  }
 }

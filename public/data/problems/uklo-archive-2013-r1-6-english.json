@@ -1,0 +1,128 @@
+{
+  "id": "uklo-archive-2013-r1-6-english",
+  "title": "English",
+  "olympiad": "UKLO",
+  "year": 2013,
+  "language": "English",
+  "type": "rosetta",
+  "difficulty": "Advanced",
+  "source_url": "https://www.uklo.org/past-exam-papers/",
+  "intro": "2013\n\nMariko, a student of English as a foreign language, came across a piece of paper on which her English teacher had been planning a lesson on English grammar, so, being an ambitious and conscientious student, she thought she decided to prepare for the next lesson by reading the teacher’s notes. Here’s what she found. Teach them this analysis:\n\nLanguage family: Indo-European, Germanic | Author: Dick Hudson | UKLO official level/mean score: Intermediate / Advanced [49% // 58%]",
+  "corpus": {
+    "sourceLabel": "English",
+    "targetLabel": "English / Gloss",
+    "entries": [
+      {
+        "id": "r-1",
+        "source": "6",
+        "target": "The long and short of English verbs (15 marks)"
+      }
+    ]
+  },
+  "tasks": [
+    {
+      "id": "t1",
+      "label": "1",
+      "prompt": "Helen was a tall girl | when she was young. A A B"
+    },
+    {
+      "id": "t2",
+      "label": "2",
+      "prompt": "She is always | late. A"
+    },
+    {
+      "id": "t3",
+      "label": "3",
+      "prompt": "Were you | ever | in Wales?"
+    },
+    {
+      "id": "t4",
+      "label": "4",
+      "prompt": "Yes, we were once."
+    },
+    {
+      "id": "t5",
+      "label": "5",
+      "prompt": "Mount Everest is a lot higher | in fact than Snowdon is. Then use this classification to teach them the rule for reducing is to ’s."
+    },
+    {
+      "id": "t6",
+      "label": "6",
+      "prompt": "Helen is a tall girl now. ✓"
+    },
+    {
+      "id": "t7",
+      "label": "7",
+      "prompt": "She is always late. ✓"
+    },
+    {
+      "id": "t8",
+      "label": "8",
+      "prompt": "She is late more often than Mary is. "
+    },
+    {
+      "id": "t9",
+      "label": "9",
+      "prompt": "The concert is in the evening. ✓"
+    },
+    {
+      "id": "t10",
+      "label": "10",
+      "prompt": "The meeting is in the same room in the morning that the concert is in the evening. "
+    },
+    {
+      "id": "t11",
+      "label": "11",
+      "prompt": "Where is that? ✓"
+    },
+    {
+      "id": "t12",
+      "label": "12",
+      "prompt": "Joan is doing well, and Helen is too.  Rule: Is can shorten to ’s when it is accompanied by a type X element which is positioned Y it. Questions"
+    },
+    {
+      "id": "t13",
+      "label": "12.6.1",
+      "prompt": "As you can see, the teacher had underlined some words or word-groups, with a separating | between adjacent words that needed separating, and had started labelling the underlined items with A’s and B’s but had only labelled the first few. Your task is to complete the classification of the underlined items in sentences (2) to (5), making sure that whatever analysis you adopt is relevant to the change of is to ’s."
+    },
+    {
+      "id": "t14",
+      "label": "12.6.2",
+      "prompt": "The teacher’s notes use ✓ and  to show which sentences allow the underlined is to change to ’s and which don’t, but unfortunately they include only part of the rule. Your task is to complete the rule by specifying X and Y so as to explain the differences. 2013 6 The long and short of English verbs [15 marks] 17 points: • 6.1: 1 point each per A/B • 6.2: 3 points each for fillers. o require mention of A. o accept Y = ‘Anywhere but in front of it’ or ‘to the right of’. Not Y = ‘in front"
+    },
+    {
+      "id": "t15",
+      "label": "12.6.1",
+      "prompt": "She (is) always late."
+    },
+    {
+      "id": "t16",
+      "label": "2",
+      "prompt": "B A"
+    },
+    {
+      "id": "t17",
+      "label": "3",
+      "prompt": "(Were) you ever in Wales? A B A"
+    },
+    {
+      "id": "t18",
+      "label": "4",
+      "prompt": "(Yes,) we (were) once. A B"
+    },
+    {
+      "id": "t19",
+      "label": "5",
+      "prompt": "Mount Everest (is) a lot higher in fact (than) Snowdon (is). A A B A"
+    },
+    {
+      "id": "t20",
+      "label": "5.6.2",
+      "prompt": "X= A Y = after"
+    }
+  ],
+  "round": "R1 · Intermediate, Advanced",
+  "problem_number": "6",
+  "pdf_url": "https://www.uklo.org/wp-content/uploads/2022/09/2013.6-English.pdf",
+  "solution_pdf_url": "https://www.uklo.org/wp-content/uploads/2022/09/2013.6-English.pdf"
+}

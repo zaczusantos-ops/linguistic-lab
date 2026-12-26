@@ -7,9 +7,7 @@
   "type": "rosetta",
   "difficulty": "Olympiad",
   "source_url": "https://olimpicos.net/iol/#2004",
-  "round": "Individual Contest",
-  "problem_number": "5",
-  "intro": "Problem No.5 (10 points) The table below contains Chuvash verbs (in Latin transliteration) and their English translations. Some of the data has been left out. one flat to another) Assignment. Fill in the gaps. If in some cases you cannot form a Chuvash verb with certainty, indicate it. Explain your solution. Note. & is pronounced as a short a, ' is pronounced as a short e, ü is pronounced similarly to English ew as in stew, ç is pronounced similarly to English c as in cereal, ( is pronounced similarly to English ch as in church. Chuvash is a Turkic language. It is spoken by some 1.5 million people in Chuvashia and some other regions of Russian Federation.",
+  "intro": "Problem No.5 (10 points) The table below contains Chuvash verbs (in Latin transliteration) and their English translations. Some of the data has been left out. one flat to another)",
   "corpus": {
     "sourceLabel": "Chuvash",
     "targetLabel": "English / Gloss",
@@ -184,10 +182,12 @@
   "tasks": [
     {
       "id": "t1",
-      "label": "1",
-      "prompt": "Solve the tasks in the Official Problem PDF and record your rules and translations here."
+      "label": ".",
+      "prompt": "Fill in the gaps. If in some cases you cannot form a Chuvash verb with certainty, indicate it. Explain your solution. Note. & is pronounced as a short a, ' is pronounced as a short e, ü is pronounced similarly to English ew as in stew, ç is pronounced similarly to English c as in cereal, ( is pronounced similarly to English ch as in church. Chuvash is a Turkic language. It is spoken by some 1.5 million people in Chuvashia and some other regions of Russian Federation."
     }
   ],
+  "round": "Individual Contest",
+  "problem_number": "5",
   "pdf_url": "https://olimpicos.net/files/iol/IOL_2004_Q1-5.pdf",
   "solution_pdf_url": "https://olimpicos.net/files/iol/IOL_2004_S1-5.pdf"
 }

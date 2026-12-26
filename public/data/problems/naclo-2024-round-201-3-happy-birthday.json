@@ -4,288 +4,275 @@
   "olympiad": "NACLO",
   "year": 2024,
   "language": "Happy Birthday!",
-  "type": "kibuzi",
+  "type": "rosetta",
   "difficulty": "Intermediate",
   "source_url": "https://olimpicos.net/naclo/#2024",
-  "round": "Problems",
-  "problem_number": "3",
-  "intro": "Make sure you record your answers in your Answer Sheets! The Ewe language is spoken principally in Ghana, Togo, and Benin. Names in Ewe are often connected to the day on which a person was born. (Not all Ewe names are related to date of birth, but all the names used in this problem are.) Below are some dates along with one possible name for a child born on each date. For your convenience, we have also provided calendars for January 2024 and February 2024 on the next page. All dates in this problem are from 2024. “ɔ” is a vowel sound a little like the “aw” in “paw”. C1. On your Answer Sheets, indicate whether each name below would typically be a female name or a male name. You should record your answers by writing one letter in each box: write F for female or M for male. a. Awusi          b. Kwadzo             c. Adzo          d. Kofi         e. Afiwa C2. On your Answer Sheets, match each date below to a name that could be given to a child born on that day. Some of the names listed here also appear in the examples above. Each name will be used exactly once. C3. On which day could a child named Kofi have been born? Write the correct letter on your Answer Sheet.",
+  "intro": "Make sure you record your answers in your Answer Sheets! The Ewe language is spoken principally in Ghana, Togo, and Benin. Names in Ewe are often connected to the day on which a person was born. (Not all Ewe names are related to date of birth, but all the names used in this problem are.) Below are some dates along with one possible name for a child born on each date. For your convenience, we have also provided calendars for January 2024 and February 2024 on the next page. All dates in this problem are from 2024. “ɔ” is a vowel sound a little like the “aw” in “paw”.",
   "corpus": {
     "sourceLabel": "Happy Birthday!",
-    "targetLabel": "Translations (Scrambled)",
-    "sourceItems": [
+    "targetLabel": "English / Gloss",
+    "entries": [
       {
-        "id": "s-1",
-        "text": "A. jaajirla"
+        "id": "r-1",
+        "source": "A. jaajirla",
+        "target": "B. jaajingka"
       },
       {
-        "id": "s-2",
-        "text": "A. yamarla"
+        "id": "r-2",
+        "source": "A. yamarla",
+        "target": "B. yamangka"
       },
       {
-        "id": "s-3",
-        "text": "January 7"
+        "id": "r-3",
+        "source": "January 7",
+        "target": "Kɔsi (male child)"
       },
       {
-        "id": "s-4",
-        "text": "January 27"
+        "id": "r-4",
+        "source": "January 27",
+        "target": "Kwami (male child)"
       },
       {
-        "id": "s-5",
-        "text": "January 9"
+        "id": "r-5",
+        "source": "January 9",
+        "target": "Kɔbla (male child)"
       },
       {
-        "id": "s-6",
-        "text": "February 6"
+        "id": "r-6",
+        "source": "February 6",
+        "target": "Abla (female child)"
       },
       {
-        "id": "s-7",
-        "text": "January 11"
+        "id": "r-7",
+        "source": "January 11",
+        "target": "Yawa (female child)"
       },
       {
-        "id": "s-8",
-        "text": "February 11"
+        "id": "r-8",
+        "source": "February 11",
+        "target": "Akosua (female child)"
       },
       {
-        "id": "s-9",
-        "text": "January 14"
+        "id": "r-9",
+        "source": "January 14",
+        "target": "Kwasi (male child)"
       },
       {
-        "id": "s-10",
-        "text": "February 13"
+        "id": "r-10",
+        "source": "February 13",
+        "target": "Kwamla (male child)"
       },
       {
-        "id": "s-11",
-        "text": "January 15"
+        "id": "r-11",
+        "source": "January 15",
+        "target": "Kɔdzo (male child)"
       },
       {
-        "id": "s-12",
-        "text": "February 22"
+        "id": "r-12",
+        "source": "February 22",
+        "target": "Yao (male child)"
       },
       {
-        "id": "s-13",
-        "text": "January 20"
+        "id": "r-13",
+        "source": "January 20",
+        "target": "Ami (female child)"
       },
       {
-        "id": "s-14",
-        "text": "February 26"
+        "id": "r-14",
+        "source": "February 26",
+        "target": "Adzoa (female child)"
       },
       {
-        "id": "s-15",
-        "text": "January 24"
-      },
-      {
-        "id": "s-16",
-        "text": "(i) January 10"
-      },
-      {
-        "id": "s-17",
-        "text": "(ii) January 13"
-      },
-      {
-        "id": "s-18",
-        "text": "(iii) January 16"
-      },
-      {
-        "id": "s-19",
-        "text": "(iv) January 26"
-      },
-      {
-        "id": "s-20",
-        "text": "(v) January 29"
-      },
-      {
-        "id": "s-21",
-        "text": "(vi) February 8"
-      },
-      {
-        "id": "s-22",
-        "text": "i. Dzoɖagbe"
-      },
-      {
-        "id": "s-23",
-        "text": "1. The linguist met the programmer."
-      },
-      {
-        "id": "s-24",
-        "text": "2. The cartoonist saw the spy."
-      },
-      {
-        "id": "s-25",
-        "text": "3. The watchmaker is asleep."
-      },
-      {
-        "id": "s-26",
-        "text": "4. The happy concierge met the ballerina."
-      },
-      {
-        "id": "s-27",
-        "text": "5. The spy saw the woodcarver."
-      },
-      {
-        "id": "s-28",
-        "text": "6. The spy is knowledgeable."
-      },
-      {
-        "id": "s-29",
-        "text": "7. The main detective visited the ballerina."
-      }
-    ],
-    "targetItems": [
-      {
-        "id": "t-1",
-        "label": "A",
-        "text": "B. jaajingka"
-      },
-      {
-        "id": "t-2",
-        "label": "B",
-        "text": "B. yamangka"
-      },
-      {
-        "id": "t-3",
-        "label": "C",
-        "text": "Kɔsi (male child)"
-      },
-      {
-        "id": "t-4",
-        "label": "D",
-        "text": "Kwami (male child)"
-      },
-      {
-        "id": "t-5",
-        "label": "E",
-        "text": "Kɔbla (male child)"
-      },
-      {
-        "id": "t-6",
-        "label": "F",
-        "text": "Abla (female child)"
-      },
-      {
-        "id": "t-7",
-        "label": "G",
-        "text": "Yawa (female child)"
-      },
-      {
-        "id": "t-8",
-        "label": "H",
-        "text": "Akosua (female child)"
-      },
-      {
-        "id": "t-9",
-        "label": "I",
-        "text": "Kwasi (male child)"
-      },
-      {
-        "id": "t-10",
-        "label": "J",
-        "text": "Kwamla (male child)"
-      },
-      {
-        "id": "t-11",
-        "label": "K",
-        "text": "Kɔdzo (male child)"
-      },
-      {
-        "id": "t-12",
-        "label": "L",
-        "text": "Yao (male child)"
-      },
-      {
-        "id": "t-13",
-        "label": "M",
-        "text": "Ami (female child)"
-      },
-      {
-        "id": "t-14",
-        "label": "N",
-        "text": "Adzoa (female child)"
-      },
-      {
-        "id": "t-15",
-        "label": "O",
-        "text": "Aku (female child)"
-      },
-      {
-        "id": "t-16",
-        "label": "P",
-        "text": "(a) Afua"
-      },
-      {
-        "id": "t-17",
-        "label": "Q",
-        "text": "(b) Kɔku"
-      },
-      {
-        "id": "t-18",
-        "label": "R",
-        "text": "(c) Yao"
-      },
-      {
-        "id": "t-19",
-        "label": "S",
-        "text": "(d) Adzoa"
-      },
-      {
-        "id": "t-20",
-        "label": "T",
-        "text": "(e) Kɔmi"
-      },
-      {
-        "id": "t-21",
-        "label": "U",
-        "text": "(f) Abla"
-      },
-      {
-        "id": "t-22",
-        "label": "V",
-        "text": "ii. Fiɖagbe"
-      },
-      {
-        "id": "t-23",
-        "label": "W",
-        "text": "10. The detective met the yodeler."
-      },
-      {
-        "id": "t-24",
-        "label": "X",
-        "text": "11. The spy is happy."
-      },
-      {
-        "id": "t-25",
-        "label": "Y",
-        "text": "12. The ballerina is famous."
-      },
-      {
-        "id": "t-26",
-        "label": "Z",
-        "text": "13. The linguist is tall."
-      },
-      {
-        "id": "t-27",
-        "label": "A",
-        "text": "14. The talented watchmaker visited the astronaut."
-      },
-      {
-        "id": "t-28",
-        "label": "B",
-        "text": "15. The famous programmer visited the blacksmith."
-      },
-      {
-        "id": "t-29",
-        "label": "C",
-        "text": "16. The cheerful concierge me"
+        "id": "r-15",
+        "source": "January 24",
+        "target": "Aku (female child)"
       }
     ]
   },
   "tasks": [
     {
       "id": "t1",
-      "label": "1",
-      "prompt": "Solve the tasks in the Official Problem PDF and record your rules and translations here."
+      "label": "C1",
+      "prompt": "On your Answer Sheets, indicate whether each name below would typically be a female name or a male name. You should record your answers by writing one letter in each box: write F for female or M for male."
+    },
+    {
+      "id": "t2",
+      "label": "C1.a",
+      "prompt": "Awusi"
+    },
+    {
+      "id": "t3",
+      "label": "C1.b",
+      "prompt": "Kwadzo"
+    },
+    {
+      "id": "t4",
+      "label": "C1.c",
+      "prompt": "Adzo"
+    },
+    {
+      "id": "t5",
+      "label": "C1.d",
+      "prompt": "Kofi"
+    },
+    {
+      "id": "t6",
+      "label": "C1.e",
+      "prompt": "Afiwa"
+    },
+    {
+      "id": "t7",
+      "label": "C2",
+      "prompt": "On your Answer Sheets, match each date below to a name that could be given to a child born on that day. Some of the names listed here also appear in the examples above. Each name will be used exactly once."
+    },
+    {
+      "id": "t8",
+      "label": "C2.i",
+      "prompt": "January 10"
+    },
+    {
+      "id": "t9",
+      "label": "C2.a",
+      "prompt": "Afua"
+    },
+    {
+      "id": "t10",
+      "label": "10",
+      "prompt": "(ii) January 13 (b) Kɔku (iii) January 16 (c) Yao (iv) January 26 (d) Adzoa"
+    },
+    {
+      "id": "t11",
+      "label": "C2.v",
+      "prompt": "January 29"
+    },
+    {
+      "id": "t12",
+      "label": "C2.e",
+      "prompt": "Kɔmi"
+    },
+    {
+      "id": "t13",
+      "label": "13",
+      "prompt": "(vi) February 8 (f) Abla"
+    },
+    {
+      "id": "t14",
+      "label": "C3",
+      "prompt": "On which day could a child named Kofi have been born? Write the correct letter on your Answer Sheet."
+    },
+    {
+      "id": "t15",
+      "label": "C3.a",
+      "prompt": "January 12"
+    },
+    {
+      "id": "t16",
+      "label": "C3.b",
+      "prompt": "January 18"
+    },
+    {
+      "id": "t17",
+      "label": "C3.c",
+      "prompt": "January 23"
+    },
+    {
+      "id": "t18",
+      "label": "C4",
+      "prompt": "Which of these names might be given to a child born on February 5? Write the correct letter on your Answer Sheet."
+    },
+    {
+      "id": "t19",
+      "label": "C4.b",
+      "prompt": "Afi"
+    },
+    {
+      "id": "t20",
+      "label": "C4.c",
+      "prompt": "Kwaku"
+    },
+    {
+      "id": "t21",
+      "label": "C5",
+      "prompt": "In Ewe, the word gbe means “day.” Translate each of the following Ewe words into English:"
+    },
+    {
+      "id": "t22",
+      "label": "C5.i",
+      "prompt": "Dzoɖagbe"
+    },
+    {
+      "id": "t23",
+      "label": "24",
+      "prompt": "Make sure you record your answers in your Answer Sheets! Below are calendars for January and February 2024, which may be helpful for answering the questions on the previous page."
+    },
+    {
+      "id": "t24",
+      "label": "C5.D",
+      "prompt": "Generally Speaking (1/4) [20 Points] Think about these two examples:"
+    },
+    {
+      "id": "t25",
+      "label": "C5.A",
+      "prompt": "The hummingbird interviewed the penguin."
+    },
+    {
+      "id": "t26",
+      "label": "C5.B",
+      "prompt": "The the interviewed penguin hummingbird. It’s unlikely that you have seen either of these examples before. Nonetheless, you can probably tell that example A is a possible English sentence (it’s certainly strange, but it is grammatical—that is, it obeys all the rules of English sentence structure), while example B could not be an English sentence."
+    },
+    {
+      "id": "t27",
+      "label": "28",
+      "prompt": "How are we able to make judgments about sentences we have never seen before? This question relates to the broader topic of generalization—applying what you have learned to new situations or examples. Generalization is an important concept in computational linguistics because we want to build computers that can effectively generalize to sentences they have never seen before. At NACLO Labs, to study generalization, we have created four different computers that are able to learn from"
+    },
+    {
+      "id": "t28",
+      "label": "C5.1",
+      "prompt": "The linguist met the programmer."
+    },
+    {
+      "id": "t29",
+      "label": "C5.10",
+      "prompt": "The detective met the yodeler."
+    },
+    {
+      "id": "t30",
+      "label": "C5.2",
+      "prompt": "The cartoonist saw the spy."
+    },
+    {
+      "id": "t31",
+      "label": "C5.11",
+      "prompt": "The spy is happy."
+    },
+    {
+      "id": "t32",
+      "label": "C5.3",
+      "prompt": "The watchmaker is asleep."
+    },
+    {
+      "id": "t33",
+      "label": "C5.12",
+      "prompt": "The ballerina is famous."
+    },
+    {
+      "id": "t34",
+      "label": "C5.4",
+      "prompt": "The happy concierge met the ballerina."
+    },
+    {
+      "id": "t35",
+      "label": "C5.13",
+      "prompt": "The linguist is tall."
+    },
+    {
+      "id": "t36",
+      "label": "C5.5",
+      "prompt": "The spy saw the woodcarver."
     }
   ],
+  "round": "Problems",
+  "problem_number": "3",
   "pdf_url": "https://olimpicos.net/files/naclo/NACLO_2024_1_Q1-8.pdf",
   "solution_pdf_url": "https://olimpicos.net/files/naclo/NACLO_2024_1_S1-8.pdf"
 }

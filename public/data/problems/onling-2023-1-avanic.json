@@ -7,9 +7,7 @@
   "type": "rosetta",
   "difficulty": "Intermediate",
   "source_url": "https://olimpicos.net/onling/#2023",
-  "round": "Problems",
-  "problem_number": "1",
-  "intro": "OnLing 2023 (Problems) — Problem 1: Avanic.\n\nOpen the Official Problem PDF above to inspect any diagrams, scripts, or full formatting.",
+  "intro": "OnLing 2023 — Problem 1: Avanic\n\nOnLing 2023 publishes its official analysis booklet for Avanic. Work through the language system and use Reveal All Answers in the Tasks panel to compare with the official solution.",
   "corpus": {
     "sourceLabel": "Avanic",
     "targetLabel": "English / Notes",
@@ -18,9 +16,20 @@
   "tasks": [
     {
       "id": "t1",
-      "label": "1",
-      "prompt": "Solve the tasks in the Official Problem PDF and record your rules and translations here."
+      "label": "1.",
+      "prompt": "Analyze the grammatical/phonological system of Avanic and formulate the governing rules."
+    },
+    {
+      "id": "t2",
+      "label": "2.",
+      "prompt": "Verify your predictions against the official OnLing 2023 solution notes."
     }
   ],
-  "solution_pdf_url": "https://olimpicos.net/files/onling/OnLing_2023_S1-4.pdf"
+  "round": "Problems",
+  "problem_number": "1",
+  "solution_pdf_url": "https://olimpicos.net/files/onling/OnLing_2023_S1-4.pdf",
+  "solution": {
+    "notes": "1. Avanic\n\nWord order: Verb – Subject – Object.\n\nWord order in a focused sentence (“It is X that …”): ko – focused Subject – Verb – Object.\n\nRelative clause is placed after the noun it describes: Noun – a – Relative clause\n\nNegation is expressed with ni before the verb.\n\nConsonant alternations:\n\n                                       C1   p     t     ts   k\n\n                                       C2   f     θ     s    x\n\nUnfocused nouns begin with C1, focused – with C2.\n\nVerb structure:\n\n                       Tense                     Stem                    Negation\n\n                  é- present tense   (C)aC1 in the present tense      -ó affirmative\n                  Ø past tense       (C)oC2 in the past tense         -âi negative\n\nWhen multiple non-low tones occur in a word, only the first one remains. All other syllables\nbecome low.\n\néa > ê\n\n\n(a):\n\n 10 ékaso tsón sâi                               John is cutting the crab.\n 11 ko xâta énaθo tsî                            It is Carter that is fishing the fish.\n 12 ko fíli étsafo namkú                         It is Billy that is pushing the tree.\n 13 yotó kâta afó a éxaθo pápe                   Carter cooked the bean that the father is buying.\n 14 ni opâi sâi a ni notâi tsón kepêfo a         The crab that John did not fish did not crush the\n    xotó píli                                    pebble that Billy bought.\n\n(b):\n\n 15 It is the father that did not eat the dog.                     ko fápe ni otâi nuká\n 16 Billy is not jumping onto the house.                           ni êxai píli tiétsu\n 17 The dog is cooking the bean that Tina cut.                     éyaθo nuká afó a kotsó tína\n 18 It is the fish that did not crush the tree that the crab is    ko sî ni opâi namkú a ésaθo sâi\n    pinching.\n\nGrading\n   •     Task (a): 1 point is awarded for each correct clause: sentences 10, 11 and 12 are worth 1\n         point each, sentence 13 is worth 2 points, sentence 14 is worth 3 points; 0.5 points are\n         awarded for a correct clause with wrong verb tense or wrong negation.\n   •     Task (b): 3 points are awarded for each correct sentence; 2 points are awarded for each\n         sentence with 1 mistake; 1 point is awarded for each sentence with 2 mistakes.\n   •     Multiple mistakes in one word are counted as one mistake.\n   •     Each misplaced, superfluous or missing word is counted as 1 mistake.\n   •     Notice on the grading of Japanese submissions: the Japanese problem set contained two\n         typos that may have led to some wrong answers in the submissions. For the contestants\n         with Japanese working language mixing up “fish” and “crab” in the answers and providing\n         an affirmative verb in sentence 16 were not considered as mistakes.",
+    "answers": {}
+  }
 }

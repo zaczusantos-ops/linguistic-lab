@@ -4,100 +4,98 @@
   "olympiad": "UKLO",
   "year": 2023,
   "language": "Roon",
-  "type": "rosetta",
-  "difficulty": "Intermediate",
-  "source_url": "https://olimpicos.net/uklo/#2023",
-  "round": "Problems",
-  "problem_number": "2",
-  "intro": "Problem 2. Roon (15 marks) Roon is an Austronesian language spoken by more than 1,000 people in Western New Guinea, which has changed significantly since it was first recorded by European explorers over 150 years ago. This problem investigates Roon numerals as they were spoken in 1855, 1955, and 2012. Note that some numerals are slightly simplified, and that ŋ is a consonant. Some numerals such as 2 have remained the same, while others such as 10 have changed once. However, the majority of them, including 7         Teluk Wondama, New Guinea and 32, have changed twice. Below are some more numerical expressions in Roon, representing the same value but in different years. + and × represent addition and multiplication respectively.",
+  "type": "numerals",
+  "difficulty": "Olympiad",
+  "source_url": "https://www.uklo.org/past-exam-papers/",
+  "intro": "Problem 2. Roon (15 marks) Roon is an Austronesian language spoken by more than 1,000 people in Western New Guinea, which has changed significantly since it was first recorded by European explorers over 150 years ago. This problem investigates Roon numerals as they were spoken in 1855, 1955, and 2012. Note that some numerals are slightly simplified, and that ŋ is a consonant. Some numerals such as 2 have remained the same, while others such as 10 have changed once. However, the majority of them, including 7         Teluk Wondama, New Guinea and 32, have changed twice. Below are some more numerical expressions in Roon, representing the same value but in different years. + and × represent addition and multiplication respectively. (d)    arzus di nuru yoser + safur lim safur nuru + aresonuru fak        ares rim beberin wonem\n\nLanguage family: Austronesian, Malayo-Polynesian | Author: Riley Kong | UKLO official level/mean score: Round 2 [23%]",
   "corpus": {
-    "sourceLabel": "Roon",
-    "targetLabel": "English / Gloss",
+    "kind": "list",
     "entries": [
       {
-        "id": "r-1",
-        "source": "Name:",
-        "target": "2023-Round 2"
+        "id": "n-1",
+        "expression": "Name: = 2023-Round 2"
       },
       {
-        "id": "r-2",
-        "source": "#",
-        "target": "1855"
+        "id": "n-2",
+        "expression": "# = 1855"
       },
       {
-        "id": "r-3",
-        "source": "1955",
-        "target": "2012"
+        "id": "n-3",
+        "expression": "1955 = 2012"
       },
       {
-        "id": "r-4",
-        "source": "#",
-        "target": "1855"
+        "id": "n-4",
+        "expression": "# = 1855"
       },
       {
-        "id": "r-5",
-        "source": "1955",
-        "target": "2012"
+        "id": "n-5",
+        "expression": "1955 = 2012"
       },
       {
-        "id": "r-6",
-        "source": "(a)",
-        "target": "nuru × ŋokor"
+        "id": "n-6",
+        "expression": "(a) = nuru × ŋokor"
       },
       {
-        "id": "r-7",
-        "source": "rimeyosier",
-        "target": "yosier + rim"
+        "id": "n-7",
+        "expression": "rimeyosier = yosier + rim"
       },
       {
-        "id": "r-8",
-        "source": "(b)",
-        "target": "onem × fak"
+        "id": "n-8",
+        "expression": "(b) = onem × fak"
       },
       {
-        "id": "r-9",
-        "source": "iŋokor × rimiŋokor",
-        "target": "ares nuru beberin fiak"
+        "id": "n-9",
+        "expression": "iŋokor × rimiŋokor = ares nuru beberin fiak"
       },
       {
-        "id": "r-10",
-        "source": "(c)",
-        "target": "safur onem + onemefak"
+        "id": "n-10",
+        "expression": "(c) = safur onem + onemefak"
       },
       {
-        "id": "r-11",
-        "source": "aresoyosier rim",
-        "target": "siu × nuru + fik"
+        "id": "n-11",
+        "expression": "aresoyosier rim = siu × nuru + fik"
       },
       {
-        "id": "r-12",
-        "source": "#",
-        "target": "1855"
+        "id": "n-12",
+        "expression": "# = 1855"
       },
       {
-        "id": "r-13",
-        "source": "1955",
-        "target": "2012"
+        "id": "n-13",
+        "expression": "1955 = 2012"
       },
       {
-        "id": "r-14",
-        "source": "(l)",
-        "target": "(m)"
+        "id": "n-14",
+        "expression": "(l) = (m)"
       },
       {
-        "id": "r-15",
-        "source": "(n)",
-        "target": "safur fik"
+        "id": "n-15",
+        "expression": "(n) = safur fik"
       }
     ]
   },
   "tasks": [
     {
       "id": "t1",
-      "label": "1",
-      "prompt": "Question 2 Page 1 of 1"
+      "label": "Q2.1",
+      "prompt": "Fill in blanks (a–d) with the corresponding numerals in digits."
+    },
+    {
+      "id": "t2",
+      "label": "Q2.2",
+      "prompt": "Fill in blanks (e–v) with the corresponding numerals, written out either in Roon or in digits as appropriate, taking into account the year. Write only numerals, not arithmetic expressions. You do not need to fill in the cell marked with ***."
+    },
+    {
+      "id": "t3",
+      "label": "2",
+      "prompt": "Page 1 of 1"
     }
   ],
-  "pdf_url": "https://olimpicos.net/files/uklo/UKLO_2023_2_Q2.pdf",
-  "solution_pdf_url": "https://olimpicos.net/files/uklo/UKLO_2023_2_S2.pdf"
+  "round": "R2 · Round 2",
+  "problem_number": "2",
+  "pdf_url": "https://www.uklo.org/wp-content/uploads/2023/03/2023_R2_2-Roon.pdf",
+  "solution_pdf_url": "https://olimpicos.net/files/uklo/UKLO_2023_2_S2.pdf",
+  "solution": {
+    "notes": "2023-Round 2\nProblem 2. Roon Answers and Explanation (1/2)\nTotal: 37 points\n\n                                   Problem 2. Roon\n                       2.1 Please write in the corresponding number\n                          a. 6     b. 24       c. 25       d. 56\n\n\n 2.2    e ŋokor [1]                                n safur rimenuru [2]\n\n        f iŋokor [1]                               o arzus di nuru nuru [2]\n\n        g onem [1]                                 p aresonuru nuru [2]\n\n        h rimeyosier [1]                           q ares fiak beberin nuru [2]\n\n        i wonem [1]                                r arzus di ŋokor safur onemefak [3]\n\n        j onemeŋokor [1]                           s ares fik beberin siu [3]\n\n        k rimiŋokor [1]                            t arzus di fak safur onemeŋokor [3]\n\n        l 17 [1]                                   u aresofak safur rimiŋokor [3]\n\n        m safur onemenuru [2]                      v ares siu beberin war [3]\n\n\n\nQ 2.1. Max 4. 1pt each.\nQ 2.2. Max 33. 1pt for (a)-(l). 2pts for (m)-(q), or 1pt with one mistake. 3pts for (r)-(v),\nor 1pt with one mistake.\n\n2023-Round 2\n\n\nProblem 2. Roon Explanation & Commentary (2/2)\n1855 and 1955 Roon had a base-20 system, while 2012 Roon has a base-10 system (influenced by the\ndominant base-10 language Biak used in education). fik, war, and siu are borrowed from Biak.\n1855                                                     [#]      1855          1955             2012\n1-6:      [α]\n                                                          1       yoser                 yosier\n7-10: 6+α = oneme-[α] (Note l > r)\n                                                          2                     nuru\n11-19: 10 + α = safur [α]\n20-39: 20 + α = arzus [α]                                 3       ŋokor         iŋokor           kior\n\n40-99: 20α + β = arzus di [α] [β]                         4               fak                    fiak\n\n                                                          5        lim                   rim\n1955\n                                                          6       onem                         wonem\n1-5       [α]\n                                                          7                                      fik\n6-9       5+α = rime-[α] (Note ei > i)\n10-19 10 + α = safur [α]                                  8                                      war\n\n20-99 20α + β = areso-[α] [β]                             9                                      siu\n\n                                                          10                             safur\n2012\n                                                        Base      arzus         areso            ares\n1-9       [α]\n10-19 10+α = safur [α]\n20-99 10α + β = ares [α] beberin [β]\n\n\n\nOrthographical and simplification notes\n\n      •   All diacritics have been omitted; /j/ has been written y; /ŋ/ written ŋ everywhere.\n      •   1855. Source: Fabritius 1855\n              ○ Dutch spelling <oe> for /u/ replaced by u\n              ○ irregular form onenfak -> onemefak\n      •   1955. Source: Schapper and Hammarström 2013\n              ○ yosiede -> yosier to harmonize with 2012\n              ○ rimiŋgokor -> rimiŋokor (no/levelled contrast between /ŋg/ and /ŋ/; this word is\n                  variously spelled in sources)\n              ○ aresso- -> areso- (doubling of the consonant is not explained in sources)\n      •   2012. Source: Gil 2012\n              ○ nuru and suru count inanimate and animate objects respectively, and Gil 2012 seems to\n…",
+    "answers": {}
+  }
 }

@@ -1,0 +1,77 @@
+{
+  "id": "uklo-archive-2017-r2-5-yupik",
+  "title": "Yupik",
+  "olympiad": "UKLO",
+  "year": 2017,
+  "language": "Yupik",
+  "type": "numerals",
+  "difficulty": "Olympiad",
+  "source_url": "https://www.uklo.org/past-exam-papers/",
+  "intro": "Round 2 Problem 5. Magic Yup’ik Central Alaskan Yup’ik belongs to the Eskimo-Aleut language family. It is spoken in western and southwestern Alaska by around 20,000 speakers. Yup’ik people have an interesting approach to counting: the words for the numbers can be broken down into meaningful parts which may be related to their body parts. For example, the word for five, talliman, means one arm and the word for six, arvinlegen, means cross over, as you need to change hand to go on counting. Another interesting fact about the Yup’ik people is that their parkas often include geometrical patterns such as the 3x3 square shown below.\n\na b c This problem is about an imaginary ‘magic square’ based on this pattern. In a magic square with nine cells, like this one, every cell contains one of the digits 1 to 9, every one of these digits is found\n\nLanguage family: Eskimo-Aleut | Author: Kai Low | UKLO official level/mean score: Round 2 [55%]",
+  "corpus": {
+    "kind": "list",
+    "entries": [
+      {
+        "id": "n-1",
+        "expression": "2 = 3"
+      },
+      {
+        "id": "n-2",
+        "expression": "Across = Down"
+      },
+      {
+        "id": "n-3",
+        "expression": "a = Yuinaat yuinaq cetaman qula malruk"
+      },
+      {
+        "id": "n-4",
+        "expression": "1 = Yuinaat yuinaq atauciq akimiaq"
+      },
+      {
+        "id": "n-5",
+        "expression": "b = Yuinaat akimiaq malruk akimiaq"
+      },
+      {
+        "id": "n-6",
+        "expression": "2 = Yuinaat yuinaak malruk yuinaat"
+      },
+      {
+        "id": "n-7",
+        "expression": "malruk = malrunglegen qula atauciq"
+      },
+      {
+        "id": "n-8",
+        "expression": "c = Yuinaat yuinaak malruk akimiaq"
+      },
+      {
+        "id": "n-9",
+        "expression": "3 = Yuinaat qula pingayun akimiaq atauciq"
+      }
+    ]
+  },
+  "tasks": [
+    {
+      "id": "t1",
+      "label": "Q.5.1",
+      "prompt": "Fill in the magic square on your answer sheet."
+    },
+    {
+      "id": "t2",
+      "label": "Q.5.2",
+      "prompt": "Give the Yup’ik number-phrase for the number defined by the diagonal of cells 1a-2b-3c."
+    },
+    {
+      "id": "t3",
+      "label": "Q.5.3",
+      "prompt": "Explain your answers."
+    }
+  ],
+  "round": "R2 · Round 2",
+  "problem_number": "5",
+  "pdf_url": "https://www.uklo.org/wp-content/uploads/2022/05/2017_R2.5-Yupik.pdf",
+  "solution_pdf_url": "https://www.uklo.org/wp-content/uploads/2022/05/2017_R2.5-Yupik.pdf",
+  "solution": {
+    "notes": "The UK Linguistics Olympiad 2017\n\nProblem 2.5 Magic Yup’ik (answer blank)\nQ.5.1\n\n                                             1      2     3\n\n                                       a           9\n                                       b\n\n                                       c\n\n\n\nQ.5.2 1a + 2b + 3c =\n\n\n\nQ.5.3 Explanation (if you need more paper, ask for it – don’t write on the back of this sheet!)\n\nThe UK Linguistics Olympiad 2017\nSolution and marking.\nScoring (max 31)\n\n         5.1: 2 points for every correctly-filled cell. (max 16)\n         5.2: 1 point for every correct Yup’ik word. (max 5)\n         5.3: (max 10)\n               o 3 points for a mathematical explanation of the magic square.\n               o 5 points for a linguistic explanation of the Yup’ik number system.\n               o 2 points for an explanation of how the clue numbers lead to the solution.\n\n5.1\n\n                                               1     2      3\n\n                                        a      4     9     2\n\n                                        b      3     5     7\n\n                                        c      8     1     6\n\n\n\n5.2 Yuinaat yuinaq malruk akimiaq atauciq.\n\n5.3 Explanation: see the commentary.\n\nThe UK Linguistics Olympiad 2017\nCommentary (by the problem’s author, Kai Low Rui Hao)\nCandidates should recognize this as a mathematics problem and take into consideration the\npossibility of the spelling of numbers being represented in a different base (for example, in French, 99\nis quarte-vingt dix neuf, which translates to 4 x 20 + 10 + 9).\nThere is only one possible type of 3-by-3 magic square, although there are 8 distinct configurations\nthat stems from the one type due to rotation and reflection. These permutations are avoided due to\nthe presence of the Yup’ik cross-number puzzle clues.\nSince there are 9 digits, the numbers can be arranged via this formula\n\n\n\n                                    N-1            N+4             N-3\n\n\n                                    N-2             N             N+2\n\n\n                                   N+3             N-4             N+1\n\n\n\nThis formula takes into consideration 9 consecutive numbers, as well as the fact that the sum of every\nrow, columns, and diagonals is the same – 3n. Since the sum of each column is 3n, the sum of three\ncolumns is 9n. The sum from 1 to 9 is 45. Hence 9n = 45, leaving us with n=5.\n\nThe answer to Task 1 is as above. Candidates may in the process arrive at the other 7 possible\ncombinations. These permutations will be eliminated when checked against the yup’ik hints.\n\nSince the question provided 2Down as a 3-digit number that starts with 9, and all numbers in the\nclues are 3-digit, and all Yup’ik numbers begin with Yuinaat, candidates have to consider that Yup’ik\nmay be using a base larger than 10. The most common, in fact, is the Vigesimal system, which is base\n20. This is also practical based on the background provided in the question – Yup’ik people based\ntheir concept of counting on body parts (20 fingers + toes).\n\nDespite the various permutations, candidates should be able to arrive at 2D, which is 951. Further\nattempts at solving the spelling will reveal that 951 = (20 x 20 x 2) + (20 x 7) + (10 + 1). This is true to\nthe base 20 system. Arriving at this conclusion will reveal:\n     1. Suffix –k: multiply by 2/double/to do with two (a dual number)\n     2. Suffix –t: multiply by more than 2 (a plural number)\n     3. Suffix –q: the root suffix.\nIf the word ends in suffix –q, it signifies to the candidate that the subsequent number should be an\n…",
+    "answers": {}
+  }
+}

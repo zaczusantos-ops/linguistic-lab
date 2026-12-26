@@ -1,0 +1,152 @@
+{
+  "id": "uklo-archive-2018-r1-4-fijian",
+  "title": "Fijian",
+  "olympiad": "UKLO",
+  "year": 2018,
+  "language": "Fijian",
+  "type": "rosetta",
+  "difficulty": "Intermediate",
+  "source_url": "https://www.uklo.org/past-exam-papers/",
+  "intro": "Problem 4. What's yours is mine (for eating) (10 marks) The Austronesian language Fijian is one of the official languages in the island of Fiji, in the Pacific to the east of Australia.\n\nBelow you can see a number of phrases in Fijian orthography.\n\nus’ (excluding you).\n\nLanguage family: Austronesian, Oceanic | Author: Vica Papp | UKLO official level/mean score: Foundation / Intermediate [23% // 36%]",
+  "corpus": {
+    "sourceLabel": "Fijian",
+    "targetLabel": "English / Gloss",
+    "entries": [
+      {
+        "id": "r-1",
+        "source": "",
+        "target": "ī is a long i and q stands for our ng sound."
+      },
+      {
+        "id": "r-2",
+        "source": "",
+        "target": "Fijian, like many other languages, distinguishes ‘inclusive us’ (including you) and ‘exclusive"
+      },
+      {
+        "id": "r-3",
+        "source": "",
+        "target": "It also distinguishes singular, dual (two) and plural (more than two)."
+      },
+      {
+        "id": "r-4",
+        "source": "",
+        "target": "A yam is an edible root, and kava is a ceremonial drink."
+      },
+      {
+        "id": "r-5",
+        "source": "Fijian",
+        "target": "English"
+      },
+      {
+        "id": "r-6",
+        "source": "na uluqu",
+        "target": "my head"
+      },
+      {
+        "id": "r-7",
+        "source": "na nona wau",
+        "target": "his club (that he owns)"
+      },
+      {
+        "id": "r-8",
+        "source": "na memuni bia",
+        "target": "your (plural) beer"
+      },
+      {
+        "id": "r-9",
+        "source": "na kemudrau itukutuku",
+        "target": "your story (that is about you two)"
+      },
+      {
+        "id": "r-10",
+        "source": "na nona motokaa",
+        "target": "her car"
+      },
+      {
+        "id": "r-11",
+        "source": "na meda ti",
+        "target": "our (inclusive) tea"
+      },
+      {
+        "id": "r-12",
+        "source": "na kelemu",
+        "target": "your (singular) belly"
+      },
+      {
+        "id": "r-13",
+        "source": "na nona dio",
+        "target": "her oyster (that she’ll sell)"
+      },
+      {
+        "id": "r-14",
+        "source": "na kequ uvi",
+        "target": "my yam"
+      },
+      {
+        "id": "r-15",
+        "source": "10 na noqu itukutuku",
+        "target": "my story (that I tell)"
+      },
+      {
+        "id": "r-16",
+        "source": "11 na watiqu",
+        "target": "my spouse"
+      },
+      {
+        "id": "r-17",
+        "source": "12 na kemuni vuaka",
+        "target": "your (plural) pig (that you’ll eat)"
+      },
+      {
+        "id": "r-18",
+        "source": "13 na nomu kato",
+        "target": "your (singular) basket"
+      },
+      {
+        "id": "r-19",
+        "source": "14 na tamana",
+        "target": "his father"
+      },
+      {
+        "id": "r-20",
+        "source": "15 na memudrau dio",
+        "target": "your (dual) oyster (you’ll slurp)"
+      },
+      {
+        "id": "r-21",
+        "source": "16 na nodra vuaka",
+        "target": "their pig (they raise)"
+      },
+      {
+        "id": "r-22",
+        "source": "17 na keda wau",
+        "target": "our (inclusive) club (that we’ll be hit with)"
+      },
+      {
+        "id": "r-23",
+        "source": "18 na kedra raisi",
+        "target": "their rice"
+      }
+    ]
+  },
+  "tasks": [
+    {
+      "id": "t1",
+      "label": "Q.4.1",
+      "prompt": "Translate the following phrases into Fijian using the words given in the first column. uto heart my heart yaqona kava her kava (that she’s drinking) draunikau witchcraft my witchcraft (that is used on/against me) dali rope your (singular) rope (that you own) ika ﬁsh your (dual) ﬁsh (for dinner) wai water your (plural) water luve child her child"
+    },
+    {
+      "id": "t2",
+      "label": "Q.4.2",
+      "prompt": "The word for ‘coconut’ is niu. There are three diﬀerent ways to say ‘my coconut’. What are the phrases and what is the diﬀerence of meaning between them? Fijian phrase for ‘my coconut’ Distinct meaning"
+    }
+  ],
+  "round": "R1 · Foundation, Intermediate",
+  "problem_number": "4",
+  "pdf_url": "https://www.uklo.org/wp-content/uploads/2022/05/2018_4-Fijian.pdf",
+  "solution_pdf_url": "https://www.uklo.org/wp-content/uploads/2022/05/2018_4-Fijian.pdf",
+  "solution": {
+    "notes": "Your name:\n\nThe UK Linguistics Olympiad 2018\nSolution and marking.\nScoring (max 36) [NB there was an error in item 12: na kemun i vuaka instead of na kemuni vuaka.\nThis error was compounded on the Noticeboard, where it was corrected to ... yuaka. These errors\nare obvious given the very clear pattern in the rest of the data; but I’ve allowed below for answers\nbased on the erroneous data. There was also an error in the points for 4.2, which should assign 2\npoints, not 1, for each answer-part.]\n\n           4.1: 1 point for every correct word other than na (max 24)\n                o No half points\n           4.2: 2 [not: 1] for each correct Fijian phrase and 2 [not: 1] for each correct translation (max\n            12)\n                o No half points for Fijian\n                o 2 [not: 1] points for a correct translation only if paired with the correct Fijian\n                     phrase\n                o In translations, insist on some mention of\n                          drinking for mequ\n                          eating for kequ\n                          ownership, or implied ownership (e.g. selling) for noqu\n                o Accept examples in any order.\n\n 4.1. uto       heart        my heart                                          na utoqu\n\n yaqona         kava         her kava (that she’s drinking)                    na mena yaqona\n\n draunikau      witchcraft   my witchcraft (used on/against me)                na kequ draunikau\n\n dali           rope         your (singular) rope (that you own)               na nomu dali\n\n ika            ﬁsh          your (dual) ﬁsh (for dinner)                      na kemudrau ika\n\n wai            water        your (plural) water                               na memuni wai [or memun i]\n\n luve           child        her child                                         na luvena\n\n yaqona         kava         his kava (drunk in his honour)                    na kena yaqona\n\n waqa           canoe        our (inclusive) canoe                             na noda waqa\n\n yapolo         apple        their apple (that they’re selling)                na nodra yapolo\n\n draunikau      witchcraft   your (dual) witchcraft (that you’re making)       na nomudrau draunikau\n\n dali           rope         your (plural) rope (restraining you)              na kemuni dali [or kemun i]\n\n maqo           mango        their mango (for drinking)                        na medra maqo\n\n\n\n 4.2.       Fijian phrase for ‘my coconut’                          Distinct meaning\n\n na mequ niu                                  my coconut for drinking coconut water from\n\nYour name:\n\nThe UK Linguistics Olympiad 2018\n na kequ niu                                  my coconut for eating\n\n na noqu niu                                  my coconut for selling, picking, etc.\n\n\nCommentary\n\nTable of pronouns used in the data set:\n\n person                    singular                    dual                       plural\n\n 1                         -qu                                                    -da (inclusive)\n\n 2                         -mu                         -mudrau                    -muni\n\n 3                         -na                                                    -dra\n\n\n\n(Simpliﬁed) System of possessive in Fijian:\n\nThe syntax shows the kind of relation that exists between the possessor (shown by the suffixed\npronouns listed above) and the possessed noun (N), using extra words called ‘classifiers’: me, ke or\nno.\n\n        no classifier, i.e. N-pronoun: inalienable / direct possessions: (most) body parts & relatives\n…",
+    "answers": {}
+  }
+}

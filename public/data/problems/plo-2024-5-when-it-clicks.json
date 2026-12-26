@@ -7,8 +7,6 @@
   "type": "rosetta",
   "difficulty": "Advanced",
   "source_url": "https://olimpicos.net/plo/#2024",
-  "round": "Senior",
-  "problem_number": "5",
   "intro": "Assignment 2: (5 marks) Translate into Wiradjuri. If a sentence has multiple possible translations, write at least one.\n\n(a) tell him again (b) eat him (c) I should have eaten him (d) a man told a child (e) a woman was told by an opossum",
   "corpus": {
     "sourceLabel": "Xhosa",
@@ -18,24 +16,46 @@
   "tasks": [
     {
       "id": "t1",
-      "label": "1",
-      "prompt": "Assignment 3: (12 marks) Explain your solution. – Anshul Bhagwat Problem 5: When it clicks…                                                                       (18 marks) Given below are 18 phrases in Xhosa7 and their corresponding English translations in arbitrary order.8 izitya ezinthathu, abantu ababini, umbuzo omnye, imibuzo emibini, ilizwe elinye, imithi emithathu, umntu omnye, imibuzo emihlanu, isitya esinye, ubomi, isitshixo esinye, ukutya, umfundi omnye,"
+      "label": "3",
+      "prompt": "(12 marks) Explain your solution. – Anshul Bhagwat"
     },
     {
       "id": "t2",
-      "label": "a",
-      "prompt": "three women Xhosa is a Nguni language spoken by around 10 million people and is an official language in Zimbabwe and South Africa. kh, tsh, th, and ty are single consonants. x is a click consonant, i.e. produced by clicking the tongue inside the mouth. The given data have been simplified from the original Xhosa for this problem. Panini Linguistics Olympiad 2024 – Round 1 (Senior) – Question Booklet                                page 7 of 8"
+      "label": "3.5",
+      "prompt": "When it clicks… (18 marks) Given below are 18 phrases in Xhosa7 and their corresponding English translations in arbitrary order.8 izitya ezinthathu, abantu ababini, umbuzo omnye, imibuzo emibini, ilizwe elinye, imithi emithathu, umntu omnye, imibuzo emihlanu, isitya esinye, ubomi, isitshixo esinye, ukutya, umfundi omnye, izitshixo ezinthathu, ilikhaya elinye, abafundi ababini, amakhaya amabini, ubuntu"
     },
     {
       "id": "t3",
-      "label": "b",
-      "prompt": "one voice"
+      "label": "1",
+      "prompt": "(9 marks) Determine the correct correspondences."
     },
     {
       "id": "t4",
-      "label": "c",
-      "prompt": "womanhood Assignment 3: (6 marks) Explain how to translate such phrases into Xhosa. – Druhan Rajiv Shah This is the end."
+      "label": "2",
+      "prompt": "(3 marks) Given that umfazi means “woman” and amazwi means “voices”, translate into Xhosa:"
+    },
+    {
+      "id": "t5",
+      "label": "2.a",
+      "prompt": "three women Xhosa is a Nguni language spoken by around 10 million people and is an official language in Zimbabwe and South Africa. kh, tsh, th, and ty are single consonants. x is a click consonant, i.e. produced by clicking the tongue inside the mouth. The given data have been simplified from the original Xhosa for this problem."
+    },
+    {
+      "id": "t6",
+      "label": "2.b",
+      "prompt": "one voice"
+    },
+    {
+      "id": "t7",
+      "label": "2.c",
+      "prompt": "womanhood"
+    },
+    {
+      "id": "t8",
+      "label": "3",
+      "prompt": "(6 marks) Explain how to translate such phrases into Xhosa. – Druhan Rajiv Shah This is the end."
     }
   ],
+  "round": "Senior",
+  "problem_number": "5",
   "pdf_url": "https://olimpicos.net/files/plo/PLO_2024_Q5.pdf"
 }

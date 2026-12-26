@@ -1,0 +1,121 @@
+{
+  "id": "uklo-archive-2026-r1-a2-inupiaq",
+  "title": "Iñupiaq",
+  "olympiad": "UKLO",
+  "year": 2026,
+  "language": "Iñupiaq",
+  "type": "rosetta",
+  "difficulty": "Advanced",
+  "source_url": "https://www.uklo.org/past-exam-papers/",
+  "intro": "Problem 2. Iñupiaq (20 marks) The Inuit are a group of Indigenous peoples native to northern Alaska, Canada, and Greenland. Their language varies across the continent; this problem is based on the dialect of Northwest Arctic borough, Alaska (pictured in red), where an Inuit might refer to themselves as an Iñupiaq (pl. Iñupiat). Most languages, including both English and Iñupiaq, have pro- cesses that allow speakers to create new words from old words, with different but related meanings. For example, English -er turns a verb into something or someone that does the verb (e.g. washer, drinker, helper), and -able makes an adjective meaning possible (e.g. doable, drinkable). This process is regular enough that you know what helpable and doer mean, even if you have never seen the words before. On the next page are some sets of Iñupiaq words, each with one or more English translations. The words in these groups are all related to each other by processes similar to the English processes described. Blanket-tossing is a game involving tossing someone into the air by bouncing them off of a dried animal skin, which can make a loud snapping noise. Sinew or tendon is the tissue which joins muscle to bone; many pre-industrial societies dried it to use as thread. A skin boat is a traditional Iñupiat boat, where the sides are made from seal skin stretched over a wooden frame; a steamboat is a boat with an engine powered by burning coal to generate heat. A shaman is a person in traditional Iñupiat religion believed to be able to interact with the spirit world. A reindeer (also known as caribou) is a species of deer common across the north of Eurasia and North America, and the primary species of deer found inside the Arctic circle; they are similar in size and appearance to the red deer found in the UK, though typically with a grey-brown coat.\n\nLanguage family: Eskimo-Aleut | Author: Simi Hellsten | UKLO official level/mean score: Advanced [34%]",
+  "corpus": {
+    "sourceLabel": "Iñupiaq",
+    "targetLabel": "English / Notes",
+    "entries": []
+  },
+  "tasks": [
+    {
+      "id": "t1",
+      "label": "Q2.1",
+      "prompt": "Fill in the gaps (a)–(l)."
+    },
+    {
+      "id": "t2",
+      "label": "Q2.2",
+      "prompt": "The white-winged scoter or killalik is a species of sea duck found mostly in Alaska and Canada."
+    },
+    {
+      "id": "t3",
+      "label": "3",
+      "prompt": "What is the literal translation of its Iñupiaq name?"
+    },
+    {
+      "id": "t4",
+      "label": "Q2.3",
+      "prompt": "Many Iñupiat children play a game that translates as little devil. What is the Iñupiaq name of the game?"
+    },
+    {
+      "id": "t5",
+      "label": "Q2.4",
+      "prompt": "Given that the word kikmik can refer to the heel part of the foot, which type of footwear is now known as kikmikpalik in Iñupiaq?"
+    },
+    {
+      "id": "t6",
+      "label": "Q2.5",
+      "prompt": "The Iñupiaq words uqsruŋŋuaq and uqsrupiaq refer to two kinds of oil commonly used by the Iñupiat. One refers to oil made from pressing the seeds of the castor plant native to tropical regions, and the other refers to oil made from animal fat, often seal. Which is which? Suggest two-word literal translations of each word. aglakpak capital, uppercase letter nunaŋŋuaq map aglaun pen, pencil nunalik land-owner aglauraq (a)"
+    },
+    {
+      "id": "t7",
+      "label": "Q2.5.b",
+      "prompt": "rubber, eraser paula (i) aqu 1) stern, rear of the boat"
+    },
+    {
+      "id": "t8",
+      "label": "Q2.5.2",
+      "prompt": "beaver paulaiyaun cleaning pipe (for gun, oven) aquun rudder qaġruq bullet, ammunition ikniq fire (j) bow and arrow iknipiaq campfire iknilik steamboat qiḷaun knitting needle"
+    },
+    {
+      "id": "t9",
+      "label": "Q2.5.c",
+      "prompt": "food cooked on a campfire       qiḷaktaq"
+    },
+    {
+      "id": "t10",
+      "label": "Q2.5.1",
+      "prompt": "garment made of strips of rabbit"
+    },
+    {
+      "id": "t11",
+      "label": "11",
+      "prompt": "skin knitted together"
+    },
+    {
+      "id": "t12",
+      "label": "Q2.5.d",
+      "prompt": "flint"
+    },
+    {
+      "id": "t13",
+      "label": "Q2.5.2",
+      "prompt": "hand-woven sack of grass iñuk (e) qipmiq dog iñulik inhabited place qipmiuraq puppy"
+    },
+    {
+      "id": "t14",
+      "label": "Q2.5.f",
+      "prompt": "mannequin, puppet, doll suqɫuk dirt or bugs in water ivalu 1) thread suqɫuiyaun water filter"
+    },
+    {
+      "id": "t15",
+      "label": "Q2.5.2",
+      "prompt": "dental floss ivalupiaq dried sinew, tendon tiŋmiaq goose tiŋmiaqpak 1) bald eagle kigiñaq face"
+    },
+    {
+      "id": "t16",
+      "label": "Q2.5.2",
+      "prompt": "golden eagle kigiñaŋŋuaq (g) tuunġaq devil, Satan killak hole tuunġaqtaq demon, evil spirit killaiyaun sewing machine tuunġaqtalik shaman supplied with a spirit mapkuq blanket-tossing skin tuttupiaq reindeer mapkuqtaq crack (sharp, snapping sound) tuttuqpak horse"
+    },
+    {
+      "id": "t17",
+      "label": "Q2.5.h",
+      "prompt": "whip umiaq boat (any kind) nakasruk bladder umiapiaq skin boat nakasruŋŋuaq bottle, glass jar (k) ship"
+    },
+    {
+      "id": "t18",
+      "label": "Q2.5.1",
+      "prompt": "king, rich person"
+    },
+    {
+      "id": "t19",
+      "label": "Q2.5.2",
+      "prompt": "captain of a boat"
+    }
+  ],
+  "round": "R1 · Advanced",
+  "problem_number": "A2",
+  "pdf_url": "https://www.uklo.org/wp-content/uploads/2025/12/26.A2-Inupiaq.pdf",
+  "solution_pdf_url": "https://www.uklo.org/wp-content/uploads/2025/12/26.A2-Inupiaq.pdf",
+  "solution": {
+    "notes": "2026 – Round 1\n\n Problem 2. Iñupiaq Answers\n                                                e. person [accept: human, man,   i. soot [accept: grime, dirt,\n   2.1    a. lowercase/small letter\n                                                etc]                             dust, ash, rust, etc]\n\n\n          b. aglaiyaun                          f. iñuŋŋuaq                      j. qaġrupiaq\n\n\n                                                g. mask [accept: make-up, face\n          c. iknipiaqtaq                                                         k. umiaqpak\n                                                paint, etc]\n\n\n          d. ikniun*                            h. mapkuqtaun                    l. umialik\n\n\n\n   2.2    e.g. thing with hole(s), hole owner   2.3   tuunġauraq                 2.4   high-heels\n\n                                Meaning (tick the correct box)           Literal translation\n\n   2.5    uqsruŋŋuaq □ animal oil                      ✓ castor oil artificial/fake/man-made oil\n                                                       □\n           uqsrupiaq ✓ animal oil\n                     □                                 □ castor oil traditional/real/native/Iñupiaq oil\n * The real word is ikniñ, but ikniun is the form expected based on the suffix –un.\n Maximum 36 pts.\nQ 2.1 Max 24. For translations into English: 2 pts for a correct answer. Accept any answers with\n      meanings of small letter; thing an inhabited place has = thing a mannequin/puppet is an artifical version of;\n      fake/artificial face; and thing that is cleaned off of a gun or oven. For example, do not allow inhabitant\n      for e., veil for g., or gunpowder for i. If an answer is not clearly incorrect, but you are unsure if\n      it is a close enough translation to the examples given, you may award 1 pt.\n         For translations into Iñupiaq: 2 pts if correct; 1 pt with one mistake (i.e. missing/extra/incorrect\n         letter). Do not penalise missing/extra/incorrect diacritics (g for ġ, l for ɫ, or n for ñ).\n         For c, award 1 pt for ikniqtaq or ikniqtapiaq. For l, award 1 pt for umiaqtalik.\nQ 2.2 Max 2. As in Q2.1. 2 pts if correct. Accept any answer which is a reasonable phrasing of\n      the idea thing that possesses/is characterised/has by hole(s). Allow thing/person for thing, or similar\n      phrasing. Award 1 pt for any answer that has the idea of possessing/being characterised by\n      holes. E.g. bird with holes, person with holes score 1 pt.\nQ 2.3 Max 2. As in Q2.1. 2 pts if correct; 1 pt with one mistake (e.g. missing/extra/incorrect letter).\n      Do not penalise missing/extra/incorrect diacritics.\nQ 2.4 Max 2. 2 pts if correct, or for a reasonable identification of large-heeled shoes (e.g. stilettos, ankle\n      boots; do not simply allow boots). Award 1 pt for an answer expressing the idea of “thing/shoe\n      possessing/characterised by large heels”, without naming a type of shoe.\nQ 2.5 Max 6 pts. Award 2 pts if both ticks are correct. Award 2 pts per literal translation (no partial\n      marks). Accept any reasonable literal translations which capture the ideas of uqsruŋŋuaq being\n      a fake/artificial oil, and uqsrupiaq being the real/traditional Iñupiaq oil. Be generous; do not\n      penalise minor/irrelevant differences from the given translations, e.g. cooking oil instead of oil.\n\n2026 – Round 1\n\nProblem 2. Iñupiaq Commentary\n   • Nouns can take the following suffixes:\n\n        – N–pak = large N\n        – N–uraq = small N\n        – N–lik = thing that has N, thing that is characterised by N\n        – N–un = tool for N\n…",
+    "answers": {}
+  }
+}

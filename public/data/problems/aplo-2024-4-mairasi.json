@@ -7,8 +7,6 @@
   "type": "rosetta",
   "difficulty": "Advanced",
   "source_url": "https://olimpicos.net/aplo/#2024",
-  "round": "Problems",
-  "problem_number": "4",
   "intro": "Problem 4 (20 points). Here are some sentences in Mairasi and their English translations: bumbuemnyai basket. [literally: hit his face]. the bow] using his hand (in preparation to shoot). Sentences 9 and 10 can be translated into English in two different ways, but only one translation for each is provided here.",
   "corpus": {
     "sourceLabel": "Mairasi",
@@ -135,9 +133,11 @@
     {
       "id": "t12",
       "label": "21",
-      "prompt": "You (sg) kept hitting their small basket using your (sg) hand. △ !    Mairasi belongs to the Mairasi family. It is spoken by approx. 2,500 people in the Indonesian province of West Papua. ng = ng in king; y = y in yet. sg = singular; pl = plural; past = past tense.                  — Kazune Sato, Minkyu Kim"
+      "prompt": "You (sg) kept hitting their small basket using your (sg) hand."
     }
   ],
+  "round": "Problems",
+  "problem_number": "4",
   "pdf_url": "https://olimpicos.net/files/aplo/APLO_2024_Q4.pdf",
   "solution_pdf_url": "https://olimpicos.net/files/aplo/APLO_2024_S4.pdf"
 }

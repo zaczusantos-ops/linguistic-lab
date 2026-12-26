@@ -7,8 +7,6 @@
   "type": "rosetta",
   "difficulty": "Intermediate",
   "source_url": "https://olimpicos.net/hklo/#2019",
-  "round": "Problems",
-  "problem_number": "1",
   "intro": "Individual Contest Problems\n\n24 March 2019 Individual Contest Problems\n\nRules for writing out the solutions Do not copy the statements of the problems. Write down your solution to each problem on the answer booklet. Your answers must be well-supported by argument. Even a perfectly correct answer will be given a low score unless accompanied by an explanation.\n\nProblem 1 (15 points). Taiwanese Southern-Min\n\nTaiwanese Southern-Min is a Sinitic tonal language with 7 tones. Historically, due to the 50 years of Japanese occupation that ended with World War II, many loan words are borrowed through Japanese, but originally from (mostly) English. This means that many of Japanese language’s constraints on loan words are also adopted by Taiwanese. The following is a selected list of Taiwanese loan words and their English (French in one example) origin, without showing their Japanese pivot Note that the numerical subscripts are tone makers, with 1 being the highest and 5 being the lowest. Hence 51 means high falling, 33 means mid-level, while a single 3 means that the duration is short; etc.",
   "corpus": {
     "sourceLabel": "Taiwanese Southern-Min",
@@ -70,9 +68,96 @@
     {
       "id": "t1",
       "label": "1",
-      "prompt": "Solve the tasks in the Official Problem PDF and record your rules and translations here."
+      "prompt": "The following are 15 Taiwanese loan words, please give their English correspondents:"
+    },
+    {
+      "id": "t2",
+      "label": "1",
+      "prompt": "a33 lu55 mih3"
+    },
+    {
+      "id": "t3",
+      "label": "1.2",
+      "prompt": "a33 moo55 ni55a51"
+    },
+    {
+      "id": "t4",
+      "label": "1.3",
+      "prompt": "a33 sir55 phi55lin51"
+    },
+    {
+      "id": "t5",
+      "label": "1.4",
+      "prompt": "ai55 sirh3 khu33lin51 mu11"
+    },
+    {
+      "id": "t6",
+      "label": "1.5",
+      "prompt": "au51 tsuh3"
+    },
+    {
+      "id": "t7",
+      "label": "1.6",
+      "prompt": "kha33 la55 oo55khe55"
+    },
+    {
+      "id": "t8",
+      "label": "1.7",
+      "prompt": "kha33 me55 lah3"
+    },
+    {
+      "id": "t9",
+      "label": "1.8",
+      "prompt": "kha33 ta55 lok5guh3"
+    },
+    {
+      "id": "t10",
+      "label": "1.9",
+      "prompt": "kha33 tian51"
+    },
+    {
+      "id": "t11",
+      "label": "1.10",
+      "prompt": "khi55 looh3 Individual Contest Problems"
+    },
+    {
+      "id": "t12",
+      "label": "1.11",
+      "prompt": "khok5 puh3"
+    },
+    {
+      "id": "t13",
+      "label": "1.12",
+      "prompt": "khong11 ku33 li51"
+    },
+    {
+      "id": "t14",
+      "label": "1.13",
+      "prompt": "khoo33 le55 lah3"
+    },
+    {
+      "id": "t15",
+      "label": "1.14",
+      "prompt": "khoo33 mi55siong51"
+    },
+    {
+      "id": "t16",
+      "label": "1.15",
+      "prompt": "khoo51 too11"
+    },
+    {
+      "id": "t17",
+      "label": "2",
+      "prompt": "What is your observation of the constraints on words borrowed into Taiwanese through Japanese?"
+    },
+    {
+      "id": "t18",
+      "label": "3",
+      "prompt": "There are only a few syllables with short (‘abrupt’) duration. Can you find any common features among them?"
     }
   ],
+  "round": "Problems",
+  "problem_number": "1",
   "pdf_url": "https://olimpicos.net/files/hklo/HKLO_2019_Q1.pdf",
   "solution_pdf_url": "https://olimpicos.net/files/hklo/HKLO_2019_S1.pdf"
 }

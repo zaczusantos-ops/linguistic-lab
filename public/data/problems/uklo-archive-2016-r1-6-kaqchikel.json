@@ -1,0 +1,133 @@
+{
+  "id": "uklo-archive-2016-r1-6-kaqchikel",
+  "title": "Kaqchikel",
+  "olympiad": "UKLO",
+  "year": 2016,
+  "language": "Kaqchikel",
+  "type": "kibuzi",
+  "difficulty": "Advanced",
+  "source_url": "https://www.uklo.org/past-exam-papers/",
+  "intro": "Problem 6. Who saw the Kaqchikel dog? (15 marks) Kaqchikel is a Mayan language spoken in the highlands of Guatemala. Here are some Kaqchikel sentences together with their English translations. The first example also has a word-for-word translation which shows that the name Juan has a masculine marker a as well as a definite article ri.\n\nUnlike English, Kaqchikel has a series of indefinite pronouns which make no distinction between humans and the rest of the world: achike means ‘who or what’, k’o means ‘something or someone’ and majun means ‘nothing or no-one’. All these indefinite pronouns must precede the verb.\n\nIwïr      xutz’ët ri tz’i ri   a     Juan.         Yesterday Juan saw the dog\n\nLanguage family: Mayan | Author: Michael Yoshitaka Erlewine | UKLO official level/mean score: Intermediate / Advanced [65% // 73%]",
+  "corpus": {
+    "sourceLabel": "Kaqchikel",
+    "targetLabel": "Translations (Scrambled)",
+    "sourceItems": [
+      {
+        "id": "s-1",
+        "text": "yesterday saw"
+      },
+      {
+        "id": "s-2",
+        "text": "Achike xutz’ët ri a Juan?"
+      },
+      {
+        "id": "s-3",
+        "text": "Achike xtz’etö ri tz’i?"
+      },
+      {
+        "id": "s-4",
+        "text": "K’o xutz’ët ri a Juan."
+      },
+      {
+        "id": "s-5",
+        "text": "Majun xtz’etö ri tz’i."
+      },
+      {
+        "id": "s-6",
+        "text": "Achike k’o xutz’ët?"
+      },
+      {
+        "id": "s-7",
+        "text": "Achike k’o xtz’etö?"
+      }
+    ],
+    "targetItems": [
+      {
+        "id": "t-1",
+        "label": "A",
+        "text": "the dog the masc Juan"
+      },
+      {
+        "id": "t-2",
+        "label": "B",
+        "text": "Who/what did Juan see?"
+      },
+      {
+        "id": "t-3",
+        "label": "C",
+        "text": "Who/what saw the dog?"
+      },
+      {
+        "id": "t-4",
+        "label": "D",
+        "text": "Juan saw someone/something."
+      },
+      {
+        "id": "t-5",
+        "label": "E",
+        "text": "No-one/nothing saw the dog."
+      },
+      {
+        "id": "t-6",
+        "label": "F",
+        "text": "Who/what saw someone/something?"
+      },
+      {
+        "id": "t-7",
+        "label": "G",
+        "text": "Who/what did someone/something see?"
+      }
+    ]
+  },
+  "tasks": [
+    {
+      "id": "t1",
+      "label": "6.",
+      "prompt": "In the table below, write a letter against each Kaqchikel sentence to show which of the English sentences is its translation. ___ Achike majun xutëj? A. Someone ate something. ___ K’o k’o xutëj. B. What did someone eat? ___ Achike xtjö ri wäy? C. Who didn’t eat anything? ___ Majun xintëj. D. No one ate tortilla. ___ Achike k’o xtjö? E. There’s something that no one ate."
+    },
+    {
+      "id": "t2",
+      "label": "6.",
+      "prompt": "Who saw the Kaqchikel dog? (15 marks) Kaqchikel is a Mayan language spoken in the highlands of Guatemala. Here are some Kaqchikel sentences together with their English translations. The first example also has a word-for-word translation which shows that the name Juan has a masculine marker a as well as a definite article ri. Unlike English, Kaqchikel has a series of indefinite pronouns which make no distinction between humans and the rest of the world: achike means ‘who or what’, k’o means ‘something or someone’"
+    },
+    {
+      "id": "t3",
+      "label": "6.",
+      "prompt": "In the table below, write a letter against each Kaqchikel sentence to show which of the English sentences is its translation. __C_ Achike majun xutëj? A. Someone ate something. __A_ K’o k’o xutëj. B. What did someone eat? __I_ Achike xtjö ri wäy? C. Who didn’t eat anything? __F_ Majun xintëj. D. No one ate tortilla. __B_ Achike k’o xtjö? E. There’s something that no one ate."
+    },
+    {
+      "id": "t4",
+      "label": "6..1",
+      "prompt": "Kaqchikel has a very unusual basic word order: VOS (verb – object – subject), found in the very first sentence. This order can be broken down into two facts:"
+    },
+    {
+      "id": "t5",
+      "label": "6..a",
+      "prompt": "The subject follows the verb."
+    },
+    {
+      "id": "t6",
+      "label": "6..b",
+      "prompt": "The object separates the subject from the verb."
+    },
+    {
+      "id": "t7",
+      "label": "6..2",
+      "prompt": "It also has two forms for the verbs ‘ate’ and ‘saw’ (and presumably for other verbs too):"
+    },
+    {
+      "id": "t8",
+      "label": "6..a",
+      "prompt": "a default form, found with basic VOS order (xutz’ët, xutëj, xintëj)"
+    },
+    {
+      "id": "t9",
+      "label": "6..b",
+      "prompt": "a special form (xtz’etö, xtjö) used when both the conditions in #1a and #1b are broken, namely when the subject is immediately before the verb, as in SVO or OSV."
+    }
+  ],
+  "round": "R1 · Intermediate, Advanced",
+  "problem_number": "6",
+  "pdf_url": "https://www.uklo.org/wp-content/uploads/2022/05/2016_6.-Kaqchikel.pdf",
+  "solution_pdf_url": "https://www.uklo.org/wp-content/uploads/2022/05/2016_6.-Kaqchikel.pdf"
+}

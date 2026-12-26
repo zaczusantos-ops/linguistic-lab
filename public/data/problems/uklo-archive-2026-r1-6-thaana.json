@@ -1,0 +1,101 @@
+{
+  "id": "uklo-archive-2026-r1-6-thaana",
+  "title": "Thaana",
+  "olympiad": "UKLO",
+  "year": 2026,
+  "language": "Dhivehi",
+  "type": "kibuzi",
+  "difficulty": "Intermediate",
+  "source_url": "https://www.uklo.org/past-exam-papers/",
+  "intro": "Problem 6. Thaana (15 marks) Dhivehi, the official language of the Maldives (an island nation in the Indian Ocean, circled in the map), has been written with its own writing systems for over 2000 years. Today, it written using the Thaana script. The Thaana script has very unusual origins – the first 9 letters are derived from the Arabic numerals, and the next 9 are derived from the Brahmic numerals! Below are twelve words in Dhivehi written in Thaana, with by their equiv- alents in the Latin alphabet given in random order. Their English translations are also given, but are not relevant to the problem. Note that the symbol ˉ over a vowel indicates a long vowel; ḷ and ṣ are specific Dhivehi consonants.\n\nLanguage family: Indo-European, Indo-Aryan | Author: Michael Salter | UKLO official level/mean score: Intermediate [42%]",
+  "corpus": {
+    "sourceLabel": "Dhivehi",
+    "targetLabel": "Translations (Scrambled)",
+    "sourceItems": [
+      {
+        "id": "s-1",
+        "text": "7. ‫ށ‬ ް ‫ސިރަފ‬"
+      },
+      {
+        "id": "s-2",
+        "text": "g."
+      },
+      {
+        "id": "s-3",
+        "text": "9."
+      }
+    ],
+    "targetItems": [
+      {
+        "id": "t-1",
+        "label": "A",
+        "text": "ޭ ‫ައްއ‬"
+      },
+      {
+        "id": "t-2",
+        "label": "B",
+        "text": "irugeali (sunshine)"
+      },
+      {
+        "id": "t-3",
+        "label": "C",
+        "text": "‫ނ‬"
+      }
+    ]
+  },
+  "tasks": [
+    {
+      "id": "t1",
+      "label": "Q6.1",
+      "prompt": "Determine the correct correspondences."
+    },
+    {
+      "id": "t2",
+      "label": "Q6.2",
+      "prompt": "Write the following words in the Dhivehi script:"
+    },
+    {
+      "id": "t3",
+      "label": "Q6.2.13",
+      "prompt": "māddā (substance)"
+    },
+    {
+      "id": "t4",
+      "label": "Q6.2.15",
+      "prompt": "kemikal (chemical)"
+    },
+    {
+      "id": "t5",
+      "label": "Q6.2.14",
+      "prompt": "haḷēllevun (shout)"
+    },
+    {
+      "id": "t6",
+      "label": "Q6.2.16",
+      "prompt": "ufāveri (merry)"
+    },
+    {
+      "id": "t7",
+      "label": "Q6.3",
+      "prompt": "The word ‫ެއމ ީ ުހްނަންށ‬ , meaning to/for them, is not written in the way Dhivehi script would be expected to write this word."
+    },
+    {
+      "id": "t8",
+      "label": "Q6.3.a",
+      "prompt": "How would this word be written using the Latin alphabet?"
+    },
+    {
+      "id": "t9",
+      "label": "Q6.3.b",
+      "prompt": "How would you expect this word to be written in the Dhivehi script, based on the words above?"
+    }
+  ],
+  "round": "R1 · Intermediate",
+  "problem_number": "6",
+  "pdf_url": "https://www.uklo.org/wp-content/uploads/2026/08/UKLO___R1_2026___6-Thana.pdf",
+  "solution_pdf_url": "https://www.uklo.org/wp-content/uploads/2026/08/UKLO___R1_2026___6-Thana.pdf",
+  "solution": {
+    "notes": "2026 – Round 1\n\n Problem 6. Thaana Answers\n    For Q6.1 write the corresponding letter under each item.\n    1.     2.      3.      4.      5.      6.      7.      8.               9.   10.   11.      12.\n\n     d          a        f     c       g       e      b           h         l     i     j         k\n\n\n  6.2     13.   ‫ާމްއާދ‬                                    15.   ‫ެކމ ިަކްލ‬\n          14.   ‫ަހޅޭްއެލުވްނ‬                              16.   ‫ުއާފެވިރ‬\n  6.3     a. emīhunnaṣ                                    b.   ‫ެއމ ީ ުހްއަންށ‬\n Maximum 24 pts.\n\nQ 6.1 Max 12. 1 pt per correct correspondence.\n\nQ 6.2 Max 9. For 13, 15, 16: 2 pts each if correct; 1 pt with one mistake. For 14: 3 pts if correct;\n      2 pts with one mistake; 1 pt with two mistakes. A mistake is any of a correct/extra/missing\n\n         consonant+vowel mark combination. E.g. both      ‫ ާމއާދ‬and ‫ ާމާދާދ‬score 1 pt for 13.\nQ 6.3 Max 3. For (a): 2 pts if correct; 1 pt with one extra/missing/incorrect letter or diacritic. For\n      (b): 1 pt if correct.\n\n\n Problem 6. Thaana Commentary\n     The Thaana script has features of both the Brahmic scripts of India, and of Arabic.\n\n     • Thaana is read right-to-left, like Arabic.\n\n     • Each large symbol corresponds to a consonant, with vowels being written with diacritics either\n       above or below, like Brahmic scripts.\n\n     • A long vowel is indicated by doubling the vowel mark.\n\n     • If a vowel appears without a preceding consonant, the vowel mark is placed over the ‘alifu’    ‫އ‬.\n                                                                                ‫ = ްށ‬ṣ.\n     • If a consonant is not followed by a vowel, it appears with the ‘sukun’, e.g.\n\n     • A doubled consonant is usually marked by a preceding ‘alifu+sukun’, e.g. ‫ދ‬\n                                                                                ާ ‫ = ްއ‬dd.",
+    "answers": {}
+  }
+}

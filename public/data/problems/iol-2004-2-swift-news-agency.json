@@ -7,67 +7,107 @@
   "type": "rosetta",
   "difficulty": "Olympiad",
   "source_url": "https://olimpicos.net/iol/#2004",
-  "round": "Individual Contest",
-  "problem_number": "2",
-  "intro": "Note. ! and ê are specific vowels of Kayapo. Problem No.2 (10 points) A translator at the Swift News agency, which regularly receives lots of material in English, tries to work as fast and efficiently as possible, and therefore first translates titles of articles and only then some of the articles. Because of this technique, however, some of the titles do not correspond to the contents of the translated articles and have to be reconsidered. This happened to three of the articles whose titles are given below.\n\nKayapo! is an Indian language (Ge family). It is spoken by some 4000 people in Brazil.\n\nModernization Project Funding. Shipping Season in Small Lakes.",
+  "intro": "Problem No.2 (10 points) A translator at the Swift News agency, which regularly receives lots of material in English, tries to work as fast and efficiently as possible, and therefore first translates titles of articles and only then some of the articles. Because of this technique, however, some of the titles do not correspond to the contents of the translated articles and have to be reconsidered. This happened to three of the articles whose titles are given below.\n\nKayapo! is an Indian language (Ge family). It is spoken by some 4000 people in Brazil.\n\nModernization Project Funding. Shipping Season in Small Lakes. Threatens Cholera Outbreak. Collapse of Peace Talks. Threatens Mass Piracy.",
   "corpus": {
     "sourceLabel": "Swift News Agency",
-    "targetLabel": "English / Gloss",
+    "targetLabel": "Notes",
     "entries": [
       {
         "id": "r-1",
-        "source": "barba \"beard\"",
-        "target": "vidua \"widow\""
+        "source": "Budget Cut Threatens Railway",
+        "target": ""
       },
       {
         "id": "r-2",
-        "source": "d$vidit \"he divides\"",
-        "target": "mord%x \"biting\""
+        "source": "Cold Winter Threatens Start of",
+        "target": ""
       },
       {
         "id": "r-3",
-        "source": "f&mus \"smoke\"",
-        "target": "glabra \"hairless\""
+        "source": "Insanitariness in Brobdingnag",
+        "target": ""
       },
       {
         "id": "r-4",
-        "source": "frac's \"sediment\"",
-        "target": "falx \"sickle\""
+        "source": "New Crisis in Blefuscu Threatens",
+        "target": ""
       },
       {
         "id": "r-5",
-        "source": "fov're \"to heat\"",
-        "target": "rubr$ca \"red paint\""
+        "source": "Password Leak From Megasoft",
+        "target": ""
       },
       {
         "id": "r-6",
-        "source": "mandere \"to chew\"",
-        "target": "mediocris \"moderate\""
+        "source": "Population Crisis in Lilliput",
+        "target": ""
       },
       {
         "id": "r-7",
-        "source": "verbum \"word\"",
-        "target": "fingo \"I sculpt\""
+        "source": "Sudden Weather Change Threatens",
+        "target": ""
       },
       {
         "id": "r-8",
-        "source": "beard",
-        "target": "word"
+        "source": "Suspension of Talks Threatens Peace",
+        "target": ""
       },
       {
         "id": "r-9",
-        "source": "widow",
-        "target": "red"
+        "source": "Unexpected Event in Country of",
+        "target": ""
+      },
+      {
+        "id": "r-10",
+        "source": "Terrorists Activity Threatens Public",
+        "target": ""
+      },
+      {
+        "id": "r-11",
+        "source": "Global Cooling Threatens Food",
+        "target": ""
       }
     ]
   },
   "tasks": [
     {
       "id": "t1",
-      "label": "1",
-      "prompt": "Assignment 1. Indicate the Latin word of the above list that never contained the dh sound. Explain your solution. Assignment 2. Consider six more Latin words: brevis \"short\"                                    gurdus \"silly\" fr$gus \"cold\"                                     unda \"wave\" combr'tum \"reed\"                                  d'beo \"I owe\" Which of these words are sure to have never contained the dh sound? Why?"
+      "label": ".",
+      "prompt": "Indicate which titles did not correspond to the contents of the articles after translations. Give the appropriate translations. Explain your solution. Note. Knowledge of English is NOT NECESSARY for the solution of the problem. Lilliput, Blefus!u, Brobdingnag and Country of Houyhnhnms are imaginary countries, featured in the writings by Jonathan Swift, an English writer (1667–1745)."
+    },
+    {
+      "id": "t2",
+      "label": "No.3",
+      "prompt": "(10 points) Consider fourteen Latin words and their English translations: barba \"beard\" vidua \"widow\" d$vidit \"he divides\" mord%x \"biting\" f&mus \"smoke\" glabra \"hairless\" frac's \"sediment\" falx \"sickle\" fov're \"to heat\" rubr$ca \"red paint\" mandere \"to chew\" mediocris \"moderate\" verbum \"word\" fingo \"I sculpt\""
+    },
+    {
+      "id": "t3",
+      "label": "1.",
+      "prompt": "Indicate the Latin word of the above list that never contained the dh sound."
+    },
+    {
+      "id": "t4",
+      "label": "4",
+      "prompt": "Explain your solution."
+    },
+    {
+      "id": "t5",
+      "label": "2.",
+      "prompt": "Consider six more Latin words: brevis \"short\" gurdus \"silly\" fr$gus \"cold\" unda \"wave\" combr'tum \"reed\" d'beo \"I owe\" Which of these words are sure to have never contained the dh sound? Why? Note. Latin x is pronounced like English x as in ox; the dash over vowels indicates that they are long."
+    },
+    {
+      "id": "t6",
+      "label": "No.4",
+      "prompt": "(10 points) Consider some words of Lakhota2 language (in Latin transliteration): k(z) a single high-pitched tone sounds žata it (e.g. a road) forks into two parts šuža it is badly bruised *i it is brown i m niža it is curled but can be smoothed again \" g l\"za it is ruled: | | | nu*a it is hard and immovable (e.g. a gnarl on a tree)"
+    },
+    {
+      "id": "t7",
+      "label": "1.",
+      "prompt": "Match the following words with their translations given in misarranged h order: k'e*), k'ez), p ešniža, suza, xu*a; it sparks, it is fractured, the surface is in a scratched condition, it has a slight bruise, the surface is in"
     }
   ],
+  "round": "Individual Contest",
+  "problem_number": "2",
   "pdf_url": "https://olimpicos.net/files/iol/IOL_2004_Q1-5.pdf",
   "solution_pdf_url": "https://olimpicos.net/files/iol/IOL_2004_S1-5.pdf"
 }

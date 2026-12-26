@@ -7,8 +7,6 @@
   "type": "rosetta",
   "difficulty": "Advanced",
   "source_url": "https://olimpicos.net/aplo/#2019",
-  "round": "Problems",
-  "problem_number": "4",
   "intro": "Problem 4 (20 points). Here are some verb forms in Hebrew and their English translations in arbitrary order:\n\nkatəva, higdil, hitxatavt, hitbatel, gadalti, zakanta, higniva, hikhalta, kitavti, bitalt, ahəva, shimarti, ginev, gadəla",
   "corpus": {
     "sourceLabel": "Hebrew",
@@ -80,9 +78,11 @@
     {
       "id": "t6",
       "label": "17",
-      "prompt": "She loved (someone) back. ! △    Hebrew belongs to the Semitic branch of the Afro-Asiatic family. It is spoken by approx. 9,000,000 people all over the world. Hebrew is the oﬃcial language of Israel. ə ≈ o in worm. kh, sh and q are consonants.                                 —Aalok Sathe"
+      "prompt": "She loved (someone) back."
     }
   ],
+  "round": "Problems",
+  "problem_number": "4",
   "pdf_url": "https://olimpicos.net/files/aplo/APLO_2019_Q4.pdf",
   "solution_pdf_url": "https://olimpicos.net/files/aplo/APLO_2019_S4.pdf"
 }

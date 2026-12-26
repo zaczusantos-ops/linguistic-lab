@@ -7,8 +7,6 @@
   "type": "rosetta",
   "difficulty": "Advanced",
   "source_url": "https://olimpicos.net/plo/#2023",
-  "round": "Junior and Senior",
-  "problem_number": "2",
   "intro": "Assignment 2: (6 marks) Translate to Nanti:",
   "corpus": {
     "sourceLabel": "Romanian",
@@ -34,94 +32,146 @@
   "tasks": [
     {
       "id": "t1",
-      "label": "1",
-      "prompt": "Assignment 3: (8 marks) Explain your solution. – Antara Raaghavi Bhattacharya Problem 2: Romanian                                                                        (25 marks) Here are some phrases in Romanian3 and their English translations:45 copilul micuţ al cetăţeanului viteaz                   the small childM of the brave citizenM aptul cetăţean al nepoatei moarte                      the skilled citizenM of the dead niece"
+      "label": "3",
+      "prompt": "(8 marks) Explain your solution. – Antara Raaghavi Bhattacharya"
     },
     {
       "id": "t2",
-      "label": "a",
-      "prompt": "hoţul flămând al copilelor viteze"
+      "label": "3.2",
+      "prompt": "Romanian (25 marks) Here are some phrases in Romanian3 and their English translations:45 copilul micuţ al cetăţeanului viteaz the small childM of the brave citizenM aptul cetăţean al nepoatei moarte the skilled citizenM of the dead niece camarazii curioşi ai sătulelor cetăţene the curious comradesM of the satiated citizensF viclenii nepoţi ai înalţilor copii the cunning nephews of the tall childrenM"
     },
     {
       "id": "t3",
-      "label": "b",
-      "prompt": "micuţa cetăţeană a mânjilor frumoşi"
+      "label": "1",
+      "prompt": "(6 marks) Translate to English:"
     },
     {
       "id": "t4",
-      "label": "c",
-      "prompt": "studentele viclene ale înaltului nepot Romanian belongs to the Romance branch of the Indo-European family. It is spoken by approx. 24 million people primarily in Romania and Moldova. ş = sh in shop; ţ = ts in cats; j = s in vision; ă = a in about; â and î are vowels. M = masculine;    F = feminine. A foal is a baby horse. Assignment 2: (6 marks) Translate to Romanian. If multiple translations are possible, write only one:"
+      "label": "1.a",
+      "prompt": "hoţul flămând al copilelor viteze"
     },
     {
       "id": "t5",
-      "label": "a",
-      "prompt": "the brave cousinsM of the dead foalsM"
+      "label": "1.b",
+      "prompt": "micuţa cetăţeană a mânjilor frumoşi"
     },
     {
       "id": "t6",
-      "label": "b",
-      "prompt": "the satiated thiefF of the underdressed nomadsM"
+      "label": "1.c",
+      "prompt": "studentele viclene ale înaltului nepot Romanian belongs to the Romance branch of the Indo-European family. It is spoken by approx. 24 million people primarily in Romania and Moldova. ş = sh in shop; ţ = ts in cats; j = s in vision; ă = a in about; â and î are vowels. M = masculine; F = feminine. A foal is a baby horse."
     },
     {
       "id": "t7",
-      "label": "c",
-      "prompt": "the curious cousinF of the skilled childF Assignment 3: (4 marks) Translate into Romanian in all possible ways:"
+      "label": "2",
+      "prompt": "(6 marks) Translate to Romanian. If multiple translations are possible, write only one:"
     },
     {
       "id": "t8",
-      "label": "a",
-      "prompt": "the small citizensM of the underdressed nomadM Assignment 4: (9 marks) Explain how these phrases are structured in Romanian. – Vlad A. Neasçu Problem 3: Icari Dargwa                                                              (15 marks) Here are some sentences in Icari Dargwa6 and their English translations in random order:7"
+      "label": "2.a",
+      "prompt": "the brave cousinsM of the dead foalsM"
     },
     {
       "id": "t9",
-      "label": "A",
-      "prompt": "dul mazi ucibda               i. I caught the cat."
+      "label": "2.b",
+      "prompt": "the satiated thiefF of the underdressed nomadsM"
     },
     {
       "id": "t10",
-      "label": "B",
-      "prompt": "nusal tati ucibda             ii. The chief caught me."
+      "label": "2.c",
+      "prompt": "the curious cousinF of the skilled childF"
     },
     {
       "id": "t11",
-      "label": "C",
-      "prompt": "nusal tati ucibdi           iii. The chief caught the cat."
+      "label": "3",
+      "prompt": "(4 marks) Translate into Romanian in all possible ways:"
     },
     {
       "id": "t12",
-      "label": "D",
-      "prompt": "tatil mazi čidažib           iv. The father saw the cat."
+      "label": "3.a",
+      "prompt": "the small citizensM of the underdressed nomadM"
     },
     {
       "id": "t13",
-      "label": "E",
-      "prompt": "ul kurta čidažibdi           v. The girl saw the horse."
+      "label": "4",
+      "prompt": "(9 marks) Explain how these phrases are structured in Romanian. – Vlad A. Neasçu"
     },
     {
       "id": "t14",
-      "label": "F",
-      "prompt": "ustal du ucibda             vi. We caught the father."
+      "label": "4.3",
+      "prompt": "Icari Dargwa (15 marks) Here are some sentences in Icari Dargwa6 and their English translations in random order:7"
     },
     {
       "id": "t15",
-      "label": "G",
-      "prompt": "ustal mazi ucib             vii. Youpl caught the father."
+      "label": "4.A",
+      "prompt": "dul mazi ucibda"
     },
     {
       "id": "t16",
-      "label": "H",
-      "prompt": "rirsil jabu čidažib         viii. Yousg saw the fox. Assignment 1: (4 marks) Determine the correct correspondences. Assignment 2: (2 marks) Translate into English:"
+      "label": "4.i",
+      "prompt": "I caught the cat."
     },
     {
       "id": "t17",
-      "label": "a",
-      "prompt": "rirsil nusa ucibdi"
+      "label": "4.B",
+      "prompt": "nusal tati ucibda"
     },
     {
       "id": "t18",
-      "label": "b",
+      "label": "4.C",
+      "prompt": "nusal tati ucibdi iii. The chief caught the cat."
+    },
+    {
+      "id": "t19",
+      "label": "4.D",
+      "prompt": "tatil mazi čidažib"
+    },
+    {
+      "id": "t20",
+      "label": "4.E",
+      "prompt": "ul kurta čidažibdi"
+    },
+    {
+      "id": "t21",
+      "label": "4.v",
+      "prompt": "The girl saw the horse."
+    },
+    {
+      "id": "t22",
+      "label": "4.F",
+      "prompt": "ustal du ucibda"
+    },
+    {
+      "id": "t23",
+      "label": "4.G",
+      "prompt": "ustal mazi ucib vii. Youpl caught the father."
+    },
+    {
+      "id": "t24",
+      "label": "4.H",
+      "prompt": "rirsil jabu čidažib viii. Yousg saw the fox."
+    },
+    {
+      "id": "t25",
+      "label": "1",
+      "prompt": "(4 marks) Determine the correct correspondences."
+    },
+    {
+      "id": "t26",
+      "label": "2",
+      "prompt": "(2 marks) Translate into English:"
+    },
+    {
+      "id": "t27",
+      "label": "2.a",
+      "prompt": "rirsil nusa ucibdi"
+    },
+    {
+      "id": "t28",
+      "label": "2.b",
       "prompt": "mazil du čidažibda Icari Dargwa is a variant of the Dargwa language, which belongs to the Northeast Caucasian (Nakh- Dagestani) family. It is spoken by approx. 497 thousand people in the Republic of Dagestan, Russia. c = ts in tsar, č = ch in chop, ž = s in vision."
     }
   ],
+  "round": "Junior and Senior",
+  "problem_number": "2",
   "pdf_url": "https://olimpicos.net/files/plo/PLO_2023_Q2.pdf"
 }

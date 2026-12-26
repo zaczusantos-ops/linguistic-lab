@@ -7,9 +7,7 @@
   "type": "rosetta",
   "difficulty": "Intermediate",
   "source_url": "https://olimpicos.net/naclo/#2021",
-  "round": "Problems",
-  "problem_number": "19",
-  "intro": "Jamsay is a Dogon language spoken in Mali and Burkina Faso by around 130,000 people. Its name derives from a common greeting, jâm sǎy, meaning “peace only.” Here are some sentences in Jamsay, along with their English translations. Only thin blacksmiths see all the houses. I locked the door because thieves hide on the road. The blacksmith has already criticized all weavers because I stepped on his melon. The old European eats all crooked melons. You have already unlocked his new house, haven’t you? I took my foot off the road because I saw a fast dog. A cat remembers an old house. You follow only dogs and small cats in the village. ́ w sábù ànsá:rám∴ sùrgɔ̂m∴ ìjú bé kùn sáŋátìba là:",
+  "intro": "Jamsay is a Dogon language spoken in Mali and Burkina Faso by around 130,000 people. Its name derives from a common greeting, jâm sǎy, meaning “peace only.” Here are some sentences in Jamsay, along with their English translations. Only thin blacksmiths see all the houses. I locked the door because thieves hide on the road. The blacksmith has already criticized all weavers because I stepped on his melon. The old European eats all crooked melons. You have already unlocked his new house, haven’t you? I took my foot off the road because I saw a fast dog. A cat remembers an old house. You follow only dogs and small cats in the village. ́ w sábù ànsá:rám∴ sùrgɔ̂m∴ ìjú bé kùn sáŋátìba là: You criticized the village because Europeans and weavers fenced in the dogs, didn’t you? The crooked thief has already taken down the fence around the house, hasn’t he?",
   "corpus": {
     "sourceLabel": "Jamsay",
     "targetLabel": "English / Gloss",
@@ -79,10 +77,52 @@
   "tasks": [
     {
       "id": "t1",
-      "label": "1",
-      "prompt": "Solve the tasks in the Official Problem PDF and record your rules and translations here."
+      "label": "S1",
+      "prompt": "Translate the following Jamsay sentences into English:"
+    },
+    {
+      "id": "t2",
+      "label": "S1.a",
+      "prompt": "wó nìnìwnè kàná bé náŋájɛ̀m"
+    },
+    {
+      "id": "t3",
+      "label": "S1.b",
+      "prompt": "sùrgɔ̂n kùn∴ ànsá:rán kùn∴ màŋgòlò dɔ̆ŋ bé ɛ:́ tì sábù bàŋátìw"
+    },
+    {
+      "id": "t4",
+      "label": "S1.c",
+      "prompt": "gùgùyním kùn ìjù gɔ̂n úrò jɛ̀:rɛt́ ɔ́ɣɔ̀ là:"
+    },
+    {
+      "id": "t5",
+      "label": "S2",
+      "prompt": "Translate the following English sentences into Jamsay:"
+    },
+    {
+      "id": "t6",
+      "label": "S2.a",
+      "prompt": "A small blacksmith forgot his sorghum and his cat."
+    },
+    {
+      "id": "t7",
+      "label": "S2.b",
+      "prompt": "Peace follows the old dog, doesn’t it?"
+    },
+    {
+      "id": "t8",
+      "label": "S2.c",
+      "prompt": "You have already untied all the melons because you ate the mango."
+    },
+    {
+      "id": "t9",
+      "label": "S3",
+      "prompt": "Describe your observations about Jamsay grammar:"
     }
   ],
+  "round": "Problems",
+  "problem_number": "19",
   "pdf_url": "https://olimpicos.net/files/naclo/NACLO_2021_2_Q19.pdf",
   "solution_pdf_url": "https://olimpicos.net/files/naclo/NACLO_2021_2_S19.pdf"
 }

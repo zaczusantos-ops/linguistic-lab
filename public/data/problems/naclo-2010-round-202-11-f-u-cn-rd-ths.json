@@ -7,172 +7,61 @@
   "type": "rosetta",
   "difficulty": "Intermediate",
   "source_url": "https://olimpicos.net/naclo/#2010",
-  "round": "Problems",
-  "problem_number": "11",
-  "intro": "(10 points) Abbreviations are hard. We are used to thinking of standard abbreviations like lb, CA, Mr or Blvd. But in fact people make up new abbreviations all the time, if they are under time pressure (e.g. instant messaging) or if they have severe space limitations (e.g. classified ads in a printed newspaper). One place where you find lots of abbreviations is the notes taken by the overworked people who staff call centers. They have to record what was discussed, but they don't have the time to type everything out. So you often get things that look like this, from the logs of a call center run by a major telecommunications company: cust rcvd lttr cncrng local srvc which of course is supposed to mean customer received letter concerning local service Let's say you are designing a computer program to try to do this kind of `normalization' automatically. You",
+  "intro": "(10 points)\n\nAbbreviations are hard. We are used to thinking of standard abbreviations like lb, CA, Mr or Blvd. But in fact people make up new abbreviations all the time, if they are under time pressure (e.g. instant messaging) or if they have severe space limitations (e.g. classified ads in a printed newspaper).\n\nOne place where you find lots of abbreviations is the notes taken by the overworked people who staff call centers. They have to record what was discussed, but they don't have the time to type everything out. So you often get things that look like this, from the logs of a call center run by a major telecommunications company:\n\ncust rcvd lttr cncrng local srvc",
   "corpus": {
     "sourceLabel": "F u cn rd ths",
-    "targetLabel": "English / Gloss",
-    "entries": [
-      {
-        "id": "r-1",
-        "source": "YOUR NAME:",
-        "target": "REGISTRATION #:"
-      },
-      {
-        "id": "r-2",
-        "source": "YOUR NAME:",
-        "target": "REGISTRATION #:"
-      },
-      {
-        "id": "r-3",
-        "source": "E.",
-        "target": "*"
-      },
-      {
-        "id": "r-4",
-        "source": "G.",
-        "target": "*"
-      },
-      {
-        "id": "r-5",
-        "source": "L.",
-        "target": "‡"
-      },
-      {
-        "id": "r-6",
-        "source": "M.",
-        "target": "‡"
-      },
-      {
-        "id": "r-7",
-        "source": "YOUR NAME:",
-        "target": "REGISTRATION #:"
-      },
-      {
-        "id": "r-8",
-        "source": "I",
-        "target": "customer advised"
-      },
-      {
-        "id": "r-9",
-        "source": "II.",
-        "target": "customer advised"
-      },
-      {
-        "id": "r-10",
-        "source": "III.",
-        "target": "customer call"
-      },
-      {
-        "id": "r-11",
-        "source": "IV.",
-        "target": "customer called"
-      },
-      {
-        "id": "r-12",
-        "source": "V.",
-        "target": "customer called"
-      },
-      {
-        "id": "r-13",
-        "source": "VI.",
-        "target": "customer called"
-      },
-      {
-        "id": "r-14",
-        "source": "VII.",
-        "target": "customer called"
-      },
-      {
-        "id": "r-15",
-        "source": "VIII.",
-        "target": "customer calling"
-      },
-      {
-        "id": "r-16",
-        "source": "IX.",
-        "target": "customer calling"
-      },
-      {
-        "id": "r-17",
-        "source": "X.",
-        "target": "customer care"
-      },
-      {
-        "id": "r-18",
-        "source": "XI.",
-        "target": "customer claims"
-      },
-      {
-        "id": "r-19",
-        "source": "XII.",
-        "target": "customer disconnected"
-      },
-      {
-        "id": "r-20",
-        "source": "XIII.",
-        "target": "customer likes"
-      },
-      {
-        "id": "r-21",
-        "source": "XIV.",
-        "target": "customer needs"
-      },
-      {
-        "id": "r-22",
-        "source": "XV.",
-        "target": "customer request"
-      },
-      {
-        "id": "r-23",
-        "source": "XVI.",
-        "target": "customer says"
-      },
-      {
-        "id": "r-24",
-        "source": "XVII.",
-        "target": "customer understood"
-      },
-      {
-        "id": "r-25",
-        "source": "XVIII.",
-        "target": "customer upset"
-      },
-      {
-        "id": "r-26",
-        "source": "XIX.",
-        "target": "customer upset"
-      },
-      {
-        "id": "r-27",
-        "source": "XX.",
-        "target": "customer wanted"
-      },
-      {
-        "id": "r-28",
-        "source": "XXI.",
-        "target": "customer wants"
-      },
-      {
-        "id": "r-29",
-        "source": "YOUR NAME:",
-        "target": "REGISTRATION #:"
-      },
-      {
-        "id": "r-30",
-        "source": "*",
-        "target": "*"
-      }
-    ]
+    "targetLabel": "English / Notes",
+    "entries": []
   },
   "tasks": [
     {
       "id": "t1",
       "label": "1",
-      "prompt": "Solve the tasks in the Official Problem PDF and record your rules and translations here."
+      "prompt": "which of course is supposed to mean customer received letter concerning local service Let's say you are designing a computer program to try to do this kind of `normalization' automatically. You can't just have a fixed list of abbreviations: the set is pretty open ended. But what you can do is try to look at the whole corpus of data, and hope that someone somewhere has spelled out the complete words. So if for example I am looking at rcvd lttr, and somewhere else in the database someone has done us the favor of"
+    },
+    {
+      "id": "t2",
+      "label": "E",
+      "prompt": "* F."
+    },
+    {
+      "id": "t3",
+      "label": "G",
+      "prompt": "* H. I. J. K."
+    },
+    {
+      "id": "t4",
+      "label": "M",
+      "prompt": "‡ N. O. P. Q. R. And you want to match with full phrases from elsewhere in the corpus: I customer advised II. customer advised III. customer call IV. customer called"
+    },
+    {
+      "id": "t5",
+      "label": "V",
+      "prompt": "customer called VI. customer called VII. customer called VIII. customer calling IX. customer calling"
+    },
+    {
+      "id": "t6",
+      "label": "X",
+      "prompt": "customer care XI. customer claims XII. customer disconnected XIII. customer likes XIV. customer needs XV. customer request XVI. customer says XVII. customer understood XVIII. customer upset XIX. customer upset XX. customer wanted XXI. customer wants There are two caveats:"
+    },
+    {
+      "id": "t7",
+      "label": "1",
+      "prompt": "When you are under time pressure, you make mistakes. There are actually three typos in the abbreviations—typos in that all the letters are there, but they are out of the expected order, and therefore are not strictly speaking reasonable abbreviations for the words."
+    },
+    {
+      "id": "t8",
+      "label": "2",
+      "prompt": "There are three phrases that are not found in the abbreviations. K1 (7 points). Match the encoded abbreviations from the previous page to the phrases above."
+    },
+    {
+      "id": "t9",
+      "label": "I",
+      "prompt": "IV. VII. X. XIII. XVI. XIX. II. V. VIII. XI. XIV. XVII. XX. III. VI. IX. XII. XV. XVIII. XXI. K2 (3 points). Now, what phrase is abbreviated in the symbols below? Place your answer in the box at the bottom of the page. ‡ * * * *"
     }
   ],
+  "round": "Problems",
+  "problem_number": "11",
   "pdf_url": "https://olimpicos.net/files/naclo/NACLO_2010_2_Q11.pdf",
   "solution_pdf_url": "https://olimpicos.net/files/naclo/NACLO_2010_2_S11.pdf"
 }

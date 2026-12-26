@@ -1,0 +1,313 @@
+{
+  "id": "uklo-archive-2014-r2-4-navajo",
+  "title": "Navajo",
+  "olympiad": "UKLO",
+  "year": 2014,
+  "language": "Navajo",
+  "type": "rosetta",
+  "difficulty": "Olympiad",
+  "source_url": "https://www.uklo.org/past-exam-papers/",
+  "intro": "2014\n\nNavajo (sometimes written “Navaho”) is a Native American language from the Southwest United States. Navajo has more speakers than any other Native American language in the US and Canada, with the number of speakers estimated at between 120,000 and 170,700. This problem is about the way in which Navajo speakers build sentences out of a verb V, its subject S (identifying the 'do-er' of the action) and its object O (identifying the 'do-ee'). In English, SVO is almost the only possibility (as in John ate porridge), and both SOV (*John porridge ate) and OVS (*Porridge ate John) are ungrammatical (signalled by '*'). Navajo is different, but it's still helpful to think in terms of V, S and O. The table below shows some Navajo sentences with their English translations; you'll notice that some sentences have the same translation. The Navajo alphabet includes some unfamiliar letters, but how they are pronounced is not relevant to the problem. 2014\n\nLanguage family: Na-Dene | Author: Babette Verhoeven | UKLO official level/mean score: Round 2 [58%]",
+  "corpus": {
+    "sourceLabel": "Navajo",
+    "targetLabel": "English / Gloss",
+    "entries": [
+      {
+        "id": "r-1",
+        "source": "Ashkii diné biztał.",
+        "target": "The man kicked the boy."
+      },
+      {
+        "id": "r-2",
+        "source": "Ashkii diné yiztał.",
+        "target": "The boy kicked the man."
+      },
+      {
+        "id": "r-3",
+        "source": "Ashkii łééchąąʔí yiztał.",
+        "target": "The boy kicked the dog."
+      },
+      {
+        "id": "r-4",
+        "source": "AwééchíɁí dibé biztał.",
+        "target": "The sheep kicked the baby."
+      },
+      {
+        "id": "r-5",
+        "source": "*AwééchíɁí diné yiztał.",
+        "target": "The baby kicked the man."
+      },
+      {
+        "id": "r-6",
+        "source": "AwééchíɁí shash binoołchééł.",
+        "target": "The bear is chasing the baby."
+      },
+      {
+        "id": "r-7",
+        "source": "*Dibé awééchíɁí yiztał.",
+        "target": "The sheep kicked the baby."
+      },
+      {
+        "id": "r-8",
+        "source": "Dibé tązhii yiztał.",
+        "target": "The sheep kicked the turkey."
+      },
+      {
+        "id": "r-9",
+        "source": "Diné ashkii biztał.",
+        "target": "The boy kicked the man."
+      },
+      {
+        "id": "r-10",
+        "source": "Diné ashkii yiztał.",
+        "target": "The man kicked the boy."
+      },
+      {
+        "id": "r-11",
+        "source": "Diné awééchíɁí biztał.",
+        "target": "The baby kicked the man."
+      },
+      {
+        "id": "r-12",
+        "source": "Diné dóola bizgoh.",
+        "target": "The bull gored the man."
+      },
+      {
+        "id": "r-13",
+        "source": "*Dóola diné yizgoh.",
+        "target": "The bull gored the man."
+      },
+      {
+        "id": "r-14",
+        "source": "Dóola shash yizgoh.",
+        "target": "The bull gored the bear."
+      },
+      {
+        "id": "r-15",
+        "source": "*Łééchąąʔí ashkii biztał.",
+        "target": "The boy kicked the dog."
+      },
+      {
+        "id": "r-16",
+        "source": "Mósí naʔazízí yinoołchééł.",
+        "target": "The cat is chasing the gopher1."
+      },
+      {
+        "id": "r-17",
+        "source": "*Mósí shash bishxash.",
+        "target": "The bear bit the cat."
+      },
+      {
+        "id": "r-18",
+        "source": "*Mósí shash yishxash.",
+        "target": "The cat bit the bear."
+      },
+      {
+        "id": "r-19",
+        "source": "Mósí tązhii yinoołchééł.",
+        "target": "The cat is chasing the turkey."
+      },
+      {
+        "id": "r-20",
+        "source": "NaɁashjéɁii tsísɁná bishish.",
+        "target": "The bee stung the spider."
+      },
+      {
+        "id": "r-21",
+        "source": "NaɁashjéɁii wóláchíí yiisxí.",
+        "target": "The spider killed the ant."
+      },
+      {
+        "id": "r-22",
+        "source": "NaɁastsɁǫǫsí t sísɁná bishish.",
+        "target": "The bee stung the mouse."
+      },
+      {
+        "id": "r-23",
+        "source": "NaɁastsɁǫǫsí t sísɁná bishish.",
+        "target": "The bee stung the mouse."
+      },
+      {
+        "id": "r-24",
+        "source": "NaɁazísí wóláchíí yiisxí.",
+        "target": "The gopher killed the ant."
+      },
+      {
+        "id": "r-25",
+        "source": "*Naʔazízí mósí binoołchééł.",
+        "target": "The cat is chasing the gopher."
+      },
+      {
+        "id": "r-26",
+        "source": "Naʔazízí wóláchíí yinoołchééł.",
+        "target": "The gopher is chasing the ant."
+      },
+      {
+        "id": "r-27",
+        "source": "Shash awééchíɁí yinoołchééł.",
+        "target": "The bear is chasing the baby."
+      },
+      {
+        "id": "r-28",
+        "source": "Shash doola bizgoh.",
+        "target": "The bull gored the bear."
+      },
+      {
+        "id": "r-29",
+        "source": "Shash mósí bishxash.",
+        "target": "The cat bit the bear."
+      },
+      {
+        "id": "r-30",
+        "source": "Shash mósí yishxash.",
+        "target": "The bear bit the cat."
+      },
+      {
+        "id": "r-31",
+        "source": "Tązhii dibé biztał.",
+        "target": "The sheep kicked the turkey."
+      },
+      {
+        "id": "r-32",
+        "source": "Tązhii mósí binoołchééł.",
+        "target": "The cat is chasing the turkey."
+      },
+      {
+        "id": "r-33",
+        "source": "TsísɁná naɁashjéɁii yishish.",
+        "target": "The bee stung the spider."
+      },
+      {
+        "id": "r-34",
+        "source": "*TsísɁná naɁastsɁǫǫsí yishish.",
+        "target": "The bee stung the mouse."
+      },
+      {
+        "id": "r-35",
+        "source": "Wóláchíí naɁashjéɁii biisxí.",
+        "target": "The spider killed the ant."
+      },
+      {
+        "id": "r-36",
+        "source": "Wóláchíí naɁashjéɁii biisxí.",
+        "target": "The spider killed the ant."
+      },
+      {
+        "id": "r-37",
+        "source": "*Wóláchíí naɁazísí biisxí.",
+        "target": "The gopher killed the ant."
+      },
+      {
+        "id": "r-38",
+        "source": "*Wóláchíí naʔazízí binoołchééł.",
+        "target": "The gopher is chasing the ant."
+      }
+    ]
+  },
+  "tasks": [
+    {
+      "id": "t1",
+      "label": "Q4",
+      "prompt": "1. Indicate which of the following Navajo sentences is grammatical, translate them into English, and if ungrammatical, suggest the simplest correction(s)."
+    },
+    {
+      "id": "t2",
+      "label": "Q4.39",
+      "prompt": "Łééchąąʔí awééchíɁí yinoołchééł."
+    },
+    {
+      "id": "t3",
+      "label": "Q4.40",
+      "prompt": "TsísɁná ashkii bishish."
+    },
+    {
+      "id": "t4",
+      "label": "Q4.41",
+      "prompt": "Mósí dibé yinoołchééł."
+    },
+    {
+      "id": "t5",
+      "label": "Q4.42",
+      "prompt": "NaɁastsɁǫǫsí naɁashjéɁii bishxash."
+    },
+    {
+      "id": "t6",
+      "label": "Q4.43",
+      "prompt": "Wóláchíí diné yiisxí."
+    },
+    {
+      "id": "t7",
+      "label": "Q4",
+      "prompt": "2. The following two sentences, which include a previously unseen word, are both grammatical and mean the same thing. Suggest a possible English translation of these sentences."
+    },
+    {
+      "id": "t8",
+      "label": "Q4.44",
+      "prompt": "Gah mósí biisxí."
+    },
+    {
+      "id": "t9",
+      "label": "Q4.45",
+      "prompt": "Mósí gah yiisxí."
+    },
+    {
+      "id": "t10",
+      "label": "Q4",
+      "prompt": "3. Explain as concisely as you can the rules of Navajo grammar that emerge from these sentences, concentrating particularly on the rules relevant to the ungrammatical sentences. 2014"
+    },
+    {
+      "id": "t11",
+      "label": "Q4.4.1",
+      "prompt": "sent gramm Correction needed English translation (after ence atical? correction) 4.2. 4.3. 2014 Navajo gophers (15 marks) POINTS: 19 • 4.1: 2 each sentence; 1 for one correct cell (total 10) • 4.2: 2 • 4.3: 2 or 4 per point as indicated, fewer for partially correct. (total 7)"
+    },
+    {
+      "id": "t12",
+      "label": "Q4.4.1",
+      "prompt": "sentence grammatical? Correction needed English translation (after correction) 19 yes The dog is chasing the baby. [accept ... chased...] 20 no Switch order of first The bee stung the boy. two words. Or: Ashkii tsísɁná bishish 21 yes The cat is chasing the sheep. [accept ... chased ...] 22 yes The spider bit the"
+    },
+    {
+      "id": "t13",
+      "label": "Q4.4.2",
+      "prompt": "'The cat killed the X.' [X should be a small animal or bird of similar size to cat, turkey, sheep; gah actually means rabbit.]"
+    },
+    {
+      "id": "t14",
+      "label": "Q4.4.3",
+      "prompt": "• verb final [1 points] • prefix ‘y’ to V for SOV, prefix ‘b’ for OSV [2 points] • the first of two nouns must be ‘superior’ to the second in a hierarchy where: adult > baby = large animal > small animal > insect/spider [4 points] More precisely:"
+    },
+    {
+      "id": "t15",
+      "label": "Q4.1",
+      "prompt": "Adult humans and children and lightning"
+    },
+    {
+      "id": "t16",
+      "label": "Q4.2",
+      "prompt": "Human infants and large animals"
+    },
+    {
+      "id": "t17",
+      "label": "Q4.3",
+      "prompt": "Medium-sized animals"
+    },
+    {
+      "id": "t18",
+      "label": "Q4.4",
+      "prompt": "Small animals"
+    },
+    {
+      "id": "t19",
+      "label": "Q4.5",
+      "prompt": "Natural forces other than lightning"
+    },
+    {
+      "id": "t20",
+      "label": "Q4.6",
+      "prompt": "Abstractions [7 points total]"
+    }
+  ],
+  "round": "R2 · Round 2",
+  "problem_number": "4",
+  "pdf_url": "https://www.uklo.org/wp-content/uploads/2022/08/2014r2.4-Navajo.pdf",
+  "solution_pdf_url": "https://www.uklo.org/wp-content/uploads/2022/08/2014r2.4-Navajo.pdf"
+}

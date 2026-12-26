@@ -1,0 +1,47 @@
+{
+  "id": "uklo-archive-2021-r1-6-longgu",
+  "title": "Longgu",
+  "olympiad": "UKLO",
+  "year": 2021,
+  "language": "Longgu",
+  "type": "rosetta",
+  "difficulty": "Intermediate",
+  "source_url": "https://www.uklo.org/past-exam-papers/",
+  "intro": "Problem 6. Longgu. (15 marks) Longgu is spoken by about 3,000 people in parts of the island of Guadalcanal, one of the Solomon Islands, an island nation North-East of Australia. Our data were produced in imaginary conversations involving four famous Solomon Islands sports stars: Jenly (weightlifter) and Pauline (runner), both female, and Francis and Commins (both male soccer players); in these conversations they were talking either to each other or to members of their families or the media. The table below contains examples of the pronouns used during these conversations.\n\nJenly with Pauline talking about Jenly’s and Pauline’s experiences to Francis Jenly, Pauline and Francis talking about the threesome’s experiences to Commins\n\nLanguage family: Austronesian, Oceanic | Author: Babette Verhoeven | UKLO official level/mean score: Intermediate_ [37%]",
+  "corpus": {
+    "sourceLabel": "Longgu",
+    "targetLabel": "English / Gloss",
+    "entries": [
+      {
+        "id": "r-1",
+        "source": "a",
+        "target": "amerua we"
+      },
+      {
+        "id": "r-2",
+        "source": "i",
+        "target": "amerua we"
+      },
+      {
+        "id": "r-3",
+        "source": "l",
+        "target": "amerua we"
+      }
+    ]
+  },
+  "tasks": [
+    {
+      "id": "t1",
+      "label": "Q6",
+      "prompt": "Give the appropriate Longgu pronoun for each of the following situations. • For situations 1-4, you must choose one of these: amolu, amu, amurua. • For situation 5, you must choose one of these: girua, giraolu, gira English Situation: Longgu pronoun 1 A child is talking to its parents you 2 A child is talking to its parents and its brother you 3 A child is talking to the whole class in school you"
+    }
+  ],
+  "round": "R1 · Intermediate",
+  "problem_number": "6",
+  "pdf_url": "https://www.uklo.org/wp-content/uploads/2022/05/2021_6-Longgu.pdf",
+  "solution_pdf_url": "https://www.uklo.org/wp-content/uploads/2022/05/2021_6-Longgu.pdf",
+  "solution": {
+    "notes": "Your name:\n\n              The UK Linguistics Olympiad 2021\n                                      Round 1\n\nSolution and marking.\nScoring: (max 11)\n\n      •    1 point for each correct answer. (max 11)\nQ.6.\n\n                                                                     English\n          Situation:                                                           Longgu\n                                                                     pronoun\n 1        A child is talking to its parents                          you       amurua\n 2        A child is talking to its parents and its brother          you       amolu\n 3        A child is talking to the whole class in school            you       amu\n 4        A child is talking to its parents and its two sisters      you       amolu\n          An outsider is discussing the Solomon Islanders who\n 5                                                                   they      gira\n          speak Longgu.\n          Someone is reminiscing with their friend about the trip\n 6                                                                   we        gaoa\n          they made together.\n          Someone is reminiscing with two classmates about a\n 7                                                                   we        golu\n          school trip they all went on together.\n          Someone is telling an out-of-town friend about the\n 8                                                                   we        ami\n          people in the speaker's hometown.\n          Someone is talking to their neighbour about the people\n 9                                                                   we        gia\n          in their hometown.\n          Someone is telling their friend about a trip the speaker\n 10                                                                  we        amelu\n          made with the speaker's two sisters.\n          Someone is telling their friend about a trip the speaker\n 11                                                                  we        amerua\n          made with the speaker's only brother.\n\nYour name:\n\n          The UK Linguistics Olympiad 2021\n                                 Round 1\n\nCommentary\nLonggu has a more complex system than English for independent pronouns, because in plural\nforms you have to distinguish between 2 (the so-called dual form), a few (the so-called paucal\nform) and more than a few (the plural form).\nIn first person, there is an additional difficulty, in that Longgu ‘we’ not only distinguishes between\n‘we two’, ‘we few’ and ‘we more than a few’, but for each of these there is also an inclusive (the\nspeaker includes the people addressed in the ‘we’) and exclusive (the speaker uses ‘we’ to refer to\nthemselves and another person or persons, but not the people addressed).\nHere is an overview of Longgu pronouns as used in the problem:\n\n Person               Dual (2)              Paucal (a few)            Plural (many)\n\n 1st person (incl.)   gaoa                  golu                      gia\n\n 1st person (excl.)   amerua                amelu                     ami\n\n 2nd person           amurua                amolu                     amu\n\n 3rd person           girua                 giraolu                   gira\n\n\n\nReferences & Further Reading:\n\nHill, Deborah (2011). Longgu Grammar. München: Lincom Europa",
+    "answers": {}
+  }
+}

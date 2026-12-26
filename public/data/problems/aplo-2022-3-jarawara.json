@@ -7,9 +7,7 @@
   "type": "rosetta",
   "difficulty": "Advanced",
   "source_url": "https://olimpicos.net/aplo/#2022",
-  "round": "Problems",
-  "problem_number": "3",
-  "intro": "APLO 2022 (Problems) — Problem 3: Jarawara.\n\nOpen the Official Problem PDF above to inspect any diagrams, scripts, or full formatting.",
+  "intro": "APLO 2022 — Jarawara.",
   "corpus": {
     "sourceLabel": "Jarawara",
     "targetLabel": "English / Gloss",
@@ -95,37 +93,37 @@
     {
       "id": "t6",
       "label": "14",
-      "prompt": "okóbi keréwe kíjohíri                  My father chased the sloth."
+      "prompt": "okóbi keréwe kíjohíri My father chased the sloth."
     },
     {
       "id": "t7",
       "label": "15",
-      "prompt": "tikóto méra kárawátoháro               Your (SG) daughter waited for them."
+      "prompt": "tikóto méra kárawátoháro Your (SG) daughter waited for them."
     },
     {
       "id": "t8",
       "label": "16",
-      "prompt": "tíwa síba onáhabóne                    I intend to find you (SG)."
+      "prompt": "tíwa síba onáhabóne I intend to find you (SG)."
     },
     {
       "id": "t9",
       "label": "17",
-      "prompt": "méra tíhijáraháro                      You (SG) spoke to them."
+      "prompt": "méra tíhijáraháro You (SG) spoke to them."
     },
     {
       "id": "t10",
       "label": "18",
-      "prompt": "bíjo ówa wátehíri                      The spider monkey grabbed me."
+      "prompt": "bíjo ówa wátehíri The spider monkey grabbed me."
     },
     {
       "id": "t11",
       "label": "19",
-      "prompt": "okómi ówa kakátomáhabóne               My mother intends to look at me."
+      "prompt": "okómi ówa kakátomáhabóne My mother intends to look at me."
     },
     {
       "id": "t12",
       "label": "20",
-      "prompt": "jifári okábabóne                       I intend to eat the banana."
+      "prompt": "jifári okábabóne I intend to eat the banana."
     },
     {
       "id": "t13",
@@ -150,9 +148,11 @@
     {
       "id": "t17",
       "label": "24",
-      "prompt": "The spider monkey intends to fight them. △ !     Jarawara is a dialect of the Madí language, which belongs to the Arawan language family. It is spoken by approx. 170 people in Amazonas, Brazil. A spider monkey is a kind of monkey found in the rainforests of Central and South America. SG = singular; PL = plural.                                       — Hoju Cha, Jaeyeong Yang"
+      "prompt": "The spider monkey intends to fight them."
     }
   ],
+  "round": "Problems",
+  "problem_number": "3",
   "pdf_url": "https://olimpicos.net/files/aplo/APLO_2022_Q3.pdf",
   "solution_pdf_url": "https://olimpicos.net/files/aplo/APLO_2022_S3.pdf"
 }

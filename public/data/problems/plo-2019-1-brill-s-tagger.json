@@ -7,132 +7,15 @@
   "type": "rosetta",
   "difficulty": "Advanced",
   "source_url": "https://olimpicos.net/plo/#2019",
-  "round": "Junior and Senior",
-  "problem_number": "1",
-  "intro": "A part-of-speech (POS) tagger is a piece of software that takes a sentence as input and outputs a tag for each word indicating the part of speech: broadly speaking, noun, verb, preposition, etc. One of the first statistical taggers (‘statistical’ meaning it was trained on sample data) was developed by Eric Brill in 1995 and is popularly known as Brill’s Tagger. This worked in two steps. In the first step, each word was assigned the most likely tag, irrespective of context. For example, since ‘book’ as a noun is more common than ‘book’ as a verb, the first step would always mark the word ‘book’ in any sentence as a noun (symbol LL). Then, in the second step, some rules are applied to change the tags of some words based on context. In the tables below, the first row has the original sentences, the second row has the result of the first step (assigning tags), and the third row has the result of the second step (applying rules). Note that some of the tags have been omitted. You may be able to figure",
+  "intro": "A part-of-speech (POS) tagger is a piece of software that takes a sentence as input and outputs a tag for each word indicating the part of speech: broadly speaking, noun, verb, preposition, etc. One of the first statistical taggers (‘statistical’ meaning it was trained on sample data) was developed by Eric Brill in 1995 and is popularly known as Brill’s Tagger. This worked in two steps. In the first step, each word was assigned the most likely tag, irrespective of context. For example, since ‘book’ as a noun is more common than ‘book’ as a verb, the first step would always mark the word ‘book’ in any sentence as a noun (symbol LL). Then, in the second step, some rules are applied to change the tags of some words based on context. In the tables below, the first row has the original sentences, the second row has the result of the first step (assigning tags), and the third row has the result of the second step (applying rules). Note that some of the tags have been omitted. You may be able to figure out the meanings of some of the tags, but that is not required to solve this problem. (a)   Saujas    books            one        ticket       for    the        show               .",
   "corpus": {
     "sourceLabel": "Brill's Tagger",
-    "targetLabel": "English / Notes",
+    "targetLabel": "English / Gloss",
     "entries": [
       {
         "id": "r-1",
-        "source": "out the meanings of some of the tags, but that is not required to solve this problem.",
-        "target": ""
-      },
-      {
-        "id": "r-2",
-        "source": "(a)   Saujas    books            one        ticket       for    the        show               .",
-        "target": ""
-      },
-      {
-        "id": "r-3",
-        "source": "LLS          LLa          *.          LL          SS         .h          o6        Sl",
-        "target": ""
-      },
-      {
-        "id": "r-4",
-        "source": "LLS           (1)         *.          LL          SS         .h          LL        Sl",
-        "target": ""
-      },
-      {
-        "id": "r-5",
-        "source": "(b)   Since    the         show        is     on        for     two        days           -",
-        "target": ""
-      },
-      {
-        "id": "r-6",
-        "source": "SS       .h          o6        o6      SS        (2)         *.     LLa         Sl",
-        "target": ""
-      },
-      {
-        "id": "r-7",
-        "source": "*LC      .h          LL        o6      Sh        SS          *.     LLa         Sl",
-        "target": ""
-      },
-      {
-        "id": "r-8",
-        "source": "he      could        go     on        both        days         .",
-        "target": ""
-      },
-      {
-        "id": "r-9",
-        "source": "S_S      oJ          o6     SS         .h         LLa         Sl",
-        "target": ""
-      },
-      {
-        "id": "r-10",
-        "source": "S_S      oJ          o6     SS         .h          (3)        Sl",
-        "target": ""
-      },
-      {
-        "id": "r-11",
-        "source": "(c)   Saujas    watches            it        on      the       first      day         .",
-        "target": ""
-      },
-      {
-        "id": "r-12",
-        "source": "LLS            LLa          Sh        SS         .h      P.         LL        Sl",
-        "target": ""
-      },
-      {
-        "id": "r-13",
-        "source": "LLS            o6           (4)       SS         .h      P.         LL        Sl",
-        "target": ""
-      },
-      {
-        "id": "r-14",
-        "source": "(d)   He      suggests           Shardul          to         watch        it     as       well               .",
-        "target": ""
-      },
-      {
-        "id": "r-15",
-        "source": "S_S       (5)               LLS             Sh           o6         Sh     _\"           (6)           Sl",
-        "target": ""
-      },
-      {
-        "id": "r-16",
-        "source": "S_S        o6               LLS             (7)          o6         (8)    _\"               _\"        Sl",
-        "target": ""
-      },
-      {
-        "id": "r-17",
-        "source": "The following rules are applied one by one in the given order. Note that some parts of",
-        "target": ""
-      },
-      {
-        "id": "r-18",
-        "source": "the rules have been omitted.",
-        "target": ""
-      },
-      {
-        "id": "r-19",
-        "source": "(A) Sh S_S q.S_1oh\u001b: o6 it",
-        "target": ""
-      },
-      {
-        "id": "r-20",
-        "source": "(B) SS (11) (12) .h since",
-        "target": ""
-      },
-      {
-        "id": "r-21",
-        "source": "(C) SS Sh q.S_1oh\u001b: o6 q.L1shh\u001b: SS",
-        "target": ""
-      },
-      {
-        "id": "r-22",
-        "source": "(D) LLa o6 (13) LLS",
-        "target": ""
-      },
-      {
-        "id": "r-23",
-        "source": "(E) o6 LL q.S_1oh\u001b: (14)",
-        "target": ""
-      },
-      {
-        "id": "r-24",
-        "source": "(F) LLa (15) q.L1shh\u001b: Sh",
-        "target": ""
+        "source": "Problem 1: Brill’s Tagger",
+        "target": "(15 marks)"
       }
     ]
   },
@@ -140,8 +23,20 @@
     {
       "id": "t1",
       "label": "1",
-      "prompt": "Assignment 1: (12 marks) Fill in the omitted entries numbered (1)–(15). It may be helpful to know that rule (C) affects only one word and rule (E) does not affect sentence (c). Assignment 2: (3 marks) What will Brill’s Tagger output for this sentence in both steps? “He books it for another show.” – Monojit Choudhury Problem 2: Chickasaw Stress                                                       (17 marks) Here are some words in Chickasaw and their meanings. The words are in a phonetic"
+      "prompt": "(12 marks) Fill in the omitted entries numbered (1)–(15). It may be helpful to know that rule (C) affects only one word and rule (E) does not affect sentence (c)."
+    },
+    {
+      "id": "t2",
+      "label": "2",
+      "prompt": "(3 marks) What will Brill’s Tagger output for this sentence in both steps? “He books it for another show.” – Monojit Choudhury"
+    },
+    {
+      "id": "t3",
+      "label": "2",
+      "prompt": "Chickasaw Stress (17 marks) Here are some words in Chickasaw and their meanings. The words are in a phonetic notation where the exact sounds are not important, but: • o, a, i are vowels, and ː after a vowel indicates that the vowel is long • ʃ, ɬ, ʔ, and the other letters are consonants • ˈ at the beginning of a syllable indicates primary stress (i.e. emphasis) on that syllable, and ˌ indicates secondary stress"
     }
   ],
+  "round": "Junior and Senior",
+  "problem_number": "1",
   "pdf_url": "https://olimpicos.net/files/plo/PLO_2019_Q1.pdf"
 }

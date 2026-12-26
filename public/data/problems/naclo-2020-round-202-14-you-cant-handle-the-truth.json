@@ -7,9 +7,7 @@
   "type": "rosetta",
   "difficulty": "Intermediate",
   "source_url": "https://olimpicos.net/naclo/#2020",
-  "round": "Problems",
-  "problem_number": "14",
-  "intro": "Alfred, a student at North Semantick High School, is upset about how many falsehoods pass for truth these days. So, he sets about building TruthBot, a talking robot which will only ever say true things. Alfred starts by making a file in TruthBot’s memory called the True List, and loading three true statements into the list. Here is what the True List now looks like: True List The United Kingdom contains 4 countries. The Senators hockey team plays home games in Ottawa. Theodore Roosevelt fought in the Spanish-American War. Then he programs TruthBot to say statements from the True List, and nothing else. This works perfectly; when Alfred turns TruthBot on, the machine says things like: (1) TruthBot: “The Senators hockey team plays home games in Ottawa.” But this is not very exciting — no matter how long TruthBot runs, it only says three distinct statements!",
+  "intro": "Alfred, a student at North Semantick High School, is upset about how many falsehoods pass for truth these days. So, he sets about building TruthBot, a talking robot which will only ever say true things. Alfred starts by making a file in TruthBot’s memory called the True List, and loading three true statements into the list. Here is what the True List now looks like: True List The United Kingdom contains 4 countries. The Senators hockey team plays home games in Ottawa. Theodore Roosevelt fought in the Spanish-American War. Then he programs TruthBot to say statements from the True List, and nothing else. This works perfectly; when Alfred turns TruthBot on, the machine says things like:",
   "corpus": {
     "sourceLabel": "You Can’t Handle the Truth",
     "targetLabel": "English / Notes",
@@ -18,126 +16,6 @@
         "id": "r-1",
         "source": "(N) You Can’t Handle the Truth (1/4) [5 Points]",
         "target": ""
-      },
-      {
-        "id": "r-2",
-        "source": "What’s worse, each time Alfred adds one new statement to the True List, TruthBot only says one more new",
-        "target": ""
-      },
-      {
-        "id": "r-3",
-        "source": "statement.",
-        "target": ""
-      },
-      {
-        "id": "r-4",
-        "source": "So, Alfred modifies TruthBot. First, he updates the True List, adding three new true statements. Here is what",
-        "target": ""
-      },
-      {
-        "id": "r-5",
-        "source": "it looks like now:",
-        "target": ""
-      },
-      {
-        "id": "r-6",
-        "source": "2 + 2 = 4.",
-        "target": ""
-      },
-      {
-        "id": "r-7",
-        "source": "Ottawa is the capital city of Canada.",
-        "target": ""
-      },
-      {
-        "id": "r-8",
-        "source": "Theodore Roosevelt was the 26th President of the U.S.",
-        "target": ""
-      },
-      {
-        "id": "r-9",
-        "source": "Then, Alfred changes TruthBot’s programmed instructions. He keeps the original instruction, but adds",
-        "target": ""
-      },
-      {
-        "id": "r-10",
-        "source": "another, slightly more complex instruction. When he turns TruthBot on this time, it says things like:",
-        "target": ""
-      },
-      {
-        "id": "r-11",
-        "source": "(2) TruthBot: “The Senators hockey team plays home games in the capital city of Canada.”",
-        "target": ""
-      },
-      {
-        "id": "r-12",
-        "source": "(3) TruthBot: “2 + 2 = 2 + 2.”",
-        "target": ""
-      },
-      {
-        "id": "r-13",
-        "source": "(4) TruthBot: “Theodore Roosevelt fought in the Spanish-American War.”",
-        "target": ""
-      },
-      {
-        "id": "r-14",
-        "source": "(5) TruthBot: “The capital city of Canada is Ottawa.”",
-        "target": ""
-      },
-      {
-        "id": "r-15",
-        "source": "(N) You Can’t Handle the Truth (2/4)",
-        "target": ""
-      },
-      {
-        "id": "r-16",
-        "source": "Alfred counts 18 total distinct statements that TruthBot now says. Better yet, they’re all true (even if some",
-        "target": ""
-      },
-      {
-        "id": "r-17",
-        "source": "are a little less informative than others)!",
-        "target": ""
-      },
-      {
-        "id": "r-18",
-        "source": "N1. State the new instruction that Alfred added to TruthBot’s programming. You may describe the instruction",
-        "target": ""
-      },
-      {
-        "id": "r-19",
-        "source": "however you like (using words, symbols, or anything else), as long as your answer is clear and accurate.",
-        "target": ""
-      },
-      {
-        "id": "r-20",
-        "source": "N2. Before he updated TruthBot, Alfred observed that one addition to the True List always produced one",
-        "target": ""
-      },
-      {
-        "id": "r-21",
-        "source": "new, distinct statement uttered by TruthBot. After the update, how many new statements will TruthBot utter",
-        "target": ""
-      },
-      {
-        "id": "r-22",
-        "source": "after a single addition is made to the True List? The answer might vary depending on the statement; if so, ex-",
-        "target": ""
-      },
-      {
-        "id": "r-23",
-        "source": "plain as fully as you can what the number will be for different types of statements.",
-        "target": ""
-      },
-      {
-        "id": "r-24",
-        "source": "fred,” she says, “but your TruthBot is badly broken – it doesn’t always tell the truth!”",
-        "target": ""
-      },
-      {
-        "id": "r-25",
-        "source": "“No way!” exclaims Alfred. “You’re telling me that TruthBot says falsehoods?”",
-        "target": ""
       }
     ]
   },
@@ -145,9 +23,96 @@
     {
       "id": "t1",
       "label": "1",
-      "prompt": "Solve the tasks in the Official Problem PDF and record your rules and translations here."
+      "prompt": "TruthBot: “The Senators hockey team plays home games in Ottawa.” But this is not very exciting — no matter how long TruthBot runs, it only says three distinct statements!"
+    },
+    {
+      "id": "t2",
+      "label": "2",
+      "prompt": "What’s worse, each time Alfred adds one new statement to the True List, TruthBot only says one more new statement. So, Alfred modifies TruthBot. First, he updates the True List, adding three new true statements. Here is what it looks like now: True List The United Kingdom contains 4 countries. The Senators hockey team plays home games in Ottawa. Theodore Roosevelt fought in the Spanish-American War. 2 + 2 = 4. Ottawa is the capital city of Canada. Theodore Roosevelt was the 26th President of the U.S."
+    },
+    {
+      "id": "t3",
+      "label": "2",
+      "prompt": "TruthBot: “The Senators hockey team plays home games in the capital city of Canada.”"
+    },
+    {
+      "id": "t4",
+      "label": "3",
+      "prompt": "TruthBot: “2 + 2 = 2 + 2.”"
+    },
+    {
+      "id": "t5",
+      "label": "4",
+      "prompt": "TruthBot: “Theodore Roosevelt fought in the Spanish-American War.”"
+    },
+    {
+      "id": "t6",
+      "label": "5",
+      "prompt": "TruthBot: “The capital city of Canada is Ottawa.” Alfred counts 18 total distinct statements that TruthBot now says. Better yet, they’re all true (even if some are a little less informative than others)!"
+    },
+    {
+      "id": "t7",
+      "label": "N1",
+      "prompt": "State the new instruction that Alfred added to TruthBot’s programming. You may describe the instruction however you like (using words, symbols, or anything else), as long as your answer is clear and accurate."
+    },
+    {
+      "id": "t8",
+      "label": "N2",
+      "prompt": "Before he updated TruthBot, Alfred observed that one addition to the True List always produced one new, distinct statement uttered by TruthBot. After the update, how many new statements will TruthBot utter after a single addition is made to the True List? The answer might vary depending on the statement; if so, ex- plain as fully as you can what the number will be for different types of statements. Alfred lends TruthBot to his friend Ruth for testing. The next day, Ruth reports back to Alfred. “I’m sorry, Al-"
+    },
+    {
+      "id": "t9",
+      "label": "N3",
+      "prompt": "For each of the statements below, give a new statement TruthBot will utter when that statement (and just that statement) is added to the six-item True List Alfred passed over to Ruth. For example, for (d), give a statement, different from (d), that TruthBot says when (d) becomes the seventh item on the True List, but not before."
+    },
+    {
+      "id": "t10",
+      "label": "N3.a",
+      "prompt": "Ruth has 4 siblings."
+    },
+    {
+      "id": "t11",
+      "label": "N3.b",
+      "prompt": "Ruth knows the capital city of Canada."
+    },
+    {
+      "id": "t12",
+      "label": "N3.c",
+      "prompt": "Ruth prefers the Washington Capitals to the Ottawa Senators."
+    },
+    {
+      "id": "t13",
+      "label": "N3.d",
+      "prompt": "Ruth named her stuffed, toy bear after Theodore Roosevelt."
+    },
+    {
+      "id": "t14",
+      "label": "N3.e",
+      "prompt": "Ruth named her stuffed, toy bear Theodore Roosevelt."
+    },
+    {
+      "id": "t15",
+      "label": "N4",
+      "prompt": "For each statement you gave in N3, assess whether it would have seemed true, false, or “just weird” to Ruth and Alfred (since they agreed on all their assessments, when they listened together), and explain why. If you think the statement would have seemed either true or false, but don’t know enough about Ruth to say which, select false, and say so in your explanation. (Note: your explanation is more important than your as- sessment.)"
+    },
+    {
+      "id": "t16",
+      "label": "N4.a",
+      "prompt": "Select one: True False Weird"
+    },
+    {
+      "id": "t17",
+      "label": "N5",
+      "prompt": "How could Alfred and Ruth modify TruthBot’s instructions, so that it still utters true statements like (2)-"
+    },
+    {
+      "id": "t18",
+      "label": "5",
+      "prompt": ", but makes fewer mistakes (i.e., says fewer false or weird statements)? (This is a difficult task! You don’t need to cover every possible case where TruthBot might make a mistake, and you may describe what Truth- Bot would have to know or be able to do without saying exactly how that knowledge or ability could be pro- grammed into it.)"
     }
   ],
+  "round": "Problems",
+  "problem_number": "14",
   "pdf_url": "https://olimpicos.net/files/naclo/NACLO_2020_2_Q14.pdf",
   "solution_pdf_url": "https://olimpicos.net/files/naclo/NACLO_2020_2_S14.pdf"
 }

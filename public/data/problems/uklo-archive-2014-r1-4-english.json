@@ -1,0 +1,303 @@
+{
+  "id": "uklo-archive-2014-r1-4-english",
+  "title": "English",
+  "olympiad": "UKLO",
+  "year": 2014,
+  "language": "English",
+  "type": "phonology",
+  "difficulty": "Intermediate",
+  "source_url": "https://www.uklo.org/past-exam-papers/",
+  "intro": "2014\n\nThe modern International Phonetic Alphabet (IPA) dates back to 1888, when the International Phonetic Association created a phonetic alphabet designed so that it would apply in the same way to all languages. The examples in 1-20 below use the IPA to transcribe short (and rather ordinary) utterances in English as they might sometimes be produced in running speech. In these examples the speaker has a Southern Standard British accent, but the accent itself is not relevant to the task. You'll notice the following features of these transcriptions: • The square brackets indicate that the symbols are part of IPA, not ordinary spellings. • They don't show boundaries between words. • They show pronunciation, rather than spelling. For example, the [θ] symbol represents the sound at the beginning of the word thin, which is written in normal spelling with\n\nLanguage family: Indo-European, Germanic | Author: Sue Barry & Dick Hudson | UKLO official level/mean score: Foundation / Intermediate [20% // 43%]",
+  "corpus": {
+    "formALabel": "Form A",
+    "formBLabel": "Form B / Gloss",
+    "entries": [
+      {
+        "id": "p-1",
+        "formA": "1.",
+        "formB": "[ hiseɡɡʊdiːvnɪŋtuːmi]"
+      },
+      {
+        "id": "p-2",
+        "formA": "2.",
+        "formB": "[ aɪwʊɡɡəʊ]"
+      },
+      {
+        "id": "p-3",
+        "formA": "3.",
+        "formB": "[ aɪwʊd̪ θɪŋksəʊ]"
+      },
+      {
+        "id": "p-4",
+        "formA": "4.",
+        "formB": "[ ɪtwəzəɡʊbmɔːnɪŋtəɡəʊ]"
+      },
+      {
+        "id": "p-5",
+        "formA": "5.",
+        "formB": "[ aɪsɔːwʌmbaɪk]"
+      },
+      {
+        "id": "p-6",
+        "formA": "6.",
+        "formB": "[ aɪwʊdəvθɔːtsəʊ]"
+      },
+      {
+        "id": "p-7",
+        "formA": "7.",
+        "formB": "[ aɪwʊdntel]"
+      },
+      {
+        "id": "p-8",
+        "formA": "8.",
+        "formB": "[ aɪlʌvkeɪkəmbɹed]"
+      },
+      {
+        "id": "p-9",
+        "formA": "9.",
+        "formB": "[ aɪkɑːŋkɡəʊ]"
+      },
+      {
+        "id": "p-10",
+        "formA": "10.",
+        "formB": "[ ɔːlɡʊd̪ θɪŋzkʌmtuənend]"
+      },
+      {
+        "id": "p-11",
+        "formA": "11.",
+        "formB": "[ ɪtwʊɡkʌmtuənend]"
+      },
+      {
+        "id": "p-12",
+        "formA": "12.",
+        "formB": "[ hihədwʌn̪ θɔːtəʊnli]"
+      },
+      {
+        "id": "p-13",
+        "formA": "13.",
+        "formB": "[ aɪpʊ t̪ ðəbɹedɪn̪ ðəbɹebbɪn]"
+      },
+      {
+        "id": "p-14",
+        "formA": "14.",
+        "formB": "[ hisɔːwʌŋkɑːðeə]"
+      },
+      {
+        "id": "p-15",
+        "formA": "15.",
+        "formB": "[ aɪkɑːn̪ θɪŋkwaɪ]"
+      },
+      {
+        "id": "p-16",
+        "formA": "16.",
+        "formB": "[ ðəsekəndaɪsɔːðəmðeə]"
+      },
+      {
+        "id": "p-17",
+        "formA": "17.",
+        "formB": "[ aɪkɑːmbaɪkeɪkðeə]"
+      },
+      {
+        "id": "p-18",
+        "formA": "18.",
+        "formB": "[ aɪlʌvmɪŋkkeɪkəndekstɹəstɹɒŋmɪns]"
+      },
+      {
+        "id": "p-19",
+        "formA": "19.",
+        "formB": "[ aɪlʌvbɹedntəʊst]"
+      },
+      {
+        "id": "p-20",
+        "formA": "20.",
+        "formB": "[ hisɔːðəsekəmbaɪk]"
+      }
+    ]
+  },
+  "tasks": [
+    {
+      "id": "t1",
+      "label": "Q4",
+      "prompt": "1. Utterances 6 and 8 include the words would and bread respectively. Give the transcriptions of these two words as they appear in these two utterances."
+    },
+    {
+      "id": "t2",
+      "label": "Q4",
+      "prompt": "2. Find three other examples of bread and four other examples of would. Give their transcriptions followed by the utterance numbers; for instance, for the word [ɡʊb] in utterance 4, you would write: [ɡʊb] (4)"
+    },
+    {
+      "id": "t3",
+      "label": "Q4",
+      "prompt": "3. The word one is pronounced by this speaker as [wʌn] when said on its own. Find the three examples of this word in the data above and give the transcriptions and utterance numbers as in Q4.2."
+    },
+    {
+      "id": "t4",
+      "label": "Q4",
+      "prompt": "4. The following words appear at least twice in the data above:"
+    },
+    {
+      "id": "t5",
+      "label": "Q4.a",
+      "prompt": "second"
+    },
+    {
+      "id": "t6",
+      "label": "Q4.b",
+      "prompt": "mint (or mints)"
+    },
+    {
+      "id": "t7",
+      "label": "Q4.c",
+      "prompt": "can’t"
+    },
+    {
+      "id": "t8",
+      "label": "Q4.d",
+      "prompt": "and Find two instances of each of these words and identify them as in Q4.2. For each word, also transcribe the word as it would be said by this speaker on its own."
+    },
+    {
+      "id": "t9",
+      "label": "Q4",
+      "prompt": "5. What do you think the following two phrases are? Write them in ordinary spelling."
+    },
+    {
+      "id": "t10",
+      "label": "Q4.a",
+      "prompt": "[ bɹebmbʌtə ]"
+    },
+    {
+      "id": "t11",
+      "label": "Q4.b",
+      "prompt": "[ aɪwʊɡŋkeə ] 2014 4.1."
+    },
+    {
+      "id": "t12",
+      "label": "Q4.4.2",
+      "prompt": "bread: would: 4.3."
+    },
+    {
+      "id": "t13",
+      "label": "Q4.4.4",
+      "prompt": "a. on its own:"
+    },
+    {
+      "id": "t14",
+      "label": "Q4.b",
+      "prompt": "on its own:"
+    },
+    {
+      "id": "t15",
+      "label": "Q4.4.5",
+      "prompt": "a. b. 2014 Running speech (10 marks, 32 points) Assigning points: • 4.1, 4.2 and 4.3: 1 point for each form (total = 12) Both exact transcription and utterance number must be included and correct to receive each point. No partial credit. But ignore • minor inconsistencies in transcription e.g. ɹ sometimes wrongly written (so long as sometimes it's right). • irrelevant capital letters, e.g. B for b. • incorrect extra entries (i.e. only count correct entries, don't deduct for incorrect ones)."
+    },
+    {
+      "id": "t16",
+      "label": "Q4.4.1",
+      "prompt": "wʊd bɹed"
+    },
+    {
+      "id": "t17",
+      "label": "Q4.4.2",
+      "prompt": "bread: bɹed (13) bɹed (19) bɹeb (13) [Don't accept wrong segmentation, e.g. bɹebb] would: wʊɡ (2) wʊd̪ (3) wʊd (7) wʊɡ (11) [Don't accept wrong segmentation, e.g. wʊɡg]"
+    },
+    {
+      "id": "t18",
+      "label": "Q4.4.3",
+      "prompt": "wʌm (5) wʌn̪ (12) wʌŋ (14)"
+    },
+    {
+      "id": "t19",
+      "label": "Q4.4.4",
+      "prompt": "a. [sekənd] (16) [sekəm] (20) on its own: [sekənd]"
+    },
+    {
+      "id": "t20",
+      "label": "Q4.b",
+      "prompt": "[mɪŋk] (18) [mɪn] (or [mɪns]) (18) on its own: [mɪnt] or [mɪns]"
+    },
+    {
+      "id": "t21",
+      "label": "Q4.c",
+      "prompt": "two of: [kɑːŋk] (9) [kɑːn̪ ] (15) [kɑːm] (17) on its own: [kɑːnt]"
+    },
+    {
+      "id": "t22",
+      "label": "Q4.d",
+      "prompt": "two of: [əm] (8) [ənd] (18) [n̩ ] (19) on its own: [ænd] or [and] or [ənd]"
+    },
+    {
+      "id": "t23",
+      "label": "Q4.4.5",
+      "prompt": "a. bread and butter (or: bread in butter)"
+    },
+    {
+      "id": "t24",
+      "label": "Q4.b",
+      "prompt": "I wouldn’t care Comment There are two challenges in this set of data: firstly, to identify some unfamiliar symbols, and secondly, to work out how some of the sounds are changing in particular contexts. On the first, many of the symbols will be the same as the letters we use in normal spelling: it is not unreasonable to guess that, for example, the symbol k corresponds to the letter k. It will of course be used whenever this sound occurs, whether it is spelt with a letter k or"
+    },
+    {
+      "id": "t25",
+      "label": "Q4.1",
+      "prompt": "[ hiseɡɡʊdiːvnɪŋtuːmi ] He said “Good evening” to me."
+    },
+    {
+      "id": "t26",
+      "label": "Q4.2",
+      "prompt": "[ aɪwʊɡɡəʊ ] I would go."
+    },
+    {
+      "id": "t27",
+      "label": "Q4.3",
+      "prompt": "[ aɪwʊd̪ θɪŋksəʊ ] I would think so."
+    },
+    {
+      "id": "t28",
+      "label": "Q4.4",
+      "prompt": "[ ɪtwəzəɡʊbmɔːnɪŋtəɡəʊ ] It was a good morning to go."
+    },
+    {
+      "id": "t29",
+      "label": "Q4.5",
+      "prompt": "[ aɪsɔːwʌmbaɪk ] I saw one bike."
+    },
+    {
+      "id": "t30",
+      "label": "Q4.6",
+      "prompt": "[ aɪwʊdəvθɔːtsəʊ ] I would have thought so."
+    },
+    {
+      "id": "t31",
+      "label": "Q4.7",
+      "prompt": "[ aɪwʊdn̩tel ] I wouldn’t tell. 2014"
+    },
+    {
+      "id": "t32",
+      "label": "Q4.8",
+      "prompt": "[ aɪlʌvkeɪkəmbɹed ] I love cake and bread."
+    },
+    {
+      "id": "t33",
+      "label": "Q4.9",
+      "prompt": "[ aɪkɑːŋkɡəʊ ] I can’t go."
+    },
+    {
+      "id": "t34",
+      "label": "Q4.10",
+      "prompt": "[ ɔːlɡʊd̪ θɪŋzkʌmtuənend ] All good things come to an end."
+    },
+    {
+      "id": "t35",
+      "label": "Q4.11",
+      "prompt": "[ ɪtwʊɡkʌmtuənend ] It would come to an end."
+    },
+    {
+      "id": "t36",
+      "label": "Q4.12",
+      "prompt": "[ hihədwʌn̪ θɔːtəʊnli ] He had one thought only."
+    }
+  ],
+  "round": "R1 · Foundation, Intermediate",
+  "problem_number": "4",
+  "pdf_url": "https://www.uklo.org/wp-content/uploads/2022/08/2014.4-IPA.pdf",
+  "solution_pdf_url": "https://www.uklo.org/wp-content/uploads/2022/08/2014.4-IPA.pdf"
+}

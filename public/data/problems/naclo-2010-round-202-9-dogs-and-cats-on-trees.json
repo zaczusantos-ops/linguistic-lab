@@ -4,62 +4,83 @@
   "olympiad": "NACLO",
   "year": 2010,
   "language": "Dogs and cats on trees",
-  "type": "kibuzi",
+  "type": "rosetta",
   "difficulty": "Intermediate",
   "source_url": "https://olimpicos.net/naclo/#2010",
-  "round": "Problems",
-  "problem_number": "9",
-  "intro": "(5 points) Linguists use diagrams called trees to represent the grouping of words within sentences. Here is a simple ex- ample from English: S These        dogs                  chased                 NP-patient                    S-mod those      cats     D          N          saw The tree diagram shows that in the sentence “These dogs chased those cats the rabbit saw”, these is most closely related to dogs, those most closely related to cats etc. The abbreviations S, NP-agent, VP, etc. stand for different types of words or groups of words. These abbre- viations and a few others we will use in this problem are spelled out here: S: sentence S-mod: sentence which functions as a modifier",
+  "intro": "(5 points)\n\nLinguists use diagrams called trees to represent the grouping of words within sentences. Here is a simple ex- ample from English:\n\nS\n\nThese        dogs                  chased                 NP-patient                    S-mod those      cats     D          N          saw The tree diagram shows that in the sentence “These dogs chased those cats the rabbit saw”, these is most closely related to dogs, those most closely related to cats etc. The abbreviations S, NP-agent, VP, etc. stand for different types of words or groups of words. These abbre- viations and a few others we will use in this problem are spelled out here: S: sentence",
   "corpus": {
     "sourceLabel": "Dogs and cats on trees",
-    "targetLabel": "Translations (Scrambled)",
-    "sourceItems": [
+    "targetLabel": "English / Gloss",
+    "entries": [
       {
-        "id": "s-1",
-        "text": "ആന സ഻ിംഹത്തെ ഓട഻ച്ചു"
+        "id": "r-1",
+        "source": "NP-agent",
+        "target": "VP"
       },
       {
-        "id": "s-2",
-        "text": "ആനത്തെ സ഻ിംഹിം ഓട഻ച്ചു"
+        "id": "r-2",
+        "source": "D",
+        "target": "N"
       },
       {
-        "id": "s-3",
-        "text": "ആനത്തെ സ഻ിംഹത്തെ ഓട഻ച്ചു"
+        "id": "r-3",
+        "source": "V",
+        "target": "NP-patient"
       },
       {
-        "id": "s-4",
-        "text": "സ഻ിംഹിം ഓട഻ച്ച ആനപ്പുറെ് ബഺലൻ"
+        "id": "r-4",
+        "source": "D",
+        "target": "N"
       },
       {
-        "id": "s-5",
-        "text": "ബഺലൻ ഓട഻ച്ചു ആനപ്പുറെ് സ഻ിംഹിം"
-      }
-    ],
-    "targetItems": [
-      {
-        "id": "t-1",
-        "label": "I",
-        "text": "Dogs and cats on trees (1/5)"
+        "id": "r-5",
+        "source": "NP-agent",
+        "target": "V"
       },
       {
-        "id": "t-2",
-        "label": "I",
-        "text": "Dogs and cats on trees (2/5)"
+        "id": "r-6",
+        "source": "the",
+        "target": "rabbit"
       },
       {
-        "id": "t-3",
-        "label": "I",
-        "text": "Dogs and cats on trees (3/5)"
+        "id": "r-7",
+        "source": "D",
+        "target": "D"
       },
       {
-        "id": "t-4",
-        "label": "I",
-        "text": "Dogs and cats on trees (4/5)"
+        "id": "r-8",
+        "source": "D",
+        "target": "N"
       },
       {
-        "id": "t-5",
-        "label": "I",
-        "text": "Dogs and cats on trees (5/5)"
+        "id": "r-9",
+        "source": "these",
+        "target": "those"
+      },
+      {
+        "id": "r-10",
+        "source": "the",
+        "target": "dogs"
+      },
+      {
+        "id": "r-11",
+        "source": "N",
+        "target": "N"
+      },
+      {
+        "id": "r-12",
+        "source": "V",
+        "target": "V"
+      },
+      {
+        "id": "r-13",
+        "source": "cats",
+        "target": "rabbit"
+      },
+      {
+        "id": "r-14",
+        "source": "chased",
+        "target": "saw"
       }
     ]
   },
@@ -67,9 +88,36 @@
     {
       "id": "t1",
       "label": "1",
-      "prompt": "Solve the tasks in the Official Problem PDF and record your rules and translations here."
+      "prompt": "Write 'Not a Malayalam sentence' instead."
+    },
+    {
+      "id": "t2",
+      "label": "1",
+      "prompt": "ആന സ഻ിംഹത്തെ ഓട഻ച്ചു"
+    },
+    {
+      "id": "t3",
+      "label": "2",
+      "prompt": "ആനത്തെ സ഻ിംഹിം ഓട഻ച്ചു"
+    },
+    {
+      "id": "t4",
+      "label": "3",
+      "prompt": "ആനത്തെ സ഻ിംഹത്തെ ഓട഻ച്ചു"
+    },
+    {
+      "id": "t5",
+      "label": "4",
+      "prompt": "സ഻ിംഹിം ഓട഻ച്ച ആനപ്പുറെ് ബഺലൻ സഞ്ചര഻ച്ചു"
+    },
+    {
+      "id": "t6",
+      "label": "5",
+      "prompt": "ബഺലൻ ഓട഻ച്ചു ആനപ്പുറെ് സ഻ിംഹിം I2 (1 point). Draw the tree for any sentence that uses the V-mod rule. (You may use the English translations in place of the Malayalam words at the bottom of the tree.) I3 (1 point). Explain what is wrong with the examples that are not actual sentences of Malayalam. Word translations: ആന elephant ബഺലൻ boy ആനത്തെ elephant ഓട഻ച്ചു chased"
     }
   ],
+  "round": "Problems",
+  "problem_number": "9",
   "pdf_url": "https://olimpicos.net/files/naclo/NACLO_2010_2_Q9.pdf",
   "solution_pdf_url": "https://olimpicos.net/files/naclo/NACLO_2010_2_S9.pdf"
 }

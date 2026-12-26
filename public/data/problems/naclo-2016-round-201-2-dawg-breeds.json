@@ -7,9 +7,7 @@
   "type": "rosetta",
   "difficulty": "Intermediate",
   "source_url": "https://olimpicos.net/naclo/#2016",
-  "round": "Problems",
-  "problem_number": "2",
-  "intro": "“DAWG” (directed acyclic word graph) describes a diagram that stores a set of words in a graph (in the sense of a web of paths) that is directed (each path can only be traveled in one direction) and acyclic (there is no possibility of traveling in a circle). When storing a set of words (say, HYDROGEN, OXYGEN, and NITROGEN), there is often some redundancy. All three of these words, for example, end in -GEN, and two of them end in -ROGEN. The DAWG below stores all three words without storing the redundant parts multiple times. start           H   Y   D                R   O           G   E       N           end This DAWG can “recognize” all three words, in that each word constitutes a valid path from the start symbol to the end symbol, and no other sequence of letters forms such a path. However, it is not correct to just “merge” any redundant letters like this, because inappropriately merged letters will lead to incorrect words being recognized. start           H   Y   D           R        O                           G       E   N         end",
+  "intro": "“DAWG” (directed acyclic word graph) describes a diagram that stores a set of words in a graph (in the sense of a web of paths) that is directed (each path can only be traveled in one direction) and acyclic (there is no possibility of traveling in a circle).\n\nWhen storing a set of words (say, HYDROGEN, OXYGEN, and NITROGEN), there is often some redundancy. All three of these words, for example, end in -GEN, and two of them end in -ROGEN. The DAWG below stores all three words without storing the redundant parts multiple times. start           H   Y   D                R   O           G   E       N           end This DAWG can “recognize” all three words, in that each word constitutes a valid path from the start symbol to the end symbol, and no other sequence of letters forms such a path. However, it is not correct to just “merge” any redundant letters like this, because inappropriately merged letters will lead to incorrect words being recognized. start           H   Y   D           R        O                           G       E   N         end This DAWG correctly recognizes the letter sequences NITROGEN, HYDROGEN, and OXYGEN, but it also incor-",
   "corpus": {
     "sourceLabel": "DAWG Breeds",
     "targetLabel": "English / Gloss",
@@ -18,31 +16,23 @@
         "id": "r-1",
         "source": "X",
         "target": "Y"
-      },
-      {
-        "id": "r-2",
-        "source": "start",
-        "target": "end"
-      },
-      {
-        "id": "r-3",
-        "source": "start",
-        "target": "end"
-      },
-      {
-        "id": "r-4",
-        "source": "start",
-        "target": "end"
       }
     ]
   },
   "tasks": [
     {
       "id": "t1",
-      "label": "1",
-      "prompt": "Solve the tasks in the Official Problem PDF and record your rules and translations here."
+      "label": "B1",
+      "prompt": "On the next page are three DAWGs that recognize a list of words in a category, the way that the DAWGs above recognizes a three-word list of chemical elements. Each DAWG recognizes a different category of words. These DAWGs are poorly-constructed, however, in that each one recognizes several incorrect letter sequenc- es as well. We will give you the shape of the DAWG (but without letter labels) and the incorrect letter se- quences; from this, deduce what words the DAWG was supposed to recognize and write these intended"
+    },
+    {
+      "id": "t2",
+      "label": "B2",
+      "prompt": "For each of the DAWGs above, what would be the fewest number of letter squares needed to recognize every intended word, and only the intended words? (For example, to recognize HYDROGEN, OXYGEN, and NITROGEN, you need at least 14 squares. Any fewer than 14 squares and you would recognize an unintended word like NITROXYGEN or OXYDROGEN. Do not include the start or end spaces in your counts.)"
     }
   ],
+  "round": "Problems",
+  "problem_number": "2",
   "pdf_url": "https://olimpicos.net/files/naclo/NACLO_2016_1_Q2.pdf",
   "solution_pdf_url": "https://olimpicos.net/files/naclo/NACLO_2016_1_S2.pdf"
 }

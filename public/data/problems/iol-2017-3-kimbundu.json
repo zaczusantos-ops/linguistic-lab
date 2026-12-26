@@ -7,9 +7,7 @@
   "type": "rosetta",
   "difficulty": "Olympiad",
   "source_url": "https://olimpicos.net/iol/#2017",
-  "round": "Individual Contest",
-  "problem_number": "3",
-  "intro": "Problem 3 (20 points). Here are some sentences in Kimbundu and their English transla- tions: I saw the banana on the plate. The sorcerers met the man in the cave. I ate my banana. There are stars in the sky. My friend sang and danced. Did I see my cave? I saw the men in the square. I met my sorcerer in Luanda. My man (husband) is in the square. Did I see the roosters in the cave?",
+  "intro": "Problem 3 (20 points). Here are some sentences in Kimbundu and their English transla- tions: I saw the banana on the plate. The sorcerers met the man in the cave. I ate my banana. There are stars in the sky. My friend sang and danced. Did I see my cave? I saw the men in the square. I met my sorcerer in Luanda. My man (husband) is in the square. Did I see the roosters in the cave? Did the people eat the banana in Luanda?",
   "corpus": {
     "sourceLabel": "Kimbundu",
     "targetLabel": "Notes",
@@ -120,9 +118,11 @@
     {
       "id": "t10",
       "label": "19",
-      "prompt": "There are sorcerers in Luanda. △ !    Kimbundu (North Mbundu) belongs to the Bantu group of the Benue-Congo branch of the Atlantic-Congo family. It is spoken by approx. 50,000 people in Angola. w = w in win. j = y in yum. ʃ and ʒ are consonants. The marks ˊ and ˋ indicate high and low tone, respectively.                                                —Bruno L’Astorina Individual Contest Problems"
+      "prompt": "There are sorcerers in Luanda."
     }
   ],
+  "round": "Individual Contest",
+  "problem_number": "3",
   "pdf_url": "https://olimpicos.net/files/iol/IOL_2017_Q1-5.pdf",
   "solution_pdf_url": "https://olimpicos.net/files/iol/IOL_2017_S1-5.pdf"
 }

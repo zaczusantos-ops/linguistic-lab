@@ -7,9 +7,7 @@
   "type": "rosetta",
   "difficulty": "Intermediate",
   "source_url": "https://olimpicos.net/naclo/#2024",
-  "round": "Problems",
-  "problem_number": "12",
-  "intro": "Make sure you record your answers in your Answer Sheets! Below are some phrases in Coptic along with their English translations. Coptic is a descendant of Ancient Egyptian. It was used as a spoken language until the 18th century, but now it is only used as the language of worship for the Coptic Orthodox Church. Coptic is written in a script derived from Greek; for this problem, we have converted the Coptic writing system into Roman letters. ē and ō are vowels. š is pronounced like the “sh” in “shield.” L1. Translate the following Coptic phrases into English: a. peftoou ntime b. ngafkaf nneneiote c. henanauš nte pason L2. Translate the following English phrases into Coptic: a. your(sg) thirty horses",
+  "intro": "Make sure you record your answers in your Answer Sheets! Below are some phrases in Coptic along with their English translations. Coptic is a descendant of Ancient Egyptian. It was used as a spoken language until the 18th century, but now it is only used as the language of worship for the Coptic Orthodox Church. Coptic is written in a script derived from Greek; for this problem, we have converted the Coptic writing system into Roman letters. ē and ō are vowels. š is pronounced like the “sh” in “shield.”",
   "corpus": {
     "sourceLabel": "Coptic",
     "targetLabel": "English / Gloss",
@@ -89,9 +87,186 @@
   "tasks": [
     {
       "id": "t1",
-      "label": "1",
-      "prompt": "Solve the tasks in the Official Problem PDF and record your rules and translations here."
+      "label": "L1",
+      "prompt": "Translate the following Coptic phrases into English:"
+    },
+    {
+      "id": "t2",
+      "label": "L1.a",
+      "prompt": "peftoou ntime"
+    },
+    {
+      "id": "t3",
+      "label": "L1.b",
+      "prompt": "ngafkaf nneneiote"
+    },
+    {
+      "id": "t4",
+      "label": "L1.c",
+      "prompt": "henanauš nte pason"
+    },
+    {
+      "id": "t5",
+      "label": "L2",
+      "prompt": "Translate the following English phrases into Coptic:"
+    },
+    {
+      "id": "t6",
+      "label": "L2.a",
+      "prompt": "your(sg) thirty horses"
+    },
+    {
+      "id": "t7",
+      "label": "L2.b",
+      "prompt": "the horse of my joyful brothers"
+    },
+    {
+      "id": "t8",
+      "label": "L2.c",
+      "prompt": "a chickpea of your(sg) mother"
+    },
+    {
+      "id": "t9",
+      "label": "L2.d",
+      "prompt": "two horses"
+    },
+    {
+      "id": "t10",
+      "label": "L3",
+      "prompt": "Describe what you have figured out about Coptic. Make sure you record your answers in your Answer Sheets!"
+    },
+    {
+      "id": "t11",
+      "label": "L3.M",
+      "prompt": "Maonan Animals (1/1) [10 Points] Maonan is a Kra-Dai language spoken by around 75,000 people in Northern Guangxi and Southern Guizhou, China. Below are some words and phrases in Maonan with their English translations given in random order."
+    },
+    {
+      "id": "t12",
+      "label": "L3.1",
+      "prompt": "daːi.na A. bad chicken"
+    },
+    {
+      "id": "t13",
+      "label": "L3.2",
+      "prompt": "dat.na B. big pig"
+    },
+    {
+      "id": "t14",
+      "label": "L3.3",
+      "prompt": "dat.tan C. bull (a male buffalo)"
+    },
+    {
+      "id": "t15",
+      "label": "L3.4",
+      "prompt": "dat.put.nam D. clothing"
+    },
+    {
+      "id": "t16",
+      "label": "L3.5",
+      "prompt": "dɔ.ma E. delicious"
+    },
+    {
+      "id": "t17",
+      "label": "L3.6",
+      "prompt": "dɔ.kaːi ɲaːm F. to eat resolutely"
+    },
+    {
+      "id": "t18",
+      "label": "L3.7",
+      "prompt": "dɔ.mu.ni G. elephant"
+    },
+    {
+      "id": "t19",
+      "label": "L3.8",
+      "prompt": "hiːu.gwi H. food"
+    },
+    {
+      "id": "t20",
+      "label": "L3.9",
+      "prompt": "kjɔŋ.hiːu daːi I. good teeth"
+    },
+    {
+      "id": "t21",
+      "label": "L3.10",
+      "prompt": "kjɔŋ.kaːi.ni J. dog"
+    },
+    {
+      "id": "t22",
+      "label": "L3.11",
+      "prompt": "na.nɔk K. jealous person"
+    },
+    {
+      "id": "t23",
+      "label": "L3.12",
+      "prompt": "nam.nda L. red mallard"
+    },
+    {
+      "id": "t24",
+      "label": "L3.13",
+      "prompt": "ni.dzjaːŋ M. Maonan person"
+    },
+    {
+      "id": "t25",
+      "label": "L3.14",
+      "prompt": "ni.gwi.dak N. molar"
+    },
+    {
+      "id": "t26",
+      "label": "L3.15",
+      "prompt": "ni.mu O. pheasant"
+    },
+    {
+      "id": "t27",
+      "label": "L3.16",
+      "prompt": "nɔk.kaːi P. hens (female chickens)"
+    },
+    {
+      "id": "t28",
+      "label": "L3.17",
+      "prompt": "nɔk.Ɂɛp laːn Q. sow (a female pig)"
+    },
+    {
+      "id": "t29",
+      "label": "L3.18",
+      "prompt": "put.pɔk R. to spray resolutely"
+    },
+    {
+      "id": "t30",
+      "label": "L3.19",
+      "prompt": "ʔai.naːn S. tear (liquid released when crying)"
+    },
+    {
+      "id": "t31",
+      "label": "L3.20",
+      "prompt": "ʔai.nda.laːn T. water sprayer"
+    },
+    {
+      "id": "t32",
+      "label": "M1",
+      "prompt": "On your Answer Sheets, indicate the correct correspondences."
+    },
+    {
+      "id": "t33",
+      "label": "M2",
+      "prompt": "Translate into English: kjɔŋ.mu.dak, nda daːi, tan.tɔk, ɲaːm.tan"
+    },
+    {
+      "id": "t34",
+      "label": "M3",
+      "prompt": "Translate into Maonan (note that buffalo cows are female buffalo): eyes, to spray, buffalo cows, wearer, domestic/farmyard duck"
+    },
+    {
+      "id": "t35",
+      "label": "M4",
+      "prompt": "In a Maonan village, you see the following: dɔ.ŋaːn and nɔk.ŋaːn. What is the difference between them? Suggest a possible English translation for nɔk.ŋaːn."
+    },
+    {
+      "id": "t36",
+      "label": "M5",
+      "prompt": "Explain what you have observed about Maonan grammar and the way words and phrases are formed. You do not need to provide a vocabulary of the language. Miscellaneous notes: • ɔ and ɛ are vowels; ɲ, ŋ, and ʔ are consonants. . represents the boundary between syllables. • The mark ː lengthens the previous vowel; for example, aː is a long a. • A molar is a large tooth at the back of the mouth. Water sprayers are tools for"
     }
   ],
+  "round": "Problems",
+  "problem_number": "12",
   "pdf_url": "https://olimpicos.net/files/naclo/NACLO_2024_2_Q9-18.pdf"
 }

@@ -7,9 +7,7 @@
   "type": "kibuzi",
   "difficulty": "Intermediate",
   "source_url": "https://olimpicos.net/naclo/#2021",
-  "round": "Problems",
-  "problem_number": "15",
-  "intro": "Vengo is the language of the Vengo ethnic group which consists of approximately 14,000 people living pre- dominantly in the village Vengo in Cameroon.1 The words in this problem are presented in the writing system of the language. The symbol ʼ represents the glottal stop (the consonantal sound we produce between the vowels in the English expression uh-oh). Compounding is a common word formation process in Vengo. Similarly to English, compounds are variably written as one word, two words, or two hyphenated words in Vengo. Each Vengo word in the column on the left has its English translation (which is explicitly marked as a noun (n.) or a verb (v.) for clarity) somewhere in the column on the right, but the translations are in a scrambled order. O1. Match each Vengo entry (1-16) to its English translation (A-P). ___________ Speakers of the language call their village Vengo and their language Ghang Vengo [ɣáŋ vəŋóo]; however, the village is officially called Babungo and appears with this name on maps of Cameroon, and the language is, therefore, often referred to as Babungo.",
+  "intro": "Vengo is the language of the Vengo ethnic group which consists of approximately 14,000 people living pre- dominantly in the village Vengo in Cameroon.1 The words in this problem are presented in the writing system of the language. The symbol ʼ represents the glottal stop (the consonantal sound we produce between the vowels in the English expression uh-oh). Compounding is a common word formation process in Vengo. Similarly to English, compounds are variably written as one word, two words, or two hyphenated words in Vengo. Each Vengo word in the column on the left has its English translation (which is explicitly marked as a noun (n.) or a verb (v.) for clarity) somewhere in the column on the right, but the translations are in a scrambled order.",
   "corpus": {
     "sourceLabel": "Vengo",
     "targetLabel": "Translations (Scrambled)",
@@ -77,42 +75,6 @@
       {
         "id": "s-16",
         "text": "16. vəko’"
-      },
-      {
-        "id": "s-17",
-        "text": "dɨɨ"
-      },
-      {
-        "id": "s-18",
-        "text": "ley"
-      },
-      {
-        "id": "s-19",
-        "text": "nsi"
-      },
-      {
-        "id": "s-20",
-        "text": "sɔ"
-      },
-      {
-        "id": "s-21",
-        "text": "U."
-      },
-      {
-        "id": "s-22",
-        "text": "V."
-      },
-      {
-        "id": "s-23",
-        "text": "W."
-      },
-      {
-        "id": "s-24",
-        "text": "a."
-      },
-      {
-        "id": "s-25",
-        "text": "c."
       }
     ],
     "targetItems": [
@@ -195,61 +157,73 @@
         "id": "t-16",
         "label": "P",
         "text": "P. animal (n.)"
-      },
-      {
-        "id": "t-17",
-        "label": "Q",
-        "text": "heavy (adj.)"
-      },
-      {
-        "id": "t-18",
-        "label": "R",
-        "text": "clean, clear, light (adj.)"
-      },
-      {
-        "id": "t-19",
-        "label": "S",
-        "text": "ground (n.)"
-      },
-      {
-        "id": "t-20",
-        "label": "T",
-        "text": "to wash (v.)"
-      },
-      {
-        "id": "t-21",
-        "label": "U",
-        "text": "source (n.)"
-      },
-      {
-        "id": "t-22",
-        "label": "V",
-        "text": "festival (n.)"
-      },
-      {
-        "id": "t-23",
-        "label": "W",
-        "text": "forgiveness (n.)"
-      },
-      {
-        "id": "t-24",
-        "label": "X",
-        "text": "b."
-      },
-      {
-        "id": "t-25",
-        "label": "Y",
-        "text": "d."
       }
     ]
   },
   "tasks": [
     {
       "id": "t1",
-      "label": "1",
-      "prompt": "Solve the tasks in the Official Problem PDF and record your rules and translations here."
+      "label": "O1",
+      "prompt": "Match each Vengo entry (1-16) to its English translation (A-P)."
+    },
+    {
+      "id": "t2",
+      "label": "O1.15",
+      "prompt": "16."
+    },
+    {
+      "id": "t3",
+      "label": "4",
+      "prompt": "___________ Speakers of the language call their village Vengo and their language Ghang Vengo [ɣáŋ vəŋóo]; however, the village is officially called Babungo and appears with this name on maps of Cameroon, and the language is, therefore, often referred to as Babungo. Below are some additional Vengo words, each one written next to its English translation. Note that (adj.) indi- cates that the word is an adjective. dɨɨ heavy (adj.) ley clean, clear, light (adj.)"
+    },
+    {
+      "id": "t4",
+      "label": "O2",
+      "prompt": "From the English options Q. through W., choose the most likely meaning of each of the Vengo compound words a. through d., in light of the additional Vengo words and meanings given above. Write the letter (Q-W) of your choice in the corresponding box below:"
+    },
+    {
+      "id": "t5",
+      "label": "O2.a",
+      "prompt": "tɔ ley Q. housework (n.)"
+    },
+    {
+      "id": "t6",
+      "label": "O2.b",
+      "prompt": "koʼ fɨ nsi R. wisdom (n.)"
+    },
+    {
+      "id": "t7",
+      "label": "O2.c",
+      "prompt": "tɔ dɨɨ S. shame (n.)"
+    },
+    {
+      "id": "t8",
+      "label": "O2.d",
+      "prompt": "sɔ tɔ T. courthouse (n.)"
+    },
+    {
+      "id": "t9",
+      "label": "O2.U",
+      "prompt": "source (n.)"
+    },
+    {
+      "id": "t10",
+      "label": "O2.V",
+      "prompt": "festival (n.)"
+    },
+    {
+      "id": "t11",
+      "label": "O2.W",
+      "prompt": "forgiveness (n.)"
+    },
+    {
+      "id": "t12",
+      "label": "O3",
+      "prompt": "What is the likely English word equivalent of the Vengo word fɨ ?"
     }
   ],
+  "round": "Problems",
+  "problem_number": "15",
   "pdf_url": "https://olimpicos.net/files/naclo/NACLO_2021_2_Q15.pdf",
   "solution_pdf_url": "https://olimpicos.net/files/naclo/NACLO_2021_2_S15.pdf"
 }

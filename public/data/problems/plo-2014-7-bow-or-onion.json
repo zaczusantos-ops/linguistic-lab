@@ -7,62 +7,15 @@
   "type": "rosetta",
   "difficulty": "Advanced",
   "source_url": "https://olimpicos.net/plo/#2014",
-  "round": "Senior",
-  "problem_number": "7",
   "intro": "Problem #3: Bow or Onion? (15 marks) Words often have multiple meanings. For example, the English word crane can either mean ‘a bird’ or `a machine used for lifting heavy objects`. Similarly, the Russian word лук (pronounced as luk) has two meanings: onion and bow (a weapon). In the first paragraph below the word luk means onion whereas in the second paragraph it means bow. shalot i luk (onion) ochen tesno svjazannye ovoschi. oba imejut lukovichnye rastenija. v vkusa, shalot bolee ostryj i, sledovatelno, ne edjat v kolichestvakh.\n\nbak gorazdo bolee prodvinutyj, oruzie, chem luk (bow). vmesto togo, chtoby streljali iz lukov ona ispolzuetsja, chtoby streljat snarjadami. eti snarjady ispolzujutsja v sovremennoj vojne, chtoby ubit vragov. For each of the following paragraphs containing the word luk, identify whether it means onion or bow? Explain how you arrived at your conclusions. For ease of reading, the Cyrillic letters used for writing Russian have been mapped to similar sounding Latin letters.",
   "corpus": {
     "sourceLabel": "Bow or Onion?",
-    "targetLabel": "Notes",
+    "targetLabel": "English / Gloss",
     "entries": [
       {
         "id": "r-1",
-        "source": "pistolet javljaetsja gorazdo bolee sovremennyj oruzie, chem luk. vmesto togo, chtoby strely iz lukov",
-        "target": ""
-      },
-      {
-        "id": "r-2",
-        "source": "chesnok i luk tesno svjazannye ovoschi . oni oba imejut lukovichnye rastenie. v vkusa, chesnok",
-        "target": ""
-      },
-      {
-        "id": "r-3",
-        "source": "okhotnikov ispolzovat luk iz dereva dlja okhoty na razlichnykh zivotnykh. oni chasto imel navyki",
-        "target": ""
-      },
-      {
-        "id": "r-4",
-        "source": "luk luchshe kultiviruetsja v plodorodnykh pochvakh, kotorye khorosho drenirovannye. v otlichie ot",
-        "target": ""
-      },
-      {
-        "id": "r-5",
-        "source": "luk soderzit paru izognutykh uprugikh konechnostej iz dereva. obe konechnosti soedineny stroki.",
-        "target": ""
-      },
-      {
-        "id": "r-6",
-        "source": "luk ispolzuetsja kak ovosch i javljaetsja naibolee shiroko kultiviruemykh i edjat vidov. eto naibolee",
-        "target": ""
-      },
-      {
-        "id": "r-7",
-        "source": "luk i chesnok obychno ispolzujutsja v kachestve prigotovlenija pischi ingredienta dlja povyshenija",
-        "target": ""
-      },
-      {
-        "id": "r-8",
-        "source": "luki i strely byli shiroko ispolzuetsja v primitivnoj vojny. v sovremennoj vojne, oni byli zameneny",
-        "target": ""
-      },
-      {
-        "id": "r-9",
-        "source": "luk i strely predstavljaet soboj sistemu snarjad oruzie. strelba iz luka eto iskusstvo, praktika ili",
-        "target": ""
-      },
-      {
-        "id": "r-10",
-        "source": "luk marinovannyj v uksuse edjat v kachestve zakuski. ego listja inogda ispolzuet dlja podgotovki",
-        "target": ""
+        "source": "-",
+        "target": "Mitesh Khapra"
       }
     ]
   },
@@ -70,9 +23,21 @@
     {
       "id": "t1",
       "label": "1",
-      "prompt": "Solve the tasks in the Official Problem PDF and record your rules and translations here."
+      "prompt": "Problem #3: Bow or Onion? (15 marks)"
+    },
+    {
+      "id": "t2",
+      "label": "2",
+      "prompt": "For each of the following paragraphs containing the word luk, identify whether it means onion or"
+    },
+    {
+      "id": "t3",
+      "label": "3",
+      "prompt": "bow? Explain how you arrived at your conclusions. For ease of reading, the Cyrillic letters used for"
     }
   ],
+  "round": "Senior",
+  "problem_number": "7",
   "pdf_url": "https://olimpicos.net/files/plo/PLO_2014_Q7.pdf",
   "solution_pdf_url": "https://olimpicos.net/files/plo/PLO_2014_S7.pdf"
 }

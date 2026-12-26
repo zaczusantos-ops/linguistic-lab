@@ -7,9 +7,7 @@
   "type": "rosetta",
   "difficulty": "Intermediate",
   "source_url": "https://olimpicos.net/naclo/#2020",
-  "round": "Problems",
-  "problem_number": "6",
-  "intro": "Paiwan is an Austronesian language spoken by around 66,000 people in southern Taiwan. One of the major components of Paiwan sentence structure is “focus,” which marks a new piece of information conveyed by the sentence. In English, we might represent this through phrasing, such as in sentence “It is the dog which the man likes”. In this example, the dog is focused. Below are some sentences in Paiwan with their English translations. Sentence elements in italics are fo- cused. F1. How would you say these sentences in Paiwan? Now look at the following question-answer dialogues. The first answer has been translated for you.",
+  "intro": "Paiwan is an Austronesian language spoken by around 66,000 people in southern Taiwan. One of the major components of Paiwan sentence structure is “focus,” which marks a new piece of information conveyed by the sentence. In English, we might represent this through phrasing, such as in sentence “It is the dog which the man likes”. In this example, the dog is focused. Below are some sentences in Paiwan with their English translations. Sentence elements in italics are fo- cused.",
   "corpus": {
     "sourceLabel": "Paiwan",
     "targetLabel": "English / Gloss",
@@ -53,66 +51,73 @@
         "id": "r-8",
         "source": "8. langedaen nua sivitay a qaya-qayam",
         "target": "The soldier hears the bird."
-      },
-      {
-        "id": "r-9",
-        "source": "a.",
-        "target": "The man protects the field with the dog."
-      },
-      {
-        "id": "r-10",
-        "source": "b.",
-        "target": "Your shaman angers my bird in the spirit’s mountain."
-      },
-      {
-        "id": "r-11",
-        "source": "c.",
-        "target": "The woman snatches the pig."
       }
     ]
   },
   "tasks": [
     {
       "id": "t1",
-      "label": "1",
-      "prompt": "Question                                           Answer"
+      "label": "F1",
+      "prompt": "How would you say these sentences in Paiwan?"
     },
     {
       "id": "t2",
-      "label": "9",
-      "prompt": "inu a tmarang a tsakaw?                            tmarang a tsakaw i tua quma The thief who protects (it) is in the field."
+      "label": "F1.a",
+      "prompt": "The man protects the field with the dog."
     },
     {
       "id": "t3",
-      "label": "10",
-      "prompt": "anema a sitjalaw nua sukama tua vatu?             sitjalaw nua kukama tua vatu a kuvuluq"
+      "label": "F1.b",
+      "prompt": "Your shaman angers my bird in the spirit’s mountain."
     },
     {
       "id": "t4",
-      "label": "11",
-      "prompt": "anema a sudjavisen?                               kudjavisen a qaya-qayam nua vavaian"
+      "label": "F1.c",
+      "prompt": "The woman snatches the pig. Now look at the following question-answer dialogues. The first answer has been translated for you. Question Answer"
     },
     {
       "id": "t5",
-      "label": "12",
-      "prompt": "inu a kanan nua uqaɬay?                           kanan nua uqaɬay a gadu F2. Based on these examples, translate the following responses into English, underlining focused elements, and saying what questions (in Paiwan) could have prompted them."
+      "label": "F1.9",
+      "prompt": "inu a tmarang a tsakaw? tmarang a tsakaw i tua quma The thief who protects (it) is in the field."
     },
     {
       "id": "t6",
-      "label": "a",
-      "prompt": "susitarang tua qaya-qayam nua pulingaw a tsemas English translation of response (underline focused elements): Paiwan question that prompted the response:"
+      "label": "F1.10",
+      "prompt": "anema a sitjalaw nua sukama tua vatu? sitjalaw nua kukama tua vatu a kuvuluq"
     },
     {
       "id": "t7",
-      "label": "b",
-      "prompt": "kanen nua uqaɬay a vavuy i tua gadu English translation of response (underline focused elements): Paiwan question that prompted the response:"
+      "label": "F1.11",
+      "prompt": "anema a sudjavisen? kudjavisen a qaya-qayam nua vavaian"
     },
     {
       "id": "t8",
-      "label": "c",
+      "label": "F1.12",
+      "prompt": "inu a kanan nua uqaɬay? kanan nua uqaɬay a gadu"
+    },
+    {
+      "id": "t9",
+      "label": "F2",
+      "prompt": "Based on these examples, translate the following responses into English, underlining focused elements, and saying what questions (in Paiwan) could have prompted them."
+    },
+    {
+      "id": "t10",
+      "label": "F2.a",
+      "prompt": "susitarang tua qaya-qayam nua pulingaw a tsemas English translation of response (underline focused elements): Paiwan question that prompted the response:"
+    },
+    {
+      "id": "t11",
+      "label": "F2.b",
+      "prompt": "kanen nua uqaɬay a vavuy i tua gadu English translation of response (underline focused elements): Paiwan question that prompted the response:"
+    },
+    {
+      "id": "t12",
+      "label": "F2.c",
       "prompt": "kutjalawan tua suvatu a kuquma English translation of response (underline focused elements): Paiwan question that prompted the response: (The letter pairs dj and tj each represent a single sound. The word langedaen in sentence 8 is actually langedain, but this was edited for the sake of simplicity.)"
     }
   ],
+  "round": "Problems",
+  "problem_number": "6",
   "pdf_url": "https://olimpicos.net/files/naclo/NACLO_2020_1_Q6.pdf",
   "solution_pdf_url": "https://olimpicos.net/files/naclo/NACLO_2020_1_S6.pdf"
 }

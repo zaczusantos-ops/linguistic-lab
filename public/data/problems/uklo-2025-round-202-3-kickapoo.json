@@ -4,35 +4,45 @@
   "olympiad": "UKLO",
   "year": 2025,
   "language": "Kickapoo",
-  "type": "rosetta",
-  "difficulty": "Intermediate",
-  "source_url": "https://olimpicos.net/uklo/#2025",
-  "round": "Problems",
-  "problem_number": "3",
-  "intro": "Problem 3. Kickapoo (20 marks) Kickapoo is an Algonquian language spoken by approx. 1,000 people in Oklahoma, USA and Coahuila, Mexico. Kickapoo whistle speech is a substitute for spoken Kickapoo using whistles. It was once used for communication during courtship in Coahuila. Below are some numbers and other words, given both in spoken and whistled Kickapoo. The English meaning is also given for interest, but is not relevant to the solution of the problem. Note: in spoken Kickapoo, mark ́ over a vowel indicates an accented syllable; θ = th in bath; two adjacent vowels are part of the same syllable. In whistled Kickapoo, o represents a mora (a “beat”) of a whistled note; the marks ́ and ` on a mora indicate high and low pitch, respectively; q indicates a silence with glottal closure between notes; h indicates a transition between notes that can be a silence without glottal closure, a volume change, articulation with friction, or a pitch glide.\n\nSpoken          Whistled        English    Spoken                Whistled              English nékoti          óqòqóò          one        nenohtáweewa          óhòqóhòòhóò           he heard him níiswi          óòhóò           two        kíaskweepieníani         (e)                he is drunk néθwihi         óhòhóò          three      áikaaθoníani          óòqòòhóhóòhóò         he is pictured níewi           óòhóò           four       nesíanaateθikwéeni       (f)                he must be awful níananwi        óóhòhóò         five       oθáaskwaanéhkweya òhóòqóóhóqòhóò            his shoes",
+  "type": "phonology",
+  "difficulty": "Olympiad",
+  "source_url": "https://www.uklo.org/past-exam-papers/",
+  "intro": "Problem 3. Kickapoo (20 marks) Kickapoo is an Algonquian language spoken by approx. 1,000 people in Oklahoma, USA and Coahuila, Mexico. Kickapoo whistle speech is a substitute for spoken Kickapoo using whistles. It was once used for communication during courtship in Coahuila. Below are some numbers and other words, given both in spoken and whistled Kickapoo. The English meaning is also given for interest, but is not relevant to the solution of the problem. Note: in spoken Kickapoo, mark ́ over a vowel indicates an accented syllable; θ = th in bath; two adjacent vowels are part of the same syllable. In whistled Kickapoo, o represents a mora (a “beat”) of a whistled note; the marks ́ and ` on a mora indicate high and low pitch, respectively; q indicates a silence with glottal closure between notes; h indicates a transition between notes that can be a silence without glottal closure, a volume change, articulation with friction, or a pitch glide.\n\nSpoken          Whistled        English    Spoken                Whistled              English nékoti          óqòqóò          one        nenohtáweewa          óhòqóhòòhóò           he heard him níiswi          óòhóò           two        kíaskweepieníani         (e)                he is drunk néθwihi         óhòhóò          three      áikaaθoníani          óòqòòhóhóòhóò         he is pictured níewi           óòhóò           four       nesíanaateθikwéeni       (f)                he must be awful níananwi        óóhòhóò         five       oθáaskwaanéhkweya òhóòqóóhóqòhóò            his shoes\n\nLanguage family: Algic | Author: Evan Hochstein, Simi Hellsten | UKLO official level/mean score: Round 2 [22%]",
   "corpus": {
-    "sourceLabel": "Kickapoo",
-    "targetLabel": "English / Gloss",
+    "formALabel": "Form A",
+    "formBLabel": "Form B",
     "entries": [
       {
-        "id": "r-1",
-        "source": "nekotwáasika óqóqóóhòqóò six",
-        "target": "nemiináaki"
-      },
-      {
-        "id": "r-2",
-        "source": "óhóóhóòqóò",
-        "target": "I gave it to them"
+        "id": "p-1",
+        "formA": "asikáθoona",
+        "formB": "òhóqóhòòhóò sock",
+        "gloss": "when it was"
       }
     ]
   },
   "tasks": [
     {
       "id": "t1",
-      "label": "1",
-      "prompt": "Solve the tasks in the Official Problem PDF and record your rules and translations here."
+      "label": "Q3.1",
+      "prompt": "Fill in the gaps (a)–(l) in the table above."
+    },
+    {
+      "id": "t2",
+      "label": "Q3.2",
+      "prompt": "Some linguists believe that the old word for seven in Kickapoo was *niiswáasika. What would this have been in whistled speech?"
+    },
+    {
+      "id": "t3",
+      "label": "Q3.3",
+      "prompt": "Explain your solution."
     }
   ],
-  "pdf_url": "https://olimpicos.net/files/uklo/UKLO_2025_2_Q3.pdf",
-  "solution_pdf_url": "https://olimpicos.net/files/uklo/UKLO_2025_2_S3.pdf"
+  "round": "R2 · Round 2",
+  "problem_number": "3",
+  "pdf_url": "https://www.uklo.org/wp-content/uploads/2025/04/2025_R2_3-Kickapoo.pdf",
+  "solution_pdf_url": "https://olimpicos.net/files/uklo/UKLO_2025_2_S3.pdf",
+  "solution": {
+    "notes": "2025 – Round 2\n\n Problem 3. Kickapoo Answers\n  3.1   a. óqóòhóò                                    g. óhóóqóóhòòqóò\n\n\n        b. òòhóóqóqòqóò                               h. óqóóhòhóò\n\n\n        c. óqòhóò                                     i. òhòhòòhóòhóò\n\n\n        d. óóqóqòòhóò                                 j. óhòqòhóqòhóò\n\n\n        e. óòqóóqóóhóòhóò                             k. óhóqóhóqòhóò\n\n\n        f. òhóòhóóqòhóqóòhóò                          l. óqòòqòòhóhóòqóò\n\n\n\n  3.2   òòhóóhòqóò\n\n\n\nQ 3.1 Max 24. 2 pts for each correct form; 1 pt with one mistake.\n\nQ 3.2 Max 2. 2 pts for the correct form; 1 pt with one mistake.\n\nQ 3.3 Max 26. 8 for consonants; 8 for accented vowels; 10 for unaccented vowels.\n\n2025 – Round 2\n\nProblem 3. Kickapoo Commentary\n    The following provides a simplified analysis combining both the tonal system of Kickapoo, and\nthe system for converting spoken Kickapoo into the whistled form. Here V stands for a vowel, C for\na consonant cluster, # for a word boundary.\n\n  1. V# → óò;\n\n  2. V́(V) → ó(ó) if antepenultimate; V́V → óò otherwise;\n\n  3. V → ò after final accented syllable;\n\n  4. V(V) → ò(ò) before {s, θ, h};\n\n  5. Else, V → ó;\n\n  6. #C → ∅;\n\n  7. C → q if C contains {p, t, k}; else C → h.",
+    "answers": {}
+  }
 }

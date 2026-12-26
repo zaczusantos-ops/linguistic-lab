@@ -7,8 +7,6 @@
   "type": "rosetta",
   "difficulty": "Intermediate",
   "source_url": "https://olimpicos.net/hklo/#2025",
-  "round": "Problems",
-  "problem_number": "1",
   "intro": "I sought the heart and hid from the village. The monk conceals the word and dies. We remembered the men. The house owner crossed my villages. Our boys died. I seek his flowers on the boat and go astray. We drop the bodies on the pond. The house owners trip the boy. The men rejoiced and dropped the monk. His heart remembers me. The man misleads us and rejoices. We went astray from the words and killed the house owners in the house.",
   "corpus": {
     "sourceLabel": "Kuchean",
@@ -140,9 +138,11 @@
     {
       "id": "t12",
       "label": "22",
-      "prompt": "The hearts remember him and rejoice. △ !    Kuchean, or Tocharian B, belongs to the Indo-European language family. It was spoken in the Tarim Basin of modern-day China, with manuscripts dating from 5th -9th c. AD. ā and ä are vowels. ṃ, ñ, ś, and ṣ are consonants. —Tam Lok Hang"
+      "prompt": "The hearts remember him and rejoice."
     }
   ],
+  "round": "Problems",
+  "problem_number": "1",
   "pdf_url": "https://olimpicos.net/files/hklo/HKLO_2025_Q1.pdf",
   "solution_pdf_url": "https://olimpicos.net/files/hklo/HKLO_2025_S1.pdf"
 }

@@ -7,8 +7,6 @@
   "type": "rosetta",
   "difficulty": "Advanced",
   "source_url": "https://olimpicos.net/aplo/#2019",
-  "round": "Problems",
-  "problem_number": "3",
   "intro": "First Asia Paciﬁc Linguistics Olympiad (2019).\n\ntions:",
   "corpus": {
     "sourceLabel": "Mee",
@@ -145,9 +143,11 @@
     {
       "id": "t13",
       "label": "22",
-      "prompt": "edoope ! △   Mee (Ekari) belongs to the Trans–New Guinean family. It is spoken by approx. 100,000 people in Papua province, Indonesia.                                —Tsuyoshi Kobayashi"
+      "prompt": "edoope"
     }
   ],
+  "round": "Problems",
+  "problem_number": "3",
   "pdf_url": "https://olimpicos.net/files/aplo/APLO_2019_Q3.pdf",
   "solution_pdf_url": "https://olimpicos.net/files/aplo/APLO_2019_S3.pdf"
 }

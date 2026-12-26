@@ -1,0 +1,72 @@
+{
+  "id": "uklo-archive-2025-r1-7-proto-basque",
+  "title": "Proto-Basque",
+  "olympiad": "UKLO",
+  "year": 2025,
+  "language": "Proto-Basque",
+  "type": "kibuzi",
+  "difficulty": "Advanced",
+  "source_url": "https://www.uklo.org/past-exam-papers/",
+  "intro": "Problem 7. Proto-Basque (20 marks) Most languages spoken in Europe today are Indo-European, brought to Europe by waves of migration some time 3000 to 8000 years ago. This includes English, French, and German, as well as Russian, Greek, and Armenian. Before this, various other languages were spoken, such as the language of Minoan Crete, famous for its undeciphered writing sys- tem known as Linear A. Of these old European languages, only Basque survives, being spoken by around 800,000 people in northern Spain and southern France. In the same way that French and Spanish descend from Latin, modern- day Basque descends from an older language called Proto-Basque. Al- though there are no speakers of Proto-Basque left, linguists can use historical methods to attempt to reconstruct what words in Proto-Basque may have looked like. For example, here is one proposal from the Proto-Basque numbers 1-9, given in a random order. Note that since these words are reconstructed, rather than known for certain, they are preceded by *.\n\nLanguage family: Isolate | Author: Arul Kolla | UKLO official level/mean score: Intermediate / Advanced [40% // 51%]",
+  "corpus": {
+    "sourceLabel": "Proto-Basque",
+    "targetLabel": "Translations (Scrambled)",
+    "sourceItems": [],
+    "targetItems": []
+  },
+  "tasks": [
+    {
+      "id": "t1",
+      "label": "Q7.1",
+      "prompt": "Determine which of the numbers a-i above correspond to each of the numbers 1-9."
+    },
+    {
+      "id": "t2",
+      "label": "Q7.2",
+      "prompt": "Determine the correspondences between words 1-7 and j-p. Below are the modern Basque numbers 5-10 in a northern dialect, given again in a random order."
+    },
+    {
+      "id": "t3",
+      "label": "Q7.2.q",
+      "prompt": "zazpi"
+    },
+    {
+      "id": "t4",
+      "label": "Q7.2.s",
+      "prompt": "bortz"
+    },
+    {
+      "id": "t5",
+      "label": "Q7.2.u",
+      "prompt": "zortzi"
+    },
+    {
+      "id": "t6",
+      "label": "Q7.2.r",
+      "prompt": "bederatzi"
+    },
+    {
+      "id": "t7",
+      "label": "Q7.2.t",
+      "prompt": "hamar"
+    },
+    {
+      "id": "t8",
+      "label": "Q7.2.v",
+      "prompt": "sei"
+    },
+    {
+      "id": "t9",
+      "label": "Q7.3",
+      "prompt": "Determine which of the modern Basque numbers q-v above correspond to each of the numbers 5-10. It may be helpful to know that Basque z is very similar to s (although pronounced with the tongue touching the teeth). Map credit: Eddo, CC BY-SA 3.0, https://commons.wikimedia.org/w/index.php?curid=11102525"
+    }
+  ],
+  "round": "R1 · Intermediate, Advanced",
+  "problem_number": "7",
+  "pdf_url": "https://www.uklo.org/wp-content/uploads/2025/04/2025R1-7-Proto-Basque.pdf",
+  "solution_pdf_url": "https://www.uklo.org/wp-content/uploads/2025/04/2025R1-7-Proto-Basque.pdf",
+  "solution": {
+    "notes": "2025 – Round 1\n\n Problem 7. Proto-Basque Answers\n     For Q7.1 write the corresponding letter (from a to i) under each item.\n      1        2           3         4           5          6          7              8               9\n\n      f             a              d        g       b           e         i           c               h\n\n     For Q7.2 write the corresponding letter (from j to p) under each item.\n    1. *ahur      2. *atz       3. *az       4. *bada       5. *berr      6. *eri           7. *oro\n\n          m                l            o           n               j             k               p\n\n     For Q7.3 write the corresponding letter (from q to v) under each item.\n         5              6               7                8               9                   10\n\n          s                    v                q           u                 r               t\n\n\n Maximum 19 pts.\n If the word(s) referred to by the letter has been written (e.g. another instead of j) mark it as correct.\n\nQ 7.1 Max 9. 1 pt each.\n\nQ 7.2 Max 7. 1 pt each.\n\nQ 7.3 Max 3. 3 pts for all 6 correct; 2 pts for 4 or 5 correct; 1 pt for 2 or 3 correct.\n\n       In other words, 0.5 pts per tick, then round down to a whole number.\n\n\n Problem 7. Proto-Basque Commentary\n    These Proto-Basque reconstructions are still not widely accepted, but are one recent proposal.\n The numbers 1-9 have the following literal translations:\n\n    1. there is a finger\n    2. another finger\n    3. another finger in the palm\n    4. finger in the palm\n    5. (?) whole hand\n    6. hand with finger\n    7. hand with another finger\n    8. hand with 2 (left) in the palm\n    9. hand with 1 (left) in the palm\n\n     To derive the modern forms, make the following observations:\n\n     • Two end in -tzi, and two end in *itzi. Of these, *bada probably corresponds with bede, giving\n       8 and 9.\n\n     • *be-oro-atz > bortz is very plausible.\n\n     • Of the following, both sei and zazpi end in i, and contain s∼z. This makes more sense to\n       correspond to 6 and 7. Of these, the p likely comes from the b in *berr, so we get 6 and 7.\n       Note that sei may also be a Romance borrowing.\n\n2025 – Round 1\n\n• Hamar looks nothing like any of the Proto-Basque 5-9, so must be 10.",
+    "answers": {}
+  }
+}

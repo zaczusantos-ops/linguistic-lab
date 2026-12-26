@@ -7,9 +7,7 @@
   "type": "rosetta",
   "difficulty": "Olympiad",
   "source_url": "https://olimpicos.net/iol/#2015",
-  "round": "Individual Contest",
-  "problem_number": "5",
-  "intro": "Problem 5 (20 points). Here are 25 half-lines of Somali poetry written in a metre known as masafo: To help you understand the structure of masafo, here are 10 half-lines which were construc- ted from genuine masafo half-lines by random rearrangement of words within the half-line. Some of them might conform to the rules of the versiﬁcation, but the majority do not: (a) Describe the structure of a masafo half-line. (b) Here are 10 more masafo half-lines. Five of them are genuine, and ﬁve are obtained by random rearrangement. Which is which? —Alexander Piperski Editors: Bozhidar Bozhanov (editor-in-chief), Qitong Cao, Ivan Derzhanski (technical editor), Hugh Dobbs, Dmitry Gerasimov, Ksenia Gilyarova, Stanislav Gurevich, Gabrijela Hladnik, Boris Iomdin, Bruno L’Astorina, Jae Kyu Lee,",
+  "intro": "Problem 5 (20 points). Here are 25 half-lines of Somali poetry written in a metre known as masafo: To help you understand the structure of masafo, here are 10 half-lines which were construc- ted from genuine masafo half-lines by random rearrangement of words within the half-line. Some of them might conform to the rules of the versiﬁcation, but the majority do not: (a) Describe the structure of a masafo half-line. (b) Here are 10 more masafo half-lines. Five of them are genuine, and ﬁve are obtained by",
   "corpus": {
     "sourceLabel": "Somali Masafo",
     "targetLabel": "English / Gloss",
@@ -145,9 +143,61 @@
     {
       "id": "t1",
       "label": "1",
-      "prompt": "Solve the tasks in the Official Problem PDF and record your rules and translations here."
+      "prompt": "random rearrangement. Which is which?"
+    },
+    {
+      "id": "t2",
+      "label": "36",
+      "prompt": "war ismaaciil daarood"
+    },
+    {
+      "id": "t3",
+      "label": "41",
+      "prompt": "digaxaarka mariyoo"
+    },
+    {
+      "id": "t4",
+      "label": "37",
+      "prompt": "dir miyaad wadaagtaan"
+    },
+    {
+      "id": "t5",
+      "label": "42",
+      "prompt": "ciid iyo doolo diraac"
+    },
+    {
+      "id": "t6",
+      "label": "38",
+      "prompt": "labadaad ka duudiye"
+    },
+    {
+      "id": "t7",
+      "label": "43",
+      "prompt": "nooma keeneen darka"
+    },
+    {
+      "id": "t8",
+      "label": "39",
+      "prompt": "ka jannadaad daahiye"
+    },
+    {
+      "id": "t9",
+      "label": "44",
+      "prompt": "kala deyaayaa miyaan"
+    },
+    {
+      "id": "t10",
+      "label": "40",
+      "prompt": "adiga iyo deriskaa"
+    },
+    {
+      "id": "t11",
+      "label": "45",
+      "prompt": "wuxuun kaa danqaabaan"
     }
   ],
+  "round": "Individual Contest",
+  "problem_number": "5",
   "pdf_url": "https://olimpicos.net/files/iol/IOL_2015_Q1-5.pdf",
   "solution_pdf_url": "https://olimpicos.net/files/iol/IOL_2015_S1-5.pdf"
 }

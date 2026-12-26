@@ -1,126 +1,306 @@
 {
   "id": "uklo-2015-round-202-1-maxakali",
-  "title": "Maxakalí",
+  "title": "Maxakali",
   "olympiad": "UKLO",
   "year": 2015,
-  "language": "Maxakalí",
-  "type": "phonology",
-  "difficulty": "Intermediate",
-  "source_url": "https://olimpicos.net/uklo/#2015",
-  "round": "Problems",
-  "problem_number": "1",
-  "intro": "UKLO Round 2 March 2015\n\nData and questions\n\n[Please use a black pen so that we can scan your answer.]\n\nMaxakalí Maxakalí is spoken in the eastern Brazilian region of Minas Gerais by about 1200 people. In this problem your task is to match words and phrases to their English meanings, whose identifying letter (A, B, etc) you should write in the first column before the corresponding Maxakalí expression.",
+  "language": "Maxakali",
+  "type": "kibuzi",
+  "difficulty": "Olympiad",
+  "source_url": "https://www.uklo.org/past-exam-papers/",
+  "intro": "UKLO Round 2 March 2015\n\nData and questions\n\n[Please use a black pen so that we can scan your answer.]\n\nMaxakalí Maxakalí is spoken in the eastern Brazilian region of Minas Gerais by about 1200 people. In this problem your task is to match words and phrases to their English meanings, whose identifying letter (A, B, etc) you should write in the first column before the corresponding Maxakalí expression.\n\nPronunciation Notes: A tilde (~) above a vowel means that it is pronounced nasally. The letter <x> represents a sound like English ‘sh,’ and the apostrophe ’ represents a\n\nLanguage family: Macro-Je | Author: Alex Wade | UKLO official level/mean score: Round 2 [27%]",
   "corpus": {
-    "formALabel": "Form A",
-    "formBLabel": "Form B",
-    "entries": [
+    "sourceLabel": "Maxakali",
+    "targetLabel": "Translations (Scrambled)",
+    "sourceItems": [
       {
-        "id": "p-1",
-        "formA": "ka’õgãhã",
-        "formB": "A.",
-        "gloss": "cover"
+        "id": "s-1",
+        "text": "Maxakalí"
       },
       {
-        "id": "p-2",
-        "formA": "ka’ok",
-        "formB": "B.",
-        "gloss": "eye"
+        "id": "s-2",
+        "text": "Maxakalí"
       },
       {
-        "id": "p-3",
-        "formA": "kuxa",
-        "formB": "C.",
-        "gloss": "eyelid"
+        "id": "s-3",
+        "text": "G"
       },
       {
-        "id": "p-4",
-        "formA": "kuxa ka’ok",
-        "formB": "D.",
-        "gloss": "foot"
+        "id": "s-4",
+        "text": "A."
       },
       {
-        "id": "p-5",
-        "formA": "mĩkax",
-        "formB": "E.",
-        "gloss": "go"
+        "id": "s-5",
+        "text": "F"
       },
       {
-        "id": "p-6",
-        "formA": "mĩkaxxax",
-        "formB": "F.",
-        "gloss": "hard"
+        "id": "s-6",
+        "text": "B."
       },
       {
-        "id": "p-7",
-        "formA": "mĩptut",
-        "formB": "G.",
-        "gloss": "harden"
+        "id": "s-7",
+        "text": "H"
       },
       {
-        "id": "p-8",
-        "formA": "mĩptut mõg",
-        "formB": "H.",
-        "gloss": "heart"
+        "id": "s-8",
+        "text": "C."
       },
       {
-        "id": "p-9",
-        "formA": "mĩptut mõg kuxa",
-        "formB": "I.",
-        "gloss": "house"
+        "id": "s-9",
+        "text": "P"
       },
       {
-        "id": "p-10",
-        "formA": "mĩptut mõg pata",
-        "formB": "J.",
-        "gloss": "knife"
+        "id": "s-10",
+        "text": "D."
       },
       {
-        "id": "p-11",
-        "formA": "mõg",
-        "formB": "K.",
-        "gloss": "knife sheath"
+        "id": "s-11",
+        "text": "J"
       },
       {
-        "id": "p-12",
-        "formA": "mõgãhã",
-        "formB": "L.",
-        "gloss": "lead"
+        "id": "s-12",
+        "text": "E."
       },
       {
-        "id": "p-13",
-        "formA": "pa",
-        "formB": "M.",
-        "gloss": "motor"
+        "id": "s-13",
+        "text": "K"
       },
       {
-        "id": "p-14",
-        "formA": "pa ka’ok",
-        "formB": "N.",
-        "gloss": "motor vehicle"
+        "id": "s-14",
+        "text": "F."
       },
       {
-        "id": "p-15",
-        "formA": "pata",
-        "formB": "O.",
-        "gloss": "shoe"
+        "id": "s-15",
+        "text": "I"
       },
       {
-        "id": "p-16",
-        "formA": "pataxax",
-        "formB": "P.",
-        "gloss": "stubborn"
+        "id": "s-16",
+        "text": "G."
       },
       {
-        "id": "p-17",
-        "formA": "paxax",
-        "formB": "Q.",
-        "gloss": "tire"
+        "id": "s-17",
+        "text": "N"
       },
       {
-        "id": "p-18",
-        "formA": "xax",
-        "formB": "R.",
-        "gloss": "wide awake"
+        "id": "s-18",
+        "text": "H."
+      },
+      {
+        "id": "s-19",
+        "text": "M"
+      },
+      {
+        "id": "s-20",
+        "text": "I."
+      },
+      {
+        "id": "s-21",
+        "text": "Q"
+      },
+      {
+        "id": "s-22",
+        "text": "J."
+      },
+      {
+        "id": "s-23",
+        "text": "E"
+      },
+      {
+        "id": "s-24",
+        "text": "K."
+      },
+      {
+        "id": "s-25",
+        "text": "L"
+      },
+      {
+        "id": "s-26",
+        "text": "L."
+      },
+      {
+        "id": "s-27",
+        "text": "B"
+      },
+      {
+        "id": "s-28",
+        "text": "M."
+      },
+      {
+        "id": "s-29",
+        "text": "R"
+      },
+      {
+        "id": "s-30",
+        "text": "N."
+      },
+      {
+        "id": "s-31",
+        "text": "D"
+      },
+      {
+        "id": "s-32",
+        "text": "O."
+      }
+    ],
+    "targetItems": [
+      {
+        "id": "t-1",
+        "label": "A",
+        "text": "English"
+      },
+      {
+        "id": "t-2",
+        "label": "B",
+        "text": "English"
+      },
+      {
+        "id": "t-3",
+        "label": "C",
+        "text": "ka’õgãhã"
+      },
+      {
+        "id": "t-4",
+        "label": "D",
+        "text": "cover"
+      },
+      {
+        "id": "t-5",
+        "label": "E",
+        "text": "ka’ok"
+      },
+      {
+        "id": "t-6",
+        "label": "F",
+        "text": "eye"
+      },
+      {
+        "id": "t-7",
+        "label": "G",
+        "text": "kuxa"
+      },
+      {
+        "id": "t-8",
+        "label": "H",
+        "text": "eyelid"
+      },
+      {
+        "id": "t-9",
+        "label": "I",
+        "text": "kuxa ka’ok"
+      },
+      {
+        "id": "t-10",
+        "label": "J",
+        "text": "foot"
+      },
+      {
+        "id": "t-11",
+        "label": "K",
+        "text": "mĩkax"
+      },
+      {
+        "id": "t-12",
+        "label": "L",
+        "text": "go"
+      },
+      {
+        "id": "t-13",
+        "label": "M",
+        "text": "mĩkaxxax"
+      },
+      {
+        "id": "t-14",
+        "label": "N",
+        "text": "hard"
+      },
+      {
+        "id": "t-15",
+        "label": "O",
+        "text": "mĩptut"
+      },
+      {
+        "id": "t-16",
+        "label": "P",
+        "text": "harden"
+      },
+      {
+        "id": "t-17",
+        "label": "Q",
+        "text": "mĩptut mõg"
+      },
+      {
+        "id": "t-18",
+        "label": "R",
+        "text": "heart"
+      },
+      {
+        "id": "t-19",
+        "label": "S",
+        "text": "mĩptut mõg kuxa"
+      },
+      {
+        "id": "t-20",
+        "label": "T",
+        "text": "house"
+      },
+      {
+        "id": "t-21",
+        "label": "U",
+        "text": "mĩptut mõg pata"
+      },
+      {
+        "id": "t-22",
+        "label": "V",
+        "text": "knife"
+      },
+      {
+        "id": "t-23",
+        "label": "W",
+        "text": "mõg"
+      },
+      {
+        "id": "t-24",
+        "label": "X",
+        "text": "knife sheath"
+      },
+      {
+        "id": "t-25",
+        "label": "Y",
+        "text": "mõgãhã"
+      },
+      {
+        "id": "t-26",
+        "label": "Z",
+        "text": "lead"
+      },
+      {
+        "id": "t-27",
+        "label": "A",
+        "text": "pa"
+      },
+      {
+        "id": "t-28",
+        "label": "B",
+        "text": "motor"
+      },
+      {
+        "id": "t-29",
+        "label": "C",
+        "text": "pa ka’ok"
+      },
+      {
+        "id": "t-30",
+        "label": "D",
+        "text": "motor vehicle"
+      },
+      {
+        "id": "t-31",
+        "label": "E",
+        "text": "pata"
+      },
+      {
+        "id": "t-32",
+        "label": "F",
+        "text": "shoe"
       }
     ]
   },
@@ -128,9 +308,16 @@
     {
       "id": "t1",
       "label": "1",
-      "prompt": "Solve the tasks in the Official Problem PDF and record your rules and translations here."
+      "prompt": "people. In this problem your task is to match words and phrases to their English"
+    },
+    {
+      "id": "t2",
+      "label": "2",
+      "prompt": "meanings, whose identifying letter (A, B, etc) you should write in the first column"
     }
   ],
-  "pdf_url": "https://olimpicos.net/files/uklo/UKLO_2015_2_Q1.pdf",
+  "round": "R2 · Round 2",
+  "problem_number": "1",
+  "pdf_url": "https://www.uklo.org/wp-content/uploads/2022/05/2015_2.1-Maxakali.pdf",
   "solution_pdf_url": "https://olimpicos.net/files/uklo/UKLO_2015_2_S1.pdf"
 }

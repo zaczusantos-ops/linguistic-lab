@@ -7,16 +7,14 @@
   "type": "rosetta",
   "difficulty": "Foundation",
   "source_url": "https://olimpicos.net/plo/#2017",
-  "round": "Junior",
-  "problem_number": "5",
   "intro": "Problem designed by Abhishek Dedhe You must have heard about chemical formulas, but did you know that there are also floral formulas for representing the structure of flowers? For example, the floral formula of China Rose is: Br. Brl. Φ K(5) C5 A( ∞ ) G(5) Don’t worry if that looks bizarre. Not all flowers have such complicated formulas. In fact, there is a systematic way in which the structure of a flower (for example, whether it is symmetrical, how many petals does it have, how are the petals connected to each other, and so on) can be represented in terms of a floral diagram. Since drawing a detailed diagram can take time, botanists have invented a clever way of representing the diagrams in terms of floral formulas. Given below are some floral diagrams and their corresponding floral formulas.",
   "corpus": {
     "sourceLabel": "A Rose by another Name",
-    "targetLabel": "English / Notes",
+    "targetLabel": "Notes",
     "entries": [
       {
         "id": "r-1",
-        "source": "5. A Rose by another Name (20 marks)",
+        "source": "A Rose by another Name (20 marks)",
         "target": ""
       }
     ]
@@ -25,7 +23,7 @@
     {
       "id": "t1",
       "label": "1",
-      "prompt": "Assignment 1: Explain the rules of obtaining the floral formula from a floral diagram."
+      "prompt": "Explain the rules of obtaining the floral formula from a floral diagram."
     },
     {
       "id": "t2",
@@ -34,10 +32,17 @@
     },
     {
       "id": "t3",
-      "label": "a",
-      "prompt": "(b)                         (c) Assignment 3: Explain the problem(s) which would arise when trying to draw the floral diagram of this floral formula: K(6)C(2+2)A4G2 How might you resolve this issue? Note: The data presented in this problem has been slightly simplified. ------------------------------------------------------END OF QUESTION BOOKLET----------------------------------------------"
+      "label": "2.b",
+      "prompt": "(c)"
+    },
+    {
+      "id": "t4",
+      "label": "3",
+      "prompt": "Explain the problem(s) which would arise when trying to draw the floral diagram of this floral formula: K(6)C(2+2)A4G2 How might you resolve this issue?"
     }
   ],
+  "round": "Junior",
+  "problem_number": "5",
   "pdf_url": "https://olimpicos.net/files/plo/PLO_2017_Q5.pdf",
   "solution_pdf_url": "https://olimpicos.net/files/plo/PLO_2017_S5.pdf"
 }

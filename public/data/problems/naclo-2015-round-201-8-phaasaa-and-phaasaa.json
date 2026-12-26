@@ -7,57 +7,26 @@
   "type": "rosetta",
   "difficulty": "Intermediate",
   "source_url": "https://olimpicos.net/naclo/#2015",
-  "round": "Problems",
-  "problem_number": "8",
-  "intro": "Shan (native term: Phàasàa Tái, ၽႃႇသႃႇတႆ း) and Lao (native term: Pháasǎa Láaw, ພາສາລາວ) are Tai languages from Southeast Asia. Shan is spoken in Myanmar and Thailand by about 3 million people, and Lao is spoken in Laos and Thailand by about 20 million. They are quite closely related, but are essentially mutually incompre- hensible due to grammatical changes in both languages. Similarly, they are both written in writing systems that descend from the ancient Sanskrit script Brahmi, but these writing systems have rather different ways of marking the same sounds. The Shan writing system is a modification of the alphabet used by Burmese and Mon, whereas the Lao script is a streamlined form of the Thai alphabet. Note: the diacritics (accent marks) above the Shan and Lao vowels in the Roman transcription of the native terms for the two languages shown above serve to mark tone. The doubled vowels indicate long vowels. H1. Your task is to determine what goes in the blanks in the Shan and Lao columns. If you think that more than one answer is possible, write the likeliest one first, then the second-likeliest, and so on. Shan              Lao              English              Shan              Lao              English",
+  "intro": "Shan (native term: Phàasàa Tái, ၽႃႇသႃႇတႆ း) and Lao (native term: Pháasǎa Láaw, ພາສາລາວ) are Tai languages from Southeast Asia. Shan is spoken in Myanmar and Thailand by about 3 million people, and Lao is spoken in Laos and Thailand by about 20 million. They are quite closely related, but are essentially mutually incompre- hensible due to grammatical changes in both languages. Similarly, they are both written in writing systems that descend from the ancient Sanskrit script Brahmi, but these writing systems have rather different ways of marking the same sounds. The Shan writing system is a modification of the alphabet used by Burmese and Mon, whereas the Lao script is a streamlined form of the Thai alphabet.\n\nNote: the diacritics (accent marks) above the Shan and Lao vowels in the Roman transcription of the native terms for the two languages shown above serve to mark tone. The doubled vowels indicate long vowels.",
   "corpus": {
     "sourceLabel": "Phaasaa and Phaasaa",
-    "targetLabel": "English / Gloss",
-    "entries": [
-      {
-        "id": "r-1",
-        "source": "လိ ၼ်ႉ",
-        "target": "້"
-      },
-      {
-        "id": "r-2",
-        "source": "မွ ပ်ႇ",
-        "target": "to crouch"
-      },
-      {
-        "id": "r-3",
-        "source": "လၢၵ်ႈ",
-        "target": "to pull"
-      },
-      {
-        "id": "r-4",
-        "source": "ເເປດ",
-        "target": "eight"
-      },
-      {
-        "id": "r-5",
-        "source": "ມ ້າ",
-        "target": "horse"
-      },
-      {
-        "id": "r-6",
-        "source": "ເປື ອກ",
-        "target": "rind"
-      },
-      {
-        "id": "r-7",
-        "source": "Consonants",
-        "target": "Vowels"
-      }
-    ]
+    "targetLabel": "English / Notes",
+    "entries": []
   },
   "tasks": [
     {
       "id": "t1",
-      "label": "1",
-      "prompt": "Solve the tasks in the Official Problem PDF and record your rules and translations here."
+      "label": "H1",
+      "prompt": "Your task is to determine what goes in the blanks in the Shan and Lao columns. If you think that more than one answer is possible, write the likeliest one first, then the second-likeliest, and so on. Shan Lao English Shan Lao English တွ င်ႉ ທ້ອງ belly လိူ တ်ႈ ເລືອດ blood လု ၵ်ႈ ລູກ child ၸၢင်ႉ ຊ້າງ elephant"
+    },
+    {
+      "id": "t2",
+      "label": "H2",
+      "prompt": "Out of the symbolsၵႈ,တဂ ႅ , and ၽဂin Shan, and ໄ, ງ, and ຊ້ in Lao, which represent consonants, which vowels, and which tones? Consonants Vowels Tones"
     }
   ],
+  "round": "Problems",
+  "problem_number": "8",
   "pdf_url": "https://olimpicos.net/files/naclo/NACLO_2015_1_Q8.pdf",
   "solution_pdf_url": "https://olimpicos.net/files/naclo/NACLO_2015_1_S8.pdf"
 }

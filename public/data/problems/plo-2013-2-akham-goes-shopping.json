@@ -7,9 +7,7 @@
   "type": "rosetta",
   "difficulty": "Advanced",
   "source_url": "https://olimpicos.net/plo/#2013",
-  "round": "Junior and Senior",
-  "problem_number": "2",
-  "intro": "Problem no 3. Tangkhul Verbs The following data is based on the verb forms in Tangkhul. Tangkhul is a language belonging to the Sino-Tibetan language family and is spoken by Tangkhul-Naga community in Manipur, India.\n\nLittle Akham, a Tangkhul-speaking girl, 5 years of age, is chatting with her grandfather who has come to stay with her after many days. Read their dialogue carefully, and fill in the blanks with appropriate forms of the Tangkhul verbs given in brackets. If the verbs are not given in the brackets, they must have occurred in the dialogue before. Find the verbs and fill in their appropriate forms.",
+  "intro": "Problem no 3. Tangkhul Verbs The following data is based on the verb forms in Tangkhul. Tangkhul is a language belonging to the Sino-Tibetan language family and is spoken by Tangkhul-Naga community in Manipur, India.\n\nLittle Akham, a Tangkhul-speaking girl, 5 years of age, is chatting with her grandfather who has come to stay with her after many days. Read their dialogue carefully, and fill in the blanks with appropriate forms of the Tangkhul verbs given in brackets. If the verbs are not given in the brackets, they must have occurred in the dialogue before. Find the verbs and fill in their appropriate forms.\n\nngatsinshon vaara (Mother and I will go in the evening.) Ithum haptakachida bazaarli vaaya (We go to the market every week). Achi",
   "corpus": {
     "sourceLabel": "Tangkhul",
     "targetLabel": "English / Gloss",
@@ -65,9 +63,16 @@
     {
       "id": "t1",
       "label": "1",
-      "prompt": "Solve the tasks in the Official Problem PDF and record your rules and translations here."
+      "prompt": "dialogue carefully, and fill in the blanks with appropriate forms of the"
+    },
+    {
+      "id": "t2",
+      "label": "2",
+      "prompt": "they must have occurred in the dialogue before. Find the verbs and fill in their"
     }
   ],
+  "round": "Junior and Senior",
+  "problem_number": "2",
   "pdf_url": "https://olimpicos.net/files/plo/PLO_2013_Q2.pdf",
   "solution_pdf_url": "https://olimpicos.net/files/plo/PLO_2013_S2.pdf"
 }

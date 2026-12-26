@@ -1,0 +1,162 @@
+{
+  "id": "uklo-archive-2023-r1-9-kiche",
+  "title": "Kiche",
+  "olympiad": "UKLO",
+  "year": 2023,
+  "language": "K’iche’",
+  "type": "rosetta",
+  "difficulty": "Advanced",
+  "source_url": "https://www.uklo.org/past-exam-papers/",
+  "intro": "Problem 9. K’iche’ (25 marks) K’iche’ is a Mayan language, spoken by over a million people in Guatemala. It is the most-widely spoken indigenous language is Mesoamerica, and the second most spoken language in Guatemala behind Spanish. translations.\n\nLanguage family: Mayan | Author: Michael Salter | UKLO official level/mean score: Advanced_ [16%]",
+  "corpus": {
+    "sourceLabel": "K’iche’",
+    "targetLabel": "English / Gloss",
+    "entries": [
+      {
+        "id": "r-1",
+        "source": "Name:",
+        "target": "2023-Round 1"
+      },
+      {
+        "id": "r-2",
+        "source": "Below are some sentences in K’iche’ language with their English",
+        "target": "Quiché, Guatemala"
+      },
+      {
+        "id": "r-3",
+        "source": "maj nume’s pa le che’",
+        "target": "My cat isn’t in the tree."
+      },
+      {
+        "id": "r-4",
+        "source": "sib’alaj nim le b’e",
+        "target": "The road is very big."
+      },
+      {
+        "id": "r-5",
+        "source": "k’o kaqal pa le raqan",
+        "target": "There is a rash on his leg."
+      },
+      {
+        "id": "r-6",
+        "source": "na kinloq’ ta le je’l me’s",
+        "target": "I am not buying the pretty cat."
+      },
+      {
+        "id": "r-7",
+        "source": "na xatinwiye’j ta pa le kaq awo’ch",
+        "target": "I didn’t wait for you in your red house."
+      },
+      {
+        "id": "r-8",
+        "source": "xinutzukuj le nimaqan ajtij",
+        "target": "The tall teacher looked for me."
+      },
+      {
+        "id": "r-9",
+        "source": "maj rachi’il pa le kitijob’al",
+        "target": "He doesn’t have a friend at their school."
+      },
+      {
+        "id": "r-10",
+        "source": "la k’o utz awa",
+        "target": "Do you have good food?"
+      },
+      {
+        "id": "r-11",
+        "source": "na xub’an ta le q’aq’ pa le ko’ch",
+        "target": "He didn’t make the fire in their house."
+      },
+      {
+        "id": "r-12",
+        "source": "xatkitijoj",
+        "target": "They taught you."
+      },
+      {
+        "id": "r-13",
+        "source": "maj wa pa le nutijob’al",
+        "target": "There is no food in my school."
+      },
+      {
+        "id": "r-14",
+        "source": "kinkitzukuj",
+        "target": "They are looking for me."
+      },
+      {
+        "id": "r-15",
+        "source": "k’o sib’alaj utz awuj",
+        "target": "You have a very good book."
+      }
+    ]
+  },
+  "tasks": [
+    {
+      "id": "t1",
+      "label": "Q9.1",
+      "prompt": "Translate the following into English. If you think a sentence has two possible meanings, give both."
+    },
+    {
+      "id": "t2",
+      "label": "Q9.1.a",
+      "prompt": "maj me’s pa le ro’ch"
+    },
+    {
+      "id": "t3",
+      "label": "Q9.1.b",
+      "prompt": "na kutzukuj ta le kiwuj"
+    },
+    {
+      "id": "t4",
+      "label": "Q9.1.c",
+      "prompt": "sib’alaj nimaqan le awachi’il"
+    },
+    {
+      "id": "t5",
+      "label": "Q9.1.d",
+      "prompt": "la sib’alaj je’l le nuche’"
+    },
+    {
+      "id": "t6",
+      "label": "Q9.1.e",
+      "prompt": "kinb’an le nuwa"
+    },
+    {
+      "id": "t7",
+      "label": "Q9.2",
+      "prompt": "Translate the following into K’iche’."
+    },
+    {
+      "id": "t8",
+      "label": "Q9.2.a",
+      "prompt": "He has a good teacher."
+    },
+    {
+      "id": "t9",
+      "label": "Q9.2.b",
+      "prompt": "He waited for you."
+    },
+    {
+      "id": "t10",
+      "label": "Q9.2.c",
+      "prompt": "Is my red book in their tree?"
+    },
+    {
+      "id": "t11",
+      "label": "Q9.2.d",
+      "prompt": "You didn’t teach me in your school."
+    },
+    {
+      "id": "t12",
+      "label": "9",
+      "prompt": "Page 1 of 1"
+    }
+  ],
+  "round": "R1 · Advanced",
+  "problem_number": "9",
+  "pdf_url": "https://www.uklo.org/wp-content/uploads/2023/03/2023_R1_9-Kiche.pdf",
+  "solution_pdf_url": "https://www.uklo.org/wp-content/uploads/2023/03/2023_R1_9-Kiche.pdf",
+  "solution": {
+    "notes": "2023-Round 1\nProblem 9. K’iche’ Answers and Explanation (1/1)\nTotal: 44 points\n\n                                          Problem 9. K’iche’\n 9.1    a The cat isn’t in his house.                    9.2    a k’o utz r+ajtij (4)\n         There isn’t a cat in his house.\n        b He isn’t looking for their book.                      b x+at+u+wiye’j (4)\n\n\n        c Your friend is very tall.                             c la k’o kaq nu+wuj pa le\n                                                                ki+che’ (9)\n        d Is my tree very pretty?                               d na x+in+at+tijoj ta pa le\n                                                                a+tijob’al (10)\n        e I am making my food.\n\n\n\nQ 9.1 Max 3pt for each (a)-(e). Deduct 1pt for any mistake [e.g., swapping subject and object, wrong\ntense, missing/incorrect possessor, ...], down to a minimum of 0. Accept: synonyms (e.g. home for\nhouse), is not for isn’t, there is no for there isn’t any; ignore extra sentences but not extra letters (e.g.\nawtijobal scores 1, not 2).\nIf more than one sentence is given, mark the best as above, and award 2pt for a fully correct second\nsentence in (a). Max 17.\n\nQ 9.2 1pt for each word, or word-part separated by a space or +. Insist on correct word boundaries,\ne.g. for 9.2a, reject utz embedded in a longer word. If two words are correct but incorrectly ordered,\ndeduct 1pt.\nAward a minimum of 0pts per answer. Max 27. [NB 9.2c actually scores only 9 points, and 10 reflects\nan error in an earlier version of the solution.]\n\nExplanation\n   • Word order is as follows:                                        Object Subject Possessive\n         o Verb – Subject – Object – Location             1 sing.\n                                                            st               -in-            nu-\n   • Verbs are built as follows:                          2 (sing.)\n                                                            nd               -at-           a(w)-\n         o Tense: k- = present, x- = past                 3 sing.\n                                                            rd          -Ø-        -r-\n         o Arguments: object then subject                 3 pl.\n                                                            rd               -ki-           k(i)-\n         o Negative: na … ta\n         o k’o (negative maj) can express position, existence or availability to the possessor (who\n            is shown by the marker on the object possessed).\n   • Nouns phrases are built as follows:\n         o Word order: le - Intensifier – Adjective – Nouns\n         o Le disappears whenever the noun phrase is the argument of k’o / maj.\n         o Nouns can take possessive markers as shown.\n         o Pa before a noun phrase means in / at.\n\nSource: https://tzij.coerll.utexas.edu/",
+    "answers": {}
+  }
+}

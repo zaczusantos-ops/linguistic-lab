@@ -7,8 +7,6 @@
   "type": "rosetta",
   "difficulty": "Intermediate",
   "source_url": "https://olimpicos.net/plo/#2011",
-  "round": "Problems",
-  "problem_number": "4",
   "intro": "Problem No. 4 (25 Points): Tiwa\n\nConsider the following sentences in the Southern Tiwa language1 and their English translations:",
   "corpus": {
     "sourceLabel": "Southern Tiwa",
@@ -59,10 +57,17 @@
   "tasks": [
     {
       "id": "t1",
-      "label": "1",
-      "prompt": "Assignment 1. Translate into English: kowkahuntuwiban ’uide tamkhwianthãban Assignment 2. Translate into Southern Tiwa: I bought the dog’s hat. I saw your boots. You fed the man’s child. Note. ã is a specific vowel and ’, kh and th are specific consonants of the Southern Tiwa language. The Southern Tiwa language belongs to the Kiowa-Tanoan language family. It is spoken by 1500 people in the U.S. state of New Mexico. - P. Arkadiev"
+      "label": "1.",
+      "prompt": "Translate into English: kowkahuntuwiban ’uide tamkhwianthãban"
+    },
+    {
+      "id": "t2",
+      "label": "2.",
+      "prompt": "Translate into Southern Tiwa: I bought the dog’s hat. I saw your boots. You fed the man’s child. Note. ã is a specific vowel and ’, kh and th are specific consonants of the Southern Tiwa language. The Southern Tiwa language belongs to the Kiowa-Tanoan language family. It is spoken by 1500 people in the U.S. state of New Mexico. - P. Arkadiev"
     }
   ],
+  "round": "Problems",
+  "problem_number": "4",
   "pdf_url": "https://olimpicos.net/files/plo/PLO_2011_Q4.pdf",
   "solution_pdf_url": "https://olimpicos.net/files/plo/PLO_2011_S4.pdf"
 }

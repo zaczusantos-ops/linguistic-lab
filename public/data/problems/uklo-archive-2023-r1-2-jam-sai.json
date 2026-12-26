@@ -1,0 +1,252 @@
+{
+  "id": "uklo-archive-2023-r1-2-jam-sai",
+  "title": "Jam Sai",
+  "olympiad": "UKLO",
+  "year": 2023,
+  "language": "Jam Sai",
+  "type": "rosetta",
+  "difficulty": "Foundation",
+  "source_url": "https://www.uklo.org/past-exam-papers/",
+  "intro": "Problem 2. Jam Sai (5 marks) Jam Sai (sometimes spelled Jamsay) is a Dogon language spoken in Mali and Burkina Faso, by about 130,000 speakers. Below are some verb pairs in the Jam Sai language with their meanings. Note that ɣ is a consonant; ɛ and ɔ are vowels; ñ is like the ny in canyon; ŋ the ng in sing. The superscript n indicates that the previous sound is nasalised – pronounced with air coming out of the nose. Jam Sai is a tonal language, but                   Koro, Mali tones have not been written as they are not relevant to this problem. Here are a few more simple Jam Sai verbs:\n\nLanguage family: Dogon | Author: Tamila Krashtan , translated by Harold Somers | UKLO official level/mean score: Breakthrough / Foundation [18% // 30%]",
+  "corpus": {
+    "sourceLabel": "Jam Sai",
+    "targetLabel": "English / Gloss",
+    "entries": [
+      {
+        "id": "r-1",
+        "source": "Name:",
+        "target": "2023-Round 1"
+      },
+      {
+        "id": "r-2",
+        "source": "aɣa",
+        "target": "to hear"
+      },
+      {
+        "id": "r-3",
+        "source": "aɣawa",
+        "target": "to make hear"
+      },
+      {
+        "id": "r-4",
+        "source": "diŋe",
+        "target": "to sit"
+      },
+      {
+        "id": "r-5",
+        "source": "diŋiwne",
+        "target": "to plant"
+      },
+      {
+        "id": "r-6",
+        "source": "gɔnɔ",
+        "target": "to bend"
+      },
+      {
+        "id": "r-7",
+        "source": "gɔnɔrnɔ",
+        "target": "to unbend"
+      },
+      {
+        "id": "r-8",
+        "source": "jimnɛ",
+        "target": "to go blind"
+      },
+      {
+        "id": "r-9",
+        "source": "jimniwnɛ",
+        "target": "to blind"
+      },
+      {
+        "id": "r-10",
+        "source": "jugɔ",
+        "target": "to know"
+      },
+      {
+        "id": "r-11",
+        "source": "juguwɔ",
+        "target": "to inform"
+      },
+      {
+        "id": "r-12",
+        "source": "karna",
+        "target": "to do"
+      },
+      {
+        "id": "r-13",
+        "source": "karnawna",
+        "target": "to force"
+      },
+      {
+        "id": "r-14",
+        "source": "le",
+        "target": "to screw"
+      },
+      {
+        "id": "r-15",
+        "source": "lere",
+        "target": "to unscrew"
+      },
+      {
+        "id": "r-16",
+        "source": "ma",
+        "target": "to seal"
+      },
+      {
+        "id": "r-17",
+        "source": "marna",
+        "target": "to unseal"
+      },
+      {
+        "id": "r-18",
+        "source": "pere",
+        "target": "to jump"
+      },
+      {
+        "id": "r-19",
+        "source": "perewe",
+        "target": "to make jump"
+      },
+      {
+        "id": "r-20",
+        "source": "pine",
+        "target": "to close"
+      },
+      {
+        "id": "r-21",
+        "source": "pinirne",
+        "target": "to open"
+      },
+      {
+        "id": "r-22",
+        "source": "wɛjɛ",
+        "target": "to get used to"
+      },
+      {
+        "id": "r-23",
+        "source": "wɛjɛwɛ",
+        "target": "to accustom"
+      },
+      {
+        "id": "r-24",
+        "source": "ya",
+        "target": "to go"
+      },
+      {
+        "id": "r-25",
+        "source": "yawa",
+        "target": "to let go"
+      },
+      {
+        "id": "r-26",
+        "source": "cine",
+        "target": "to disappear"
+      },
+      {
+        "id": "r-27",
+        "source": "pite",
+        "target": "to be inflated"
+      },
+      {
+        "id": "r-28",
+        "source": "ñe",
+        "target": "to exist"
+      },
+      {
+        "id": "r-29",
+        "source": "ko",
+        "target": "to eat"
+      },
+      {
+        "id": "r-30",
+        "source": "domo",
+        "target": "to wind up"
+      },
+      {
+        "id": "r-31",
+        "source": "taɣa",
+        "target": "to wear shoes"
+      },
+      {
+        "id": "r-32",
+        "source": "pɛgɛ",
+        "target": "to insert"
+      },
+      {
+        "id": "r-33",
+        "source": "muŋo",
+        "target": "to tie"
+      },
+      {
+        "id": "r-34",
+        "source": "ɛrnɛ",
+        "target": "to be full"
+      }
+    ]
+  },
+  "tasks": [
+    {
+      "id": "t1",
+      "label": "Q2.1",
+      "prompt": "Using each of the above words exactly once, translate the following into Jam Sai:"
+    },
+    {
+      "id": "t2",
+      "label": "Q2.1.a",
+      "prompt": "to untie"
+    },
+    {
+      "id": "t3",
+      "label": "Q2.1.f",
+      "prompt": "to appear"
+    },
+    {
+      "id": "t4",
+      "label": "Q2.1.b",
+      "prompt": "to feed"
+    },
+    {
+      "id": "t5",
+      "label": "Q2.1.g",
+      "prompt": "to unwind"
+    },
+    {
+      "id": "t6",
+      "label": "Q2.1.c",
+      "prompt": "to inflate"
+    },
+    {
+      "id": "t7",
+      "label": "Q2.1.h",
+      "prompt": "to fill up"
+    },
+    {
+      "id": "t8",
+      "label": "Q2.1.d",
+      "prompt": "to remove"
+    },
+    {
+      "id": "t9",
+      "label": "Q2.1.i",
+      "prompt": "to create"
+    },
+    {
+      "id": "t10",
+      "label": "Q2.1.e",
+      "prompt": "to put on shoes"
+    },
+    {
+      "id": "t11",
+      "label": "2",
+      "prompt": "Page 1 of 1"
+    }
+  ],
+  "round": "R1 · Breakthrough, Foundation",
+  "problem_number": "2",
+  "pdf_url": "https://www.uklo.org/wp-content/uploads/2023/03/2023_R1_2-Jam-Sai.pdf",
+  "solution_pdf_url": "https://www.uklo.org/wp-content/uploads/2023/03/2023_R1_2-Jam-Sai.pdf",
+  "solution": {
+    "notes": "2023-Round 1\n\nProblem 2. Jam Sai Answers and Explanation (1/1)\nTotal: 18 points\n\nQ 2.1 2pt if correct; 1pt if one letter is wrong (treat ⁿ as a letter). Max 18.\n\n (a)    to untie            muŋurno             (f)     to appear            cinirne\n\n\n (b)    to feed             kowo                (g)     to unwind            domorno\n\n\n (c)    to inflate          pitiwe              (h)     to fill up           ɛrnɛwnɛ\n\n\n (d)    to remove           pɛgɛrɛ              (i)     to create            ñewne\n\n\n (e)    to put on shoes     taɣawa\n\n\n\nExplanation\n\nThe data show two types of verb derivation: one causative (to make something happen) and the other\nnegative or opposite.\n\nIn both cases, an infix is inserted before the final vowel, consisting of a copy of the first vowel of the\nstem, then w for the causative, r for the negative. In addition, if there is a nasal consonant (m, n, ñ, ŋ)\nanywhere in the stem, the r or the w is nasalised.\n\nNote that this can also be analysed as a suffix that changes the final vowel of the stem.",
+    "answers": {}
+  }
+}

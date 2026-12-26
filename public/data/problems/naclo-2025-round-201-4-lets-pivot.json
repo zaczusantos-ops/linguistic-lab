@@ -7,37 +7,192 @@
   "type": "rosetta",
   "difficulty": "Intermediate",
   "source_url": "https://olimpicos.net/naclo/#2025",
-  "round": "Problems",
-  "problem_number": "4",
-  "intro": "Languages and their speakers have many ways of describing colors. English has 11 “basic color terms”: white, gray, black, red, orange, yellow, green, blue, purple, pink, and brown. However, other languages can have as few as two or as many as 12. Below is a table showing eight objects and the basic color word that native speakers of 15 different languages might use to describe them. ripe         ripe       ripe          fresh        clear       deep         adult          fresh plum         strawberry banana        grass        sky         ocean        crow           snow Bassa        hui          ziza         ziza        hui          hui         hui          hui            ziza Bété       kp           zeli         zeli        kp           kp          kp           kp             fee Ejagham      ebi          ebi          ebi         enyaga       enyaga      enyaga       enyaga         ebare Karajá      iso          iso          tyre        tyre         tyre        tyre         ilyby          ura Matsés      piu          piu          piu         umu          umu         umu          chëshe        ushu",
+  "intro": "Languages and their speakers have many ways of describing colors. English has 11 “basic color terms”: white, gray, black, red, orange, yellow, green, blue, purple, pink, and brown. However, other languages can have as few as two or as many as 12. Below is a table showing eight objects and the basic color word that native speakers of 15 different languages might use to describe them. ripe         ripe       ripe          fresh        clear       deep         adult          fresh plum         strawberry banana        grass        sky         ocean        crow           snow Bassa        hui          ziza         ziza        hui          hui         hui          hui            ziza Bété       kp           zeli         zeli        kp           kp          kp           kp             fee Ejagham      ebi          ebi          ebi         enyaga       enyaga      enyaga       enyaga         ebare Karajá      iso          iso          tyre        tyre         tyre        tyre         ilyby          ura Matsés      piu          piu          piu         umu          umu         umu          chëshe        ushu Apinaye      grãgrã     kamrẽk      ràràr     grãgrã     grãgrã    grãgrã     tyk            aka Tsafiki      luban        luban        laqueban    losimban     fiban       paban        paban          fiban",
   "corpus": {
     "sourceLabel": "Let’s Pivot!",
-    "targetLabel": "English / Gloss",
+    "targetLabel": "English / Notes",
     "entries": [
       {
         "id": "r-1",
-        "source": "1. piguig",
-        "target": "skuni"
+        "source": "(D) Let’s Pivot! (1/3) [10 Points]",
+        "target": ""
       },
       {
         "id": "r-2",
-        "source": "2. minuu",
-        "target": "tsa"
+        "source": "Seri         kʔe'el       kʔe'el       kwassool    ko'il        ko'il       ko'il        k'ooppool ko'oxp",
+        "target": ""
       },
       {
         "id": "r-3",
-        "source": "3. kʔe'el",
-        "target": "taluk"
+        "source": "Guambiano piguig          piguig       uscuig      chilga       pillig      pillig       yalig          polig",
+        "target": ""
+      },
+      {
+        "id": "r-4",
+        "source": "Tlapanec     minuu        mana         mojmo       maxa         maxa        minuu        skuni          mixa",
+        "target": ""
+      },
+      {
+        "id": "r-5",
+        "source": "English      purple       red          yellow      green        blue        blue         black          white",
+        "target": ""
+      },
+      {
+        "id": "r-6",
+        "source": "Yakan        taluk        peat         binaning    gaddung      bilu        bilu         ittem          pole",
+        "target": ""
+      },
+      {
+        "id": "r-7",
+        "source": "Hebrew       sagol        adom         tsahov      yarok        t'khelet    kakhol       shakhor        lavan",
+        "target": ""
+      },
+      {
+        "id": "r-8",
+        "source": "Note that this table of color terms also appears in problem (C) from NACLO 2025, Round 1. Otherwise,",
+        "target": ""
+      },
+      {
+        "id": "r-9",
+        "source": "problems (C) and (D) of NACLO 2025, Round 1 are not related — you don’t need to solve either one in order",
+        "target": ""
+      },
+      {
+        "id": "r-10",
+        "source": "to solve the other.",
+        "target": ""
+      },
+      {
+        "id": "r-11",
+        "source": "Information about these languages can be found on page (3/3). The language information is not relevant for",
+        "target": ""
+      },
+      {
+        "id": "r-12",
+        "source": "solving this problem.",
+        "target": ""
+      },
+      {
+        "id": "r-13",
+        "source": "Imagine that you know a way to translate reliably from language A to language B, and also a way to translate",
+        "target": ""
+      },
+      {
+        "id": "r-14",
+        "source": "from B to language C. Then you also know how to translate from A to C: just translate from A to B first, and",
+        "target": ""
+      },
+      {
+        "id": "r-15",
+        "source": "next from B to C. When a machine translation system uses this strategy, B is called a pivot language.1",
+        "target": ""
+      },
+      {
+        "id": "r-16",
+        "source": "NACLO Labs is about to release its groundbreaking new app, NacloTranslate. NacloTranslate can translate",
+        "target": ""
+      },
+      {
+        "id": "r-17",
+        "source": "between more language pairs than any of its competitors, and it does so by using pivot languages.",
+        "target": ""
+      },
+      {
+        "id": "r-18",
+        "source": "Unfortunately, NacloTranslate doesn’t always translate totally reliably. In a study, NACLO Labs scientists",
+        "target": ""
+      },
+      {
+        "id": "r-19",
+        "source": "tried translating ebi from Ejagham to Seri, using Karajá as a pivot language. They hoped to see the app give",
+        "target": ""
+      },
+      {
+        "id": "r-20",
+        "source": "only the answers kʔe'el and kwassool, which are the results that could be produced from direct (no pivot)",
+        "target": ""
+      },
+      {
+        "id": "r-21",
+        "source": "translation. But it was observed producing each of these three results on different test runs:",
+        "target": ""
       }
     ]
   },
   "tasks": [
     {
       "id": "t1",
-      "label": "1",
-      "prompt": "Solve the tasks in the Official Problem PDF and record your rules and translations here."
+      "label": "D1",
+      "prompt": "Below are three more NacloTranslate test runs, from a different study. A pivot language was used for exactly one of the three language pairs—which one? Give a possibility for what the pivot language could be. Tlapanec ⇄ Matsés Yakan ⇄ Guambiano Hebrew ⇄ Teribe"
+    },
+    {
+      "id": "t2",
+      "label": "D1.A",
+      "prompt": "B. C. minuu umu ittem chilga kakhol dindin Test run that used a pivot (A, B, or C): Give one possible pivot language, from the 15 options on page (1/3):"
+    },
+    {
+      "id": "t3",
+      "label": "D2",
+      "prompt": "NACLO Labs is considering its options for having NacloTranslate translate paban from Tsafiki to English."
+    },
+    {
+      "id": "t4",
+      "label": "D2.a",
+      "prompt": "What are the results of a direct translation? Select all possible answers. Make your selections by filling in the box just to the left of the word: purple red yellow green blue black white"
+    },
+    {
+      "id": "t5",
+      "label": "D2.b",
+      "prompt": "What are the results if Karajá is used as a pivot? Select all possible answers. Make your selections by filling in the box just to the left of the word: purple red yellow green blue black white"
+    },
+    {
+      "id": "t6",
+      "label": "D2.c",
+      "prompt": "NACLO Labs selects a different pivot language, and the results for paban are green, blue, and black (and no others). Which languages could NACLO Labs be using as pivot? Write all three possible language names, in any order, choosing from the 15 options on page (1/3): This strategy can be useful when training data is hard to find. Modern machine translators may need to be trained on huge amounts of parallel text — that is, text in one language given alongside its translation in another (much like in some NACLO"
+    },
+    {
+      "id": "t7",
+      "label": "D3",
+      "prompt": "Here are six test runs of NacloTranslate, from a different study. From the options below, identify the pivot language used in each test run by matching options A-F to test runs 1-6. Each option was used once. Guambiano ⇄ Tlapanec Tlapanec ⇄ Amuzgo Seri ⇄ Yakan"
+    },
+    {
+      "id": "t8",
+      "label": "D3.1",
+      "prompt": "piguig skuni"
+    },
+    {
+      "id": "t9",
+      "label": "D3.2",
+      "prompt": "minuu tsa"
+    },
+    {
+      "id": "t10",
+      "label": "D3.3",
+      "prompt": "kʔe'el taluk Matsés ⇄ Seri Amuzgo ⇄ Matsés Yakan ⇄ Guambiano"
+    },
+    {
+      "id": "t11",
+      "label": "D3.4",
+      "prompt": "piu"
+    },
+    {
+      "id": "t12",
+      "label": "13",
+      "prompt": "ko'il cajan ushu gaddung piguig Options: A. Apinaye B. Bassa C. Bété D. English E. Teribe F. Tsafiki"
+    },
+    {
+      "id": "t13",
+      "label": "14",
+      "prompt": "Write one letter (A-F) per box to match each language option to the test run in which it was the pivot:"
+    },
+    {
+      "id": "t14",
+      "label": "16",
+      "prompt": "Information on the languages featured in this problem is below. Note that this information is not necessary or helpful for solving the problem. Amuzgo and Tlapanec are clusters of closely related Otomanguean languages spoken in Mexico by around 60,000 and 150,000 respectively. Apinaye and Karajá are Macro-Jê languages spoken in Brazil by around 2000-3000 people each. Bassa and Bété are Kru languages. Bassa is spoken by around 600,000 people in Liberia, Ivory Coast and Sierra Leone. Bété is spoken by several thousand people in Ivory Coast, "
     }
   ],
+  "round": "Problems",
+  "problem_number": "4",
   "pdf_url": "https://olimpicos.net/files/naclo/NACLO_2025_1_Q4.pdf",
   "solution_pdf_url": "https://olimpicos.net/files/naclo/NACLO_2025_1_S4.pdf"
 }

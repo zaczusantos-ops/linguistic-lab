@@ -7,8 +7,6 @@
   "type": "rosetta",
   "difficulty": "Intermediate",
   "source_url": "https://olimpicos.net/hklo/#2019",
-  "round": "Problems",
-  "problem_number": "3",
   "intro": "Individual Contest Problems\n\nProblem 3 (10 points). Welsh\n\nThe following data comes from Welsh, which is a Celtic language spoken in Wales, in the United Kingdom by around half a million people. One way that linguists like to classify the grammar of a language is in terms of the basic word order of subject, object, and verb. For instance, both English and Chinese are SVO languages (subject, verb, object) as seen in sentences such as: I (S) read (V) books (O) 我 (S) 看 (V) 書 (O)\n\nStudy the sentences from Welsh below and their English translations.",
   "corpus": {
     "sourceLabel": "Welsh",
@@ -65,9 +63,21 @@
     {
       "id": "t1",
       "label": "1",
-      "prompt": "Solve the tasks in the Official Problem PDF and record your rules and translations here."
+      "prompt": "What is the basic word order of Welsh? Explain your reasoning."
+    },
+    {
+      "id": "t2",
+      "label": "2",
+      "prompt": "Can you find and list all forms of the verb ‘see’ in the above sentences? Can you explain why they are different in each case?"
+    },
+    {
+      "id": "t3",
+      "label": "3",
+      "prompt": "Look at the short words that are underlined in the examples. What do you think is the meaning or the purpose of these words? Reference: Borsley, R.D., Tallerman, M., & Willis, D. (2007). The Syntax of Welsh. Cambridge: Cambridge University Press."
     }
   ],
+  "round": "Problems",
+  "problem_number": "3",
   "pdf_url": "https://olimpicos.net/files/hklo/HKLO_2019_Q3.pdf",
   "solution_pdf_url": "https://olimpicos.net/files/hklo/HKLO_2019_S3.pdf"
 }

@@ -1,0 +1,121 @@
+{
+  "id": "uklo-archive-2018-r2-1-blazon",
+  "title": "Blazon",
+  "olympiad": "UKLO",
+  "year": 2018,
+  "language": "Blazon",
+  "type": "kibuzi",
+  "difficulty": "Olympiad",
+  "source_url": "https://www.uklo.org/past-exam-papers/",
+  "intro": "Round 2 Problem 1 Hark the Heraldry Angels Sing Heraldry is the study of rank and heraldic arms, and there is a part which looks particularly at the way that coats-of-arms and shields are put together. The language for describing arms is known as blazon and derives many of its terms from French. The aim of blazon is to describe heraldic arms unambiguously and as concisely as possible.\n\nOn the next page are some blazon descriptions that correspond to the shields (escutcheons) A-L. However, the descriptions and the shields are not in the same order.\n\nOn your answer sheet:\n\nLanguage family: Constructed Language | Author: Sam Ahmed | UKLO official level/mean score: Round 2 [77%]",
+  "corpus": {
+    "sourceLabel": "Blazon",
+    "targetLabel": "Translations (Scrambled)",
+    "sourceItems": [
+      {
+        "id": "s-1",
+        "text": "Quarterly 1 & 4 checky vert and argent 2 & 3 argent three gouttes gules two one"
+      },
+      {
+        "id": "s-2",
+        "text": "Azure a bend sinister argent in dexter chief four roundels sable"
+      },
+      {
+        "id": "s-3",
+        "text": "Per pale azure and gules on a chevron sable four roses argent a chief or"
+      },
+      {
+        "id": "s-4",
+        "text": "Per fess checky or and sable and azure overall a roundel counterchanged a bordure gules"
+      },
+      {
+        "id": "s-5",
+        "text": "Per chevron azure and vert overall a lozenge counterchanged in sinister chief a rose or"
+      },
+      {
+        "id": "s-6",
+        "text": "Quarterly azure and gules overall an escutcheon checky sable and argent"
+      },
+      {
+        "id": "s-7",
+        "text": "Vert on a fess sable three lozenges argent"
+      },
+      {
+        "id": "s-8",
+        "text": "Gules three annulets or one two impaling sable on a fess indented azure a rose argent"
+      },
+      {
+        "id": "s-9",
+        "text": "Argent a bend embattled between two lozenges sable"
+      },
+      {
+        "id": "s-10",
+        "text": "Per bend or and argent in sinister chief a cross crosslet sable"
+      },
+      {
+        "id": "s-11",
+        "text": "Gules a cross argent between four cross crosslets or on a chief sable three roses argent"
+      },
+      {
+        "id": "s-12",
+        "text": "Or three chevrons gules impaling or a cross gules on a bordure sable gouttes or"
+      }
+    ],
+    "targetItems": []
+  },
+  "tasks": [
+    {
+      "id": "t1",
+      "label": "a",
+      "prompt": "Match up the escutcheons A-L with their blazon descriptions."
+    },
+    {
+      "id": "t2",
+      "label": "b",
+      "prompt": "Write the blazon descriptions of M and N."
+    },
+    {
+      "id": "t3",
+      "label": "c",
+      "prompt": "Draw the escutcheons described by the following blazons:"
+    },
+    {
+      "id": "t4",
+      "label": "1",
+      "prompt": "Quarterly azure and or overall five roses sable three one one a bordure vert."
+    },
+    {
+      "id": "t5",
+      "label": "2",
+      "prompt": "Per chevron sable and argent in sinister chief an annulet or in dexter chief a roundel vert. Your drawing isn’t a test of artistic skills, but of how well you understand blazons, so don’t worry about graphic quality. Your diagrams should indicate the colours of the various parts, but you’re welcome to use any method you choose for showing colours, including coloured pens, annotation (with arrows) or any combination. If you are colour blind, please tell us on your answer sheet."
+    },
+    {
+      "id": "t6",
+      "label": "d",
+      "prompt": "Explain how the language of blazon works."
+    },
+    {
+      "id": "t7",
+      "label": "A",
+      "prompt": "B. C. D."
+    },
+    {
+      "id": "t8",
+      "label": "E",
+      "prompt": "F. G. H."
+    },
+    {
+      "id": "t9",
+      "label": "I",
+      "prompt": "J. K. L."
+    }
+  ],
+  "round": "R2 · Round 2",
+  "problem_number": "1",
+  "pdf_url": "https://www.uklo.org/wp-content/uploads/2022/05/2018_R2.1-Heraldry.pdf",
+  "solution_pdf_url": "https://www.uklo.org/wp-content/uploads/2022/05/2018_R2.1-Heraldry.pdf",
+  "solution": {
+    "notes": "The UK Linguistics Olympiad 2018\nSolution and marking.\nScoring (max 25)\n\n      •        A. I point for each correct cell. (max 12)\n      •        B. 2 points for each correct answer. (max 4)\n                    o 1 point with one wrong word.\n      •        C. 2 points for each correct escutcheon. (max 4)\n                    o 1 point with one error.\n      •        D. 5 points for a perfect answer.\n                    o 1 point for general clarity.\n                    o 1 point for syntax.\n                    o 1 point for shapes.\n                    o 1 point for colours.\n                    o 1 point for relationships.\n                    o Don’t expect the technical terms used in the explanation below.\n\n a.       description       1     2      3     4      5     6      7      8     9       10   11     12\n\n          blazon            F     D      K     I      L     J      A      G     B       E    H      C\n\n\n b.       M                 Argent two chevrons sable between three roses gules\n\n          N                 Gules a chevron sable between two annulets azure impaling azure three\n                            crosses crosslet argent one one one\n c.       1.                                                 2.\n\nThe UK Linguistics Olympiad 2018\nCommentary\n(Note that much of this is not required to solve the problem - however, for the sake of\ncompleteness I will try to explain everything)\n\nThe syntax of a blazon description\n\n\n\n\n● If the field is partitioned, the tinctures are described left-to-right and top-to-bottom.\n● The field can also be checky, in which case the colours involved are placed straight\nafterwards.\n\nVariation of ordinaries\n● Ordinaries can be embattled or indented to vary their shape.\n\nTincture of charges\n● The tincture of charges is placed after the charge (i.e. a rose sable is a black rose).\n● If a charge is counterchanged, it swaps the colours of the field behind it (e.g. if the\nfield was partitioned into azure and vert, the part of the charge in the vert section\nwould be azure and the part in the azure section would be vert).\n\nLocation of mobile charges\n● When a mobile charge is on an ordinary, the ordinary is preceded by on (e.g. on a bend sable two\nlozenges vert)\n● Otherwise, the ordinary can be between the mobile charges or the exact location can be specified\n(in dexter chief a roundel sable = a black roundel in the top-left). Note that dexter\n refers to the left of the escutcheon and sinister to the right.\n● If there are multiple mobile charges and their orientation relative to each other needs to be\ndescribed, the tincture is followed by the number of charges in each row (so 5 gold rings could be\narranged in a row of 2 and a row of 3, in which case it would be five annulets or two three, or a row\nof 2, then 1, then 2, in which case it would be five annulets or two one two).\n\nQuarterly\n● The 4 quarters are numbered 1-4, with 1 and 3 being identical and 2 and 4 being identical also. The\nfirst tincture is for 1&4, the second for 2&3.\n● If more needs to be described, the syntax is Quarterly 1 & 4 ______, 2 & 3 _______\n\nThe UK Linguistics Olympiad 2018\nImpaling\n● Two sets of arms can be combined into one by impaling them together. This takes blazon\ndescription A and description B and puts them together as such: A impaling B\n\nBordure\n● A border can be placed around an escutcheon and it is described like an ordinary but\nis described last in the blazon system.",
+    "answers": {}
+  }
+}

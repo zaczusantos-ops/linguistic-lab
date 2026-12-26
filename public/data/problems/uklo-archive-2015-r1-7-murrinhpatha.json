@@ -1,0 +1,197 @@
+{
+  "id": "uklo-archive-2015-r1-7-murrinhpatha",
+  "title": "Murrinhpatha",
+  "olympiad": "UKLO",
+  "year": 2015,
+  "language": "Murrinhpatha Murrinhpatha",
+  "type": "rosetta",
+  "difficulty": "Advanced",
+  "source_url": "https://www.uklo.org/past-exam-papers/",
+  "intro": "Problem 7: By hand and foot in Murrinhpatha Murrinhpatha is a language spoken by about 3,000 people in Australia’s Northern Territory, and, unlike most Australian indigenous languages, is still being learned by all children in the community. It uses a number of sounds that are not found in English, shown in the spelling as rr, nh and th, and long, complex verbs that can express meanings that would take a whole sentence in English, as in the list below. The abbreviations in square brackets, such as ‘[2n]’, are explained on the next page.\n\nAbbreviations: ‘[2s]’, ‘[2n]’ and ‘[1]’ mean ‘two people who are siblings’, ‘two people who are not siblings’ and ‘one person’ (i.e. ‘singular’). So, for instance, if someone is speaking to two other people who are siblings, they would use the ‘[2s]’ form.\n\nLanguage family: Southern Daly | Author: Rachel Nordlinger | UKLO official level/mean score: Intermediate / Advanced [50% // 47%]",
+  "corpus": {
+    "sourceLabel": "Murrinhpatha Murrinhpatha",
+    "targetLabel": "English / Gloss",
+    "entries": [
+      {
+        "id": "r-1",
+        "source": "manthap",
+        "target": "I touched it (by hand)."
+      },
+      {
+        "id": "r-2",
+        "source": "namnginthathap",
+        "target": "You [2n] touched it (by hand)."
+      },
+      {
+        "id": "r-3",
+        "source": "numamkathap",
+        "target": "You [2s] touched it (by hand)."
+      },
+      {
+        "id": "r-4",
+        "source": "thununganthap",
+        "target": "You [1] touched it (by foot)."
+      },
+      {
+        "id": "r-5",
+        "source": "thunungamnginthathap",
+        "target": "You [2n] touched it (by foot)."
+      },
+      {
+        "id": "r-6",
+        "source": "nunungamkathap",
+        "target": "You [2s] touched it (by foot)."
+      },
+      {
+        "id": "r-7",
+        "source": "thanthap",
+        "target": "You [1] tasted it (e.g. touched it by mouth)."
+      },
+      {
+        "id": "r-8",
+        "source": "thamnginthathap",
+        "target": "You [2n] tasted it."
+      },
+      {
+        "id": "r-9",
+        "source": "narramkathap",
+        "target": "You [2s] tasted it."
+      },
+      {
+        "id": "r-10",
+        "source": "namlerrkperrk",
+        "target": "You [1] crushed it (by hand)."
+      },
+      {
+        "id": "r-11",
+        "source": "thunungamlerrkperrk",
+        "target": "You [1] crushed it (by foot)."
+      },
+      {
+        "id": "r-12",
+        "source": "nanthap",
+        "target": "You [1] touched it (by hand)."
+      },
+      {
+        "id": "r-13",
+        "source": "mamnginthathap",
+        "target": "They [2n] touched it (by hand)."
+      },
+      {
+        "id": "r-14",
+        "source": "pumamkathap",
+        "target": "They [2s] touched it (by hand)."
+      },
+      {
+        "id": "r-15",
+        "source": "nunganthap",
+        "target": "He/she touched it (by foot)."
+      },
+      {
+        "id": "r-16",
+        "source": "nungamnginthathap",
+        "target": "They [2n] touched it (by foot)."
+      },
+      {
+        "id": "r-17",
+        "source": "punnungamkathap",
+        "target": "They [2s] touched it (by foot)."
+      },
+      {
+        "id": "r-18",
+        "source": "danthap",
+        "target": "He/she tasted it."
+      },
+      {
+        "id": "r-19",
+        "source": "damnginthathap",
+        "target": "They [2n] tasted it."
+      },
+      {
+        "id": "r-20",
+        "source": "parramkathap",
+        "target": "They [2s] tasted it."
+      },
+      {
+        "id": "r-21",
+        "source": "mamlerrkperrk",
+        "target": "He/she crushed it (by hand)."
+      },
+      {
+        "id": "r-22",
+        "source": "nungamlerrkperrk",
+        "target": "He/she crushed it (by foot)."
+      },
+      {
+        "id": "r-23",
+        "source": "manthap",
+        "target": "He/she touched it (by hand)."
+      },
+      {
+        "id": "r-24",
+        "source": "ngumamkathap",
+        "target": "We [2s] touched it (by hand)."
+      },
+      {
+        "id": "r-25",
+        "source": "ngununganthap",
+        "target": "I touched it (by foot)."
+      },
+      {
+        "id": "r-26",
+        "source": "ngunungamnginthathap",
+        "target": "We [2n] touched it (by foot)."
+      },
+      {
+        "id": "r-27",
+        "source": "ngunnungamkathap",
+        "target": "We [2s] touched it (by foot)."
+      },
+      {
+        "id": "r-28",
+        "source": "nganthap",
+        "target": "I tasted it."
+      },
+      {
+        "id": "r-29",
+        "source": "ngamnginthathap",
+        "target": "We [2n] tasted it."
+      },
+      {
+        "id": "r-30",
+        "source": "ngarramkathap",
+        "target": "We [2s] tasted it."
+      },
+      {
+        "id": "r-31",
+        "source": "mamlerrkperrk",
+        "target": "I crushed it (by hand)."
+      },
+      {
+        "id": "r-32",
+        "source": "ngunungamlerrkperrk",
+        "target": "I crushed it (by foot)."
+      },
+      {
+        "id": "r-33",
+        "source": "mamnginthathap",
+        "target": "We [2n] touched it (by hand)."
+      }
+    ]
+  },
+  "tasks": [
+    {
+      "id": "t1",
+      "label": "Q.7",
+      "prompt": "The table below has some gaps with numbers that are repeated on the answer sheet. Supply the missing Murrinhpatha words or English translations. Murrinhpatha English 1 (1) ‘touch’ 2 (2) ‘crush’ 3 -ngintha- (3) mamkurrk I scratched it (by hand). 4 thunungamkurrk (4)"
+    }
+  ],
+  "round": "R1 · Intermediate, Advanced",
+  "problem_number": "7",
+  "pdf_url": "https://www.uklo.org/wp-content/uploads/2022/05/2015_7-Murrinhpatha.pdf",
+  "solution_pdf_url": "https://www.uklo.org/wp-content/uploads/2022/05/2015_7-Murrinhpatha.pdf",
+  "solution": {
+    "notes": "Your name:\n\nThe UK Linguistics Olympiad 2015\nProblem 7. By hand and foot in Murrinhpatha – solution (18 points)\nScoring: 2 points for each correct answer; 1 point for a partially correct one, provided the underlined\nbit in (7-9) is correct. (max 18)\n\n                     Murrinhpatha                                       English\n\n 1                      -thap                 ‘touch’\n\n 2                    -lerrkperrk             ‘crush’\n\n 3       -ngintha-                                                           [2n]\n\n         mamkurrk                             I scratched it (by hand).\n\n 4       thunungamkurrk                                     You [1] scratched it (by foot).\n\n 5                 ngumamkakurrk              We [2s] scratched it (by hand).\n\n 6                 damnginthakurrk            They [2n] scratched it (by mouth).\n\n         -thurr                               to tread on something\n\n 7                ngunnungamkathurr           We (e.g. my brother and I) trod on it.\n\n 8                   nunganthurr              He trod on it.\n\n         mamkamit                             I obstructed it (by hand)\n\n 9                    ngamkamit               I said no (or: I refused it)\n\n\nNote the use of ungam ‘by foot’ in (7) and am ‘by mouth’ in (9), and the nth in (8) produced by the\nmorphophonemic rule in (8).",
+    "answers": {}
+  }
+}

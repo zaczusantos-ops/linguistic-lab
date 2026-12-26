@@ -1,0 +1,53 @@
+{
+  "id": "uklo-archive-2014-r2-5-hungarian",
+  "title": "Hungarian",
+  "olympiad": "UKLO",
+  "year": 2014,
+  "language": "Hungarian",
+  "type": "rosetta",
+  "difficulty": "Olympiad",
+  "source_url": "https://www.uklo.org/past-exam-papers/",
+  "intro": "2014 R2\n\nThe Hungarian language is spoken by about 14 million people in Central Europe, either in Hungary or in one of the neighbouring coutries. The picture below represents a field divided into 49 squares (7 x 7), aligned with north at the top and east on the right. In some of the squares there are rocks, indicated by a black circle ⚫. There are four Hungarians – A, B, C and D – standing in the field, each in a different square not containing a rock, and each facing in one of the four cardinal directions (north, south, east, west). Each person makes some statements describing the positions of the rocks. For instance, A’s first statement means “To the east (behind me) there is one stone.” References to directions are to be understood as describing a single line in the field: “due east”, “directly behind me”, and so on. No directions describe a more complex spatial relationship. A\n\nLanguage family: Uralic | Author: Adam Hesterberg | UKLO official level/mean score: Round 2 [43%]",
+  "corpus": {
+    "sourceLabel": "Hungarian",
+    "targetLabel": "English / Gloss",
+    "entries": [
+      {
+        "id": "r-1",
+        "source": "⚫",
+        "target": "⚫"
+      },
+      {
+        "id": "r-2",
+        "source": "A says:",
+        "target": "Keletere (mögöttem) egy kő van."
+      },
+      {
+        "id": "r-3",
+        "source": "B says:",
+        "target": "Délre (balra) nincs kő."
+      },
+      {
+        "id": "r-4",
+        "source": "C says:",
+        "target": "Északra (előttem) nincs kő."
+      },
+      {
+        "id": "r-5",
+        "source": "D says:",
+        "target": "Nyugatra (jobbra) két kő van."
+      }
+    ]
+  },
+  "tasks": [
+    {
+      "id": "t1",
+      "label": "Q9",
+      "prompt": "Complete the picture by showing which square is occupied by each of B, C and D and draw an arrow (like the one under A) to show the direction they are facing. 2014 R2 A ⚫ ← ⚫ ⚫ ⚫ ⚫ ⚫ ⚫ ⚫ ⚫ ⚫ 2014 R2 Hungarian (20 marks) POINTS (total 6) • 1 per location • 1 per direction (not necessarily in right cell) A ⚫ ← ⚫ ⚫ ⚫ ⚫ C↑ ⚫ ⚫ B ⚫ ⚫ D↓ ← ⚫"
+    }
+  ],
+  "round": "R2 · Round 2",
+  "problem_number": "5",
+  "pdf_url": "https://www.uklo.org/wp-content/uploads/2022/08/2014r2.5-Hungarian.pdf",
+  "solution_pdf_url": "https://www.uklo.org/wp-content/uploads/2022/08/2014r2.5-Hungarian.pdf"
+}

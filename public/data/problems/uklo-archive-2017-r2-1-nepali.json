@@ -1,0 +1,202 @@
+{
+  "id": "uklo-archive-2017-r2-1-nepali",
+  "title": "Nepali",
+  "olympiad": "UKLO",
+  "year": 2017,
+  "language": "Nepali",
+  "type": "rosetta",
+  "difficulty": "Olympiad",
+  "source_url": "https://www.uklo.org/past-exam-papers/",
+  "intro": "Round 2 Problem 1. Nepali possessions Nepali is the official language of Nepal, in the Himalayan region, and is also spoken in Northern India and Bhutan. It is an Indo-European language, so it is distantly related to European languages such as English, and is more closely related to Indian languages such as Hindi and Bengali.\n\nNepali is usually written in Devanagari script, which has been transliterated here using the English alphabet with some special marks to indicate particular pronunciations. Because Nepali has many more sounds (especially different consonant sounds such as four distinct ways of pronouncing a “d”), you will see accents on vowels (such as ī) and dots under consonants (such as ḍ) in the transliteration used here. In your answer, you need to include these special marks where necessary.\n\nHere are some Nepali sentences, phrases and words with their English translations.\n\nten rupees (Nepal’s currency)\n\nLanguage family: Indo-European, Indo-Aryan | Author: Babette Verhoeven | UKLO official level/mean score: Round 2 [85%]",
+  "corpus": {
+    "sourceLabel": "Nepali",
+    "targetLabel": "English / Gloss",
+    "entries": [
+      {
+        "id": "r-1",
+        "source": "timīsãga paisā cha?",
+        "target": "Do you have money?"
+      },
+      {
+        "id": "r-2",
+        "source": "timīsita paisā chaina.",
+        "target": "You do not have money."
+      },
+      {
+        "id": "r-3",
+        "source": "Anilki āmā cha.",
+        "target": "Anil has a mother."
+      },
+      {
+        "id": "r-4",
+        "source": "masãga paisā cha.",
+        "target": "I have money."
+      },
+      {
+        "id": "r-5",
+        "source": "Anilsãga tīnvatā churoț chan.",
+        "target": "Anil has three cigarettes."
+      },
+      {
+        "id": "r-6",
+        "source": "Anilko buvā cha.",
+        "target": "Anil has a father."
+      },
+      {
+        "id": "r-7",
+        "source": "Anilsita paisā cha.",
+        "target": "Anil has money."
+      },
+      {
+        "id": "r-8",
+        "source": "Rameshsita duițā kalam chan.",
+        "target": "Ramesh has two pens."
+      },
+      {
+        "id": "r-9",
+        "source": "Binduki āmā chaina.",
+        "target": "Bindu does not have a mother."
+      },
+      {
+        "id": "r-10",
+        "source": "Bindusãga churoț cha?",
+        "target": "Does Bindu have a cigarette?"
+      },
+      {
+        "id": "r-11",
+        "source": "Rameshko moțar cha?",
+        "target": "Does Ramesh have a car?"
+      },
+      {
+        "id": "r-12",
+        "source": "Binduka duițā ghar chan.",
+        "target": "Bindu has two houses."
+      },
+      {
+        "id": "r-13",
+        "source": "Bindusita churoț cha.",
+        "target": "Bindu has a cigarette."
+      },
+      {
+        "id": "r-14",
+        "source": "Binduko moțar cha.",
+        "target": "Bindu has (a) car."
+      },
+      {
+        "id": "r-15",
+        "source": "Gitasãga sābun chaina.",
+        "target": "Gita does not have soap."
+      },
+      {
+        "id": "r-16",
+        "source": "Gitaka duițā moțar chan.",
+        "target": "Gita has two cars."
+      },
+      {
+        "id": "r-17",
+        "source": "ek bațțā churoț",
+        "target": "one packet of cigarettes"
+      },
+      {
+        "id": "r-18",
+        "source": "kāpī",
+        "target": "notebook"
+      },
+      {
+        "id": "r-19",
+        "source": "nātini",
+        "target": "granddaughter"
+      },
+      {
+        "id": "r-20",
+        "source": "mițhāī",
+        "target": "sweets, candies"
+      },
+      {
+        "id": "r-21",
+        "source": "parivār",
+        "target": "family"
+      },
+      {
+        "id": "r-22",
+        "source": "pēnsila",
+        "target": "pencil"
+      },
+      {
+        "id": "r-23",
+        "source": "koțhaharu",
+        "target": "rooms"
+      }
+    ]
+  },
+  "tasks": [
+    {
+      "id": "t1",
+      "label": "Q.1",
+      "prompt": "Using the table in your answer sheet, translate these sentences into Nepali."
+    },
+    {
+      "id": "t2",
+      "label": "Q.1.a",
+      "prompt": "I have a notebook."
+    },
+    {
+      "id": "t3",
+      "label": "Q.1.b",
+      "prompt": "Bindu does not have one packet of cigarettes."
+    },
+    {
+      "id": "t4",
+      "label": "Q.1.c",
+      "prompt": "Gita has a husband."
+    },
+    {
+      "id": "t5",
+      "label": "Q.1.d",
+      "prompt": "Ramesh has a granddaughter."
+    },
+    {
+      "id": "t6",
+      "label": "Q.1.e",
+      "prompt": "Do you have ten rupees?"
+    },
+    {
+      "id": "t7",
+      "label": "Q.1.f",
+      "prompt": "The house has three rooms."
+    },
+    {
+      "id": "t8",
+      "label": "Q.1.g",
+      "prompt": "The family does not have a granddaughter."
+    },
+    {
+      "id": "t9",
+      "label": "Q.1.h",
+      "prompt": "Do you have sweets?"
+    },
+    {
+      "id": "t10",
+      "label": "Q.1.i",
+      "prompt": "Anil does not have a key."
+    },
+    {
+      "id": "t11",
+      "label": "Q.1.j",
+      "prompt": "I do not have a pencil. In some cases, two different translations are possible. In such cases, you should provide both translations."
+    },
+    {
+      "id": "t12",
+      "label": "2.1.",
+      "prompt": "Nepali possessions (Answer blank) a b c d e f g h i j"
+    }
+  ],
+  "round": "R2 · Round 2",
+  "problem_number": "1",
+  "pdf_url": "https://www.uklo.org/wp-content/uploads/2022/05/2017_R2.1-Nepali.pdf",
+  "solution_pdf_url": "https://www.uklo.org/wp-content/uploads/2022/05/2017_R2.1-Nepali.pdf",
+  "solution": {
+    "notes": "The UK Linguistics Olympiad 2017\nSolution and marking.\nScoring: 1 point for each correct word. (Max 40)\n\n         When two translations are possible, only credit unrepeated words.\n\n a       masita / masãga kāpī cha.                                            4\n\n b       Bindusita / Bindusãga ek bațțā churoț chaina.                        6\n\n c       Gitako śrīman cha.                                                   3\n\n d       Rameshki nātini cha.                                                 3\n\n e       timīsãga / timīsita das rupiy* chan? (*= a mixture of ã and ā)       5\n\n f       Gharka tīnvatā koțhaharu chan.                                       4\n\n g       parivārki nātini chaina.                                             3\n\n h       timīsãga / timīsita mițhāī chan?                                     4\n\n i       Anilsita / Anilsãga s*co chaina. (*= a mixture of ã and ā)           4\n\n j       masita / masãga pēnsila chaina.                                      4\n\nThe UK Linguistics Olympiad 2017\nCommentary\nPossession is expressed in Nepali with the possessed as subject, as though we said ‘A bike belongs to\nme’ instead of ‘I have a bike’. More precisely, the verb used is ‘be’, so a literal translation into English\nwould be ‘A bike is (to) me’, where ‘to’ corresponds to the ending on the possessor noun, explained\nbelow. These suffixes are added to the possessor, which in these examples is either a name or a\npronoun.\n\n Suffix       explanation\n\n -sita        Can be used interchangeably with – sãga. Both are used when the possessed is a\n              small item that a speaker / person can carry with them, on their person, such as\n              money, pens, cigarettes etc.\n\n -sãga        See above.\n\n -ko          Used when the possessed is too big to be carried by a person (such as houses or cars)\n              or to refer to friends / family “belonging” to a person. The “ko” suffix is used when\n              the possessed is masculine.\n\n -ki          Used when the possession is too big to be carried by a person (such as houses or\n              cars) or to refer to friends / family “belonging” to a person. The “ki” suffix is used\n              when the possessed is feminine.\n\n -ka          Used when the possession is too big to be carried by a person (such as houses or\n              cars) or to refer to friends / family “belonging” to a person. The “ka” suffix is used for\n              nouns (in possession) that are plural.",
+    "answers": {}
+  }
+}

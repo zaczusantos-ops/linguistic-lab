@@ -7,8 +7,6 @@
   "type": "rosetta",
   "difficulty": "Intermediate",
   "source_url": "https://olimpicos.net/plo/#2016",
-  "round": "Problems",
-  "problem_number": "5",
   "intro": "Problem 5: Önge (20 marks) Given below are some sentences in Önge along with their corresponding English translations.",
   "corpus": {
     "sourceLabel": "Önge",
@@ -80,54 +78,91 @@
     {
       "id": "t1",
       "label": "1",
-      "prompt": "Assignment 1: Translate the following sentences to Önge. If a sentence cannot be formed in Önge from the given data, write “NP” in your Answer Booklet and explain your reasoning."
+      "prompt": "Assignment 1: Translate the following sentences to Önge. If a sentence cannot be formed in Önge from the given data,"
     },
     {
       "id": "t2",
-      "label": "a",
-      "prompt": "All the old women covered the matchbox with the spear."
+      "label": "2",
+      "prompt": "write “NP” in your Answer Booklet and explain your reasoning."
     },
     {
       "id": "t3",
-      "label": "b",
-      "prompt": "The big dog barked."
+      "label": "1.a",
+      "prompt": "All the old women covered the matchbox with the spear."
     },
     {
       "id": "t4",
-      "label": "c",
-      "prompt": "The unmarried woman gave you the fish."
+      "label": "1.b",
+      "prompt": "The big dog barked."
     },
     {
       "id": "t5",
-      "label": "d",
-      "prompt": "We pierced using all the spears."
+      "label": "1.c",
+      "prompt": "The unmarried woman gave you the fish."
     },
     {
       "id": "t6",
-      "label": "e",
-      "prompt": "You all drowned. Assignment 2: Give words in Önge for the following:"
+      "label": "1.d",
+      "prompt": "We pierced using all the spears."
     },
     {
       "id": "t7",
-      "label": "a",
-      "prompt": "Old Woman                       e.   Bachelor Man (yet to marry)"
+      "label": "1.e",
+      "prompt": "You all drowned."
     },
     {
       "id": "t8",
-      "label": "b",
-      "prompt": "Man                             f.   Boy"
+      "label": "2",
+      "prompt": "Assignment 2: Give words in Önge for the following:"
     },
     {
       "id": "t9",
-      "label": "c",
-      "prompt": "Woman                           g.   Mother"
+      "label": "2.a",
+      "prompt": "Old Woman"
     },
     {
       "id": "t10",
-      "label": "d",
-      "prompt": "Girl                            h.   Father Önge is a language belonging to the Andamanese-Ongan language family, spoken by the Ongan people of South Andaman. It was once a widespread language in the Andaman Islands until the British colonizers arrived. Önge is on the verge of extinction: In 1997, it was estimated that there were only 96 native speakers of the language. The surviving speakers are located at Dugong Creek and South Bay in Little"
+      "label": "2.e",
+      "prompt": "Bachelor Man (yet to marry)"
+    },
+    {
+      "id": "t11",
+      "label": "2.b",
+      "prompt": "Man"
+    },
+    {
+      "id": "t12",
+      "label": "2.f",
+      "prompt": "Boy"
+    },
+    {
+      "id": "t13",
+      "label": "2.c",
+      "prompt": "Woman"
+    },
+    {
+      "id": "t14",
+      "label": "2.g",
+      "prompt": "Mother"
+    },
+    {
+      "id": "t15",
+      "label": "2.d",
+      "prompt": "Girl"
+    },
+    {
+      "id": "t16",
+      "label": "2.h",
+      "prompt": "Father"
+    },
+    {
+      "id": "t17",
+      "label": "17",
+      "prompt": "Önge is a language belonging to the Andamanese-Ongan language family, spoken by the Ongan people of South Andaman. It was once a widespread language in the Andaman Islands until the British colonizers arrived. Önge is on the verge of extinction: In 1997, it was estimated that there were only 96 native speakers of the language. The surviving speakers are located at Dugong Creek and South Bay in Little Andamans. - Aalok Sathe"
     }
   ],
+  "round": "Problems",
+  "problem_number": "5",
   "pdf_url": "https://olimpicos.net/files/plo/PLO_2016_Q5.pdf",
   "solution_pdf_url": "https://olimpicos.net/files/plo/PLO_2016_S5.pdf"
 }

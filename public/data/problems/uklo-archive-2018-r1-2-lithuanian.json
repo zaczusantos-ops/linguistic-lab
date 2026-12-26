@@ -1,0 +1,145 @@
+{
+  "id": "uklo-archive-2018-r1-2-lithuanian",
+  "title": "Lithuanian",
+  "olympiad": "UKLO",
+  "year": 2018,
+  "language": "Lithuanian",
+  "type": "rosetta",
+  "difficulty": "Foundation",
+  "source_url": "https://www.uklo.org/past-exam-papers/",
+  "intro": "Problem 2. Lithuanian road trip (5 marks) Lithuanian is the official language of Lithuania, and is one of the surviving languages in the Baltic branch of the Indo-European family. As a result of its isolation, Lithuanian has retained many characteristics of the Indo-European ancestral language, making it particularly interesting for linguists.\n\nFour Lithuanian friends, Danute (f), Jokubas (m), Matis (m) and Regina (f) are planning a trip. Here are some extracts from their conversation. Pay attention to the extra lines and dots above and below the letters – they matter!\n\nFor you: From the conversation, work out how to translate these English sentences into Lithuanian. Once again, make sure you pay attention to the extra lines and dots above and below the letters.\n\nLanguage family: Indo-European, Balto-Slavic | Author: Babette Verhoeven | UKLO official level/mean score: Breakthrough / Foundation [40% // 53%]",
+  "corpus": {
+    "sourceLabel": "Lithuanian",
+    "targetLabel": "Translation",
+    "entries": [
+      {
+        "id": "r-1",
+        "source": "Speaker",
+        "target": "Lithuanian",
+        "note": "English"
+      },
+      {
+        "id": "r-2",
+        "source": "Danute to Jokubas",
+        "target": "Mes nórime grąžos.",
+        "note": "We want some change."
+      },
+      {
+        "id": "r-3",
+        "source": "Jokubas to Danute",
+        "target": "Aš nóriu žemėlapį.",
+        "note": "I want a map."
+      },
+      {
+        "id": "r-4",
+        "source": "Danute to Regina",
+        "target": "Jis skaïto.",
+        "note": "He’s reading."
+      },
+      {
+        "id": "r-5",
+        "source": "Jokubas to Matis",
+        "target": "Ar tu turi grąžos?",
+        "note": "Do you have some change?"
+      },
+      {
+        "id": "r-6",
+        "source": "Matis to Jokubas",
+        "target": "Aš neturiu grąžos.",
+        "note": "I don’t have any change."
+      },
+      {
+        "id": "r-7",
+        "source": "Matis to the others",
+        "target": "Jūs einate.",
+        "note": "You’re going."
+      },
+      {
+        "id": "r-8",
+        "source": "Regina to the others",
+        "target": "Mes turime grąžos.",
+        "note": "We have some change."
+      },
+      {
+        "id": "r-9",
+        "source": "Matis to Regina",
+        "target": "Tu turi dviratį.",
+        "note": "You have a bike."
+      },
+      {
+        "id": "r-10",
+        "source": "Matis to the others",
+        "target": "Regina turi dviratį.",
+        "note": "Regina has a bike."
+      },
+      {
+        "id": "r-11",
+        "source": "Jokubas to Danute",
+        "target": "Skaïtyk žemėlapį.",
+        "note": "Read the map!"
+      },
+      {
+        "id": "r-12",
+        "source": "Danute to Matis and Regina",
+        "target": "Jūs neskaïtote žemėlapį.",
+        "note": "You aren’t reading the map."
+      },
+      {
+        "id": "r-13",
+        "source": "Matis and Regina to Danute.",
+        "target": "Mes einame.",
+        "note": "We’re going."
+      }
+    ]
+  },
+  "tasks": [
+    {
+      "id": "t1",
+      "label": "1",
+      "prompt": "to Danute and Do you have a bike? Jokubas"
+    },
+    {
+      "id": "t2",
+      "label": "2",
+      "prompt": "to Jokubas and Matis You’re not reading."
+    },
+    {
+      "id": "t3",
+      "label": "3",
+      "prompt": "to Matis You are going."
+    },
+    {
+      "id": "t4",
+      "label": "4",
+      "prompt": "Is Matis going?"
+    },
+    {
+      "id": "t5",
+      "label": "5",
+      "prompt": "We don’t want any change."
+    },
+    {
+      "id": "t6",
+      "label": "6",
+      "prompt": "Jokubas to the others You don’t have any change."
+    },
+    {
+      "id": "t7",
+      "label": "7",
+      "prompt": "Don’t I have a bike?"
+    },
+    {
+      "id": "t8",
+      "label": "8",
+      "prompt": "I don’t want a map."
+    }
+  ],
+  "round": "R1 · Breakthrough, Foundation",
+  "problem_number": "2",
+  "pdf_url": "https://www.uklo.org/wp-content/uploads/2022/05/2018_2-Lithuanian.pdf",
+  "solution_pdf_url": "https://www.uklo.org/wp-content/uploads/2022/05/2018_2-Lithuanian.pdf",
+  "solution": {
+    "notes": "Your name:\n\nThe UK Linguistics Olympiad 2018\nSolution and marking.\nNB Errors:\n\n          The tenth row of the table contained Tu turi žemėlapį, instead of the correct Skaïtyk\n           žemėlapį. This was corrected a day later, but if you used the first version please make\n           allowances (though it‘s not obvious what effect the error might have, apart from adding\n           general confusion).\n          Q.5, 8 Should contain nenórime, nenóriu (for: nenorime, nenoriu). This was only corrected\n           on Tues 13th Feb.\n\nScoring:\n\n          1 point for each correct word (max 24)\n               o No half marks.\n               o Pay attention to extra lines and dots, but don’t insist on accurate shapes – any extra\n                    squiggle will do.\n               o Insist on correct order; no points for correct words in the wrong order but mark so\n                    as to maximize points. (e.g. if A B C should be C A B, penalise just C rather than A and\n                    B).\n          Ignore\n               o punctuation\n               o extra or missing word spaces\n               o incorrect words (i.e. don’t deduct points for them)\n\n\n\n 1.       to Danute and            Do you have a bike?           Ar jūs turite dviratį?\n          Jokubas\n\n 2.       to Jokubas and Matis     You’re not reading.           Jūs neskaïtote.\n\n 3.       to Matis                 You are going.                Tu eina.\n\n 4.                                Is Matis going?               Ar Matis eina?\n\n 5.                                We don’t want any             Mes nenórime [not: nenorime] grąžos.\n                                   change.\n\n 6.       Jokubas to the others    You don’t have any            Jūs neturite grąžos.\n                                   change.\n\n 7.                                Don’t I have a bike?          Ar aš neturiu dviratį?\n\n 8.                                I don’t want a map.           Aš nenóriu [not: nenoriu] žemėlapį.\n\nYour name:\n\nThe UK Linguistics Olympiad 2018\n\nCommentary\n        Lithuanian, like many European languages, has two pronouns for “you”, a singular, informal\n         one “tu” and a plural, formal one “jūs”.\n        The present tense forms of the verb in Lithuanian are inflected for number and person, and\n         can be translated into English with either the simple present (“we read”) or present\n         progressive (“we’re reading”).\n        The morphology of Lithuanian is extremely complex, but the pronouns and verb endings\n         found in this little problem are as follows:\n\n                singular                            plural\n\n 1              aš    V-u                           mes      V-me\n\n 2              tu    V-                            jūs      V-te\n\n 3              jis   V-                            N/A",
+    "answers": {}
+  }
+}

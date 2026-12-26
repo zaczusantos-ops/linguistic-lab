@@ -7,9 +7,7 @@
   "type": "rosetta",
   "difficulty": "Intermediate",
   "source_url": "https://olimpicos.net/naclo/#2026",
-  "round": "Problems",
-  "problem_number": "7",
-  "intro": "Manam is a language spoken by approx. 8,000 people in Papua New Guinea. The table below shows how three sisters and three brothers in one Manam family address each other. Each cell indicates how the leftmost person in the row refers to the one at the top; for example, Tsedam refers to Mamboti as a’o. Tsedam    Lakia   Mamboti      Kakodo   Baliau     Aibobe Tsedam         ngau      (1)          a’o     tari     to’a       tari Lakia         (2)     ngau          (3)      (4)     tari       a’o Kakodo         to’a                   tari     (6)    to’a        a’o Baliau         a’o      (7)          (8)     tari    ngau        (9) Aibobe        (10)     (11)                  to’a    (12)       ngau G1. Fill in the gaps (1)–(12) by marking the appropriate circles below (you don’t have to fill in the shaded cells): (1) (2)",
+  "intro": "Manam is a language spoken by approx. 8,000 people in Papua New Guinea. The table below shows how three sisters and three brothers in one Manam family address each other. Each cell indicates how the leftmost person in the row refers to the one at the top; for example, Tsedam refers to Mamboti as a’o. Tsedam    Lakia   Mamboti      Kakodo   Baliau     Aibobe Tsedam         ngau      (1)          a’o     tari     to’a       tari Lakia         (2)     ngau          (3)      (4)     tari       a’o Kakodo         to’a                   tari     (6)    to’a        a’o Baliau         a’o      (7)          (8)     tari    ngau        (9) Aibobe        (10)     (11)                  to’a    (12)       ngau",
   "corpus": {
     "sourceLabel": "Manam",
     "targetLabel": "English / Gloss",
@@ -23,26 +21,78 @@
         "id": "r-2",
         "source": "(5)",
         "target": "to’a"
-      },
-      {
-        "id": "r-3",
-        "source": "ngau",
-        "target": "a’o"
-      },
-      {
-        "id": "r-4",
-        "source": "tari",
-        "target": "to’a"
       }
     ]
   },
   "tasks": [
     {
       "id": "t1",
+      "label": "G1",
+      "prompt": "Fill in the gaps (1)–(12) by marking the appropriate circles below (you don’t have to fill in the shaded cells): ngau a’o tari to’a"
+    },
+    {
+      "id": "t2",
       "label": "1",
-      "prompt": "Solve the tasks in the Official Problem PDF and record your rules and translations here."
+      "prompt": "(1)"
+    },
+    {
+      "id": "t3",
+      "label": "2",
+      "prompt": "(2)"
+    },
+    {
+      "id": "t4",
+      "label": "3",
+      "prompt": "(3)"
+    },
+    {
+      "id": "t5",
+      "label": "4",
+      "prompt": "(4)"
+    },
+    {
+      "id": "t6",
+      "label": "5",
+      "prompt": "(5)"
+    },
+    {
+      "id": "t7",
+      "label": "6",
+      "prompt": "(6)"
+    },
+    {
+      "id": "t8",
+      "label": "7",
+      "prompt": "(7)"
+    },
+    {
+      "id": "t9",
+      "label": "8",
+      "prompt": "(8)"
+    },
+    {
+      "id": "t10",
+      "label": "9",
+      "prompt": "(9)"
+    },
+    {
+      "id": "t11",
+      "label": "10",
+      "prompt": "(10)"
+    },
+    {
+      "id": "t12",
+      "label": "11",
+      "prompt": "(11)"
+    },
+    {
+      "id": "t13",
+      "label": "12",
+      "prompt": "(12)"
     }
   ],
+  "round": "Problems",
+  "problem_number": "7",
   "pdf_url": "https://olimpicos.net/files/naclo/NACLO_2026_1_Q7.pdf",
   "solution_pdf_url": "https://olimpicos.net/files/naclo/NACLO_2026_1_S7.pdf"
 }

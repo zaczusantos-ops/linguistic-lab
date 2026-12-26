@@ -7,162 +7,111 @@
   "type": "rosetta",
   "difficulty": "Intermediate",
   "source_url": "https://olimpicos.net/naclo/#2011",
-  "round": "Problems",
-  "problem_number": "6",
-  "intro": "(20 points) You will see on the third page of this problem a pair of news articles, one in Indonesian and one in English. They are not translations of one another, but they cover roughly the same events: the killing of a tiger by poachers in a zoo in Indonesia and the subsequent investigation. Both articles have been slightly abridged from their original format. Read the articles as best you can and answer the following questions: ____________________________ F4.   Do the following capitalized words and phrases refer to persons, locations, or times or dates? Put one check mark for each word or phrase indicating what category it most likely falls into. a.   Palembang                     ____               ____                ____ b.   Sabtu                         ____               ____                ____ c.   Kapoltabes Jambi              ____               ____                ____",
+  "intro": "(20 points)\n\nYou will see on the third page of this problem a pair of news articles, one in Indonesian and one in English. They are not translations of one another, but they cover roughly the same events: the killing of a tiger by poachers in a zoo in Indonesia and the subsequent investigation. Both articles have been slightly abridged from their original format.\n\nRead the articles as best you can and answer the following questions:",
   "corpus": {
     "sourceLabel": "Tiger Tale",
-    "targetLabel": "English / Gloss",
-    "entries": [
-      {
-        "id": "r-1",
-        "source": "YOUR NAME:",
-        "target": "REGISTRATION #:"
-      },
-      {
-        "id": "r-2",
-        "source": "F1.",
-        "target": "What word should replace the **** in the English text?"
-      },
-      {
-        "id": "r-3",
-        "source": "F2.",
-        "target": "Give the most likely translations of the following Indonesian words into English:"
-      },
-      {
-        "id": "r-4",
-        "source": "F3.",
-        "target": "Give the most likely Indonesian translations of the following words:"
-      },
-      {
-        "id": "r-5",
-        "source": "YOUR NAME:",
-        "target": "REGISTRATION #:"
-      },
-      {
-        "id": "r-6",
-        "source": "YOUR NAME:",
-        "target": "REGISTRATION #:"
-      },
-      {
-        "id": "r-7",
-        "source": "Tersangka Pencurian Harimau",
-        "target": "Police arrest poacher for"
-      },
-      {
-        "id": "r-8",
-        "source": "Dibayar Rp18 Juta",
-        "target": "brutally killing tiger"
-      },
-      {
-        "id": "r-9",
-        "source": "Rabu, 2 September 2009 00:52 WIB | Peristiwa",
-        "target": "Jon Afrizal, THE JAKARTA POST, Jambi"
-      },
-      {
-        "id": "r-10",
-        "source": "Hukum/Kriminal | Dibaca 683 kali",
-        "target": "Thu, 09/03/2009 11:28 AM | The Archipelago"
-      },
-      {
-        "id": "r-11",
-        "source": "salah satu tersangka pelaku pencurian harimau Sumatera",
-        "target": "matran tiger in its zoo enclosure in Jambi last month."
-      },
-      {
-        "id": "r-12",
-        "source": "untuk melakukan aksinya.",
-        "target": "Senior police officer Adj, Comr. Aswini Nawawi said"
-      },
-      {
-        "id": "r-13",
-        "source": "\"Untuk melakukan aksi itu saya dijanjikan mendapat bayaran",
-        "target": "known better as Udin Bolu."
-      },
-      {
-        "id": "r-14",
-        "source": "ditanya Kapoltabes Jambi, Kombes Bobyanto R Addoe, di Jambi",
-        "target": "Aswini said the man was among poachers who broke into the"
-      },
-      {
-        "id": "r-15",
-        "source": "Selasa.",
-        "target": "enclosure last month, killing and skinning the tiger, known as"
-      },
-      {
-        "id": "r-16",
-        "source": "Hal itu terungkap setelah Udin ditanyai Kapoltabes Jambi saat",
-        "target": "Muarojambi regency, Palembang, South Sumatra. He was a"
-      },
-      {
-        "id": "r-17",
-        "source": "ekspos kasus pelaku pencurian harimau. Pembunuhan dan pencu-",
-        "target": "known thug and had been in jail several times before for vari-"
-      },
-      {
-        "id": "r-18",
-        "source": "rian harimau itu terjadi pada Sabtu (22/8).",
-        "target": "ous crimes."
-      },
-      {
-        "id": "r-19",
-        "source": "Kedua tersangka yang menjadi buronan polisi dalam kasus pe-",
-        "target": "Aswini said preliminary investigations suggested that the"
-      },
-      {
-        "id": "r-20",
-        "source": "langgaran hukum perdagangan satwa dilindungi tersebut berini-",
-        "target": "attack was bankrolled by a businessman from Palembang."
-      },
-      {
-        "id": "r-21",
-        "source": "nya M, semuanya warga Palembang, Sumatra Selatan.",
-        "target": "During police questioning, Udin said he had received an order"
-      },
-      {
-        "id": "r-22",
-        "source": "Terungkapnya kasus ini dimulai dari adanya pembelian ayam",
-        "target": "skin, and soon hatched a plan to break into the zoo and kill"
-      },
-      {
-        "id": "r-23",
-        "source": "tus 2009 di kediamannya di kawasan Sungai Maram, Kota Jambi.",
-        "target": "After collecting the skin and valuable organs and bones, Udin"
-      },
-      {
-        "id": "r-24",
-        "source": "Setelah memberikan makan harimau tersangka Udin kembali",
-        "target": "1 million."
-      },
-      {
-        "id": "r-25",
-        "source": "pukul 02:00 WIB dan langsung membunuh harimau bernama",
-        "target": "Detectives investigating the case suspected the thieves poi-"
-      },
-      {
-        "id": "r-26",
-        "source": "Shela dengan senjata tajam.",
-        "target": "soned the female tiger and slaughtered her in the early hours"
-      },
-      {
-        "id": "r-27",
-        "source": "Polisi berjanji akan segera mengungkap kasus pencurian dengan",
-        "target": "Authorities believe the tiger's valuable organs will be sold on"
-      },
-      {
-        "id": "r-28",
-        "source": "cara membunuh harimau di KB Taman Rimba Kota Jambi terse-",
-        "target": "the black market, which thrives for rare animal parts."
-      }
-    ]
+    "targetLabel": "English / Notes",
+    "entries": []
   },
   "tasks": [
     {
       "id": "t1",
-      "label": "1",
-      "prompt": "Solve the tasks in the Official Problem PDF and record your rules and translations here."
+      "label": "F1",
+      "prompt": "What word should replace the **** in the English text? ____________________________"
+    },
+    {
+      "id": "t2",
+      "label": "F2",
+      "prompt": "Give the most likely translations of the following Indonesian words into English:"
+    },
+    {
+      "id": "t3",
+      "label": "F2.a",
+      "prompt": "polisi _____________________________________"
+    },
+    {
+      "id": "t4",
+      "label": "F2.b",
+      "prompt": "harimau _____________________________________"
+    },
+    {
+      "id": "t5",
+      "label": "F2.c",
+      "prompt": "bernama _____________________________________"
+    },
+    {
+      "id": "t6",
+      "label": "F2.d",
+      "prompt": "Jumat _____________________________________"
+    },
+    {
+      "id": "t7",
+      "label": "F3",
+      "prompt": "Give the most likely Indonesian translations of the following words:"
+    },
+    {
+      "id": "t8",
+      "label": "F3.a",
+      "prompt": "south _____________________________________"
+    },
+    {
+      "id": "t9",
+      "label": "F3.b",
+      "prompt": "said _____________________________________"
+    },
+    {
+      "id": "t10",
+      "label": "F3.c",
+      "prompt": "Wednesday _____________________________________"
+    },
+    {
+      "id": "t11",
+      "label": "F3.d",
+      "prompt": "million _____________________________________"
+    },
+    {
+      "id": "t12",
+      "label": "F4",
+      "prompt": "Do the following capitalized words and phrases refer to persons, locations, or times or dates? Put one check mark for each word or phrase indicating what category it most likely falls into. Persons Locations Times or Dates"
+    },
+    {
+      "id": "t13",
+      "label": "F4.a",
+      "prompt": "Palembang ____ ____ ____"
+    },
+    {
+      "id": "t14",
+      "label": "F4.b",
+      "prompt": "Sabtu ____ ____ ____"
+    },
+    {
+      "id": "t15",
+      "label": "F4.c",
+      "prompt": "Kapoltabes Jambi ____ ____ ____"
+    },
+    {
+      "id": "t16",
+      "label": "F4.d",
+      "prompt": "Minggu dinihari ____ ____ ____"
+    },
+    {
+      "id": "t17",
+      "label": "F4.e",
+      "prompt": "Sungai Maram ____ ____ ____"
+    },
+    {
+      "id": "t18",
+      "label": "F4.f",
+      "prompt": "Syamsuddin ____ ____ ____"
+    },
+    {
+      "id": "t19",
+      "label": "F4.g",
+      "prompt": "Kebun Binatang ____ ____ ____ The articles are on the next page. Tersangka Pencurian Harimau Police arrest poacher for Dibayar Rp18 Juta brutally killing tiger Rabu, 2 September 2009 00:52 WIB | Peristiwa Jon Afrizal, THE JAKARTA POST, Jambi Hukum/Kriminal | Dibaca 683 kali Thu, 09/03/2009 11:28 AM | The Archipelago"
     }
   ],
+  "round": "Problems",
+  "problem_number": "6",
   "pdf_url": "https://olimpicos.net/files/naclo/NACLO_2011_1_Q6.pdf",
   "solution_pdf_url": "https://olimpicos.net/files/naclo/NACLO_2011_1_S6.pdf"
 }

@@ -4,54 +4,130 @@
   "olympiad": "NACLO",
   "year": 2020,
   "language": "Let That Mongo!",
-  "type": "kibuzi",
+  "type": "rosetta",
   "difficulty": "Intermediate",
   "source_url": "https://olimpicos.net/naclo/#2020",
-  "round": "Problems",
-  "problem_number": "1",
-  "intro": "Mongo (also known as Nkundo or Lomongo) is a Bantu language spoken by the Mongo Peoples of the central Democratic Republic of the Congo. Presently, there are around 400,000 native speakers spread out over a large area around the Congo River. Below is a table showing a few verb conjugations in Lomongo. [d͡ʒ] is a consonant pronounced like the [j] in the English word jump. [ŋ] is a consonant pronounced like the [ng] at the end of the English word sing. Imperative            2nd singular          3rd singular           3rd plural            English bota                  oota                  aota                   baota                 ‘beget’ (to give rise to; to bring about) kamba                 okamba                akamba                 bakamba               ‘work’ imed͡ʒa               wimed͡ʒa              imed͡ʒa                bimedʒ͡ a             ‘consent’ usa                   wusa                  usa                    busa                  ‘throw’",
+  "intro": "Mongo (also known as Nkundo or Lomongo) is a Bantu language spoken by the Mongo Peoples of the central Democratic Republic of the Congo. Presently, there are around 400,000 native speakers spread out over a large area around the Congo River. Below is a table showing a few verb conjugations in Lomongo. [d͡ʒ] is a consonant pronounced like the [j] in the English word jump. [ŋ] is a consonant pronounced like the [ng] at the end of the English word sing. Imperative            2nd singular          3rd singular           3rd plural            English bota                  oota                  aota                   baota                 ‘beget’ (to give rise to; to bring about) kamba                 okamba                akamba                 bakamba               ‘work’ imed͡ʒa               wimed͡ʒa              imed͡ʒa                bimedʒ͡ a             ‘consent’ usa                   wusa                  usa                    busa                  ‘throw’ bata                  oata                  aata                   baata                 ‘get’ ɛna                   wɛna                  ɛna                    bɛna                  ‘see’",
   "corpus": {
     "sourceLabel": "Let That Mongo!",
-    "targetLabel": "Translations (Scrambled)",
-    "sourceItems": [
+    "targetLabel": "English / Notes",
+    "entries": [
       {
-        "id": "s-1",
-        "text": "If there are two ___(5)___, in a row, delete ___(6)___."
+        "id": "r-1",
+        "source": "(A) Let That Mongo! (1/3) [5 Points]",
+        "target": ""
       },
       {
-        "id": "s-2",
-        "text": "Delete ___(7)___ when it appears between two ___(8)___."
+        "id": "r-2",
+        "source": "isa                   wisa                  isa                    bisa                  ‘hide’",
+        "target": ""
       },
       {
-        "id": "s-3",
-        "text": "Change ___(9)___ to ___(10)___ when it appears before a ___(11)___."
-      }
-    ],
-    "targetItems": [
-      {
-        "id": "t-1",
-        "label": "A",
-        "text": "Let That Mongo! (1/3) [5 Points]"
+        "id": "r-3",
+        "source": "d͡ʒila                od͡ʒila               ad͡ʒila                bad͡ʒila              ‘wait’",
+        "target": ""
       },
       {
-        "id": "t-2",
-        "label": "A",
-        "text": "Let That Mongo! (2/3)"
+        "id": "r-4",
+        "source": "ina                   wina                  ina                    bina                  ‘hate’",
+        "target": ""
       },
       {
-        "id": "t-3",
-        "label": "A",
-        "text": "Let That Mongo! (3/3)"
+        "id": "r-5",
+        "source": "bina                  oina                  aina                   baina                 ‘dance’",
+        "target": ""
+      },
+      {
+        "id": "r-6",
+        "source": "asa                   wasa                  asa                    basa                  ‘search’",
+        "target": ""
+      },
+      {
+        "id": "r-7",
+        "source": "saŋga                 osaŋga                asaŋga                 basaŋga               ‘say’",
+        "target": ""
       }
     ]
   },
   "tasks": [
     {
       "id": "t1",
+      "label": "A1",
+      "prompt": "Explain how these Mongo verb forms work by filling in the blanks below. Write your answers in the table at the bottom of the page. Each Mongo verb has a root form. The 4 verb forms shown here are formed by adding a prefix before the root form. The prefix for the imperative form is ___(1)___, the prefix for the 2nd singular form is ___(2)___, the prefix for the 3rd singular form is ___(3)___, and the prefix for the 3rd plural form is ___(4)___. (Note that some of these prefixes may be empty; to note this, write the symbol Ø-)."
+    },
+    {
+      "id": "t2",
+      "label": "A1.1",
+      "prompt": "If there are two ___(5)___, in a row, delete ___(6)___."
+    },
+    {
+      "id": "t3",
+      "label": "A1.2",
+      "prompt": "Delete ___(7)___ when it appears between two ___(8)___."
+    },
+    {
+      "id": "t4",
+      "label": "A1.3",
+      "prompt": "Change ___(9)___ to ___(10)___ when it appears before a ___(11)___. There is one final wrinkle: the order that these rules are applied in matters. The rules must be applied in this order: First apply rule ___(12)___, then rule ___(13)___, then rule ___(14)___."
+    },
+    {
+      "id": "t5",
       "label": "1",
-      "prompt": "Solve the tasks in the Official Problem PDF and record your rules and translations here."
+      "prompt": "(8)"
+    },
+    {
+      "id": "t6",
+      "label": "2",
+      "prompt": "(9)"
+    },
+    {
+      "id": "t7",
+      "label": "3",
+      "prompt": "(10)"
+    },
+    {
+      "id": "t8",
+      "label": "4",
+      "prompt": "(11)"
+    },
+    {
+      "id": "t9",
+      "label": "5",
+      "prompt": "(12)"
+    },
+    {
+      "id": "t10",
+      "label": "6",
+      "prompt": "(13)"
+    },
+    {
+      "id": "t11",
+      "label": "7",
+      "prompt": "(14)"
+    },
+    {
+      "id": "t12",
+      "label": "A2",
+      "prompt": "Fill in the blanks (1-19) in the table below. Imperative 2nd singular 3rd singular 3rd plural English bakisa (1) (2) (3) ‘add’"
+    },
+    {
+      "id": "t13",
+      "label": "4",
+      "prompt": "wanda (5) (6) ‘begin’ solola (7) (8) basolola ‘chat’ ponama (9) aponama (10) ‘elect’"
+    },
+    {
+      "id": "t14",
+      "label": "11",
+      "prompt": "oowa (12) (13) ‘cure’"
+    },
+    {
+      "id": "t15",
+      "label": "14",
+      "prompt": "(15) aalusa (16) ‘turn’ loŋga (17) (18) (19) ‘win’"
     }
   ],
+  "round": "Problems",
+  "problem_number": "1",
   "pdf_url": "https://olimpicos.net/files/naclo/NACLO_2020_1_Q1.pdf",
   "solution_pdf_url": "https://olimpicos.net/files/naclo/NACLO_2020_1_S1.pdf"
 }

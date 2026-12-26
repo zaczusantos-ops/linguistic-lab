@@ -7,8 +7,6 @@
   "type": "rosetta",
   "difficulty": "Advanced",
   "source_url": "https://olimpicos.net/plo/#2014",
-  "round": "Junior and Senior",
-  "problem_number": "2",
   "intro": "Problem #4: Telling Time in Swahili (15 marks) Here are eight time expressions in English and their unordered Swahili translations.",
   "corpus": {
     "sourceLabel": "Making Sense of Turkish Words",
@@ -60,9 +58,31 @@
     {
       "id": "t1",
       "label": "1",
-      "prompt": "Assignment 1: Match the translations. Justify your solution. Assignment 2: Translate the following Swahili times into English. jumatano, saa moja na robu asubuhi;               jumapili, saa nne na nusu asubuhi Assignment 3: Translate the following English times into Swahili Monday, 12:15 am;        Monday, 10:00 pm The Swahili language, or Kiswahili, is a Bantu language spoken by various communities inhabiting Tanzania, Kenya, Uganda, Rwanda, Burundi, Mozambique and the Democratic Republic of C"
+      "prompt": "Assignment 1: Match the translations. Justify your solution."
+    },
+    {
+      "id": "t2",
+      "label": "2",
+      "prompt": "Assignment 2: Translate the following Swahili times into English. jumatano, saa moja na robu asubuhi; jumapili, saa nne na nusu asubuhi"
+    },
+    {
+      "id": "t3",
+      "label": "3",
+      "prompt": "Assignment 3: Translate the following English times into Swahili Monday, 12:15 am; Monday, 10:00 pm The Swahili language, or Kiswahili, is a Bantu language spoken by various communities inhabiting Tanzania, Kenya, Uganda, Rwanda, Burundi, Mozambique and the Democratic Republic of Congo. Around five million people speak Swahili as their mother tongue. – Nilai Sarda Problem #5: Making Sense of Turkish Words (20 marks) Given below are some words in Turkish and their English translations, in no particular order."
+    },
+    {
+      "id": "t4",
+      "label": "1",
+      "prompt": "Assignment 1: Match the Turkish words with their English translations."
+    },
+    {
+      "id": "t5",
+      "label": "2",
+      "prompt": "Assignment 2: Translate the following words into Turkish: observation, child, the state of being a singer, spectacles, Friday Hint: Read all parts of the question carefully, before working out the solution. Turkish belongs to the Turkic language family. It is spoken in Turkey and within smaller communities in many other countries. It is the mother tongue of more than 63 million people. g, d, p, t, c, s, z, m, k, l, ş, ç denote consonants, and ö, e, i, ü, a are vowels."
     }
   ],
+  "round": "Junior and Senior",
+  "problem_number": "2",
   "pdf_url": "https://olimpicos.net/files/plo/PLO_2014_Q2.pdf",
   "solution_pdf_url": "https://olimpicos.net/files/plo/PLO_2014_S2.pdf"
 }

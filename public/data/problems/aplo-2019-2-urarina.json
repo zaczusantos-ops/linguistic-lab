@@ -7,9 +7,7 @@
   "type": "rosetta",
   "difficulty": "Advanced",
   "source_url": "https://olimpicos.net/aplo/#2019",
-  "round": "Problems",
-  "problem_number": "2",
-  "intro": "First Asia Paciﬁc Linguistics Olympiad (2019).\n\nProblem 2 (20 points). Here is a family tree of an Urarina family. Given below are some sentences in Urarina and their English translations.\n\nEba           Manoel             Marja         Hwãa                      marriage\n\nchild siblings Female            Male       Marata         Fwaboro          Aladino A new family tree is provided. Fill in the blanks. Provide all possible answers for blanks 4–6.",
+  "intro": "First Asia Paciﬁc Linguistics Olympiad (2019).\n\nProblem 2 (20 points). Here is a family tree of an Urarina family. Given below are some sentences in Urarina and their English translations.\n\nEba           Manoel             Marja         Hwãa                      marriage\n\nchild siblings Female            Male       Marata         Fwaboro          Aladino",
   "corpus": {
     "sourceLabel": "Urarina",
     "targetLabel": "English / Gloss",
@@ -113,181 +111,6 @@
         "id": "r-20",
         "source": "Kuretiahei",
         "target": "You(sg) were buying it."
-      },
-      {
-        "id": "r-21",
-        "source": "Manoel",
-        "target": "Hwãa"
-      },
-      {
-        "id": "r-22",
-        "source": "Ta esenetaane",
-        "target": "Didn’t he/she believe him/her?"
-      },
-      {
-        "id": "r-23",
-        "source": "Manoel",
-        "target": "Tɕũki"
-      },
-      {
-        "id": "r-24",
-        "source": "Dʒesenetaatɕe",
-        "target": "He/She believed you(sg)."
-      },
-      {
-        "id": "r-25",
-        "source": "Manoel",
-        "target": "Lomaj"
-      },
-      {
-        "id": "r-26",
-        "source": "Kabesiatɕe",
-        "target": "He/She had ﬁnished telling (it) to me."
-      },
-      {
-        "id": "r-27",
-        "source": "Marata",
-        "target": "Lomaj"
-      },
-      {
-        "id": "r-28",
-        "source": "Dʒariahia katɕa",
-        "target": "The man was looking for you(sg)."
-      },
-      {
-        "id": "r-29",
-        "source": "Marata",
-        "target": "Fwerisi"
-      },
-      {
-        "id": "r-30",
-        "source": "Kesenetaitɕe",
-        "target": "You(sg) believed me."
-      },
-      {
-        "id": "r-31",
-        "source": "Marja",
-        "target": "Isabeli"
-      },
-      {
-        "id": "r-32",
-        "source": "Kuretesia etoe",
-        "target": "The owl monkey had ﬁnished buying it."
-      },
-      {
-        "id": "r-33",
-        "source": "Tɕũki",
-        "target": "Hwãa"
-      },
-      {
-        "id": "r-34",
-        "source": "Itakahia",
-        "target": "He/She was meeting you(sg)."
-      },
-      {
-        "id": "r-35",
-        "source": "Manoel",
-        "target": "Marja"
-      },
-      {
-        "id": "r-36",
-        "source": "Hwãa",
-        "target": "Isabeli"
-      },
-      {
-        "id": "r-37",
-        "source": "Speaker",
-        "target": "Listener"
-      },
-      {
-        "id": "r-38",
-        "source": "Urarina",
-        "target": "English translation"
-      },
-      {
-        "id": "r-39",
-        "source": "Eba",
-        "target": "Fwerisi"
-      },
-      {
-        "id": "r-40",
-        "source": "Kabiatɕe kati",
-        "target": "1"
-      },
-      {
-        "id": "r-41",
-        "source": "Hwãa",
-        "target": "Eba"
-      },
-      {
-        "id": "r-42",
-        "source": "Eene takahiatɕena etoe",
-        "target": "2"
-      },
-      {
-        "id": "r-43",
-        "source": "Lomaj",
-        "target": "Marata"
-      },
-      {
-        "id": "r-44",
-        "source": "Ta katɕa arisiane",
-        "target": "3"
-      },
-      {
-        "id": "r-45",
-        "source": "Marja",
-        "target": "4"
-      },
-      {
-        "id": "r-46",
-        "source": "Ta itiatɕene eene",
-        "target": "Didn’t the woman give (it) to you(sg)?"
-      },
-      {
-        "id": "r-47",
-        "source": "Eba",
-        "target": "5"
-      },
-      {
-        "id": "r-48",
-        "source": "Etoe bahaa katɕa",
-        "target": "The man asked the owl monkey."
-      },
-      {
-        "id": "r-49",
-        "source": "Hwãa",
-        "target": "6"
-      },
-      {
-        "id": "r-50",
-        "source": "Kabesiana",
-        "target": "Had he/she ﬁnished telling (it) to me?"
-      },
-      {
-        "id": "r-51",
-        "source": "Fwaboro",
-        "target": "Isabeli"
-      },
-      {
-        "id": "r-52",
-        "source": "7",
-        "target": "Was he/she buying the owl monkey?"
-      },
-      {
-        "id": "r-53",
-        "source": "Hwãa",
-        "target": "Marata"
-      },
-      {
-        "id": "r-54",
-        "source": "8",
-        "target": "The dark capuchin monkey believed you(sg)."
-      },
-      {
-        "id": "r-55",
-        "source": "Fwerisi",
-        "target": "Hwãa"
       }
     ]
   },
@@ -295,9 +118,11 @@
     {
       "id": "t1",
       "label": "1",
-      "prompt": "Solve the tasks in the Official Problem PDF and record your rules and translations here."
+      "prompt": "Manoel Hwãa Ta esenetaane Didn’t he/she believe him/her? Manoel Tɕũki Dʒesenetaatɕe He/She believed you(sg). Manoel Lomaj Kabesiatɕe He/She had ﬁnished telling (it) to me. Marata Lomaj Dʒariahia katɕa The man was looking for you(sg). Marata Fwerisi Kesenetaitɕe You(sg) believed me. Marja Isabeli Kuretesia etoe The owl monkey had ﬁnished buying it."
     }
   ],
+  "round": "Problems",
+  "problem_number": "2",
   "pdf_url": "https://olimpicos.net/files/aplo/APLO_2019_Q2.pdf",
   "solution_pdf_url": "https://olimpicos.net/files/aplo/APLO_2019_S2.pdf"
 }

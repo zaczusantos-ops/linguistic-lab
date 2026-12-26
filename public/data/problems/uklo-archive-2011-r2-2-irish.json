@@ -1,0 +1,202 @@
+{
+  "id": "uklo-archive-2011-r2-2-irish",
+  "title": "Irish",
+  "olympiad": "UKLO",
+  "year": 2011,
+  "language": "Irish",
+  "type": "numerals",
+  "difficulty": "Olympiad",
+  "source_url": "https://www.uklo.org/past-exam-papers/",
+  "intro": "2011 R2\n\nIrish, also known as Erse, Gaeilge, or Irish Gaelic, is spoken by approximately 260,000 people in Ireland. It is a Celtic language, distantly related to English. Below are some number phrases in Irish and their English equivalents:\n\nLanguage family: Indo-European, Celtic | Author: Tom Payne | UKLO official level/mean score: Round 2 [No Data]",
+  "corpus": {
+    "kind": "list",
+    "entries": [
+      {
+        "id": "n-1",
+        "expression": "garra amháin = 1 garden"
+      },
+      {
+        "id": "n-2",
+        "expression": "gasúr déag = 11 boys"
+      },
+      {
+        "id": "n-3",
+        "expression": "ocht mballa is dhá fichid = 48 walls"
+      },
+      {
+        "id": "n-4",
+        "expression": "dhá gharra déag is ceithre fichid = 92 gardens"
+      },
+      {
+        "id": "n-5",
+        "expression": "trí bhád = 3 boats"
+      },
+      {
+        "id": "n-6",
+        "expression": "seacht ndoras déag = 17 doors"
+      },
+      {
+        "id": "n-7",
+        "expression": "seacht mbád déag is dhá fichid = 57 boats"
+      },
+      {
+        "id": "n-8",
+        "expression": "naoi nduine déag is fiche = 39 people"
+      },
+      {
+        "id": "n-9",
+        "expression": "ceithre fichid doras = 80 doors"
+      },
+      {
+        "id": "n-10",
+        "expression": "cúig bhalla = 5 walls"
+      },
+      {
+        "id": "n-11",
+        "expression": "sé ghasúr is trí fichid = 66 boys"
+      },
+      {
+        "id": "n-12",
+        "expression": "deich mbád = 10 boats"
+      },
+      {
+        "id": "n-13",
+        "expression": "sé dhuine = 6 people"
+      },
+      {
+        "id": "n-14",
+        "expression": "trí dhoras is dhá fichid = 43 doors"
+      },
+      {
+        "id": "n-15",
+        "expression": "garra is ceithre fichid = 81 gardens"
+      }
+    ]
+  },
+  "tasks": [
+    {
+      "id": "t1",
+      "label": "2.1",
+      "prompt": "Translate the following phrases into English:"
+    },
+    {
+      "id": "t2",
+      "label": "a",
+      "prompt": "naoi mbád déag is ceithre fichid"
+    },
+    {
+      "id": "t3",
+      "label": "b",
+      "prompt": "sé dhuine déag"
+    },
+    {
+      "id": "t4",
+      "label": "c",
+      "prompt": "naoi nduine"
+    },
+    {
+      "id": "t5",
+      "label": "d",
+      "prompt": "fiche gasúr"
+    },
+    {
+      "id": "t6",
+      "label": "e",
+      "prompt": "garra déag is fiche"
+    },
+    {
+      "id": "t7",
+      "label": "2.2",
+      "prompt": "Translate the following phrases into Irish:"
+    },
+    {
+      "id": "t8",
+      "label": "a",
+      "prompt": "2 boys"
+    },
+    {
+      "id": "t9",
+      "label": "b",
+      "prompt": "38 walls"
+    },
+    {
+      "id": "t10",
+      "label": "c",
+      "prompt": "14 walls"
+    },
+    {
+      "id": "t11",
+      "label": "d",
+      "prompt": "71 doors"
+    },
+    {
+      "id": "t12",
+      "label": "e",
+      "prompt": "21 boats"
+    },
+    {
+      "id": "t13",
+      "label": "f",
+      "prompt": "90 people 2011 R2"
+    },
+    {
+      "id": "t14",
+      "label": "1",
+      "prompt": "Counting in Irish (11 marks) 2.1 a. b. c. d. e. 2.2 a. b. c. d. e. f. 2011 R2"
+    },
+    {
+      "id": "t15",
+      "label": "2",
+      "prompt": "Counting in Irish (11 marks) 2.1 a. 99 boats @1"
+    },
+    {
+      "id": "t16",
+      "label": "b",
+      "prompt": "16 people"
+    },
+    {
+      "id": "t17",
+      "label": "c",
+      "prompt": "9 people"
+    },
+    {
+      "id": "t18",
+      "label": "d",
+      "prompt": "20 boys"
+    },
+    {
+      "id": "t19",
+      "label": "e",
+      "prompt": "31 gardens 2.2 a. dhá ghasúr"
+    },
+    {
+      "id": "t20",
+      "label": "b",
+      "prompt": "ocht mballa déag is fiche"
+    },
+    {
+      "id": "t21",
+      "label": "c",
+      "prompt": "ceithre bhalla déag"
+    },
+    {
+      "id": "t22",
+      "label": "d",
+      "prompt": "doras déag is trí fichid"
+    },
+    {
+      "id": "t23",
+      "label": "e",
+      "prompt": "bád is fiche"
+    },
+    {
+      "id": "t24",
+      "label": "f",
+      "prompt": "deich nduine is ceithre fichid"
+    }
+  ],
+  "round": "R2 · Round 2",
+  "problem_number": "2",
+  "pdf_url": "https://www.uklo.org/wp-content/uploads/2022/09/2011r2.2-Irish.pdf",
+  "solution_pdf_url": "https://www.uklo.org/wp-content/uploads/2022/09/2011r2.2-Irish.pdf"
+}

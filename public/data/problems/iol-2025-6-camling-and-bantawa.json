@@ -7,8 +7,6 @@
   "type": "rosetta",
   "difficulty": "Olympiad",
   "source_url": "https://olimpicos.net/iol/#2025",
-  "round": "Team Contest",
-  "problem_number": "6",
   "intro": "Taipei (Taiwan), 20–27 July 2025 Team Contest Problem\n\nThis problem looks at a few languages spoken in eastern Nepal belonging to the Kiranti branch of the Sino-Tibetan family. As part of the same language family, Kiranti languages are distantly related to the Chinese languages, as can be seen by comparing the following Athpare (Kiranti) words with their Mandarin, Cantonese and Hokkien (Chinese) cognates: Athpare    sima         to die                   Mandarin     si3         to die Athpare    sepma        to kill                  Cantonese    saat3       to kill Athpare    khomma       to look for, to search   Hokkien      khòaⁿ       to see, look at, watch In Kiranti languages, personal pronouns can refer to one person (singular: ⃝sg ), two people (dual: ⃝du ) or more than two people (plural: ⃝pl ). They also distinguish between ‘us, including you’ (in- clusive “we”: we+ ) and ‘us, not including you’ (exclusive “we”: we− ); for example, we+du = ‘I + yousg ’. They do not distinguish pronouns on the basis of gender, so for the sake of simplicity, feminine forms (she, her) are used throughout this problem. The verbs in Kiranti languages change depending on the subject and object of the action, but one verbform can often be used for more than one subject-object pair. This can be seen in the following sets of examples in Athpare. The verbs are given in bold.",
   "corpus": {
     "sourceLabel": "Camling and Bantawa",
@@ -36,6 +34,11 @@
       },
       {
         "id": "r-5",
+        "source": "!",
+        "target": "Athpare is spoken by approx. 5000 people in a number of villages in the Dhankuta district of"
+      },
+      {
+        "id": "r-6",
         "source": "\u001b",
         "target": "-"
       }
@@ -44,105 +47,187 @@
   "tasks": [
     {
       "id": "t1",
-      "label": "1",
-      "prompt": "Match the verbs with their translations."
+      "label": "I.",
+      "prompt": "Camling The Camling language (or Chamling) is a Kiranti language spoken by approx. 80,000 people, centred around the Khotang district. c = ts in cats. ə = a in about. h indicates aspiration of the preceding consonant. ng = ng in sing. y = y in yacht. ˜ indicates nasalisation of a vowel."
     },
     {
       "id": "t2",
-      "label": "1",
-      "prompt": "takhisika               3. lodace                   5. khisunga                   7. khisumke"
+      "label": "I..a",
+      "prompt": "Below are some verbs in the North-West dialect of Camling and their English translations. The verbs and translations are split into groups of 8, with the translations in a random order within each group."
     },
     {
       "id": "t3",
-      "label": "2",
-      "prompt": "palodunga               4. tyoku                    6. lodumka                    8. talodə̃i"
+      "label": "3",
+      "prompt": "Match the verbs with their translations."
     },
     {
       "id": "t4",
-      "label": "A",
-      "prompt": "we− pl will comb her                                  E. she saw her"
+      "label": "I..1",
+      "prompt": "takhisika"
     },
     {
       "id": "t5",
-      "label": "B",
-      "prompt": "we+ du will tell her/themdu/pl"
+      "label": "I..3",
+      "prompt": "lodace"
     },
     {
       "id": "t6",
-      "label": "F",
-      "prompt": "yousg combed us−   pl"
+      "label": "I..5",
+      "prompt": "khisunga"
     },
     {
       "id": "t7",
-      "label": "C",
-      "prompt": "I combed her                                        G. yousg/du/pl will tell me"
+      "label": "I..7",
+      "prompt": "khisumke"
     },
     {
       "id": "t8",
-      "label": "D",
-      "prompt": "she/theydu/pl told me                               H. we−du told her"
+      "label": "I..2",
+      "prompt": "palodunga"
     },
     {
       "id": "t9",
-      "label": "9",
-      "prompt": "taprata                 11. takhatine               13. khicka                    15. ryunga"
+      "label": "I..4",
+      "prompt": "tyoku"
     },
     {
       "id": "t10",
-      "label": "10",
-      "prompt": "mirie                   12. khice                   14. prataci                   16. dungi"
+      "label": "I..6",
+      "prompt": "lodumka"
     },
     {
       "id": "t11",
-      "label": "I",
-      "prompt": "we+ pl drank                                         L. youpl will go"
+      "label": "I..8",
+      "prompt": "talodə̃i"
     },
     {
       "id": "t12",
-      "label": "J",
-      "prompt": "we+                                                 M. yousg shouted du will quarrel; theydu will quarrel                                 N. we− du quarrelled"
+      "label": "I..A",
+      "prompt": "we− pl will comb her E. she saw her"
     },
     {
       "id": "t13",
-      "label": "K",
-      "prompt": "we+du shouted;"
+      "label": "I..B",
+      "prompt": "we+ du will tell her/themdu/pl"
     },
     {
       "id": "t14",
-      "label": "O",
-      "prompt": "theypl will laugh theydu shouted                                      P. I laughed"
+      "label": "I..F",
+      "prompt": "yousg combed us− pl"
     },
     {
       "id": "t15",
-      "label": "17",
-      "prompt": "taidunga                19. taidaci                 21. paidunga                  23. idacka"
+      "label": "I..C",
+      "prompt": "I combed her G. yousg/du/pl will tell me"
     },
     {
       "id": "t16",
-      "label": "18",
-      "prompt": "paidacka                20. idunga                  22. idaci                     24. paidaci"
+      "label": "I..D",
+      "prompt": "she/theydu/pl told me H. we−du told her"
     },
     {
       "id": "t17",
-      "label": "Q",
-      "prompt": "I gave her                                          T. she/theydu/pl gave me"
+      "label": "I..9",
+      "prompt": "taprata"
     },
     {
       "id": "t18",
-      "label": "R",
-      "prompt": "she/theydu/pl gave youdu ;                          U. she/theydu/pl gave us− du youdu gave her/themdu/pl                            V. yousg/du/pl gave me"
+      "label": "I..11",
+      "prompt": "takhatine"
     },
     {
       "id": "t19",
-      "label": "S",
-      "prompt": "theydu gave her/themdu/pl ;                        W. we+du gave her/themdu/pl she/theydu/pl gave us+ du                            X. we− du gave her/themdu/pl Team Contest Problem"
+      "label": "I..13",
+      "prompt": "khicka"
     },
     {
       "id": "t20",
-      "label": "25",
-      "prompt": "seine                     27. khinane                29. khõna                    31. tõne"
+      "label": "I..15",
+      "prompt": "ryunga"
+    },
+    {
+      "id": "t21",
+      "label": "I..10",
+      "prompt": "mirie"
+    },
+    {
+      "id": "t22",
+      "label": "I..12",
+      "prompt": "khice"
+    },
+    {
+      "id": "t23",
+      "label": "I..14",
+      "prompt": "prataci"
+    },
+    {
+      "id": "t24",
+      "label": "I..16",
+      "prompt": "dungi"
+    },
+    {
+      "id": "t25",
+      "label": "I..I",
+      "prompt": "we+ pl drank L. youpl will go"
+    },
+    {
+      "id": "t26",
+      "label": "I..J",
+      "prompt": "we+ M. yousg shouted du will quarrel; theydu will quarrel N. we− du quarrelled"
+    },
+    {
+      "id": "t27",
+      "label": "I..K",
+      "prompt": "we+du shouted;"
+    },
+    {
+      "id": "t28",
+      "label": "I..O",
+      "prompt": "theypl will laugh theydu shouted P. I laughed"
+    },
+    {
+      "id": "t29",
+      "label": "I..17",
+      "prompt": "taidunga"
+    },
+    {
+      "id": "t30",
+      "label": "I..19",
+      "prompt": "taidaci"
+    },
+    {
+      "id": "t31",
+      "label": "I..21",
+      "prompt": "paidunga"
+    },
+    {
+      "id": "t32",
+      "label": "I..23",
+      "prompt": "idacka"
+    },
+    {
+      "id": "t33",
+      "label": "I..18",
+      "prompt": "paidacka"
+    },
+    {
+      "id": "t34",
+      "label": "I..20",
+      "prompt": "idunga"
+    },
+    {
+      "id": "t35",
+      "label": "I..22",
+      "prompt": "idaci"
+    },
+    {
+      "id": "t36",
+      "label": "I..24",
+      "prompt": "paidaci"
     }
   ],
+  "round": "Team Contest",
+  "problem_number": "6",
   "pdf_url": "https://olimpicos.net/files/iol/IOL_2025_Q6.pdf",
   "solution_pdf_url": "https://olimpicos.net/files/iol/IOL_2025_S6.pdf"
 }

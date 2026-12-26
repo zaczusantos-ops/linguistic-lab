@@ -7,8 +7,6 @@
   "type": "rosetta",
   "difficulty": "Intermediate",
   "source_url": "https://olimpicos.net/naclo/#2007",
-  "round": "Problems",
-  "problem_number": "4",
   "intro": "( 20 points )\n\n)               &               1         '              %               )   \" H                 8                  %          1      *)              0   + )         - ' 2 \"                          )          %           \"       $             ) 1         \"        )                         1         *)              )                8 !                          &                      %         % \") $                  (           $ %            &                     6                                          0           % $ &     -                                   &      -                 8 & 0          /       2              0      /      2",
   "corpus": {
     "sourceLabel": "Hmong",
@@ -104,10 +102,37 @@
   "tasks": [
     {
       "id": "t1",
-      "label": "1",
-      "prompt": "Solve the tasks in the Official Problem PDF and record your rules and translations here."
+      "label": "10",
+      "prompt": "lobster"
+    },
+    {
+      "id": "t2",
+      "label": "14",
+      "prompt": "li cas             how?"
+    },
+    {
+      "id": "t3",
+      "label": "11",
+      "prompt": "speak"
+    },
+    {
+      "id": "t4",
+      "label": "15",
+      "prompt": "neeg ntse          smart, wise"
+    },
+    {
+      "id": "t5",
+      "label": "12",
+      "prompt": "dizzy"
+    },
+    {
+      "id": "t6",
+      "label": "16",
+      "prompt": "yawg               grandfather"
     }
   ],
+  "round": "Problems",
+  "problem_number": "4",
   "pdf_url": "https://olimpicos.net/files/naclo/NACLO_2007_Q4.pdf",
   "solution_pdf_url": "https://olimpicos.net/files/naclo/NACLO_2007_S4.pdf"
 }

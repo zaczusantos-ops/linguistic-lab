@@ -1,0 +1,32 @@
+{
+  "id": "uklo-archive-2011-r1-7-english-braille",
+  "title": "English Braille",
+  "olympiad": "UKLO",
+  "year": 2011,
+  "language": "English Braille",
+  "type": "kibuzi",
+  "difficulty": "Advanced",
+  "source_url": "https://www.uklo.org/past-exam-papers/",
+  "intro": "2011\n\nQuestion 7 The War of the Dots (15 marks) Before the Braille tactile writing system was well-established throughout the English- speaking world, the New York Point system was widely used in American blind education. New York Point was developed in the 1860s by William Bell Walt for the New York Institute for the Blind, and was intended to fix the shortcomings he perceived in the French and English Braille standards.\n\nThe next six decades in blind education became known as the War of the Dots, as bitter feuds developed between proponents of this homegrown system and more international Braille-based systems. New York Point finally met its end after a series of public hearings convinced educational authorities that there should be a single standard for the entire English-speaking world.\n\nExperts from both sides weighed in on the systems’ merits. The proponents of New York Point argued that allowing letters to vary in size (from a 2x1 grid to a 2x4 grid, rather than a fixed 3x2 grid) allowed the most frequent letters to use fewer columns, resulting in space (and cost!) savings when publishing texts for the blind. For example, consider the number of dots needed to write the following names in each system:\n\nThey also pointed out that New York Point had a distinct series of capital letters, whereas Braille only had a “capital” punctuation mark.\n\nOn the Braille side, experts such as Helen Keller wrote that the New York Point capitalization system was unintuitive and confusing (“I have often mistaken D for j, I for b and Y for double o in signatures, and I waste time looking at initial letters over and over again”), and that using Braille allowed her to correspond with blind people from all over the world.\n\nLanguage family: Indo-European, Germanic | Author: Patrick Littell | UKLO official level/mean score: Advanced_ [No Data]",
+  "corpus": {
+    "sourceLabel": "English Braille",
+    "targetLabel": "Translations (Scrambled)",
+    "sourceItems": [],
+    "targetItems": []
+  },
+  "tasks": [
+    {
+      "id": "t1",
+      "label": "1",
+      "prompt": "example, consider the number of dots needed to write the following names in each"
+    }
+  ],
+  "round": "R1 · Advanced",
+  "problem_number": "7",
+  "pdf_url": "https://www.uklo.org/wp-content/uploads/2022/09/2011.7-English-Braille.pdf",
+  "solution_pdf_url": "https://www.uklo.org/wp-content/uploads/2022/09/2011.7-English-Braille.pdf",
+  "solution": {
+    "notes": "7.1. (6 marks) The following words in New York Point represent (in no particular\norder) the names Ashley, Barb, Carl, Dave, Elena, Fred, Gerald, Heather, Ivan, Jack,\nKathy, and Lisa. Which is which? Use the table in the answer sheet to show the\nanswer.\n\n\n\n\n7.2. (9 marks) How would you write the following names in New York Point? Use the\ndot-grids in the answer sheet.\n\na.     Billy\n\nb.    Ethan\n\nc.    Iggie\n\nd.    Orson\n\ne.    Sasha\n\nf.     Tim\n\n\n\n\n                                                                                       2\n\nQuestion 7 The War of the Dots (15 marks)\n\n 7.1   Ashley         Barb              Carl     Dave\n\n\n       Elena          Fred              Gerald   Heather\n\n\n       Ivan           Jack              Kathy    Lisa\n\n\n 7.2\n       a. Billy\n\n       b. Ethan\n\n       c. Iggie\n\n       d. Orson\n\n       e. Sasha\n\n       f. Tim\n\n\n\n\n                                                           3\n\nSolutions\n\nQuestion 7 The War of the Dots (15 marks)\n\n 7.1   Ashley         Barb               Carl               Dave            @0.5\n       k              j                  d                  l\n       Elena          Fred               Gerald             Heather\n       b              h                  f                  i\n       Ivan           Jack               Kathy              Lisa\n       c              e                  a                  g\n 7.2\n       a. Billy                                                             1\n\n       b. Ethan                                                             1\n\n       c. Iggie                                                             1\n\n       d. Orson                                                             2\n\n       e. Sasha                                                             2\n\n       f. Tim                                                               2\n\n\n\n                      Accept dots starting in any column within the 2x4\n                      block.\n                      In d-f, give 1 for correct initial letter and 1 for\n                      remaining letters if they are all correct\n\n\n\n\n                                                                                4",
+    "answers": {}
+  }
+}

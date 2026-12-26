@@ -4,40 +4,67 @@
   "olympiad": "IOL",
   "year": 2022,
   "language": "Ubykh",
-  "type": "rosetta",
+  "type": "phonology",
   "difficulty": "Olympiad",
   "source_url": "https://olimpicos.net/iol/#2022",
-  "round": "Individual Contest",
-  "problem_number": "1",
-  "intro": "Problem 1 (20 points). Here are some forms of the Ubykh verb ‘to give’ and their English translations: (a) The last of the nine forms above can actually be translated into English in two ways. What is its other translation? △ people spoke it in the area of the present-day city of Sochi, Russia. Tevfik Esenç, who was considered the last fully proficient native speaker of Ubykh, died in Turkey in 1992. Individual Contest Problems",
+  "intro": "Problem 1 (20 points). Here are some forms of the Ubykh verb ‘to give’ and their English translations: (a) The last of the nine forms above can actually be translated into English in two ways.",
   "corpus": {
-    "sourceLabel": "Ubykh",
-    "targetLabel": "English / Gloss",
+    "formALabel": "Form A",
+    "formBLabel": "Form B",
     "entries": [
       {
-        "id": "r-1",
-        "source": "(b) Translate into English:",
-        "target": "(c) Translate into Ubykh:"
+        "id": "p-1",
+        "formA": "wəšʼtʷən",
+        "formB": "—",
+        "gloss": "we give yousg to him"
       },
       {
-        "id": "r-2",
-        "source": "16.",
-        "target": "we give yousg to them"
+        "id": "p-2",
+        "formA": "sawtʷən",
+        "formB": "—",
+        "gloss": "yousg give me to them"
       },
       {
-        "id": "r-3",
-        "source": "17.",
-        "target": "he gives them to us"
+        "id": "p-3",
+        "formA": "awəstʷan",
+        "formB": "—",
+        "gloss": "I give them to yousg"
       },
       {
-        "id": "r-4",
-        "source": "!",
-        "target": "Ubykh belongs to the Abkhaz–Adyghe family. Until 1864, several tens of thousands of"
+        "id": "p-4",
+        "formA": "wəsənatʷən",
+        "formB": "—",
+        "gloss": "they give yousg to me"
       },
       {
-        "id": "r-5",
-        "source": "ə is a vowel; šʼ, ŝʷ, tʷ are consonants.",
-        "target": "—Peter Arkadiev"
+        "id": "p-5",
+        "formA": "ŝʷəstʷan",
+        "formB": "—",
+        "gloss": "I give youpl to him"
+      },
+      {
+        "id": "p-6",
+        "formA": "šʼantʷan",
+        "formB": "—",
+        "gloss": "he gives us to them"
+      },
+      {
+        "id": "p-7",
+        "formA": "awəšʼtʷən",
+        "formB": "—",
+        "gloss": "we give him to yousg"
+      },
+      {
+        "id": "p-8",
+        "formA": "səŝʷəntʷan",
+        "formB": "—",
+        "gloss": "he gives me to youpl"
+      },
+      {
+        "id": "p-9",
+        "formA": "aŝʷəstʷan",
+        "formB": "—",
+        "gloss": "I give him to youpl"
       }
     ]
   },
@@ -45,9 +72,61 @@
     {
       "id": "t1",
       "label": "1",
-      "prompt": "Solve the tasks in the Official Problem PDF and record your rules and translations here."
+      "prompt": "What is its other translation?"
+    },
+    {
+      "id": "t2",
+      "label": "b",
+      "prompt": "Translate into English:"
+    },
+    {
+      "id": "t3",
+      "label": "c",
+      "prompt": "Translate into Ubykh:"
+    },
+    {
+      "id": "t4",
+      "label": "10",
+      "prompt": "ašʼəntʷən"
+    },
+    {
+      "id": "t5",
+      "label": "13",
+      "prompt": "they give youpl to me"
+    },
+    {
+      "id": "t6",
+      "label": "11",
+      "prompt": "səŝʷtʷan"
+    },
+    {
+      "id": "t7",
+      "label": "14",
+      "prompt": "youpl give him to me"
+    },
+    {
+      "id": "t8",
+      "label": "12",
+      "prompt": "šʼəwənatʷan"
+    },
+    {
+      "id": "t9",
+      "label": "15",
+      "prompt": "yousg give us to him"
+    },
+    {
+      "id": "t10",
+      "label": "16",
+      "prompt": "we give yousg to them"
+    },
+    {
+      "id": "t11",
+      "label": "17",
+      "prompt": "he gives them to us"
     }
   ],
+  "round": "Individual Contest",
+  "problem_number": "1",
   "pdf_url": "https://olimpicos.net/files/iol/IOL_2022_Q1-5.pdf",
   "solution_pdf_url": "https://olimpicos.net/files/iol/IOL_2022_S1-5.pdf"
 }

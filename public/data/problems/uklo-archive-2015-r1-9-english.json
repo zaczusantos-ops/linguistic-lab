@@ -1,0 +1,152 @@
+{
+  "id": "uklo-archive-2015-r1-9-english",
+  "title": "English",
+  "olympiad": "UKLO",
+  "year": 2015,
+  "language": "English",
+  "type": "rosetta",
+  "difficulty": "Advanced",
+  "source_url": "https://www.uklo.org/past-exam-papers/",
+  "intro": "Advanced level\n\nProblem 9: Zoink! (25 marks) As everyone who needs to buy widgets online knows, the crowd-sourced website Zoink! is the place to go to get real evaluations from real users of real widgets. You might have the most optaxic widget out there, but unless it’s getting reviewed on Zoink! nobody’s going to hear about it.\n\nTo ensure quality, the administrators of Zoink! have to continuously delete reviews written by bots, small software programs that pretend to be human reviewers. The admins can’t read every review personally so they first need to pre-filter obvious rubbish. Thankfully, one common mistake bots make is in using multiple adjectives that describe different degrees of a quality in an improper way. (You can think of the adjectives on a scale of intensity, with different scales for different qualities from low intensity to high intensity.) There are correct and incorrect ways of using such ‘scalar’ adjectives when describing widgets. For example, the phrase:\n\ngood but not great (CORRECT)\n\nis perfectly acceptable and should be marked as such. But this phrase:\n\nfurious but not angry (WRONG)\n\nmakes no sense since furious is stronger than angry and therefore strictly subsumes angry—you can be angry, but not so much as to be furious, but you cannot be furious without being angry. Any review containing this phrase should be thrown away immediately since it definitely came from a bot rather than a human speaker.\n\nThere are also some unclear cases. This phrase:\n\nfurious but not good (MAYBE)\n\nseems odd since it compares two adjectives from different scales (anger and goodness). Such a review should raise a red flag but be inspected more closely before being thrown out.\n\nOh but the sprocket marketplace is incredibly hip and so everyone writes using the latest slang. In order to write filtering software, the Zoink! admins (who are not so hip) first looked at a bunch of snippets from reviews written by real people. Here they are:\n\nAdvanced level\n\nLanguage family: Indo-European, Germanic | Author: Dragomir Radev with Christiane Fellbaum and Jonathan May | UKLO official level/mean score: Advanced_ [39%]",
+  "corpus": {
+    "sourceLabel": "English",
+    "targetLabel": "English / Gloss",
+    "entries": [
+      {
+        "id": "r-1",
+        "source": "nistrotic",
+        "target": "tamacious"
+      },
+      {
+        "id": "r-2",
+        "source": "quarmic",
+        "target": "efrimious"
+      },
+      {
+        "id": "r-3",
+        "source": "fligranish",
+        "target": "efrimious"
+      },
+      {
+        "id": "r-4",
+        "source": "hyxilious",
+        "target": "shtingly"
+      },
+      {
+        "id": "r-5",
+        "source": "6. not just melaxious but",
+        "target": "12. not nistrotic, but just"
+      },
+      {
+        "id": "r-6",
+        "source": "efrimious",
+        "target": "efrimious"
+      },
+      {
+        "id": "r-7",
+        "source": "•",
+        "target": "right, i.e. they might easily have been written by humans"
+      },
+      {
+        "id": "r-8",
+        "source": "•",
+        "target": "wrong, i.e. they must have been written by bots"
+      },
+      {
+        "id": "r-9",
+        "source": "•",
+        "target": "possible, i.e. they might have been written by humans or by bots because they combine"
+      },
+      {
+        "id": "r-10",
+        "source": "A.",
+        "target": "not only hyxilious but quarmic"
+      },
+      {
+        "id": "r-11",
+        "source": "B.",
+        "target": "jaronic but not laxaraptic"
+      },
+      {
+        "id": "r-12",
+        "source": "C.",
+        "target": "cromulent but not nistrotic"
+      },
+      {
+        "id": "r-13",
+        "source": "D.",
+        "target": "not only tamacious, but melaxious"
+      },
+      {
+        "id": "r-14",
+        "source": "E.",
+        "target": "not only shtingly but quarmic"
+      },
+      {
+        "id": "r-15",
+        "source": "F.",
+        "target": "not fligranish, just wilky"
+      },
+      {
+        "id": "r-16",
+        "source": "G.",
+        "target": "optaxic but not hyxilious"
+      },
+      {
+        "id": "r-17",
+        "source": "H.",
+        "target": "cromulent but not jaronic"
+      },
+      {
+        "id": "r-18",
+        "source": "I.",
+        "target": "not just optaxic but nistrotic"
+      }
+    ]
+  },
+  "tasks": [
+    {
+      "id": "t1",
+      "label": "Q.9.1",
+      "prompt": "Classify each of these snippets A-I as right, wrong or possible by writing r, w or p in the answer sheet."
+    },
+    {
+      "id": "t2",
+      "label": "Q.9.2",
+      "prompt": "Justify your answer."
+    },
+    {
+      "id": "t3",
+      "label": "Q.9.3",
+      "prompt": "Find a series of ordinary English adjectives that define more than three degrees of intensity on a single scale. Advanced level"
+    },
+    {
+      "id": "t4",
+      "label": "Q.9.3.9",
+      "prompt": "Zoink! (25 marks)"
+    },
+    {
+      "id": "t5",
+      "label": "Q.9.1",
+      "prompt": "A B C D E F G H I"
+    },
+    {
+      "id": "t6",
+      "label": "Q.9.2",
+      "prompt": "Q.9.2. [continue on next page or on a separate sheet]"
+    },
+    {
+      "id": "t7",
+      "label": "Q.9.3",
+      "prompt": "Q.9.3."
+    }
+  ],
+  "round": "R1 · Advanced",
+  "problem_number": "9",
+  "pdf_url": "https://www.uklo.org/wp-content/uploads/2022/05/2015_9-English.pdf",
+  "solution_pdf_url": "https://www.uklo.org/wp-content/uploads/2022/05/2015_9-English.pdf",
+  "solution": {
+    "notes": "The UK Linguistics Olympiad 2015\n                                  Advanced level\nProblem 9. Zoink! – solution (24 points)\nScoring: (max 24)\n\n    •    9.1: 1 point for each correct answer (max 9)\n    •    9.2: 2 points for each component (1-5) presented both clearly and accurately. 1 for a\n         partially satisfactory treatment. 1 for a general statement of principles, e.g. a description of\n         the processes to be executed. (max 10)\n    •    9.3: 4 points for a convincing series of four degrees; 5 points for one with five degrees (max\n         5) Accept creative suggestions if they’re plausible. (max 5)\n\nQ.9.1\n\n     A           B           C          D           E           F          G           H            I\n\n     p           r           r          w           r           r          w           p            p\n\n\n\nQ.9.2. [for a fuller explanation, see the notes in Appendix B]\n\n    1. Classification of the syntactic patterns in snippets 1-17 in terms of relative strength (x > y or\n       x < y), with clear explanation.\n    2. A full analysis of all snippets 1-17 in terms of the classification in 1.\n    3. Some kind of diagramming notation for strength and network connections, with clear\n       explanation.\n    4. A full analysis of all the adjectives in terms of the notation in 3.\n    5. Application of the analysis in 4 to the new snippets A-I.\n\nQ.9.3.\n\nNB the scale need not be evaluative, e.g. local – regional – national – international – galactic.\n\nThe UK Linguistics Olympiad 2015\n                                 Advanced level\nAppendix B: A guide to Zoink!\nDifferent people will find different routes through this problem, but the following notes present one\nroute which is hopefully clear and relatively simple for those whose intuitions don’t take them\nstraight to the answer.\n\n\n\n1. Look at the syntax of the phrases 1-17 and reduce the diversity. Each phrase links two adjectives\nwhich we can call x and y. Here’s a list of the different patterns, distributed into two groups:\n\n                        x<y                                                  x>y\n\n x but not y                                          not x, but just y\n\n x, though not y                                      not x, just y\n\n not just x but y\n\n not only x but y\n\n\n\nIn all the x<y patterns, adjective x has a weaker meaning than adjective y; for example, in good but\nnot great, ‘good’ is weaker than ‘great’, just as it is in good, though not great, not just good but great\nand not only good but great; so all these different phrases tell you the same thing: ‘good’ < ‘great’. In\nthe x>y patterns, the relation is reversed: not great, but good and not great, just good, so ‘great’ >\n‘good’.\n\n2. Since the relative strength of x and y is all you’re interested in, you can replace all the phrases 1-\n17 by a representation of this relation. To do this you need to remove the difference between x<y\nand x>y, which is just a matter of syntax. You could convert one of these notations into the other,\ne.g. converting all the x>y patterns into y<x patterns; but at this point it will be more helpful to move\ntowards a network notation which shows the relation more clearly. The obvious iconic (‘natural’)\nnotation for this relation uses the vertical dimension to link the stronger adjective down to the\nweaker one below, like this:\n\n\n\n        great\n\n\n\n\n       good\n\n\n\n3. Now you work through 1-17 to convert the relations into this notation. But notice that the same\nadjective can appear in two or more phrases, so you’re actually dealing with a complex network of\n…",
+    "answers": {}
+  }
+}

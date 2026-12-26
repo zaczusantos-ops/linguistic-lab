@@ -7,9 +7,7 @@
   "type": "rosetta",
   "difficulty": "Intermediate",
   "source_url": "https://olimpicos.net/naclo/#2018",
-  "round": "Problems",
-  "problem_number": "14",
-  "intro": "(1/2) [10 points] Below you can see a number of phrases in Fijian orthography. Note that ‘our (incl.)’ means ‘belonging to me and you and other people’ in contrast to ‘our (excl.)’, which would mean ‘belonging to me and other people, not including you’. A club-like tool. N1. Now the Fijian words are given for you. Your task is to translate the phrases in the table on the next page into Fijian. Ceremonial drink widely consumed in the Pacific. N2. a. Explain your translation of ‘his kava (drunk in his honor)’. b. The word for ‘coconut’ is ‘niu’. List all the ways to say ‘my coconut’ and explain what they could mean.",
+  "intro": "(1/2) [10 points] Below you can see a number of phrases in Fijian orthography. Note that ‘our (incl.)’ means ‘belonging to me and you and other people’ in contrast to ‘our (excl.)’, which would mean ‘belonging to me and other people, not including you’. A club-like tool.",
   "corpus": {
     "sourceLabel": "Fijian",
     "targetLabel": "English / Gloss",
@@ -114,10 +112,92 @@
   "tasks": [
     {
       "id": "t1",
-      "label": "1",
-      "prompt": "Solve the tasks in the Official Problem PDF and record your rules and translations here."
+      "label": "N1",
+      "prompt": "Now the Fijian words are given for you. Your task is to translate the phrases in the table on the next page into Fijian. Fijian English English phrase to translate"
+    },
+    {
+      "id": "t2",
+      "label": "N1.a",
+      "prompt": "uto heart my heart"
+    },
+    {
+      "id": "t3",
+      "label": "N1.b",
+      "prompt": "yaqona kava2 her kava (she’s drinking)"
+    },
+    {
+      "id": "t4",
+      "label": "N1.c",
+      "prompt": "draunikau witchcraft my witchcraft (used on / against me)"
+    },
+    {
+      "id": "t5",
+      "label": "N1.d",
+      "prompt": "dali rope your (sing.) rope (you own)"
+    },
+    {
+      "id": "t6",
+      "label": "N1.e",
+      "prompt": "ika fish your (dual) fish (for dinner)"
+    },
+    {
+      "id": "t7",
+      "label": "N1.f",
+      "prompt": "wai water your (pl.) water"
+    },
+    {
+      "id": "t8",
+      "label": "N1.g",
+      "prompt": "luve child her child"
+    },
+    {
+      "id": "t9",
+      "label": "N1.h",
+      "prompt": "yaqona kava his kava (drunk in his honor)"
+    },
+    {
+      "id": "t10",
+      "label": "N1.i",
+      "prompt": "waqa canoe our (incl.) canoe"
+    },
+    {
+      "id": "t11",
+      "label": "N1.j",
+      "prompt": "yapolo apple their apple (they’re selling)"
+    },
+    {
+      "id": "t12",
+      "label": "N1.k",
+      "prompt": "draunikau witchcraft your (dual) witchcraft (you’re making)"
+    },
+    {
+      "id": "t13",
+      "label": "N1.l",
+      "prompt": "dali rope your (pl.) rope (restraining you two)"
+    },
+    {
+      "id": "t14",
+      "label": "N1.m",
+      "prompt": "maqo mango their mango (for drinking) Ceremonial drink widely consumed in the Pacific."
+    },
+    {
+      "id": "t15",
+      "label": "N2",
+      "prompt": "N2."
+    },
+    {
+      "id": "t16",
+      "label": "N2.a",
+      "prompt": "Explain your translation of ‘his kava (drunk in his honor)’."
+    },
+    {
+      "id": "t17",
+      "label": "N2.b",
+      "prompt": "The word for ‘coconut’ is ‘niu’. List all the ways to say ‘my coconut’ and explain what they could mean."
     }
   ],
+  "round": "Problems",
+  "problem_number": "14",
   "pdf_url": "https://olimpicos.net/files/naclo/NACLO_2018_2_Q14.pdf",
   "solution_pdf_url": "https://olimpicos.net/files/naclo/NACLO_2018_2_S14.pdf"
 }

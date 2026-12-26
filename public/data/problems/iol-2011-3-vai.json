@@ -7,117 +7,55 @@
   "type": "rosetta",
   "difficulty": "Olympiad",
   "source_url": "https://olimpicos.net/iol/#2011",
-  "round": "Individual Contest",
-  "problem_number": "3",
-  "intro": "Pittsburgh (United States of America), 24–31 July 2011 Individual Contest Problems\n\nProblem #1 (20 points). Given are verb forms of the Menominee language as well as their English translations:",
+  "intro": "Individual Contest Problems\n\nProblem #3 (20 points). Given are phrases in the Vai language as well as their English translations:",
   "corpus": {
     "sourceLabel": "Vai",
     "targetLabel": "English / Gloss",
     "entries": [
       {
         "id": "r-1",
-        "source": "kewǣpeqtaq",
-        "target": "we1+2 begin"
+        "source": "kàı́Ě á lÈndÉĚ",
+        "target": "the man’s vessel"
       },
       {
         "id": "r-2",
-        "source": "kawāham",
-        "target": "he fells it by tool"
+        "source": "kÒánjà-lèNĚ fǎ",
+        "target": "the baby-eagle’s father"
       },
       {
         "id": "r-3",
-        "source": "nepı̄tohnæm",
-        "target": "I walk here (to this place)"
+        "source": "gbòmùĚ á nyı̀mı̀ı̀Ě",
+        "target": "the fish’s snake"
       },
       {
         "id": "r-4",
-        "source": "kēskenam",
-        "target": "he breaks it through by hand"
+        "source": "kàı́Ě kàfà",
+        "target": "the man’s shoulder"
       },
       {
         "id": "r-5",
-        "source": "pahkǣsam",
-        "target": "he cuts it off"
+        "source": "nyı̀mı̀ı̀ jǎNĚ á gbòmù-lÈndÈĚ",
+        "target": "the long snake’s boat"
       },
       {
         "id": "r-6",
-        "source": "kekǣtohnæq",
-        "target": "we1+2 walk out"
+        "source": "mùsú jǎNĚ lÒÒ-kàı̀",
+        "target": "the tall woman’s brother"
       },
       {
         "id": "r-7",
-        "source": "pı̄tenam",
-        "target": "he passes it here"
+        "source": "nyı̀mı̀ı̀ kúndúĚ já",
+        "target": "the short snake’s eye"
       },
       {
         "id": "r-8",
-        "source": "kewǣpānæhkæq",
-        "target": "we1+2 begin to dig"
+        "source": "kÒánjà lÒÒĚ kÈnjı̀",
+        "target": "the small eagle’s claw"
       },
       {
         "id": "r-9",
-        "source": "tawǣsam",
-        "target": "he cuts a hole in it"
-      },
-      {
-        "id": "r-10",
-        "source": "nekǣtahan",
-        "target": "I pry it out by tool"
-      },
-      {
-        "id": "r-11",
-        "source": "pāhkaham",
-        "target": "he opens it by tool (by raising a lid or opening a door)"
-      },
-      {
-        "id": "r-12",
-        "source": "kekēskahtæq",
-        "target": "we1+2 bite it through"
-      },
-      {
-        "id": "r-13",
-        "source": "wackōhnæw",
-        "target": "he walks roundabout, by a detour"
-      },
-      {
-        "id": "r-14",
-        "source": "newāckesan",
-        "target": "I cut around it"
-      },
-      {
-        "id": "r-15",
-        "source": "ketǣnam",
-        "target": "he takes it out by hand"
-      },
-      {
-        "id": "r-16",
-        "source": "ketāwahtæq",
-        "target": "we1+2 bite, gnaw a hole in it"
-      },
-      {
-        "id": "r-17",
-        "source": "wǣpohnæw",
-        "target": "he begins walking"
-      },
-      {
-        "id": "r-18",
-        "source": "nekāweqtam",
-        "target": "I lie down"
-      },
-      {
-        "id": "r-19",
-        "source": "pāhkeqtaw",
-        "target": "he opens up"
-      },
-      {
-        "id": "r-20",
-        "source": "kepı̄tahtæq",
-        "target": "we1+2 come eating it; we1+2 bring it in our mouths"
-      },
-      {
-        "id": "r-21",
-        "source": "nekāwāhpem",
-        "target": "I fall over laughing"
+        "source": "kándÒ jǎNĚ",
+        "target": "the high sky"
       }
     ]
   },
@@ -125,24 +63,21 @@
     {
       "id": "t1",
       "label": "a",
-      "prompt": "Translate into English: kekēskahæq, nepāhkenan, wǣpāhpew. If in some cases you believe that more than one translation is possible, give them all."
+      "prompt": "Translate into English: mùsúĚ á gbòmùĚ; léN kúndúĚ á nyı̀mı̀ı̀Ě; gbòmù-lÈndÈ kúndúĚ."
     },
     {
       "id": "t2",
       "label": "b",
-      "prompt": "Translate into Menominee: • I begin to eat it • we1+2 lay it flat by hand • he digs a hole • he walks out ! !    The Menominee Indians live in Wisconsin, USA. They number 5 000–10 000 people, but the eponymous language of the Algonquian family is only spoken by a few dozen of the oldest among them, although effort has been put lately into expanding its teaching and use. “we1+2 ” = ‘we and you’. æ ≈ a in crack , c = ch in church, q is a consonant (the so-called glottal"
+      "prompt": "There is an error in the Vai phrase kándÒ-lÈndÉ lÒÒĚ. Correct it and translate the phrase into English."
     },
     {
       "id": "t3",
-      "label": "a",
-      "prompt": "Fill in the gaps."
-    },
-    {
-      "id": "t4",
-      "label": "b",
-      "prompt": "Descri"
+      "label": "c",
+      "prompt": "Translate into Vai: the eagle’s snake; the small child’s eye; the tall man’s sister; the small baby-snake."
     }
   ],
+  "round": "Individual Contest",
+  "problem_number": "3",
   "pdf_url": "https://olimpicos.net/files/iol/IOL_2011_Q1-5.pdf",
   "solution_pdf_url": "https://olimpicos.net/files/iol/IOL_2011_S1-5.pdf"
 }

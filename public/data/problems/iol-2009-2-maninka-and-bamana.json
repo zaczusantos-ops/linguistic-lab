@@ -7,8 +7,6 @@
   "type": "rosetta",
   "difficulty": "Olympiad",
   "source_url": "https://olimpicos.net/iol/#2009",
-  "round": "Individual Contest",
-  "problem_number": "2",
   "intro": "Individual Contest Problems\n\nProblem #2 (20 points). The following are words of the Maninka and Bamana languages written in the N’Ko and the Roman script and their English translations: (a) (b)",
   "corpus": {
     "sourceLabel": "Maninka and Bamana",
@@ -105,9 +103,11 @@
     {
       "id": "t1",
       "label": "1",
-      "prompt": "Fill in the gaps. ! ! The N’Ko script was invented in 1949 by the Guinean enlightener Soulemayne Kante. In the Roman script j = j in judge, y = y in yay! , E ≈ a in hat, O ≈ a in hall . The marks ´ ␣ and `␣ indicate high and low tone (level of voice when pronouncing the syllable), respectively; if neither is present, the syllable has middle tone. The Bamana and Maninka languages belong to the Manding group of the Mande language"
+      "prompt": "Fill in the gaps."
     }
   ],
+  "round": "Individual Contest",
+  "problem_number": "2",
   "pdf_url": "https://olimpicos.net/files/iol/IOL_2009_Q1-5.pdf",
   "solution_pdf_url": "https://olimpicos.net/files/iol/IOL_2009_S1-5.pdf"
 }

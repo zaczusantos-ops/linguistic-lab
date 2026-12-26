@@ -1,0 +1,267 @@
+{
+  "id": "uklo-archive-2012-r1-4-haitian",
+  "title": "Haitian",
+  "olympiad": "UKLO",
+  "year": 2012,
+  "language": "Haitian Creole",
+  "type": "phonology",
+  "difficulty": "Intermediate",
+  "source_url": "https://www.uklo.org/past-exam-papers/",
+  "intro": "UKLO Round 1 2012 Haitian Creole is a language spoken by about 10 million people in Haiti. It is based largely on French and some African languages. In the spelling, the combinations an, en, and on denote nasal vowels. The table below contains nouns in Haitian Creole combined with definite articles, meaning ‘the’. The English translation is just for the noun itself; so kòl la means ‘the necktie’, and kòl means ‘necktie’. Question Provide the words represented by ‘?’ in the table below.\n\nLanguage family: Creole, French-based | Author: Ivaylo Youmerski | UKLO official level/mean score: Foundation / Intermediate [32% // 49%]",
+  "corpus": {
+    "formALabel": "Form A",
+    "formBLabel": "Form B / Gloss",
+    "entries": [
+      {
+        "id": "p-1",
+        "formA": "kòl la",
+        "formB": "necktie"
+      },
+      {
+        "id": "p-2",
+        "formA": "jaden an",
+        "formB": "garden"
+      },
+      {
+        "id": "p-3",
+        "formA": "lanp lan",
+        "formB": "lamp"
+      },
+      {
+        "id": "p-4",
+        "formA": "kouto yo",
+        "formB": "knives"
+      },
+      {
+        "id": "p-5",
+        "formA": "mayi a",
+        "formB": "maize"
+      },
+      {
+        "id": "p-6",
+        "formA": "lanmou an",
+        "formB": "love"
+      },
+      {
+        "id": "p-7",
+        "formA": "ri a",
+        "formB": "street"
+      },
+      {
+        "id": "p-8",
+        "formA": "pant lan",
+        "formB": "slope"
+      },
+      {
+        "id": "p-9",
+        "formA": "manman an",
+        "formB": "mother"
+      },
+      {
+        "id": "p-10",
+        "formA": "kabann nan",
+        "formB": "bed"
+      },
+      {
+        "id": "p-11",
+        "formA": "sant yo",
+        "formB": "odours"
+      },
+      {
+        "id": "p-12",
+        "formA": "lèt la",
+        "formB": "letter"
+      },
+      {
+        "id": "p-13",
+        "formA": "sans lan",
+        "formB": "sense"
+      },
+      {
+        "id": "p-14",
+        "formA": "telefòn nan",
+        "formB": "telephone"
+      },
+      {
+        "id": "p-15",
+        "formA": "kò a",
+        "formB": "body"
+      },
+      {
+        "id": "p-16",
+        "formA": "mi an",
+        "formB": "wall"
+      },
+      {
+        "id": "p-17",
+        "formA": "fanm nan",
+        "formB": "woman"
+      },
+      {
+        "id": "p-18",
+        "formA": "joumou an",
+        "formB": "pumpkin"
+      },
+      {
+        "id": "p-19",
+        "formA": "ban an",
+        "formB": "bench, ban"
+      },
+      {
+        "id": "p-20",
+        "formA": "kay la",
+        "formB": "house"
+      },
+      {
+        "id": "p-21",
+        "formA": "fanmi an",
+        "formB": "family"
+      },
+      {
+        "id": "p-22",
+        "formA": "pon an",
+        "formB": "bridge"
+      },
+      {
+        "id": "p-23",
+        "formA": "liv yo",
+        "formB": "books"
+      },
+      {
+        "id": "p-24",
+        "formA": "dam nan",
+        "formB": "lady"
+      },
+      {
+        "id": "p-25",
+        "formA": "lalin ?",
+        "formB": "the moon"
+      },
+      {
+        "id": "p-26",
+        "formA": "pitimi ?",
+        "formB": "the millet"
+      },
+      {
+        "id": "p-27",
+        "formA": "muzik ?",
+        "formB": "the music"
+      },
+      {
+        "id": "p-28",
+        "formA": "maldamou ?",
+        "formB": "the love-sickness"
+      },
+      {
+        "id": "p-29",
+        "formA": "kap ?",
+        "formB": "the kite"
+      },
+      {
+        "id": "p-30",
+        "formA": "radyo ?",
+        "formB": "the radio"
+      },
+      {
+        "id": "p-31",
+        "formA": "vant ?",
+        "formB": "the belly"
+      },
+      {
+        "id": "p-32",
+        "formA": "tan ?",
+        "formB": "the time"
+      },
+      {
+        "id": "p-33",
+        "formA": "?",
+        "formB": "the knife"
+      },
+      {
+        "id": "p-34",
+        "formA": "?",
+        "formB": "the bodies"
+      },
+      {
+        "id": "p-35",
+        "formA": "?",
+        "formB": "the odour"
+      },
+      {
+        "id": "p-36",
+        "formA": "?",
+        "formB": "the book"
+      }
+    ]
+  },
+  "tasks": [
+    {
+      "id": "t1",
+      "label": "1",
+      "prompt": "Fill in blank (1): 1 | lalin ? | the moon"
+    },
+    {
+      "id": "t2",
+      "label": "2",
+      "prompt": "Fill in blank (2): 2 | pitimi ? | the millet"
+    },
+    {
+      "id": "t3",
+      "label": "3",
+      "prompt": "Fill in blank (3): 3 | muzik ? | the music"
+    },
+    {
+      "id": "t4",
+      "label": "4",
+      "prompt": "Fill in blank (4): 4 | maldamou ? | the love-sickness"
+    },
+    {
+      "id": "t5",
+      "label": "5",
+      "prompt": "Fill in blank (5): 5 | kap ? | the kite"
+    },
+    {
+      "id": "t6",
+      "label": "6",
+      "prompt": "Fill in blank (6): 6 | radyo ? | the radio"
+    },
+    {
+      "id": "t7",
+      "label": "7",
+      "prompt": "Fill in blank (7): 7 | vant ? | the belly"
+    },
+    {
+      "id": "t8",
+      "label": "8",
+      "prompt": "Fill in blank (8): 8 | tan ? | the time"
+    },
+    {
+      "id": "t9",
+      "label": "9",
+      "prompt": "Fill in blank (9): 9 | ? | the knife"
+    },
+    {
+      "id": "t10",
+      "label": "10",
+      "prompt": "Fill in blank (10): 10 | ? | the bodies"
+    },
+    {
+      "id": "t11",
+      "label": "11",
+      "prompt": "Fill in blank (11): 11 | ? | the odour"
+    },
+    {
+      "id": "t12",
+      "label": "12",
+      "prompt": "Fill in blank (12): 12 | ? | the book"
+    }
+  ],
+  "round": "R1 · Foundation, Intermediate",
+  "problem_number": "4",
+  "pdf_url": "https://www.uklo.org/wp-content/uploads/2022/09/2012.4-Haitian.pdf",
+  "solution_pdf_url": "https://www.uklo.org/wp-content/uploads/2022/09/2012.4-Haitian.pdf",
+  "solution": {
+    "notes": "SOLUTION\nQ4. Haitian (10 marks, 12 points)\n     •   Units: items #1-12\n     •   Points per unit:\n            o 1 per correct answer.\n            o ½ for correct ‘the’ without noun in #9-12.\n\n1 nan                   2 an                  3 la                  4 an\n\n5 la                    6a                    7 lan                 8 an            1\n\n9 kouto a               10 kò yo              11 sant lan           12 liv la\n\nComment\n     •   The challenge is to work out what determines the form of the article. In\n         metropolitan French, the determinant is partly phonological (l’ before a vowel,\n         as in l’enfant, the child) but mainly grammatical: masculine singular le,\n         feminine singular la, plural les. In Haitian, however, it turns out that the main\n         determinant is phonology, with grammar playing a smaller part (the plural is\n         always yo).\n     •   What, then, are the possible forms for the singular? There are just five:\n             o a, an, la, lan, nan.\n             o these differ in two places :\n                      ▪ first consonant: l, n, nothing\n                      ▪ last consonant: n, nothing\n     •   n is a nasal consonant, along with m.\n             o Notice that the introduction tells us that an, en and on are nasal vowels,\n                  so nasality is important. (Nasal sounds have breath escaping through\n                  the nose.)\n             o Notice too that only those three combinations of letters are for nasal\n                  vowels – not, for example, in or am (unlike metropolitan French).\n     •   Since you can see that these are related, it would be helpful to lay them out in\n         a table in the hope of finding patterns, with A1-3 and B1-3 as the possible\n         determining conditions; so for example when we have patterns A1+B1 we find\n         a:\na                         an                                           B1\nla                        lan                                          B2\n                                                nan                    B3\nA1                        A2                    A3\n  •      What then are these patterns?\n             o A1: this is the normal pattern.\n             o A2: when the noun’s last vowel is either a nasal vowel or follows a\n                  nasal consonant.\n             o A3: when the noun ends in a nasal consonant.\n             o B1: when the noun ends in a vowel.\n             o B2: when the noun ends in a non-nasal consonant (including y)\n             o B3: as for A3.",
+    "answers": {}
+  }
+}

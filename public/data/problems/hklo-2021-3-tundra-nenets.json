@@ -7,9 +7,7 @@
   "type": "phonology",
   "difficulty": "Intermediate",
   "source_url": "https://olimpicos.net/hklo/#2021",
-  "round": "Problems",
-  "problem_number": "3",
-  "intro": "Individual Contest Problems\n\nProblem 3 (30 points). Tundra Nenets\n\nGiven below are some structures in Tundra Nenets together with their translations in English in random order.\n\n(a) Make the correct correspondences. (b) Translate into English: səwkocya, sar’o. (c) Knowing that pii’ means night, translate into Tundra Nenets: dusk, leaf, stormy night, sunny day. (!) No additional explanation besides the answer is required, nor will be marked —Vlad A. Neacșu, adapted from Romanian Linguistics Olympiad 2016",
+  "intro": "Individual Contest Problems\n\nProblem 3 (30 points). Tundra Nenets\n\nGiven below are some structures in Tundra Nenets together with their translations in English in random order.\n\n(a) Make the correct correspondences.",
   "corpus": {
     "formALabel": "Form A",
     "formBLabel": "Form B",
@@ -97,10 +95,17 @@
   "tasks": [
     {
       "id": "t1",
-      "label": "1",
-      "prompt": "Solve the tasks in the Official Problem PDF and record your rules and translations here."
+      "label": "b",
+      "prompt": "Translate into English: səwkocya, sar’o."
+    },
+    {
+      "id": "t2",
+      "label": "c",
+      "prompt": "Knowing that pii’ means night, translate into Tundra Nenets: dusk, leaf, stormy night, sunny day. (!) No additional explanation besides the answer is required, nor will be marked"
     }
   ],
+  "round": "Problems",
+  "problem_number": "3",
   "pdf_url": "https://olimpicos.net/files/hklo/HKLO_2021_Q3.pdf",
   "solution_pdf_url": "https://olimpicos.net/files/hklo/HKLO_2021_S3.pdf"
 }

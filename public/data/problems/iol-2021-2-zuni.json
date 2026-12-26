@@ -7,8 +7,6 @@
   "type": "rosetta",
   "difficulty": "Olympiad",
   "source_url": "https://olimpicos.net/iol/#2021",
-  "round": "Individual Contest",
-  "problem_number": "2",
   "intro": "Problem 2 (20 points). Here are some words in Zuni and their English translations in arbitrary order:",
   "corpus": {
     "sourceLabel": "Zuni",
@@ -75,47 +73,47 @@
     {
       "id": "t2",
       "label": "11",
-      "prompt": "ade muwe                                      K. granule, grain (for example of salt)"
+      "prompt": "ade muwe K. granule, grain (for example of salt)"
     },
     {
       "id": "t3",
       "label": "12",
-      "prompt": "beyanne                                       L. ear of corn [corn cob]"
+      "prompt": "beyanne L. ear of corn [corn cob]"
     },
     {
       "id": "t4",
       "label": "13",
-      "prompt": "homa:we                                       M. juniper leaves"
+      "prompt": "homa:we M. juniper leaves"
     },
     {
       "id": "t5",
       "label": "14",
-      "prompt": "ma:k’yawe                                     N. salt water"
+      "prompt": "ma:k’yawe N. salt water"
     },
     {
       "id": "t6",
       "label": "15",
-      "prompt": "ma:k’ose                                      O. blood clots"
+      "prompt": "ma:k’ose O. blood clots"
     },
     {
       "id": "t7",
       "label": "16",
-      "prompt": "ma’le                                         P. field of grass"
+      "prompt": "ma’le P. field of grass"
     },
     {
       "id": "t8",
       "label": "17",
-      "prompt": "homayanne                                     Q. blood"
+      "prompt": "homayanne Q. blood"
     },
     {
       "id": "t9",
       "label": "18",
-      "prompt": "mi’le                                         R. juniper branch"
+      "prompt": "mi’le R. juniper branch"
     },
     {
       "id": "t10",
       "label": "19",
-      "prompt": "ade k’yawe                                    S. salt"
+      "prompt": "ade k’yawe S. salt"
     },
     {
       "id": "t11",
@@ -130,24 +128,56 @@
     {
       "id": "t13",
       "label": "20",
-      "prompt": "be’le      21. chikwa        22. datdanne         23. ade     24. mulo:we       25. hawe One of these words has the same translation as one of the Zuni words above."
+      "prompt": "be’le"
     },
     {
       "id": "t14",
+      "label": "21",
+      "prompt": "chikwa"
+    },
+    {
+      "id": "t15",
+      "label": "22",
+      "prompt": "datdanne"
+    },
+    {
+      "id": "t16",
+      "label": "23",
+      "prompt": "ade"
+    },
+    {
+      "id": "t17",
+      "label": "24",
+      "prompt": "mulo:we"
+    },
+    {
+      "id": "t18",
+      "label": "25",
+      "prompt": "hawe"
+    },
+    {
+      "id": "t19",
+      "label": "19",
+      "prompt": "One of these words has the same translation as one of the Zuni words above."
+    },
+    {
+      "id": "t20",
       "label": "d",
       "prompt": "Translate into Zuni:"
     },
     {
-      "id": "t15",
+      "id": "t21",
       "label": "26",
       "prompt": "salty 27. juniper leaf 28. piece of meat 29. water 30. corn, maize 31. fields of grass"
     },
     {
-      "id": "t16",
+      "id": "t22",
       "label": "e",
-      "prompt": "A linguist looked at a map of the Zuni homeland and found Ma’k’yayanne, a sacred pilgrimage site. What is Ma’k’yayanne? You do not need to explain how the word Ma’k’yayanne is formed. △ !     Zuni is a language isolate. It is spoken by approx. 9,500 people in the landlocked states of New Mexico and Arizona in the United States. ’ is a consonant (known as the glottal stop). The mark : indicates that the vowel is long.                        —Elysia Warner, Samuel Ahmed (consultant: Wells Mahkee J"
+      "prompt": "A linguist looked at a map of the Zuni homeland and found Ma’k’yayanne, a sacred pilgrimage site. What is Ma’k’yayanne? You do not need to explain how the word Ma’k’yayanne is formed."
     }
   ],
+  "round": "Individual Contest",
+  "problem_number": "2",
   "pdf_url": "https://olimpicos.net/files/iol/IOL_2021_Q1-5.pdf",
   "solution_pdf_url": "https://olimpicos.net/files/iol/IOL_2021_S1-5.pdf"
 }

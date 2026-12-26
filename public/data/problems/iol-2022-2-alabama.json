@@ -7,8 +7,6 @@
   "type": "rosetta",
   "difficulty": "Olympiad",
   "source_url": "https://olimpicos.net/iol/#2022",
-  "round": "Individual Contest",
-  "problem_number": "2",
   "intro": "Problem 2 (20 points). Here are some words in Alabama and their English translations in arbitrary order:",
   "corpus": {
     "sourceLabel": "Alabama",
@@ -140,29 +138,56 @@
     {
       "id": "t2",
       "label": "b",
-      "prompt": "Translate into English:                        (c) Translate into Alabama:"
+      "prompt": "Translate into English:"
     },
     {
       "id": "t3",
-      "label": "27",
-      "prompt": "bállàaka                                       30. he tears it in several places"
+      "label": "c",
+      "prompt": "Translate into Alabama:"
     },
     {
       "id": "t4",
-      "label": "28",
-      "prompt": "inchafàali                                     31. it is torn in two"
+      "label": "27",
+      "prompt": "bállàaka"
     },
     {
       "id": "t5",
-      "label": "29",
-      "prompt": "kawwi                                          32. he turns it upside down One of these has two possible translations.         33. he leans it against something Give them both."
+      "label": "30",
+      "prompt": "he tears it in several places"
     },
     {
       "id": "t6",
+      "label": "28",
+      "prompt": "inchafàali"
+    },
+    {
+      "id": "t7",
+      "label": "31",
+      "prompt": "it is torn in two"
+    },
+    {
+      "id": "t8",
+      "label": "29",
+      "prompt": "kawwi"
+    },
+    {
+      "id": "t9",
+      "label": "32",
+      "prompt": "he turns it upside down"
+    },
+    {
+      "id": "t10",
+      "label": "10",
+      "prompt": "One of these has two possible translations. 33. he leans it against something Give them both."
+    },
+    {
+      "id": "t11",
       "label": "d",
-      "prompt": "One of the Alabama words from the answer to (c) can be translated into English in other ways as well. Which one, and how? △ !    Alabama belongs to the Muskogean family. It is spoken by approx. 360 people on the Alabama–Coushatta Reservation, Texas, USA. ch = ch in church. ɬ is an unvoiced l. A doubled letter denotes length. The mark ́ indicates high tone. The mark ̀ indicates falling tone.                               —Ivan Derzhanski"
+      "prompt": "One of the Alabama words from the answer to (c) can be translated into English in other ways as well. Which one, and how?"
     }
   ],
+  "round": "Individual Contest",
+  "problem_number": "2",
   "pdf_url": "https://olimpicos.net/files/iol/IOL_2022_Q1-5.pdf",
   "solution_pdf_url": "https://olimpicos.net/files/iol/IOL_2022_S1-5.pdf"
 }

@@ -1,0 +1,157 @@
+{
+  "id": "uklo-archive-2026-r2-2-unangan",
+  "title": "Unangan",
+  "olympiad": "UKLO",
+  "year": 2026,
+  "language": "Unangan",
+  "type": "rosetta",
+  "difficulty": "Olympiad",
+  "source_url": "https://www.uklo.org/past-exam-papers/",
+  "intro": "Problem 2. Unangan (20 marks) Unangan, also called Aleut, and natively Unangam Tunuu, is spoken by roughly 1000 Alaska Na- tives in the Aleutian Islands, which span the Bering Strait between mainland Alaska and Kamchatka in Russia. It is the most divergent of the Inuit–Yupik–Unangan languages. Below are some sentences in Unangan with their English translations. Note that ch, x̂, ng, and ĝ are consonants. Cod and halibut are types of fish; the subscripts sg and pl indicate singular and plural respectively.\n\nLanguage family: Eskimo-Aleut | Author: Brendan Bethlehem | UKLO official level/mean score: Round 2 [36%]",
+  "corpus": {
+    "sourceLabel": "Unangan",
+    "targetLabel": "English / Gloss",
+    "entries": [
+      {
+        "id": "r-1",
+        "source": "Aguqaning.",
+        "target": "I made them."
+      },
+      {
+        "id": "r-2",
+        "source": "Asxinus agukungis.",
+        "target": "The girls are making them."
+      },
+      {
+        "id": "r-3",
+        "source": "Atxidas qanaq.",
+        "target": "I ate the codpl ."
+      },
+      {
+        "id": "r-4",
+        "source": "Ayagux̂ ulas agunax̂.",
+        "target": "The woman built the houses."
+      },
+      {
+        "id": "r-5",
+        "source": "Chagix̂ tagadanax̂.",
+        "target": "The halibutsg are new."
+      },
+      {
+        "id": "r-6",
+        "source": "Hlam ukinaa ukukuq.",
+        "target": "I am finding the boy’s knife."
+      },
+      {
+        "id": "r-7",
+        "source": "Hlax̂ kiduqaa.",
+        "target": "It helped the boy."
+      },
+      {
+        "id": "r-8",
+        "source": "Hyutikung.",
+        "target": "I am spilling it."
+      },
+      {
+        "id": "r-9",
+        "source": "Kdanging qaqaa.",
+        "target": "My dolphin ate it."
+      },
+      {
+        "id": "r-10",
+        "source": "Qawam hyutiqaa.",
+        "target": "The sea lion spilt it."
+      },
+      {
+        "id": "r-11",
+        "source": "Qawas haagakus.",
+        "target": "The sea lions are starving."
+      },
+      {
+        "id": "r-12",
+        "source": "Tayaĝum kiduqangis.",
+        "target": "The man helped them."
+      },
+      {
+        "id": "r-13",
+        "source": "Tayaĝux̂ chax̂sax̂ unanax̂.",
+        "target": "The man cooked the soup."
+      },
+      {
+        "id": "r-14",
+        "source": "Uchiitilam unakuu.",
+        "target": "The teacher is cooking it."
+      }
+    ]
+  },
+  "tasks": [
+    {
+      "id": "t1",
+      "label": "Q2.1",
+      "prompt": "Translate into English:"
+    },
+    {
+      "id": "t2",
+      "label": "Q2.1.15",
+      "prompt": "Kdangis ayagum chagingis qanas."
+    },
+    {
+      "id": "t3",
+      "label": "Q2.1.16",
+      "prompt": "Qawax̂ kidukuu."
+    },
+    {
+      "id": "t4",
+      "label": "Q2.1.17",
+      "prompt": "Tayaĝus ukinangis tagadakus."
+    },
+    {
+      "id": "t5",
+      "label": "Q2.1.18",
+      "prompt": "Uchiitilaning kidunaq."
+    },
+    {
+      "id": "t6",
+      "label": "Q2.1.19",
+      "prompt": "Hlas ulaa ukuqangis."
+    },
+    {
+      "id": "t7",
+      "label": "Q2.2",
+      "prompt": "Translate into Unangan:"
+    },
+    {
+      "id": "t8",
+      "label": "Q2.2.20",
+      "prompt": "I made the knife."
+    },
+    {
+      "id": "t9",
+      "label": "Q2.2.21",
+      "prompt": "The boy found it."
+    },
+    {
+      "id": "t10",
+      "label": "Q2.2.22",
+      "prompt": "The girl’s sea lions are eating the codsg ."
+    },
+    {
+      "id": "t11",
+      "label": "Q2.2.23",
+      "prompt": "They spilt my soup."
+    },
+    {
+      "id": "t12",
+      "label": "Q2.3",
+      "prompt": "Explain your solution."
+    }
+  ],
+  "round": "R2 · Round 2",
+  "problem_number": "2",
+  "pdf_url": "https://www.uklo.org/wp-content/uploads/2026/03/Unangan.pdf",
+  "solution_pdf_url": "https://www.uklo.org/wp-content/uploads/2026/03/Unangan.pdf",
+  "solution": {
+    "notes": "2026 – Round 2\n\n Problem 2. Unangan Answers\n  2.1   15. The dolphins ate the woman’s halibutpl .\n\n\n        16. It is helping the sea lion.\n\n\n        17. The men’s knives are new.\n\n\n        18. I helped my teachers.\n\n\n        19. They found the boys’ house.\n\n\n\n  2.2   20. Ukinax̂ agunaq.\n\n\n        21. Hlam ukuqaa.\n\n\n        22. Asxinum qawangis atxidax̂ qakus.\n\n\n        23. Chax̂sang hyutiqangis.\n\n\n     Max 29 + 19.\n\nQ 2.1 Max 15. For each sentence, 3 pts if correct; 2 pt with one mistake; 1 pt with two mistakes.\n\nQ 2.2 Max 14. For each sentence: 1 pt per correct noun in the correct position. 2 pts for a correct\n      verb, 1 pt with one mistake.\n\nQ 2.3 Max 19. 2 pts for syntax; 10 pts for verbal morphology; 7 pts for nominal morphology.\n\n2026 – Round 2\n\nProblem 2. Unangan Commentary\n 1. Word order is SUBjECT OBjECT VERB and POSSESSOR POSSESSUM.\n\n 2. Verb template is [STEM]–[TENSE]–[iNDEX].\n\n 3. STEM (* marks intransitive)\n\n      • agu- = build, make           • kidu- = help                 • uku- = find\n      • haaga-* = starve             • qa- = eat                    • una- = cook\n      • hyuti- = spill               • tagada-* = be new\n\n 4. All verbs fall into two categories (indexes). Type 1 is used for intransitives and transitives\n    where both subject and object are nouns. Type 2 is only used if there is a 3rd person pronoun\n    (which is left implicit).\n\n 5. TENSE:\n\n      • present = ku\n      • past = na (Type 1) / qa (Type 2)\n\n 6. SUBjECT:\n\n                                                1SG    3SG       3 PL\n                                Type 1           -q     -x̂        -s\n                                      SG        -ng    vowel lengthening\n                              Type 2\n                                      PL       -ning         -ngis\n\n 7. Nouns have two cases, absolutive and relative, with marking shown below:\n\n                                                       SG    PL\n                                          Absolutive   -x̂\n                                                             -s\n                                           Relative    -m\n\n   All possessors are marked with the relative. The possessum is marked with the same affixes as\n   type 2 index, with the “subject” representing the possessor.\n\n   Subjects of transitive verbs with type 2 index take the relative case.\n\n   All other nouns take the absolutive.",
+    "answers": {}
+  }
+}

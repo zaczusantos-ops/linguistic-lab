@@ -1,0 +1,106 @@
+{
+  "id": "uklo-archive-2011-r1-5-o-odham",
+  "title": "O'odham",
+  "olympiad": "UKLO",
+  "year": 2011,
+  "language": "O'odham",
+  "type": "kibuzi",
+  "difficulty": "Advanced",
+  "source_url": "https://www.uklo.org/past-exam-papers/",
+  "intro": "2011\n\nQuestion 5 Mix Up on the Farm (11 marks) Tohono O’odham, also known as Papago, is spoken in south central Arizona in the U.S. and in northern Sonora in Mexico.\n\nThe following are eight Papago sentences and their English translations in random order. Match each Papago sentence with its English translation. Notes on the spelling: A colon (:) after a vowel means that the vowel is long. The apostrophe (’) denotes a glottal stop. The letter ‘c’ is pronounced like ‘ch’ in English ‘chair’. The letter ñ is pronounced as it is in Spanish, corresponding to the ‘ny’ sound in English ‘onion’. A hyphen is used to connect a prefix to a word.\n\nwipsilo.\n\nLanguage family: Uto-Aztecan | Author: Lori Levin (data from Ken Hale) | UKLO official level/mean score: Foundation/Advanced [No Data]",
+  "corpus": {
+    "sourceLabel": "O'odham",
+    "targetLabel": "Translations (Scrambled)",
+    "sourceItems": [
+      {
+        "id": "s-1",
+        "text": "1. Ha-cecposid ’o g wakial g"
+      },
+      {
+        "id": "s-2",
+        "text": "2. Pi ’ac ñeñok ’a:cim."
+      },
+      {
+        "id": "s-3",
+        "text": "3. Ceposid ’o g wakial g wisilo."
+      },
+      {
+        "id": "s-4",
+        "text": "4. Pi ’o cickpan g cecoj."
+      },
+      {
+        "id": "s-5",
+        "text": "5. Pi ’o ceposid g wapkial g wisilo."
+      },
+      {
+        "id": "s-6",
+        "text": "6. Cikpan ’añ ’a:ñi."
+      },
+      {
+        "id": "s-7",
+        "text": "7. Ñeok ’o g ceoj."
+      },
+      {
+        "id": "s-8",
+        "text": "8. Ñeok ’añ ’a:ñi."
+      }
+    ],
+    "targetItems": [
+      {
+        "id": "t-1",
+        "label": "A",
+        "text": "A. I am speaking"
+      },
+      {
+        "id": "t-2",
+        "label": "B",
+        "text": "B. The man is speaking."
+      },
+      {
+        "id": "t-3",
+        "label": "C",
+        "text": "C. I am working."
+      },
+      {
+        "id": "t-4",
+        "label": "D",
+        "text": "D. The cowboys aren’t branding the calf."
+      },
+      {
+        "id": "t-5",
+        "label": "E",
+        "text": "E. We are not speaking."
+      },
+      {
+        "id": "t-6",
+        "label": "F",
+        "text": "F. The men are not working."
+      },
+      {
+        "id": "t-7",
+        "label": "G",
+        "text": "G. The cowboy is branding the calf."
+      },
+      {
+        "id": "t-8",
+        "label": "H",
+        "text": "H. The cowboy is branding the calves."
+      }
+    ]
+  },
+  "tasks": [
+    {
+      "id": "t1",
+      "label": "5",
+      "prompt": "Mix Up on the Farm (11 marks) 5.1 Papago 1 2 3 4 5 6 7 8 English 5.2 (✓or ) 1. 2. 3."
+    }
+  ],
+  "round": "R1 · Foundation, Advanced",
+  "problem_number": "5",
+  "pdf_url": "https://www.uklo.org/wp-content/uploads/2022/09/2011.5-Papago.pdf",
+  "solution_pdf_url": "https://www.uklo.org/wp-content/uploads/2022/09/2011.5-Papago.pdf",
+  "solution": {
+    "notes": "Solutions\n\nQuestion 5 Mix Up on the Farm (11 marks)\n\n 5.1 Papago 1        2         3       4   5      6   7      8   @1\n     English H       E         G       F   D      C   B      A\n 5.2         (✓or )           1.         2.        3. ✓\n\n\n\n\n                                                                      2",
+    "answers": {}
+  }
+}

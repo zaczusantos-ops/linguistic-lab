@@ -7,9 +7,7 @@
   "type": "rosetta",
   "difficulty": "Intermediate",
   "source_url": "https://olimpicos.net/onling/#2023",
-  "round": "Problems",
-  "problem_number": "2",
-  "intro": "OnLing 2023 (Problems) — Problem 2: Yele.\n\nOpen the Official Problem PDF above to inspect any diagrams, scripts, or full formatting.",
+  "intro": "OnLing 2023 — Problem 2: Yele\n\nOnLing 2023 publishes its official analysis booklet for Yele. Work through the language system and use Reveal All Answers in the Tasks panel to compare with the official solution.",
   "corpus": {
     "sourceLabel": "Yele",
     "targetLabel": "English / Notes",
@@ -18,9 +16,20 @@
   "tasks": [
     {
       "id": "t1",
-      "label": "1",
-      "prompt": "Solve the tasks in the Official Problem PDF and record your rules and translations here."
+      "label": "1.",
+      "prompt": "Analyze the grammatical/phonological system of Yele and formulate the governing rules."
+    },
+    {
+      "id": "t2",
+      "label": "2.",
+      "prompt": "Verify your predictions against the official OnLing 2023 solution notes."
     }
   ],
-  "solution_pdf_url": "https://olimpicos.net/files/onling/OnLing_2023_S1-4.pdf"
+  "round": "Problems",
+  "problem_number": "2",
+  "solution_pdf_url": "https://olimpicos.net/files/onling/OnLing_2023_S1-4.pdf",
+  "solution": {
+    "notes": "2. Yele\n\n(a):\n\n       1 kãnə                  D     door\n       2 kãnə pə               K     ladder (lit. door–long.thing, a long thing that leads to a door)\n       3 kĩĩ                   A     banana tree\n       4 kĩĩ kigha ntũũ        M     ripe banana (lit. banana.tree–ripe–fruit)\n       5 kĩĩ ntũũ              Q     unripe banana (lit. banana.tree–fruit)\n       6 keme kigha ntũũ       N     ripe mango (lit. mango.tree–ripe–fruit)\n       7 mbwaa dumu            I     full water bottle (lit. water–roll)\n       8 mbwaa limi            H     five rivers (lit. water–five)\n       9 nee                   B     canoe\n   10 nee limi                 G     five canoes\n   11 nee pə                   J     hull (lit. canoe–long.thing)\n   12 ngwolo                   E     eye\n   13 ngwolo ntũũ              F     eyeball (lit. eye–fruit)\n   14 pə                       L     long object\n   15 təpwɑ                    P     tobacco\n   16 təpwɑ dumu               C     cigarette (lit. tobacco–roll)\n   17 tpile pə                 O     snake (lit. thing–long.thing)\n\n\n\n (b):                                                 (c):\n               keme     mango tree                                   ripe          kigha\n\n               dumu     cylinder / roll                              five fruits   ntũũ limi\n\nGrading\n   •   Task (a): Maximum score for the task is 14 points. 1 point is deducted for each incorrect or\n       missing answer. The minimum score is 0.\n   •   Task (b), keme: 2 points are awarded for mango tree; 1 point is awarded for mango.\n   •   Task (b), dumu: 2 points are awarded for roll, cylinder, container or any other answer that\n       connects both water with full water bottle and tobacco with cigarette and doesn’t violate the\n       constituent order presented in the problem data.\n   •   Task (c), ripe: 1 point is awarded for kigha; 0,5 points are awarded for any two- or three-\n       word phrase containing kigha.\n   •   Task (c), five fruits: 1 point is awarded for ntũũ limi; 0,5 points are awarded for limi ntũũ.",
+    "answers": {}
+  }
 }

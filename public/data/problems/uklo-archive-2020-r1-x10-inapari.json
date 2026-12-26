@@ -1,0 +1,142 @@
+{
+  "id": "uklo-archive-2020-r1-x10-inapari",
+  "title": "Inapari",
+  "olympiad": "UKLO",
+  "year": 2020,
+  "language": "Iñapari",
+  "type": "rosetta",
+  "difficulty": "Advanced",
+  "source_url": "https://www.uklo.org/past-exam-papers/",
+  "intro": "Problem 10. Iñapari (25 marks) Iñapari is a critically endangered language spoken by 4 individuals in the town of the same name on the border of Peru, Bolivia and Brazil. Here are some Iñapari verbs with their English translations.\n\nLanguage family: Arawakan | Author: Sam Ahmed | UKLO official level/mean score: Advanced_ [23%]",
+  "corpus": {
+    "sourceLabel": "Iñapari",
+    "targetLabel": "English / Gloss",
+    "entries": [
+      {
+        "id": "r-1",
+        "source": "1. awunahamanahari",
+        "target": "We saw him again."
+      },
+      {
+        "id": "r-2",
+        "source": "2. ihunuamarona isa",
+        "target": "You (p) loved them (f)."
+      },
+      {
+        "id": "r-3",
+        "source": "3. nynohapirâî isa",
+        "target": "I want to kill you (p)."
+      },
+      {
+        "id": "r-4",
+        "source": "4. aarunahapiramanahanona",
+        "target": "They (f) do not want to see me again."
+      },
+      {
+        "id": "r-5",
+        "source": "5. ijamapirarona",
+        "target": "He wants to hear them (f)."
+      },
+      {
+        "id": "r-6",
+        "source": "6. aanyjyehamaro",
+        "target": "I did not hit her."
+      },
+      {
+        "id": "r-7",
+        "source": "7. ajamachajimanahai",
+        "target": "We made you (s) hear again."
+      },
+      {
+        "id": "r-8",
+        "source": "8. ryjyehamâî isa",
+        "target": "He hit you (p)."
+      },
+      {
+        "id": "r-9",
+        "source": "9. rynohamanaharina",
+        "target": "They (m) killed him again."
+      },
+      {
+        "id": "r-10",
+        "source": "10. ruhunuachajimanahâî",
+        "target": "She made us love again."
+      },
+      {
+        "id": "r-11",
+        "source": "11. unahachajimano isa",
+        "target": "You (p) made me see."
+      },
+      {
+        "id": "r-12",
+        "source": "12. punahamanaharo",
+        "target": "You (s) want to see her again."
+      },
+      {
+        "id": "r-13",
+        "source": "13. aanohunuapirai",
+        "target": "I do not want to love you (s)."
+      },
+      {
+        "id": "r-14",
+        "source": "14. ruhunuamanahanana",
+        "target": "They (f) loved them (m) again."
+      }
+    ]
+  },
+  "tasks": [
+    {
+      "id": "t1",
+      "label": "Q10",
+      "prompt": "1. On your answer sheet, translate the following Iñapari verbs into English:"
+    },
+    {
+      "id": "t2",
+      "label": "Q10.a",
+      "prompt": "pijamamâî"
+    },
+    {
+      "id": "t3",
+      "label": "Q10.b",
+      "prompt": "aaihunuapiramanahanana"
+    },
+    {
+      "id": "t4",
+      "label": "Q10.c",
+      "prompt": "aaawynohachajimâî isa"
+    },
+    {
+      "id": "t5",
+      "label": "Q10",
+      "prompt": "2. On your answer sheet, translate the following English phrases into Iñapari:"
+    },
+    {
+      "id": "t6",
+      "label": "Q10.a",
+      "prompt": "She wants to kill you (p) again."
+    },
+    {
+      "id": "t7",
+      "label": "Q10.b",
+      "prompt": "I made him hear."
+    },
+    {
+      "id": "t8",
+      "label": "Q10.c",
+      "prompt": "You (s) did not love them (f)."
+    },
+    {
+      "id": "t9",
+      "label": "Q10",
+      "prompt": "3. On a separate sheet, explain your answers. NB Your explanation will only be marked if you are on the borderline."
+    }
+  ],
+  "round": "R1 · Advanced",
+  "problem_number": "x10",
+  "pdf_url": "https://www.uklo.org/wp-content/uploads/2022/05/2020_10.-Inapari.pdf",
+  "solution_pdf_url": "https://www.uklo.org/wp-content/uploads/2022/05/2020_10.-Inapari.pdf",
+  "solution": {
+    "notes": "Your name:\n\n            The UK Linguistics Olympiad 2020\n                                    Round 1\n\nSolution and marking.\nScoring: (max 34)\n\n      •   10.1: 1 point for each element (separated below by +) (max 17)\n              o Insist on correct gender and number for they/them and you\n      •   10.2: 1 point for each element (separate below by +) (max 17)\n              o Ignore spaces.\n      •   10.3: Do not mark the explanation; this will only be marked for borderline candidates.\n\n\n\n 10.1a. You (s) + hear+d + us. (4)\n\n b.        They (m) + do + not + want to + love + them (m) + again. (7)\n\n c.        We + did + not + make + you (p) + kill. (6)\n\n 10.2a. r+ynoha+pira+ma+nahâ+î + isa (7)\n\n b.        no+jama+chaji+ma+ri (5)\n\n c.        aa+pi+hunua+ma+rona (5)\n\nYour name:\n\n              The UK Linguistics Olympiad 2020\n                                 Round 1\n\nCommentary\n\n     NEG         SUBJ        stem      VOL/CAUS                    REPET   OBJ   3PL.SUBJ\n                                                           -ma     -naha           -na\n        aa-                                -pira\n                                          -chaji\n\n\n\nThe suffix -ma appears in all cases, except when -pira is by itself.\nThe subject affixes are as follows:\n\n                  Singular                Plural\n\n  1st             no- / n-                a- / aw-\n\n  2nd             pi- / p-                i- / 0-            isa\n\n  3rd masc        i- / r-                 i- / r-      -na\n\n  3rd fem         ru- / r-                ru- / r-     -na\n\n\n\nThe object affixes are:\n\n                  Singular                Plural\n\n  1st             -no                     -î*\n\n  2nd             -i                      -î*        isa\n\n  3rd masc        -ri                     -na\n\n  3rd fem         -ro                     -rona\n\n\n\n* a-î > âî",
+    "answers": {}
+  }
+}

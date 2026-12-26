@@ -7,9 +7,7 @@
   "type": "rosetta",
   "difficulty": "Intermediate",
   "source_url": "https://olimpicos.net/onling/#2021",
-  "round": "Problems",
-  "problem_number": "2",
-  "intro": "OnLing 2021 (Problems) — Problem 2: Wari.\n\nOpen the Official Problem PDF above to inspect any diagrams, scripts, or full formatting.",
+  "intro": "OnLing 2021 — Problem 2: Wari\n\nOnLing 2021 publishes its official analysis booklet for Wari. Work through the language system and use Reveal All Answers in the Tasks panel to compare with the official solution.",
   "corpus": {
     "sourceLabel": "Wari",
     "targetLabel": "English / Notes",
@@ -18,9 +16,20 @@
   "tasks": [
     {
       "id": "t1",
-      "label": "1",
-      "prompt": "Solve the tasks in the Official Problem PDF and record your rules and translations here."
+      "label": "1.",
+      "prompt": "Analyze the grammatical/phonological system of Wari and formulate the governing rules."
+    },
+    {
+      "id": "t2",
+      "label": "2.",
+      "prompt": "Verify your predictions against the official OnLing 2021 solution notes."
     }
   ],
-  "solution_pdf_url": "https://olimpicos.net/files/onling/OnLing_2021_S1-4.pdf"
+  "round": "Problems",
+  "problem_number": "2",
+  "solution_pdf_url": "https://olimpicos.net/files/onling/OnLing_2021_S1-4.pdf",
+  "solution": {
+    "notes": "2. Wari\n\nIn Wari, there are three genders: feminine (human females), masculine (human males and some\nanimals), and neuter (other animals and inanimate objects). Some nouns can also function as ad-\njectives or predicates (see below).\n\n                                                          Meaning as a     Meaning as an\n           Word                  Gender\n                                                             noun        adjective/predicate\n        homa            neuter                      fat                  fat\n\n        kaxima-         neuter                      foot\n\n        kima-           neuter                      chest\n\n        kopakaoq        masculine                   jaguar\n\n        mata            neuter                      sleep                sleepy\n\n        mijak           neuter                      pig\n\n        narimaq         feminine                    woman\n\n                                                       Meaning as a         Meaning as an\n           Word                Gender\n                                                          noun            adjective/predicate\n        pijeq         feminine or masculine         child (girl or boy)\n\n        qopa          neuter                        strength              strong\n\n        qoromijak     masculine                     dog\n\n        tapara-       neuter                        arm\n\n        taramaq       masculine                     man\n\n        tarawana-     neuter                        liver\n\n        waram         neuter                        monkey\n\nPossession in Wari is expressed by putting the possessor noun (if any) after the possessed noun,\nand suffixing the possessed noun accordingly:\n\n                                  Suffix              Possessor\n\n                                —              first person\n\n                                -m             second person\n\n                                -kon           third person masculine\n\n                                -kam           third person feminine\n\n                                -in            third person neuter\n\nAdjectives (and nouns serving as adjectives) precede the noun they describe. Adjectives and noun-\nadjectives take the same suffix as they would if they were a noun possessed by the noun they\ndescribe (third person masculine, feminine, or neuter).\n\n                                       Adjective          Meaning\n\n                                       orowaji-        immature\n\n                                       wiji-           small\n\n                                       xokori-         young\n\nAdjectives in the predicate position are suffixed to mark the gender of the subject. Nouns serving\nas adjectives, on the other hand, are not suffixed for subject gender when they are in the predicate\nposition. Neither are verbs.\n\n                                           Verb        Meaning\n\n                                         kaoq         eat\n\n                                         tatamq       laugh\n\n                                         tok          drink\n\nSentence structure:\n\n              Sentence         Gender of\n                                           ",
+    "answers": {}
+  }
 }

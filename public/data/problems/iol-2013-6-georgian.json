@@ -7,9 +7,7 @@
   "type": "rosetta",
   "difficulty": "Olympiad",
   "source_url": "https://olimpicos.net/iol/#2013",
-  "round": "Team Contest",
-  "problem_number": "6",
-  "intro": "en Manchester (Great Britain), 22–26 July 2013 Team Contest Problem\n\nFifteen years ago the British poet, critic, and biographer Martin Seymour-Smith compiled a certain list. The following two pages contain that list in a Georgian translation, written in the ancient Nuskhuri alphabet (9th century). Translate as much of it as you can into English. —Ivan Derzhanski\n\nტექსტი) სიკვდილიდან ტექსტი)",
+  "intro": "en Manchester (Great Britain), 22–26 July 2013 Team Contest Problem\n\nFifteen years ago the British poet, critic, and biographer Martin Seymour-Smith compiled a certain list. The following two pages contain that list in a Georgian translation, written in the ancient Nuskhuri alphabet (9th century). Translate as much of it as you can into English. —Ivan Derzhanski\n\nტექსტი) სიკვდილიდან ტექსტი) შესახებ საწყისები",
   "corpus": {
     "sourceLabel": "Georgian",
     "targetLabel": "English / Gloss",
@@ -295,8 +293,125 @@
     {
       "id": "t1",
       "label": "1",
-      "prompt": "Solve the tasks in the Official Problem PDF and record your rules and translations here."
+      "prompt": "Fill in blank (1): 1 | (ჩინური კლასიკური ტექსტი) | ი ძინი"
+    },
+    {
+      "id": "t2",
+      "label": "2",
+      "prompt": "Fill in blank (2): 2 | (ებრაული საღვთო წერილი) | ებრაული ბიბლია"
+    },
+    {
+      "id": "t3",
+      "label": "3",
+      "prompt": "Fill in blank (3): 3 | ჰომეროსი | ილიადა და ოდისეა"
+    },
+    {
+      "id": "t4",
+      "label": "4",
+      "prompt": "Fill in blank (4): 4 | (ინდუსური წერილი) | უპანიშადები"
+    },
+    {
+      "id": "t5",
+      "label": "5",
+      "prompt": "Fill in blank (5): 5 | ლაო-ძი | დაო დე ძინი"
+    },
+    {
+      "id": "t6",
+      "label": "6",
+      "prompt": "Fill in blank (6): 6 | (ზოროასტრიული წერილი) | ავესტა"
+    },
+    {
+      "id": "t7",
+      "label": "7",
+      "prompt": "Fill in blank (7): 7 | კონფუცი | ანალექტები"
+    },
+    {
+      "id": "t8",
+      "label": "8",
+      "prompt": "Fill in blank (8): 8 | თუკიდიდე | პელოპონესის ომის ისტორია"
+    },
+    {
+      "id": "t9",
+      "label": "9",
+      "prompt": "Fill in blank (9): 9 | ჰიპოკრატე | ჰიპოკრატეს შრომები"
+    },
+    {
+      "id": "t10",
+      "label": "10",
+      "prompt": "Fill in blank (10): 10 | არისტოტელე | არისტოტელეს შრომები"
+    },
+    {
+      "id": "t11",
+      "label": "11",
+      "prompt": "Fill in blank (11): 11 | ჰეროდოტე | ჰეროდოტეს ისტორიები"
+    },
+    {
+      "id": "t12",
+      "label": "12",
+      "prompt": "Fill in blank (12): 12 | პლატონი | რესპუბლიკა"
+    },
+    {
+      "id": "t13",
+      "label": "13",
+      "prompt": "Fill in blank (13): 13 | ევკლიდე | საწყისები"
+    },
+    {
+      "id": "t14",
+      "label": "14",
+      "prompt": "Fill in blank (14): 14 | (თერავადა ბუდისტური | დჰარმაპედე"
+    },
+    {
+      "id": "t15",
+      "label": "15",
+      "prompt": "Fill in blank (15): 15 | ვირგილიუსი | ენეიდა"
+    },
+    {
+      "id": "t16",
+      "label": "16",
+      "prompt": "Fill in blank (16): 16 | ლუკრეციუსი | ბუნების საგნები"
+    },
+    {
+      "id": "t17",
+      "label": "17",
+      "prompt": "Fill in blank (17): 17 | ფილონ ალექსანდრიელი | წმინდა კანონების ალეგორიული გამოფენები"
+    },
+    {
+      "id": "t18",
+      "label": "18",
+      "prompt": "Fill in blank (18): 18 | (ქრისტიანული წერილი) | ახალი აღთქმა"
+    },
+    {
+      "id": "t19",
+      "label": "19",
+      "prompt": "Fill in blank (19): 19 | პლუტარქე | პარალელური ბიოგრაფიები"
+    },
+    {
+      "id": "t20",
+      "label": "20",
+      "prompt": "Fill in blank (20): 20 | კორნელიუს ტაციტუსი | ანალები, ღვთისმეტყველი ავგუსტეს"
+    },
+    {
+      "id": "t21",
+      "label": "21",
+      "prompt": "Fill in blank (21): 21 | ვალენტინოსი | სიმართლის სახარება"
+    },
+    {
+      "id": "t22",
+      "label": "22",
+      "prompt": "Fill in blank (22): 22 | მარკუს ავრელიუსი | ფიქრები"
+    },
+    {
+      "id": "t23",
+      "label": "23",
+      "prompt": "Fill in blank (23): 23 | სექსტუს ემპირიკუსი | პირონული დებულებები"
+    },
+    {
+      "id": "t24",
+      "label": "24",
+      "prompt": "Fill in blank (24): 24 | პლოტინუსი | ენეადები"
     }
   ],
+  "round": "Team Contest",
+  "problem_number": "6",
   "pdf_url": "https://olimpicos.net/files/iol/IOL_2013_Q6.pdf"
 }

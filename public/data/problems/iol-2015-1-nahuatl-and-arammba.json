@@ -7,8 +7,6 @@
   "type": "numerals",
   "difficulty": "Olympiad",
   "source_url": "https://olimpicos.net/iol/#2015",
-  "round": "Individual Contest",
-  "problem_number": "1",
   "intro": "Arammba: cen-xiquipilli = weremeke tarumba nimbo yànparo (16)",
   "corpus": {
     "kind": "equations",
@@ -77,9 +75,11 @@
     {
       "id": "t3",
       "label": "c",
-      "prompt": "Write out in Arammba: 43; 569. △ !    Classical Nahuatl, of the Uto–Aztecan family, was the language of the Aztec Empire in Mexico. The Arammba language (also called Serki, Serkisetavi, or Upper Morehead) belongs to the South-Central Papuan family. It is spoken by approx. 970 people in Papua New Guinea. —Milena Veneva Individual Contest Problems"
+      "prompt": "Write out in Arammba: 43; 569."
     }
   ],
+  "round": "Individual Contest",
+  "problem_number": "1",
   "pdf_url": "https://olimpicos.net/files/iol/IOL_2015_Q1-5.pdf",
   "solution_pdf_url": "https://olimpicos.net/files/iol/IOL_2015_S1-5.pdf"
 }

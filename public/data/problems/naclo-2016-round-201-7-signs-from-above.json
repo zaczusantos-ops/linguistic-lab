@@ -4,63 +4,217 @@
   "olympiad": "NACLO",
   "year": 2016,
   "language": "Cistercian Sign",
-  "type": "kibuzi",
+  "type": "phonology",
   "difficulty": "Intermediate",
   "source_url": "https://olimpicos.net/naclo/#2016",
-  "round": "Problems",
-  "problem_number": "7",
-  "intro": "The Cistercians are an order of Christian monks still active today, who, for reasons including vows of silence, have developed rudimentary sign languages. Below are several words in the Cistercian Sign Language (each group of signs below is1 one word - each individual sign is labeled with a number) in arbitrary order, and their translations in English. The particular variety of Cistercian sign language represented here is that of a monastery in the U.S.; signs in other communities may vary from those presented here. G1. Determine the correct correspondences. For each part, write the capital letter corresponding to a Cis- tercian Sign Language word. a.              b.                c.              d.               e.               f.        g.           h. i.              j.               k.               l.             m.               n.         o.           p. q.               r.               s.              t.              u.               v.         w. G2. Translate the following into Cistercian Sign Language (for each word, the answer will be a single sign.",
+  "intro": "The Cistercians are an order of Christian monks still active today, who, for reasons including vows of silence, have developed rudimentary sign languages. Below are several words in the Cistercian Sign Language (each group of signs below is1 one word - each individual sign is labeled with a number) in arbitrary order, and their translations in English.\n\nThe particular variety of Cistercian sign language represented here is that of a monastery in the U.S.; signs in other communities may vary from those presented here.",
   "corpus": {
-    "sourceLabel": "Cistercian Sign",
-    "targetLabel": "Translations (Scrambled)",
-    "sourceItems": [
+    "formALabel": "Form A",
+    "formBLabel": "Form B",
+    "entries": [
       {
-        "id": "s-1",
-        "text": "(D)"
+        "id": "p-1",
+        "formA": "(A)",
+        "formB": "(B)",
+        "gloss": "(C)"
       },
       {
-        "id": "s-2",
-        "text": "h. Christmas4"
+        "id": "p-2",
+        "formA": "(F)",
+        "formB": "(G)",
+        "gloss": "(H)"
       },
       {
-        "id": "s-3",
-        "text": "a."
+        "id": "p-3",
+        "formA": "(I)",
+        "formB": "(J)",
+        "gloss": "(K)"
       },
       {
-        "id": "s-4",
-        "text": "c."
-      }
-    ],
-    "targetItems": [
-      {
-        "id": "t-1",
-        "label": "A",
-        "text": "(E)"
+        "id": "p-4",
+        "formA": "(L)",
+        "formB": "(M)",
+        "gloss": "(N)"
       },
       {
-        "id": "t-2",
-        "label": "B",
-        "text": "p. Italy"
+        "id": "p-5",
+        "formA": "(O)",
+        "formB": "(P)",
+        "gloss": "(Q)"
       },
       {
-        "id": "t-3",
-        "label": "C",
-        "text": "b."
+        "id": "p-6",
+        "formA": "(R)",
+        "formB": "(S)",
+        "gloss": "(T)"
       },
       {
-        "id": "t-4",
-        "label": "D",
-        "text": "d."
+        "id": "p-7",
+        "formA": "(U)",
+        "formB": "(V)",
+        "gloss": "(W)"
       }
     ]
   },
   "tasks": [
     {
       "id": "t1",
-      "label": "1",
-      "prompt": "Solve the tasks in the Official Problem PDF and record your rules and translations here."
+      "label": "G1",
+      "prompt": "Determine the correct correspondences. For each part, write the capital letter corresponding to a Cis- tercian Sign Language word."
+    },
+    {
+      "id": "t2",
+      "label": "G1.a",
+      "prompt": "apple"
+    },
+    {
+      "id": "t3",
+      "label": "G1.i",
+      "prompt": "a Cistercian monk"
+    },
+    {
+      "id": "t4",
+      "label": "G1.q",
+      "prompt": "milk"
+    },
+    {
+      "id": "t5",
+      "label": "G1.b",
+      "prompt": "barn"
+    },
+    {
+      "id": "t6",
+      "label": "G1.j",
+      "prompt": "Cistercians"
+    },
+    {
+      "id": "t7",
+      "label": "G1.r",
+      "prompt": "a nun"
+    },
+    {
+      "id": "t8",
+      "label": "G1.c",
+      "prompt": "bathroom"
+    },
+    {
+      "id": "t9",
+      "label": "G1.k",
+      "prompt": "dormitory"
+    },
+    {
+      "id": "t10",
+      "label": "G1.s",
+      "prompt": "poetry"
+    },
+    {
+      "id": "t11",
+      "label": "G1.d",
+      "prompt": "Benedictines2"
+    },
+    {
+      "id": "t12",
+      "label": "G1.l",
+      "prompt": "(to) drink"
+    },
+    {
+      "id": "t13",
+      "label": "G1.t",
+      "prompt": "queen bee"
+    },
+    {
+      "id": "t14",
+      "label": "G1.e",
+      "prompt": "the Blessed Sacrament3"
+    },
+    {
+      "id": "t15",
+      "label": "G1.m",
+      "prompt": "England"
+    },
+    {
+      "id": "t16",
+      "label": "G1.u",
+      "prompt": "snow"
+    },
+    {
+      "id": "t17",
+      "label": "G1.f",
+      "prompt": "cake"
+    },
+    {
+      "id": "t18",
+      "label": "G1.n",
+      "prompt": "ice"
+    },
+    {
+      "id": "t19",
+      "label": "G1.v",
+      "prompt": "tree"
+    },
+    {
+      "id": "t20",
+      "label": "G1.g",
+      "prompt": "chocolate milk"
+    },
+    {
+      "id": "t21",
+      "label": "G1.o",
+      "prompt": "Iceland"
+    },
+    {
+      "id": "t22",
+      "label": "G1.w",
+      "prompt": "wooden table"
+    },
+    {
+      "id": "t23",
+      "label": "G1.h",
+      "prompt": "Christmas4"
+    },
+    {
+      "id": "t24",
+      "label": "G1.p",
+      "prompt": "Italy"
+    },
+    {
+      "id": "t25",
+      "label": "G2",
+      "prompt": "Translate the following into Cistercian Sign Language (for each word, the answer will be a single sign."
+    },
+    {
+      "id": "t26",
+      "label": "29",
+      "prompt": "Write the number of that sign)."
+    },
+    {
+      "id": "t27",
+      "label": "G2.a",
+      "prompt": "baby"
+    },
+    {
+      "id": "t28",
+      "label": "G2.b",
+      "prompt": "(to) pour"
+    },
+    {
+      "id": "t29",
+      "label": "G2.c",
+      "prompt": "rain"
+    },
+    {
+      "id": "t30",
+      "label": "G2.d",
+      "prompt": "tea"
+    },
+    {
+      "id": "t31",
+      "label": "G2.c",
+      "prompt": "d. A Cistercian monk (left) and a Benedictine monk (right), wearing the traditional garments of their orders. The Benedictines are another order of Christian monks (see pictures above on this page). The Blessed Sacrament is a term used to refer to the bread used in a particular ritual. Christmas is a holiday celebrating the birth of the Christian figure Jesus."
     }
   ],
+  "round": "Problems",
+  "problem_number": "7",
   "pdf_url": "https://olimpicos.net/files/naclo/NACLO_2016_1_Q7.pdf",
   "solution_pdf_url": "https://olimpicos.net/files/naclo/NACLO_2016_1_S7.pdf"
 }

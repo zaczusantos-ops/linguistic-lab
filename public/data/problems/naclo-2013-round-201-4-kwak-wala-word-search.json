@@ -7,22 +7,160 @@
   "type": "rosetta",
   "difficulty": "Intermediate",
   "source_url": "https://olimpicos.net/naclo/#2013",
-  "round": "Problems",
-  "problem_number": "4",
-  "intro": "Do not scan this page\n\nKwak’wala is the language of the Kwakwaka’wakw people, one of Canada’s many aboriginal nations. It is spoken on and around Vancouver Island, but only a few hundred fluent speakers remain. We’ve hidden 30 Kwak’wala words in the puzzle on the following page, horizontally, vertically, or diagonally, but we’ve only given you 10 of them. Your challenge is to find the remaining 20 words and match them to their meanings. K’W      A     KW       N       I      U      A     KW       A      ’M      K’    XW G      X       T      A      Y       A      Y        A     G       A      Y      U Y      I      DL      A      X       P’     U        G     D      TL      A       Y ’L    GW      D       U      K’      I     KW        A    DL       I      K’     A B      A      K       A      Y       U     GW        Y    T’S     DZ       I      B K’     T’S     ’M      A     KW       A      L        A     S      K’      N       I",
+  "intro": "Do not scan this page\n\nKwak’wala is the language of the Kwakwaka’wakw people, one of Canada’s many aboriginal nations. It is spoken on and around Vancouver Island, but only a few hundred fluent speakers remain. We’ve hidden 30 Kwak’wala words in the puzzle on the following page, horizontally, vertically, or diagonally, but we’ve only given you 10 of them. Your challenge is to find the remaining 20 words and match them to their meanings. K’W      A     KW       N       I      U      A     KW       A      ’M      K’    XW G      X       T      A      Y       A      Y        A     G       A      Y      U Y      I      DL      A      X       P’     U        G     D      TL      A       Y ’L    GW      D       U      K’      I     KW        A    DL       I      K’     A B      A      K       A      Y       U     GW        Y    T’S     DZ       I      B K’     T’S     ’M      A     KW       A      L        A     S      K’      N       I K      I      DL      A      T’S     I      B     XW       Y      T’L     U       L Y      ’M    K’W      I      P’      A      U        A     T’      U     XW       I",
   "corpus": {
     "sourceLabel": "Kwak'wala Word Search",
-    "targetLabel": "English / Gloss",
+    "targetLabel": "English / Notes",
     "entries": [
       {
         "id": "r-1",
-        "source": "YOUR NAME:",
-        "target": "REGISTRATION #"
+        "source": "(D) Kwak’wala Word Search (1/2) [20 points]",
+        "target": ""
       },
       {
         "id": "r-2",
-        "source": "YOUR NAME:",
-        "target": "REGISTRATION #"
+        "source": "KW       G      A       I      T’S     N      Y        S     ’L      B      U     XW",
+        "target": ""
+      },
+      {
+        "id": "r-3",
+        "source": "X     TS      N       L       I      P      A        A     A      TS      K      U",
+        "target": ""
+      },
+      {
+        "id": "r-4",
+        "source": "D      U      K’      T’     T’S     L     GW        I     G     XW       A      N",
+        "target": ""
+      },
+      {
+        "id": "r-5",
+        "source": "XW       S      A       L      A       K      A        Y     A       A      ’M      I",
+        "target": ""
+      },
+      {
+        "id": "r-6",
+        "source": "I      K’     D       P      G     GW       ’M       B    KW     K’W     T’S     T’L",
+        "target": ""
+      },
+      {
+        "id": "r-7",
+        "source": "A      Ḵ      A       ’L     M       U       I       I     A       A      U       I",
+        "target": ""
+      },
+      {
+        "id": "r-8",
+        "source": "A     T’S    KW      DZ      A       ’L     X        TS    P      T’      K’      K",
+        "target": ""
+      },
+      {
+        "id": "r-9",
+        "source": "KW       A      K       I      TL      A     GW        A     K      M       A      TL",
+        "target": ""
+      },
+      {
+        "id": "r-10",
+        "source": "Notes: Some two-character sequences, like tl, dl, kw, gw, and ts, are treated as single letters in the",
+        "target": ""
+      },
+      {
+        "id": "r-11",
+        "source": "Kwak’wala alphabet. a represents an “uh” sound. k and g are pronounced like “k” and hard “g”, but with",
+        "target": ""
+      },
+      {
+        "id": "r-12",
+        "source": "the tongue further back in the mouth. x is pronounced like the “h” in “human”, and x like the “ch” in",
+        "target": ""
+      },
+      {
+        "id": "r-13",
+        "source": "“Bach”. An apostrophe indicates that the sound is pronounced with increased pressure at the back of the",
+        "target": ""
+      },
+      {
+        "id": "r-14",
+        "source": "throat.",
+        "target": ""
+      },
+      {
+        "id": "r-15",
+        "source": "Enter one character as it appears in the word search per cell.",
+        "target": ""
+      },
+      {
+        "id": "r-16",
+        "source": "an iron",
+        "target": ""
+      },
+      {
+        "id": "r-17",
+        "source": "berry cakes                             ’L     A      G      A     KW",
+        "target": ""
+      },
+      {
+        "id": "r-18",
+        "source": "bowl for candlefish oil",
+        "target": ""
+      },
+      {
+        "id": "r-19",
+        "source": "broom                                   X       I    GW      A      Y      U",
+        "target": ""
+      },
+      {
+        "id": "r-20",
+        "source": "deck of cards                           L       I     B      A      Y      U",
+        "target": ""
+      },
+      {
+        "id": "r-21",
+        "source": "dustpan",
+        "target": ""
+      },
+      {
+        "id": "r-22",
+        "source": "envelope",
+        "target": ""
+      },
+      {
+        "id": "r-23",
+        "source": "expert card player",
+        "target": ""
+      },
+      {
+        "id": "r-24",
+        "source": "expert knitter",
+        "target": ""
+      },
+      {
+        "id": "r-25",
+        "source": "fisherman                               K       I     T’L     I     N      U     XW",
+        "target": ""
+      },
+      {
+        "id": "r-26",
+        "source": "fishing boat",
+        "target": ""
+      },
+      {
+        "id": "r-27",
+        "source": "food for dipping in oil                 T’S    A      P      A      L      A       S",
+        "target": ""
+      },
+      {
+        "id": "r-28",
+        "source": "knitting basket                         Y      A      G      A      T’S     I",
+        "target": ""
+      },
+      {
+        "id": "r-29",
+        "source": "knitting needles",
+        "target": ""
+      },
+      {
+        "id": "r-30",
+        "source": "letter                                  K’     A      D      A     KW",
+        "target": ""
       }
     ]
   },
@@ -30,9 +168,16 @@
     {
       "id": "t1",
       "label": "1",
-      "prompt": "Solve the tasks in the Official Problem PDF and record your rules and translations here."
+      "prompt": "given you 10 of them. Your challenge is to find the remaining 20 words and match them to their meanings."
+    },
+    {
+      "id": "t2",
+      "label": "2",
+      "prompt": "to write                                K’     A      T      A"
     }
   ],
+  "round": "Problems",
+  "problem_number": "4",
   "pdf_url": "https://olimpicos.net/files/naclo/NACLO_2013_1_Q4.pdf",
   "solution_pdf_url": "https://olimpicos.net/files/naclo/NACLO_2013_1_S4.pdf"
 }

@@ -7,9 +7,7 @@
   "type": "rosetta",
   "difficulty": "Intermediate",
   "source_url": "https://olimpicos.net/plo/#2011",
-  "round": "Problems",
-  "problem_number": "1",
-  "intro": "Problem No. 1 (5 Points): Norwegian\n\nConsider four words in the Norwegian language1 :\n\nfarmor, farfar, mormor, morfar\n\nThe first one can be translated into English as ‘grandmother’, but good Norwegian-English dictionaries usually give the more precise translation.\n\nAssignment. Find out the precise meaning of the Norwegian word farmor. Translate the remaining three words into English. Explain your solution. The Norwegian language is a North Germanic language spoken primarily in Norway, where it is the official language. It is spoken by more than 5 mln people.\n\n- Yu. Kuznetsova",
+  "intro": "Problem No. 1 (5 Points): Norwegian\n\nConsider four words in the Norwegian language1 :\n\nfarmor, farfar, mormor, morfar\n\nThe first one can be translated into English as ‘grandmother’, but good Norwegian-English dictionaries usually give the more precise translation.",
   "corpus": {
     "sourceLabel": "Norwegian",
     "targetLabel": "English / Notes",
@@ -18,10 +16,17 @@
   "tasks": [
     {
       "id": "t1",
-      "label": "1",
-      "prompt": "Solve the tasks in the Official Problem PDF and record your rules and translations here."
+      "label": ".",
+      "prompt": "Find out the precise meaning of the Norwegian word farmor."
+    },
+    {
+      "id": "t2",
+      "label": "2",
+      "prompt": "Translate the remaining three words into English. Explain your solution. The Norwegian language is a North Germanic language spoken primarily in Norway, where it is the official language. It is spoken by more than 5 mln people. - Yu. Kuznetsova"
     }
   ],
+  "round": "Problems",
+  "problem_number": "1",
   "pdf_url": "https://olimpicos.net/files/plo/PLO_2011_Q1.pdf",
   "solution_pdf_url": "https://olimpicos.net/files/plo/PLO_2011_S1.pdf"
 }

@@ -1,0 +1,125 @@
+{
+  "id": "uklo-archive-2018-r1-9-pame",
+  "title": "Pame",
+  "olympiad": "UKLO",
+  "year": 2018,
+  "language": "Northern Pame",
+  "type": "numerals",
+  "difficulty": "Advanced",
+  "source_url": "https://www.uklo.org/past-exam-papers/",
+  "intro": "Problem 9. Central Pamerican sums Northern and Central Pame are distinct but related languages spoken in the state of San Luis Potosí in Mexico by approximately 5,000 people each. In the following examples, you may like to know the following pronunciation facts. ejective (‘spat out’) First, here are some numbers in Northern Pame: (1) 9 = kara tenhiuɲ sante (2) 13 = kara tenhiuɲ gitʃ’aḭ (3) 17 = kanuje tenhiuɲ sante (4) 20 = kanuje tenhiuɲ giriuḭ (5) 26 = karnuʔ tenhiuɲ nuji (6) 30 = karnuʔ tenhiuɲ tiria\n\nLanguage family: Otomanguean | Author: Milena Veneva | UKLO official level/mean score: Advanced_ [7%]",
+  "corpus": {
+    "kind": "list",
+    "entries": [
+      {
+        "id": "n-1",
+        "expression": " = ɲ - palatal nasal, like ni in onion."
+      },
+      {
+        "id": "n-2",
+        "expression": " = ʃ’- postalveolar fricative, like sh in shell, but"
+      },
+      {
+        "id": "n-3",
+        "expression": " = k’ – velar stop like k in kiss, but ejective."
+      },
+      {
+        "id": "n-4",
+        "expression": " = ḭ - ee sound as in fee, but with ‘creaky’ voice."
+      },
+      {
+        "id": "n-5",
+        "expression": " = ʔ - glottal stop, like the t in London butter (often written bu’er)."
+      },
+      {
+        "id": "n-6",
+        "expression": " = ũ – oo sound as in zoo, but nasalised like on in French bonjour."
+      }
+    ]
+  },
+  "tasks": [
+    {
+      "id": "t1",
+      "label": "8",
+      "prompt": "nda ntsawʔ + seskaʔai nda ntsawʔ nda = nda lien tiliɲũhũɲ"
+    },
+    {
+      "id": "t2",
+      "label": "9",
+      "prompt": "kiɲui + nda ntsawʔ = seskaʔai nui"
+    },
+    {
+      "id": "t3",
+      "label": "10",
+      "prompt": "nda lien nda * nui = nui lien nui"
+    },
+    {
+      "id": "t4",
+      "label": "11",
+      "prompt": "tiliɲũhũɲ + kik’ai = tilija * nui"
+    },
+    {
+      "id": "t5",
+      "label": "12",
+      "prompt": "seskaʔai ranhũʔ * ranhũʔ = nda lien seskaʔai nda ntsawʔ nda"
+    },
+    {
+      "id": "t6",
+      "label": "13",
+      "prompt": "seskaʔai kik’ai + kik’ai = nui * seskaʔai"
+    },
+    {
+      "id": "t7",
+      "label": "14",
+      "prompt": "kik’ai + ranhũʔ = nda ntsawʔ"
+    },
+    {
+      "id": "t8",
+      "label": "15",
+      "prompt": "nda + nui = ranhũʔ And finally an equality in both languages:"
+    },
+    {
+      "id": "t9",
+      "label": "16",
+      "prompt": "Northern Pame: Central Pame: teriuhiɲ * kara tenhiuɲ nuji = ranhũʔ lien seskaʔai,"
+    },
+    {
+      "id": "t10",
+      "label": "Q.9.1",
+      "prompt": "On the answer sheet, write out the following numbers in Northern Pame: 2, 31."
+    },
+    {
+      "id": "t11",
+      "label": "Q.9.2",
+      "prompt": "Write out the following numbers in Central Pame: 9, 56, 60."
+    },
+    {
+      "id": "t12",
+      "label": "Q.9.3",
+      "prompt": "Explain clearly and succinctly how the number systems of Northern Pame and Central Pame work and how they differ. [NB This question will only be marked as a tie-breaker.] Answer sheet"
+    },
+    {
+      "id": "t13",
+      "label": "Q.9.3.9.1",
+      "prompt": "Northern Pame 2: 31:"
+    },
+    {
+      "id": "t14",
+      "label": "Q.9.3.9.2",
+      "prompt": "Central Pame 9: 56: 60:"
+    },
+    {
+      "id": "t15",
+      "label": "Q.9.3",
+      "prompt": "Explanation"
+    }
+  ],
+  "round": "R1 · Advanced",
+  "problem_number": "9",
+  "pdf_url": "https://www.uklo.org/wp-content/uploads/2022/05/2018_9-Pame.pdf",
+  "solution_pdf_url": "https://www.uklo.org/wp-content/uploads/2022/05/2018_9-Pame.pdf",
+  "solution": {
+    "notes": "Solution and marking.\nScoring: max 18\n\n      Q.9.1,2. 1 for each correct Pame word (max 13)\n           o Ignore spelling errors (one letter wrong per word)\n           o Require correct position, but only relative to preceding correct words.\n                     e.g. for 56 = lien nui seskaʔai tilija, accept all words except nui\n                     for 56 = lien nda ntsawʔ nda, accept lien\n      Q.9.3. DON’T MARK THIS QUESTION!\n\n\n\n 9.1. Northern Pame\n 2: nuji\n 31: karnuʔ tenhiuɲ teriuhiɲ\n 9.2. Central Pame\n 9: nda ntsawʔ nda\n 56: nui lien seskaʔai tilija\n 60: ranhũʔ lien\n\nCommentary\nNorthern Pame:\n\n   base: tenhiuɲ = 8;\n   order: multiplier_base_addend, i.e. the numbers have the following form:\n    α tenhiuɲ β = 8*α + β, where 1 ≤ α, β ≤ 7;\n   numbers between 1 and 3 have two different names which are used as multipliers and\n    addends, respectively.\n\n                1           2          3          4           5          6          7\n     α         kara      kanuje     karnuʔ      giriuḭ\n     β        sante       nuji       rnuʔ       giriuḭ     gitʃ’aḭ      tiria    teriuhiɲ\n\nYour name:\n\nThe UK Linguistics Olympiad 2018\nCentral Pame:\nSince the two languages are cognate, it can be expected that at least some words with\nidentical meanings are going to turn out to be more or less similar.\n\n    1    nda           5    kik’ai         9       nda ntsawʔ nda\n    2    nui           6    tilija         10      seskaʔai\n    3    ranhũʔ        7    tiliɲũhũɲ      20      nda lien\n    4    kiɲui         8    nda ntsawʔ     β*20    β lien\n\n\n       base: 20, subbase 10 (seskaʔai);\n       order: multiplier_base_addend, i.e. the numbers have the following form:\n        seskaʔai β = 10 + β, β ≥ 1;\n        α lien β = α*20 + β, α ≥ 1, β ≥ 1.",
+    "answers": {}
+  }
+}

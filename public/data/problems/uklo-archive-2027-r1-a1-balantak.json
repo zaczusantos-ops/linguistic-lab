@@ -1,0 +1,287 @@
+{
+  "id": "uklo-archive-2027-r1-a1-balantak",
+  "title": "Balantak",
+  "olympiad": "UKLO",
+  "year": 2027,
+  "language": "Balantak",
+  "type": "rosetta",
+  "difficulty": "Advanced",
+  "source_url": "https://www.uklo.org/past-exam-papers/",
+  "intro": "Problem 1. Balantak (20 marks) Balantak is an Austronesian language, spoken by approximately 30,000 people on the East peninsula of Sulawesi in Indonesia. Below are some words in Balantak with their English transla- tions. Note that ’ is the consonant in the middle of uh-oh; cassava is a potato-like vegetable, and durian is a fruit. In this problem, your is singular (i.e. refers to just the listener), while our is inclusive (i.e. refers to a group including both the speaker and the listener).\n\nLanguage family: Austronesian, Malayo-Polynesian | Author: Sam Ahmed | UKLO official level/mean score: Advanced [69%]",
+  "corpus": {
+    "sourceLabel": "Balantak",
+    "targetLabel": "English / Gloss",
+    "entries": [
+      {
+        "id": "r-1",
+        "source": "ale’",
+        "target": "garden"
+      },
+      {
+        "id": "r-2",
+        "source": "opuuwum",
+        "target": "your egg"
+      },
+      {
+        "id": "r-3",
+        "source": "ale’ta",
+        "target": "our garden"
+      },
+      {
+        "id": "r-4",
+        "source": "palaa",
+        "target": "palm/sole"
+      },
+      {
+        "id": "r-5",
+        "source": "apu",
+        "target": "fire"
+      },
+      {
+        "id": "r-6",
+        "source": "piita",
+        "target": "our bicycle"
+      },
+      {
+        "id": "r-7",
+        "source": "apuum",
+        "target": "your fire"
+      },
+      {
+        "id": "r-8",
+        "source": "piitku",
+        "target": "my bicycle"
+      },
+      {
+        "id": "r-9",
+        "source": "bakoko’na",
+        "target": "his/her machete"
+      },
+      {
+        "id": "r-10",
+        "source": "piiwit",
+        "target": "your bicycle"
+      },
+      {
+        "id": "r-11",
+        "source": "bakoko’om",
+        "target": "your machete"
+      },
+      {
+        "id": "r-12",
+        "source": "roona",
+        "target": "his/her banana leaf"
+      },
+      {
+        "id": "r-13",
+        "source": "bolusukonta",
+        "target": "our durian"
+      },
+      {
+        "id": "r-14",
+        "source": "saraat",
+        "target": "your foot/leg"
+      },
+      {
+        "id": "r-15",
+        "source": "bolusukoon",
+        "target": "your durian"
+      },
+      {
+        "id": "r-16",
+        "source": "saratku",
+        "target": "my foot/leg"
+      },
+      {
+        "id": "r-17",
+        "source": "doi’im",
+        "target": "your money"
+      },
+      {
+        "id": "r-18",
+        "source": "suloongku",
+        "target": "my heart"
+      },
+      {
+        "id": "r-19",
+        "source": "doi’ku",
+        "target": "my money"
+      },
+      {
+        "id": "r-20",
+        "source": "suloowom",
+        "target": "your heart"
+      },
+      {
+        "id": "r-21",
+        "source": "kasabiiwim",
+        "target": "your cassava"
+      },
+      {
+        "id": "r-22",
+        "source": "tamaam",
+        "target": "your father"
+      },
+      {
+        "id": "r-23",
+        "source": "kopina",
+        "target": "his/her coffee"
+      },
+      {
+        "id": "r-24",
+        "source": "tamanta",
+        "target": "our father"
+      },
+      {
+        "id": "r-25",
+        "source": "kopingku",
+        "target": "my coffee"
+      },
+      {
+        "id": "r-26",
+        "source": "weer",
+        "target": "water"
+      },
+      {
+        "id": "r-27",
+        "source": "ngaanta",
+        "target": "our name"
+      },
+      {
+        "id": "r-28",
+        "source": "wewerna",
+        "target": "his/her lips"
+      },
+      {
+        "id": "r-29",
+        "source": "opuu",
+        "target": "egg"
+      },
+      {
+        "id": "r-30",
+        "source": "wuukta",
+        "target": "our hair"
+      },
+      {
+        "id": "r-31",
+        "source": "opuunta",
+        "target": "our egg"
+      },
+      {
+        "id": "r-32",
+        "source": "wuuku",
+        "target": "my hair"
+      }
+    ]
+  },
+  "tasks": [
+    {
+      "id": "t1",
+      "label": "Q1.1",
+      "prompt": "Translate into English:"
+    },
+    {
+      "id": "t2",
+      "label": "Q1.1.a",
+      "prompt": "wuuwuk"
+    },
+    {
+      "id": "t3",
+      "label": "Q1.1.d",
+      "prompt": "weweer"
+    },
+    {
+      "id": "t4",
+      "label": "Q1.1.b",
+      "prompt": "doi’na"
+    },
+    {
+      "id": "t5",
+      "label": "Q1.1.e",
+      "prompt": "weewer"
+    },
+    {
+      "id": "t6",
+      "label": "Q1.1.c",
+      "prompt": "ngaanku"
+    },
+    {
+      "id": "t7",
+      "label": "Q1.1.f",
+      "prompt": "roowon"
+    },
+    {
+      "id": "t8",
+      "label": "Q1.2",
+      "prompt": "Translate into Balantak:"
+    },
+    {
+      "id": "t9",
+      "label": "Q1.2.g",
+      "prompt": "your palm/sole"
+    },
+    {
+      "id": "t10",
+      "label": "Q1.2.m",
+      "prompt": "our foot/leg"
+    },
+    {
+      "id": "t11",
+      "label": "Q1.2.h",
+      "prompt": "his/her heart"
+    },
+    {
+      "id": "t12",
+      "label": "Q1.2.n",
+      "prompt": "your name"
+    },
+    {
+      "id": "t13",
+      "label": "Q1.2.i",
+      "prompt": "our palm/sole"
+    },
+    {
+      "id": "t14",
+      "label": "Q1.2.o",
+      "prompt": "durian"
+    },
+    {
+      "id": "t15",
+      "label": "Q1.2.j",
+      "prompt": "banana leaf"
+    },
+    {
+      "id": "t16",
+      "label": "Q1.2.p",
+      "prompt": "my water"
+    },
+    {
+      "id": "t17",
+      "label": "Q1.2.k",
+      "prompt": "my fire"
+    },
+    {
+      "id": "t18",
+      "label": "Q1.2.q",
+      "prompt": "his/her durian"
+    },
+    {
+      "id": "t19",
+      "label": "Q1.2.l",
+      "prompt": "your coffee"
+    },
+    {
+      "id": "t20",
+      "label": "Q1.2.r",
+      "prompt": "your garden"
+    }
+  ],
+  "round": "R1 · Advanced",
+  "problem_number": "A1",
+  "pdf_url": "https://www.uklo.org/wp-content/uploads/2026/12/A1-Balantak.pdf",
+  "solution_pdf_url": "https://www.uklo.org/wp-content/uploads/2026/12/A1-Balantak.pdf",
+  "solution": {
+    "notes": "2027 – Round 1\n\n Problem 1. Balantak Answers\n  1.1   a. your hair                                d. your lips\n\n\n        b. his/her money                            e. your water\n\n\n        c. my name                                  f. your banana leaf\n\n\n  1.2   g. palaawam                  k. apungku                     o. bolusukon\n\n\n        h. suloona                   l. kopiim                      p. weerku\n\n\n        i. palaanta                  m. sarata                      q. bolusukona\n\n\n        j. roon                      n. ngaawan                     r. ale’em\n\n\n Maximum 36 pts.\n\nQ 1.1 Max 12. 2 pts each. 1 pt for correct noun, 1 pt for correct possessor. In b, accept just\n      his or her for his/her. Do not accept any variations in the nouns except minor English\n      misspellings, e.g. do not accept banana or banana leaves for banana leaf in f.\n\nQ 1.2 Max 24. 2 pts each. 1 pt with one letter incorrect, i.e. extra, missing, or incorrect.\n      Treat both ’ and ng as individual letters.\n\n\n Problem 1. Balantak Commentary\n                       POSS               SG                     PL\n                                   -ku       after C        -ta   after C\n                       1st\n                                   -ngku after V            -nta after V\n                               -Vm     after V or V'\n                               -V-     inside final VC\n                       2nd\n                               -wVm after VV\n                               -wV- inside final VVC\n                       3rd               -na\n                  Double consonants (e.g., ...k-ku) are degeminated (→ ...ku).\n\n     Alternative explanation for 2nd SG:\n\n     • V in final syllable is short: V → VV (VV' → V'V);\n\n     • V in final syllable is long: VV → VVwV;\n\n     • if the word now ends in V, add -m.\n\n2027 – Round 1",
+    "answers": {}
+  }
+}

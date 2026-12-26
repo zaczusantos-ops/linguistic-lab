@@ -7,62 +7,82 @@
   "type": "rosetta",
   "difficulty": "Intermediate",
   "source_url": "https://olimpicos.net/naclo/#2017",
-  "round": "Problems",
-  "problem_number": "4",
-  "intro": "Tavla is a variant of backgammon played in Turkey. In the game, two six-sided dice are thrown, resulting in two random numbers between 1 and 6. Each possible outcome has a name, and these names consist of a cu- rious mixture of Persian and Turkish. Some letters used to write these languages are not used to write Eng- lish, such as ü, ş, and ı, but you do not need to know how these are pronounced to solve this problem. The ta- ble on the left lists some of the possible outcomes, while the table on the right lists the names of those out- comes, but the outcomes and their names are not given in the same order. Answer these questions in the Answer Sheets. D1. Match up which name goes with which outcome. Write your answers in the Answer Sheets (that is, next to each outcome in the Answer Sheet, write the letter corresponding to that outcome’s name). Note that the order of the dice does not matter for the naming scheme: For example, 2-6 and 6-2 have the same name. a.             b.             c.            d.             e.             f.            g.",
+  "intro": "Tavla is a variant of backgammon played in Turkey. In the game, two six-sided dice are thrown, resulting in two random numbers between 1 and 6. Each possible outcome has a name, and these names consist of a cu- rious mixture of Persian and Turkish. Some letters used to write these languages are not used to write Eng- lish, such as ü, ş, and ı, but you do not need to know how these are pronounced to solve this problem. The ta- ble on the left lists some of the possible outcomes, while the table on the right lists the names of those out- comes, but the outcomes and their names are not given in the same order. Answer these questions in the Answer Sheets.",
   "corpus": {
     "sourceLabel": "Let's Roll!",
-    "targetLabel": "English / Gloss",
+    "targetLabel": "English / Notes",
     "entries": [
       {
         "id": "r-1",
-        "source": "Outcomes",
-        "target": "Names"
-      },
-      {
-        "id": "r-2",
-        "source": "a. 1-3",
-        "target": "(A) pencü yek"
-      },
-      {
-        "id": "r-3",
-        "source": "b. 4-6",
-        "target": "(B) pencü se"
-      },
-      {
-        "id": "r-4",
-        "source": "c. 1-5",
-        "target": "(C) şeşi yek"
-      },
-      {
-        "id": "r-5",
-        "source": "d. 3-5",
-        "target": "(D) şeş cıhar"
-      },
-      {
-        "id": "r-6",
-        "source": "e. 1-4",
-        "target": "(E) se yek"
-      },
-      {
-        "id": "r-7",
-        "source": "f. 1-6",
-        "target": "(F) şeşi dü"
-      },
-      {
-        "id": "r-8",
-        "source": "g. 2-6",
-        "target": "(G) cıharı yek"
+        "source": "(D) Let’s Roll! (1/1) [10 points]",
+        "target": ""
       }
     ]
   },
   "tasks": [
     {
       "id": "t1",
-      "label": "1",
-      "prompt": "Solve the tasks in the Official Problem PDF and record your rules and translations here."
+      "label": "D1",
+      "prompt": "Match up which name goes with which outcome. Write your answers in the Answer Sheets (that is, next to each outcome in the Answer Sheet, write the letter corresponding to that outcome’s name). Note that the order of the dice does not matter for the naming scheme: For example, 2-6 and 6-2 have the same name. Outcomes Names"
+    },
+    {
+      "id": "t2",
+      "label": "D1.a",
+      "prompt": "1-3 (A) pencü yek"
+    },
+    {
+      "id": "t3",
+      "label": "D1.b",
+      "prompt": "4-6 (B) pencü se"
+    },
+    {
+      "id": "t4",
+      "label": "D1.c",
+      "prompt": "1-5 (C) şeşi yek"
+    },
+    {
+      "id": "t5",
+      "label": "D1.d",
+      "prompt": "3-5 (D) şeş cıhar"
+    },
+    {
+      "id": "t6",
+      "label": "D1.e",
+      "prompt": "1-4 (E) se yek"
+    },
+    {
+      "id": "t7",
+      "label": "D1.f",
+      "prompt": "1-6 (F) şeşi dü"
+    },
+    {
+      "id": "t8",
+      "label": "D1.g",
+      "prompt": "2-6 (G) cıharı yek"
+    },
+    {
+      "id": "t9",
+      "label": "10",
+      "prompt": "For Questions D2 through D4, your answer should be an element from the following list of possible out- comes: 1-1, 1-2, 1-3, 1-4, 1-5, 1-6, 2-2, 2-3, 2-4, 2-5, 2-6, 3-3, 3-4, 3-5, 3-6, 4-4, 4-5, 4-6, 5-5, 5-6, 6-6"
+    },
+    {
+      "id": "t10",
+      "label": "D2",
+      "prompt": "What outcome has the name “pencü dü”?"
+    },
+    {
+      "id": "t11",
+      "label": "D3",
+      "prompt": "What outcome has the name “cıhari se”?"
+    },
+    {
+      "id": "t12",
+      "label": "D4",
+      "prompt": "What outcome has the name “düşeş”?"
     }
   ],
+  "round": "Problems",
+  "problem_number": "4",
   "pdf_url": "https://olimpicos.net/files/naclo/NACLO_2017_1_Q4.pdf",
   "solution_pdf_url": "https://olimpicos.net/files/naclo/NACLO_2017_1_S4.pdf"
 }

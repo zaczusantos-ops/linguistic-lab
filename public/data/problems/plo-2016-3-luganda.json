@@ -7,8 +7,6 @@
   "type": "rosetta",
   "difficulty": "Intermediate",
   "source_url": "https://olimpicos.net/plo/#2016",
-  "round": "Problems",
-  "problem_number": "3",
   "intro": "Assignment 1: Find the correspondences between the names of cities in the Sundanese script and English script. Explain your answers. Write only the number corresponding to the Roman transliteration next to the letter corresponding to the Sundanese transliteration in your Answer Booklet. (For example: K - 11)",
   "corpus": {
     "sourceLabel": "Luganda",
@@ -18,20 +16,37 @@
   "tasks": [
     {
       "id": "t1",
-      "label": "1",
+      "label": "2",
       "prompt": "Assignment 2: Here are the names of some more cities in the Sundanese script. Which cities are they? If you cannot figure out the name of a city from the given data, write “NP” in your Answer Booklet, and then explain your reasoning. a) Aksara Sunda Kuna is the written script of Sundanese, a Malayo-Polynesian language spoken by about 39 million"
     },
     {
       "id": "t2",
-      "label": "b",
+      "label": "2.b",
       "prompt": "people mainly in Western Java in Indonesia. It is the third most-spoken language in Indonesia. Sundanese is closely"
     },
     {
       "id": "t3",
-      "label": "c",
-      "prompt": "related to Madurese and Malay, and more distantly related to Javanese. d) e) - Saujas Vaduguru Problem 3: Luganda (15 marks) Given below are some words in Luganda, along with their English translations in random order: kantu, muti, kagga, nbogo, bulawuzi, kawuzi, nbwa, bulangiti, mugga, bayibuli, kabwa, muti blanket, tree, dwarf, dog, stream, the Bible, thread, buffalo, river, blouse, puppy, pole Assignment 1: Determine the correct correspondences."
+      "label": "2.c",
+      "prompt": "related to Madurese and Malay, and more distantly related to Javanese. d) e) - Saujas Vaduguru"
+    },
+    {
+      "id": "t4",
+      "label": "2.3",
+      "prompt": "Luganda (15 marks) Given below are some words in Luganda, along with their English translations in random order: kantu, muti, kagga, nbogo, bulawuzi, kawuzi, nbwa, bulangiti, mugga, bayibuli, kabwa, muti blanket, tree, dwarf, dog, stream, the Bible, thread, buffalo, river, blouse, puppy, pole"
+    },
+    {
+      "id": "t5",
+      "label": "1",
+      "prompt": "Assignment 1: Determine the correct correspondences. (Hint: muwuzi  rope)"
+    },
+    {
+      "id": "t6",
+      "label": "2",
+      "prompt": "Assignment 2: Given below are some more Luganda words along with their English translations in random order. Using the information that you got from Assignment 1, determine the correct correspondences. (Hint: mata  milk) Luganda is the most widely mazzi, nkoko, npisi, mazzi, kakoko, kalifoomu spoken language in Uganda. It is spoken by about 5 million people. water, hen, chloroform, hyena, urine, chick It belongs to the Bantu branch of"
     }
   ],
+  "round": "Problems",
+  "problem_number": "3",
   "pdf_url": "https://olimpicos.net/files/plo/PLO_2016_Q3.pdf",
   "solution_pdf_url": "https://olimpicos.net/files/plo/PLO_2016_S3.pdf"
 }

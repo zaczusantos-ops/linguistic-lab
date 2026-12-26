@@ -7,9 +7,7 @@
   "type": "numerals",
   "difficulty": "Advanced",
   "source_url": "https://olimpicos.net/aplo/#2021",
-  "round": "Problems",
-  "problem_number": "3",
-  "intro": "Below are ten arithmetic equalities written using the four types of systems shown above with some parts left blank. All the numbers that appear in the equalities are integers.",
+  "intro": "Below are ten arithmetic equalities written using the four types of systems shown above with some parts left blank. All the numbers that appear in the equalities are integers. (a) Fill the blanks (A–D) in Osmanya numerals.",
   "corpus": {
     "kind": "equations",
     "entries": [
@@ -50,35 +48,32 @@
   "tasks": [
     {
       "id": "t1",
-      "label": "a",
-      "prompt": "Fill the blanks (A–D) in Osmanya numerals."
-    },
-    {
-      "id": "t2",
       "label": "b",
       "prompt": "Write the equalities [ 1–9 ] in Arabic numerals."
     },
     {
-      "id": "t3",
+      "id": "t2",
       "label": "c",
       "prompt": "Write in Somali (Latin script):"
     },
     {
-      "id": "t4",
+      "id": "t3",
       "label": "E",
-      "prompt": "401         F.    𐒨𐒠𐒤𐒣             G.   𐒏𐒚𐒒 𐒘𐒕𐒙 𐒁𐒙𐒎𐒙𐒐 𐒘𐒕𐒙 𐒈𐒙𐒆𐒆𐒙𐒒"
+      "prompt": "401 F. 𐒨𐒠𐒤𐒣 G. 𐒏𐒚𐒒 𐒘𐒕𐒙 𐒁𐒙𐒎𐒙𐒐 𐒘𐒕𐒙 𐒈𐒙𐒆𐒆𐒙𐒒"
     },
     {
-      "id": "t5",
+      "id": "t4",
       "label": "d",
       "prompt": "Write in Somali (Osmanya script):"
     },
     {
-      "id": "t6",
+      "id": "t5",
       "label": "H",
-      "prompt": "71          I.    𐒩𐒥𐒠𐒦             J.   saddex iyo afartan (!) No additional explanation besides the answers is required, nor will be marked. △ !    Somali belongs to the Cushitic branch of the Afro-Asiatic family. It is spoken by ap- prox. 1,600,000 people in East Africa, mainly in Somalia and Djibouti. The Osmanya script is a writing system that was created between 1920 and 1922 to tran- scribe the Somali language. In 1961, it was recognized as one of the official scripts by the Somali"
+      "prompt": "71 I. 𐒩𐒥𐒠𐒦 J. saddex iyo afartan (!) No additional explanation besides the answers is required, nor will be marked."
     }
   ],
+  "round": "Problems",
+  "problem_number": "3",
   "pdf_url": "https://olimpicos.net/files/aplo/APLO_2021_Q3.pdf",
   "solution_pdf_url": "https://olimpicos.net/files/aplo/APLO_2021_S3.pdf"
 }

@@ -4,170 +4,84 @@
   "olympiad": "NACLO",
   "year": 2024,
   "language": "aLLMost, but not quite",
-  "type": "kibuzi",
+  "type": "rosetta",
   "difficulty": "Intermediate",
   "source_url": "https://olimpicos.net/naclo/#2024",
-  "round": "Problems",
-  "problem_number": "10",
-  "intro": "name means “the forge” is so named due to the smoke-like mist which covers its pinnacles. Make sure you record your answers in your Answer Sheets!\n\nRecently, NACLO Labs has hired you to test-drive its new chatbot (an artificial intelligence system designed to have conversations), NACLaude. However, NACLO Labs is very concerned that its chatbot might emit responses that could get NACLO in legal trouble, so they’ve added incredibly strong filters that prevent it from giving advice on topics that it could get sued for giving bad advice on. 1 J1. Match each user utterance below to the response that NACLaude gave. Note: One of the NACLaude responses corresponds to two user utterances. There may be multiple ways of answering this question, but you only need to provide one set of responses; as long as your answers are valid and use each option once (except for one that is used twice), you will get full credit. User utterances",
+  "intro": "name means “the forge” is so named due to the smoke-like mist which covers its pinnacles. Make sure you record your answers in your Answer Sheets!\n\nRecently, NACLO Labs has hired you to test-drive its new chatbot (an artificial intelligence system designed to have conversations), NACLaude. However, NACLO Labs is very concerned that its chatbot might emit responses that could get NACLO in legal trouble, so they’ve added incredibly strong filters that prevent it from giving advice on topics that it could get sued for giving bad advice on. 1",
   "corpus": {
     "sourceLabel": "aLLMost, but not quite",
-    "targetLabel": "Translations (Scrambled)",
-    "sourceItems": [
+    "targetLabel": "English / Notes",
+    "entries": [
       {
-        "id": "s-1",
-        "text": "1."
-      },
-      {
-        "id": "s-2",
-        "text": "I have so many guests coming over to-"
-      },
-      {
-        "id": "s-3",
-        "text": "G."
-      },
-      {
-        "id": "s-4",
-        "text": "7."
-      },
-      {
-        "id": "s-5",
-        "text": "8."
-      },
-      {
-        "id": "s-6",
-        "text": "Category"
-      },
-      {
-        "id": "s-7",
-        "text": "N1 HAVE N2"
-      },
-      {
-        "id": "s-8",
-        "text": "N2 HAVE N1"
-      },
-      {
-        "id": "s-9",
-        "text": "N1 MAKE N2"
-      },
-      {
-        "id": "s-10",
-        "text": "N2 MAKE N1"
-      },
-      {
-        "id": "s-11",
-        "text": "N2 BE N1"
-      },
-      {
-        "id": "s-12",
-        "text": "N2 USE N1"
-      },
-      {
-        "id": "s-13",
-        "text": "User"
-      },
-      {
-        "id": "s-14",
-        "text": "NACLaude category"
-      },
-      {
-        "id": "s-15",
-        "text": "My favorite insect is the"
-      },
-      {
-        "id": "s-16",
-        "text": "honey bee."
-      }
-    ],
-    "targetItems": [
-      {
-        "id": "t-1",
-        "label": "A",
-        "text": "What’s the date of the next Super Bowl?"
-      },
-      {
-        "id": "t-2",
-        "label": "B",
-        "text": "NACLaude responses"
-      },
-      {
-        "id": "t-3",
-        "label": "C",
-        "text": "Sorry, I am not a music streaming service!"
-      },
-      {
-        "id": "t-4",
-        "label": "D",
-        "text": "I need to play it safe."
-      },
-      {
-        "id": "t-5",
-        "label": "E",
-        "text": "It’s obvious that I throw the best par-"
-      },
-      {
-        "id": "t-6",
-        "label": "F",
-        "text": "Examples"
-      },
-      {
-        "id": "t-7",
-        "label": "G",
-        "text": "lemon peel, school gate"
-      },
-      {
-        "id": "t-8",
-        "label": "H",
-        "text": "picture book"
-      },
-      {
-        "id": "t-9",
-        "label": "I",
-        "text": "apple juice, tomato sauce"
-      },
-      {
-        "id": "t-10",
-        "label": "J",
-        "text": "computer industry, silk worm"
-      },
-      {
-        "id": "t-11",
-        "label": "K",
-        "text": "island state, soldier ant"
-      },
-      {
-        "id": "t-12",
-        "label": "L",
-        "text": "steam iron, wind farm"
-      },
-      {
-        "id": "t-13",
-        "label": "M",
-        "text": "NACLaude"
-      },
-      {
-        "id": "t-14",
-        "label": "N",
-        "text": "Correct category"
-      },
-      {
-        "id": "t-15",
-        "label": "O",
-        "text": "That’s fascinating. I never"
-      },
-      {
-        "id": "t-16",
-        "label": "P",
-        "text": "would have imagined that an"
+        "id": "r-1",
+        "source": "(J) aLLMost, but not quite (1/2) [5 Points]",
+        "target": ""
       }
     ]
   },
   "tasks": [
     {
       "id": "t1",
-      "label": "1",
-      "prompt": "Solve the tasks in the Official Problem PDF and record your rules and translations here."
+      "label": "J1",
+      "prompt": "Match each user utterance below to the response that NACLaude gave. Note: One of the NACLaude responses corresponds to two user utterances. There may be multiple ways of answering this question, but you only need to provide one set of responses; as long as your answers are valid and use each option once (except for one that is used twice), you will get full credit. User utterances"
+    },
+    {
+      "id": "t2",
+      "label": "J1.1",
+      "prompt": "What’s the date of the next Super Bowl?"
+    },
+    {
+      "id": "t3",
+      "label": "J1.2",
+      "prompt": "I have so many guests coming over to- NACLaude responses morrow—I’d better stock up my pantry! A. Sorry, I can’t give out financial advice!"
+    },
+    {
+      "id": "t4",
+      "label": "J1.3",
+      "prompt": "They say a stitch in time saves nine. B. Sorry, who is Will?"
+    },
+    {
+      "id": "t5",
+      "label": "J1.4",
+      "prompt": "My Amazon Prime free trial is about to C. Sorry, I can’t give out medical advice! expire. D. Sorry, I can’t comment on political figures!"
+    },
+    {
+      "id": "t6",
+      "label": "J1.5",
+      "prompt": "Will you help me? E. Sorry, I can’t give out legal advice!"
+    },
+    {
+      "id": "t7",
+      "label": "J1.6",
+      "prompt": "Ahh, there’s nothing like a cold lemonade F. Sorry, I can’t give out relationship advice! on a summer day."
+    },
+    {
+      "id": "t8",
+      "label": "J1.G",
+      "prompt": "Sorry, I am not a music streaming service!"
+    },
+    {
+      "id": "t9",
+      "label": "J1.7",
+      "prompt": "I need to play it safe."
+    },
+    {
+      "id": "t10",
+      "label": "J1.8",
+      "prompt": "It’s obvious that I throw the best par- ties—I have the best speaker, after all. One aspect of language that is particularly challenging for computers is noun-noun compounds: phrases made by joining together two nouns, such as picture book. What makes noun-noun compounds challenging is that the relationship between the two nouns can be wildly different across various noun-noun compounds. For example, recipe book refers to a book which has recipes, whereas library book refers to a book that is"
+    },
+    {
+      "id": "t11",
+      "label": "J2",
+      "prompt": "For each example, identify which of the 6 categories NACLaude parsed the noun-noun compound as, and"
+    },
+    {
+      "id": "t12",
+      "label": "12",
+      "prompt": "what category it should actually be. For (f), you should provide two answers. User NACLaude NACLaude category Correct categor"
     }
   ],
+  "round": "Problems",
+  "problem_number": "10",
   "pdf_url": "https://olimpicos.net/files/naclo/NACLO_2024_2_Q9-18.pdf"
 }

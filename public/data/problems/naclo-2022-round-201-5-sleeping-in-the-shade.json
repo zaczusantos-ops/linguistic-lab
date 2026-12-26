@@ -7,9 +7,7 @@
   "type": "phonology",
   "difficulty": "Intermediate",
   "source_url": "https://olimpicos.net/naclo/#2022",
-  "round": "Problems",
-  "problem_number": "5",
-  "intro": "The data in this problem are drawn from Ik, the native language of the Ik people who live on a narrow swath of land in the northeastern corner of Uganda, East Africa. (A map is provided on the next page.) The people call their language Icétôd, which means ‘Ik-speech’ or ‘Ik-talk’ and is pronounced ee-CHAY-TOad or [ītʃétôd] in phonetic symbols. Approximately 7,500 people are native speakers of Ik. The Ik phrases and sentences in this problem are written in the commonly used orthography. Keep in mind the following as you examine the data: • The digraph ts and the trigraph ts’ are used to represent two different consonant sounds in Ik. • A diacritic borrowed from the International Phonetic Alphabet has been added to the data to reflect a pronunciation feature relevant to the problem. The symbol is a small ring that appears below a letter. This diacritic reflects that the sound represented orthographically is pronounced without the vocal folds vibrating or, in less technical terms, is whispered by the native speakers of the language. Something similar happens in English when native speakers pronounce words like potato [pʰə̥ˈtʰeɪ̯ɾoʊ̯ ] and peculiar",
+  "intro": "The data in this problem are drawn from Ik, the native language of the Ik people who live on a narrow swath of land in the northeastern corner of Uganda, East Africa. (A map is provided on the next page.) The people call their language Icétôd, which means ‘Ik-speech’ or ‘Ik-talk’ and is pronounced ee-CHAY-TOad or [ītʃétôd] in phonetic symbols. Approximately 7,500 people are native speakers of Ik. The Ik phrases and sentences in this problem are written in the commonly used orthography. Keep in mind the following as you examine the data: • The digraph ts and the trigraph ts’ are used to represent two different consonant sounds in Ik. • A diacritic borrowed from the International Phonetic Alphabet has been added to the data to reflect a pronunciation feature relevant to the problem. The symbol is a small ring that appears below a letter. This diacritic reflects that the sound represented orthographically is pronounced without the vocal folds vibrating or, in less technical terms, is whispered by the native speakers of the language. Something similar happens in English when native speakers pronounce words like potato [pʰə̥ˈtʰeɪ̯ɾoʊ̯ ] and peculiar [pʰə̥ˈkj ̊uːliɚ] where the vowel in the first syllable becomes voiceless. To appreciate how this phonetic process works, try saying the word peculiar or potato with a pause between the first and second syllable",
   "corpus": {
     "formALabel": "Form A",
     "formBLabel": "Form B",
@@ -133,10 +131,132 @@
   "tasks": [
     {
       "id": "t1",
-      "label": "1",
-      "prompt": "Solve the tasks in the Official Problem PDF and record your rules and translations here."
+      "label": "E1",
+      "prompt": "Match each English sentence/phrase (A-S) to its corresponding Ik translation (1-19):"
+    },
+    {
+      "id": "t2",
+      "label": "E1.15",
+      "prompt": "16."
+    },
+    {
+      "id": "t3",
+      "label": "E1.18",
+      "prompt": "19."
+    },
+    {
+      "id": "t4",
+      "label": "E2",
+      "prompt": "You matched the two Ik sentences below to their well-formed English translations above in E1. Your new task is to translate them word-for- word into English in a way that reveals the meaning of each Ik word, as we have started doing for S1."
+    },
+    {
+      "id": "t5",
+      "label": "S1",
+      "prompt": "Epa ŋoka kuruo na daḁ. Sleeps in-shade"
+    },
+    {
+      "id": "t6",
+      "label": "S2",
+      "prompt": "Epa ŋoka na ɓets’ḁ."
+    },
+    {
+      "id": "t7",
+      "label": "E3",
+      "prompt": "Translate into Ik. If there are two possible translations into Ik, please provide them both."
+    },
+    {
+      "id": "t8",
+      "label": "E3.a",
+      "prompt": "these"
+    },
+    {
+      "id": "t9",
+      "label": "E3.b",
+      "prompt": "my huts"
+    },
+    {
+      "id": "t10",
+      "label": "E3.c",
+      "prompt": "I love my wife."
+    },
+    {
+      "id": "t11",
+      "label": "E3.d",
+      "prompt": "Father is coming from the nice hut."
+    },
+    {
+      "id": "t12",
+      "label": "E4",
+      "prompt": "Translate into English. If you can think of two structurally different translations into English, please provide them both."
+    },
+    {
+      "id": "t13",
+      "label": "E4.a",
+      "prompt": "Zeƙwata oŋorika kuruo̥."
+    },
+    {
+      "id": "t14",
+      "label": "E4.b",
+      "prompt": "Mina ŋoka ɔkaka ntsie̥."
+    },
+    {
+      "id": "t15",
+      "label": "E4.c",
+      "prompt": "Minima oŋorika ni epḁ."
+    },
+    {
+      "id": "t16",
+      "label": "E4.d",
+      "prompt": "ŋoka na ɲcie̥"
+    },
+    {
+      "id": "t17",
+      "label": "E5",
+      "prompt": "Select the best option regarding the Ik phrases P1 and P2 below. Circle one option from (a) to (d)."
+    },
+    {
+      "id": "t18",
+      "label": "P1",
+      "prompt": "hoika dii ɲcie leɓetse̥"
+    },
+    {
+      "id": "t19",
+      "label": "P2",
+      "prompt": "hoika dii ɲcie ni leɓetse̥"
+    },
+    {
+      "id": "t20",
+      "label": "P2.a",
+      "prompt": "Only P1 is grammatical."
+    },
+    {
+      "id": "t21",
+      "label": "P2.b",
+      "prompt": "Only P2 is grammatical."
+    },
+    {
+      "id": "t22",
+      "label": "P2.c",
+      "prompt": "Both P1 and P2 are grammatical."
+    },
+    {
+      "id": "t23",
+      "label": "P2.d",
+      "prompt": "Neither P1 nor P2 is grammatical."
+    },
+    {
+      "id": "t24",
+      "label": "E6",
+      "prompt": "State a rule that describes when speakers of Ik devoice vowels in their utterances."
+    },
+    {
+      "id": "t25",
+      "label": "E7",
+      "prompt": "Some argue that Ik does not have adjectives as a grammatical category of words in the same way that English does. Give the numbers (1-19) of two sentences or phrases that would make people think this. and"
     }
   ],
+  "round": "Problems",
+  "problem_number": "5",
   "pdf_url": "https://olimpicos.net/files/naclo/NACLO_2022_1_Q5.pdf",
   "solution_pdf_url": "https://olimpicos.net/files/naclo/NACLO_2022_1_S5.pdf"
 }

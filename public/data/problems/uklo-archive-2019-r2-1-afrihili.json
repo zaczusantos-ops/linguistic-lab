@@ -1,0 +1,292 @@
+{
+  "id": "uklo-archive-2019-r2-1-afrihili",
+  "title": "Afrihili",
+  "olympiad": "UKLO",
+  "year": 2019,
+  "language": "Afrihili",
+  "type": "rosetta",
+  "difficulty": "Olympiad",
+  "source_url": "https://www.uklo.org/past-exam-papers/",
+  "intro": "Problem 1. The Afrihili word machine (10 marks) In 1967, a Ghanaian engineer named Kumi Attobrah decided to create a Pan-African language with regular grammatical rules; he called his language Afrihili. As with the earlier Esperanto language, Attobrah decided to solve the problem of a large vocabulary by developing a series of suffixes and other alterations to change the meaning of a limited number of “basic” words. Below are some words in Afrihili with their English translations:\n\nLanguage family: Constructed Language | Author: Michael Salter | UKLO official level/mean score: Round 2 [87%]",
+  "corpus": {
+    "sourceLabel": "Afrihili",
+    "targetLabel": "English / Gloss",
+    "entries": [
+      {
+        "id": "r-1",
+        "source": "aturesine",
+        "target": "bouquet"
+      },
+      {
+        "id": "r-2",
+        "source": "ilengi",
+        "target": "horses"
+      },
+      {
+        "id": "r-3",
+        "source": "amkate",
+        "target": "bread"
+      },
+      {
+        "id": "r-4",
+        "source": "amukamo",
+        "target": "kingdom"
+      },
+      {
+        "id": "r-5",
+        "source": "omola",
+        "target": "child"
+      },
+      {
+        "id": "r-6",
+        "source": "afidi",
+        "target": "machine"
+      },
+      {
+        "id": "r-7",
+        "source": "amola",
+        "target": "children"
+      },
+      {
+        "id": "r-8",
+        "source": "omuntu",
+        "target": "man"
+      },
+      {
+        "id": "r-9",
+        "source": "isabamatu",
+        "target": "cobbler/shoemaker"
+      },
+      {
+        "id": "r-10",
+        "source": "akalini",
+        "target": "pen"
+      },
+      {
+        "id": "r-11",
+        "source": "enti",
+        "target": "date tree"
+      },
+      {
+        "id": "r-12",
+        "source": "ikalini",
+        "target": "pens"
+      },
+      {
+        "id": "r-13",
+        "source": "amadu",
+        "target": "dentist"
+      },
+      {
+        "id": "r-14",
+        "source": "ijamura",
+        "target": "president"
+      },
+      {
+        "id": "r-15",
+        "source": "oluganda",
+        "target": "dialect"
+      },
+      {
+        "id": "r-16",
+        "source": "eshuli",
+        "target": "head teacher"
+      },
+      {
+        "id": "r-17",
+        "source": "omuntundu",
+        "target": "dwarf"
+      },
+      {
+        "id": "r-18",
+        "source": "ajamuri",
+        "target": "republic"
+      },
+      {
+        "id": "r-19",
+        "source": "emelisini",
+        "target": "fleet"
+      },
+      {
+        "id": "r-20",
+        "source": "uruzi",
+        "target": "river"
+      },
+      {
+        "id": "r-21",
+        "source": "eture",
+        "target": "flowers"
+      },
+      {
+        "id": "r-22",
+        "source": "ishule",
+        "target": "school"
+      },
+      {
+        "id": "r-23",
+        "source": "omukazi",
+        "target": "girl"
+      },
+      {
+        "id": "r-24",
+        "source": "emeli",
+        "target": "ship"
+      },
+      {
+        "id": "r-25",
+        "source": "imukazi",
+        "target": "girls"
+      },
+      {
+        "id": "r-26",
+        "source": "uruzindi",
+        "target": "stream"
+      },
+      {
+        "id": "r-27",
+        "source": "olengi",
+        "target": "horse"
+      },
+      {
+        "id": "r-28",
+        "source": "adu",
+        "target": "tooth"
+      },
+      {
+        "id": "r-29",
+        "source": "a.",
+        "target": "machinist"
+      },
+      {
+        "id": "r-30",
+        "source": "ajamura",
+        "target": "b."
+      },
+      {
+        "id": "r-31",
+        "source": "c.",
+        "target": "ships"
+      },
+      {
+        "id": "r-32",
+        "source": "d.",
+        "target": "flower"
+      },
+      {
+        "id": "r-33",
+        "source": "amkamate",
+        "target": "e."
+      },
+      {
+        "id": "r-34",
+        "source": "f.",
+        "target": "group of girls"
+      },
+      {
+        "id": "r-35",
+        "source": "g.",
+        "target": "pony"
+      },
+      {
+        "id": "r-36",
+        "source": "oluga",
+        "target": "h."
+      },
+      {
+        "id": "r-37",
+        "source": "I.",
+        "target": "shoe"
+      },
+      {
+        "id": "r-38",
+        "source": "j.",
+        "target": "king"
+      }
+    ]
+  },
+  "tasks": [
+    {
+      "id": "t1",
+      "label": "Q.1.1",
+      "prompt": "Supply the missing items (a. to j.) in your answer sheet."
+    },
+    {
+      "id": "t2",
+      "label": "Q.1.2",
+      "prompt": "Below are three more Afrihili words and three possible translations for each. In your answer sheet, pick the one you believe to be correct, and explain briefly why."
+    },
+    {
+      "id": "t3",
+      "label": "Q.1.2.1",
+      "prompt": "imulenzi"
+    },
+    {
+      "id": "t4",
+      "label": "Q.1.2.a",
+      "prompt": "fruit"
+    },
+    {
+      "id": "t5",
+      "label": "Q.1.2.b",
+      "prompt": "boys"
+    },
+    {
+      "id": "t6",
+      "label": "Q.1.2.c",
+      "prompt": "bridge"
+    },
+    {
+      "id": "t7",
+      "label": "Q.1.2.2",
+      "prompt": "aposino"
+    },
+    {
+      "id": "t8",
+      "label": "Q.1.2.a",
+      "prompt": "baggage"
+    },
+    {
+      "id": "t9",
+      "label": "Q.1.2.b",
+      "prompt": "classroom"
+    },
+    {
+      "id": "t10",
+      "label": "Q.1.2.c",
+      "prompt": "parent"
+    },
+    {
+      "id": "t11",
+      "label": "Q.1.2.3",
+      "prompt": "iwelemase"
+    },
+    {
+      "id": "t12",
+      "label": "Q.1.2.a",
+      "prompt": "book"
+    },
+    {
+      "id": "t13",
+      "label": "Q.1.2.b",
+      "prompt": "library"
+    },
+    {
+      "id": "t14",
+      "label": "Q.1.2.c",
+      "prompt": "librarian"
+    },
+    {
+      "id": "t15",
+      "label": "Q.1.3",
+      "prompt": "Explain as clearly as you can how Afrihili works. [Use a separate sheet of paper for this.]"
+    }
+  ],
+  "round": "R2 · Round 2",
+  "problem_number": "1",
+  "pdf_url": "https://www.uklo.org/wp-content/uploads/2022/05/2019_R2_1.-Afrihili.pdf",
+  "solution_pdf_url": "https://www.uklo.org/wp-content/uploads/2022/05/2019_R2_1.-Afrihili.pdf",
+  "solution": {
+    "notes": "The UK Linguistics Olympiad 2019\n                                            Round 2\n\nSolution and marking.\nScoring (max 29)\n\n      •      Q.1.1: 1 for each correct answer, no half marks. (max 10)\n      •      Q.1.2: 1 for each correct choice (a/b/c) (max 9)\n                 o 2 for each correct explanation, 1 with a single error.\n      •      Q.1.3: 2 for each topic (listed below) covered correctly; 1 with one error. (max 10)\n\n    Q.1.1 a. afimadi                     b. presidents                c. imeli\n    d. ature                             e. baker                     f. omukazisini\n\n    g. olengindi                         h. language                  i. isabatu\n    j. omukama\n\n\n    Q.1.2.               (a), (b) or (c)?    explanation (ask for extra paper if necessary)\n    1. imulenzi          (b) boys            plural form with first and last vowels the same.\n    2. achosino          (a) school of       -sinV infix, as in amelisini vs ameli, aturesine vs ature\n                         fish\n\n    3. ukamamba          (c) banker          -ma- infix meaning ‘professional X-er’, as in baker, shoe-\n                                             maker and farmer\n\n\n\n\nQ.3. Describe what you have learned about the morphological structure of words in Afrihili.\n\n      A. Inflectional morphology:\n             a. Plural formation: Final vowel replaces initial vowel of singular form.\n      B. Derivational morphology:\n             a. Head of an organization: Final and initial vowel of root noun are reversed.\n             b. Nouns of profession: Infix –ma- is inserted in penultimate position.\n             c. Collective noun: Suffix –sin-+final vowel of root noun.\n             d. Diminutive noun: Suffix –nd-+final vowel of root noun.\n\n\nt\n\nThe UK Linguistics Olympiad 2019\n                                   Round 2\n\nCommentary\nThe following suffixes, infixes and alterations change the meaning of a word in Afrihili, where X is the\noriginal noun or its meaning:\n\n    •   Final vowel replaces initial vowel –> plural\n    •   Final vowel and initial vowel are reversed –> head of organization X\n    •   Infix –ma– before final syllable –> person who works with X\n    •   Suffix –le or –li (depending on the preceding vowel) –> place where X can be found\n    •   Infix –sin– followed by replication of preceding vowel –> a group of X",
+    "answers": {}
+  }
+}

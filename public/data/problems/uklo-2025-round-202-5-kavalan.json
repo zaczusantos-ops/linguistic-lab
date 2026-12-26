@@ -5,11 +5,9 @@
   "year": 2025,
   "language": "Kavalan",
   "type": "rosetta",
-  "difficulty": "Intermediate",
-  "source_url": "https://olimpicos.net/uklo/#2025",
-  "round": "Problems",
-  "problem_number": "5",
-  "intro": "Problem 5. Kavalan (25 marks) Different languages use different strategies to focus on particular words in the sentence. For example, English speakers change their tone of voice to emphasize a particular word: Mary drank the water and Mary drank the water have different meanings. You can even extract the subject for extra emphasis: Mary, she drank the water. Other languages have different strategies. Kavalan is a critically endangered language spoken in Taiwan. As of 2000 it only had 24 re- maining speakers, most of whom were elderly. Below are some sentences in Kavalan in a simplified transcription, along with their English translations. Focused words or phrases are underlined.\n\nQ 5.1 Translate the following sentences into English, indicating the focused words or phrases by underlying: Q 5.2 Translate the following sentences into Kavalan:",
+  "difficulty": "Olympiad",
+  "source_url": "https://www.uklo.org/past-exam-papers/",
+  "intro": "Problem 5. Kavalan (25 marks) Different languages use different strategies to focus on particular words in the sentence. For example, English speakers change their tone of voice to emphasize a particular word: Mary drank the water and Mary drank the water have different meanings. You can even extract the subject for extra emphasis: Mary, she drank the water. Other languages have different strategies. Kavalan is a critically endangered language spoken in Taiwan. As of 2000 it only had 24 re- maining speakers, most of whom were elderly. Below are some sentences in Kavalan in a simplified transcription, along with their English translations. Focused words or phrases are underlined.\n\nLanguage family: Austronesian | Author: Ethan Chi | UKLO official level/mean score: Round 2 [19%]",
   "corpus": {
     "sourceLabel": "Kavalan",
     "targetLabel": "English / Gloss",
@@ -99,10 +97,71 @@
   "tasks": [
     {
       "id": "t1",
-      "label": "1",
-      "prompt": "Solve the tasks in the Official Problem PDF and record your rules and translations here."
+      "label": "Q5.1",
+      "prompt": "Translate the following sentences into English, indicating the focused words or phrases by underlying:"
+    },
+    {
+      "id": "t2",
+      "label": "Q5.1.1",
+      "prompt": "taquz ya rrutungna"
+    },
+    {
+      "id": "t3",
+      "label": "Q5.1.2",
+      "prompt": "tutunan na tazungan ya Taypak ni"
+    },
+    {
+      "id": "t4",
+      "label": "Q5.1.3",
+      "prompt": "tirrasana tu tatakay taquqku ya krisiwta"
+    },
+    {
+      "id": "t5",
+      "label": "Q5.1.4",
+      "prompt": "kmiskistiita tu kitutay qamasim ta lamuciaan"
+    },
+    {
+      "id": "t6",
+      "label": "Q5.2",
+      "prompt": "Translate the following sentences into Kavalan:"
+    },
+    {
+      "id": "t7",
+      "label": "Q5.2.5",
+      "prompt": "Am I small?"
+    },
+    {
+      "id": "t8",
+      "label": "Q5.2.6",
+      "prompt": "His eating child hears your fast dog."
+    },
+    {
+      "id": "t9",
+      "label": "Q5.2.7",
+      "prompt": "Does our crab begin to sleep in that box?"
+    },
+    {
+      "id": "t10",
+      "label": "Q5.2.8",
+      "prompt": "We begin to dig the well with my knife."
+    },
+    {
+      "id": "t11",
+      "label": "Q5.2.9",
+      "prompt": "You begin to see that monkey in the well."
+    },
+    {
+      "id": "t12",
+      "label": "Q5.3",
+      "prompt": "Explain your solution."
     }
   ],
-  "pdf_url": "https://olimpicos.net/files/uklo/UKLO_2025_2_Q5.pdf",
-  "solution_pdf_url": "https://olimpicos.net/files/uklo/UKLO_2025_2_S5.pdf"
+  "round": "R2 · Round 2",
+  "problem_number": "5",
+  "pdf_url": "https://www.uklo.org/wp-content/uploads/2025/04/2025_R2_5-Kavalan.pdf",
+  "solution_pdf_url": "https://olimpicos.net/files/uklo/UKLO_2025_2_S5.pdf",
+  "solution": {
+    "notes": "2025 – Round 2\n\n Problem 5. Kavalan Answers\n  5.1    1. His monkey is sleeping / sleeps.\n\n\n         2. Does the woman burn Taipei?\n\n\n         3. He buys my digging chicken with our money.\n\n\n         4. We begin to cut the small sour orange in that village.\n\n\n\n  5.2    5. kitutiku ni [2]\n\n\n         6. ipiran + na qanay sunisna + ya qasirray wasusu [4]\n\n\n         7. taquzti + ya tiapzangawta + ta tarrebciaan + ni [4]\n\n\n         8. titataktati + tu rasung + ya sarriqku [4]\n\n\n         9. tmaytatiisu + tu rrutungcia + ta rasungan [4]\n\n\n\nQ 5.1 Max 12. 3 pts if correct; 2 pts with one mistake; 1 pt if either all noun phrases are correct or\n      the verb phrase is correct, and the correct syntactic argument is focused (even if the translation\n      of the argument is incorrect). Question marking is considered part of the verb phrase.\n\nQ 5.2 Max 18. 1 pt for each noun phrase in the correct order; 2 pts for the verb phrase (including\n      final ni), or 1 pt with one mistake.\n\nQ 5.3 Max 30. 6 for describing the syntax; 11 for describing the structure of noun phrases; 13 for\n      describing the structure of verbs.\n\n2025 – Round 2\n\nProblem 5. Kavalan Commentary\n   UnF = Unfocused, S = Subject, O = Object, V = Verb. Note that instrumental clauses (with X)\nonly appear focused in this problem, and locatives only appear unfocused.\n\n  1. V + [na] UnF.S + [tu] UnF.O + [ya] Focus + [ta] Locative-[an] + [ni = Question]\n\n  2. Art + Adj-[ay] + Noun-[Person]-[cia = that]          NB: Any verb can be used as an adjective.\n\n  3. Intransitive verbs focus the only argument. Transitive verbs mark the focus:\n\n        • -m- (inserted after the first consonant): subject focus;\n        • -an (suffix): object focus;\n        • ti- (prefix): instrumental focus.\n\n  4. Person/number markers are attached to the end of the verb (to mark subject) or noun (to mark\n     possession).\n\n        • -ku = I, -su = you, -na = he, -ta = we;\n        • If the subject is focused, these are preceded by -i- and its position is moved after the\n          inceptive marker* .\n\n  5. Inceptive marker: -ti (begin to). This appears after the focus and unfocused person markers, but\n     before the focused person markers.",
+    "answers": {}
+  }
 }

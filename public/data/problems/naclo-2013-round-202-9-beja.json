@@ -7,152 +7,105 @@
   "type": "rosetta",
   "difficulty": "Intermediate",
   "source_url": "https://olimpicos.net/naclo/#2013",
-  "round": "Problems",
-  "problem_number": "9",
-  "intro": "‘Beja’ is the Arabic name for the language which calls itself ‘ti bedawye’, the unwritten language of a group of mainly nomadic tribes that have probably occupied the north-east corner of the Sudan (between the Nile and the Red Sea) for thousands of years. It is classified as an ‘Afro-Asiatic’ language, which means that it is distant- ly related to Arabic, Hebrew, and Ancient Egyptian. In the following examples, ’ stands for a glottal stop (the middle sound in the word “uh-oh”). Translate: Translate: I11. Explain your answers. ________________________________________________________________________________ ________________________________________________________________________________ ________________________________________________________________________________ ________________________________________________________________________________",
+  "intro": "‘Beja’ is the Arabic name for the language which calls itself ‘ti bedawye’, the unwritten language of a group of mainly nomadic tribes that have probably occupied the north-east corner of the Sudan (between the Nile and the Red Sea) for thousands of years. It is classified as an ‘Afro-Asiatic’ language, which means that it is distant- ly related to Arabic, Hebrew, and Ancient Egyptian. In the following examples, ’ stands for a glottal stop (the middle sound in the word “uh-oh”).",
   "corpus": {
     "sourceLabel": "Beja",
     "targetLabel": "English / Gloss",
     "entries": [
       {
         "id": "r-1",
-        "source": "YOUR NAME:",
-        "target": "REGISTRATION #"
-      },
-      {
-        "id": "r-2",
         "source": "a. ilaga diwiini",
         "target": "The male calf is sleeping"
       },
       {
-        "id": "r-3",
+        "id": "r-2",
         "source": "b. doobaab rhitni",
         "target": "She sees a bridegroom"
       },
       {
-        "id": "r-4",
+        "id": "r-3",
         "source": "c. gwibu",
         "target": "It is a mouse"
       },
       {
-        "id": "r-5",
+        "id": "r-4",
         "source": "d. oomeek kiike",
         "target": "He is not the donkey"
       },
       {
-        "id": "r-6",
+        "id": "r-5",
         "source": "e. tuukaam b’ata",
         "target": "The female camel lay down"
       },
       {
-        "id": "r-7",
+        "id": "r-6",
         "source": "f. iragad winu",
         "target": "The leg is big"
       },
       {
-        "id": "r-8",
+        "id": "r-7",
         "source": "g. tilaga wint kitte",
         "target": "The female calf is not big"
       },
       {
-        "id": "r-9",
+        "id": "r-8",
         "source": "h. uutak tim’ari tamya",
         "target": "The man ate the food"
       },
       {
-        "id": "r-10",
+        "id": "r-9",
         "source": "i. yooaab tidbil",
         "target": "She collected some oxen"
       },
       {
-        "id": "r-11",
+        "id": "r-10",
         "source": "j. oofaar rhita",
         "target": "She saw the flower"
       },
       {
-        "id": "r-12",
+        "id": "r-11",
         "source": "k. tidooba kadiwta",
         "target": "The bride is not sleeping"
       },
       {
-        "id": "r-13",
+        "id": "r-12",
         "source": "l. uumeek b’iini",
         "target": "The donkey is lying down"
       },
       {
-        "id": "r-14",
+        "id": "r-13",
         "source": "m. uuyaas ookaam danbiil",
         "target": "The dog is collecting the camel"
       },
       {
-        "id": "r-15",
+        "id": "r-14",
         "source": "n. hataay tamaabu",
         "target": "He has eaten a horse"
       },
       {
-        "id": "r-16",
+        "id": "r-15",
         "source": "o. ooyoo diblaab kiike",
         "target": "He has not collected the ox."
       },
       {
-        "id": "r-17",
+        "id": "r-16",
         "source": "p. kil’oob kiidbil",
         "target": "He is not collecting a shell"
       },
       {
-        "id": "r-18",
+        "id": "r-17",
         "source": "q. m’ariit tamtiniit kitte",
         "target": "She cannot eat food"
       },
       {
-        "id": "r-19",
+        "id": "r-18",
         "source": "r. ootak kanriifu",
         "target": "He can meet the man"
       },
       {
-        "id": "r-20",
+        "id": "r-19",
         "source": "s. yam kitdibil",
         "target": "She is not collecting water"
-      },
-      {
-        "id": "r-21",
-        "source": "I1. uukaam ootak rhaabu.",
-        "target": "____________________________________________________"
-      },
-      {
-        "id": "r-22",
-        "source": "I2. faar katamya.",
-        "target": "____________________________________________________"
-      },
-      {
-        "id": "r-23",
-        "source": "I3. hataay tamtiniitu.",
-        "target": "____________________________________________________"
-      },
-      {
-        "id": "r-24",
-        "source": "I4. uutak yam danbiilu.",
-        "target": "____________________________________________________"
-      },
-      {
-        "id": "r-25",
-        "source": "I5. meek rhitniit kitte.",
-        "target": "____________________________________________________"
-      },
-      {
-        "id": "r-26",
-        "source": "YOUR NAME:",
-        "target": "REGISTRATION #"
-      },
-      {
-        "id": "r-27",
-        "source": "I8.",
-        "target": "The donkey has not eaten the flower. _______________________________________________"
-      },
-      {
-        "id": "r-28",
-        "source": "I10. The female dog cannot collect oxen.",
-        "target": "_______________________________________________"
       }
     ]
   },
@@ -160,9 +113,66 @@
     {
       "id": "t1",
       "label": "1",
-      "prompt": "Solve the tasks in the Official Problem PDF and record your rules and translations here."
+      "prompt": "Translate:"
+    },
+    {
+      "id": "t2",
+      "label": "I1",
+      "prompt": "uukaam ootak rhaabu. ____________________________________________________"
+    },
+    {
+      "id": "t3",
+      "label": "I2",
+      "prompt": "faar katamya. ____________________________________________________"
+    },
+    {
+      "id": "t4",
+      "label": "I3",
+      "prompt": "hataay tamtiniitu. ____________________________________________________"
+    },
+    {
+      "id": "t5",
+      "label": "I4",
+      "prompt": "uutak yam danbiilu. ____________________________________________________"
+    },
+    {
+      "id": "t6",
+      "label": "I5",
+      "prompt": "meek rhitniit kitte. ____________________________________________________"
+    },
+    {
+      "id": "t7",
+      "label": "I6",
+      "prompt": "A man meets the mouse. _______________________________________________"
+    },
+    {
+      "id": "t8",
+      "label": "I7",
+      "prompt": "The bridegroom is not eating. _______________________________________________"
+    },
+    {
+      "id": "t9",
+      "label": "I8",
+      "prompt": "The donkey has not eaten the flower. _______________________________________________"
+    },
+    {
+      "id": "t10",
+      "label": "I9",
+      "prompt": "The mouse is not big. _______________________________________________"
+    },
+    {
+      "id": "t11",
+      "label": "I10",
+      "prompt": "The female dog cannot collect oxen. _______________________________________________"
+    },
+    {
+      "id": "t12",
+      "label": "I11",
+      "prompt": "Explain your answers. ________________________________________________________________________________ ________________________________________________________________________________ ________________________________________________________________________________ ________________________________________________________________________________ ________________________________________________________________________________ ________________________________________________________________________________"
     }
   ],
+  "round": "Problems",
+  "problem_number": "9",
   "pdf_url": "https://olimpicos.net/files/naclo/NACLO_2013_2_Q9.pdf",
   "solution_pdf_url": "https://olimpicos.net/files/naclo/NACLO_2013_2_S9.pdf"
 }

@@ -1,0 +1,48 @@
+{
+  "id": "uklo-archive-2015-r2-3-hmong",
+  "title": "Hmong",
+  "olympiad": "UKLO",
+  "year": 2015,
+  "language": "Hmong Hmong",
+  "type": "kibuzi",
+  "difficulty": "Olympiad",
+  "source_url": "https://www.uklo.org/past-exam-papers/",
+  "intro": "UKLO Round 2 March 2015\n\nHmong is a language of Southern China and Southeast Asia, especially the countries of Vietnam, Laos, and Thailand. One dialect of Hmong that is spoken in all of these countries is called Hmong Daw (or White Hmong). The sentences and phrases that you see below are from Hmong Daw, written in a writing system called RPA (Romanized Popular Alphabet). In this writing system, a doubled vowel character is pronounced as nasalized or with a following “ng” sound, and a following consonant symbol is used to show the tone of the syllable (high, mid, low, rising, or falling pitch). Hmong Daw has seven tones, one of which is indicated by the absence of any symbol. For instance, in this system, Hmong is written as Hmoob. The table on the next page contains 31 Hmong Daw sentences and phrases, and 31 English translations. Note that:\n\nLanguage family: Hmong-Mien | Author: David Mortensen | UKLO official level/mean score: Round 2 [58%]",
+  "corpus": {
+    "sourceLabel": "Hmong Hmong",
+    "targetLabel": "Translations (Scrambled)",
+    "sourceItems": [
+      {
+        "id": "s-1",
+        "text": "Do-This-Do-That in Hmong"
+      }
+    ],
+    "targetItems": []
+  },
+  "tasks": [
+    {
+      "id": "t1",
+      "label": "Q.3.1",
+      "prompt": "Pair each Hmong expression with its English translation by writing the latter’s number in the first column of the table."
+    },
+    {
+      "id": "t2",
+      "label": "Q.3.2",
+      "prompt": "Translate the following into Hmong: Lao and Hmong people behave as primates have precious metals # Hmong # English Neeg them nyiaj rau koj. 1. a very tall tree Nej sib pom lawm. 2. behave as one group phem dab phem tuag 3. grass sprouts Kuv lub tsev nqeeb phem heev. 4. He planted a grass plant. Ua ib pawg. 5. People fear spirits. Wb sib ntsib. 6. some legal proceedings"
+    },
+    {
+      "id": "t3",
+      "label": "Q.3.1",
+      "prompt": "See table on next page"
+    },
+    {
+      "id": "t4",
+      "label": "Q.3.2",
+      "prompt": "Q.3.2. Lao and Hmong people neeg Nplog neeg Hmoob behave as primates ua liab ua cuam have precious metals muaj nyiaj muaj kub # Hmong # English 17 Neeg them nyiaj rau koj. 31. a very tall tree 15 Nej sib pom lawm. 32. behave as one group 16 phem dab phem tuag 33. grass sprouts 20 Kuv lub tsev nqeeb phem heev. 34. He planted a grass plant. 2 Ua ib pawg. 35. People fear spirits."
+    }
+  ],
+  "round": "R2 · Round 2",
+  "problem_number": "3",
+  "pdf_url": "https://www.uklo.org/wp-content/uploads/2022/05/2015_2.3-Hmong.pdf",
+  "solution_pdf_url": "https://www.uklo.org/wp-content/uploads/2022/05/2015_2.3-Hmong.pdf"
+}

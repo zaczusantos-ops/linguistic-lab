@@ -7,8 +7,6 @@
   "type": "rosetta",
   "difficulty": "Olympiad",
   "source_url": "https://olimpicos.net/iol/#2024",
-  "round": "Individual Contest",
-  "problem_number": "4",
   "intro": "Problem 4 (20 points). Here are some word combinations in Dâw and their English translations in arbitrary order: Here are some more word combinations in Dâw and their English translations, again in arbitrary order:",
   "corpus": {
     "sourceLabel": "Dâw",
@@ -130,19 +128,46 @@
     {
       "id": "t3",
       "label": "21",
-      "prompt": "dâw sôb piis                  22. dâw sôob pis                            23. dâw çʉm piis"
+      "prompt": "dâw sôb piis"
     },
     {
       "id": "t4",
+      "label": "22",
+      "prompt": "dâw sôob pis"
+    },
+    {
+      "id": "t5",
+      "label": "23",
+      "prompt": "dâw çʉm piis"
+    },
+    {
+      "id": "t6",
       "label": "c",
       "prompt": "Translate into Dâw:"
     },
     {
-      "id": "t5",
+      "id": "t7",
       "label": "24",
-      "prompt": "brook, stream       25. little tapir       26. eye           27. granddaughter (daughter’s daughter) △ !     The Dâw language belongs to the Naduhup family. It is spoken by approx. 140 people in the Brazilian state of Amazonas. ç ≈ k in king, but pronounced further forward in the mouth using the hard palate. j ≈ g in gift, but pronounced further forward in the mouth using the hard palate. r = h in hope. s = sh in shine. x ="
+      "prompt": "brook, stream"
+    },
+    {
+      "id": "t8",
+      "label": "25",
+      "prompt": "little tapir"
+    },
+    {
+      "id": "t9",
+      "label": "26",
+      "prompt": "eye"
+    },
+    {
+      "id": "t10",
+      "label": "27",
+      "prompt": "granddaughter (daughter’s daughter)"
     }
   ],
+  "round": "Individual Contest",
+  "problem_number": "4",
   "pdf_url": "https://olimpicos.net/files/iol/IOL_2024_Q1-5.pdf",
   "solution_pdf_url": "https://olimpicos.net/files/iol/IOL_2024_S1-5.pdf"
 }

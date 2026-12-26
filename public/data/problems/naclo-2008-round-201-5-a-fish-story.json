@@ -7,32 +7,20 @@
   "type": "rosetta",
   "difficulty": "Intermediate",
   "source_url": "https://olimpicos.net/naclo/#2008",
-  "round": "Problems",
-  "problem_number": "5",
-  "intro": "( 25 points ) Aymara is a South American language spoken by more then 2 million people in the area around Lake Titicaca, which, at 12,507 feet above sea level, is the highest navigable lake in the world. Among the speakers of Aymara are the Uros, a fishing people who live on artificial is- lands, woven from reeds, that float on the surface of Lake Titicaca. E1 (practical). Below, seven fishermen describe their catch. Who caught what? ___ 1. “Mä hach’a challwawa challwataxa.” ___ 2. “Kimsa hach’a challwawa challwataxa.” ___ 3. “Mä challwa mä hach’a challwampiwa challwataxa.” ___ 4. “Mä hach’a challwa kimsa challwallampiwa challwataxa.” ___ 5. “Paya challwallawa challwataxa.” ___ 6. “Mä challwalla paya challwampiwa challwataxa.”",
+  "intro": "( 25 points )\n\nAymara is a South American language spoken by more then 2 million people in the area around Lake Titicaca, which, at 12,507 feet above sea level, is the highest navigable lake in the world. Among the speakers of Aymara are the Uros, a fishing people who live on artificial is- lands, woven from reeds, that float on the surface of Lake Titicaca.\n\nE1 (practical). Below, seven fishermen describe their catch. Who caught what?\n\n___ 1. “Mä hach’a challwawa challwataxa.” ___ 2. “Kimsa hach’a challwawa challwataxa.” ___ 3. “Mä challwa mä hach’a challwampiwa challwataxa.” ___ 4. “Mä hach’a challwa kimsa challwallampiwa challwataxa.” ___ 5. “Paya challwallawa challwataxa.”",
   "corpus": {
     "sourceLabel": "Aymara",
     "targetLabel": "English / Gloss",
     "entries": [
       {
         "id": "r-1",
-        "source": "YOUR NAME:",
-        "target": "REGISTRATION #:"
-      },
-      {
-        "id": "r-2",
         "source": "f",
         "target": "g"
       },
       {
-        "id": "r-3",
+        "id": "r-2",
         "source": "d",
         "target": "e"
-      },
-      {
-        "id": "r-4",
-        "source": "YOUR NAME:",
-        "target": "REGISTRATION #:"
       }
     ]
   },
@@ -40,9 +28,11 @@
     {
       "id": "t1",
       "label": "1",
-      "prompt": "Solve the tasks in the Official Problem PDF and record your rules and translations here."
+      "prompt": "E1 (practical). Below, seven fishermen describe their catch. Who caught what?"
     }
   ],
+  "round": "Problems",
+  "problem_number": "5",
   "pdf_url": "https://olimpicos.net/files/naclo/NACLO_2008_1_Q5.pdf",
   "solution_pdf_url": "https://olimpicos.net/files/naclo/NACLO_2008_1_S5.pdf"
 }

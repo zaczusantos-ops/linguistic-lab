@@ -7,9 +7,7 @@
   "type": "rosetta",
   "difficulty": "Intermediate",
   "source_url": "https://olimpicos.net/uklo/#2020",
-  "round": "Problems",
-  "problem_number": "4",
-  "intro": "Your name:\n\nThe UK Linguistics Olympiad 2020 Round 2\n\nProblem 4. Utterly Ute (20 marks) Ute is spoken by 1640 people in an area extending from California to Colorado in the United States. It is part of the Uto-Aztecan language family, which also has speakers in Central America.\n\nHere are some Ute sentences and their translations in English. The transcription is explained on the next page.",
+  "intro": "Problem 4. Utterly Ute (20 marks) Ute is spoken by 1640 people in an area extending from California to Colorado in the United States. It is part of the Uto-Aztecan language family, which also has speakers in Central America.\n\nHere are some Ute sentences and their translations in English. The transcription is explained on the next page.\n\nExplanation of the transcription: folds).",
   "corpus": {
     "sourceLabel": "Utterly Ute",
     "targetLabel": "English / Gloss",
@@ -124,10 +122,42 @@
   "tasks": [
     {
       "id": "t1",
-      "label": "1",
-      "prompt": "Solve the tasks in the Official Problem PDF and record your rules and translations here."
+      "label": "Q4",
+      "prompt": "1. On your answer sheet, translate into Ute:"
+    },
+    {
+      "id": "t2",
+      "label": "Q4.a",
+      "prompt": "The women worked."
+    },
+    {
+      "id": "t3",
+      "label": "Q4.b",
+      "prompt": "The singers are killing the dog."
+    },
+    {
+      "id": "t4",
+      "label": "Q4.c",
+      "prompt": "The hunters taught the child."
+    },
+    {
+      "id": "t5",
+      "label": "Q4",
+      "prompt": "2. On your answer sheet, translate into English:"
+    },
+    {
+      "id": "t6",
+      "label": "Q4.a",
+      "prompt": "‘ivikyamitʉmʉ ‘umʉ ‘áapachi ‘uway táaqhaqa"
+    },
+    {
+      "id": "t7",
+      "label": "Q4.b",
+      "prompt": "wʉ́ ʉkamitʉ ‘u sivaatuchiu ‘umʉ ‘ʉaqha"
     }
   ],
+  "round": "Problems",
+  "problem_number": "4",
   "pdf_url": "https://olimpicos.net/files/uklo/UKLO_2020_2_Q4.pdf",
   "solution_pdf_url": "https://olimpicos.net/files/uklo/UKLO_2020_2_S4.pdf"
 }

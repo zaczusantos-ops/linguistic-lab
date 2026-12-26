@@ -7,9 +7,7 @@
   "type": "rosetta",
   "difficulty": "Intermediate",
   "source_url": "https://olimpicos.net/onling/#2025",
-  "round": "Problems",
-  "problem_number": "1",
-  "intro": "OnLing 2025 (Problems) — Problem 1: Telugu.\n\nOpen the Official Problem PDF above to inspect any diagrams, scripts, or full formatting.",
+  "intro": "OnLing 2025 — Problem 1: Telugu\n\nOnLing 2025 publishes its official analysis booklet for Telugu. Work through the language system and use Reveal All Answers in the Tasks panel to compare with the official solution.",
   "corpus": {
     "sourceLabel": "Telugu",
     "targetLabel": "English / Notes",
@@ -18,9 +16,20 @@
   "tasks": [
     {
       "id": "t1",
-      "label": "1",
-      "prompt": "Solve the tasks in the Official Problem PDF and record your rules and translations here."
+      "label": "1.",
+      "prompt": "Analyze the grammatical/phonological system of Telugu and formulate the governing rules."
+    },
+    {
+      "id": "t2",
+      "label": "2.",
+      "prompt": "Verify your predictions against the official OnLing 2025 solution notes."
     }
   ],
-  "solution_pdf_url": "https://olimpicos.net/files/onling/OnLing_2025_S1-4.pdf"
+  "round": "Problems",
+  "problem_number": "1",
+  "solution_pdf_url": "https://olimpicos.net/files/onling/OnLing_2025_S1-4.pdf",
+  "solution": {
+    "notes": "1. Telugu\n\nStructure:\n\n   ●​ Slot 0: Root\n   ●​ Slot 1: Aux:\n             ○​ Further conjugatable: cēyu transitive, iccu permissive, kalugu potential\n             ○​ Not further conjugatable: valayunu must, vaccunu may, rādu may not, kūḍadu\n                should not\n   ●​ Slot 2: Tense: -cunn- present, -in- past\n   ●​ Slot 3: Person:\n             ○​ Indicative: -MARKER\n             ○​ Potential: kalugu > kala- + CONS + -u\n                                     ̃ u 3sg masc, adi 3sg neut, āmu 1 pl, āru 2pl, avi 3pl​\n       MARKER: ānu 1sg, āvu 2sg, āḍ\n       CONS: consonant used in marker\n\n   ●​ Slot 4: Polar Question -ā\n\nSound Changes:\n\n   1.​ Verbs take the infinitive before auxiliaries. It is usually formed by changing the last vowel\n       to ã, but vaccu “to come” is irregular and has the infinitive of rā.̃ ​\n       Then ◌̃ > n / _V and Ø / _ [+C, -plosive], while voicing the initial plosives of auxiliaries.\n   2.​ V̆1+V2=V2\n   3.​ -yu- + -in- > -sin-\n\nArasunna Rules for Roots: in the root, arasunna can only come before single plosives, but doesn’t\nnecessarily come before all of them.\n\n\n(a):\n\n                         15 valasināmu                    19 aṇãgavalayunā\n                         16 rāj̃ aniccinānu                    ̃ avaccunu\n                                                          20 tāk\n                         17 vāyiñcucunnavi                21 maṟalu\n                              ̃ alãḍu\n                         18 rāg\n\n(b):\n                             ̃ inadi\n                        22 cāp                   It stretched (it).\n                                    ̃ u\n                        23 iccucunnāḍ            He is giving (it).\n                             ̃ avaccunā\n                        24 vāg                   May X make a sound?\n                        25 cēyãgalavu           You(sg) can do. / They can do.\n\n(c):\n\n                          26 X should not be desired.               valayãgūḍadu\n                          27 Is he letting (it) come?                           ̃ ā\n                                                                    rāniccucunnāḍ\n                          28 You(pl) are making a sound.              ̃ ucunnāru\n                                                                    vāg\n                          29 It gave.                               iccinadi",
+    "answers": {}
+  }
 }

@@ -1,0 +1,256 @@
+{
+  "id": "uklo-archive-2018-r1-8-vietnamese",
+  "title": "Vietnamese",
+  "olympiad": "UKLO",
+  "year": 2018,
+  "language": "Vietnamese",
+  "type": "kibuzi",
+  "difficulty": "Advanced",
+  "source_url": "https://www.uklo.org/past-exam-papers/",
+  "intro": "Problem 8. Vietnamese matching Vietnamese is the official language of Vietnam.\n\nBelow on the left are 24 words and phrases in Vietnamese, with their English translations on the right. The translations are in a different order than the original Vietnamese entries, but one of the English translations is used twice. You may like to know that the Vietnamese word for “wing” is cánh.\n\nLanguage family: Austroasiatic | Author: Tom McCoy, Pat Littell, and Lori Levin | UKLO official level/mean score: Advanced_ [17%]",
+  "corpus": {
+    "sourceLabel": "Vietnamese",
+    "targetLabel": "Translations (Scrambled)",
+    "sourceItems": [
+      {
+        "id": "s-1",
+        "text": "1. băng"
+      },
+      {
+        "id": "s-2",
+        "text": "2. bó"
+      },
+      {
+        "id": "s-3",
+        "text": "3. bó hoa"
+      },
+      {
+        "id": "s-4",
+        "text": "4. cánh hoa"
+      },
+      {
+        "id": "s-5",
+        "text": "5. đá"
+      },
+      {
+        "id": "s-6",
+        "text": "6. đá lửa"
+      },
+      {
+        "id": "s-7",
+        "text": "7. đá phấn"
+      },
+      {
+        "id": "s-8",
+        "text": "8. đường"
+      },
+      {
+        "id": "s-9",
+        "text": "9. đường vòng"
+      },
+      {
+        "id": "s-10",
+        "text": "10. hoa"
+      },
+      {
+        "id": "s-11",
+        "text": "11. lửa"
+      },
+      {
+        "id": "s-12",
+        "text": "12. mở"
+      },
+      {
+        "id": "s-13",
+        "text": "13. mở đường"
+      },
+      {
+        "id": "s-14",
+        "text": "14. mở mắt"
+      },
+      {
+        "id": "s-15",
+        "text": "15. núi"
+      },
+      {
+        "id": "s-16",
+        "text": "16. núi băng"
+      },
+      {
+        "id": "s-17",
+        "text": "17. núi lửa"
+      },
+      {
+        "id": "s-18",
+        "text": "18. nước"
+      },
+      {
+        "id": "s-19",
+        "text": "19. nước đá"
+      },
+      {
+        "id": "s-20",
+        "text": "20. nước mắt"
+      },
+      {
+        "id": "s-21",
+        "text": "21. phấn"
+      },
+      {
+        "id": "s-22",
+        "text": "22. phấn hoa"
+      },
+      {
+        "id": "s-23",
+        "text": "23. vòng"
+      }
+    ],
+    "targetItems": [
+      {
+        "id": "t-1",
+        "label": "A",
+        "text": "A. bouquet (a bunch of flowers)"
+      },
+      {
+        "id": "t-2",
+        "label": "B",
+        "text": "B. chalk"
+      },
+      {
+        "id": "t-3",
+        "label": "C",
+        "text": "C. circle"
+      },
+      {
+        "id": "t-4",
+        "label": "D",
+        "text": "D. cluster"
+      },
+      {
+        "id": "t-5",
+        "label": "E",
+        "text": "E. detour"
+      },
+      {
+        "id": "t-6",
+        "label": "F",
+        "text": "F. fire"
+      },
+      {
+        "id": "t-7",
+        "label": "G",
+        "text": "G. flint (a stone used to make sparks)"
+      },
+      {
+        "id": "t-8",
+        "label": "H",
+        "text": "H. flower"
+      },
+      {
+        "id": "t-9",
+        "label": "I",
+        "text": "I. ice"
+      },
+      {
+        "id": "t-10",
+        "label": "J",
+        "text": "J. iceberg"
+      },
+      {
+        "id": "t-11",
+        "label": "K",
+        "text": "K. mountain"
+      },
+      {
+        "id": "t-12",
+        "label": "L",
+        "text": "L. petal"
+      },
+      {
+        "id": "t-13",
+        "label": "M",
+        "text": "M. powder"
+      },
+      {
+        "id": "t-14",
+        "label": "N",
+        "text": "N. pollen"
+      },
+      {
+        "id": "t-15",
+        "label": "O",
+        "text": "O. rock"
+      },
+      {
+        "id": "t-16",
+        "label": "P",
+        "text": "P. road"
+      },
+      {
+        "id": "t-17",
+        "label": "Q",
+        "text": "Q. tear (as in teardrop)"
+      },
+      {
+        "id": "t-18",
+        "label": "R",
+        "text": "R. to make aware"
+      },
+      {
+        "id": "t-19",
+        "label": "S",
+        "text": "S. to open"
+      },
+      {
+        "id": "t-20",
+        "label": "T",
+        "text": "T. to pave the way"
+      },
+      {
+        "id": "t-21",
+        "label": "U",
+        "text": "U. volcano"
+      },
+      {
+        "id": "t-22",
+        "label": "V",
+        "text": "V. water"
+      },
+      {
+        "id": "t-23",
+        "label": "W",
+        "text": "W. wreath"
+      }
+    ]
+  },
+  "tasks": [
+    {
+      "id": "t1",
+      "label": "Q.8.1",
+      "prompt": "On your answer sheet, match the Vietnamese entries to their English translations."
+    },
+    {
+      "id": "t2",
+      "label": "Q.8.2",
+      "prompt": "What is the English translation of mắt? Answer sheet"
+    },
+    {
+      "id": "t3",
+      "label": "Q.8.1",
+      "prompt": "Q.8.1 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24"
+    },
+    {
+      "id": "t4",
+      "label": "Q.8.2",
+      "prompt": "The word mắt means"
+    }
+  ],
+  "round": "R1 · Advanced",
+  "problem_number": "8",
+  "pdf_url": "https://www.uklo.org/wp-content/uploads/2022/05/2018_8-Vietnamese.pdf",
+  "solution_pdf_url": "https://www.uklo.org/wp-content/uploads/2022/05/2018_8-Vietnamese.pdf",
+  "solution": {
+    "notes": "Your name:\n\nThe UK Linguistics Olympiad 2018\nSolution and marking.\nScoring (max 25)\n\n         Q.8.1: 1 point for each correct letter. (max 24)\n         Q.8.2: 1 point for correct answer\n\nQ.8.1.\n\n 1         2        3        4       5        6        7     8    9    10   11   12\n\n I         D        A        L       O        G        B     P    E    H    F    S\n\n 13        14       15       16      17       18       19    20   21   22   23   24\n\n T         R        K        J       U        V        I     Q    M    N    C    W\n\n\nQ.8.2: The word mắt means “eye” (or “eyes”)\n\nYour name:\n\nThe UK Linguistics Olympiad 2018\nCommentary\n\n\n Vietnamese                                          English\n number word(s)        literal meaning   letter   meaning\n 1        băng         ice               I        ice\n 2        bó           cluster           D        cluster\n 3        bó hoa       flower cluster    A        bouquet\n 4        cánh hoa     flower wing       L        petal\n 5        đá           rock              O        rock\n 6        đá lửa       fire rock         G        flint\n 7        đá phấn      powder rock       B        chalk\n 8        đường        road              P        road\n 9        đường vòng   circle road       E        detour\n 10       hoa          flower            H        flower\n 11       lửa          fire              F        fire\n 12       mở           to open           S        to open\n 13       mở đường     to open a road    T        to pave the way\n 14       mở mắt       to open eyes      R        to make aware\n 15       núi          mountain          K        mountain\n 16       núi băng     ice mountain      J        iceberg\n 17       núi lửa      fire mountain     U        volcano\n 18       nước         water             V        water\n 19       nước đá      rock water        I        ice\n 20       nước mắt     eye water         Q        tear\n 21       phấn         powder            M        powder\n 22       phấn hoa     flower powder     N        pollen\n 23       vòng         circle            C        circle\n 24       vòng hoa     flower circle     W        wreath",
+    "answers": {}
+  }
+}

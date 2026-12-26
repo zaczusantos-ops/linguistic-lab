@@ -7,8 +7,6 @@
   "type": "rosetta",
   "difficulty": "Advanced",
   "source_url": "https://olimpicos.net/aplo/#2023",
-  "round": "Problems",
-  "problem_number": "4",
   "intro": "Problem 4 (20 points). Here are some sentences in Inanwatan and their English translations: My mother’s snake will fall. This hawk belongs to the writer (f)’s son. His mother will hit him in my son’s house. The cockatoo’s son hits us for his mother’s snake. This lake belongs to that woman’s boar’s mother.",
   "corpus": {
     "sourceLabel": "Inanwatan",
@@ -125,9 +123,11 @@
     {
       "id": "t11",
       "label": "26",
-      "prompt": "The writer (m)’s tortoise cuts me in the lake. △ !    Inanwatan belongs to the South Bird’s Head group of the Trans-New Guinea family. It is spoken by approx. 800 people in the Southwest Papua province, Indonesia. The subscripts (M) and (F) refer to masculine and feminine gender, respectively. A boar and a sow represent a male and a female pig, respectively. A cockatoo is a kind of bird. A taro is a plant.                                                      — Kazune Sato"
+      "prompt": "The writer (m)’s tortoise cuts me in the lake."
     }
   ],
+  "round": "Problems",
+  "problem_number": "4",
   "pdf_url": "https://olimpicos.net/files/aplo/APLO_2023_Q4.pdf",
   "solution_pdf_url": "https://olimpicos.net/files/aplo/APLO_2023_S4.pdf"
 }

@@ -7,8 +7,6 @@
   "type": "phonology",
   "difficulty": "Advanced",
   "source_url": "https://olimpicos.net/aplo/#2019",
-  "round": "Problems",
-  "problem_number": "5",
   "intro": "Problem 5 (20 points). Here are some Old Turkic words written in the Old Turkic script, their Roman transcriptions and their English translations:",
   "corpus": {
     "formALabel": "Form A",
@@ -175,32 +173,32 @@
     {
       "id": "t2",
       "label": "1",
-      "prompt": "ärän       men"
+      "prompt": "ärän men"
     },
     {
       "id": "t3",
       "label": "2",
-      "prompt": "bïčdï      he/she cut"
+      "prompt": "bïčdï he/she cut"
     },
     {
       "id": "t4",
       "label": "3",
-      "prompt": "köŋül      heart"
+      "prompt": "köŋül heart"
     },
     {
       "id": "t5",
       "label": "4",
-      "prompt": "otuz       thirty"
+      "prompt": "otuz thirty"
     },
     {
       "id": "t6",
       "label": "5",
-      "prompt": "qaɣan      khagan"
+      "prompt": "qaɣan khagan"
     },
     {
       "id": "t7",
       "label": "6",
-      "prompt": "tizligig   the knee-bearer, the mighty one"
+      "prompt": "tizligig the knee-bearer, the mighty one"
     },
     {
       "id": "t8",
@@ -210,9 +208,11 @@
     {
       "id": "t9",
       "label": "c",
-      "prompt": "Describe the spelling rules of the Old Turkic script. ! △    Old Turkic is the earliest attested member of the Turkic language family, found in Göktürk and Uyghur inscriptions dating from the 7th to the 13th century. Old Turkic is attested in various writing systems including the Old Turkic script, which was in use from the 8th to the 10th century. ä ≈ e in pet. ï is pronounced somewhat like u in put, but without rounding the lips. ö and"
+      "prompt": "Describe the spelling rules of the Old Turkic script."
     }
   ],
+  "round": "Problems",
+  "problem_number": "5",
   "pdf_url": "https://olimpicos.net/files/aplo/APLO_2019_Q5.pdf",
   "solution_pdf_url": "https://olimpicos.net/files/aplo/APLO_2019_S5.pdf"
 }

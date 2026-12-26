@@ -1,0 +1,173 @@
+{
+  "id": "uklo-archive-2023-r1-1-umbrian",
+  "title": "Umbrian",
+  "olympiad": "UKLO",
+  "year": 2023,
+  "language": "Iguvine Tablets",
+  "type": "phonology",
+  "difficulty": "Foundation",
+  "source_url": "https://www.uklo.org/past-exam-papers/",
+  "intro": "Problem 1. Umbrian (5 marks) The Iguvine Tablets, a series of inscriptions on bronze from the Italian town of Gubbio (formerly called Iguvium), are written in the ancient Umbrian language, which is closely related to Latin. The original translators of the tablets used the similarity of many words to their Latin relatives to help them to understand the meaning of many passages. Below are some Umbrian words from the Iguvine Tablets, their Latin\n\nLanguage family: Indo-European, Italic | Author: Michael Salter | UKLO official level/mean score: Breakthrough_ [27%]",
+  "corpus": {
+    "formALabel": "Form A",
+    "formBLabel": "Form B",
+    "entries": [
+      {
+        "id": "p-1",
+        "formA": "Umbrian",
+        "formB": "Latin",
+        "gloss": "English"
+      },
+      {
+        "id": "p-2",
+        "formA": "sestu",
+        "formB": "sisto",
+        "gloss": "place, set up"
+      },
+      {
+        "id": "p-3",
+        "formA": "reper",
+        "formB": "pro re",
+        "gloss": "for the business"
+      },
+      {
+        "id": "p-4",
+        "formA": "frehtu",
+        "formB": "frictum",
+        "gloss": "rubbed down"
+      },
+      {
+        "id": "p-5",
+        "formA": "tefe",
+        "formB": "tibi",
+        "gloss": "for you"
+      },
+      {
+        "id": "p-6",
+        "formA": "___________",
+        "formB": "sanctam",
+        "gloss": "holy"
+      },
+      {
+        "id": "p-7",
+        "formA": "tref",
+        "formB": "tris",
+        "gloss": "three"
+      },
+      {
+        "id": "p-8",
+        "formA": "rufra",
+        "formB": "rubram",
+        "gloss": "red"
+      },
+      {
+        "id": "p-9",
+        "formA": "katluper",
+        "formB": "pro catulum",
+        "gloss": "for the kid"
+      },
+      {
+        "id": "p-10",
+        "formA": "kuvertu",
+        "formB": "converto",
+        "gloss": "return"
+      },
+      {
+        "id": "p-11",
+        "formA": "turuf",
+        "formB": "tauros",
+        "gloss": "bulls"
+      },
+      {
+        "id": "p-12",
+        "formA": "___________",
+        "formB": "ovis",
+        "gloss": "sheep"
+      },
+      {
+        "id": "p-13",
+        "formA": "rehte",
+        "formB": "recte",
+        "gloss": "rightly"
+      },
+      {
+        "id": "p-14",
+        "formA": "uhtur",
+        "formB": "auctor",
+        "gloss": "official"
+      },
+      {
+        "id": "p-15",
+        "formA": "___________",
+        "formB": "pro tribu",
+        "gloss": "for the tribe"
+      },
+      {
+        "id": "p-16",
+        "formA": "traf",
+        "formB": "trans",
+        "gloss": "across"
+      },
+      {
+        "id": "p-17",
+        "formA": "___________",
+        "formB": "forum",
+        "gloss": "town square"
+      },
+      {
+        "id": "p-18",
+        "formA": "kanetu",
+        "formB": "canito",
+        "gloss": "sing"
+      },
+      {
+        "id": "p-19",
+        "formA": "ustetu",
+        "formB": "ostento",
+        "gloss": "show"
+      },
+      {
+        "id": "p-20",
+        "formA": "estu",
+        "formB": "istum",
+        "gloss": "that one"
+      },
+      {
+        "id": "p-21",
+        "formA": "___________",
+        "formB": "inito",
+        "gloss": "go in"
+      }
+    ]
+  },
+  "tasks": [
+    {
+      "id": "t1",
+      "label": "Q1.1",
+      "prompt": "Fill in the gaps. Here is a sentence taken from one of the Iguvine Tablets, with an English translation provided below. Note that the phrases in <brackets> are not present in the Umbrian, but are given to clarify the translation. Vukuku Iuviu tref vetluf Marte Huřie feitu pupluper tutas Ikuvinas tutaper Ikuvina. “At the temple of Jove, prepare three calves <as a sacrifice> to Mars Hodius for the community of the town of Iguvium, <and> for the town of Iguvium.”"
+    },
+    {
+      "id": "t2",
+      "label": "1",
+      "prompt": "Page 1 of 2 Name: 2023-Round 1"
+    },
+    {
+      "id": "t3",
+      "label": "Q1.2",
+      "prompt": "Complete the following table: Umbrian Latin English ___________ urbs town ___________ populum ___________ ___________ vitulos ___________"
+    },
+    {
+      "id": "t4",
+      "label": "1",
+      "prompt": "Page 2 of 2"
+    }
+  ],
+  "round": "R1 · Breakthrough",
+  "problem_number": "1",
+  "pdf_url": "https://www.uklo.org/wp-content/uploads/2023/03/2023_R1_1-Umbrian.pdf",
+  "solution_pdf_url": "https://www.uklo.org/wp-content/uploads/2023/03/2023_R1_1-Umbrian.pdf",
+  "solution": {
+    "notes": "2023-Round 1\n\n\nProblem 1. Umbrian Answers and Explanation (1/2)\nTotal: 21 points\n\nQ 1.1 See brackets for number of points if correct. Give 1pt if one letter incorrect, treating “-per” as\none letter. Max 13.\n\n              Umbrian                    Latin                      English\n              sestu                      sisto                      place, set up\n              reper                      pro re                     for the business\n              frehtu                     frictum                    rubbed down\n              tefe                       tibi                       for you\n              sahta (3)                  sanctam                    holy\n              tref                       tris                       three\n              rufra                      rubram                     red\n              katluper                   pro catulum                for the kid\n              kuvertu                    converto                   return\n              turuf                      tauros                     bulls\n              uvef (3)                   ovis                       sheep\n              rehte                      recte                      rightly\n              uhtur                      auctor                     official\n              trefuper (3)               pro tribu                  for the tribe\n              traf                       trans                      across\n              furu (2)                   forum                      town square\n              kanetu                     canito                     sing\n              ustetu                     ostento                    show\n              estu                       istum                      that one\n              enetu (2)                  inito                      go in\n\n\nQ 1.2 2pts for correct Umbrian word, 1pt with one wrong letter; 1pt for correct English word. For\ncommunity accept near synonyms such as population or people. Max 8.\n\n              Umbrian                    Latin                      English\n              tuta(s) (2)                urbs                       town\n              puplu (2)                  populum                    community (1)\n              vetluf (2)                 vitulos                    calves (1)\n\n2023-Round 1\n\n\nProblem 1. Umbrian Explanation (2/2)\nWe have the following Umbrian – Latin correspondences:\n\n          Umbrian has …      where Latin has…\n               -per                 pro\n                                     b\n                 f\n                                     s           word-finally (e.g., tauros)\n                                    m\n           Ø (nothing)\n                                     n           before consonants (e.g., sanctam)\n                h                    c           before t (e.g., auctor)\n                k                                otherwise [not assessed]\n                e                    i\n                u                    o\n                u                   au           [not assessed]\n          Ø (disappears)             u           before l (e.g., vitulos)",
+    "answers": {}
+  }
+}

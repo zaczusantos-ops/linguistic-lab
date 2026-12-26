@@ -7,8 +7,6 @@
   "type": "rosetta",
   "difficulty": "Advanced",
   "source_url": "https://olimpicos.net/plo/#2015",
-  "round": "Junior and Senior",
-  "problem_number": "2",
   "intro": "Now, consider small excerpts from two news reports in Turkish. They are reporting the same event(s). One of these reports is based on the other one, i.e., one of them was written earlier and the other report used the original one as a basis. Your task is to determine which is the original report. As always, justify your answer. Also, translate as much of the reports as you can. There will be portions which you cannot translate; you can put ellipses (...) for them and translate whatever else you can.\n\nReport 1: Bakan yorum yapmaya müsait değilmiş. Daha önce hastaymış, şu an iyileşiyor. 12 Mart'ta şehir merkezinde görülmüş.\n\nReport 2: Bakan en son 12 Mart'ta şehir merkezinde görüldü. Gazetemiz ona ulaşmaya çalıştığında yorum yapmaya müsait değildi. Daha önce hastaydı, şu an iyileşiyor.\n\nTurkish belongs to the Turkic language family. It is spoken in Turkey and within smaller communities in many other countries. It is the mother tongue of more than 63 million people. Note that i and ı are distinct letters.\n\n– Yash Sinha & Atınç çağan şengül\n\nProblem #5: Pashto (20 marks) Given below are some Pashto sentences and their English translations:",
   "corpus": {
     "sourceLabel": "Pashto",
@@ -70,17 +68,17 @@
     {
       "id": "t2",
       "label": "1",
-      "prompt": "You have broken the door.                       Pashto is the native language of the Pashtun"
+      "prompt": "You have broken the door. Pashto is the native language of the Pashtun"
     },
     {
       "id": "t3",
       "label": "2",
-      "prompt": "You have broken the doors.                      people of South-Central Asia belonging to the"
+      "prompt": "You have broken the doors. people of South-Central Asia belonging to the"
     },
     {
       "id": "t4",
       "label": "3",
-      "prompt": "Sangin has broken the windows.                  Indo-Iranian language family. Pashto is one of the two official languages of Afghanistan. It is"
+      "prompt": "Sangin has broken the windows. Indo-Iranian language family. Pashto is one of the two official languages of Afghanistan. It is"
     },
     {
       "id": "t5",
@@ -95,7 +93,7 @@
     {
       "id": "t7",
       "label": "6",
-      "prompt": "Sangin was breaking the door.                   speakers worldwide."
+      "prompt": "Sangin was breaking the door. speakers worldwide."
     },
     {
       "id": "t8",
@@ -103,6 +101,8 @@
       "prompt": "You were breaking the windows. – Apoorva Bhagwat"
     }
   ],
+  "round": "Junior and Senior",
+  "problem_number": "2",
   "pdf_url": "https://olimpicos.net/files/plo/PLO_2015_Q2.pdf",
   "solution_pdf_url": "https://olimpicos.net/files/plo/PLO_2015_S2.pdf"
 }

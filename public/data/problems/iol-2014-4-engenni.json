@@ -7,9 +7,7 @@
   "type": "rosetta",
   "difficulty": "Olympiad",
   "source_url": "https://olimpicos.net/iol/#2014",
-  "round": "Individual Contest",
-  "problem_number": "4",
-  "intro": "Individual Contest Problems\n\nProblem #4 (20 points). Here are some short dialogues in Engenni and their English translations:\n\nWill this man frighten the deceived thief? This man said that hethis man would not frighten the deceived thief. . vùràmù ki.nono amemùrè ânò à? a.vùràmù wei ga òkì ki.nono amemùrè ânò. Did the woman resemble this girl? The woman said that shethe woman did resemble this girl. . mó le.lemù â.nó wuese a.vùràmù à? a.modhyòmù wei ga ò wuese a.vùràmù. Did this deceived child not kill the woman?",
+  "intro": "Individual Contest Problems\n\nProblem #4 (20 points). Here are some short dialogues in Engenni and their English translations:\n\nWill this man frighten the deceived thief? This man said that hethis man would not frighten the deceived thief. . vùràmù ki.nono amemùrè ânò à? a.vùràmù wei ga òkì ki.nono amemùrè ânò. Did the woman resemble this girl? The woman said that shethe woman did resemble this girl. . mó le.lemù â.nó wuese a.vùràmù à? a.modhyòmù wei ga ò wuese a.vùràmù. Did this deceived child not kill the woman? The youth said that hethis deceived child did kill the woman. lomù wei ga o gbúnonò a.mò.",
   "corpus": {
     "sourceLabel": "Engenni",
     "targetLabel": "English / Gloss",
@@ -75,24 +73,11 @@
     {
       "id": "t8",
       "label": "c",
-      "prompt": "If you were to compile an Engenni dictionary, what would the base forms of the words `thief' and `girl' be? Explain your answer. Individual Contest Problems △ !     The Engenni language belongs to the Benue\u0015Congo family. It is spoken by approx. 20,000 people in Nigeria. The mark . underneath a word's rst vowel indicates that all of the word's vowels are pronounced with a slightly lowered tongue. The marks \u0001, and \u0002 indicate high, low, and"
-    },
-    {
-      "id": "t9",
-      "label": "a",
-      "prompt": "Determine the correct correspondences."
-    },
-    {
-      "id": "t10",
-      "label": "b",
-      "prompt": "Translate into English: búmá zù, kò, lébé gòk, lébé wı́."
-    },
-    {
-      "id": "t11",
-      "label": "c",
-      "prompt": "Translate into Northwest Gbaya: at the centre; head; displeasure; nose. △ !    The Northwest Gbaya language belongs to the Ubangian family. It is spoken by approx. 200,000 people in the Central African Republic. The Northwest Gbaya words are given in a simpli ed transcription. P is a consonant. \u0016Boris Iomdin Editors: Bozhidar Bozhanov, Ivan Derzhanski, Hugh Dobbs, Dmitry Gerasimov, Ksenia Gilyarova, Stanislav Gurevich, Gabrijela Hladnik, Boris Iomdin, Bruno L'Astorina,"
+      "prompt": "If you were to compile an Engenni dictionary, what would the base forms of the words `thief' and `girl' be? Explain your answer. Individual Contest Problems"
     }
   ],
+  "round": "Individual Contest",
+  "problem_number": "4",
   "pdf_url": "https://olimpicos.net/files/iol/IOL_2014_Q1-5.pdf",
   "solution_pdf_url": "https://olimpicos.net/files/iol/IOL_2014_S1-5.pdf"
 }

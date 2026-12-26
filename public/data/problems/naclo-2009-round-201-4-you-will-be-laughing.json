@@ -7,107 +7,127 @@
   "type": "rosetta",
   "difficulty": "Intermediate",
   "source_url": "https://olimpicos.net/naclo/#2009",
-  "round": "Problems",
-  "problem_number": "4",
-  "intro": "(25 points) The following Guaraní verb forms are listed along with their English translations. D1. Translate into English. (a)              (b)              (c)              (d)            (e) D2. Translate into Guaraní. (f) you are not shooting (g) he is not singing (h) we will be eating (i) I will not be singing Notes: “you” is always plural in the sentences above. A squiggle over a vowel indi- cates that it is nasal (pronounced partly through the nose). The letter ñ is pronounced like the sound in the middle of “piñata” or “onion”. The letter y is pronounced like the “u” in “cut”. The letter j and the apostrophe (‘) are specific consonants. Guaraní is one of the official languages (along with Spanish) of Paraguay, where it is spoken by 94% of the population.",
+  "intro": "(25 points)\n\nThe following Guaraní verb forms are listed along with their English translations.",
   "corpus": {
     "sourceLabel": "You will be laughing",
     "targetLabel": "English / Gloss",
     "entries": [
       {
         "id": "r-1",
-        "source": "YOUR NAME:",
-        "target": "REGISTRATION #:"
-      },
-      {
-        "id": "r-2",
         "source": "japyhyta",
         "target": "We will be catching"
       },
       {
-        "id": "r-3",
+        "id": "r-2",
         "source": "nohyvykõiri",
         "target": "He is not enjoying"
       },
       {
-        "id": "r-4",
+        "id": "r-3",
         "source": "ombokapu",
         "target": "He is shooting"
       },
       {
-        "id": "r-5",
+        "id": "r-4",
         "source": "pemomaitei",
         "target": "You are greeting"
       },
       {
-        "id": "r-6",
+        "id": "r-5",
         "source": "ndokarumo'ãi",
         "target": "He will not be eating"
       },
       {
-        "id": "r-7",
+        "id": "r-6",
         "source": "ndapevo'oima",
         "target": "You were not taking"
       },
       {
-        "id": "r-8",
+        "id": "r-7",
         "source": "napekororõmo'ãi",
         "target": "You will not be crying"
       },
       {
-        "id": "r-9",
+        "id": "r-8",
         "source": "noñe'ẽi",
         "target": "He is not talking"
       },
       {
-        "id": "r-10",
+        "id": "r-9",
         "source": "okororõ",
         "target": "He is crying"
       },
       {
-        "id": "r-11",
+        "id": "r-10",
         "source": "ndajajupirima",
         "target": "We were not waking up"
       },
       {
-        "id": "r-12",
+        "id": "r-11",
         "source": "ahyvykõima",
         "target": "I was enjoying"
       },
       {
-        "id": "r-13",
+        "id": "r-12",
         "source": "añe'ẽta",
         "target": "I will be talking"
       },
       {
-        "id": "r-14",
+        "id": "r-13",
         "source": "namomaiteiri",
         "target": "I am not greeting"
       },
       {
-        "id": "r-15",
+        "id": "r-14",
         "source": "japurahei",
         "target": "We are singing"
-      },
-      {
-        "id": "r-16",
-        "source": "(f)",
-        "target": "(g)"
-      },
-      {
-        "id": "r-17",
-        "source": "(h)",
-        "target": "(i)"
       }
     ]
   },
   "tasks": [
     {
       "id": "t1",
-      "label": "1",
-      "prompt": "Solve the tasks in the Official Problem PDF and record your rules and translations here."
+      "label": "D1",
+      "prompt": "Translate into English."
+    },
+    {
+      "id": "t2",
+      "label": "D1.a",
+      "prompt": "akaruma"
+    },
+    {
+      "id": "t3",
+      "label": "D1.b",
+      "prompt": "ojupita"
+    },
+    {
+      "id": "t4",
+      "label": "D1.c",
+      "prompt": "ndavo’omo'ãi (d) napekororõ (e) ndapyhyima"
+    },
+    {
+      "id": "t5",
+      "label": "D1.d",
+      "prompt": "(e)"
+    },
+    {
+      "id": "t6",
+      "label": "D2",
+      "prompt": "Translate into Guaraní."
+    },
+    {
+      "id": "t7",
+      "label": "D2.f",
+      "prompt": "you are not shooting (g) he is not singing (h) we will be eating (i) I will not be singing"
+    },
+    {
+      "id": "t8",
+      "label": "D2.h",
+      "prompt": "(i)"
     }
   ],
+  "round": "Problems",
+  "problem_number": "4",
   "pdf_url": "https://olimpicos.net/files/naclo/NACLO_2009_1_Q4.pdf",
   "solution_pdf_url": "https://olimpicos.net/files/naclo/NACLO_2009_1_S4.pdf"
 }

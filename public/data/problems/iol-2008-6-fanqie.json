@@ -7,9 +7,7 @@
   "type": "rosetta",
   "difficulty": "Olympiad",
   "source_url": "https://olimpicos.net/iol/#2008",
-  "round": "Team Contest",
-  "problem_number": "6",
-  "intro": "and Applied Linguistics Bulgaria, Sunny Beach, 4–9 August 2008 Problem for the Team Contest\n\nAt the time when the dictionary Guangyun was compiled (1007–1011), the Chinese language was comparatively homogeneous. Since the Chinese script is not phonetic, the dictionary employed a simple system for giving the pronunciation of each character using two other characters, the pronunciation of which the reader was supposed to know (they were in common use). This system is known as fanqie. Later, when Chinese dialects split apart, it was still possible to use many of the ancient fanqie transcriptions, but in different (and more complex) ways in different dialects. Here are some such transcriptions. For each character its reading in Cantonese is given.",
+  "intro": "and Applied Linguistics Bulgaria, Sunny Beach, 4–9 August 2008 Problem for the Team Contest\n\nAt the time when the dictionary Guangyun was compiled (1007–1011), the Chinese language was comparatively homogeneous. Since the Chinese script is not phonetic, the dictionary employed a simple system for giving the pronunciation of each character using two other characters, the pronunciation of which the reader was supposed to know (they were in common use). This system is known as fanqie. Later, when Chinese dialects split apart, it was still possible to use many of the ancient fanqie transcriptions, but in different (and more complex) ways in different dialects. Here are some such transcriptions. For each character its reading in Cantonese is given. = d p ei h 21",
   "corpus": {
     "sourceLabel": "Fanqie",
     "targetLabel": "English / Gloss",
@@ -165,89 +163,171 @@
     {
       "id": "t4",
       "label": "d",
-      "prompt": "In Classical Chinese there were four tones, but only three of them are present in this problem. Explain how these three tones have evolved to yield the six tones of Cantonese. Problem for the Team Contest Here are some more transcriptions, but with Mandarin readings only:"
+      "prompt": "In Classical Chinese there were four tones, but only three of them are present in this problem."
     },
     {
       "id": "t5",
-      "label": "17",
-      "prompt": "d can5        = d caN5         ! d lian35 ‘ 35            ‘ 214"
+      "label": "5",
+      "prompt": "Explain how these three tones have evolved to yield the six tones of Cantonese."
     },
     {
       "id": "t6",
-      "label": "18",
-      "prompt": "d liaN        = d ly           ! d caN5 ‘"
+      "label": "for",
+      "prompt": "the Team Contest Here are some more transcriptions, but with Mandarin readings only:"
     },
     {
       "id": "t7",
-      "label": "19",
-      "prompt": "d cun  5 = d ḱiaN   51 ! d lun35"
+      "label": "17",
+      "prompt": "d can5 = d caN5 ! d lian35 ‘ 35 ‘ 214"
     },
     {
       "id": "t8",
-      "label": "20",
-      "prompt": "d x́iao5      = d su5          ! d tiao5"
+      "label": "18",
+      "prompt": "d liaN = d ly ! d caN5 ‘"
     },
     {
       "id": "t9",
-      "label": "21",
-      "prompt": "d ḱ ian = d k ou h     5         h      214 ! d x́ian35"
+      "label": "19",
+      "prompt": "d cun 5 = d ḱiaN 51 ! d lun35"
     },
     {
       "id": "t10",
-      "label": "22",
-      "prompt": "d x́ian 5 = d su  5 ! d ḱh ian35"
+      "label": "20",
+      "prompt": "d x́iao5 = d su5 ! d tiao5"
     },
     {
       "id": "t11",
-      "label": "23",
-      "prompt": "h d c an   35 =dc u h 35 ! d ḱh ian35 ‘ 51            ‘ 35"
+      "label": "21",
+      "prompt": "d ḱ ian = d k ou h 5 h 214 ! d x́ian35"
     },
     {
       "id": "t12",
-      "label": "24",
-      "prompt": "d x́iN        = d xu           ! d tiN214"
+      "label": "22",
+      "prompt": "d x́ian 5 = d su 5 ! d ḱh ian35"
     },
     {
       "id": "t13",
-      "label": "25",
-      "prompt": "h d c an   214 =dc u h 5 ! d x́ian51 ‘h              ‘h"
+      "label": "23",
+      "prompt": "h d c an 35 =dc u h 35 ! d ḱh ian35 ‘ 51 ‘ 35"
     },
     {
       "id": "t14",
-      "label": "26",
-      "prompt": "d c uei   214 = d ḱ ian ! d suei214 ‘"
+      "label": "24",
+      "prompt": "d x́iN = d xu ! d tiN214"
     },
     {
       "id": "t15",
-      "label": "27",
-      "prompt": "dc uh 5 = d ch u214 ! d ḱy5 ‘h              ‘"
+      "label": "25",
+      "prompt": "h d c an 214 =dc u h 5 ! d x́ian51 ‘h ‘h"
     },
     {
       "id": "t16",
-      "label": "28",
-      "prompt": "d c uan51 = d ch 214           ! d ḱyan51 ‘               ‘ 5"
+      "label": "26",
+      "prompt": "d c uei 214 = d ḱ ian ! d suei214 ‘"
     },
     {
       "id": "t17",
-      "label": "29",
-      "prompt": "d ḱyan  214 = d ḱy          ! d cuan214 ‘"
+      "label": "27",
+      "prompt": "dc uh 5 = d ch u214 ! d ḱy5 ‘h ‘"
     },
     {
       "id": "t18",
-      "label": "30",
-      "prompt": "dc uh 51 = d c aN h     5 ! d ḱy51 ‘h 5            ‘ h 214"
+      "label": "28",
+      "prompt": "d c uan51 = d ch 214 ! d ḱyan51 ‘ ‘ 5"
     },
     {
       "id": "t19",
-      "label": "31",
-      "prompt": "d p iN        =dp u            ! d tiN5"
+      "label": "29",
+      "prompt": "d ḱyan 214 = d ḱy ! d cuan214 ‘"
     },
     {
       "id": "t20",
+      "label": "30",
+      "prompt": "dc uh 51 = d c aN h 5 ! d ḱy51 ‘h 5 ‘ h 214"
+    },
+    {
+      "id": "t21",
+      "label": "31",
+      "prompt": "d p iN =dp u ! d tiN5"
+    },
+    {
+      "id": "t22",
       "label": "32",
-      "prompt": "d tou  214 = d taN   5 ! d kh ou214"
+      "prompt": "d tou 214 = d taN 5 ! d kh ou214"
+    },
+    {
+      "id": "t23",
+      "label": "e",
+      "prompt": "Ignoring the tones for the moment, formulate rules for using the ancient fanqie transcriptions in Mandarin. Given are Chinese characters with both Cantonese and Mandarin readings: Cantonese Mandarin Cantonese Mandarin"
+    },
+    {
+      "id": "t24",
+      "label": "33",
+      "prompt": "d th oN21 th aN35"
+    },
+    {
+      "id": "t25",
+      "label": "40",
+      "prompt": "d pin2 pian51"
+    },
+    {
+      "id": "t26",
+      "label": "34",
+      "prompt": "d mou21 mo35"
+    },
+    {
+      "id": "t27",
+      "label": "41",
+      "prompt": "d tai3 ti51"
+    },
+    {
+      "id": "t28",
+      "label": "35",
+      "prompt": "d ch in13 ḱian51"
+    },
+    {
+      "id": "t29",
+      "label": "42",
+      "prompt": "d th au3 th ou51"
+    },
+    {
+      "id": "t30",
+      "label": "36",
+      "prompt": "d siu35 sao214 ‘ 43. d ph ei13 pei51"
+    },
+    {
+      "id": "t31",
+      "label": "37",
+      "prompt": "d kh wai21 kh uei35"
+    },
+    {
+      "id": "t32",
+      "label": "44",
+      "prompt": "d hiu53 x́iao5"
+    },
+    {
+      "id": "t33",
+      "label": "38",
+      "prompt": "d nei13 ni214"
+    },
+    {
+      "id": "t34",
+      "label": "45",
+      "prompt": "d fan21 fen35"
+    },
+    {
+      "id": "t35",
+      "label": "39",
+      "prompt": "d caam2 can51 (f ) Describe how the tones and initial voiced consonants have evolved in Mandarin. What rules for reading tones in fanqie transcriptions for Mandarin can be formulated?"
+    },
+    {
+      "id": "t36",
+      "label": "g",
+      "prompt": "Some combinations of initial consonant and tone are extremely rare in modern Mandarin. Which ones? More characters, with their readings in both Cantonese and Mandarin, are given below. Some tones have been left out: Cantonese Mandarin Cantonese Mandarin"
     }
   ],
+  "round": "Team Contest",
+  "problem_number": "6",
   "pdf_url": "https://olimpicos.net/files/iol/IOL_2008_Q6.pdf",
   "solution_pdf_url": "https://olimpicos.net/files/iol/IOL_2008_S6.pdf"
 }

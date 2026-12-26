@@ -7,9 +7,7 @@
   "type": "phonology",
   "difficulty": "Intermediate",
   "source_url": "https://olimpicos.net/naclo/#2024",
-  "round": "Problems",
-  "problem_number": "1",
-  "intro": "All material in this booklet © 2024, North American Computational Linguistics Open Competition and the authors of the individual problems. Please do not copy or distribute without permission.\n\nBefore the printing press was invented, books had to be copied by hand. In Medieval Europe, most of this copying was done by monks. Poor lighting and other factors made this a difficult, often painful, task 1 – so it’s no wonder that monks developed an extensive system of abbreviations to speed up their work! For example, if a monk wanted to write the Latin words revertitur and illorum, they might have written: and Below are some examples of abbreviated Latin2 words you might find in a Medieval manuscript. Note that we’ve made some formatting changes when typing them up. Next to each one is the full (un-shortened) Latin word it corresponds to. In the right column, one possible English translation of the word is given. The English translations, and knowledge of Latin in general, aren’t necessary or helpful to solve this problem.",
+  "intro": "authors of the individual problems. Please do not copy or distribute without permission.\n\nBefore the printing press was invented, books had to be copied by hand. In Medieval Europe, most of this copying was done by monks. Poor lighting and other factors made this a difficult, often painful, task 1 – so it’s no wonder that monks developed an extensive system of abbreviations to speed up their work! For example, if a monk wanted to write the Latin words revertitur and illorum, they might have written: and Below are some examples of abbreviated Latin2 words you might find in a Medieval manuscript. Note that we’ve made some formatting changes when typing them up. Next to each one is the full (un-shortened) Latin word it corresponds to. In the right column, one possible English translation of the word is given. The English translations, and knowledge of Latin in general, aren’t necessary or helpful to solve this problem.",
   "corpus": {
     "formALabel": "Form A",
     "formBLabel": "Form B",
@@ -91,10 +89,112 @@
   "tasks": [
     {
       "id": "t1",
-      "label": "1",
-      "prompt": "question (A4), there is only one correct abbreviation for each Latin word, because other ways of abbreviating would not satisfy the constraints imposed by the symbol bank."
+      "label": "A1",
+      "prompt": "On your Answer Sheets, fill in the blanks (a) to (f) with the number (1-6) of the correct abbreviation from the list below: o o 9 o x 9 a"
+    },
+    {
+      "id": "t2",
+      "label": "A1.1",
+      "prompt": "f tis"
+    },
+    {
+      "id": "t3",
+      "label": "A1.2",
+      "prompt": "īt ductū"
+    },
+    {
+      "id": "t4",
+      "label": "A1.3",
+      "prompt": "9u sa"
+    },
+    {
+      "id": "t5",
+      "label": "A1.4",
+      "prompt": "9p io"
+    },
+    {
+      "id": "t6",
+      "label": "A1.5",
+      "prompt": "cau 7"
+    },
+    {
+      "id": "t7",
+      "label": "A1.6",
+      "prompt": "m tis"
+    },
+    {
+      "id": "t8",
+      "label": "8",
+      "prompt": "Make sure you record your answers in your Answer Sheets!"
+    },
+    {
+      "id": "t9",
+      "label": "A1.1",
+      "prompt": "A quote from the 10th century about manuscript copying reads: “It dims your eyes, makes your back ache, and knits your chest and belly together. It is a terrible ordeal for the whole body.”"
+    },
+    {
+      "id": "t10",
+      "label": "A1.2",
+      "prompt": "Latin was the language of ancient Rome. In Medieval Europe, Latin continued to be used in many contexts, such as in religious and scholarly settings."
+    },
+    {
+      "id": "t11",
+      "label": "A2",
+      "prompt": "There can be many ways to abbreviate a Latin word. Below are 5 abbreviated words. 4 of them stand for the same Latin word. On your Answer Sheet, write the letter of the one that does not match the others. o 9"
+    },
+    {
+      "id": "t12",
+      "label": "A2.a",
+      "prompt": "9probatum"
+    },
+    {
+      "id": "t13",
+      "label": "A2.b",
+      "prompt": "cōprobatū"
+    },
+    {
+      "id": "t14",
+      "label": "A2.c",
+      "prompt": "comp batum"
+    },
+    {
+      "id": "t15",
+      "label": "A2.d",
+      "prompt": "9probat"
+    },
+    {
+      "id": "t16",
+      "label": "A2.e",
+      "prompt": "9probatū"
+    },
+    {
+      "id": "t17",
+      "label": "17",
+      "prompt": "In English, we sometimes use the symbol & as an abbreviation for and. This symbol originally comes from the Latin word et, meaning “and”. In some fonts, the way that this symbol is written makes it easier to see"
+    },
+    {
+      "id": "t18",
+      "label": "18",
+      "prompt": "how it came from the letter e plus the letter t. Here is one example:"
+    },
+    {
+      "id": "t19",
+      "label": "A3",
+      "prompt": "Some monks used the symbol & in their writing in the same contexts where one of the symbols listed below might be used. Which one? Write the correct letter on your Answer Sheet."
+    },
+    {
+      "id": "t20",
+      "label": "A4",
+      "prompt": "On your Answer Sheets, give abbreviated forms for the Latin words in the table on the next page, labeled"
+    },
+    {
+      "id": "t21",
+      "label": "A4.a",
+      "prompt": "through (f). You should write your abbreviations using the numerical codes shown in the symbol bank at the bottom of the next page, writing one number from 1 to 22 in each box on your Answer Sheet. Notes: • Some symbols appear multiple times in the symbol bank, always with the same number. You should use a given symbol no more times than it appears in the symbol bank. For example, there are four copies of n (number 9), so you should not use the number 9 more than four times in your answers."
     }
   ],
+  "round": "Problems",
+  "problem_number": "1",
   "pdf_url": "https://olimpicos.net/files/naclo/NACLO_2024_1_Q1-8.pdf",
   "solution_pdf_url": "https://olimpicos.net/files/naclo/NACLO_2024_1_S1-8.pdf"
 }

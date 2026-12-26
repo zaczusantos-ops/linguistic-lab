@@ -1,0 +1,31 @@
+{
+  "id": "uklo-archive-2017-r1-3-european",
+  "title": "European",
+  "olympiad": "UKLO",
+  "year": 2017,
+  "language": "European",
+  "type": "phonology",
+  "difficulty": "Foundation",
+  "source_url": "https://www.uklo.org/past-exam-papers/",
+  "intro": "Problem 3. We are all European (10 marks) Most languages spoken in Europe belong to the Indo-European language ‘family’ because they have descended from a common ancestor language which we call Proto-Indo-European. However, there are a significant minority of languages that do not belong to this family.\n\nLanguage family: Multiple (Indo-European, Uralic, Afro-Asiatic) | Author: Babette Verhoeven | UKLO official level/mean score: Breakthrough / Foundation [58% // 70%]",
+  "corpus": {
+    "formALabel": "Form A",
+    "formBLabel": "Form B",
+    "entries": []
+  },
+  "tasks": [
+    {
+      "id": "t1",
+      "label": "Q.3",
+      "prompt": "The following words are from languages spoken in Europe. Apart from English, they are all minority languages, spoken by fairly small communities, so you may not recognise their names. Most are either Indo-European or ‘Ugric’ (a completely different family), but one belongs to neither of these families. In the bottom row of the table, write ‘IE’, ‘U’ or ‘neither’ to show which family the language belongs to. (In the table, the letter ð is pronounced as in English that, and č, ž and š are pronounced as in chat, pleasure"
+    }
+  ],
+  "round": "R1 · Breakthrough, Foundation",
+  "problem_number": "3",
+  "pdf_url": "https://www.uklo.org/wp-content/uploads/2022/05/2017_3.-European.pdf",
+  "solution_pdf_url": "https://www.uklo.org/wp-content/uploads/2022/05/2017_3.-European.pdf",
+  "solution": {
+    "notes": "Your name:\n\nThe UK Linguistics Olympiad 2017\nSolution and marking\nScoring: 1 point for each correct cell (max. 9)\n\n\n\n English     Faroese      Friulian     Karelian    Ladin    Limburgish Livonian   Manx      Maltese\n\n father      faðir        pari         ižä         pere     fatter     izā        ayr       missier\n\n mother      móðir        mari         emä         mère     moder      jemā       mummig    omm\n\n one         ein          un           yksi        un       ein        ikš        nane      wieħed\n\n two         tveir        doi          kaksi       doi      twie       kakš       jees      tnejn\n\n I           eg           jo           minä        gé       ich        mina       mee       jien\n\n you         tú           tu           sie         tu       doe        sinā       oo        inti\n\n bread       breyð        pan          leiby       pan      wègk       lēba       arran     ħobż\n\n brother     bróðir       fradi        velli       fre      broor      veļ        braar     ħu\n\n sister      systir       sûr          čikko       sor      zöster     sõzār      shuyr     oħt\n\n ask         biðja        domandâ kyzellä          damandé vroage      kizzō      fenaght   jistaqsu\n\n be          hava         jessi        olla        vester   zien       vōlda      ve        tkun\n\n give        geva         dâ           andua       dé       gaeve      andō       cur       tagħti\n\n arm         armur        brač         käzivarzi   brac     erm        kež        roih      driegħ\n\n bird        fuglur       ucel         lindu       vicel    voegel     lind       ushag     għasfur\n\n IE          IE           IE           U           IE       IE         U          IE        neither\n\nYour name:\n\nThe UK Linguistics Olympiad 2017\nCommentary\n   Many words in English, Faroese and Limburgish are similar (e.g. family relationship words such as\n    “mother” and the numbers), which suggests that these languages are closely related. They are in fact,\n    all members of the Germanic Languages group, a sub-group of the Indo-European Language Family.\n   Friulian and Ladin have the same number words and many of their other words show great similarity\n    (and might remind people of French, Spanish or Italian). Both are languages derived from Latin\n    (Romance languages). The words for “father”, “brother” and “bread” in Friulian and Ladin start with\n    similar consonant sounds as the ones in the Germanic sub-family – there’s a connection here, because\n    these consonants p & b are almost the same (you shape your mouth the same way to make these\n    sounds) as are f & v. Interestingly, these 2 pairs of consonants are produced in the front of the mouth\n    and are not too dissimilar, and the words in the languages could have started out with the same initial\n    consonant, and over time as the languages diverged, their pronunciations shifted slightly to a not too\n    dissimilar sound.\n   This leaves Karelian, Livonian, Maltese and Manx as the odd ones out.\n   Manx at first glance also differs greatly, but some of its words show some similarity: “mother” has an\n    initial “m”, while the word for “brother” resembles Limburgish, as well as English and Faroese (the\n    middle consonant ð has disappeared) The Manx for “sister” is also similar (it might remind people of\n    the French “soeur”), as are the pronouns and counting words. This suggests that Manx is related to\n    these languages and so is Indo-European.\n   Karelian and Livonian share quite a bit of vocabulary, the numbers one, two and the pronouns I and\n…",
+    "answers": {}
+  }
+}

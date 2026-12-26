@@ -1,0 +1,142 @@
+{
+  "id": "uklo-archive-2026-r2-3-ahtna",
+  "title": "Ahtna",
+  "olympiad": "UKLO",
+  "year": 2026,
+  "language": "Ahtna",
+  "type": "kibuzi",
+  "difficulty": "Olympiad",
+  "source_url": "https://www.uklo.org/past-exam-papers/",
+  "intro": "Problem 3. Ahtna (20 marks) Ahtna is a Na-Dene language, spoken by the Ahtna ethnic group of the Copper River area of Alaska, by around 15 elderly speakers out of an ethnic population of around 500. It is currently undergoing a language revitalization process. A map of the Copper River area is given, with the following locations marked: (▲) Mount Wrangell, a dormant volcano which holds traditional significance amongst the Ahtna people; (1) Susnita Lake; (2) Ta- zlina Lake; (3) Copper River; (4) Chitina River; (5) Mendeltna Creek, a small river that runs into Tazlina Lake. Below are some words and phrases in Ahtna, with their English translations given in a random order. Note that American dogwood is a white berry, traditionally used for religious and medicinal purposes; cranberry is a red berry, generally harvested from September through to the winter months. Denali (outside of the map given, to the northwest) is the highest peak in North America, standing 6,190 meters above sea level. Myotis lucifugus is a species of bat; Thymallus arcticus is a species of freshwater fish. A smokehole is a hole in a roof for the smoke from a fire to vent. Wine is an alcoholic beverage made from grapes; whiskey is a very strong alcoholic beverage made from grain. ', c', dz, ł, gg, gh, k', and ts are consonants.\n\nLanguage family: Na-Dene | Author: Pratyush Vempati | UKLO official level/mean score: Round 2 [19%]",
+  "corpus": {
+    "sourceLabel": "Ahtna",
+    "targetLabel": "Translations (Scrambled)",
+    "sourceItems": [],
+    "targetItems": []
+  },
+  "tasks": [
+    {
+      "id": "t1",
+      "label": "Q3.1",
+      "prompt": "Determine the correct correspondences between 1–16 and a–p."
+    },
+    {
+      "id": "t2",
+      "label": "Q3.2",
+      "prompt": "Given below are some more words in Ahtna and their corresponding English translations in random order:"
+    },
+    {
+      "id": "t3",
+      "label": "Q3.2.17",
+      "prompt": "bendil"
+    },
+    {
+      "id": "t4",
+      "label": "Q3.2.q",
+      "prompt": "between two lakes"
+    },
+    {
+      "id": "t5",
+      "label": "Q3.2.18",
+      "prompt": "c'eyuuni"
+    },
+    {
+      "id": "t6",
+      "label": "Q3.2.r",
+      "prompt": "darkness"
+    },
+    {
+      "id": "t7",
+      "label": "Q3.2.19",
+      "prompt": "łaets"
+    },
+    {
+      "id": "t8",
+      "label": "Q3.2.s",
+      "prompt": "dirt, dust"
+    },
+    {
+      "id": "t9",
+      "label": "Q3.2.20",
+      "prompt": "tuu"
+    },
+    {
+      "id": "t10",
+      "label": "Q3.2.t",
+      "prompt": "spirit, ghost"
+    },
+    {
+      "id": "t11",
+      "label": "Q3.2.21",
+      "prompt": "xeł"
+    },
+    {
+      "id": "t12",
+      "label": "Q3.2.u",
+      "prompt": "water"
+    },
+    {
+      "id": "t13",
+      "label": "13",
+      "prompt": "Determine the correct correspondences between 17–21 and q–u."
+    },
+    {
+      "id": "t14",
+      "label": "Q3.3",
+      "prompt": "Below are some more Ahnta phrases, with both their meanings and literal English translations where they differ: Ahnta phrase English translation Literal English translation"
+    },
+    {
+      "id": "t15",
+      "label": "Q3.3.22",
+      "prompt": "Bendilbene' Tazlina Lake (i)"
+    },
+    {
+      "id": "t16",
+      "label": "Q3.3.23",
+      "prompt": "c'eyuuni tsabaeye' mosquito larvae (ii)"
+    },
+    {
+      "id": "t17",
+      "label": "Q3.3.24",
+      "prompt": "k'ae ggaay (iii) Fill in the gaps (i)–(iii)."
+    },
+    {
+      "id": "t18",
+      "label": "Q3.4",
+      "prompt": "Translate the following into Ahtna. If you are unable to deduce the exact form of one word, give one possible form and underline that word."
+    },
+    {
+      "id": "t19",
+      "label": "Q3.4.25",
+      "prompt": "big bird"
+    },
+    {
+      "id": "t20",
+      "label": "Q3.4.27",
+      "prompt": "winter"
+    },
+    {
+      "id": "t21",
+      "label": "Q3.4.26",
+      "prompt": "mountain lake"
+    },
+    {
+      "id": "t22",
+      "label": "Q3.4.28",
+      "prompt": "firepit"
+    },
+    {
+      "id": "t23",
+      "label": "23",
+      "prompt": "[The remainder of this page is intentionally left blank.]"
+    }
+  ],
+  "round": "R2 · Round 2",
+  "problem_number": "3",
+  "pdf_url": "https://www.uklo.org/wp-content/uploads/2026/03/Ahtna.pdf",
+  "solution_pdf_url": "https://www.uklo.org/wp-content/uploads/2026/03/Ahtna.pdf",
+  "solution": {
+    "notes": "2026 – Round 2\n\n Problem 3. Ahtna Answers\n    For Q3.1 write the corresponding letter under each item.\n   1.   2.   3.     4.    5.    6.    7.    8.    9.    10. 11.                   12.     13.   14.   15.   16.\n    d     l     g       i      a       m       f   c       p      b       o           k   h     n      e     j\n\n For Q3.2 write the corresponding letter under each item.\n        17.                 18.                19.                            20.                     21.\n          q                        t                   s                          u                    r\n\n\n  3.3   (i) lake between two lakes                             (iii) small hole\n\n\n        (ii) spirit/ghost Thymallus arcticus\n\n\n\n  3.4   25. ggaggi ce'e                                        27. xay\n\n\n        26. dghelaay bene'                                     28. kon' k'ae\n\n\n\n     Max 32.\n\nQ 3.1 Max 15. 1 pt for each correct answer, after the first correct answer.\n\nQ 3.2 Max 4. 1 pt for each correct answer, after the first correct answer.\n\nQ 3.3 Max 6. 2 pts for each correct translation.\n\nQ 3.4 Max 7. 1 pt for each correct word with correct underline. For ggaggi, allow any final vowel\n      other than e, or no final vowel; allow either gg or x for gg.\n\n\n Problem 3. Ahtna Commentary\n     • STRUCTURE: Modifier – Head; Noun – Adjective.\n\n     • When following another noun, the ending of a noun changes. This is not entirely regular, but\n       typically C(V)# > Cvoiced e'#.",
+    "answers": {}
+  }
+}

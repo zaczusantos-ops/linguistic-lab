@@ -4,108 +4,139 @@
   "olympiad": "IOL",
   "year": 2024,
   "language": "Lexicostatistics",
-  "type": "kibuzi",
+  "type": "rosetta",
   "difficulty": "Olympiad",
   "source_url": "https://olimpicos.net/iol/#2024",
-  "round": "Team Contest",
-  "problem_number": "6",
-  "intro": "Brasília (Brazil), 23–31 July 2024 Team Contest Problem\n\nLexicostatistics is a group of methods designed to estimate how closely any languages are related to each other based on their vocabulary. These methods are normally applied to lengthy lists of words manually annotated by experts, who indicate whether any specific pair of words is believed to originate from the same source. Sometimes, however, linguists apply lexicostatistical methods to wordlists an- notated by means of automated procedures. One such procedure is based on the concept of consonant classes, introduced by the Soviet–Israeli linguist Aharon Dolgopolsky in 1964.\n\nDolgopolsky’s consonant classes Below you will find annotated fragments of wordlists of several language families of the world.",
+  "intro": "Brasília (Brazil), 23–31 July 2024 Team Contest Problem\n\nLexicostatistics is a group of methods designed to estimate how closely any languages are related to each other based on their vocabulary. These methods are normally applied to lengthy lists of words manually annotated by experts, who indicate whether any specific pair of words is believed to originate from the same source. Sometimes, however, linguists apply lexicostatistical methods to wordlists an- notated by means of automated procedures. One such procedure is based on the concept of consonant classes, introduced by the Soviet–Israeli linguist Aharon Dolgopolsky in 1964.\n\nDolgopolsky’s consonant classes Below you will find annotated fragments of wordlists of several language families of the world. The annotations are given with subscript digits. Based on these lists, language family trees have been constructed using two simplified versions of the so-called StarlingNJ algorithm, and a stability index",
   "corpus": {
     "sourceLabel": "Lexicostatistics",
-    "targetLabel": "Translations (Scrambled)",
-    "sourceItems": [
+    "targetLabel": "English / Gloss",
+    "entries": [
       {
-        "id": "s-1",
-        "text": "0.20"
+        "id": "r-1",
+        "source": "S.",
+        "target": "szʃʒʂʐɕʑcɟ"
       },
       {
-        "id": "s-2",
-        "text": "0.23"
+        "id": "r-2",
+        "source": "Q.",
+        "target": "t͡ɬ d͡ɮ"
       },
       {
-        "id": "s-3",
-        "text": "0.24"
-      }
-    ],
-    "targetItems": [
-      {
-        "id": "t-1",
-        "label": "P",
-        "text": "pbɓɸβfv                 K. k ɡ x ɣ q ɢ χ ɰ          Y. j ç (root-initially)              M.   mɱ"
-      },
-      {
-        "id": "t-2",
-        "label": "T",
-        "text": "tdɗθðʈɖ                 R. r ɾ ɽ ɹ l ɬ ɮ ɭ ʎ ɫ      W. w ʍ (root-initially)              N.   nɳɲŋ"
-      },
-      {
-        "id": "t-3",
-        "label": "A",
-        "text": "(2 points) The consonant ʁ is pronounced like French r, at the back of the tongue. Which Dol-"
-      },
-      {
-        "id": "t-4",
-        "label": "B",
-        "text": "(2 points) The Nubian tree on the top left is just one of two possible trees for this combination"
-      },
-      {
-        "id": "t-5",
-        "label": "C",
-        "text": "(2 points) The Nubian tree on the bottom left is just one of two possible trees for this combination"
-      },
-      {
-        "id": "t-6",
-        "label": "D",
-        "text": "(2 points) The lexicostatistical distance 0.49 (assigned to the root of the Nubian tree on the top"
-      },
-      {
-        "id": "t-7",
-        "label": "F",
-        "text": "(8 points) Examine the following wordlist. Below you can see a tree that was built based on"
-      },
-      {
-        "id": "t-8",
-        "label": "G",
-        "text": "(20 points) Some other trees have been generated for Yuman, with the following lexicostatistical"
-      },
-      {
-        "id": "t-9",
-        "label": "H",
-        "text": "(3 points) Two of the distances listed in Assignment (G) have been rounded to two decimal"
-      },
-      {
-        "id": "t-10",
-        "label": "I",
-        "text": "(4 points) Explain how the stability indices are calculated."
-      },
-      {
-        "id": "t-11",
-        "label": "J",
-        "text": "(5 points) Explain how the lexicostatistical distances are calculated."
-      },
-      {
-        "id": "t-12",
-        "label": "K",
-        "text": "(4 points) Explain the difference between Algorithms A and B."
-      },
-      {
-        "id": "t-13",
-        "label": "L",
-        "text": "(28 points) Macro-Jê and Tupian are two major language families of South America. Some lin-"
-      },
-      {
-        "id": "t-14",
-        "label": "M",
-        "text": "(10 points) Automated procedures based on Dolgopolsky classes may yield incorrect results. In"
+        "id": "r-3",
+        "source": "H.",
+        "target": "ħ ʕ ʜ ʢ ʡ h ɦ ʔ, vowels, and j ç w ʍ (except root-initially)"
       }
     ]
   },
   "tasks": [
     {
       "id": "t1",
-      "label": "1",
-      "prompt": "Solve the tasks in the Official Problem PDF and record your rules and translations here."
+      "label": "I.",
+      "prompt": "Guaicuruan family (Argentina, Brazil, Paraguay) Toba (Eastern) Pilagá Mocoví (Chaco) Kadiwéu cloud l=ʔok₁ ˈlo=ʔok₁ naweɣelek₂ lolːadi₃ fire nodek₁ ˈd=oleʔ₂ noɾek₁ n=olːedi₂ fish njaq₁ ˈnijaq₁ naʎin₂ nijːoɢo-d͡ʒeɡi₃ head =qajk₁ =ˈqajk₁ =qaik₁ =akːilo₂ to kill =alawat₁ =aˈlaːt₁ =alawat₁ =elːowadi₁"
+    },
+    {
+      "id": "t2",
+      "label": "II.",
+      "prompt": "Nubian family (Egypt, Sudan) Dongolawi Kenuzi Dilling Kadaru Debri Birgid to kill ˈbɛː₁ beː₁ hur₂ wur-i₂ wur-i₂ filaːl-e₁ moon uˈn-at-t₁ an-at-ti₁ nɔn-ti₁ nɔn-tu₁ nɔn-to₁ maːl₂ water ˈɛss₁ essi₁ ɔti₁ ɔto₁ ɔtu₁ eɟi₁ to give ˈtɪr₁ tir₁ ti₁ ti₁ ti₁ teː-n₁ good ˈsɛrɛː₁ sereː₁ ken₂ kɛn₂ kɛŋ₂ azze-n₃"
+    },
+    {
+      "id": "t3",
+      "label": "II..A",
+      "prompt": "(2 points) The consonant ʁ is pronounced like French r, at the back of the tongue. Which Dol- gopolsky class does it belong to, and how did you find that out?"
+    },
+    {
+      "id": "t4",
+      "label": "II..B",
+      "prompt": "(2 points) The Nubian tree on the top left is just one of two possible trees for this combination of algorithm and annotation type. Draw the other possible tree."
+    },
+    {
+      "id": "t5",
+      "label": "II..C",
+      "prompt": "(2 points) The Nubian tree on the bottom left is just one of two possible trees for this combination of algorithm and annotation type. Draw the other possible tree."
+    },
+    {
+      "id": "t6",
+      "label": "II..D",
+      "prompt": "(2 points) The lexicostatistical distance 0.49 (assigned to the root of the Nubian tree on the top right) has been rounded to two decimal places, like some other distances in this problem. What is the exact distance? Twenty-first International Linguistics Olympiad (2024) 4 Team Contest Problem"
+    },
+    {
+      "id": "t7",
+      "label": "III.",
+      "prompt": "Mataguayan family (Argentina, Bolivia, Paraguay) Wichí Wichí Vejoz ’Weenhayek Iyojwa’aja’ Manjui Nivaĉle Nivaĉle Maká (Lower (Riva- (Shichaam (Chisham- Bermejeño) davia) Lhavos) nee Lhavos) fire ʔitoχ₁ ʔitɔx₁ ʔitɑh₁ ʔiːtɑχ₁ ˈh͡wat₂ ˈʔe͡itʲe₁ ʔitɑx₁ ʔitɑx₁ feˀt₂"
+    },
+    {
+      "id": "t8",
+      "label": "IV.",
+      "prompt": "Mongolic family (People’s Republic of China, Mongolia, Russia)"
+    },
+    {
+      "id": "t9",
+      "label": "IV..E",
+      "prompt": "(10 points) Examine the following wordlist. Calculate the stability indices corresponding to both the manual and the automated annotations. In order to help you, we have already calculated the two stability indices for the word ‘all’. In random order, these are: 0.36 and 0.40. Dagur Khamnigan Buryat New Ööld Khoshut Kalmyk Khalkha Ordos Shira Bonan (Hailar) (Manchu) (Khori) Bargut Yugur"
+    },
+    {
+      "id": "t10",
+      "label": "V.",
+      "prompt": "Yuman family (Mexico, United States of America)"
+    },
+    {
+      "id": "t11",
+      "label": "V..F",
+      "prompt": "(8 points) Examine the following wordlist. Below you can see a tree that was built based on the same list. Some data (language names and lexicostatistical distances) are missing. Fill in the gaps. Specify if the tree is manual or automated, as well as if it was generated using Algorithm A or B. Mojave Cocopa Yavapai Tiipay (Jamul) ’Iipay (Mesa Grande) short wena=wen-a₁ ˈxʎ=ʔut₂ ˈt͡ʃkr=ot-i₂ lǝ=ˈʔuɲ₁ mǝ=put-k₃"
+    },
+    {
+      "id": "t12",
+      "label": "V..G",
+      "prompt": "(20 points) Some other trees have been generated for Yuman, with the following lexicostatistical distances at the root of the tree (the lexicostatistical distances on the very left of each tree):"
+    },
+    {
+      "id": "t13",
+      "label": "V..1",
+      "prompt": "0.20"
+    },
+    {
+      "id": "t14",
+      "label": "V..2",
+      "prompt": "0.23"
+    },
+    {
+      "id": "t15",
+      "label": "V..3",
+      "prompt": "0.24 Draw each of these trees. For each of the trees, specify if it is manual or automated, as well as if it was generated using Algorithm A or B."
+    },
+    {
+      "id": "t16",
+      "label": "V..H",
+      "prompt": "(3 points) Two of the distances listed in Assignment (G) have been rounded to two decimal places: 0.23 has been rounded from 0.225. Which other distance has been rounded, and what is its precise value?"
+    },
+    {
+      "id": "t17",
+      "label": "V..I",
+      "prompt": "(4 points) Explain how the stability indices are calculated."
+    },
+    {
+      "id": "t18",
+      "label": "V..J",
+      "prompt": "(5 points) Explain how the lexicostatistical distances are calculated."
+    },
+    {
+      "id": "t19",
+      "label": "V..K",
+      "prompt": "(4 points) Explain the difference between Algorithms A and B. Team Contest Problem"
+    },
+    {
+      "id": "t20",
+      "label": "VI.",
+      "prompt": "Macro-Jê family and Tupian family (Brazil, Bolivia)"
+    },
+    {
+      "id": "t21",
+      "label": "VI..L",
+      "prompt": "(28 points) Macro-Jê and Tupian are two major language families of South America. Some lin- guists believe them to be distantly related. Examine the following wordlists. Α Β Γ Δ Ε bark e=ˈe-ke hʷĩ=ˈkʰʌ kʉp=ˈpɛ mĩβ͡m=ˈt͡ɕɑj =ˈpɛ belly ˈe=ɾje =ˈʈʰiɡi =ãˈʉ̃n =ˈtæj =ɾɛˈwɛk blood e=ˈɾuki =kaˈⁿbɽo =d͡ʒ=aˈʉ =ˈhɛβ͡p =ɾuˈɨ"
     }
   ],
+  "round": "Team Contest",
+  "problem_number": "6",
   "pdf_url": "https://olimpicos.net/files/iol/IOL_2024_Q6.pdf"
 }

@@ -1,0 +1,209 @@
+{
+  "id": "uklo-archive-2013-r1-8-dutch",
+  "title": "Dutch",
+  "olympiad": "UKLO",
+  "year": 2013,
+  "language": "Dutch",
+  "type": "phonology",
+  "difficulty": "Advanced",
+  "source_url": "https://www.uklo.org/past-exam-papers/",
+  "intro": "2013\n\nIn Dutch there are various suffixes which can be added to a word to make a diminutive form, meaning roughly “little”, and sometimes expressing endearment or contempt as in the next table: The choice of these suffixes follows rules which are generally strict but allow exceptions. Here are some more Dutch diminutives, listed in alphabetical order. In this list, two words are exceptions. (Note: all multisyllabic words in this list are stressed on the first syllable, except geluid.) baan            baantje           ‘job’            man            mannetje        ‘male’ boer            boertje           ‘peasant’        meer           meertje         ‘lake’ bloem           bloemetje         ‘flower’         noot           nootje          ‘nut’ bon             bonnetje          ‘ticket’         oom            oompje          ‘uncle’ dak             dakje             ‘roof’           paard          paardje         ‘horse’\n\nLanguage family: Indo-European, Germanic | Author: Harold Somers | UKLO official level/mean score: Advanced_ [22%]",
+  "corpus": {
+    "formALabel": "Form A",
+    "formBLabel": "Form B",
+    "entries": [
+      {
+        "id": "p-1",
+        "formA": "lepel",
+        "formB": "lepeltje",
+        "gloss": "‘spoon’"
+      }
+    ]
+  },
+  "tasks": [
+    {
+      "id": "t1",
+      "label": "8.1",
+      "prompt": "What will the diminutive form of the following words be?"
+    },
+    {
+      "id": "t2",
+      "label": "a",
+      "prompt": "kan ‘jug’"
+    },
+    {
+      "id": "t3",
+      "label": "b",
+      "prompt": "kar ‘cart’"
+    },
+    {
+      "id": "t4",
+      "label": "c",
+      "prompt": "kwart ‘quarter’"
+    },
+    {
+      "id": "t5",
+      "label": "d",
+      "prompt": "la ‘drawer’"
+    },
+    {
+      "id": "t6",
+      "label": "e",
+      "prompt": "moeder ‘mother’"
+    },
+    {
+      "id": "t7",
+      "label": "f",
+      "prompt": "riem ‘strap’"
+    },
+    {
+      "id": "t8",
+      "label": "g",
+      "prompt": "stil ‘quietly’"
+    },
+    {
+      "id": "t9",
+      "label": "h",
+      "prompt": "tafel ‘table’"
+    },
+    {
+      "id": "t10",
+      "label": "8.2",
+      "prompt": "Which are the two exceptional words?"
+    },
+    {
+      "id": "t11",
+      "label": "8.3",
+      "prompt": "Give the rules which normally determine the choice of a diminutive suffix in Dutch."
+    },
+    {
+      "id": "t12",
+      "label": "12",
+      "prompt": "State them as briefly and as clearly as possible. 2013 8 A little Dutch [20 marks] 20 points: • 8.1: 1 point each for a-h completely correct. No half marks. • 8.2: 1 point for each word. • 8.3: 10 points for Set A, 6 for Set B, 2 for Set C o Use judgement in ▪ adding points for generalisations and insights ▪ deducting points for inaccuracy and gaps. o Accept terms such as ‘hard/soft’ if you can interpret them as recognised phonetic categories which make the rules work."
+    },
+    {
+      "id": "t13",
+      "label": "8.1",
+      "prompt": "a. kannetje"
+    },
+    {
+      "id": "t14",
+      "label": "b",
+      "prompt": "karretje"
+    },
+    {
+      "id": "t15",
+      "label": "c",
+      "prompt": "kwartje"
+    },
+    {
+      "id": "t16",
+      "label": "d",
+      "prompt": "latje"
+    },
+    {
+      "id": "t17",
+      "label": "e",
+      "prompt": "moedertje"
+    },
+    {
+      "id": "t18",
+      "label": "f",
+      "prompt": "riempje"
+    },
+    {
+      "id": "t19",
+      "label": "g",
+      "prompt": "stilletjes"
+    },
+    {
+      "id": "t20",
+      "label": "h",
+      "prompt": "tafeltje"
+    },
+    {
+      "id": "t21",
+      "label": "8.2",
+      "prompt": "bloem/bloemetje, koning/ koninkje"
+    },
+    {
+      "id": "t22",
+      "label": "8.3",
+      "prompt": "At least three rule-sets are possible (though not equally good): Set A: ordered rules, no ‘or ...’ (except natural classes e.g. m/n/r/l)"
+    },
+    {
+      "id": "t23",
+      "label": "1",
+      "prompt": "Prepare the stem:"
+    },
+    {
+      "id": "t24",
+      "label": "a",
+      "prompt": "after a single vowel + [C = m/n/r/l], double C and add e"
+    },
+    {
+      "id": "t25",
+      "label": "b",
+      "prompt": "after a single vowel + ng, add e"
+    },
+    {
+      "id": "t26",
+      "label": "c",
+      "prompt": "after two vowels (or vowel+r) + m, add p."
+    },
+    {
+      "id": "t27",
+      "label": "2",
+      "prompt": "Then add the suffix:"
+    },
+    {
+      "id": "t28",
+      "label": "a",
+      "prompt": "after p/b/t/d/k/g, add –je"
+    },
+    {
+      "id": "t29",
+      "label": "b",
+      "prompt": "otherwise, add –tje."
+    },
+    {
+      "id": "t30",
+      "label": "3",
+      "prompt": "Then add –s for adverbs. Set B: partially ordered rules with some repetition 1a. Double the final consonant and add -etje if monosyllabic word ends in m/n/r/l preceded by a short [or: one] vowel. 1b. Add -etje if word ends in ng. 1c. Add -tje if word ends in: • n, r or l preceded by a long vowel [or: two vowels], • or ends in a vowel, • or ends in an unstressed syllable. 1d. Add -pje if word ends in m preceded by a long [double] vowel or consonant"
+    },
+    {
+      "id": "t31",
+      "label": "2",
+      "prompt": "Otherwise add -je"
+    },
+    {
+      "id": "t32",
+      "label": "3",
+      "prompt": "Add an -s to the suffix for adverbs. Set C: no rule ordering, much repetition"
+    },
+    {
+      "id": "t33",
+      "label": "1",
+      "prompt": "separate lists of rules for using –tje, -etje, -pje, -kje or: separate lists of rules for words ending in particular consonants ..."
+    },
+    {
+      "id": "t34",
+      "label": "2",
+      "prompt": "rule for adding –s to adverbs 2013 Final remarking of 8.3 10+ points. Look for the following generalisations:"
+    },
+    {
+      "id": "t35",
+      "label": "1",
+      "prompt": "add p after VVm"
+    },
+    {
+      "id": "t36",
+      "label": "2",
+      "prompt": "double C = m, n, r, l after a short vowel"
+    }
+  ],
+  "round": "R1 · Advanced",
+  "problem_number": "8",
+  "pdf_url": "https://www.uklo.org/wp-content/uploads/2022/09/2013.8-Dutch.pdf",
+  "solution_pdf_url": "https://www.uklo.org/wp-content/uploads/2022/09/2013.8-Dutch.pdf"
+}

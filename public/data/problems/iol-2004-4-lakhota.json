@@ -7,9 +7,7 @@
   "type": "rosetta",
   "difficulty": "Olympiad",
   "source_url": "https://olimpicos.net/iol/#2004",
-  "round": "Individual Contest",
-  "problem_number": "4",
-  "intro": "Note. Latin x is pronounced like English x as in ox; the dash over vowels indicates that they are long. Problem No.4 (10 points) Consider some words of Lakhota2 language (in Latin transliteration): i \" \"",
+  "intro": "Problem No.4 (10 points) Consider some words of Lakhota2 language (in Latin transliteration): i \" \"",
   "corpus": {
     "sourceLabel": "Lakhota",
     "targetLabel": "English / Gloss",
@@ -79,10 +77,27 @@
   "tasks": [
     {
       "id": "t1",
-      "label": "1",
-      "prompt": "Assignment 1. Match the following words with their translations given in misarranged h order: k'e*), k'ez), p ešniža, suza, xu*a; it sparks, it is fractured, the surface is in a scratched condition, it has a slight bruise, the surface is in a scraped condition Assignment 2. Translate into Lakota: a thin liquid is being squeezed out it is soft and movable (e.g. an enlarged gland under the skin) it is red hot it is semi-hard and movable (e.g. a cartilage)"
+      "label": "1.",
+      "prompt": "Match the following words with their translations given in misarranged h order: k'e*), k'ez), p ešniža, suza, xu*a; it sparks, it is fractured, the surface is in a scratched condition, it has a slight bruise, the surface is in a scraped condition"
+    },
+    {
+      "id": "t2",
+      "label": "2.",
+      "prompt": "Translate into Lakota: a thin liquid is being squeezed out it is soft and movable (e.g. an enlarged gland under the skin) it is red hot it is semi-hard and movable (e.g. a cartilage) it is branching into several directions"
+    },
+    {
+      "id": "t3",
+      "label": "3.",
+      "prompt": "Explain the meaning of the word ži. Lakho!ta is an Indian language (Siou family). It is spoken by 6000 people in the USA and Canada. Note. The letter x is pronounced similarly to English h as in hard; the letter \" is the voiced correlate of #; š and ž are pronounced similarly to sh as in shoe and s as in pleasure, h i % respectively. The letters k' and p signify specific Lakhota consonants, and $, , signify specific"
+    },
+    {
+      "id": "t4",
+      "label": "No.5",
+      "prompt": "(10 points) The table below contains Chuvash verbs (in Latin transliteration) and their English translations. Some of the data has been left out. aman to be crippled amant to cripple aptra to suffer to torment av,n to be flexible av to bend ç-t to get lost ç-ter to lose"
     }
   ],
+  "round": "Individual Contest",
+  "problem_number": "4",
   "pdf_url": "https://olimpicos.net/files/iol/IOL_2004_Q1-5.pdf",
   "solution_pdf_url": "https://olimpicos.net/files/iol/IOL_2004_S1-5.pdf"
 }

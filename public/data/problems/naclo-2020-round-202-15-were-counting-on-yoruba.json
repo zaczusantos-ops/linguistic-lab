@@ -7,9 +7,7 @@
   "type": "rosetta",
   "difficulty": "Intermediate",
   "source_url": "https://olimpicos.net/naclo/#2020",
-  "round": "Problems",
-  "problem_number": "15",
-  "intro": "Here are some numbers in Yoruba, a language spoken in West Africa by 30 million people: The accents on the vowels represent tones; e and ẹ represent different vowel sounds. O1. Write the following Yoruba numbers in Arabic numerals, as written in the second column. e. òkándilogóji O2. Write the following Arabic numerals in Yoruba. e. 99",
+  "intro": "Here are some numbers in Yoruba, a language spoken in West Africa by 30 million people: The accents on the vowels represent tones; e and ẹ represent different vowel sounds.",
   "corpus": {
     "sourceLabel": "Yoruba",
     "targetLabel": "English / Gloss",
@@ -63,36 +61,48 @@
         "id": "r-10",
         "source": "ẹ̀ tàdogórin",
         "target": "83"
-      },
-      {
-        "id": "r-11",
-        "source": "a. àádota",
-        "target": "b. àrúndogórin"
-      },
-      {
-        "id": "r-12",
-        "source": "c. aárùndilogórin",
-        "target": "d. ẹ̀ tàdogórun"
-      },
-      {
-        "id": "r-13",
-        "source": "a. 12",
-        "target": "b. 90"
-      },
-      {
-        "id": "r-14",
-        "source": "c. 57",
-        "target": "d. 45"
       }
     ]
   },
   "tasks": [
     {
       "id": "t1",
-      "label": "1",
-      "prompt": "Solve the tasks in the Official Problem PDF and record your rules and translations here."
+      "label": "O1",
+      "prompt": "Write the following Yoruba numbers in Arabic numerals, as written in the second column."
+    },
+    {
+      "id": "t2",
+      "label": "O1.a",
+      "prompt": "àádota"
+    },
+    {
+      "id": "t3",
+      "label": "O1.b",
+      "prompt": "àrúndogórin"
+    },
+    {
+      "id": "t4",
+      "label": "O1.c",
+      "prompt": "aárùndilogórin"
+    },
+    {
+      "id": "t5",
+      "label": "O1.d",
+      "prompt": "ẹ̀ tàdogórun"
+    },
+    {
+      "id": "t6",
+      "label": "O1.e",
+      "prompt": "òkándilogóji"
+    },
+    {
+      "id": "t7",
+      "label": "O2",
+      "prompt": "Write the following Arabic numerals in Yoruba."
     }
   ],
+  "round": "Problems",
+  "problem_number": "15",
   "pdf_url": "https://olimpicos.net/files/naclo/NACLO_2020_2_Q15.pdf",
   "solution_pdf_url": "https://olimpicos.net/files/naclo/NACLO_2020_2_S15.pdf"
 }

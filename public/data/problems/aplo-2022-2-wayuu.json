@@ -7,9 +7,7 @@
   "type": "rosetta",
   "difficulty": "Advanced",
   "source_url": "https://olimpicos.net/aplo/#2022",
-  "round": "Problems",
-  "problem_number": "2",
-  "intro": "( ˈnoːʔuliwoʔu",
+  "intro": "( ˈnoːʔuliwoʔu (a) Mark the stress: ( noːʔui their tyre (b) Below are some additional words in Wayuu: Out of the four words above, two are correct and each of the other two contains a single mistake. Correct the mistakes.",
   "corpus": {
     "sourceLabel": "Wayuu",
     "targetLabel": "English / Gloss",
@@ -98,51 +96,138 @@
         "id": "r-17",
         "source": "waˈsɯla",
         "target": "our tendon"
+      },
+      {
+        "id": "r-18",
+        "source": "nemeʔerainpala",
+        "target": "their laughing stock"
+      },
+      {
+        "id": "r-19",
+        "source": "waseʔeruʔu",
+        "target": "our half"
+      },
+      {
+        "id": "r-20",
+        "source": "tososo",
+        "target": "my lung"
+      },
+      {
+        "id": "r-21",
+        "source": "nepihana",
+        "target": "their noise"
+      },
+      {
+        "id": "r-22",
+        "source": "haʔalain",
+        "target": "your (PL) lie"
+      },
+      {
+        "id": "r-23",
+        "source": "pɯːliːhana",
+        "target": "your (SG) necklace"
+      },
+      {
+        "id": "r-24",
+        "source": "nɯmɯliala",
+        "target": "his suffering"
+      },
+      {
+        "id": "r-25",
+        "source": "hɯʃeʔin",
+        "target": "your (PL) cloth"
+      },
+      {
+        "id": "r-26",
+        "source": "pɯˈmaneː",
+        "target": "your (SG) kindness"
+      },
+      {
+        "id": "r-27",
+        "source": "heheˈrɯ",
+        "target": "your (PL) chord"
+      },
+      {
+        "id": "r-28",
+        "source": "wɯˈsatʃiralɯ",
+        "target": "our cow"
+      },
+      {
+        "id": "r-29",
+        "source": "toˈnoʔu",
+        "target": "my design"
       }
     ]
   },
   "tasks": [
     {
       "id": "t1",
-      "label": "a",
-      "prompt": "Mark the stress: nemeʔerainpala           their laughing stock        waseʔeruʔu            our half tososo                   my lung                     nepihana              their noise haʔalain                 your (PL) lie               pɯːliːhana            your (SG) necklace nɯmɯliala                his suffering               hɯʃeʔin               your (PL) cloth ( hɯtouta                  your (PL) skin                                    his tyre"
+      "label": "c",
+      "prompt": "Translate into English:"
     },
     {
       "id": "t2",
-      "label": "b",
-      "prompt": "Below are some additional words in Wayuu: pɯˈmaneː             your (SG) kindness           heheˈrɯ        your (PL) chord wɯˈsatʃiralɯ         our cow                      toˈnoʔu        my design Out of the four words above, two are correct and each of the other two contains a single mistake. Correct the mistakes."
+      "label": "d",
+      "prompt": "Translate into Wayuu and mark the stress:"
     },
     {
       "id": "t3",
-      "label": "c",
-      "prompt": "Translate into English:                     (d) Translate into Wayuu and mark the stress:"
+      "label": "1",
+      "prompt": "pimia"
     },
     {
       "id": "t4",
-      "label": "1",
-      "prompt": "pimia                                        6. our substitute"
+      "label": "6",
+      "prompt": "our substitute"
     },
     {
       "id": "t5",
       "label": "2",
-      "prompt": "hɯʃijaːʃi                                    7. their skin"
+      "prompt": "hɯʃijaːʃi"
     },
     {
       "id": "t6",
-      "label": "3",
-      "prompt": "touʃu                                        8. his stepmother"
+      "label": "7",
+      "prompt": "their skin"
     },
     {
       "id": "t7",
-      "label": "4",
-      "prompt": "naʔalain                                     9. my left hand"
+      "label": "3",
+      "prompt": "touʃu"
     },
     {
       "id": "t8",
+      "label": "8",
+      "prompt": "his stepmother"
+    },
+    {
+      "id": "t9",
+      "label": "4",
+      "prompt": "naʔalain"
+    },
+    {
+      "id": "t10",
+      "label": "9",
+      "prompt": "my left hand"
+    },
+    {
+      "id": "t11",
       "label": "5",
-      "prompt": "namɯliala                                   10. my necklace One of the words 1–5 has two                      11. your (PL) younger sister possible translations. △ !     Wayuu belongs to the Arawakan family. It is spoken by approx. 420,000 people in Venezuela and Colombia. ʔ represents the glottal stop, it is similar to the sound in the middle of uh-oh. ɯ is pronounced similar to u, but with spread lips. The mark ˈ shows that the following syllable"
+      "prompt": "namɯliala"
+    },
+    {
+      "id": "t12",
+      "label": "10",
+      "prompt": "my necklace"
+    },
+    {
+      "id": "t13",
+      "label": "13",
+      "prompt": "One of the words 1–5 has two 11. your (PL) younger sister possible translations."
     }
   ],
+  "round": "Problems",
+  "problem_number": "2",
   "pdf_url": "https://olimpicos.net/files/aplo/APLO_2022_Q2.pdf",
   "solution_pdf_url": "https://olimpicos.net/files/aplo/APLO_2022_S2.pdf"
 }

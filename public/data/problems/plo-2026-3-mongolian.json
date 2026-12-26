@@ -7,8 +7,6 @@
   "type": "phonology",
   "difficulty": "Advanced",
   "source_url": "https://olimpicos.net/plo/#2026",
-  "round": "Junior and Senior",
-  "problem_number": "3",
   "intro": "Below are some phone numbers, and their Khalkha Mongolian3 equivalents when read out loud in arbitrary order:",
   "corpus": {
     "formALabel": "Form A",
@@ -77,37 +75,37 @@
     },
     {
       "id": "t3",
-      "label": "b",
+      "label": "2.b",
       "prompt": "nayan gurav tavin naim yeren tav arav"
     },
     {
       "id": "t4",
-      "label": "c",
+      "label": "2.c",
       "prompt": "nayan tav arvan yes döčin zurgaa dalan gurav"
     },
     {
       "id": "t5",
-      "label": "d",
+      "label": "2.d",
       "prompt": "nayan zurgaa teg yes xorin döröv guč"
     },
     {
       "id": "t6",
-      "label": "e",
+      "label": "2.e",
       "prompt": "yer dalan doloo döč žaran xoyor"
     },
     {
       "id": "t7",
-      "label": "f",
+      "label": "2.f",
       "prompt": "yeren döröv žaran neg nayan gurav xorin döröv"
     },
     {
       "id": "t8",
-      "label": "g",
+      "label": "2.g",
       "prompt": "yeren neg xorin naim xorin neg nayan doloo"
     },
     {
       "id": "t9",
-      "label": "h",
+      "label": "2.h",
       "prompt": "yeren yes xor’ gučin yes arvan zurgaa"
     },
     {
@@ -117,17 +115,17 @@
     },
     {
       "id": "t11",
-      "label": "a",
+      "label": "3.a",
       "prompt": "yeren tav teg xoyor nayan doloo arvan doloo"
     },
     {
       "id": "t12",
-      "label": "b",
+      "label": "3.b",
       "prompt": "naya tavin zurgaa yeren doloo teg teg ö is a vowel. č and ž are pronounced like ch and j respectively. ’ after a consonant indicates that it is pronounced close to the palate. Khalkha Mongolian is spoken by around 3 million people."
     },
     {
       "id": "t13",
-      "label": "c",
+      "label": "3.c",
       "prompt": "žaran zurgaa tav’ gučin naim dalan yes"
     },
     {
@@ -136,5 +134,7 @@
       "prompt": "(4 marks) Explain how to read phone numbers aloud in Mongolian, including when to pause. – Deeraj Pothapragada"
     }
   ],
+  "round": "Junior and Senior",
+  "problem_number": "3",
   "pdf_url": "https://olimpicos.net/files/plo/PLO_2026_Q3.pdf"
 }

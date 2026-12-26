@@ -7,9 +7,7 @@
   "type": "rosetta",
   "difficulty": "Intermediate",
   "source_url": "https://olimpicos.net/hklo/#2025",
-  "round": "Problems",
-  "problem_number": "2",
-  "intro": "HKLO 2025 (Problems) — Problem 2: Nuxalk.\n\nOpen the Official Problem PDF above to inspect any diagrams, scripts, or full formatting.",
+  "intro": "HKLO 2025 — Nuxalk.",
   "corpus": {
     "sourceLabel": "Nuxalk",
     "targetLabel": "English / Gloss",
@@ -100,27 +98,27 @@
     {
       "id": "t2",
       "label": "1",
-      "prompt": "ʔawlatup                                         A.     we make him come"
+      "prompt": "ʔawlatup A. we make him come"
     },
     {
       "id": "t3",
       "label": "2",
-      "prompt": "musatums                                         B.     youpl make us walk"
+      "prompt": "musatums B. youpl make us walk"
     },
     {
       "id": "t4",
       "label": "3",
-      "prompt": "ckttuɬ                                           C.     youpl make him follow"
+      "prompt": "ckttuɬ C. youpl make him follow"
     },
     {
       "id": "t5",
       "label": "4",
-      "prompt": "ʔayaɬtumuɬp                                      D.     we make yousg go"
+      "prompt": "ʔayaɬtumuɬp D. we make yousg go"
     },
     {
       "id": "t6",
       "label": "5",
-      "prompt": "λaptumuɬnu                                       E.     he makes me feel"
+      "prompt": "λaptumuɬnu E. he makes me feel"
     },
     {
       "id": "t7",
@@ -135,24 +133,61 @@
     {
       "id": "t9",
       "label": "6",
-      "prompt": "λaptumx              7. slqatumuɬap            8. cpip                     9. kxtis"
+      "prompt": "λaptumx"
     },
     {
       "id": "t10",
+      "label": "7",
+      "prompt": "slqatumuɬap"
+    },
+    {
+      "id": "t11",
+      "label": "8",
+      "prompt": "cpip"
+    },
+    {
+      "id": "t12",
+      "label": "9",
+      "prompt": "kxtis"
+    },
+    {
+      "id": "t13",
       "label": "d",
       "prompt": "Translate into Nuxalk:"
     },
     {
-      "id": "t11",
+      "id": "t14",
       "label": "10",
-      "prompt": "youpl hide                  12. I follow them                    14. they feel him"
+      "prompt": "youpl hide"
     },
     {
-      "id": "t12",
+      "id": "t15",
+      "label": "12",
+      "prompt": "I follow them"
+    },
+    {
+      "id": "t16",
+      "label": "14",
+      "prompt": "they feel him"
+    },
+    {
+      "id": "t17",
       "label": "11",
-      "prompt": "I make yousg hide           13. yousg know him                   15. they make me dive △ !     Nuxalk is an endangered language of the Salish family spoken in the Bella Coola region of Canada. ʔ, ɬ, and λ are consonants. —Faraz Ahmed"
+      "prompt": "I make yousg hide"
+    },
+    {
+      "id": "t18",
+      "label": "13",
+      "prompt": "yousg know him"
+    },
+    {
+      "id": "t19",
+      "label": "15",
+      "prompt": "they make me dive"
     }
   ],
+  "round": "Problems",
+  "problem_number": "2",
   "pdf_url": "https://olimpicos.net/files/hklo/HKLO_2025_Q2.pdf",
   "solution_pdf_url": "https://olimpicos.net/files/hklo/HKLO_2025_S2.pdf"
 }

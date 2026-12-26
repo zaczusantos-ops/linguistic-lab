@@ -1,0 +1,217 @@
+{
+  "id": "uklo-archive-2019-r1-5-pitjantjatjara",
+  "title": "Pitjantjatjara",
+  "olympiad": "UKLO",
+  "year": 2019,
+  "language": "Pitjantjatjara",
+  "type": "rosetta",
+  "difficulty": "Intermediate",
+  "source_url": "https://www.uklo.org/past-exam-papers/",
+  "intro": "Problem 5. Chatting in Pitjantjatjara (15 marks) You’re a linguist researching Pitjantjatjara, an Australian Aboriginal language with about 3,000 speakers found in the desert of Central Australia, near Uluru. Searching through the archives, you find a dusty notebook with some handwritten stories. The alphabet uses some underlined letters for sounds that don’t exist in English, and ‘ng’ is used at the start of words.\n\nThe linguist who recorded this conversation forgot to translate or transcribe some of the sentences, numbered 1 to 11; your task is to fill in these gaps. Pay attention to your Pitjantjatjara spelling! And please note that the conversation continues on the next page.\n\nananyi.” pitjanyi?” wangkangu, “Uwa, palya.”\n\nLanguage family: Pama-Nyungan | Author: Rebecca Dafina and Wilmoth | UKLO official level/mean score: Foundation / Intermediate [53% // 66%]",
+  "corpus": {
+    "sourceLabel": "Pitjantjatjara",
+    "targetLabel": "English / Gloss",
+    "entries": [
+      {
+        "id": "r-1",
+        "source": "Unurupalu Winmaṯinya nyangu.",
+        "target": "Unurupa saw Winmaṯi."
+      },
+      {
+        "id": "r-2",
+        "source": "Unurupanya Winmaṯilu nyangu.",
+        "target": "1."
+      },
+      {
+        "id": "r-3",
+        "source": "Unurupalu Winmaṯinya wangkangu, “Ngali",
+        "target": "Unurupa said to Winmaṯi, “The two of us are"
+      },
+      {
+        "id": "r-4",
+        "source": "karukuṯu ananyi.”",
+        "target": "going to the creek”."
+      },
+      {
+        "id": "r-5",
+        "source": "Paluṟu wangkangu, “Nyaaku ngali ananyi?”",
+        "target": "He said, “Why are the two of us going?”"
+      },
+      {
+        "id": "r-6",
+        "source": "Paluṟu wangkangu, “Ngali punuku ananyi.”",
+        "target": "She said, “The two of us are going for wood.”"
+      },
+      {
+        "id": "r-7",
+        "source": "2.",
+        "target": "Winmaṯi said “Okay, fine.”"
+      },
+      {
+        "id": "r-8",
+        "source": "Umatjilu wangkangu “Yaaltjikuṯu nyupali",
+        "target": "Umatji said, “Where are the two of you going?"
+      },
+      {
+        "id": "r-9",
+        "source": "Unurupalu wangkangu “Ngali karukuṯu punuku",
+        "target": "Unurupa said, “The two of us are going to the"
+      },
+      {
+        "id": "r-10",
+        "source": "ananyi.”",
+        "target": "creek for wood.”"
+      },
+      {
+        "id": "r-11",
+        "source": "Umatjilu wangkangu, “Wiṟu, palya ngayulu",
+        "target": "Umatji said, “Lovely, can I come?”"
+      },
+      {
+        "id": "r-12",
+        "source": "Unurupalu munu Winmaṯilu palunya",
+        "target": "Unurupa and Winmaṯi said to her, “Okay, fine.”"
+      },
+      {
+        "id": "r-13",
+        "source": "Tjana mutukakuṯu anu.",
+        "target": "They went to the car."
+      },
+      {
+        "id": "r-14",
+        "source": "Winmaṯinya Unurupalangka nyinangu.",
+        "target": "Winmaṯi sat on Unurupa"
+      },
+      {
+        "id": "r-15",
+        "source": "Tjana Itjinpirilakuṯu anu.",
+        "target": "They went to Itjinpiri."
+      },
+      {
+        "id": "r-16",
+        "source": "Unurupanya karungka nyinangu.",
+        "target": "Unurupa sat in the creek."
+      },
+      {
+        "id": "r-17",
+        "source": "Umatjinya munu Winmaṯinya punuku anu.",
+        "target": "3."
+      },
+      {
+        "id": "r-18",
+        "source": "Umatjilu Winmaṯinya paḻtjuṉu.",
+        "target": "Umatji stood on Winmaṯi."
+      },
+      {
+        "id": "r-19",
+        "source": "Winmaṯilu wangkangu, “Nyuntu ngayunya",
+        "target": "Winmaṯi said, “You stood on me!”"
+      },
+      {
+        "id": "r-20",
+        "source": "Umatjilu palunya wangkangu, “Ngayulu",
+        "target": "4."
+      },
+      {
+        "id": "r-21",
+        "source": "Umatjinya munu Winmaṯinya Unurupalakuṯu",
+        "target": "5."
+      },
+      {
+        "id": "r-22",
+        "source": "Tjana karungka nyinangu.",
+        "target": "6."
+      },
+      {
+        "id": "r-23",
+        "source": "Unurupalu wangkangu, “Nganaṉa",
+        "target": "Unurupa said, “We’re going to Pukatja.”"
+      },
+      {
+        "id": "r-24",
+        "source": "Tjana mutukangka tjarpangu.",
+        "target": "They got into the car."
+      },
+      {
+        "id": "r-25",
+        "source": "Pukatjala, Wiṯurpalu wangkangu tjananya,",
+        "target": "In Pukatja, Wiṯurpa said to them, “Where did"
+      },
+      {
+        "id": "r-26",
+        "source": "“Yaaltjinguṟu nyura pitjangu?”",
+        "target": "you come from?”"
+      },
+      {
+        "id": "r-27",
+        "source": "7.",
+        "target": "Umatji said, “We came from the creek.”"
+      },
+      {
+        "id": "r-28",
+        "source": "8.",
+        "target": "Unurupa said, “Umatji stood on him.”"
+      },
+      {
+        "id": "r-29",
+        "source": "Wiṯurpalu wangkangu, “Ngaḻṯutjara.”",
+        "target": "Wiṯurpa said, “Poor thing.”"
+      },
+      {
+        "id": "r-30",
+        "source": "Paluṟu wangkangu, “Nyaaku nyura",
+        "target": "9."
+      },
+      {
+        "id": "r-31",
+        "source": "10.",
+        "target": "Umatji said, “We went to get firewood.”"
+      },
+      {
+        "id": "r-32",
+        "source": "Wiṯurpalu wangkangu, “Yaaltjingka punu?”",
+        "target": "11."
+      },
+      {
+        "id": "r-33",
+        "source": "Umatjilu wangkangu, “Nganaṉa punu wiya.”",
+        "target": "Umatji said, “We don’t have any firewood.”"
+      }
+    ]
+  },
+  "tasks": [
+    {
+      "id": "t1",
+      "label": "1",
+      "prompt": "“Yaaltjinguṟu nyura pitjangu?”               you come from?”"
+    },
+    {
+      "id": "t2",
+      "label": "2",
+      "prompt": "Wiṯurpalu wangkangu, “Nyaanguṟu Winmaṯinya Wiṯurpa said, “Why is Winmaṯi crying?”"
+    },
+    {
+      "id": "t3",
+      "label": "3",
+      "prompt": "ulanyi?”"
+    },
+    {
+      "id": "t4",
+      "label": "4",
+      "prompt": "Itjinpirilakuṯu anu?”"
+    },
+    {
+      "id": "t5",
+      "label": "5",
+      "prompt": "Wiṯurpalu wangkangu, “Yaaltjingka punu?”     11."
+    }
+  ],
+  "round": "R1 · Foundation, Intermediate",
+  "problem_number": "5",
+  "pdf_url": "https://www.uklo.org/wp-content/uploads/2022/05/2019_5-Pitjantjatjara.pdf",
+  "solution_pdf_url": "https://www.uklo.org/wp-content/uploads/2022/05/2019_5-Pitjantjatjara.pdf",
+  "solution": {
+    "notes": "Your name:\n\n          The UK Linguistics Olympiad 2019\n                                Round 1\n\nSolution and marking.\nScoring: (max 22)\n\n   •   1-11: 2 points for each correct answer, 1 with one error\n           o error = wrong word; reversed clause elements (e.g. B saw A for A saw B); or pos~neg\n               (e.g. did not see for saw or vice versa).\n   •   Ignore\n           o surplus Pitjantjatjara words.\n           o order of Pitjantjatjara words.\n           o obvious typos (e.g. wrong names in translations).\n           o deviant punctuation.\n           o small spelling errors, including underlined letters in Pitjantjatjara.\n   •   Reject\n           o English names with Pitjantjatjara case endings (e.g. Umatjinya for Umatji)\n\n Unurupanya Winmaṯilu nyangu.                    1. Winmaṯi saw Unurupa. Or U was seen by W.)\n\n 2. Winmaṯilu wangkangu, “Uwa, palya.”           Winmaṯi said “Okay, fine.”\n\n Umatji munu Winmaṯi punuku anu.                 3. Umatji and Winmaṯi went for wood. (Or: …\n                                                 went to get/look for wood)\n\n Umatjilu palunya wangkangu, “Ngayu              4. Umatji said to him/her, “I stood on you!” (Or:\n nyuntungka paḻtjuṉu!”                           … told him/her …)\n\n Umatji munu Winmaṯi Unurupalakuṯu anu.          5. Umatji and Winmaṯi went to Unurupa.\n\n Tjana karungka nyinangu.                        6. They sat in/on the creek.\n\n 7. Umatjilu wangkangu, “Nganaṉa karunguṟu       Umatji said, “We came from the creek.”\n pitjangu.”\n\n 8. Unurupalu wangkangu, “Umatjilu palunya       Unurupa said, “Umatji stood on him.”\n paḻtjuṉu.”\n\n Paluṟu wangkangu, “Nyaaku nyura                 9. He/She said, “Why did you go to Itjinpiri?\"\n Itjinpirilakuṯu anu?”\n\n 10. Umatjilu wangkangu, “Nganaṉa punuku         Umatji said, “We went to get wood.”\n anu.”\n\n Wiṯurpalu wangkangu, “Yaaltjingka punu?”        11. Wiṯurpa said, “Where is the (fire)wood?” Or\n                                                 … your (fire)wood?\n\nYour name:\n\n          The UK Linguistics Olympiad 2019\n                                  Round 1\n\nCommentary\n\nNoun and pronoun endings\nPitjantjatjara is a ‘split’ case marking language, which means that pronouns and nouns are\nmarked differently for case. An important contrast depends on whether a verb has an object\nor not; if it does, it’s ‘transitive’, but if not, ‘intransitive’. For pronouns, the pattern is the\nsame as for English pronouns: the subjects of transitive and intransitive verbs have the same\nform (‘nominative’), but the object of transitive verbs has a different form (‘accusative’). For\nnouns, however, the subject of a transitive verb has a special form (called ‘ergative’ – think\n‘energy’) while the object has the same form as the subject of an intransitive verb\n(unmarked).\n    • Pronouns\n\n          person sg                                 dual         plural\n\n          1        ngayulu(NOM)/ngayunya(ACC) ngali              nganaṉa\n\n          2        nyuntu                           nyupali      nyura\n\n          3        paluṟu(NOM)/palunya(ACC)                      tjana\n\n\n   •   Nouns:\n          o Ergative: -lu\n          o Unmarked: no ending.\n   •   Other preposition-like endings\n          o Reason (‘for'): -ku\n          o Locative (‘in/on’): -ngka on common nouns and pronouns, -la on names\n          o Allative (‘to’): -kutu on common noun, but with names this is added to the\n              locative form, giving -la-kutu.\nVerb endings\nTense endings: Verbs are divided into different verb classes. We see three of them in this data\nset.\n…",
+    "answers": {}
+  }
+}

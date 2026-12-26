@@ -1,0 +1,257 @@
+{
+  "id": "uklo-archive-2021-r1-a2-old-chinese",
+  "title": "Old Chinese",
+  "olympiad": "UKLO",
+  "year": 2021,
+  "language": "Old Chinese",
+  "type": "kibuzi",
+  "difficulty": "Advanced",
+  "source_url": "https://www.uklo.org/past-exam-papers/",
+  "intro": "Problem A2. Old Chinese (20 marks) The Chinese language was first spoken in a small area in Henan, China around 1,000 BCE, during the Zhou Dynasty. However, by the time of the Tang Dynasty (700 AD), many words had changed significantly; for example, the sound -aj lost its final -j. In the following table of Chinese words, each word has two pronunciations: that of the Zhou era (Old Chinese) and that of the Tang era (Chinese).\n\nl'ek                     de~k                      (name of an ancient tribe, the Beidi, to the north of China) Here is a key to the pronunciations indicated, with C and V for a consonant or a vowel: Q.A2.1. Fill in the missing forms in the table below from the following choices: da=           dzo=        sy            po~k          l'y?         b'ak         pa~t Q.A2.2. Match the Old Chinese forms in the following table with their Middle Chinese equivalents by putting the appropriate number from column X into column Y.\n\nLanguage family: Sino-Tibetan | Author: Ethan Chi | UKLO official level/mean score: Advanced_ [66%]",
+  "corpus": {
+    "sourceLabel": "Old Chinese",
+    "targetLabel": "Translations (Scrambled)",
+    "sourceItems": [
+      {
+        "id": "s-1",
+        "text": "C'"
+      },
+      {
+        "id": "s-2",
+        "text": "V="
+      },
+      {
+        "id": "s-3",
+        "text": "?"
+      },
+      {
+        "id": "s-4",
+        "text": "V/"
+      },
+      {
+        "id": "s-5",
+        "text": "j"
+      },
+      {
+        "id": "s-6",
+        "text": "V\\"
+      },
+      {
+        "id": "s-7",
+        "text": "ng"
+      },
+      {
+        "id": "s-8",
+        "text": "V~"
+      },
+      {
+        "id": "s-9",
+        "text": "y"
+      },
+      {
+        "id": "s-10",
+        "text": "Old Chinese"
+      },
+      {
+        "id": "s-11",
+        "text": "ba~k"
+      },
+      {
+        "id": "s-12",
+        "text": "si="
+      },
+      {
+        "id": "s-13",
+        "text": "do/"
+      },
+      {
+        "id": "s-14",
+        "text": "p'at"
+      },
+      {
+        "id": "s-15",
+        "text": "dz'y"
+      },
+      {
+        "id": "s-16",
+        "text": "p'yk"
+      },
+      {
+        "id": "s-17",
+        "text": "l'aj"
+      },
+      {
+        "id": "s-18",
+        "text": "n'y"
+      },
+      {
+        "id": "s-19",
+        "text": "rak"
+      },
+      {
+        "id": "s-20",
+        "text": "pre"
+      },
+      {
+        "id": "s-21",
+        "text": "b'y?"
+      },
+      {
+        "id": "s-22",
+        "text": "m'ajs"
+      }
+    ],
+    "targetItems": [
+      {
+        "id": "t-1",
+        "label": "A",
+        "text": "constriction of the throat during C"
+      },
+      {
+        "id": "t-2",
+        "label": "B",
+        "text": "level tone on the vowel"
+      },
+      {
+        "id": "t-3",
+        "label": "C",
+        "text": "the glottal stop"
+      },
+      {
+        "id": "t-4",
+        "label": "D",
+        "text": "rising tone on the vowel"
+      },
+      {
+        "id": "t-5",
+        "label": "E",
+        "text": "the consonant y in y in you"
+      },
+      {
+        "id": "t-6",
+        "label": "F",
+        "text": "'departing' tone on the vowel"
+      },
+      {
+        "id": "t-7",
+        "label": "G",
+        "text": "velar nasal, like the n in sink"
+      },
+      {
+        "id": "t-8",
+        "label": "H",
+        "text": "'entering' tone on the vowel"
+      },
+      {
+        "id": "t-9",
+        "label": "I",
+        "text": "schwa [ǝ], like the a in about"
+      },
+      {
+        "id": "t-10",
+        "label": "J",
+        "text": "Middle Chinese"
+      },
+      {
+        "id": "t-11",
+        "label": "K",
+        "text": "‘calm, still’"
+      },
+      {
+        "id": "t-12",
+        "label": "L",
+        "text": "‘silk’"
+      },
+      {
+        "id": "t-13",
+        "label": "M",
+        "text": "‘to come to’"
+      },
+      {
+        "id": "t-14",
+        "label": "N",
+        "text": "‘to stop in the open’"
+      },
+      {
+        "id": "t-15",
+        "label": "O",
+        "text": "‘wealth’"
+      },
+      {
+        "id": "t-16",
+        "label": "P",
+        "text": "‘north’"
+      },
+      {
+        "id": "t-17",
+        "label": "Q",
+        "text": "‘to flow’"
+      },
+      {
+        "id": "t-18",
+        "label": "R",
+        "text": "‘violent’"
+      },
+      {
+        "id": "t-19",
+        "label": "S",
+        "text": "‘female servant’"
+      },
+      {
+        "id": "t-20",
+        "label": "T",
+        "text": "‘upright pole of"
+      },
+      {
+        "id": "t-21",
+        "label": "U",
+        "text": "‘double’"
+      },
+      {
+        "id": "t-22",
+        "label": "V",
+        "text": "‘dust’"
+      }
+    ]
+  },
+  "tasks": [
+    {
+      "id": "t1",
+      "label": "1",
+      "prompt": "Fill in blank (1): 1 | p'aj?s | pje= | ‘humble’"
+    },
+    {
+      "id": "t2",
+      "label": "2",
+      "prompt": "Fill in blank (2): 2 | p'aj? | pa\\ | ‘to winnow’"
+    },
+    {
+      "id": "t3",
+      "label": "3",
+      "prompt": "Fill in blank (3): 3 | paj? | mje= | ‘rice gruel’"
+    },
+    {
+      "id": "t4",
+      "label": "4",
+      "prompt": "Fill in blank (4): 4 | pe | pe~k | ‘wall (of a house)’"
+    },
+    {
+      "id": "t5",
+      "label": "5",
+      "prompt": "Fill in blank (5): 5 | p'ek | pje/ | ‘that’"
+    },
+    {
+      "id": "t6",
+      "label": "6",
+      "prompt": "Fill in blank (6): 6 | mraj | pa/ | ‘to limp’"
+    }
+  ],
+  "round": "R1 · Advanced",
+  "problem_number": "A2",
+  "pdf_url": "https://www.uklo.org/wp-content/uploads/2022/05/2021_A2-Old-Chinese.pdf",
+  "solution_pdf_url": "https://www.uklo.org/wp-content/uploads/2022/05/2021_A2-Old-Chinese.pdf",
+  "solution": {
+    "notes": "Your name:\n\n             The UK Linguistics Olympiad 2021\n                                    Round 1\n\nSolution and marking.\nScoring: (max 18)\n\n         •         A2.1: 1 point for each fully correct word; no half marks (max 7)\n                   •       Insist on correct tones and '.\n         •         A2.2: 1 point for each correct number. (max 6)\n         •         A2.3: 1 point for each fully correct word; no half marks (max 5)\n                   •       Insist on correct tones and '.\nQ.A2.1\n\nOld Chinese              Middle Chinese\nb'ak                     ba~k                 ‘calm, still’\nsy                       si=                  ‘silk’\nl'y?                     do/                  ‘to come to’\np'at                     pa~t                 ‘to stop in the open’\ndz'y                     dzo=                 ‘wealth’\np'yk                     po~k                 ‘north’\nl'aj                     da=                  ‘to flow’\n\nQ.A2.2.\n    X      Old Chinese              Y       Middle Chinese             meaning\n    1 p'aj?s                        4     pje=                  ‘humble’\n    2 p'aj?                         1     pa\\                   ‘to winnow’\n    3 paj?                          6     mje=                  ‘rice gruel’\n    4 pe                            5     pe~k                  ‘wall (of a house)’\n    5 p'ek                          3     pje/                  ‘that’\n    6 mraj                          2     pa/                   ‘to limp’\n\n\nQ.A2.3.\n\n             n'y                 no=                   ‘violent’\n             rak                 lje~k                 ‘female servant’\n             pre                 pje=                  ‘upright pole of\n                                                       stone’\n             b'y?                bo/                   ‘double’\n             m'ajs               ma\\                   ‘dust’\n\nYour name:\n\n         The UK Linguistics Olympiad 2021\n                                  Round 1\n\n\nCommentary\nTo convert Old Chinese into Middle Chinese:\n\n   1. Initial consonants:\n           a. r becomes l\n           b. l becomes d\n           c. r after a consonant disappears\n           d. pharyngealization disappears\n   2. Vowels:\n           a. firstly, -aj- loses its final -j (as stated in the introduction)\n           b. if the initial consonant was pharyngealized, -ǝ- becomes -o\n          c. otherwise, -a- and -e- become -je-, while -ǝ- becomes -i\n   3. Final consonants:\n          a. final -t, -k, and -p cause entering tone\n          b. final -s disappears (along with any consonants before it), leaving departing tone\n           c. final -ʔ disappears, leaving rising tone\n           d. otherwise, level tone is used",
+    "answers": {}
+  }
+}

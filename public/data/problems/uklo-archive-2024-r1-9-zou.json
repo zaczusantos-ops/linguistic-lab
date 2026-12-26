@@ -1,0 +1,172 @@
+{
+  "id": "uklo-archive-2024-r1-9-zou",
+  "title": "Zou",
+  "olympiad": "UKLO",
+  "year": 2024,
+  "language": "Zou",
+  "type": "rosetta",
+  "difficulty": "Advanced",
+  "source_url": "https://www.uklo.org/past-exam-papers/",
+  "intro": "Problem 9. Zou (25 marks) Zou, also known as Zo, is a Sino-Tibetan language spoken primarily by around 88,000 Zomi people around the India-Myanmar border. Below are some sentences in Zou, written in a Latin transcription, with their corresponding English translations. Note that kʰ, tʰ and ŋ are consonants, and ə is a vowel.\n\nLanguage family: Sino-Tibetan, Kuki-Chin-Naga | Author: Brendan Bethlehem | UKLO official level/mean score: Advanced_ [23%]",
+  "corpus": {
+    "sourceLabel": "Zou",
+    "targetLabel": "English / Gloss",
+    "entries": [
+      {
+        "id": "r-1",
+        "source": "əmah tuy nuamtəhin ədon",
+        "target": "He drinks water happily."
+      },
+      {
+        "id": "r-2",
+        "source": "ken siŋpi kədəymoŋsih",
+        "target": "I don’t like tea at all."
+      },
+      {
+        "id": "r-3",
+        "source": "vok golte əhuŋsihdiŋ uh",
+        "target": "The big pigs will not come."
+      },
+      {
+        "id": "r-4",
+        "source": "ken kədamsih",
+        "target": "I am ill."
+      },
+      {
+        "id": "r-5",
+        "source": "nəŋ sah nəne",
+        "target": "You eat meat."
+      },
+      {
+        "id": "r-6",
+        "source": "boŋte əhuŋleh uh ken skulah kəciahdiŋ",
+        "target": "If the cows come, I will go to school."
+      },
+      {
+        "id": "r-7",
+        "source": "nəŋ siŋpi nədonleh ken kəhuŋsihdiŋ",
+        "target": "If you drink tea, I will not come."
+      },
+      {
+        "id": "r-8",
+        "source": "nawpəŋ kin əkəp",
+        "target": "The quick child is crying."
+      },
+      {
+        "id": "r-9",
+        "source": "cini kintəhin nein",
+        "target": "Eat the sugar quickly!"
+      },
+      {
+        "id": "r-10",
+        "source": "kəw kʰotakʰotaah kəciah uh",
+        "target": "We go to all the villages."
+      },
+      {
+        "id": "r-11",
+        "source": "nawpəŋ kilomte inahte əpəydiŋmo uh",
+        "target": "Will the nice children return to the houses?"
+      },
+      {
+        "id": "r-12",
+        "source": "nəŋ ən kintəhin nənediəy",
+        "target": "You should eat rice quickly."
+      },
+      {
+        "id": "r-13",
+        "source": "kəw ənən kilom kədəyh uh",
+        "target": "We want all the nice rice."
+      },
+      {
+        "id": "r-14",
+        "source": "əmanu siŋpi ədonmoŋsihdiəy",
+        "target": "She should not drink tea at all."
+      },
+      {
+        "id": "r-15",
+        "source": "gəlkapte cini dohknaah ətʰemo uh",
+        "target": "Do the soldiers throw the sugar on the table?"
+      },
+      {
+        "id": "r-16",
+        "source": "nəŋ in gol nədəyhsihdiəy",
+        "target": "You should not want the big house."
+      }
+    ]
+  },
+  "tasks": [
+    {
+      "id": "t1",
+      "label": "Q9.1",
+      "prompt": "Based on the above information, is “you” in the English translations a singular or plural pronoun?"
+    },
+    {
+      "id": "t2",
+      "label": "Q9.2",
+      "prompt": "Translate the following Zou sentences into English:"
+    },
+    {
+      "id": "t3",
+      "label": "Q9.2.17",
+      "prompt": "nəŋ skul nədəymoŋsih"
+    },
+    {
+      "id": "t4",
+      "label": "Q9.2.18",
+      "prompt": "boŋboŋ gol kintəhin əhuŋdiŋmo uh"
+    },
+    {
+      "id": "t5",
+      "label": "Q9.2.19",
+      "prompt": "gəlkap nuamte siŋpi ədəyh uh"
+    },
+    {
+      "id": "t6",
+      "label": "Q9.2.20",
+      "prompt": "ken cinicini kənesihdiəy"
+    },
+    {
+      "id": "t7",
+      "label": "Q9.2.21",
+      "prompt": "dohknadohknaah ciahin"
+    },
+    {
+      "id": "t8",
+      "label": "Q9.3",
+      "prompt": "Translate the following English sentences into Zou:"
+    },
+    {
+      "id": "t9",
+      "label": "Q9.3.22",
+      "prompt": "We should like the happy villages."
+    },
+    {
+      "id": "t10",
+      "label": "Q9.3.23",
+      "prompt": "If she is healthy, will you drink the water?"
+    },
+    {
+      "id": "t11",
+      "label": "Q9.3.24",
+      "prompt": "Throw nicely in the house!"
+    },
+    {
+      "id": "t12",
+      "label": "Q9.3.25",
+      "prompt": "Should the soldiers not eat all the meat quickly?"
+    },
+    {
+      "id": "t13",
+      "label": "Q9.3.26",
+      "prompt": "If all the children are crying, I will not come to the villages at all."
+    }
+  ],
+  "round": "R1 · Advanced",
+  "problem_number": "9",
+  "pdf_url": "https://www.uklo.org/wp-content/uploads/2024/04/2024_R1_9-Zou.pdf",
+  "solution_pdf_url": "https://www.uklo.org/wp-content/uploads/2024/04/2024_R1_9-Zou.pdf",
+  "solution": {
+    "notes": "2024 – Round 1\n\n Problem 9. Zou Answers\n For Q 9.1, tick the correct answer.          X singular\n                                              \u0003                                  \u0003 plural\n   9.2   17. You do not like school at all.                 20. I should not eat all the sugar.\n\n\n                                                            21. Go to all the tables! Accept also: Go on all the\n         18. Will all the big cows come quickly?\n                                                            tables!\n\n\n         19. The happy soldiers want tea.\n\n\n\n   9.3   22. kəw kʰota nuamte kədəy+diəy uh [6]\n\n\n         23. əmanu ədam+leh nəŋ tuy nədon+diŋmo [7]\n\n\n         24. inah kilomtəhin tʰein [3]\n\n\n         25. gəlkapte sahsah kintəhin əne+sihdiəy+mo uh [7]\n\n\n         26. nawpəŋnawpəŋ əkəp+leh uh ken kʰotaah+te kəhuŋ+moŋsihdiŋ [9]\n\n\n\n\nQ 9.1 Max 4. 4 pts if correct. Accept any clear marking, e.g. x.\n\nQ 9.2 Max 15. Per sentence: 3 pts if fully correct; 2 pts with one mistake; 1 pt with two mistakes.\n      Mistakes include: incorrect subject; subject & object swapped; missing word; incorrect tense;\n      etc. Do not penalise incorrect English with the same meaning (e.g. You not at all like school), but\n      insist on grammatical features such as plurals (e.g. all the tables, rather than all the table). Ignore\n      articles a(n) and the (e.g. Happy soldiers want the tea. scores 3 pts).\n\nQ 9.3 Max 32. 1 pt per word or word-part separated with a +, in the correct location (e.g., BCA\n      for ABC scores 2 pts). Ignore spaces between words. If exactly one extra word or word-part is\n      given, deduct 1 pt. If multiple extra words or word-parts are given, deduct 2 pts total (note:\n      not 2 pts per extra word or word-part). Here “extra” does not refer to anything that could\n      just be a mistranslation, but words that have no correspondence in the correct translation. For\n      example, using the wrong noun form or verb suffix (even one which does not exist) should not\n      be penalised if a noun or suffix is expected. However, inclusion of an extra noun form, uh, etc.\n      should be penalised. Award a minimum of 0 pts per sentence.\n\n2024 – Round 1\n\nProblem 9. Zou Explanations\n\n  • Word order: Subject Object Location Verb , Noun Adjective , Adverb Verb\n\n  • Nominal morphology: =te = plural, -ah = location (on, in, to). Note that =te is a clitic and goes\n    after adjectives if present. Reduplicating the word (e.g. ənən) means all the X (e.g. all the rice).\n\n  • Verbal morphology: subject — STEM — negation — modality — interrogative\n\n       – subject : kə- = 1st person; nə- = 2nd person; ə- = 3rd person (no number distinction)\n       – STEM : -don- = ‘drink’, -huŋ- = ‘come’, -dam- = ‘be healthy’, -ne- = ‘eat’, -ciah- = ‘go’,\n         -kəp- = ‘cry’, -pəy- = ‘return’, -dəyh- = ‘want’, -pai- = ‘throw’, -dəy- = ‘like’\n       – negation : -sih- = ‘not’, -moŋsih- ‘not at all’\n       – modality : -diŋ- = future, -leh- = ‘if’, -diəy- = ‘should’, -in = imperative\n       – interrogative : -mo\n\n  • Plural subjects marked with final particle uh.",
+    "answers": {}
+  }
+}

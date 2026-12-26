@@ -7,282 +7,130 @@
   "type": "rosetta",
   "difficulty": "Intermediate",
   "source_url": "https://olimpicos.net/naclo/#2014",
-  "round": "Problems",
-  "problem_number": "7",
-  "intro": "Speakers of mutually unintelligible languages with the need to communicate with each other often create pidg- in languages. Pidgins are languages developed by speakers of distinct languages which come into contact but share no common linguistic background. Pidgin languages typically consist of linguistic features of the contact languages, and their vocabulary is typically derived from the socially or economically dominant language. Cam- eroon Pidgin English (CPE for short) is a pidgin language spoken in Cameroon, West Africa. The language has borrowed heavily from English. There is no standard orthography (spelling conventions) for CPE. The data are presented in one of the ways in which CPE is represented orthographically; notice that o and o represent different vowels. For example, It is typical for speakers in a complex multilingual situation, as is the one which creates pidgin languages, to find creative ways to extend the usefulness of a small borrowed vocabulary. One way to accomplish this goal is by metaphorically extending borrowed words, as in the examples below, which are CPE compound words derived metaphorically from the English word eye.",
+  "intro": "Speakers of mutually unintelligible languages with the need to communicate with each other often create pidg- in languages. Pidgins are languages developed by speakers of distinct languages which come into contact but share no common linguistic background. Pidgin languages typically consist of linguistic features of the contact languages, and their vocabulary is typically derived from the socially or economically dominant language. Cam- eroon Pidgin English (CPE for short) is a pidgin language spoken in Cameroon, West Africa. The language has borrowed heavily from English. There is no standard orthography (spelling conventions) for CPE. The data are presented in one of the ways in which CPE is represented orthographically; notice that o and o represent different vowels. For example, It is typical for speakers in a complex multilingual situation, as is the one which creates pidgin languages, to find creative ways to extend the usefulness of a small borrowed vocabulary. One way to accomplish this goal is by metaphorically extending borrowed words, as in the examples below, which are CPE compound words derived metaphorically from the English word eye. In this task, you are presented with CPE vocabulary items derived in a similar fashion from the English words hand (CPE han), head (CPE het), heart (CPE hat), mouth (CPE maut), black (CPE blak), and dry (CPE drai).",
   "corpus": {
     "sourceLabel": "Cameroon Pidgin English",
     "targetLabel": "English / Gloss",
     "entries": [
       {
         "id": "r-1",
-        "source": "YOUR NAME:",
-        "target": "REGISTRATION #"
-      },
-      {
-        "id": "r-2",
         "source": "go",
         "target": "‘go’"
       },
       {
-        "id": "r-3",
+        "id": "r-2",
         "source": "do",
         "target": "‘door’"
       },
       {
-        "id": "r-4",
+        "id": "r-3",
         "source": "man",
         "target": "‘man’"
       },
       {
-        "id": "r-5",
+        "id": "r-4",
         "source": "dai",
         "target": "‘die’ or ‘dead’"
       },
       {
-        "id": "r-6",
+        "id": "r-5",
         "source": "basiket",
         "target": "‘basket’"
       },
       {
-        "id": "r-7",
+        "id": "r-6",
         "source": "fashon",
         "target": "‘behavior’"
       },
       {
-        "id": "r-8",
+        "id": "r-7",
         "source": "haus",
         "target": "‘house’"
       },
       {
-        "id": "r-9",
+        "id": "r-8",
         "source": "nes",
         "target": "‘nurse’"
       },
       {
-        "id": "r-10",
+        "id": "r-9",
         "source": "bet",
         "target": "‘bed’"
       },
       {
-        "id": "r-11",
+        "id": "r-10",
         "source": "sinek",
         "target": "‘snake’"
       },
       {
-        "id": "r-12",
+        "id": "r-11",
         "source": "du",
         "target": "‘do’"
       },
       {
-        "id": "r-13",
+        "id": "r-12",
         "source": "buk",
         "target": "‘book’"
       },
       {
-        "id": "r-14",
+        "id": "r-13",
         "source": "kol",
         "target": "‘cold’"
       },
       {
-        "id": "r-15",
+        "id": "r-14",
         "source": "sipun",
         "target": "‘spoon’"
       },
       {
-        "id": "r-16",
+        "id": "r-15",
         "source": "siton",
         "target": "‘stone’"
       },
       {
-        "id": "r-17",
+        "id": "r-16",
         "source": "kain",
         "target": "‘kind’"
       },
       {
-        "id": "r-18",
+        "id": "r-17",
         "source": "shet",
         "target": "‘shirt’"
       },
       {
-        "id": "r-19",
+        "id": "r-18",
         "source": "simen",
         "target": "‘cement’"
       },
       {
-        "id": "r-20",
+        "id": "r-19",
         "source": "ai kon",
         "target": "‘interior of corn kernel’"
       },
       {
-        "id": "r-21",
+        "id": "r-20",
         "source": "bat ai",
         "target": "‘evil eye’"
       },
       {
-        "id": "r-22",
+        "id": "r-21",
         "source": "benben ai",
         "target": "‘cross-eyed’"
       },
       {
-        "id": "r-23",
+        "id": "r-22",
         "source": "bik ai",
         "target": "‘greedy’"
       },
       {
-        "id": "r-24",
+        "id": "r-23",
         "source": "long ai",
         "target": "‘covetous’"
       },
       {
-        "id": "r-25",
+        "id": "r-24",
         "source": "trong ai",
         "target": "‘courageous’"
-      },
-      {
-        "id": "r-26",
-        "source": "CPE compound",
-        "target": "Translation"
-      },
-      {
-        "id": "r-27",
-        "source": "open han",
-        "target": "A. one of a pair"
-      },
-      {
-        "id": "r-28",
-        "source": "tai han",
-        "target": "B. generous"
-      },
-      {
-        "id": "r-29",
-        "source": "wan han",
-        "target": "C. mean"
-      },
-      {
-        "id": "r-30",
-        "source": "YOUR NAME:",
-        "target": "REGISTRATION #"
-      },
-      {
-        "id": "r-31",
-        "source": "CPE compound",
-        "target": "Translation"
-      },
-      {
-        "id": "r-32",
-        "source": "bik het",
-        "target": "A. stubborn"
-      },
-      {
-        "id": "r-33",
-        "source": "klin het",
-        "target": "B. innocent"
-      },
-      {
-        "id": "r-34",
-        "source": "trong het",
-        "target": "C. intelligent"
-      },
-      {
-        "id": "r-35",
-        "source": "CPE compound",
-        "target": "Translation"
-      },
-      {
-        "id": "r-36",
-        "source": "bat hat",
-        "target": "A. kindness/generosity"
-      },
-      {
-        "id": "r-37",
-        "source": "blak hat",
-        "target": "B. calmness"
-      },
-      {
-        "id": "r-38",
-        "source": "gut hat",
-        "target": "C. wickedness"
-      },
-      {
-        "id": "r-39",
-        "source": "kul hat",
-        "target": "D. cleverness/craftiness"
-      },
-      {
-        "id": "r-40",
-        "source": "koni hat",
-        "target": "E. hatred"
-      },
-      {
-        "id": "r-41",
-        "source": "CPE compound",
-        "target": "Translation"
-      },
-      {
-        "id": "r-42",
-        "source": "bik maut",
-        "target": "A. ability to persuade/flattery"
-      },
-      {
-        "id": "r-43",
-        "source": "koni maut",
-        "target": "B. haughtiness/bragging"
-      },
-      {
-        "id": "r-44",
-        "source": "swit maut",
-        "target": "C. dishonesty"
-      },
-      {
-        "id": "r-45",
-        "source": "CPE compound",
-        "target": "Translation"
-      },
-      {
-        "id": "r-46",
-        "source": "blak ai",
-        "target": "A. wickedness"
-      },
-      {
-        "id": "r-47",
-        "source": "blak bush",
-        "target": "B. heart of a forest"
-      },
-      {
-        "id": "r-48",
-        "source": "blak hat",
-        "target": "C. dizziness"
-      },
-      {
-        "id": "r-49",
-        "source": "CPE compound",
-        "target": "Translation"
-      },
-      {
-        "id": "r-50",
-        "source": "drai ai",
-        "target": "A. unsubstantiated statements"
-      },
-      {
-        "id": "r-51",
-        "source": "drai han",
-        "target": "B. thirst"
-      },
-      {
-        "id": "r-52",
-        "source": "drai nek",
-        "target": "C. poverty"
-      },
-      {
-        "id": "r-53",
-        "source": "drai tok",
-        "target": "D. insomnia"
-      },
-      {
-        "id": "r-54",
-        "source": "YOUR NAME:",
-        "target": "REGISTRATION #"
       }
     ]
   },
@@ -290,9 +138,56 @@
     {
       "id": "t1",
       "label": "1",
-      "prompt": "Solve the tasks in the Official Problem PDF and record your rules and translations here."
+      "prompt": "Your task is to match the CPE compounds to their likely English translations."
+    },
+    {
+      "id": "t2",
+      "label": "G1",
+      "prompt": "CPE compound words derived from the English word hand. Choose from the following translations. CPE compound Translation open han A. one of a pair tai han B. generous wan han C. mean"
+    },
+    {
+      "id": "t3",
+      "label": "G2",
+      "prompt": "CPE compound words derived from the English word head. Choose from the following translations. CPE compound Translation bik het A. stubborn klin het B. innocent trong het C. intelligent"
+    },
+    {
+      "id": "t4",
+      "label": "G3",
+      "prompt": "CPE compound words derived from the English word heart. Choose from the following translations. CPE compound Translation bat hat A. kindness/generosity blak hat B. calmness gut hat C. wickedness kul hat D. cleverness/craftiness koni hat E. hatred"
+    },
+    {
+      "id": "t5",
+      "label": "G4",
+      "prompt": "CPE compound words derived from the English word mouth. Choose from the following translations. CPE compound Translation bik maut A. ability to persuade/flattery koni maut B. haughtiness/bragging swit maut C. dishonesty"
+    },
+    {
+      "id": "t6",
+      "label": "G5",
+      "prompt": "CPE compound words derived from English black. Choose from the following translations. CPE compound Translation blak ai A. wickedness blak bush B. heart of a forest blak hat C. dizziness"
+    },
+    {
+      "id": "t7",
+      "label": "G6",
+      "prompt": "CPE compound words derived from English dry. Choose from the following translations. CPE compound Translation drai ai A. unsubstantiated statements drai han B. thirst drai nek C. poverty drai tok D. insomnia"
+    },
+    {
+      "id": "t8",
+      "label": "G7",
+      "prompt": "Answer the following questions. Did you notice…"
+    },
+    {
+      "id": "t9",
+      "label": "G7.A",
+      "prompt": "… the two different ways to say ‘generous’ in CPE? Write them below in the CPE orthography."
+    },
+    {
+      "id": "t10",
+      "label": "G7.B",
+      "prompt": "… that English consonant clusters of borrowed English words are preserved in some contexts but simplified or elaborated in others? What are the most likely CPE words for the following borrowed English words? stick market service old green"
     }
   ],
+  "round": "Problems",
+  "problem_number": "7",
   "pdf_url": "https://olimpicos.net/files/naclo/NACLO_2014_1_Q7.pdf",
   "solution_pdf_url": "https://olimpicos.net/files/naclo/NACLO_2014_1_S7.pdf"
 }

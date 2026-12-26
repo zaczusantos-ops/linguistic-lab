@@ -7,9 +7,7 @@
   "type": "rosetta",
   "difficulty": "Intermediate",
   "source_url": "https://olimpicos.net/onling/#2025",
-  "round": "Problems",
-  "problem_number": "2",
-  "intro": "OnLing 2025 (Problems) — Problem 2: Tsat.\n\nOpen the Official Problem PDF above to inspect any diagrams, scripts, or full formatting.",
+  "intro": "OnLing 2025 — Problem 2: Tsat\n\nOnLing 2025 publishes its official analysis booklet for Tsat. Work through the language system and use Reveal All Answers in the Tasks panel to compare with the official solution.",
   "corpus": {
     "sourceLabel": "Tsat",
     "targetLabel": "English / Notes",
@@ -18,9 +16,20 @@
   "tasks": [
     {
       "id": "t1",
-      "label": "1",
-      "prompt": "Solve the tasks in the Official Problem PDF and record your rules and translations here."
+      "label": "1.",
+      "prompt": "Analyze the grammatical/phonological system of Tsat and formulate the governing rules."
+    },
+    {
+      "id": "t2",
+      "label": "2.",
+      "prompt": "Verify your predictions against the official OnLing 2025 solution notes."
     }
   ],
-  "solution_pdf_url": "https://olimpicos.net/files/onling/OnLing_2025_S1-4.pdf"
+  "round": "Problems",
+  "problem_number": "2",
+  "solution_pdf_url": "https://olimpicos.net/files/onling/OnLing_2025_S1-4.pdf",
+  "solution": {
+    "notes": "2. Tsat\n\n(a):\n\n                        1 ɲa24 ta24             I       soybean oil\n                        2 ʔia33 ni33            F       honey (lit. bee’s liquid)\n                        3 na:ŋ33                L       betel nut\n                        4 ʔia33 ta24            H       soybean milk\n                        5 phia11 ti55           C       white rice\n                        6 sa33 phai11           E       dried yam\n                        7 pa:iʔ32 ti55          A       baijiu (lit. white wine)\n                        8 ʔia33 phia11          K       water in which rice was cooked\n                        9 ʔianʔ32 ɲa24          G       rapeseed (lit. oil vegetable)\n                       10 pa:iʔ32 phai11        M       yam wine\n                       11 ʔianʔ32 ta24          J       soybean sprout\n                       12 sai33                 D       cooked rice\n                       13 ɲa24 mo33             B       butter\n\n\n\n (b):                                                    (c):\n        ta²⁴                  soybean                        sai³³ ɲa²⁴ ʔu³³       coconut oil cooked rice\n\n        pa:iʔ³²               wine / alcohol\n\n        tha:n¹¹ ti⁵⁵          white sugar\n\n        ɲa²⁴ ʔianʔ³²          rapseed oil",
+    "answers": {}
+  }
 }

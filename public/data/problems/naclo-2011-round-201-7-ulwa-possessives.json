@@ -7,242 +7,207 @@
   "type": "rosetta",
   "difficulty": "Intermediate",
   "source_url": "https://olimpicos.net/naclo/#2011",
-  "round": "Problems",
-  "problem_number": "7",
-  "intro": "(15 points) Ulwa is a language spoken in Nicaragua. It contains quite a few loanwords from English, which is spoken in the Bluefields area of the country. The following table contains some nouns and the possessive forms (“my X”, “your X”, etc.) for those nouns. Note that Ulwa distinguishes between singular and plural “you”, and also distinguishes between inclusive “we” (we including you) and exclusive “we” (we not including you). G1.    The Ulwa words for (a-h) can be made from the following disordered pieces.            ma      pak You may not use a piece more than once, but some pieces will be left over.         ___ a.    “his/her grey squirrel”                taikatai                             tai        mis lii lu luk",
+  "intro": "(15 points)\n\nUlwa is a language spoken in Nicaragua. It contains quite a few loanwords from English, which is spoken in the Bluefields area of the country.\n\nThe following table contains some nouns and the possessive forms (“my X”, “your X”, etc.) for those nouns. Note that Ulwa distinguishes between singular and plural “you”, and also distinguishes between inclusive “we” (we including you) and exclusive “we” (we not including you).",
   "corpus": {
     "sourceLabel": "Ulwa",
     "targetLabel": "English / Gloss",
     "entries": [
       {
         "id": "r-1",
-        "source": "YOUR NAME:",
-        "target": "REGISTRATION #:"
-      },
-      {
-        "id": "r-2",
         "source": "arakbus",
         "target": "“gun”"
       },
       {
-        "id": "r-3",
+        "id": "r-2",
         "source": "kululuk",
         "target": "“woodpecker”"
       },
       {
-        "id": "r-4",
+        "id": "r-3",
         "source": "askana",
         "target": "“his/her clothes”"
       },
       {
-        "id": "r-5",
+        "id": "r-4",
         "source": "liima",
         "target": "“lemon”"
       },
       {
-        "id": "r-6",
+        "id": "r-5",
         "source": "bilamkana",
         "target": "“their fish”"
       },
       {
-        "id": "r-7",
+        "id": "r-6",
         "source": "mistu",
         "target": "“cat”"
       },
       {
-        "id": "r-8",
+        "id": "r-7",
         "source": "bilammana",
         "target": "“your (plural) fish”"
       },
       {
-        "id": "r-9",
+        "id": "r-8",
         "source": "sapaaka",
         "target": "“his/her forehead”"
       },
       {
-        "id": "r-10",
+        "id": "r-9",
         "source": "diimuih",
         "target": "“snake”"
       },
       {
-        "id": "r-11",
+        "id": "r-10",
         "source": "sikbilh",
         "target": "“horsefly”"
       },
       {
-        "id": "r-12",
+        "id": "r-11",
         "source": "diikanamuih",
         "target": "“their snake”"
       },
       {
-        "id": "r-13",
+        "id": "r-12",
         "source": "siknibilh",
         "target": "“our (inclusive) horsefly”"
       },
       {
-        "id": "r-14",
+        "id": "r-13",
         "source": "diimamuih",
         "target": "“your (singular) snake”"
       },
       {
-        "id": "r-15",
+        "id": "r-14",
         "source": "suumanalu",
         "target": "“your (plural) dog”"
       },
       {
-        "id": "r-16",
+        "id": "r-15",
         "source": "gaadni",
         "target": "“our (inclusive) god”"
       },
       {
-        "id": "r-17",
+        "id": "r-16",
         "source": "paunimak",
         "target": "“our (inclusive) tomato”"
       },
       {
-        "id": "r-18",
+        "id": "r-17",
         "source": "iibin",
         "target": "“heaven”"
       },
       {
-        "id": "r-19",
+        "id": "r-18",
         "source": "taikinatai",
         "target": "“our (exclusive) grey squirrel”"
       },
       {
-        "id": "r-20",
+        "id": "r-19",
         "source": "kahma",
         "target": "“iguana”"
       },
       {
-        "id": "r-21",
+        "id": "r-20",
         "source": "taim",
         "target": "“time”"
       },
       {
-        "id": "r-22",
+        "id": "r-21",
         "source": "kapak",
         "target": "“manner”"
       },
       {
-        "id": "r-23",
+        "id": "r-22",
         "source": "uumamak",
         "target": "“your (singular) window”"
       },
       {
-        "id": "r-24",
+        "id": "r-23",
         "source": "kapakka",
         "target": "“his/her manner”"
       },
       {
-        "id": "r-25",
+        "id": "r-24",
         "source": "waikinaku",
         "target": "“our (exclusive) moon”"
       },
       {
-        "id": "r-26",
+        "id": "r-25",
         "source": "karaskanamak",
         "target": "“their knee”"
       },
       {
-        "id": "r-27",
+        "id": "r-26",
         "source": "wasakanala",
         "target": "“their possum”"
       },
       {
-        "id": "r-28",
+        "id": "r-27",
         "source": "kiika",
         "target": "“his/her stone”"
-      },
-      {
-        "id": "r-29",
-        "source": "ka",
-        "target": "ki"
-      },
-      {
-        "id": "r-30",
-        "source": "ni",
-        "target": "_____"
-      },
-      {
-        "id": "r-31",
-        "source": "b.",
-        "target": "“our (inclusive) heaven”"
-      },
-      {
-        "id": "r-32",
-        "source": "ma",
-        "target": "ka"
-      },
-      {
-        "id": "r-33",
-        "source": "na",
-        "target": "ka"
-      },
-      {
-        "id": "r-34",
-        "source": "ka",
-        "target": "bus"
-      },
-      {
-        "id": "r-35",
-        "source": "tu",
-        "target": "na"
-      },
-      {
-        "id": "r-36",
-        "source": "bin",
-        "target": "ku"
-      },
-      {
-        "id": "r-37",
-        "source": "f.",
-        "target": "“their woodpecker”"
-      },
-      {
-        "id": "r-38",
-        "source": "a",
-        "target": "ii"
-      },
-      {
-        "id": "r-39",
-        "source": "g.",
-        "target": "“our (exclusive) time”"
-      },
-      {
-        "id": "r-40",
-        "source": "na",
-        "target": "ma"
-      },
-      {
-        "id": "r-41",
-        "source": "ma",
-        "target": "ki"
-      },
-      {
-        "id": "r-42",
-        "source": "h.",
-        "target": "“my cat”"
-      },
-      {
-        "id": "r-43",
-        "source": "YOUR NAME:",
-        "target": "REGISTRATION #:"
-      },
-      {
-        "id": "r-44",
-        "source": "Ulwa word",
-        "target": "English Translation"
       }
     ]
   },
   "tasks": [
     {
       "id": "t1",
-      "label": "1",
-      "prompt": "Solve the tasks in the Official Problem PDF and record your rules and translations here."
+      "label": "G1",
+      "prompt": "The Ulwa words for (a-h) can be made from the following disordered pieces. ma pak You may not use a piece more than once, but some pieces will be left over. ___ ka ki ni _____"
+    },
+    {
+      "id": "t2",
+      "label": "G1.a",
+      "prompt": "“his/her grey squirrel” taikatai tai mis lii"
+    },
+    {
+      "id": "t3",
+      "label": "G1.b",
+      "prompt": "“our (inclusive) heaven” ma ka lu na ka"
+    },
+    {
+      "id": "t4",
+      "label": "G1.c",
+      "prompt": "“your (plural) iguana” ki ka bus"
+    },
+    {
+      "id": "t5",
+      "label": "G1.d",
+      "prompt": "“his/her gun” kah tu na"
+    },
+    {
+      "id": "t6",
+      "label": "G1.e",
+      "prompt": "“your (singular) lemon” na bin ku luk"
+    },
+    {
+      "id": "t7",
+      "label": "G1.f",
+      "prompt": "“their woodpecker” a ii _____ tai"
+    },
+    {
+      "id": "t8",
+      "label": "G1.g",
+      "prompt": "“our (exclusive) time” na ma taim ma ki"
+    },
+    {
+      "id": "t9",
+      "label": "G1.h",
+      "prompt": "“my cat” rak"
+    },
+    {
+      "id": "t10",
+      "label": "G2",
+      "prompt": "The remaining pieces (those that you did not use in G1) can be rearranged into an Ulwa word."
+    },
+    {
+      "id": "t11",
+      "label": "11",
+      "prompt": "What is the word, and what does it mean? Ulwa word English Translation"
     }
   ],
+  "round": "Problems",
+  "problem_number": "7",
   "pdf_url": "https://olimpicos.net/files/naclo/NACLO_2011_1_Q7.pdf",
   "solution_pdf_url": "https://olimpicos.net/files/naclo/NACLO_2011_1_S7.pdf"
 }

@@ -7,8 +7,6 @@
   "type": "rosetta",
   "difficulty": "Olympiad",
   "source_url": "https://olimpicos.net/iol/#2018",
-  "round": "Individual Contest",
-  "problem_number": "5",
   "intro": "Problem 5 (20 points). Below three Akan men who belong to one family introduce them- selves and some members of their family (see the family tree):\n\nKunto. Yɛfrɛ me nuanom Awotwi ne Nsia. Yɛfrɛ me wɔfaase Berko. Dubaku ne Kunto. Yɛfrɛ me sewaabanom Yaw ne Ama ne Kobina. Yaw ne Ama. Yɛfrɛ me wɔfa Ofori. Yɛfrɛ me yere Efua. △         ⃝          ⃝             △          △     ⃝            ⃝ = woman = marriage = siblings ⃝       △ △ ⃝ △ ⃝                                 ⃝     △                = son/daughter (a) Supply the family tree with names. (b) Here are some more statements by two other men from this family:",
   "corpus": {
     "sourceLabel": "Akan",
@@ -60,9 +58,11 @@
     {
       "id": "t1",
       "label": "1",
-      "prompt": "Fill in the gaps. (Some gaps contain more than one word.) ! △    Akan belongs to the Kwa group of the Atlantic-Congo family. It is spoken by approx. 8,000,000 people in Ghana.                                            —Ksenia Gilyarova Editors: Samuel Ahmed, Bozhidar Bozhanov, Qitong Cao, Ivan Derzhanski (technical editor), Hugh Dobbs, Dmitry Gerasimov, Ksenia Gilyarova, Stanislav Gurevich, Gabrijela Hladnik, Boris Iomdin, Tsuyoshi Kobayashi,"
+      "prompt": "Fill in the gaps. (Some gaps contain more than one word.)"
     }
   ],
+  "round": "Individual Contest",
+  "problem_number": "5",
   "pdf_url": "https://olimpicos.net/files/iol/IOL_2018_Q1-5.pdf",
   "solution_pdf_url": "https://olimpicos.net/files/iol/IOL_2018_S1-5.pdf"
 }

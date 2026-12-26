@@ -1,0 +1,173 @@
+{
+  "id": "uklo-archive-2013-r1-2-zapotec",
+  "title": "Zapotec",
+  "olympiad": "UKLO",
+  "year": 2013,
+  "language": "Isthmus Zapotec",
+  "type": "rosetta",
+  "difficulty": "Foundation",
+  "source_url": "https://www.uklo.org/past-exam-papers/",
+  "intro": "2013\n\nIsthmus Zapotec is a language spoken in the state of Oaxaca in the southern part of Mexico, west of the Isthmus of Tehuantepec. Based on a 2000 census, it is the native language of 75,000-100,000 people. Examine the following data from this language and complete the tasks. Note: The data are presented in phonetic transcription (with symbols of the International Phonetic Alphabet). The symbols ʒ and ʃ stand for the consonants in the middle of pleasure and washer, and Ɂ is the glottal stop. Note that Zapotec distinguishes singular and plural ‘you’. Questions Answer these questions on the separate answer sheet.\n\nLanguage family: Otomanguean | Author: Unknown | UKLO official level/mean score: Foundation_ [57%]",
+  "corpus": {
+    "sourceLabel": "Isthmus Zapotec",
+    "targetLabel": "English / Gloss",
+    "entries": [
+      {
+        "id": "r-1",
+        "source": "2",
+        "target": "My foot, his feet in Zapotec (5 marks)"
+      },
+      {
+        "id": "r-2",
+        "source": "Word in Isthmus Zapotec",
+        "target": "Translation"
+      },
+      {
+        "id": "r-3",
+        "source": "nee",
+        "target": "foot"
+      },
+      {
+        "id": "r-4",
+        "source": "kaʒikebe",
+        "target": "his shoulders"
+      },
+      {
+        "id": "r-5",
+        "source": "neeluɁ",
+        "target": "your (singular) foot"
+      },
+      {
+        "id": "r-6",
+        "source": "kaʒigitu",
+        "target": "your (plural) chins"
+      },
+      {
+        "id": "r-7",
+        "source": "ʒike",
+        "target": "shoulder"
+      },
+      {
+        "id": "r-8",
+        "source": "biʃoʒedu",
+        "target": "our father"
+      }
+    ]
+  },
+  "tasks": [
+    {
+      "id": "t1",
+      "label": "1",
+      "prompt": "2.1 How does Zapotec express the following ideas? (For example, you might say that English expresses the idea ‘plural’ by adding -s.)"
+    },
+    {
+      "id": "t2",
+      "label": "a",
+      "prompt": "plural"
+    },
+    {
+      "id": "t3",
+      "label": "b",
+      "prompt": "your (singular)"
+    },
+    {
+      "id": "t4",
+      "label": "c",
+      "prompt": "your (plural)"
+    },
+    {
+      "id": "t5",
+      "label": "d",
+      "prompt": "his"
+    },
+    {
+      "id": "t6",
+      "label": "e",
+      "prompt": "our 2.2 What do the following Zapotec words mean?"
+    },
+    {
+      "id": "t7",
+      "label": "f",
+      "prompt": "kaneebe"
+    },
+    {
+      "id": "t8",
+      "label": "g",
+      "prompt": "kabiʃoʒedu"
+    },
+    {
+      "id": "t9",
+      "label": "h",
+      "prompt": "kaneetu"
+    },
+    {
+      "id": "t10",
+      "label": "i",
+      "prompt": "biʃoʒeluɁ"
+    },
+    {
+      "id": "t11",
+      "label": "j",
+      "prompt": "kaʒiketu 2.3 If diaga means ‘ear’, how would you say ‘your (pl.) ears’? 2013 2 My foot, his feet in Zapotec [5 marks] 11 points: • 2.1-2: 1 point each for a-j, • 2.3: 1 • No half points. • 2.1: Require exact spelling, including ‘Ɂ’, but ignore absence of hyphen. Accept prose, e.g. ‘end in –be’, ‘ka at beginning’. • 2.2: Require singular/plural after ‘your’, but accept any abbreviation for ‘singular’ and ‘plural’. • 2.3: Require exact form."
+    },
+    {
+      "id": "t12",
+      "label": "2.1",
+      "prompt": "a. ka-"
+    },
+    {
+      "id": "t13",
+      "label": "b",
+      "prompt": "-luɁ"
+    },
+    {
+      "id": "t14",
+      "label": "c",
+      "prompt": "-tu"
+    },
+    {
+      "id": "t15",
+      "label": "d",
+      "prompt": "-be"
+    },
+    {
+      "id": "t16",
+      "label": "e",
+      "prompt": "-du"
+    },
+    {
+      "id": "t17",
+      "label": "2.2",
+      "prompt": "f. his feet"
+    },
+    {
+      "id": "t18",
+      "label": "g",
+      "prompt": "our fathers"
+    },
+    {
+      "id": "t19",
+      "label": "h",
+      "prompt": "your (pl.)"
+    },
+    {
+      "id": "t20",
+      "label": "i",
+      "prompt": "your (sg)"
+    },
+    {
+      "id": "t21",
+      "label": "22",
+      "prompt": "feet father shoulders"
+    },
+    {
+      "id": "t22",
+      "label": "2.3",
+      "prompt": "kadiagatu"
+    }
+  ],
+  "round": "R1 · Foundation",
+  "problem_number": "2",
+  "pdf_url": "https://www.uklo.org/wp-content/uploads/2022/09/2013.2-Zapotec.pdf",
+  "solution_pdf_url": "https://www.uklo.org/wp-content/uploads/2022/09/2013.2-Zapotec.pdf"
+}

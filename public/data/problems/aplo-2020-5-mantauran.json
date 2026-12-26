@@ -7,8 +7,6 @@
   "type": "rosetta",
   "difficulty": "Advanced",
   "source_url": "https://olimpicos.net/aplo/#2020",
-  "round": "Problems",
-  "problem_number": "5",
   "intro": "Problem 5 (20 points). Here are some verb forms in Mantauran and their English transla- tions. ’ika’amadhelraimia’e I am hated by you. madhalamelraimia’e I love you.",
   "corpus": {
     "sourceLabel": "Mantauran",
@@ -120,34 +118,66 @@
     {
       "id": "t1",
       "label": "a",
-      "prompt": "Translate into English:                        (b) Translate into Mantauran:"
+      "prompt": "Translate into English:"
     },
     {
       "id": "t2",
-      "label": "1",
-      "prompt": "dhopela                                      6.   It sees it."
+      "label": "b",
+      "prompt": "Translate into Mantauran:"
     },
     {
       "id": "t3",
-      "label": "2",
-      "prompt": "madhalama                                    7.   It is lifted by me."
+      "label": "1",
+      "prompt": "dhopela"
     },
     {
       "id": "t4",
-      "label": "3",
-      "prompt": "’icengelelraimia’e                           8.   Eat it!"
+      "label": "6",
+      "prompt": "It sees it."
     },
     {
       "id": "t5",
-      "label": "4",
-      "prompt": "ma’amadhiae                                  9.   You bite me."
+      "label": "2",
+      "prompt": "madhalama"
     },
     {
       "id": "t6",
+      "label": "7",
+      "prompt": "It is lifted by me."
+    },
+    {
+      "id": "t7",
+      "label": "3",
+      "prompt": "’icengelelraimia’e"
+    },
+    {
+      "id": "t8",
+      "label": "8",
+      "prompt": "Eat it!"
+    },
+    {
+      "id": "t9",
+      "label": "4",
+      "prompt": "ma’amadhiae"
+    },
+    {
+      "id": "t10",
+      "label": "9",
+      "prompt": "You bite me."
+    },
+    {
+      "id": "t11",
       "label": "5",
-      "prompt": "’ikaopongimia’e                             10.   Bother it! △ !    Mantauran is a dialect of the Rukai language, a Formosan language. It is spoken in Kaohsiung, Taiwan. Mantauran is the most endangered amongst the six Rukai dialects, with only a few elderly residents considered fluent in Kaohsiung, Taiwan. dh, lr, ’ are consonants.                                            —Yung-Jui Yao Editors: Bal Krishna Bal, George Enrique Dueñas, Rujul Gandhi (editor-in-chief),"
+      "prompt": "’ikaopongimia’e"
+    },
+    {
+      "id": "t12",
+      "label": "10",
+      "prompt": "Bother it!"
     }
   ],
+  "round": "Problems",
+  "problem_number": "5",
   "pdf_url": "https://olimpicos.net/files/aplo/APLO_2020_Q5.pdf",
   "solution_pdf_url": "https://olimpicos.net/files/aplo/APLO_2020_S5.pdf"
 }

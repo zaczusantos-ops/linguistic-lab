@@ -7,42 +7,181 @@
   "type": "rosetta",
   "difficulty": "Intermediate",
   "source_url": "https://olimpicos.net/naclo/#2016",
-  "round": "Problems",
-  "problem_number": "6",
-  "intro": "Hittite is an extinct language that belongs to the Anatolian branch of the Indo-European language family. It was spoken in the ancient Hittite Empire in second millennium BCE. Hittite was written using a script, called cuneiform, composed of many wedge shapes; an example of cuneiform unrelated to this problem is below. The excerpt below is a (simplified) phonetic rendering of a cuneiform passage found on a tablet. You do not need to know how the text is pronounced to solve this problem. našta illuyankan h̬ attešnaz šarā kallišta kāšawa ezenan iyami nuwa adanna akuwanna eh̬ u našta illuyankaš qadu dumumeššu šarā úēr nuza eter ekuer našta palh̬ an h̬ ūmandan ekuer",
+  "intro": "Hittite is an extinct language that belongs to the Anatolian branch of the Indo-European language family. It was spoken in the ancient Hittite Empire in second millennium BCE. Hittite was written using a script, called cuneiform, composed of many wedge shapes; an example of cuneiform unrelated to this problem is below.\n\nThe excerpt below is a (simplified) phonetic rendering of a cuneiform passage found on a tablet. You do not need to know how the text is pronounced to solve this problem.\n\nnašta illuyankan h̬ attešnaz šarā kallišta kāšawa ezenan iyami nuwa adanna akuwanna eh̬ u\n\nnašta illuyankaš qadu dumumeššu šarā úēr nuza eter ekuer našta palh̬ an h̬ ūmandan ekuer neza ninkēr\n\nne namma h̬attešnaš kattanta nūmān pānzi h̬ upašiyašša úit nu illuyankan išh̬ imanta kalēliēt\n\nimaš úit nukán illuyankan kuenta dingirmešša kattišši ešer\n\nIts translation into English:\n\nAnd he called up the snake from the hole: “Behold the feast I’m making! Come to eat and to drink!” And the snake came up with his sons. And they ate and drank. And they drank all the kettles. And they could no long- er go down into the hole again. And Hupasiyas came and tied the snake with a rope. The Stormgod came and killed the snake; and the gods were with him.”\n\nAnswer the questions on the next page.",
   "corpus": {
     "sourceLabel": "Hittite",
-    "targetLabel": "English / Gloss",
-    "entries": [
-      {
-        "id": "r-1",
-        "source": "c. úit",
-        "target": "e."
-      },
-      {
-        "id": "r-2",
-        "source": "f.",
-        "target": "g."
-      },
-      {
-        "id": "r-3",
-        "source": "c. –meš",
-        "target": "e."
-      },
-      {
-        "id": "r-4",
-        "source": "f.",
-        "target": "g."
-      }
-    ]
+    "targetLabel": "English / Notes",
+    "entries": []
   },
   "tasks": [
     {
       "id": "t1",
+      "label": "F1",
+      "prompt": "Match the following Hittite word forms with their English translations."
+    },
+    {
+      "id": "t2",
+      "label": "F1.a",
+      "prompt": "eter"
+    },
+    {
+      "id": "t3",
+      "label": "F1.b",
+      "prompt": "h̬ atteššar"
+    },
+    {
+      "id": "t4",
+      "label": "F1.c",
+      "prompt": "úit"
+    },
+    {
+      "id": "t5",
+      "label": "F1.d",
+      "prompt": "illuyankaš"
+    },
+    {
+      "id": "t6",
+      "label": "F1.e",
+      "prompt": "našta"
+    },
+    {
+      "id": "t7",
+      "label": "F1.f",
+      "prompt": "šarā"
+    },
+    {
+      "id": "t8",
+      "label": "F1.g",
+      "prompt": "ekuer"
+    },
+    {
+      "id": "t9",
       "label": "1",
-      "prompt": "Solve the tasks in the Official Problem PDF and record your rules and translations here."
+      "prompt": "snake"
+    },
+    {
+      "id": "t10",
+      "label": "2",
+      "prompt": "hole"
+    },
+    {
+      "id": "t11",
+      "label": "3",
+      "prompt": "came"
+    },
+    {
+      "id": "t12",
+      "label": "4",
+      "prompt": "and"
+    },
+    {
+      "id": "t13",
+      "label": "6",
+      "prompt": "drank"
+    },
+    {
+      "id": "t14",
+      "label": "7",
+      "prompt": "ate"
+    },
+    {
+      "id": "t15",
+      "label": "F2",
+      "prompt": "Match the following suffixes with their grammatical roles."
+    },
+    {
+      "id": "t16",
+      "label": "F2.a",
+      "prompt": "–aš"
+    },
+    {
+      "id": "t17",
+      "label": "F2.b",
+      "prompt": "–ša"
+    },
+    {
+      "id": "t18",
+      "label": "F2.c",
+      "prompt": "–meš"
+    },
+    {
+      "id": "t19",
+      "label": "F2.d",
+      "prompt": "–er/ēr"
+    },
+    {
+      "id": "t20",
+      "label": "F2.e",
+      "prompt": "–an"
+    },
+    {
+      "id": "t21",
+      "label": "F2.f",
+      "prompt": "–anna"
+    },
+    {
+      "id": "t22",
+      "label": "F2.g",
+      "prompt": "–it"
+    },
+    {
+      "id": "t23",
+      "label": "1",
+      "prompt": "marker of the infinitive (infinitives are verbs translated with to, such as “to sleep” or “to walk”)"
+    },
+    {
+      "id": "t24",
+      "label": "2",
+      "prompt": "plural marker"
+    },
+    {
+      "id": "t25",
+      "label": "3",
+      "prompt": "marker of 3rd person plural past tense verbs (these are past tense verbs with a subject of they or a"
+    },
+    {
+      "id": "t26",
+      "label": "3",
+      "prompt": "plural noun, such as walked in “they walked” or drank in “the cats drank milk”)"
+    },
+    {
+      "id": "t27",
+      "label": "4",
+      "prompt": "marker of the direct object (the direct object is the recipient of the action, such as him in “she hit"
+    },
+    {
+      "id": "t28",
+      "label": "4",
+      "prompt": "him” or a pizza in “he made a pizza”)"
+    },
+    {
+      "id": "t29",
+      "label": "5",
+      "prompt": "marker of the subject (the subject is the entity performing the action, such as the dog in “the dog"
+    },
+    {
+      "id": "t30",
+      "label": "5",
+      "prompt": "chased the cat”)"
+    },
+    {
+      "id": "t31",
+      "label": "6",
+      "prompt": "marker for 3rd person singular past tense verbs (these are past tense verbs with a subject of he,"
+    },
+    {
+      "id": "t32",
+      "label": "6",
+      "prompt": "she, it, or a singular noun, such as walked in “he walked” or drank in “the cat drank milk”)"
+    },
+    {
+      "id": "t33",
+      "label": "7",
+      "prompt": "marker denoting “and”"
     }
   ],
+  "round": "Problems",
+  "problem_number": "6",
   "pdf_url": "https://olimpicos.net/files/naclo/NACLO_2016_1_Q6.pdf",
   "solution_pdf_url": "https://olimpicos.net/files/naclo/NACLO_2016_1_S6.pdf"
 }

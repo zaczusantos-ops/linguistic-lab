@@ -5,11 +5,9 @@
   "year": 2024,
   "language": "Taa",
   "type": "rosetta",
-  "difficulty": "Intermediate",
-  "source_url": "https://olimpicos.net/uklo/#2024",
-  "round": "Problems",
-  "problem_number": "2",
-  "intro": "Problem 2. Taa (20 marks) The Taa language is spoken by around 2,500 people in Botswana and Namibia. Taa is famous for being the language with the largest number of distinct sounds in the world— according to some counts, it has over 160. It includes a wide variety of click consonants (like the sound of tsk or tut in English), marked by the letters !, |, ||, ǂ, and ’. For example, the name of the language, ǃXóõ has a click itself. Below are some sentences in Taa with their English translations. Note that buchu powder is a medicinal mix of herbs. ã, aã, a̰a, ae, ua, ṵã, ṵe, and uũ are vowels, and the symbols ◌́, ◌̀ , ◌̂, and ◌̄ mark tone.\n\nHis duck wants the buchu powder.",
+  "difficulty": "Olympiad",
+  "source_url": "https://www.uklo.org/past-exam-papers/",
+  "intro": "Problem 2. Taa (20 marks) The Taa language is spoken by around 2,500 people in Botswana and Namibia. Taa is famous for being the language with the largest number of distinct sounds in the world— according to some counts, it has over 160. It includes a wide variety of click consonants (like the sound of tsk or tut in English), marked by the letters !, |, ||, ǂ, and ’. For example, the name of the language, ǃXóõ has a click itself. Below are some sentences in Taa with their English translations. Note that buchu powder is a medicinal mix of herbs. ã, aã, a̰a, ae, ua, ṵã, ṵe, and uũ are vowels, and the symbols ◌́, ◌̀ , ◌̂, and ◌̄ mark tone.\n\nHis duck wants the buchu powder. He ate his bone that the polecat looked at. My young polecat is stuck in his box.\n\nLanguage family: Tuu | Author: Ethan Chi | UKLO official level/mean score: Round 2 [59%]",
   "corpus": {
     "sourceLabel": "Taa",
     "targetLabel": "English / Gloss",
@@ -59,10 +57,61 @@
   "tasks": [
     {
       "id": "t1",
-      "label": "1",
-      "prompt": "Solve the tasks in the Official Problem PDF and record your rules and translations here."
+      "label": "Q2.1",
+      "prompt": "Translate the following sentences into English:"
+    },
+    {
+      "id": "t2",
+      "label": "Q2.1.9",
+      "prompt": "|é n̄ à gùm ke dàhbe ||qṵe te à káni kã ǂgúã ke"
+    },
+    {
+      "id": "t3",
+      "label": "Q2.1.10",
+      "prompt": "|ã́ ||xàã ń ||qhúa gùm kã dtsháã tã n̄ à kùhm kã"
+    },
+    {
+      "id": "t4",
+      "label": "Q2.1.11",
+      "prompt": "qáe |ã ||gà’ã tã èh ń |ná̰a kã à dt’kx’àba ke dō’le"
+    },
+    {
+      "id": "t5",
+      "label": "Q2.2",
+      "prompt": "Translate the following sentences into Taa:"
+    },
+    {
+      "id": "t6",
+      "label": "Q2.2.12",
+      "prompt": "Do I throw away the polecat’s big bone that is not stuck to my new box?"
+    },
+    {
+      "id": "t7",
+      "label": "Q2.2.13",
+      "prompt": "Does the young woman that I looked at eat the new buchu powder?"
+    },
+    {
+      "id": "t8",
+      "label": "Q2.2.14",
+      "prompt": "He did not want another egg that the men touched."
+    },
+    {
+      "id": "t9",
+      "label": "Q2.2.15",
+      "prompt": "Did another springbok that doesn’t touch the polecat throw away the duck’s egg?"
+    },
+    {
+      "id": "t10",
+      "label": "Q2.3",
+      "prompt": "Explain your solution."
     }
   ],
-  "pdf_url": "https://olimpicos.net/files/uklo/UKLO_2024_2_Q2.pdf",
-  "solution_pdf_url": "https://olimpicos.net/files/uklo/UKLO_2024_2_S2.pdf"
+  "round": "R2 · Round 2",
+  "problem_number": "2",
+  "pdf_url": "https://www.uklo.org/wp-content/uploads/2024/03/2024_R2_2-Taa.pdf",
+  "solution_pdf_url": "https://olimpicos.net/files/uklo/UKLO_2024_2_S2.pdf",
+  "solution": {
+    "notes": "2024 – Round 2\n\n Problem 2. Taa Answers\n\n  2.1   9. Did I eat the young mudwasp [that wanted the egg]?\n\n\n        10. Do the men not eat the buchu powder [that I touched]?\n\n\n        11. The woman’s springbok [that he looks at] was stuck on the grass.\n\n\n\n  2.2   12. |é n̄ ń ||xûũ + kã dàã |ã ǂàã !xaã + tã ń ||qhúa dt’kx’àba + ke n̄ |e bòkòsè ||qṵe kã [4]\n\n\n        13. |é qáe ||qṵe + te n̄ à |ná̰a ke + ń gùm kã dtsháã ||qṵã [3]\n\n\n        14. èh à ||qhúa káni + kã ǂgúã ||qhaã + tã ||xàã à kùhm kã [3]\n\n\n        15. |ã́ ||gà’ã ||qhaã + tã ń ||qhúa kùhm + kã dàã kã + à ||xûũ kã gāã |ã ǂgúã [4]\n\n\n\n\nQ 2.1 Max 9. For each sentence, award 3p if correct; 2p with one mistake; 1p with two mistakes. A\n      mistake includes e.g. wrong tense, missing question, misattributed relative clause, etc.\n\nQ 2.2 Max 14. In each region separated by a +, award 1p if correct.\n\nQ 2.3 Max 23. 11p for syntax; 8p for gender agreement; 4p for verbal markings.\n\n2024 – Round 2\n\nProblem 2. Taa Explanations\n\n  1. Word order:\n\n        • S V kV O\n        • Question: |V́ …\n        • Relative clause: tV … kV\n        • Noun + (Adjective) + (Relative Clause)\n        • Tense + (Neg) + Verb\n        • Possessor + |V + Possessed\n\n  2. Gender agreement:\n\n        • Nouns are divided into two classes: Class 2 (ending in -ã) and Class 3 (ending in -e).\n        • Pronouns: n̄ = 1SG, èh = 3SG, both of which are in Class 3.\n        • Final vowel of adjective agrees with the head noun\n        • |V́ agrees with the subject\n        • kV preceeds the object and agrees with it\n        • tV … kV agree with the head noun\n        • |V agrees with the possessed noun\n\n  3. Verbs:\n\n        • ń for the present, à for the past\n        • The negative particle is ||qhúa\n\n\n   Additional notes:\n   Actually, Taa has five noun classes, and it is often difficult to determine the noun class from the\nform of the noun. However, the above rule is generally true, and the nouns in this problem reflect it.\n    In Taa, fundamentally toneless syllables are assigned surface tones through a process involving\ntone classes. Each noun belongs to one of two tone classes (class I or II), which affects the tone\nof any modifiers that lack an inherent tone (class I nouns assign mid tones to all syllables of all\nmodifiers; class II nouns assign a low tone to the ultima and a high tone to the penult, if there is\none). Furthermore, verbs take a tone class as well, producing similar phenomena.\n   To avoid this complexity, in the above analysis, fundamentally toneless syllables are marked\nwithout tone.",
+    "answers": {}
+  }
 }

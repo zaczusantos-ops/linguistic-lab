@@ -7,9 +7,7 @@
   "type": "rosetta",
   "difficulty": "Foundation",
   "source_url": "https://olimpicos.net/plo/#2013",
-  "round": "Junior",
-  "problem_number": "3",
-  "intro": "(February, 2nd 2013) Rules for writing out the solutions:\n\non a separate sheet or sheets. On each sheet indicate the number of the problem, your seat number and your name. Otherwise your work may be mislaid or misattributed. low score unless accompanied by an explanation. ________________________________________________________________________ Problem No. 1. [8 Marks] On the basis of the data provided, answer the question(s) that follow: Hebrew diber 'he spoke' hasav 'he thought'",
+  "intro": "(February, 2nd 2013) Rules for writing out the solutions:\n\non a separate sheet or sheets. On each sheet indicate the number of the problem, your seat number and your name. Otherwise your work may be mislaid or misattributed. low score unless accompanied by an explanation. ________________________________________________________________________ Problem No. 1. [8 Marks] On the basis of the data provided, answer the question(s) that follow: Hebrew diber 'he spoke' hasav 'he thought' sagra 'she shut' hasva 'she thought'",
   "corpus": {
     "sourceLabel": "Hebrew Pronouns Jr.",
     "targetLabel": "Notes",
@@ -30,9 +28,16 @@
     {
       "id": "t1",
       "label": "1",
-      "prompt": "Translate the following - dibra kimta milmla sagar Problem No. 2 [12 Marks] The Japanese days of week are linked to the 7 luminaries/forces of nature. The week starts from Sunday and the 1st two days are linked with the Sun and The Moon, and the remaining 5 are linked to Fire, Water, Woods, Wealth, and Earth respectively. Based on the following clues, answer the question(s) that follow: Nichibotsu – Sunset                                Suimen – Water surface"
+      "prompt": "Translate the following - dibra kimta milmla sagar"
+    },
+    {
+      "id": "t2",
+      "label": "No.",
+      "prompt": "2 [12 Marks] The Japanese days of week are linked to the 7 luminaries/forces of nature. The week starts from Sunday and the 1st two days are linked with the Sun and The Moon, and the remaining 5 are linked to Fire, Water, Woods, Wealth, and Earth respectively. Based on the following clues, answer the question(s) that follow: Nichibotsu – Sunset Suimen – Water surface Mokuhanga – Wood blockprint Suion – Water temperature"
     }
   ],
+  "round": "Junior",
+  "problem_number": "3",
   "pdf_url": "https://olimpicos.net/files/plo/PLO_2013_Q3.pdf",
   "solution_pdf_url": "https://olimpicos.net/files/plo/PLO_2013_S3.pdf"
 }

@@ -7,32 +7,77 @@
   "type": "rosetta",
   "difficulty": "Intermediate",
   "source_url": "https://olimpicos.net/naclo/#2008",
-  "round": "Problems",
-  "problem_number": "7",
-  "intro": "( 10 points ) Manam Pile (“Manam Talk”) is a Malayo-Polynesian language spoken on Manam Island off the coast of Papua New Guinea. Manam is one of the most active volcanoes in the world, and during violent eruptions the population must be evacuated to the mainland. A B C N 5,928 ft. Onkau D Mombwa",
+  "intro": "( 10 points )\n\nManam Pile (“Manam Talk”) is a Malayo-Polynesian language spoken on Manam Island off the coast of Papua New Guinea. Manam is one of the most active volcanoes in the world, and during violent eruptions the population must be evacuated to the mainland.\n\nA\n\nB C N\n\n5,928 ft.\n\nOnkau D\n\nMombwa Kulu E\n\nBelow, a Manam islander describes the relative locations of the houses above.",
   "corpus": {
     "sourceLabel": "Manam, I'm Anam",
-    "targetLabel": "English / Gloss",
+    "targetLabel": "Notes",
     "entries": [
       {
         "id": "r-1",
-        "source": "YOUR NAME:",
-        "target": "REGISTRATION #:"
+        "source": "Onkau pera kana auta ieno, Kulu pera kana ilau ieno.",
+        "target": ""
       },
       {
         "id": "r-2",
-        "source": "YOUR NAME:",
-        "target": "REGISTRATION #:"
+        "source": "Mombwa pera kana ata ieno, Kulu pera kana awa ieno.",
+        "target": ""
+      },
+      {
+        "id": "r-3",
+        "source": "Tola pera kana auta ieno, Sala pera kana ilau ieno.",
+        "target": ""
+      },
+      {
+        "id": "r-4",
+        "source": "Sulung pera kana awa ieno, Tola pera kana ata ieno.",
+        "target": ""
+      },
+      {
+        "id": "r-5",
+        "source": "Sala pera kana awa ieno, Mombwa pera kana ata ieno.",
+        "target": ""
+      },
+      {
+        "id": "r-6",
+        "source": "Pita pera kana ilau ieno, Sulung pera kana auta ieno.",
+        "target": ""
+      },
+      {
+        "id": "r-7",
+        "source": "Sala pera kana awa ilau ieno, Onkau pera kana ata auta ieno.",
+        "target": ""
+      },
+      {
+        "id": "r-8",
+        "source": "Butokang pera kana awa auta ieno, Pita pera kana ata ilau ieno.",
+        "target": ""
       }
     ]
   },
   "tasks": [
     {
       "id": "t1",
-      "label": "1",
-      "prompt": "Solve the tasks in the Official Problem PDF and record your rules and translations here."
+      "label": "G1",
+      "prompt": "Onkau’s, Mombwa’s, and Kulu’s houses have already been located on the map above. Who lives in the other five houses? A: __________ B: __________ C: __________ D: __________ E: __________"
+    },
+    {
+      "id": "t2",
+      "label": "G2",
+      "prompt": "Arongo is building his new house in the location marked with an X. In three Manam Pile sentences like the ones on the previous page, describe the location of Arongo’s house in rela- tion to the three closest houses."
+    },
+    {
+      "id": "t3",
+      "label": "G2.1",
+      "prompt": "___________________________________________________________"
+    },
+    {
+      "id": "t4",
+      "label": "G3",
+      "prompt": "Explain your answers to G1 and G2 in the space provided below."
     }
   ],
+  "round": "Problems",
+  "problem_number": "7",
   "pdf_url": "https://olimpicos.net/files/naclo/NACLO_2008_2_Q7.pdf",
   "solution_pdf_url": "https://olimpicos.net/files/naclo/NACLO_2008_2_S7.pdf"
 }

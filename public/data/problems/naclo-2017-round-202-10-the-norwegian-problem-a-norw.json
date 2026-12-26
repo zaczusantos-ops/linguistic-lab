@@ -4,98 +4,73 @@
   "olympiad": "NACLO",
   "year": 2017,
   "language": "Norwegian",
-  "type": "kibuzi",
+  "type": "phonology",
   "difficulty": "Intermediate",
   "source_url": "https://olimpicos.net/naclo/#2017",
-  "round": "Problems",
-  "problem_number": "10",
-  "intro": "Norwegian Problems? (1/3) [5 points] Norwegian is a Germanic language spoken by over 5 million people; it is one of the official languages of Nor- way. Below are some Norwegian sentences and their English translations mixed up. Answer the following questions in the Answer Sheets. J1. Match the correct English translation to its Norwegian counterpart. a.            b.                  c.            d.               e.              f.        g.     h. J2. Nouns in Norwegian can belong to one of three classes: Common (masculine-feminine), Feminine, or Neuter. The class determines how the noun can be used with determiners (words such as “the”, “a”, “an”) and be made plural. The nouns you encountered above are all regular and feature examples of all three clas- ses: Here are some more regular Norwegian nouns and their translations: Norwegian Problems? (2/3)",
+  "intro": "Norwegian Problems? (1/3) [5 points] Norwegian is a Germanic language spoken by over 5 million people; it is one of the official languages of Nor- way. Below are some Norwegian sentences and their English translations mixed up.",
   "corpus": {
-    "sourceLabel": "Norwegian",
-    "targetLabel": "Translations (Scrambled)",
-    "sourceItems": [
+    "formALabel": "Form A",
+    "formBLabel": "Form B",
+    "entries": [
       {
-        "id": "s-1",
-        "text": "i."
+        "id": "p-1",
+        "formA": "a.",
+        "formB": "Bussen stanser her.",
+        "gloss": "(A) A woman has the apple."
       },
       {
-        "id": "s-2",
-        "text": "Norwegian noun"
+        "id": "p-2",
+        "formA": "b.",
+        "formB": "Jeg har en bil.",
+        "gloss": "(B) I have an apple."
       },
       {
-        "id": "s-3",
-        "text": "kvinne"
+        "id": "p-3",
+        "formA": "c.",
+        "formB": "Bilen stanser her.",
+        "gloss": "(C) The bus stops here."
       },
       {
-        "id": "s-4",
-        "text": "bil"
+        "id": "p-4",
+        "formA": "d.",
+        "formB": "Jeg har eplet.",
+        "gloss": "(D) The woman has cars."
       },
       {
-        "id": "s-5",
-        "text": "eple"
+        "id": "p-5",
+        "formA": "e.",
+        "formB": "Jeg har et eple.",
+        "gloss": "(E) The car stops here."
       },
       {
-        "id": "s-6",
-        "text": "Norwegian word"
+        "id": "p-6",
+        "formA": "f.",
+        "formB": "En kvinne har eplet.",
+        "gloss": "(F) I have buses."
       },
       {
-        "id": "s-7",
-        "text": "sko"
+        "id": "p-7",
+        "formA": "g.",
+        "formB": "Kvinna har biler.",
+        "gloss": "(G) The woman has the cars."
       },
       {
-        "id": "s-8",
-        "text": "mann"
+        "id": "p-8",
+        "formA": "h.",
+        "formB": "Kvinna har bilene.",
+        "gloss": "(H) I have the apple."
       },
       {
-        "id": "s-9",
-        "text": "ikke"
-      }
-    ],
-    "targetItems": [
-      {
-        "id": "t-1",
-        "label": "A",
-        "text": "j."
+        "id": "p-9",
+        "formA": "i.",
+        "formB": "Jeg har busser.",
+        "gloss": "(I) The women stop here."
       },
       {
-        "id": "t-2",
-        "label": "B",
-        "text": "Class"
-      },
-      {
-        "id": "t-3",
-        "label": "C",
-        "text": "Feminine"
-      },
-      {
-        "id": "t-4",
-        "label": "D",
-        "text": "Common"
-      },
-      {
-        "id": "t-5",
-        "label": "E",
-        "text": "Neuter"
-      },
-      {
-        "id": "t-6",
-        "label": "F",
-        "text": "English translation"
-      },
-      {
-        "id": "t-7",
-        "label": "G",
-        "text": "shoe"
-      },
-      {
-        "id": "t-8",
-        "label": "H",
-        "text": "man"
-      },
-      {
-        "id": "t-9",
-        "label": "I",
-        "text": "not"
+        "id": "p-10",
+        "formA": "j.",
+        "formB": "Kvinnene stanser her.",
+        "gloss": "(J) I have a car."
       }
     ]
   },
@@ -103,9 +78,76 @@
     {
       "id": "t1",
       "label": "1",
-      "prompt": "Solve the tasks in the Official Problem PDF and record your rules and translations here."
+      "prompt": "Answer the following questions in the Answer Sheets."
+    },
+    {
+      "id": "t2",
+      "label": "J1",
+      "prompt": "Match the correct English translation to its Norwegian counterpart."
+    },
+    {
+      "id": "t3",
+      "label": "J2",
+      "prompt": "Nouns in Norwegian can belong to one of three classes: Common (masculine-feminine), Feminine, or Neuter. The class determines how the noun can be used with determiners (words such as “the”, “a”, “an”) and be made plural. The nouns you encountered above are all regular and feature examples of all three clas- ses: Norwegian noun Class kvinne Feminine bil Common eple Neuter Here are some more regular Norwegian nouns and their translations:"
+    },
+    {
+      "id": "t4",
+      "label": "J2.J",
+      "prompt": "The Norwegian Problem / A Norwegian Problem / Norwegian Problems / The Norwegian Problems? (2/3) Now, translate the following into Norwegian:"
+    },
+    {
+      "id": "t5",
+      "label": "J2.a",
+      "prompt": "The girl stops here."
+    },
+    {
+      "id": "t6",
+      "label": "J2.b",
+      "prompt": "A girl has a hotel."
+    },
+    {
+      "id": "t7",
+      "label": "J2.c",
+      "prompt": "I have the dogs."
+    },
+    {
+      "id": "t8",
+      "label": "J2.d",
+      "prompt": "The girl has dogs. a. b. c. d."
+    },
+    {
+      "id": "t9",
+      "label": "J3",
+      "prompt": "Here is a little more Norwegian vocabulary without any information about the classes the slightly irreg- ular nouns belong to. Norwegian word English translation sko shoe mann man ikke not With what you have learned about Norwegian nouns, translate the following sentences from Norwegian into English:"
+    },
+    {
+      "id": "t10",
+      "label": "J3.a",
+      "prompt": "Mennene har epler."
+    },
+    {
+      "id": "t11",
+      "label": "J3.b",
+      "prompt": "Kvinna har ikke skoene."
+    },
+    {
+      "id": "t12",
+      "label": "J3.c",
+      "prompt": "Jeg har ikke eplene. a. b. c."
+    },
+    {
+      "id": "t13",
+      "label": "J3.J",
+      "prompt": "The Norwegian Problem / A Norwegian Problem / Norwegian Problems / The Norwegian Problems? (3/3)"
+    },
+    {
+      "id": "t14",
+      "label": "J4",
+      "prompt": "Explain your answer."
     }
   ],
+  "round": "Problems",
+  "problem_number": "10",
   "pdf_url": "https://olimpicos.net/files/naclo/NACLO_2017_2_Q10.pdf",
   "solution_pdf_url": "https://olimpicos.net/files/naclo/NACLO_2017_2_S10.pdf"
 }

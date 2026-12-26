@@ -7,8 +7,6 @@
   "type": "numerals",
   "difficulty": "Advanced",
   "source_url": "https://olimpicos.net/plo/#2024",
-  "round": "Senior",
-  "problem_number": "1",
   "intro": "Here are some arithmetic equations in Jowulu1 . All numbers are less than 200. fuulitḛen̰ a = fuuli ta̰abʒei",
   "corpus": {
     "kind": "equations",
@@ -43,18 +41,35 @@
     {
       "id": "t1",
       "label": "1",
-      "prompt": "Assignment 1: (8 marks) Rewrite the equations above with regular (Hindu-Arabic) numerals (like “1 + 1 = 2”). Assignment 2: (6 marks) Write in Jowulu: (a) 78; (b) 185; (c) 25. Assignment 3: (3 marks) Write with regular (Hindu-Arabic) numerals:"
+      "prompt": "(8 marks) Rewrite the equations above with regular (Hindu-Arabic) numerals (like “1 + 1 = 2”)."
     },
     {
       "id": "t2",
-      "label": "a",
-      "prompt": "yaa tontḛe ̰ vabvʊntḛmpʊn"
+      "label": "2",
+      "prompt": "(6 marks) Write in Jowulu: (a) 78; (b) 185; (c) 25."
     },
     {
       "id": "t3",
-      "label": "b",
-      "prompt": "yaa pʃire vata̰a̰ – Animikha Dutta Dhar Problem 2: GaeilGo Doesn’t Go                                                            (20 marks) Everybody and everything in Ireland warmly welcomes visitors. Well, almost everything, as Aalok finds out when he decides to visit; it seems impossible to figure out the pronunciation of Gaeilge2 words from their spelling! Aalok turns to his trusty pronunciation app called “GaeilGo” for help."
+      "label": "3",
+      "prompt": "(3 marks) Write with regular (Hindu-Arabic) numerals:"
+    },
+    {
+      "id": "t4",
+      "label": "3.a",
+      "prompt": "yaa tontḛe ̰ vabvʊntḛmpʊn"
+    },
+    {
+      "id": "t5",
+      "label": "3.b",
+      "prompt": "yaa pʃire vata̰a̰ – Animikha Dutta Dhar"
+    },
+    {
+      "id": "t6",
+      "label": "3.2",
+      "prompt": "GaeilGo Doesn’t Go (20 marks) Everybody and everything in Ireland warmly welcomes visitors. Well, almost everything, as Aalok finds out when he decides to visit; it seems impossible to figure out the pronunciation of Gaeilge2 words from their spelling! Aalok turns to his trusty pronunciation app called “GaeilGo” for help. Given below are some Gaeilge words and their pronunciations. The pronunciations use"
     }
   ],
+  "round": "Senior",
+  "problem_number": "1",
   "pdf_url": "https://olimpicos.net/files/plo/PLO_2024_Q1.pdf"
 }

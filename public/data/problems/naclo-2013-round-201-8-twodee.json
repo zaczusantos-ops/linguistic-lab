@@ -4,122 +4,165 @@
   "olympiad": "NACLO",
   "year": 2013,
   "language": "Twodee",
-  "type": "kibuzi",
+  "type": "rosetta",
   "difficulty": "Intermediate",
   "source_url": "https://olimpicos.net/naclo/#2013",
-  "round": "Problems",
-  "problem_number": "8",
-  "intro": "Do not scan this page\n\nSpoken language is one-dimensional — the words of a sentence are pronounced in some order. Standard writing systems merely record that order. But spoken language is often ambiguous. Written language might be clearer if we used Twodee, a two-dimensional writing system that places words on the cells of a rectangu- lar grid. Here are all the ways to write “Frogs eat flies” in Twodee: Frogs     eat      flies.           Frogs   eat                Frogs                     Frogs flies. Why so many layout options? If a sentence or other phrase consists of two sub-phrases A and B, where A is spoken first, then Twodee lets you write A either to the left of B (as in ordinary writing) or above B. If A or B has multiple words, then it will have sub-phrases of its own. The diagrams below reveal how the four Twodee sentences above were put together.",
+  "intro": "Do not scan this page\n\nSpoken language is one-dimensional — the words of a sentence are pronounced in some order. Standard writing systems merely record that order. But spoken language is often ambiguous. Written language might be clearer if we used Twodee, a two-dimensional writing system that places words on the cells of a rectangu- lar grid. Here are all the ways to write “Frogs eat flies” in Twodee: Frogs     eat      flies.           Frogs   eat                Frogs                     Frogs flies. Why so many layout options? If a sentence or other phrase consists of two sub-phrases A and B, where A is spoken first, then Twodee lets you write A either to the left of B (as in ordinary writing) or above B. If A or B has multiple words, then it will have sub-phrases of its own. The diagrams below reveal how the four Twodee sentences above were put together. Frogs     eat      flies.           Frogs   eat                Frogs                     Frogs flies.",
   "corpus": {
     "sourceLabel": "Twodee",
-    "targetLabel": "Translations (Scrambled)",
-    "sourceItems": [
+    "targetLabel": "English / Gloss",
+    "entries": [
       {
-        "id": "s-1",
-        "text": "The trademarked group"
+        "id": "r-1",
+        "source": "flies.",
+        "target": "eat"
       },
       {
-        "id": "s-2",
-        "text": "Jack ascended the hill"
+        "id": "r-2",
+        "source": "flies.",
+        "target": "eat"
       },
       {
-        "id": "s-3",
-        "text": "The citizens hugged the soldiers"
+        "id": "r-3",
+        "source": "flies.",
+        "target": "eat"
       },
       {
-        "id": "s-4",
-        "text": "Because his sweetheart was rich,"
+        "id": "r-4",
+        "source": "flies.",
+        "target": "eat"
       },
       {
-        "id": "s-5",
-        "text": "Alice used the faulty data"
+        "id": "r-5",
+        "source": "The",
+        "target": "fall"
       },
       {
-        "id": "s-6",
-        "text": "Heavy farmers and heavy cattle"
+        "id": "r-6",
+        "source": "The",
+        "target": "fall"
       },
       {
-        "id": "s-7",
-        "text": "Cattle and heavy farmers"
+        "id": "r-7",
+        "source": "The",
+        "target": "fall"
       },
       {
-        "id": "s-8",
-        "text": "Please add the raisins by shaking them."
-      },
-      {
-        "id": "s-9",
-        "text": "Please get into the raisins and shake"
-      },
-      {
-        "id": "s-10",
-        "text": "If you are going to shake yourself,"
-      },
-      {
-        "id": "s-11",
-        "text": "The hut of the dark magician"
-      },
-      {
-        "id": "s-12",
-        "text": "The dark hut of the magician"
-      },
-      {
-        "id": "s-13",
-        "text": "Out by the hut of the dark"
-      },
-      {
-        "id": "s-14",
-        "text": "The business sold things to the bank"
-      },
-      {
-        "id": "s-15",
-        "text": "The business that was sold to the bank"
-      }
-    ],
-    "targetItems": [
-      {
-        "id": "t-1",
-        "label": "H",
-        "text": "Twodee (1/7) [20 points]"
-      },
-      {
-        "id": "t-2",
-        "label": "H",
-        "text": "Twodee (2/7)"
-      },
-      {
-        "id": "t-3",
-        "label": "H",
-        "text": "Twodee (3/7)"
-      },
-      {
-        "id": "t-4",
-        "label": "H",
-        "text": "Twodee (4/7)"
-      },
-      {
-        "id": "t-5",
-        "label": "H",
-        "text": "Twodee (5/7)"
-      },
-      {
-        "id": "t-6",
-        "label": "H",
-        "text": "Twodee (6/7)"
-      },
-      {
-        "id": "t-7",
-        "label": "H",
-        "text": "Twodee (7/7)"
+        "id": "r-8",
+        "source": "(Spoken order: “The leaves fall each year.”)",
+        "target": "(Spoken order: “The fall leaves each year.”)"
       }
     ]
   },
   "tasks": [
     {
       "id": "t1",
-      "label": "1",
-      "prompt": "Solve the tasks in the Official Problem PDF and record your rules and translations here."
+      "label": "H1",
+      "prompt": "For each Twodee sentence (on the left), use the circles to enter the numbers of all its possible meanings (paraphrased on the right). Some circles may be left blank. Hint: You may find it helpful to identify the sub- phrases of a Twodee sentence by drawing boxes as above. A. Jack and Jill"
+    },
+    {
+      "id": "t2",
+      "label": "H1.1",
+      "prompt": "The trademarked group TM known as “Jack and Jill” went up the hill. ascended the hill. Jack and Jill"
+    },
+    {
+      "id": "t3",
+      "label": "H1.2",
+      "prompt": "Jack ascended the hill TM with his trademarked went up the hill. companion, “Jill.” Jack and Jill TM went up the hill. B. The citizens hugged the and soldiers."
+    },
+    {
+      "id": "t4",
+      "label": "H1.3",
+      "prompt": "The citizens hugged the soldiers cheered and cheered the soldiers. The citizens 4. The citizens hugged each other hugged and cheered the soldiers. and cheered the 5. The citizens hugged the soldiers soldiers. and cheered. C. John didn’t marry his sweetheart"
+    },
+    {
+      "id": "t5",
+      "label": "H1.7",
+      "prompt": "Because his sweetheart was rich, John didn’t marry her. John didn’t marry his sweetheart because she was rich. D. Alice attacked the scientists with the faulty data."
+    },
+    {
+      "id": "t6",
+      "label": "H1.8",
+      "prompt": "Alice used the faulty data to attack the scientists. Alice attacked the with the scientists faulty data. 9. Alice attacked the scientists who had faulty data. Alice attacked the scientists with the faulty data. E."
+    },
+    {
+      "id": "t7",
+      "label": "H1.10",
+      "prompt": "Heavy farmers and heavy cattle Heavy farmers are forbidden are forbidden on this ramp. and on this cattle ramp. 11. Heavy farmers and cattle farmers are forbidden on this ramp. Heavy farmers are forbidden 12. Cattle and heavy farmers are forbidden on this ramp. and on this cattle ramp."
+    },
+    {
+      "id": "t8",
+      "label": "H1.13",
+      "prompt": "Cattle and heavy farmers are on this forbidden ramp. F. Please shake in the raisins."
+    },
+    {
+      "id": "t9",
+      "label": "H1.14",
+      "prompt": "Please add the raisins by shaking them. Please shake in the raisins."
+    },
+    {
+      "id": "t10",
+      "label": "H1.15",
+      "prompt": "Please get into the raisins and shake yourself. Please shake in the raisins."
+    },
+    {
+      "id": "t11",
+      "label": "H1.16",
+      "prompt": "If you are going to shake yourself, please do it in the raisins. Please shake in the raisins. G. I was"
+    },
+    {
+      "id": "t12",
+      "label": "H1.17",
+      "prompt": "The hut of the dark magician spooked out spooked me out. by the dark magician’s"
+    },
+    {
+      "id": "t13",
+      "label": "H1.18",
+      "prompt": "The dark hut of the magician hut. spooked me out."
+    },
+    {
+      "id": "t14",
+      "label": "H1.19",
+      "prompt": "Out by the hut of the dark magician, something spooked me. I was spooked 20. Out by the dark hut of the magician, something spooked me. out by the dark hut. magician’s H. The sold business to the bank"
+    },
+    {
+      "id": "t15",
+      "label": "H1.21",
+      "prompt": "The business sold things to the bank bought from that was bought from the government. the government."
+    },
+    {
+      "id": "t16",
+      "label": "H1.22",
+      "prompt": "The business that was sold to the bank bought things from the government. The bought from business sold the to government. the bank"
+    },
+    {
+      "id": "t17",
+      "label": "H2",
+      "prompt": "In April 2012, an entertainment reporter wrote: “Zooey Deschanel left her husband Death Cab for Cutie frontman Ben Gibbard.” The former husband, Ben Gibbard, was the frontman for a band called “Death Cab for Cutie.” However, an editor for ABC News incorrectly clarified the sentence and published the following: “Deschanel filed for divorce from husband Death Cab, throwing him over for Cutie frontman Ben Gibbard.” (The editor went on to add that “Deschanel and Cab were married for a little more than three years.”)"
+    },
+    {
+      "id": "t18",
+      "label": "H3",
+      "prompt": "Recall that multiple Twodee layouts were possible for “Frogs eat flies.” Here is a completely horizontal Twodee sentence: A computer can count things if told how. An editor is considering alternative arrangements of the words that might make the intended meaning more apparent. How many ways can this sentence be written in Twodee? Consider only ways that preserve the in- tended division into phrases and sub-phrases, for instance:"
+    },
+    {
+      "id": "t19",
+      "label": "H4",
+      "prompt": "Here are some Twodee sentences whose spoken order is not obvious, as in the “leaves fall”/”fall leaves” example. In each case, how many different spoken orders are possible? (We have just used letters to stand for the words, since the particular words don’t affect the answer.) a b c a b c e g e f g i j k i j k"
+    },
+    {
+      "id": "t20",
+      "label": "H4.A",
+      "prompt": "______________ _ B. _______________ a b c d a b c d e f g h e f g h i j k l i j k l m n o p"
+    },
+    {
+      "id": "t21",
+      "label": "H4.C",
+      "prompt": "_______________ D. _______________"
     }
   ],
+  "round": "Problems",
+  "problem_number": "8",
   "pdf_url": "https://olimpicos.net/files/naclo/NACLO_2013_1_Q8.pdf",
   "solution_pdf_url": "https://olimpicos.net/files/naclo/NACLO_2013_1_S8.pdf"
 }

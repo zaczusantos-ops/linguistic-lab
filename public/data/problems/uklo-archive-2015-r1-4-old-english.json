@@ -1,0 +1,87 @@
+{
+  "id": "uklo-archive-2015-r1-4-old-english",
+  "title": "Old English",
+  "olympiad": "UKLO",
+  "year": 2015,
+  "language": "Old English",
+  "type": "rosetta",
+  "difficulty": "Intermediate",
+  "source_url": "https://www.uklo.org/past-exam-papers/",
+  "intro": "Problem 4: Old English English was brought to the British Isles about 1500 years ago by invaders from Northern Germany (the Angles, Saxons and Jutes) and then by more invaders (the Vikings) from Scandinavia. The early version was very different from what we now call ‘English’, and is now called ‘Old English’. As you’ll see, Old English and present-day English are really different languages.\n\nHere are some Old English sentences (where the letter ‘þ’ is pronounced like our ‘th’ and ‘æ’ is like our ‘a’) and their modern translations.\n\nLanguage family: Indo-European, Germanic | Author: Graeme Trousdale | UKLO official level/mean score: Foundation / Intermediate [64% // 78%]",
+  "corpus": {
+    "sourceLabel": "Old English",
+    "targetLabel": "English / Gloss",
+    "entries": [
+      {
+        "id": "r-1",
+        "source": "Old English",
+        "target": "Modern English"
+      },
+      {
+        "id": "r-2",
+        "source": "wit lufodon þæt mægden",
+        "target": "we two loved the girl"
+      },
+      {
+        "id": "r-3",
+        "source": "þæt mægden unc lufode",
+        "target": "the girl loved us two"
+      },
+      {
+        "id": "r-4",
+        "source": "ge lufodon þone cyning",
+        "target": "you all loved the king"
+      },
+      {
+        "id": "r-5",
+        "source": "se cyning inc lufode",
+        "target": "the king loved you two"
+      },
+      {
+        "id": "r-6",
+        "source": "þæt mægden we lufodon",
+        "target": "we all loved the girl"
+      },
+      {
+        "id": "r-7",
+        "source": "we inc lufodon",
+        "target": "we all loved you two"
+      },
+      {
+        "id": "r-8",
+        "source": "wit eow lufodon",
+        "target": "we two loved you all"
+      },
+      {
+        "id": "r-9",
+        "source": "unc lufode se æþeling",
+        "target": "the prince loved us two"
+      },
+      {
+        "id": "r-10",
+        "source": "þæt cild ge lufodon",
+        "target": "you all loved the child"
+      }
+    ]
+  },
+  "tasks": [
+    {
+      "id": "t1",
+      "label": "Q.4.1",
+      "prompt": "Complete the table below. Old English Modern English 1 se cyning eow lufode 2 ge lufodon þæt mægden 3 wit inc lufodon 4 The prince loved the child 5 The child loved the prince 6 We all loved the child 7 The child loved you two"
+    },
+    {
+      "id": "t2",
+      "label": "Q.4.2",
+      "prompt": "Why is the meaning of þæt mægden lufode þæt cild unclear? (Try to use the terms ‘subject’ and ‘object’ in your answer.)"
+    }
+  ],
+  "round": "R1 · Foundation, Intermediate",
+  "problem_number": "4",
+  "pdf_url": "https://www.uklo.org/wp-content/uploads/2022/05/2015_4.-Old-English.pdf",
+  "solution_pdf_url": "https://www.uklo.org/wp-content/uploads/2022/05/2015_4.-Old-English.pdf",
+  "solution": {
+    "notes": "Your name:\n\nThe UK Linguistics Olympiad 2015\n                         Problem 4: Old English – solution (21\n                                                           (21 points)\nQ.4.1. Full score for a perfect answer; 1 less for each error (max 18)\n\n     •   #1-3: 2 points each (max 6)\n     •   #4-7: 3 points each (max 12)\n     •   allow any word order\n\n          Old English                                                    Modern English\n\n 1        se cyning eow lufode                                           The king loved you all\n\n 2        ge lufodon þæt mægden                                          You all loved the girl\n\n 3        wit inc lufodon                                                We two loved you two\n\n 4        se æþeling lufode þæt cild                                     The prince loved the child\n\n 5        þæt cild lufode þone æþeling                                   The child loved the prince\n\n 6        we lufodon þæt cild                                            We all loved the child\n\n 7        þæt cild inc lufode                                            The child loved you two\n\n\nQ.4.2. 3 points for a perfect answer which uses terms correctly and gives all three bits of\ninformation below; 1 point off for each bit omitted. (max 3)\n\n     •   Both þæt mægden and þæt cild could be either subject or object,\n     •   and the word order doesn’t help,\n     •   so it could mean either ‘The girl loved the child’ or ‘The child loved the girl’.\n\n                                              Commentary\nThis problem could be used for a number of points of discussion:\n\n     1. Pronouns. We tend to think of pronouns as being relatively ‘stable’ in language, but this\n        example shows that English speakers used to make use of dual pronouns (i.e. forms that\n        distinguish ‘we two’ from ‘we all’ and ‘you two’ from ‘you all’, which is no longer a feature of\n        the language). This could be extended to talk about changes in other aspects of the\n        pronominal system (e.g. thou vs. ye), including innovations in non-standard dialects (y’all,\n        youse, etc.)\n     2. Case. Notice that ‘the king’ is se cyning when it is used as subject (e.g. The king loved ....) but\n        þone cyning as object (e.g. ... loved the king). This is an example of ‘case’, where se marks\n        the nominative case, used for the subject, and þone the accusative case, used for the object.\n        On the other hand, you also notice that ‘the girl’ is always þæt mægden, whether it is used\n        as subject or object; so case is marked for nouns like ‘king’, but not for those like ‘girl’. In this\n        problem we don’t explore the basis for this contrast, but in fact it is linked to grammatical\n        gender, where (oddly) mægden has neuter gender.\n     3. Word order. The case distinctions in #2 meant that most subjects and objects could be\n        recognised from their form (e.g. se versus þone), whereas in Modern English we use word\n\nYour name:\n\nThe UK Linguistics Olympiad 2015\n      order to distinguish subjects and objects (e.g. John loves Mary means something different\n      from Mary loves John). Consequently, word order is less crucial in Old English for\n      distinguishing subjects and objects, and is much more free. For instance, unc lufode se\n      æþeling is literally ‘us-two loved the prince’.\n   4. Verb morphology. Present day English doesn’t distinguish between singular and plural in the\n      past tense, but Old English did (e.g. –e on verbs which have third person singular subjects,\n…",
+    "answers": {}
+  }
+}

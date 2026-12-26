@@ -7,9 +7,7 @@
   "type": "rosetta",
   "difficulty": "Intermediate",
   "source_url": "https://olimpicos.net/naclo/#2021",
-  "round": "Problems",
-  "problem_number": "14",
-  "intro": "Below are some nouns in Dagaare in their singular, plural, and interrogative forms, as well as their defini- tions. (The interrogative form is used to form questions.) Note that some entries have been left blank. Notes on pronunciation: /i/ is the high front unrounded vowel with advanced tongue root (like English heat). /ɪ/ is the high front unrounded vowel with unadvanced tongue root (like English bit). /e/ is the mid front unrounded vowel with advanced tongue root (like English mate). /ɛ/ is the mid front unrounded vowel with unadvanced tongue root (like English bet). /u/ is the high back rounded vowel with advanced tongue root (like English but). /ʊ/ is the high back rounded vowel with unadvanced tongue root (like English hook). /o/ is the mid back rounded vowel with advanced tongue root (like English yonder). /ɔ/ is the mid back rounded vowel with unadvanced tongue root (like English caught). /a/ is the low front unrounded vowel with unadvanced tongue root (like English mark).",
+  "intro": "Below are some nouns in Dagaare in their singular, plural, and interrogative forms, as well as their defini- tions. (The interrogative form is used to form questions.) Note that some entries have been left blank. Notes on pronunciation: /i/ is the high front unrounded vowel with advanced tongue root (like English heat). /ɪ/ is the high front unrounded vowel with unadvanced tongue root (like English bit). /e/ is the mid front unrounded vowel with advanced tongue root (like English mate). /ɛ/ is the mid front unrounded vowel with unadvanced tongue root (like English bet). /u/ is the high back rounded vowel with advanced tongue root (like English but). /ʊ/ is the high back rounded vowel with unadvanced tongue root (like English hook). /o/ is the mid back rounded vowel with advanced tongue root (like English yonder). /ɔ/ is the mid back rounded vowel with unadvanced tongue root (like English caught). /a/ is the low front unrounded vowel with unadvanced tongue root (like English mark). /ŋ/ is the velar nasal (like English king). /kp/ and /gb/ are consonants.",
   "corpus": {
     "sourceLabel": "Do I Care about Duikers?",
     "targetLabel": "English / Gloss",
@@ -279,10 +277,17 @@
   "tasks": [
     {
       "id": "t1",
-      "label": "1",
-      "prompt": "Solve the tasks in the Official Problem PDF and record your rules and translations here."
+      "label": "N1",
+      "prompt": "Fill in the blanks (a-q) in the table on the previous page."
+    },
+    {
+      "id": "t2",
+      "label": "N2",
+      "prompt": "Describe your observations about Dagaare nouns."
     }
   ],
+  "round": "Problems",
+  "problem_number": "14",
   "pdf_url": "https://olimpicos.net/files/naclo/NACLO_2021_2_Q14.pdf",
   "solution_pdf_url": "https://olimpicos.net/files/naclo/NACLO_2021_2_S14.pdf"
 }

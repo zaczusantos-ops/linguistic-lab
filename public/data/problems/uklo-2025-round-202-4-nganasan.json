@@ -4,127 +4,79 @@
   "olympiad": "UKLO",
   "year": 2025,
   "language": "Nganasan",
-  "type": "phonology",
-  "difficulty": "Intermediate",
-  "source_url": "https://olimpicos.net/uklo/#2025",
-  "round": "Problems",
-  "problem_number": "4",
-  "intro": "Problem 4. Nganasan (20 marks) Nganasan is a Uralic language spoken by the Nganasan people. Traditionally they have been the northernmost people in Eurasia, living in the Taimyr Peninsula, although today only around 470 Nganasan remain there, and fewer still speak the language. Below are some Nganasan words written in a phonetic transcription, with their English transla- tions given in alphabetical order. Note that ð = th in this, d' ≈ j in judge, j = y in yes; č, ń, ŋ, and ʔ are consonants; ə, ü, and ɨ are vowels. Traditional Nganasan mythology includes several ŋuəʔ or gods, such as bəndubtuə ŋuə and ńilɨtɨə ŋuə. The Nganasan people made small wooden idols, some of which would be kept in family homes, and offered them gifts to help please the gods.\n\nQ 4.1 Determine the correct correspondences between the words 1–15 and the words/phrases a–o. Q 4.2 What is the literal translation of the Nganasan word kojküʔmaðəʔ?",
+  "type": "kibuzi",
+  "difficulty": "Olympiad",
+  "source_url": "https://www.uklo.org/past-exam-papers/",
+  "intro": "Problem 4. Nganasan (20 marks) Nganasan is a Uralic language spoken by the Nganasan people. Traditionally they have been the northernmost people in Eurasia, living in the Taimyr Peninsula, although today only around 470 Nganasan remain there, and fewer still speak the language. Below are some Nganasan words written in a phonetic transcription, with their English transla- tions given in alphabetical order. Note that ð = th in this, d' ≈ j in judge, j = y in yes; č, ń, ŋ, and ʔ are consonants; ə, ü, and ɨ are vowels. Traditional Nganasan mythology includes several ŋuəʔ or gods, such as bəndubtuə ŋuə and ńilɨtɨə ŋuə. The Nganasan people made small wooden idols, some of which would be kept in family homes, and offered them gifts to help please the gods.\n\nLanguage family: Uralic | Author: Simi Hellsten | UKLO official level/mean score: Round 2 [20%]",
   "corpus": {
-    "formALabel": "Form A",
-    "formBLabel": "Form B",
-    "entries": [
-      {
-        "id": "p-1",
-        "formA": "bad'ačimi",
-        "formB": "a.",
-        "gloss": "aeroplane"
-      },
-      {
-        "id": "p-2",
-        "formA": "bad'aʔbəbə",
-        "formB": "b.",
-        "gloss": "boat"
-      },
-      {
-        "id": "p-3",
-        "formA": "čimiʔ",
-        "formB": "c.",
-        "gloss": "branches"
-      },
-      {
-        "id": "p-4",
-        "formA": "d'üðübad'aʔ",
-        "formB": "d.",
-        "gloss": "churches"
-      },
-      {
-        "id": "p-5",
-        "formA": "d'üəbəbə",
-        "formB": "e.",
-        "gloss": "earring"
-      },
-      {
-        "id": "p-6",
-        "formA": "d'ütü",
-        "formB": "f.",
-        "gloss": "gunpowder sack"
-      },
-      {
-        "id": "p-7",
-        "formA": "huaad'ütüʔ",
-        "formB": "g.",
-        "gloss": "hand"
-      },
-      {
-        "id": "p-8",
-        "formA": "kojkəʔ",
-        "formB": "h.",
-        "gloss": "hook"
-      },
-      {
-        "id": "p-9",
-        "formA": "kojküʔmaðəʔ",
-        "formB": "i.",
-        "gloss": "idols"
-      },
-      {
-        "id": "p-10",
-        "formA": "koubasa",
-        "formB": "j.",
-        "gloss": "purse"
-      },
-      {
-        "id": "p-11",
-        "formA": "maðəʔ",
-        "formB": "k.",
-        "gloss": "rings (for your fingers)"
-      },
-      {
-        "id": "p-12",
-        "formA": "ŋənduj",
-        "formB": "l.",
-        "gloss": "steamboats"
-      },
-      {
-        "id": "p-13",
-        "formA": "təiriəŋənduj",
-        "formB": "m.",
-        "gloss": "stove"
-      },
-      {
-        "id": "p-14",
-        "formA": "tuuŋəntuʔ",
-        "formB": "n.",
-        "gloss": "teeth"
-      },
-      {
-        "id": "p-15",
-        "formA": "tuusan",
-        "formB": "o.",
-        "gloss": "tents"
-      },
-      {
-        "id": "p-16",
-        "formA": "16. bəbəʔ",
-        "formB": "17. kojkə",
-        "gloss": "18. kouʔ"
-      },
-      {
-        "id": "p-17",
-        "formA": "19. boats",
-        "formB": "20. fires",
-        "gloss": "21. (piece of) metal"
-      }
-    ]
+    "sourceLabel": "Nganasan",
+    "targetLabel": "Translations (Scrambled)",
+    "sourceItems": [],
+    "targetItems": []
   },
   "tasks": [
     {
       "id": "t1",
-      "label": "1",
-      "prompt": "Solve the tasks in the Official Problem PDF and record your rules and translations here."
+      "label": "Q4.1",
+      "prompt": "Determine the correct correspondences between the words 1–15 and the words/phrases a–o."
+    },
+    {
+      "id": "t2",
+      "label": "Q4.2",
+      "prompt": "What is the literal translation of the Nganasan word kojküʔmaðəʔ?"
+    },
+    {
+      "id": "t3",
+      "label": "Q4.3",
+      "prompt": "Translate into English:"
+    },
+    {
+      "id": "t4",
+      "label": "Q4.3.16",
+      "prompt": "bəbəʔ"
+    },
+    {
+      "id": "t5",
+      "label": "Q4.3.17",
+      "prompt": "kojkə"
+    },
+    {
+      "id": "t6",
+      "label": "Q4.3.18",
+      "prompt": "kouʔ"
+    },
+    {
+      "id": "t7",
+      "label": "Q4.4",
+      "prompt": "Translate into Nganasan:"
+    },
+    {
+      "id": "t8",
+      "label": "Q4.4.19",
+      "prompt": "boats"
+    },
+    {
+      "id": "t9",
+      "label": "Q4.4.20",
+      "prompt": "fires"
+    },
+    {
+      "id": "t10",
+      "label": "Q4.4.21",
+      "prompt": "(piece of) metal"
+    },
+    {
+      "id": "t11",
+      "label": "Q4.5",
+      "prompt": "Suggest a Nganasan translation of the phrase forest fire."
     }
   ],
-  "pdf_url": "https://olimpicos.net/files/uklo/UKLO_2025_2_Q4.pdf",
-  "solution_pdf_url": "https://olimpicos.net/files/uklo/UKLO_2025_2_S4.pdf"
+  "round": "R2 · Round 2",
+  "problem_number": "4",
+  "pdf_url": "https://www.uklo.org/wp-content/uploads/2025/04/2025_R2_4-Nganasan.pdf",
+  "solution_pdf_url": "https://olimpicos.net/files/uklo/UKLO_2025_2_S4.pdf",
+  "solution": {
+    "notes": "2025 – Round 2\n\n Problem 4. Nganasan Answers\n     For Q4.1 write the corresponding letter under each item.\n    1.    2.   3.     4.     5.    6.     7.    8.    9.    10.       11.      12.     13.   14.     15.\n\n    h      j        n         k   f   g      c       i   d      e      o        b       a     l      m\n\n\n   4.2   tents of/for idols\n\n\n\n   4.3   16. bags                         17. idol                          18. ears\n\n\n\n   4.4   19. ŋəntuʔ                       20. tuuʔ                          21. basa\n\n\n\n   4.5   huaaʔtuj. [See below]\n\n\n\nQ 4.1 Max 15. 1 pt for each correct correspondence.\n\nQ 4.2 Max 2. 2 pts for a correct answer. Insist on correct pluralisation, but otherwise allow any\n      reasonable answer.\n\nQ 4.3 Max 6. 2 pts for each correct answer. For 16, accept cases, places, etc.\n\nQ 4.4 Max 6. 2 pts for each correct answer.\n\nQ 4.5 Max 3. 3 pts for any answer that begins huaaʔt-. Ignore the end of the word.\n\n2025 – Round 2\n\nProblem 4. Nganasan Commentary\n   Compound order is MODIFIER – HEAD.\n   Each noun has three possible root forms (S1 , S2 , S3 ) which often coincide, or may differ by conso-\nnant gradation (here, only between s > d’, t > ð, nd > nt, and j > ∅) or vowel mutation/lengthening.\nNote that it is not really possible from the data given to conclude that the MODIFIER-PLURAL\nform is also S3 , but it is also not required for the tasks.\n\n                                                      SG    PL\n                                          HEAD        S1   S2 –ʔ\n                                       MODIFIER       S3   S3 –ʔ\n\n   The following words appear in multiple forms.\n\n                                              S1        S2       S3\n                                    ear               kou\n                                    idol         kojkə         kojkü\n                                   metal    basa           bad’a\n                                   hand     d’ütü          d’üðü\n                                   tooth         čimi\n                                   boat    ŋənduj ŋəntu\n                                    fire     tuj       tuu",
+    "answers": {}
+  }
 }

@@ -7,9 +7,7 @@
   "type": "rosetta",
   "difficulty": "Advanced",
   "source_url": "https://olimpicos.net/plo/#2018",
-  "round": "Senior",
-  "problem_number": "6",
-  "intro": "Problem designed by Monojit Choudhury Computers can “compute” mathematical functions that take numbers as input and give numbers as output. Therefore, in order to make computers understand and process human language, it is useful to represent words in terms of numbers. Computer scientists have come up with sophisticated techniques that encode words as “vectors”, i.e., a sequence of numbers. These are called word embeddings. It might be easier to think of word embedding as a mapping of words to points in an n-dimensional space. Let us assume that n = 2, i.e., words are mapped to points in a two-dimensional plane. The diagram in the left shows hypothetical word embeddings for 6 English words. As you can see in this example, words which have similar meanings or are used in",
+  "intro": "Problem designed by Monojit Choudhury Computers can “compute” mathematical functions that take numbers as input and give numbers as output. Therefore, in order to make computers understand and process human language, it is useful to represent words in terms of numbers. Computer scientists have come up with sophisticated techniques that encode words as “vectors”, i.e., a sequence of numbers. These are called word embeddings. It might be easier to think of word embedding as a mapping of words to points in an n-dimensional space. Let us assume that n = 2, i.e., words are mapped to points in a two-dimensional plane. The diagram in the left shows hypothetical word embeddings for 6 English words. As you can see in this example, words which have similar meanings or are used in similar context have word embeddings which are close to each other, i.e., the",
   "corpus": {
     "sourceLabel": "Word Embeddings",
     "targetLabel": "English / Gloss",
@@ -120,9 +118,11 @@
     {
       "id": "t3",
       "label": "3",
-      "prompt": "[Answer Booklet]: Give the English translation of the following Santali word. Notes: Santali is a language in the Munda subfamily of Austroasiatic languages. It is spoken by around 6.2 million people in India, Bangladesh, Bhutan and Nepal. Most of its speakers live in India, in the states of Jharkhand, Bihar, Odisha, Tripura, Mizoram, Assam and West Bengal. Since Santali did not have a script, it was written using the Roman script or the Eastern Nagari (Bangla) script. However, none of the exist"
+      "prompt": "[Answer Booklet]: Give the English translation of the following Santali word."
     }
   ],
+  "round": "Senior",
+  "problem_number": "6",
   "pdf_url": "https://olimpicos.net/files/plo/PLO_2018_Q6.pdf",
   "solution_pdf_url": "https://olimpicos.net/files/plo/PLO_2018_S6.pdf"
 }

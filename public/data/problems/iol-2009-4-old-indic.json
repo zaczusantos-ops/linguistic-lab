@@ -7,8 +7,6 @@
   "type": "rosetta",
   "difficulty": "Olympiad",
   "source_url": "https://olimpicos.net/iol/#2009",
-  "round": "Individual Contest",
-  "problem_number": "4",
   "intro": "—Ivan Derzhanski, Maria Cydzik\n\nProblem #4 (20 points). Given are Old Indic word stems which are thought to preserve the most ancient (Indo-European) position of the stress. They are divided into root and suffix by a hyphen. The stressed vowel bears the mark ´ ␣. vadh-á-     deadly weapon                 vádh-ri-      castrated            bhŕ.m-i-     mobile sād-á-     sitting on horseback          dhū-má-      smoke                kr.s.-í-      tillage ´-ma-",
   "corpus": {
     "sourceLabel": "Old Indic",
@@ -90,99 +88,11 @@
     {
       "id": "t2",
       "label": "b",
-      "prompt": "Indicate the stress of the word stems given below: mr.dh-ra-     foe      tan-ti-     cord          svap-na-      sleep          abh-ra-      cloud phe-na-       foam     bhār-a-    burden        bhū-mi-      earth, soil    ghan-a-      killing stu-ti-       praise   dū-ta-     messenger     ghar-ma-      heat           ghr.s.-vi-   exuberant ! ! h indicates that the preceding consonant is aspirated (pronounced with a puff of air); n"
-    },
-    {
-      "id": "t3",
-      "label": "1",
-      "prompt": "nimitztlazohtla                                  I love you"
-    },
-    {
-      "id": "t4",
-      "label": "2",
-      "prompt": "tikmaka in āmoxtli                              you give the book to him"
-    },
-    {
-      "id": "t5",
-      "label": "3",
-      "prompt": "nitlahtoa                                        I say something"
-    },
-    {
-      "id": "t6",
-      "label": "4",
-      "prompt": "kātlı̄tia in kuauhxı̄nki in pochtekatl          the merchant makes the carpenter drink; the carpenter makes the merchant drink"
-    },
-    {
-      "id": "t7",
-      "label": "5",
-      "prompt": "titzāhtzi                                       you shout"
-    },
-    {
-      "id": "t8",
-      "label": "6",
-      "prompt": "niki in ātōlli                                 I drink the atole"
-    },
-    {
-      "id": "t9",
-      "label": "7",
-      "prompt": "tikuı̄ka                                         you sing"
-    },
-    {
-      "id": "t10",
-      "label": "8",
-      "prompt": "tinēchtlakāhuilia                              you leave something for me"
-    },
-    {
-      "id": "t11",
-      "label": "9",
-      "prompt": "kochi in tı̄zı̄tl                                the healer sleeps"
-    },
-    {
-      "id": "t12",
-      "label": "10",
-      "prompt": "niknekiltia in kuauhxı̄nki in āmoxtli           I make the carpenter want the book"
-    },
-    {
-      "id": "t13",
-      "label": "11",
-      "prompt": "mitztēhuı̄tekilia                               he beats you for somebody; he beats somebody for you"
-    },
-    {
-      "id": "t14",
-      "label": "12",
-      "prompt": "kēhua in kikatl                                 sings the song"
-    },
-    {
-      "id": "t15",
-      "label": "13",
-      "prompt": "niktlalhuia in zihuātl                          I say something to the woman"
-    },
-    {
-      "id": "t16",
-      "label": "14",
-      "prompt": "tiktēkāhualtia in oktli                        you make somebody leave the wine"
-    },
-    {
-      "id": "t17",
-      "label": "15",
-      "prompt": "ātli                                            he drinks"
-    },
-    {
-      "id": "t18",
-      "label": "16",
-      "prompt": "tlachı̄hua in pochtekatl                         the merchant prepares something"
-    },
-    {
-      "id": "t19",
-      "label": "17",
-      "prompt": "tēhuetzı̄tia in zihuātl                        the woman makes somebody fall"
-    },
-    {
-      "id": "t20",
-      "label": "a",
-      "prompt": "Translate into English in all possible ways:"
+      "prompt": "Indicate the stress of the word stems given below: mr.dh-ra- foe tan-ti- cord svap-na- sleep abh-ra- cloud phe-na- foam bhār-a- burden bhū-mi- earth, soil ghan-a- killing stu-ti- praise dū-ta- messenger ghar-ma- heat ghr.s.-vi- exuberant"
     }
   ],
+  "round": "Individual Contest",
+  "problem_number": "4",
   "pdf_url": "https://olimpicos.net/files/iol/IOL_2009_Q1-5.pdf",
   "solution_pdf_url": "https://olimpicos.net/files/iol/IOL_2009_S1-5.pdf"
 }

@@ -7,9 +7,7 @@
   "type": "rosetta",
   "difficulty": "Intermediate",
   "source_url": "https://olimpicos.net/naclo/#2017",
-  "round": "Problems",
-  "problem_number": "13",
-  "intro": "Māori is an Austronesian language spoken in New Zealand by 150,000 people. Here are some sentences in Māori and their English translations. Emphatic phrases in English are pronounced with extra stress. A sen- tence like ‘Bob (emphatic) drank the water’ means the same as ‘It was Bob who drank the water.’ Answer these questions in the Answer Sheets. M1. Translate into English. a. Ka haere rātou ki tātahi. b. Kua patu au i te pōro. c. I hangaia te whare e Bob. d. Nā te tama te kōtiro i kōrero. e. Mā te pūru ngā tama e whai. f. Kāore au i haere ki te marae. a.",
+  "intro": "Māori is an Austronesian language spoken in New Zealand by 150,000 people. Here are some sentences in Māori and their English translations. Emphatic phrases in English are pronounced with extra stress. A sen- tence like ‘Bob (emphatic) drank the water’ means the same as ‘It was Bob who drank the water.’ Answer these questions in the Answer Sheets.",
   "corpus": {
     "sourceLabel": "Linguistics Problem",
     "targetLabel": "English / Gloss",
@@ -89,10 +87,82 @@
   "tasks": [
     {
       "id": "t1",
-      "label": "1",
-      "prompt": "Solve the tasks in the Official Problem PDF and record your rules and translations here."
+      "label": "M1",
+      "prompt": "Translate into English."
+    },
+    {
+      "id": "t2",
+      "label": "M1.a",
+      "prompt": "Ka haere rātou ki tātahi."
+    },
+    {
+      "id": "t3",
+      "label": "M1.b",
+      "prompt": "Kua patu au i te pōro."
+    },
+    {
+      "id": "t4",
+      "label": "M1.c",
+      "prompt": "I hangaia te whare e Bob."
+    },
+    {
+      "id": "t5",
+      "label": "M1.d",
+      "prompt": "Nā te tama te kōtiro i kōrero."
+    },
+    {
+      "id": "t6",
+      "label": "M1.e",
+      "prompt": "Mā te pūru ngā tama e whai."
+    },
+    {
+      "id": "t7",
+      "label": "M1.f",
+      "prompt": "Kāore au i haere ki te marae. a. b. c. d. e. f."
+    },
+    {
+      "id": "t8",
+      "label": "M2",
+      "prompt": "Translate into Māori."
+    },
+    {
+      "id": "t9",
+      "label": "M2.a",
+      "prompt": "They have slept at the meeting."
+    },
+    {
+      "id": "t10",
+      "label": "M2.b",
+      "prompt": "You will go to the Great Wall of China."
+    },
+    {
+      "id": "t11",
+      "label": "M2.c",
+      "prompt": "I will not sleep at the beach."
+    },
+    {
+      "id": "t12",
+      "label": "M2.d",
+      "prompt": "The bull has been washed by you."
+    },
+    {
+      "id": "t13",
+      "label": "M2.e",
+      "prompt": "The boy (emphatic) did the work."
+    },
+    {
+      "id": "t14",
+      "label": "M2.f",
+      "prompt": "The woman went to the house. a. b. c. d. e. f."
+    },
+    {
+      "id": "t15",
+      "label": "M3",
+      "prompt": "Explain your answer."
     }
   ],
+  "round": "Problems",
+  "problem_number": "13",
   "pdf_url": "https://olimpicos.net/files/naclo/NACLO_2017_2_Q13.pdf",
   "solution_pdf_url": "https://olimpicos.net/files/naclo/NACLO_2017_2_S13.pdf"
 }

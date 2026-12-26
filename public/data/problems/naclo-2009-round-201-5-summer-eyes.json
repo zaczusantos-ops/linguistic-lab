@@ -7,67 +7,31 @@
   "type": "rosetta",
   "difficulty": "Intermediate",
   "source_url": "https://olimpicos.net/naclo/#2009",
-  "round": "Problems",
-  "problem_number": "5",
-  "intro": "(25 points) Below are two news stories, each of which has had three sentences automatically se- lected as a summary by a computer, based on a number of criteria. The criteria are the same for each story. Within each story, some scores may depend on other sentences. Below each story, a change has been proposed to one of the sentences. E1. Rescore the sentences after the change, using the same criteria: in each score box, either write the appropriate new score if it's different from the old one, or LEAVE IT BLANK IF IT WOULD BE UNCHANGED. For instance, a correctly formatted (but wrong) possible answer for the first sentence is: 1       X 3.4     0     1       4      0     -1    7.4     Taiwan authorities say a powerful earthquake has struck the southeastern part of the island. E2. For each story, put the symbol X in exactly three of the boxes in the first column,",
+  "intro": "(25 points)\n\nBelow are two news stories, each of which has had three sentences automatically se- lected as a summary by a computer, based on a number of criteria. The criteria are the same for each story. Within each story, some scores may depend on other sentences. Below each story, a change has been proposed to one of the sentences.",
   "corpus": {
     "sourceLabel": "Summer Eyes",
-    "targetLabel": "English / Gloss",
-    "entries": [
-      {
-        "id": "r-1",
-        "source": "YOUR NAME:",
-        "target": "REGISTRATION #:"
-      },
-      {
-        "id": "r-2",
-        "source": "Sentence",
-        "target": "Criteria"
-      },
-      {
-        "id": "r-3",
-        "source": "Total",
-        "target": "Sentence"
-      },
-      {
-        "id": "r-4",
-        "source": "Number",
-        "target": "score"
-      },
-      {
-        "id": "r-5",
-        "source": "YOUR NAME:",
-        "target": "REGISTRATION #:"
-      },
-      {
-        "id": "r-6",
-        "source": "Sentence",
-        "target": "Criteria"
-      },
-      {
-        "id": "r-7",
-        "source": "Total",
-        "target": "Sentence"
-      },
-      {
-        "id": "r-8",
-        "source": "Number",
-        "target": "score"
-      },
-      {
-        "id": "r-9",
-        "source": "3",
-        "target": "ting several cars ablaze, Reuters reported."
-      }
-    ]
+    "targetLabel": "English / Notes",
+    "entries": []
   },
   "tasks": [
     {
       "id": "t1",
-      "label": "1",
-      "prompt": "Solve the tasks in the Official Problem PDF and record your rules and translations here."
+      "label": "E1",
+      "prompt": "Rescore the sentences after the change, using the same criteria: in each score box, either write the appropriate new score if it's different from the old one, or LEAVE IT BLANK IF IT WOULD BE UNCHANGED. For instance, a correctly formatted (but wrong) possible answer for the first sentence is: 1 X 3.4 0 1 4 0 -1 7.4 Taiwan authorities say a powerful earthquake has struck the southeastern part of the island. 1.7 3 -1 2 0.7"
+    },
+    {
+      "id": "t2",
+      "label": "E2",
+      "prompt": "For each story, put the symbol X in exactly three of the boxes in the first column, the ones corresponding to the sentences in the new summary."
+    },
+    {
+      "id": "t3",
+      "label": "E3",
+      "prompt": "Give the added sentence in the second story scores according to the same criteria. Story 1 input: Powerful earthquake strikes Taiwan Sentence Criteria Total Sentence Number score 1st 2nd 3rd 4th 5th 6th 1 X 3.4 0 1 4 0 -1 7.4 Taiwan authorities say a powerful earthquake has struck the southeastern part of the island. 2 2.3 0 0 0 0 -1 1.3 There were no immediate reports of damages or injuries from the"
     }
   ],
+  "round": "Problems",
+  "problem_number": "5",
   "pdf_url": "https://olimpicos.net/files/naclo/NACLO_2009_1_Q5.pdf",
   "solution_pdf_url": "https://olimpicos.net/files/naclo/NACLO_2009_1_S5.pdf"
 }

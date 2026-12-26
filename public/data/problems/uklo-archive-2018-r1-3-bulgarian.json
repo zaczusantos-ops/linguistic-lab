@@ -1,0 +1,37 @@
+{
+  "id": "uklo-archive-2018-r1-3-bulgarian",
+  "title": "Bulgarian",
+  "olympiad": "UKLO",
+  "year": 2018,
+  "language": "Bulgarian",
+  "type": "kibuzi",
+  "difficulty": "Foundation",
+  "source_url": "https://www.uklo.org/past-exam-papers/",
+  "intro": "Problem 3. Finding your way in Sofia (10 marks) Sofia, the capital of Bulgaria, has a very handy metro underground. However, the metro map you have is written in the Cyrillic alphabet used to write Bulgarian; fortunately, your Bulgarian friend has transliterated two of the station names on this map. Here it is:\n\nLanguage family: Indo-European, Balto-Slavic | Author: Babette Verhoeven | UKLO official level/mean score: Breakthrough / Foundation [36% // 34%]",
+  "corpus": {
+    "sourceLabel": "Bulgarian",
+    "targetLabel": "Translations (Scrambled)",
+    "sourceItems": [],
+    "targetItems": []
+  },
+  "tasks": [
+    {
+      "id": "t1",
+      "label": "Q3",
+      "prompt": "1. Here is the Bulgarian alphabet as displayed on a standard keyboard, with some English equivalents below the Bulgarian letters. Fill in as many of the missing English letters as you can by filling the cells marked with ‘?’. (‘Zh’ is the official equivalent of the ‘s’ sound in treasure.) Уу Ее Ии Шш Щщ Кк Сс Дд Зз Цц ? ? i sh sht ? ? ? ? ?"
+    },
+    {
+      "id": "t2",
+      "label": "Q.3.2",
+      "prompt": "On the map, find the Bulgarian words for the following English or French words and write the Bulgarian words in the table using the Bulgarian script: academic Alexander business central chaussée (pronounced show-say, meaning road) Constantine European gare (station) James Louise Mary park Sophia stadium university"
+    }
+  ],
+  "round": "R1 · Breakthrough, Foundation",
+  "problem_number": "3",
+  "pdf_url": "https://www.uklo.org/wp-content/uploads/2022/05/2018_3-Bulgarian.pdf",
+  "solution_pdf_url": "https://www.uklo.org/wp-content/uploads/2022/05/2018_3-Bulgarian.pdf",
+  "solution": {
+    "notes": "Your name:\n\nThe UK Linguistics Olympiad 2018\nSolution and marking.\nErrors:\n\n                 Q.3.2: The word for ‘gare (station)’ is гoра [not: гaра].\n\nScoring (max 45)\n\n         Q.3.1. 1 point for each correct cell (max 15)\n         Q.3.2. 2 points for each correct answer (max 30)\n              o 1 point for a single letter wrong\n         Be generous towards early attempts at Bulgarian script!\n              o Ignore upper/lower case differences in English or Bulgarian\n\nQ.3.1\n\n              Уу         Ее        Ии        Шш       Щщ        Кк        Сс   Дд   Зз   Цц\n\n              u          e         i         sh       sht       k         s    d    z    ts\n\n Ьь           Яя         Аа        Оо        Жж       Гг        Тт        Нн   Вв   Мм   Чч\n\n\n a            ya         a         o         zh       g         t         n    v    m    ch\n\n              Юю         Йй        Ъъ                 Фф        Хх        Пп   Рр   Лл   Бб\n\n              yu         y         a or e             f         h         p    r    l    b\n\n\n\nQ.3.2 On the map, find the Bulgarian words for the following English or French words:\n\n academic                              Академик\n Alexander                             Александър\n business                              Бизнес\n central                               Централна\n chaussée (pronounced                  шосе\n show-say, meaning road)\n Constantine                           Константин\n European                              Европейски\n gare (station)                        гoра or гaра\n James                                 Джеймс\n Louise                                Луиза\n Mary                                  Мария\n park                                  парк\n Sophia                                София\n stadium                               Стадион\n university                            университет\n\nYour name:\n\nThe UK Linguistics Olympiad 2018\n\n\nCommentary\nThe only twist to this problem is that competitors need to solve Q.2 before they can complete Q.1,\nsince some of the missing letters are to be found in the English/French words.",
+    "answers": {}
+  }
+}

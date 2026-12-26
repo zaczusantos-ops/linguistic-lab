@@ -7,42 +7,31 @@
   "type": "rosetta",
   "difficulty": "Intermediate",
   "source_url": "https://olimpicos.net/naclo/#2011",
-  "round": "Problems",
-  "problem_number": "1",
-  "intro": "(10 points) Machine translation (MT) systems can be used to translate texts into English (for example, from the Web) that you could otherwise not read at all. MT usually does a pretty good job, except that sometimes the text contains unexpected words. This may come down to the problem of “word sense selection”: the source- language text may contain words which have multiple meanings, and the MT system has chosen the wrong one. In the text below, the effect of this has been simulated: we have taken an ordinary English text and replaced a number of individual words with alternative words which share a meaning with the original word, but which are not correct in this context. For example, in the first line, we have “angry-legged” instead of “cross- legged”. Annie Jones sat angry-legged on her Uncle John's facade porch; cross",
+  "intro": "(10 points)\n\nMachine translation (MT) systems can be used to translate texts into English (for example, from the Web) that you could otherwise not read at all. MT usually does a pretty good job, except that sometimes the text contains unexpected words. This may come down to the problem of “word sense selection”: the source- language text may contain words which have multiple meanings, and the MT system has chosen the wrong one.\n\nIn the text below, the effect of this has been simulated: we have taken an ordinary English text and replaced a number of individual words with alternative words which share a meaning with the original word, but which are not correct in this context. For example, in the first line, we have “angry-legged” instead of “cross- legged”.\n\nAnnie Jones sat angry-legged on her Uncle John's facade porch; cross her favorite rag doll clutched under one supply. The deceased afternoon\n\nsun polished through the departs of the giant oak tree, casting its\n\nflickering ignite on the cabin. This entranced the child and she sat with\n\nher confront changed upward, as if hypnotized. A stabilize hum of\n\nconversation flowed from inside of the cabin.\n\n\"Ellen, I'm really happy that you arrived to church with us today.\n\nWhy don't you spend the night here? It's buying awfully deceased and it\n\nwill be dark ahead you construct it house.\"\n\n\"I'll be thin Sally,\" replied Annie's mother. \"Anyhow, you know how\n\nSteve is about his supper. I departed plenty for him and the boys on the\n\nsupport of the stove, but he'll want Annie and me house.”",
   "corpus": {
     "sourceLabel": "Running on MT",
-    "targetLabel": "English / Gloss",
-    "entries": [
-      {
-        "id": "r-1",
-        "source": "YOUR NAME:",
-        "target": "REGISTRATION #:"
-      },
-      {
-        "id": "r-2",
-        "source": "YOUR NAME:",
-        "target": "REGISTRATION #:"
-      },
-      {
-        "id": "r-3",
-        "source": "Incorrect word",
-        "target": "Correct replacement"
-      },
-      {
-        "id": "r-4",
-        "source": "angry",
-        "target": "cross"
-      }
-    ]
+    "targetLabel": "English / Notes",
+    "entries": []
   },
   "tasks": [
     {
       "id": "t1",
-      "label": "1",
-      "prompt": "Solve the tasks in the Official Problem PDF and record your rules and translations here."
+      "label": "A1",
+      "prompt": "Your job is to find each incorrect word in the text above, and then in the table on the next page"
+    },
+    {
+      "id": "t2",
+      "label": "2",
+      "prompt": "write the incorrect word and its correct replacement. None of the words are just synonyms (e.g., in line 2, “clutched” could be replaced by “held”, but it’s not necessary: “clutched” makes good sense here). And in every case, you have to replace one word by another (single) word. But beware: the mistaken word does not always match the intended word’s part-of-speech (e.g., a noun may be replaced by an adjective, an adjective by an adverb, etc.). There are 20 examples to find (including the one we"
+    },
+    {
+      "id": "t3",
+      "label": "A1.1",
+      "prompt": "angry cross 2. 3. 4. 5. 6. 7. 8. 9. 10. 11. 12. 13. 14. 15. 16. 17. 18. 19. 20."
     }
   ],
+  "round": "Problems",
+  "problem_number": "1",
   "pdf_url": "https://olimpicos.net/files/naclo/NACLO_2011_1_Q1.pdf",
   "solution_pdf_url": "https://olimpicos.net/files/naclo/NACLO_2011_1_S1.pdf"
 }

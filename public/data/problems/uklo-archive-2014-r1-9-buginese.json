@@ -1,0 +1,215 @@
+{
+  "id": "uklo-archive-2014-r1-9-buginese",
+  "title": "Buginese",
+  "olympiad": "UKLO",
+  "year": 2014,
+  "language": "Buginese",
+  "type": "kibuzi",
+  "difficulty": "Advanced",
+  "source_url": "https://www.uklo.org/past-exam-papers/",
+  "intro": "2014\n\nBuginese is a language of the southern region of Sulawesi, the third largest island of Indonesia. It is written using a script called Lontara. The script's name comes from the Malay word for palm, lontar. The long, thin leaves of the palm were once used to create scroll-like manuscripts. What you see below is a passage from the epic Indonesian creation myth Sureq Galigo, written in Buginese using the Lontara script. The same passage: English translation There is no one to call the gods Lord, or to offer praise to the underworld. Why Lord don't you have one of your children descend, and incarnate him on the earth; do not leave the world empty and the earth uninhabited. You are not a god, Lord, if there are\n\nLanguage family: Austronesian, Malayo-Polynesian | Author: Chelsea Voss | UKLO official level/mean score: Advanced_ [25%]",
+  "corpus": {
+    "sourceLabel": "Buginese",
+    "targetLabel": "Translations (Scrambled)",
+    "sourceItems": [
+      {
+        "id": "s-1",
+        "text": "a."
+      },
+      {
+        "id": "s-2",
+        "text": "b."
+      },
+      {
+        "id": "s-3",
+        "text": "c."
+      },
+      {
+        "id": "s-4",
+        "text": "d."
+      },
+      {
+        "id": "s-5",
+        "text": "e."
+      },
+      {
+        "id": "s-6",
+        "text": "f."
+      },
+      {
+        "id": "s-7",
+        "text": "g."
+      },
+      {
+        "id": "s-8",
+        "text": "h."
+      },
+      {
+        "id": "s-9",
+        "text": "i."
+      },
+      {
+        "id": "s-10",
+        "text": "j."
+      }
+    ],
+    "targetItems": [
+      {
+        "id": "t-1",
+        "label": "A",
+        "text": "ajaq naonro lobbang linoé"
+      },
+      {
+        "id": "t-2",
+        "label": "B",
+        "text": "lé namasuaq mua na sia"
+      },
+      {
+        "id": "t-3",
+        "label": "C",
+        "text": "makkatajangeng ri atawareng."
+      },
+      {
+        "id": "t-4",
+        "label": "D",
+        "text": "mappaleq wali ri pérétiwi."
+      },
+      {
+        "id": "t-5",
+        "label": "E",
+        "text": "mattampa puang lé ri batara,"
+      },
+      {
+        "id": "t-6",
+        "label": "F",
+        "text": "mattampa puang lé ri batara."
+      },
+      {
+        "id": "t-7",
+        "label": "G",
+        "text": "ri awa langiq, lé ri ménéqna pérétiwié,"
+      },
+      {
+        "id": "t-8",
+        "label": "H",
+        "text": "tabareq-bareq ri atawareng,"
+      },
+      {
+        "id": "t-9",
+        "label": "I",
+        "text": "tammaga puang muloq séwa rijajiammu,"
+      },
+      {
+        "id": "t-10",
+        "label": "J",
+        "text": "teddéwata iq, puang, rékkua masuaq tau"
+      }
+    ]
+  },
+  "tasks": [
+    {
+      "id": "t1",
+      "label": "9.1",
+      "prompt": "Unscramble the pieces: figure out the correct order for the fragments a-j, and"
+    },
+    {
+      "id": "t2",
+      "label": "2",
+      "prompt": "write their letter-names in order on the answer sheet, one letter per blank. Note that sentences e and f appear twice in the text, but here have different punctuation."
+    },
+    {
+      "id": "t3",
+      "label": "9.2",
+      "prompt": "Translate the following English words into Buginese. Write your translations with the Latin alphabet only; you do not need to use the Lontara script."
+    },
+    {
+      "id": "t4",
+      "label": "a",
+      "prompt": "lord"
+    },
+    {
+      "id": "t5",
+      "label": "b",
+      "prompt": "underworld"
+    },
+    {
+      "id": "t6",
+      "label": "c",
+      "prompt": "earth"
+    },
+    {
+      "id": "t7",
+      "label": "9.3",
+      "prompt": "Some Buginese words and their meanings are given below, in the Latin alphabet."
+    },
+    {
+      "id": "t8",
+      "label": "8",
+      "prompt": "Write each word using the Lontara script."
+    },
+    {
+      "id": "t9",
+      "label": "a",
+      "prompt": "Sulawesi (an island of Indonesia)"
+    },
+    {
+      "id": "t10",
+      "label": "b",
+      "prompt": "La Galigo (another name for Sureq Galigo)"
+    },
+    {
+      "id": "t11",
+      "label": "c",
+      "prompt": "Tompoq Tikkaq (\"land of the rising sun\")"
+    },
+    {
+      "id": "t12",
+      "label": "d",
+      "prompt": "Amparita (a town in Sulawesi)"
+    },
+    {
+      "id": "t13",
+      "label": "e",
+      "prompt": "Tenriabéng (a character in the Sureq Galigo story) 2014"
+    },
+    {
+      "id": "t14",
+      "label": "9.1",
+      "prompt": "1: 2: 3: 4: 5: 6: 7: 8: 9: 10:"
+    },
+    {
+      "id": "t15",
+      "label": "9.3",
+      "prompt": "a. b. c. d. e. 2014 Lontara (25 marks, 26 points) Assigning points: 9.1 One point for each correct letter. (10 points subtotal) 9.2 Two points for each correct Buginese word; no partial credit. (6 points subtotal) 9.3: Two points for each correct Buginese script. Allow one point if the student misses one character or is otherwise very close but not perfect. Be generous in comparing competitors' scripts with the model. (10 points subtotal)"
+    },
+    {
+      "id": "t16",
+      "label": "9.1",
+      "prompt": "1: B 2: E 3: D 4: I 5: H 6: A 7: C 8: J 9: G 10: F"
+    },
+    {
+      "id": "t17",
+      "label": "a",
+      "prompt": "puang"
+    },
+    {
+      "id": "t18",
+      "label": "b",
+      "prompt": "pérétiwi [or: pérétiwié]"
+    },
+    {
+      "id": "t19",
+      "label": "c",
+      "prompt": "atawareng"
+    },
+    {
+      "id": "t20",
+      "label": "9.3",
+      "prompt": "a. b. c. d. e. Comment Hints Hint 1: The phrase mattampa puang lé ri batara is repeated twice in the scrambled Latin-alphabet Buginese text. Can you find a series of characters that is repeated twice in the Lontara-script Buginese text? Use this as a foothold for discovering what some symbols mean, and learning more symbols. Hint 2: Try thinking of the symbols as syllables instead of letters... For more, see Appendix"
+    }
+  ],
+  "round": "R1 · Advanced",
+  "problem_number": "9",
+  "pdf_url": "https://www.uklo.org/wp-content/uploads/2022/08/2014.9-Lontara.pdf",
+  "solution_pdf_url": "https://www.uklo.org/wp-content/uploads/2022/08/2014.9-Lontara.pdf"
+}

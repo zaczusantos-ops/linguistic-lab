@@ -7,9 +7,7 @@
   "type": "rosetta",
   "difficulty": "Advanced",
   "source_url": "https://olimpicos.net/plo/#2017",
-  "round": "Senior",
-  "problem_number": "7",
-  "intro": "Problem designed by Abhishek Dedhe Deep in the Peruvian Amazon, there is a small village inhabited by members of the Matses tribe. Read the following story about a young (and slightly arrogant) Matses boy called Abhishek. wild pigs on the ground. Being an accomplished hunter, he infers that wild pigs had passed by not long ago. Shortly after that (within a few hours), he meets a group of friends who are also hunting wild pigs and says to them – “They passed by.” wild pigs. He realizes that these are from the last hunting season. A few hours later, he meets his friends who have also decided to spend the day hunting wild pigs (again)! Abhishek tells his friends – “They passed by.” the Committee about the time he had discovered fresh footprints of wild pigs and how he had inferred that – “They passed by”. built by a different Native American tribe (not the Matses Tribe). Abhishek observes – “Non-Matses",
+  "intro": "Problem designed by Abhishek Dedhe Deep in the Peruvian Amazon, there is a small village inhabited by members of the Matses tribe. Read the following story about a young (and slightly arrogant) Matses boy called Abhishek. wild pigs on the ground. Being an accomplished hunter, he infers that wild pigs had passed by not long ago. Shortly after that (within a few hours), he meets a group of friends who are also hunting wild pigs and says to them – “They passed by.” wild pigs. He realizes that these are from the last hunting season. A few hours later, he meets his friends who have also decided to spend the day hunting wild pigs (again)! Abhishek tells his friends – “They passed by.” the Committee about the time he had discovered fresh footprints of wild pigs and how he had inferred that – “They passed by”. built by a different Native American tribe (not the Matses Tribe). Abhishek observes – “Non-Matses Indians built a hut.” out that it was built by the Spanish during the colonial era. He exclaims – “Foreigners built a hut.”",
   "corpus": {
     "sourceLabel": "The Matses Hunter Boy",
     "targetLabel": "English / Gloss",
@@ -44,20 +42,32 @@
     },
     {
       "id": "t3",
-      "label": "a",
+      "label": "2.a",
       "prompt": "During the Hunting Seminar, Abhishek describes to the Committee how he was able to identify the footprints of wild pigs that were very old (from the last hunting season). He boasts that he was able to infer that – “They passed by.”"
     },
     {
       "id": "t4",
-      "label": "b",
+      "label": "2.b",
       "prompt": "During his tour of Peru, Abhishek goes to see the Machu Picchu (an ancient architectural marvel - often counted among the Seven Wonders of the World). Having grown up in a very small village, Abhishek does not know anything about the Machu Picchu, and thus decides to read about its history from a tourist brochure. He learns that it was built by the Inca people. However, Abhishek is unimpressed, and immediately makes an arrogant comment about the Machu Picchu - “Non-Matses"
     },
     {
       "id": "t5",
-      "label": "c",
-      "prompt": "After touring Peru for more than a year, Abhishek returns to his village. He is dismayed to see that his lavish mansion had fallen into ruins. In its place is a small, shabby hut. Abhishek is told that this hut was built by the kind-hearted locals just a few days ago. Humbled and ashamed, Abhishek falls to his knees and cries out – “Matses Indians built a hut.” Assignment 3: Translate this sentence to English: “Abhishek bëste-wa-nëdak-onda-şh”. Let your"
+      "label": "2.c",
+      "prompt": "After touring Peru for more than a year, Abhishek returns to his village. He is dismayed to see that his lavish mansion had fallen into ruins. In its place is a small, shabby hut. Abhishek is told that this hut was built by the kind-hearted locals just a few days ago. Humbled and ashamed, Abhishek falls to his knees and cries out – “Matses Indians built a hut.”"
+    },
+    {
+      "id": "t6",
+      "label": "3",
+      "prompt": "Translate this sentence to English: “Abhishek bëste-wa-nëdak-onda-şh”. Let your imagination run wild and come up with an appropriate context in which you might utter this sentence! (Try to avoid ambiguous scenarios)."
+    },
+    {
+      "id": "t7",
+      "label": "4",
+      "prompt": "Explain your solution."
     }
   ],
+  "round": "Senior",
+  "problem_number": "7",
   "pdf_url": "https://olimpicos.net/files/plo/PLO_2017_Q7.pdf",
   "solution_pdf_url": "https://olimpicos.net/files/plo/PLO_2017_S7.pdf"
 }

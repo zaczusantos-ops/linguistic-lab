@@ -1,0 +1,152 @@
+{
+  "id": "uklo-archive-2026-r1-4-finnish",
+  "title": "Finnish",
+  "olympiad": "UKLO",
+  "year": 2026,
+  "language": "Finnish",
+  "type": "rosetta",
+  "difficulty": "Intermediate",
+  "source_url": "https://www.uklo.org/past-exam-papers/",
+  "intro": "Problem 4. Finnish (10 marks) Finnish is the majority language of Finland, and the native language of around 5 million people around the world. It is a Uralic language, meaning that it is related to languages like Hungarian and Estonian, but not to English or most other European languages. Here are some sentences in spoken Finnish and their English transla- tions:\n\nLanguage family: Uralic | Author: Masha Konoshenko | UKLO official level/mean score: Foundation/Intermediate [45% // 62%]",
+  "corpus": {
+    "sourceLabel": "Finnish",
+    "targetLabel": "English / Gloss",
+    "entries": [
+      {
+        "id": "r-1",
+        "source": "Sä otit kupin.",
+        "target": "You took the cup."
+      },
+      {
+        "id": "r-2",
+        "source": "Mä söin salaatin.",
+        "target": "I ate the salad."
+      },
+      {
+        "id": "r-3",
+        "source": "Me ostettiin viulu.",
+        "target": "We bought the violin."
+      },
+      {
+        "id": "r-4",
+        "source": "Sä joit kahvin.",
+        "target": "You drank the coffee."
+      },
+      {
+        "id": "r-5",
+        "source": "Me myytiin lamppu.",
+        "target": "We sold the lamp."
+      },
+      {
+        "id": "r-6",
+        "source": "Mä ostin sellon.",
+        "target": "I bought the cello."
+      },
+      {
+        "id": "r-7",
+        "source": "Sä söit tomaatin.",
+        "target": "You ate the tomato."
+      },
+      {
+        "id": "r-8",
+        "source": "Mä maksoin pianon.",
+        "target": "I paid for the piano."
+      },
+      {
+        "id": "r-9",
+        "source": "Mä toin huilun.",
+        "target": "I brought the flute."
+      },
+      {
+        "id": "r-10",
+        "source": "Me syötiin salaatti.",
+        "target": "We ate the salad."
+      },
+      {
+        "id": "r-11",
+        "source": "Sä myit talon.",
+        "target": "You sold the house."
+      },
+      {
+        "id": "r-12",
+        "source": "Me saatiin kuppi.",
+        "target": "We got the cup."
+      },
+      {
+        "id": "r-13",
+        "source": "Sä otit kuitin.",
+        "target": "You took the receipt."
+      },
+      {
+        "id": "r-14",
+        "source": "Me paistettiin liha.",
+        "target": "We fried the meat."
+      },
+      {
+        "id": "r-15",
+        "source": "Sä maksoit kakun.",
+        "target": "You paid for the cake."
+      },
+      {
+        "id": "r-16",
+        "source": "Mä paistoin kalan ja kanan.",
+        "target": "I fried the fish and the chicken."
+      }
+    ]
+  },
+  "tasks": [
+    {
+      "id": "t1",
+      "label": "Q4.1",
+      "prompt": "Translate into English: Q 4.2 Translate into Finnish:"
+    },
+    {
+      "id": "t2",
+      "label": "Q4.1.17",
+      "prompt": "Me otettiin kakku."
+    },
+    {
+      "id": "t3",
+      "label": "Q4.1.21",
+      "prompt": "You brought the lamp."
+    },
+    {
+      "id": "t4",
+      "label": "Q4.1.18",
+      "prompt": "Sä sait viulun."
+    },
+    {
+      "id": "t5",
+      "label": "Q4.1.22",
+      "prompt": "We drank the coffee."
+    },
+    {
+      "id": "t6",
+      "label": "Q4.1.19",
+      "prompt": "Mä myin pianon."
+    },
+    {
+      "id": "t7",
+      "label": "Q4.1.23",
+      "prompt": "I took the meat."
+    },
+    {
+      "id": "t8",
+      "label": "Q4.1.20",
+      "prompt": "Me tuotiin kala ja kuitti."
+    },
+    {
+      "id": "t9",
+      "label": "Q4.1.24",
+      "prompt": "We paid for the cake and the tomato."
+    }
+  ],
+  "round": "R1 · Foundation, Intermediate",
+  "problem_number": "4",
+  "pdf_url": "https://www.uklo.org/wp-content/uploads/2026/08/UKLO___R1_2026___4-Finnish.pdf",
+  "solution_pdf_url": "https://www.uklo.org/wp-content/uploads/2026/08/UKLO___R1_2026___4-Finnish.pdf",
+  "solution": {
+    "notes": "2026 – Round 1\n\n Problem 4. Finnish Answers\n\n  4.2   17. We took the cake.\n\n\n        18. You got the violin.\n\n\n        19. I sold the piano.\n\n\n        20. We brought the fish and the receipt.\n\n\n\n  4.2   21. Sä toit + lampun.\n\n\n        22. Me juotiin + kahvi.\n\n\n        23. Mä otin + lihan.\n\n\n        24. Me maksettiin + kakku ja + tomaatti.\n\n\n Maximum 13 pts.\n\nQ 4.1 Max 4. 1 pt for a correct translation. Allow present tense instead of past tense. Ignore\n      punctuation and capital letters.\n\nQ 4.2 Max 9. 1 pt for each correct region separated by +. Ignore punctuation and capital letters, but\n      insist on the correct diacritics (e.g. ä vs a).\n\n2026 – Round 1\n\nProblem 4. Finnish Commentary\n     The problem illustrates the difference between active constructions (only given in 1sg and 2sg\nin the problem) and the so called ‘spoken passive’ limited to 1pl form in colloquial Finnish. The\nspoken passive is similar to the impersonal construction with ‘on’ subject in French, e.g. ‘nous\nallons’ vs. ‘on va’ we are going. However, while the French impersonal construction behaves like a 3sg\nactive construction, in Finnish, the object in such constructions takes the nominative case, hence it\nis labelled ‘passive’.\n     The complete systems for both the Active and spoken Passive constructions are far more complex,\nbut the following is all that is required for the problem.\n\n   • Mä = I; Sä = you; Me = we.\n\n   • Mark the subject on the verb. 1sg = -in; 2sg = -it; 1pl = -ettiin on most verbs, or CV >\n     CVVtiin.\n\n   • NB: oo > uo and öö > yö.\n\n   • In active constructions (1sg or 2sg subject), the ending of the object changes: -ppV, -ttV > -pV,\n     -tV; otherwise, just add -n. (This is actually to mark the genitive case).\n\n    Image credits: Connormah, CC BY-SA 3.0 <https://creativecommons.org/licenses/by-sa/3.0>,\nvia Wikimedia Commons",
+    "answers": {}
+  }
+}

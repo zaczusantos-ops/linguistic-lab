@@ -1,0 +1,142 @@
+{
+  "id": "uklo-archive-2026-r1-a4-khana",
+  "title": "Khana",
+  "olympiad": "UKLO",
+  "year": 2026,
+  "language": "Khana",
+  "type": "rosetta",
+  "difficulty": "Advanced",
+  "source_url": "https://www.uklo.org/past-exam-papers/",
+  "intro": "Problem 4. Khana (25 marks) Khana is an Atlantic-Congo language spoken by the Ogoni people of Rivers State, Nigeria (pictured in red). It has around 450,000 native speakers, but it is also considered the prestige variety of the Ogoni lan- guages, so has many second-language speakers. Below are some sentences in Khana with their English translations. Note that the kola nut is the seed of the cola tree, traditionally chewed for its stimulating effects. Yam is a long edible tuber, similar in appearance to a sweet potato. gb, kp, ɲ and ʔ are consonants; ɛ and ɔ are vowels. The symbol ◌̃ over a vowel indicates that it is pronounced with airflow through the nose. Khana also has a tonal system, but for simplicity this has not been marked.\n\nLanguage family: Atlantic-Congo | Author: Arvid Rosenberg | UKLO official level/mean score: Advanced [17%]",
+  "corpus": {
+    "sourceLabel": "Khana",
+    "targetLabel": "English / Gloss",
+    "entries": [
+      {
+        "id": "r-1",
+        "source": "Pia gbo de na ɛrɛta apɛɛ zĩã.",
+        "target": "The dogs eat my eight slices of yam."
+      },
+      {
+        "id": "r-2",
+        "source": "Baɛ ka wa yaɛ nia akpo zĩããde.",
+        "target": "Two wives buy four yams to eat."
+      },
+      {
+        "id": "r-3",
+        "source": "Pia dɛ̃ɛ ̃ wa muɛ zĩĩ bee mũnũ.",
+        "target": "Their eyes see one fist."
+      },
+      {
+        "id": "r-4",
+        "source": "Wa oʔoo apɛɛ mãã fɛ zĩĩ ãkpo mĩã.",
+        "target": "Their five splashes of water kill one flame."
+      },
+      {
+        "id": "r-5",
+        "source": "Ka gbĩ ɛrɛba bee bũũãyaɛ.",
+        "target": "The mother wants seven kola nuts to buy."
+      },
+      {
+        "id": "r-6",
+        "source": "Baɛ bee dɛ̃ɛ ̃ mɛ muɛ aba kɛ̃.",
+        "target": "My two eyes see just the egg."
+      },
+      {
+        "id": "r-7",
+        "source": "Ye wa ɛrɛ aba lob akpo kaaniaɔb.",
+        "target": "His wife has just ten logs to burn."
+      },
+      {
+        "id": "r-8",
+        "source": "Na ka yib na iniʔĩ ãkpo asã.",
+        "target": "My mother steals my six broom handles."
+      },
+      {
+        "id": "r-9",
+        "source": "Ka oo aba ye zĩĩ ãpɛɛ zoo.",
+        "target": "The mother sells just his one piece of coconut."
+      },
+      {
+        "id": "r-10",
+        "source": "Tɔ ye tɛrɛ taa apɛɛ mĩĩ.",
+        "target": "His leg drops three splashes of blood."
+      },
+      {
+        "id": "r-11",
+        "source": "Pia yɔɔ muɛ baɛ akpo mɛɛba mɛ.",
+        "target": "The snakes see my two arms."
+      },
+      {
+        "id": "r-12",
+        "source": "Aninia ka tɛ de ɛrɛta bee asuu.",
+        "target": "Nine fathers eat eight seeds."
+      }
+    ]
+  },
+  "tasks": [
+    {
+      "id": "t1",
+      "label": "Q4.1",
+      "prompt": "A student learning Khana translated my heart as na ɲiɛ. They were told by their teacher that, although people would understand them if they said this, it was incorrect. Instead, they should have said ɲiɛ mɛ. Give a short sentence explaining why."
+    },
+    {
+      "id": "t2",
+      "label": "Q4.2",
+      "prompt": "Translate into English:"
+    },
+    {
+      "id": "t3",
+      "label": "Q4.2.13",
+      "prompt": "Pia wa wa tɛrɛ aba pia na bũũ."
+    },
+    {
+      "id": "t4",
+      "label": "Q4.2.14",
+      "prompt": "Lob ka tɛ gbĩ oʔoo akpo kaaniaoo."
+    },
+    {
+      "id": "t5",
+      "label": "Q4.2.15",
+      "prompt": "Pia mɛɛba ye ɛrɛ nia apɛɛ mãã."
+    },
+    {
+      "id": "t6",
+      "label": "Q4.2.16",
+      "prompt": "Ɛrɛba ka ka fɛ aba na zĩĩ ka yɔɔ."
+    },
+    {
+      "id": "t7",
+      "label": "Q4.3",
+      "prompt": "Translate into Khana:"
+    },
+    {
+      "id": "t8",
+      "label": "Q4.3.17",
+      "prompt": "Nine sparks [=splashes of fire] burn my two legs."
+    },
+    {
+      "id": "t9",
+      "label": "Q4.3.18",
+      "prompt": "Their fists have six pieces of kola nut to steal."
+    },
+    {
+      "id": "t10",
+      "label": "Q4.3.19",
+      "prompt": "His three dogs want my eight coconuts to eat."
+    },
+    {
+      "id": "t11",
+      "label": "Q4.3.20",
+      "prompt": "His eyes see just one egg."
+    }
+  ],
+  "round": "R1 · Advanced",
+  "problem_number": "A4",
+  "pdf_url": "https://www.uklo.org/wp-content/uploads/2025/12/26.A4-Khana.pdf",
+  "solution_pdf_url": "https://www.uklo.org/wp-content/uploads/2025/12/26.A4-Khana.pdf",
+  "solution": {
+    "notes": "2026 – Round 1\n\n Problem 4. Khana Answers\n  4.1    The heart is a body part.\n\n\n\n  4.2    13. Their wives + drop just + my kola nuts.\n\n\n         14. Ten fathers + want five + logs to sell.\n\n\n         15. His arms + have four + splashes of water.\n\n\n         16. Seven mothers + kill just my + one snake.\n\n\n\n  4.3    17. Aninia apɛɛ + mĩã + ɔb + [na] baɛ akpo + tɔ mɛ.\n\n\n         18. Pia + mũnũ wa + ɛrɛ + iniʔĩ ãpɛɛ + bũũãyib.\n\n\n         19. Ye taa + ka gbo [ye] + gbĩ + na ɛrɛta bee + zooade [mɛ].\n\n\n         20. Pia + dɛ̃ɛ ̃ ye + muɛ aba + zĩĩ bee + kɛ̃.\n\n\n Maximum 35 pts.\nQ 4.1 Max 3. Award 3 pts for any correct statement that the heart is a body part, and therefore uses\n      X mɛ rather than na X. E.g. “A heart is a part of you”; “mɛ is used for inalienable possession”,\n      etc, all score 3 pts. Do not require an explanation of why that affects word choice or word\n      order. Do not award e.g. “ɲiɛ must come first” without explanation of why.\nQ 4.2 Max 12. Split each response into three regions as closely as possible to the official solution. A\n      region may be empty. For each region, award 1 pt if it is correct.\n        Do not penalise incorrect English tense. Do not penalise minor grammatical mistakes or varia-\n        tions in the English, e.g. just drops or drops just for drop just, or to sell five logs, unless they impact\n        the meaning. Do require kola nuts in 13, not just kola, since this relates to the choice of Khana\n        classifier.\nQ 4.3 Max 20. Split each sentence into five regions as closely as possible to the official solution. A\n      region may be empty. For each region, award 1 pt if correct. Split the sentences however allows\n      you to award the most points. Where a word is given in [square brackets], award the point for\n      the region whether it is present or not.\n        Do not penalise clear copying errors within roots, e.g. anina for aninia. Note however that\n        nasalisation (a vs ã) is significant, so should not be treated as a copying error.\n        E.g. Taa ka gbo ye gbi na ɛrɛta zooade. score 0+1+0+0+1 = 2/5 for 20.\n\n2026 – Round 1\n\nProblem 4. Khana Commentary\n   • Syntax:\n\n        – Subject – Verb – [aba = just] – Object\n        – Plural – Possessor – Numeral – Classifier – Noun[+Purpose] – Possessor\n\n   • Plural = pia. This does not appear with numerals.\n\n   • Numerals: 1 = zĩĩ, 2 = baɛ, 3 = taa, 4 = nia, 5 = oʔoo, 6 = iniʔĩ, 7 = ɛrɛba, 8 = ɛrɛta, 9 =\n     aninia, 10 = lob.\n\n   • Classifiers:\n\n        – apɛɛ = pieces of a whole, and splashes\n        – akpo = long things, and drops\n        – bee = small round things\n        – ka = people and animals\n\n   • Purpose: to mark the purpose of a noun, add the suffix -a-Verb\n\n   • Possession:\n\n        – Possessive pronouns go after the noun when possessing body parts, and before the noun\n          otherwise.\n        – their = wa, his = ye, my = mɛ (for body parts) or na (otherwise).\n\n   • Nasalisation: a > ã following a nasal vowel, even across word boundaries.",
+    "answers": {}
+  }
+}

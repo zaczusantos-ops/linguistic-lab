@@ -7,67 +7,45 @@
   "type": "rosetta",
   "difficulty": "Intermediate",
   "source_url": "https://olimpicos.net/naclo/#2010",
-  "round": "Problems",
-  "problem_number": "8",
-  "intro": "(10 points) Minangkabau is an Austronesian language spoken by about 7 million people around the West Sumatran city of Padang in Indonesia. Its speakers generally also speak Indonesian but Minangkabau is a distinct language. Minangkabau has a number of 'play languages' that people use for fun, like Pig Latin in English. Ordinary language words are changed into play language by following just a few rules. One of these 'play languages' is called Sorba while another is called Solabar. Here are some examples of standard Minangkabau words and their Sorba play language equivalents: H1 (2 points). Using the same rules that you have discovered from examining the words in the Table above, write the Sorba equivalents of the following standard Minangkabau words in the Table below. H2 (2 points). If you know a Sorba word, can you work backwards to standard Minangkabau? Demonstrate with the Sorba word lore which means 'good'. H3 (4 points). The other 'play language' is called Solabar. The rules for converting a standard Minangkabau",
+  "intro": "(10 points)\n\nMinangkabau is an Austronesian language spoken by about 7 million people around the West Sumatran city of Padang in Indonesia. Its speakers generally also speak Indonesian but Minangkabau is a distinct language. Minangkabau has a number of 'play languages' that people use for fun, like Pig Latin in English. Ordinary language words are changed into play language by following just a few rules. One of these 'play languages' is called Sorba while another is called Solabar.\n\nHere are some examples of standard Minangkabau words and their Sorba play language equivalents:\n\nH1 (2 points). Using the same rules that you have discovered from examining the words in the Table above, write the Sorba equivalents of the following standard Minangkabau words in the Table below. H2 (2 points). If you know a Sorba word, can you work backwards to standard Minangkabau? Demonstrate with the Sorba word lore which means 'good'.",
   "corpus": {
     "sourceLabel": "Minangkabau",
     "targetLabel": "English / Gloss",
     "entries": [
       {
         "id": "r-1",
-        "source": "YOUR NAME:",
-        "target": "REGISTRATION #:"
-      },
-      {
-        "id": "r-2",
-        "source": "YOUR NAME:",
-        "target": "REGISTRATION #:"
-      },
-      {
-        "id": "r-3",
         "source": "rancak",
         "target": "'nice'"
       },
       {
-        "id": "r-4",
+        "id": "r-2",
         "source": "jadi",
         "target": "'happen'"
       },
       {
-        "id": "r-5",
+        "id": "r-3",
         "source": "makan",
         "target": "'eat'"
       },
       {
-        "id": "r-6",
+        "id": "r-4",
         "source": "marokok",
         "target": "'smoking'"
       },
       {
-        "id": "r-7",
+        "id": "r-5",
         "source": "ampek",
         "target": "'hundred'"
       },
       {
-        "id": "r-8",
+        "id": "r-6",
         "source": "limpik-limpik",
         "target": "'stuck together'"
       },
       {
-        "id": "r-9",
+        "id": "r-7",
         "source": "dapua",
         "target": "'kitchen'"
-      },
-      {
-        "id": "r-10",
-        "source": "YOUR NAME:",
-        "target": "REGISTRATION #:"
-      },
-      {
-        "id": "r-11",
-        "source": "YOUR NAME:",
-        "target": "REGISTRATION #:"
       }
     ]
   },
@@ -75,9 +53,16 @@
     {
       "id": "t1",
       "label": "1",
-      "prompt": "Solve the tasks in the Official Problem PDF and record your rules and translations here."
+      "prompt": "What is the Solabar equivalent of the Sorba word tirpi 'money'? How many different possible answers are there based on the evidence that you have? List all of these hypotheses, from most likely to least likely."
+    },
+    {
+      "id": "t2",
+      "label": "2",
+      "prompt": "What one or two other words in Minangkabau would you like to see translated to Solabar in order to rule out all of these hypotheses except for one? The remaining hypothesis may or may not be the likeliest one that you selected above. H4 (2 points). In writing Minangkabau does the sequence 'ng' represent one sound or two sounds? _______ Provide evidence that supports your answer."
     }
   ],
+  "round": "Problems",
+  "problem_number": "8",
   "pdf_url": "https://olimpicos.net/files/naclo/NACLO_2010_2_Q8.pdf",
   "solution_pdf_url": "https://olimpicos.net/files/naclo/NACLO_2010_2_S8.pdf"
 }

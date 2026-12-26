@@ -1,0 +1,43 @@
+{
+  "id": "uklo-archive-2018-r1-6-nko",
+  "title": "Nko",
+  "olympiad": "UKLO",
+  "year": 2018,
+  "language": "Nko",
+  "type": "kibuzi",
+  "difficulty": "Advanced",
+  "source_url": "https://www.uklo.org/past-exam-papers/",
+  "intro": "Problem 6. Are you OK with N’ko? (15 marks) The N’ko script was invented (or rediscovered, depending on sources) by the Guinean Soulemayne Kanté in 1949. Today, N’ko is still used to write Mandinka, as well as Dyula and Bambaré, which are all languages from the Mande language family spoken across a range of West African nations: Burkina Faso, Gambia, Ghana, Guinea, Ivory Coast, Liberia, Mali, Senegal, and Sierra Leone. These are all tone languages, but the tones (which are usually indicated by accents) have been omitted in this problem to make it simpler. The symbol ‘ɔ’ represents a vowel pronounced like the ‘o’ in ‘hot’. The script’s name (N’ko) means ‘I speak’, and in N’ko it is written            ,\n\nBelow are twelve regional names given in transcription on the left, and on the right the corresponding names in N’ko, but in a jumbled-up order. The information given under “Description” is just for your\n\nLanguage family: Mande | Author: Babette Verhoeven, Harold Somers | UKLO official level/mean score: Intermediate / Advanced [43% // 51%]",
+  "corpus": {
+    "sourceLabel": "Nko",
+    "targetLabel": "Translations (Scrambled)",
+    "sourceItems": [
+      {
+        "id": "s-1",
+        "text": "while its inventor’s surname is written"
+      }
+    ],
+    "targetItems": [
+      {
+        "id": "t-1",
+        "label": "A",
+        "text": "."
+      }
+    ]
+  },
+  "tasks": [
+    {
+      "id": "t1",
+      "label": "Q.6.1",
+      "prompt": "Match the names in N’ko script (A-L) with their names in our script (1-12) in the next table: 1 2 3 4 5 6 7 8 9 10 11 12"
+    }
+  ],
+  "round": "R1 · Intermediate, Advanced",
+  "problem_number": "6",
+  "pdf_url": "https://www.uklo.org/wp-content/uploads/2022/05/2018_6-Nko.pdf",
+  "solution_pdf_url": "https://www.uklo.org/wp-content/uploads/2022/05/2018_6-Nko.pdf",
+  "solution": {
+    "notes": "Your name:\n\nThe UK Linguistics Olympiad 2018\n\nSolution and marking.\nScoring\n\n         1 for each correct letter (max 12)\n\n\n\n 1         2        3       4        5         6       7       8       9       10   11   12\n\n     E         H        K       D        C         L       J       B       F    G    A        I\n\nYour name:\n\nThe UK Linguistics Olympiad 2018\nCommentary\n\nKey to transliteration\n\n A       B    D   DJ   E   É   F   G   GB    K   KH   L   M   N    O   OU    P   R   S   T   Y    Z   M’    N’\n\n\n\n\nNotes\n\n            The writing direction is right-to-left.\n            Mostly the transliteration is simply letter-for-letter, but\n                 o note the digraphs DJ, GB, KH and OU\n                 o that E and É are different.\n            DJ and Z, GB and G, and K and KH form pairs, the second in each case being written as the first followed by a\n             dot .\n            GÉ and GI are written GUÉ and GUI.\n            the U is not transcribed.\n            The syllabic nasal written as N’ or M’ depending on the following sound, has the same symbol    .",
+    "answers": {}
+  }
+}

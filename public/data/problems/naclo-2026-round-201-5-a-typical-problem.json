@@ -7,172 +7,15 @@
   "type": "rosetta",
   "difficulty": "Intermediate",
   "source_url": "https://olimpicos.net/naclo/#2026",
-  "round": "Problems",
-  "problem_number": "5",
-  "intro": "What do you see on the right? You may recognize the image as a snail; however, that quick judgment comes from a lot of behind‐the‐scenes processing. Your brain picks up on a variety of visual cues, perhaps including a rounded shell, two eyes poking out, and an outstretched body. Then, it combines these cues to make a guess that the image is of a snail. Even though the picture is not photorealistic, those cues let you quickly identify the animal in the image. In machine learning, these cues are called features: aspects of data that a system uses to decide on a label (in this case, the label is “snail”). Now that we’ve seen how your brain might use features to identify a snail, let’s see how a simple algorithm might use features to make its own guesses. NACLOLabs wants to design an algorithm that can take in an image and determine which one of eight animals it is. This algorithm will look at the image and ask three questions as its features: is it underwater?, does it have legs?, and does it have a shell?. Then, it will look up the row of the table that matches those features, and produce",
+  "intro": "What do you see on the right? You may recognize the image as a snail; however, that quick judgment comes from a lot of behind‐the‐scenes processing. Your brain picks up on a variety of visual cues, perhaps including a rounded shell, two eyes poking out, and an outstretched body. Then, it combines these cues to make a guess that the image is of a snail. Even though the picture is not photorealistic, those cues let you quickly identify the animal in the image. In machine learning, these cues are called features: aspects of data that a system uses to decide on a label (in this case, the label is “snail”). Now that we’ve seen how your brain might use features to identify a snail, let’s see how a simple algorithm might use features to make its own guesses. NACLOLabs wants to design an algorithm that can take in an image and",
   "corpus": {
     "sourceLabel": "A Typical Problem",
-    "targetLabel": "English / Gloss",
+    "targetLabel": "English / Notes",
     "entries": [
       {
         "id": "r-1",
-        "source": "(a)",
-        "target": "(b)"
-      },
-      {
-        "id": "r-2",
-        "source": "(c)",
-        "target": "Output"
-      },
-      {
-        "id": "r-3",
-        "source": "N",
-        "target": "N"
-      },
-      {
-        "id": "r-4",
-        "source": "N",
-        "target": "snake"
-      },
-      {
-        "id": "r-5",
-        "source": "N",
-        "target": "N"
-      },
-      {
-        "id": "r-6",
-        "source": "Y",
-        "target": "snail"
-      },
-      {
-        "id": "r-7",
-        "source": "snail",
-        "target": "clam"
-      },
-      {
-        "id": "r-8",
-        "source": "lizard",
-        "target": "hermit crab"
-      },
-      {
-        "id": "r-9",
-        "source": "N",
-        "target": "Y"
-      },
-      {
-        "id": "r-10",
-        "source": "(1)",
-        "target": "clam"
-      },
-      {
-        "id": "r-11",
-        "source": "N",
-        "target": "(2)"
-      },
-      {
-        "id": "r-12",
-        "source": "(3)",
-        "target": "eel"
-      },
-      {
-        "id": "r-13",
-        "source": "Y",
-        "target": "(4)"
-      },
-      {
-        "id": "r-14",
-        "source": "(5)",
-        "target": "lizard"
-      },
-      {
-        "id": "r-15",
-        "source": "Y",
-        "target": "(6)"
-      },
-      {
-        "id": "r-16",
-        "source": "N",
-        "target": "axolotl"
-      },
-      {
-        "id": "r-17",
-        "source": "Y",
-        "target": "N"
-      },
-      {
-        "id": "r-18",
-        "source": "Y",
-        "target": "tortoise"
-      },
-      {
-        "id": "r-19",
-        "source": "(a) —",
-        "target": "underwater"
-      },
-      {
-        "id": "r-20",
-        "source": "has legs",
-        "target": "has a shell"
-      },
-      {
-        "id": "r-21",
-        "source": "(b) —",
-        "target": "underwater"
-      },
-      {
-        "id": "r-22",
-        "source": "has legs",
-        "target": "has a shell"
-      },
-      {
-        "id": "r-23",
-        "source": "(c) —",
-        "target": "underwater"
-      },
-      {
-        "id": "r-24",
-        "source": "has legs",
-        "target": "has a shell"
-      },
-      {
-        "id": "r-25",
-        "source": "snake",
-        "target": "snail"
-      },
-      {
-        "id": "r-26",
-        "source": "clam",
-        "target": "eel"
-      },
-      {
-        "id": "r-27",
-        "source": "lizard",
-        "target": "axolotl"
-      },
-      {
-        "id": "r-28",
-        "source": "tortoise",
-        "target": "hermit crab"
-      },
-      {
-        "id": "r-29",
-        "source": "YNN/YYN/NNN YYY/YYY/YNY NYN/NNN/YNN NNY/NNN/NNY",
-        "target": "R"
-      },
-      {
-        "id": "r-30",
-        "source": "YYY/YYY/YNN",
-        "target": "F"
-      },
-      {
-        "id": "r-31",
-        "source": "(9)",
-        "target": "(10)"
-      },
-      {
-        "id": "r-32",
-        "source": "(11)",
-        "target": "(12)"
+        "source": "(E) A Typical Problem (1/2) [15 Points]",
+        "target": ""
       }
     ]
   },
@@ -180,9 +23,86 @@
     {
       "id": "t1",
       "label": "1",
-      "prompt": "Solve the tasks in the Official Problem PDF and record your rules and translations here."
+      "prompt": "determine which one of eight animals it is. This algorithm will look at the image and ask three questions as its features: is it underwater?, does it have legs?, and does it have a shell?. Then, it will look up the row of the table that matches those features, and produce"
+    },
+    {
+      "id": "t2",
+      "label": "2",
+      "prompt": "what it sees in the “output” column. For example, if the answer to all three questions is no (represented by N), then it says that the image contains a snake. However, NACLOLabs left some gaps in the table!"
+    },
+    {
+      "id": "t3",
+      "label": "c",
+      "prompt": "Output"
+    },
+    {
+      "id": "t4",
+      "label": "4",
+      "prompt": "N N N snake N N Y snail snail clam lizard hermit crab N Y (1) clam N (2) (3) eel Y (4) (5) lizard Y (6) N axolotl Y N Y tortoise eel axolotl snake tortoise Y Y Y hermit crab"
+    },
+    {
+      "id": "t5",
+      "label": "E1",
+      "prompt": "Match each of (a), (b), and (c) to its feature (underwater, has legs, and has a shell):"
+    },
+    {
+      "id": "t6",
+      "label": "E1.a",
+      "prompt": "— underwater has legs has a shell"
+    },
+    {
+      "id": "t7",
+      "label": "E2",
+      "prompt": "Fill in the gaps (1)–(6) so that the algorithm works on all eight images shown:"
+    },
+    {
+      "id": "t8",
+      "label": "1",
+      "prompt": "(2) (3) (4) (5) (6)"
+    },
+    {
+      "id": "t9",
+      "label": "E3",
+      "prompt": "NACLOLabs decides to run its animal‐labeling algorithm on an additional input, but gets an unexpected result. Which animal does the algorithm output for the image on the right? snake snail clam eel lizard axolotl tortoise hermit crab One way that NACLOLabs can improve its algorithm is to use the same feature for several regions of an image, so that it outputs multiple values for each feature (the value of a feature refers to whether that feature is indicated"
+    },
+    {
+      "id": "t10",
+      "label": "7",
+      "prompt": "(7) YYY/YYY/YNN F"
+    },
+    {
+      "id": "t11",
+      "label": "8",
+      "prompt": "(8) YYY/NYN/YYY NNN/NYN/NNN Z"
+    },
+    {
+      "id": "t12",
+      "label": "9",
+      "prompt": "(10) M"
+    },
+    {
+      "id": "t13",
+      "label": "11",
+      "prompt": "(12) Q"
+    },
+    {
+      "id": "t14",
+      "label": "E4",
+      "prompt": "Fill in the gaps (7)–(12). (You don’t have to fill in the shaded cells.)"
+    },
+    {
+      "id": "t15",
+      "label": "E5",
+      "prompt": "NACLOLabs decides to run its letter‐labeling algorithm on some additional inputs, but gets some unexpected results. Which letter does the algorithm output for each of the two inputs below?"
+    },
+    {
+      "id": "t16",
+      "label": "E6",
+      "prompt": "Sometimes the algorithm gets confused and has two possible answers for a given input. Which two letters does the algorithm output for the input below? & In fact, some NACLO problems are often graded automatically with these techniques!"
     }
   ],
+  "round": "Problems",
+  "problem_number": "5",
   "pdf_url": "https://olimpicos.net/files/naclo/NACLO_2026_1_Q5.pdf",
   "solution_pdf_url": "https://olimpicos.net/files/naclo/NACLO_2026_1_S5.pdf"
 }

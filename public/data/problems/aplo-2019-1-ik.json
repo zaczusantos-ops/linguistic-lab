@@ -7,8 +7,6 @@
   "type": "rosetta",
   "difficulty": "Advanced",
   "source_url": "https://olimpicos.net/aplo/#2019",
-  "round": "Problems",
-  "problem_number": "1",
   "intro": "Problem 1 (20 points). The following are the fourth powers of natural numbers in ascending order: 1, 16, 81, 256, 625, 1296, 2401, 4096, 6561, 10000, . . . The ﬁrst ten entries of this sequence are spelt out in Ik, in arbitrary order:\n\na. ŋamɪá leɓetse ńda tomínékwa túde ńda ʝɪrɪnɪ túde ńda kɪɗɪ kɔn\n\nb. áliﬁka tsʼaɡúsé ńda tomínékwa túde ńda kiɗi tsʼaɡúsé ńda ʝɪrɪnɪ túde ńda kɪɗɪ kɔn\n\nc. áliﬁka túde ńda kɪɗɪ kɔn ńda ŋamɪá túde ńda tomínékwa túde ńda kɪɗɪ kɔn ńda nɛ́bɛɛ kɔn\n\nd. áliﬁka tomín\n\ne. álifa kɔn ńda ŋamɪá leɓetse ńda tomínékwa túde ńda kiɗi tsʼaɡúsé ńda ʝɪrɪnɪ túde ńda kɪɗɪ kɔn\n\nf. tomínékwa túde ńda kiɗi aɗe ńda nɛ́bɛɛ kɔn\n\ng. tomíní ńda ʝɪrɪnɪ túde ńda kɪɗɪ kɔn\n\nh. kɔn\n\ni. áliﬁka leɓetse ńda ŋamɪá tsʼaɡúsé ńda kɔn\n\nj. ŋamɪá túde ńda kɪɗɪ kɔn ńda tomínékwa leɓetse ńda ʝɪrɪnɪ túd",
   "corpus": {
     "sourceLabel": "Ik",
@@ -60,9 +58,11 @@
     {
       "id": "t8",
       "label": "d",
-      "prompt": "Write out the eleventh entry of the sequence in Ik. ! △    Ik belongs to the Nilo-Saharan family. It is spoken by approx. 7,500 people in Uganda. ɓ, ɗ, ʝ, ŋ and tsʼ are consonants. ɔ, ɛ and ɪ are pronounced like o, e and i, respectively, but with the slightly lowered tongue. The mark ́ denotes a high tone. The fourth power of a number n is the result of multiplying four instances of n together. (n = n × n × n × n) 4                                                                            —Mink"
+      "prompt": "Write out the eleventh entry of the sequence in Ik."
     }
   ],
+  "round": "Problems",
+  "problem_number": "1",
   "pdf_url": "https://olimpicos.net/files/aplo/APLO_2019_Q1.pdf",
   "solution_pdf_url": "https://olimpicos.net/files/aplo/APLO_2019_S1.pdf"
 }

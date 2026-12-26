@@ -7,8 +7,6 @@
   "type": "rosetta",
   "difficulty": "Olympiad",
   "source_url": "https://olimpicos.net/iol/#2005",
-  "round": "Team Contest",
-  "problem_number": "6",
   "intro": "Mathematical and Applied Linguistics The Netherlands, Leiden, 8–12 August 2005\n\nTeam Contest Listen to 22 sentences spoken in Figuig1. Every sentence is recorded twice. *** Here are the English translations for the first 20 sentences:",
   "corpus": {
     "sourceLabel": "Figuig",
@@ -119,39 +117,56 @@
   "tasks": [
     {
       "id": "t1",
-      "label": "1",
-      "prompt": "Assignment 1. Develop an orthography for the Figuig language. Assignment 2. Write down sentences 1 to 22 in your orthography. Assignment 3. Translate sentences 21 and 22 into English. Assignment 4. Translate into Figuig and write down in your orthography:"
+      "label": "1.",
+      "prompt": "Develop an orthography for the Figuig language."
     },
     {
       "id": "t2",
-      "label": "23",
-      "prompt": "Where shall I let his friend in?"
+      "label": "2.",
+      "prompt": "Write down sentences 1 to 22 in your orthography."
     },
     {
       "id": "t3",
-      "label": "24",
-      "prompt": "Where shall I let you (fem.) out?"
+      "label": "3.",
+      "prompt": "Translate sentences 21 and 22 into English."
     },
     {
       "id": "t4",
-      "label": "25",
-      "prompt": "My friend broke the dish."
+      "label": "4.",
+      "prompt": "Translate into Figuig and write down in your orthography:"
     },
     {
       "id": "t5",
-      "label": "26",
-      "prompt": "He hid him/it."
+      "label": "4..23",
+      "prompt": "Where shall I let his friend in?"
     },
     {
       "id": "t6",
-      "label": "27",
-      "prompt": "I prepared him/it."
+      "label": "4..24",
+      "prompt": "Where shall I let you (fem.) out?"
     },
     {
       "id": "t7",
-      "label": "28",
+      "label": "4..25",
+      "prompt": "My friend broke the dish."
+    },
+    {
+      "id": "t8",
+      "label": "4..26",
+      "prompt": "He hid him/it."
+    },
+    {
+      "id": "t9",
+      "label": "4..27",
+      "prompt": "I prepared him/it."
+    },
+    {
+      "id": "t10",
+      "label": "4..28",
       "prompt": "His friend will hide the couscous. Explain your solution. Note. Couscous is the national Moroccan dish made of semolina. Good luck! Project authors: Maarten Kossmann, Alexander !. Lubotsky. Figuig is one of the Northern Berber languages. It is spoken by about 15 000 people in the Figuig oasis in Eastern Morocco."
     }
   ],
+  "round": "Team Contest",
+  "problem_number": "6",
   "pdf_url": "https://olimpicos.net/files/iol/IOL_2005_Q6.pdf"
 }

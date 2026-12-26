@@ -4,71 +4,128 @@
   "olympiad": "NACLO",
   "year": 2024,
   "language": "Jakaltek",
-  "type": "kibuzi",
+  "type": "phonology",
   "difficulty": "Intermediate",
   "source_url": "https://olimpicos.net/naclo/#2024",
-  "round": "Problems",
-  "problem_number": "17",
-  "intro": "P3. The words marked with are missing their pronunciations entirely! Give the correct pronunciations. P4. Explain your observations about the way Kilivila words are pronounced.\n\nBelow are fifteen numbers from the Jakaltek language, spoken in Guatemala, with their equivalents in digits in random order. Q1. On your Answer Sheets, indicate the correct correspondences. Q2. Translate into digits: Q3. Give the Jakaltek for: Q4. Explain the structure of the Jakaltek numbering system. Make sure you record your answers in your Answer Sheets! Languages change over time in systematic ways. For example, Old English had many words beginning with the letter f followed by n, which in Modern English has become s. Thus, Old English fnesen became Modern",
+  "intro": "P4. Explain your observations about the way Kilivila words are pronounced.\n\nBelow are fifteen numbers from the Jakaltek language, spoken in Guatemala, with their equivalents in digits in random order.",
   "corpus": {
-    "sourceLabel": "Jakaltek",
-    "targetLabel": "Translations (Scrambled)",
-    "sourceItems": [
+    "formALabel": "Form A",
+    "formBLabel": "Form B",
+    "entries": [
       {
-        "id": "s-1",
-        "text": "Jakaltek"
+        "id": "p-1",
+        "formA": "lahunheb’ yoxk’al",
+        "formB": "A.",
+        "gloss": "1"
       },
       {
-        "id": "s-2",
-        "text": "hunlahunhk’al"
+        "id": "p-2",
+        "formA": "b’alunheb’",
+        "formB": "B.",
+        "gloss": "4"
       },
       {
-        "id": "s-3",
-        "text": "+Const: all English consonants"
+        "id": "p-3",
+        "formA": "hunlahunheb’ sb’alunhk’al",
+        "formB": "C.",
+        "gloss": "7"
       },
       {
-        "id": "s-4",
-        "text": "+Stop: p"
+        "id": "p-4",
+        "formA": "hujeb’",
+        "formB": "D.",
+        "gloss": "9"
       },
       {
-        "id": "s-5",
-        "text": "d, k"
-      }
-    ],
-    "targetItems": [
-      {
-        "id": "t-1",
-        "label": "A",
-        "text": "Digits"
+        "id": "p-5",
+        "formA": "kanheb’ skab’lahunhk’al",
+        "formB": "E.",
+        "gloss": "16"
       },
       {
-        "id": "t-2",
-        "label": "B",
-        "text": "M. 220"
+        "id": "p-6",
+        "formA": "hujeb’ shujk’al",
+        "formB": "F.",
+        "gloss": "20"
       },
       {
-        "id": "t-3",
-        "label": "C",
-        "text": "+Vow: all English vowels or sequences of vowels"
+        "id": "p-7",
+        "formA": "oxk’al",
+        "formB": "G.",
+        "gloss": "50"
       },
       {
-        "id": "t-4",
-        "label": "D",
-        "text": "b, t"
+        "id": "p-8",
+        "formA": "kanhlahunheb’ swajk’al",
+        "formB": "H.",
+        "gloss": "60"
       },
       {
-        "id": "t-5",
-        "label": "E",
-        "text": "g"
+        "id": "p-9",
+        "formA": "oxeb’ slahunhk’al",
+        "formB": "I.",
+        "gloss": "114"
+      },
+      {
+        "id": "p-10",
+        "formA": "hune’",
+        "formB": "J.",
+        "gloss": "127"
+      },
+      {
+        "id": "p-11",
+        "formA": "wajlahunheb’",
+        "formB": "K.",
+        "gloss": "171"
+      },
+      {
+        "id": "p-12",
+        "formA": "hunk’al",
+        "formB": "L.",
+        "gloss": "183"
+      },
+      {
+        "id": "p-13",
+        "formA": "wajlahunheb’ skanhlahunhk’al",
+        "formB": "N.",
+        "gloss": "224"
+      },
+      {
+        "id": "p-14",
+        "formA": "kanheb’",
+        "formB": "O.",
+        "gloss": "276"
       }
     ]
   },
   "tasks": [
     {
       "id": "t1",
-      "label": "1",
-      "prompt": "Solve the tasks in the Official Problem PDF and record your rules and translations here."
+      "label": "Q1",
+      "prompt": "On your Answer Sheets, indicate the correct correspondences."
+    },
+    {
+      "id": "t2",
+      "label": "Q2",
+      "prompt": "Translate into digits: kab’eb’ oxlahunk’al oxlahunheb’ swajlahunhk’al"
+    },
+    {
+      "id": "t3",
+      "label": "Q3",
+      "prompt": "Give the Jakaltek for: 14 137 162 241"
+    },
+    {
+      "id": "t4",
+      "label": "Q4",
+      "prompt": "Explain the structure of the Jakaltek numbering system. Make sure you record your answers in your Answer Sheets!"
+    },
+    {
+      "id": "t5",
+      "label": "Q4.R",
+      "prompt": "Follow the Rules (1/5) [10 Points] Languages change over time in systematic ways. For example, Old English had many words beginning with the letter f followed by n, which in Modern English has become s. Thus, Old English fnesen became Modern English sneeze. Luckily, the computational linguists at NACLO, IncTM have discovered a machine in their basement which can model these changes. To do so, the machine takes phonological rules as input, which follow the pattern shown below:"
     }
   ],
+  "round": "Problems",
+  "problem_number": "17",
   "pdf_url": "https://olimpicos.net/files/naclo/NACLO_2024_2_Q9-18.pdf"
 }

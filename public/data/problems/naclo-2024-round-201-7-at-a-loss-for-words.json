@@ -7,42 +7,157 @@
   "type": "rosetta",
   "difficulty": "Intermediate",
   "source_url": "https://olimpicos.net/naclo/#2024",
-  "round": "Problems",
-  "problem_number": "7",
-  "intro": "Make sure you record your answers in your Answer Sheets! Researchers at NACLO Labs are working on machine-to-machine communication, and they need your help with something! They are trying to program two robots to talk to each other about cards with shapes on them. Here are some shapes they are using: The two robots are called Describo and Selectrix. Describo’s job will be to choose a card at random and describe it. Selectrix’s job will be to select the correct card that Describo described. It would be easy for Describo to describe each card uniquely. For example, it could say “filled circle”, “unfilled circle”, and “unfilled square.” But NACLO Labs wants the descriptions to be more efficient. They want the robots to follow something called Rational Speech Acts theory. This theory says that a rational speaker, when deciding what to say, will consider both the cost of their utterance as well as the likelihood that they will be understood. To make matters simple, we will say that the cost of an utterance will just be the number of words it contains: Saying nothing has a cost of zero; saying “filled”, “unfilled”, “square”, or “circle” has a cost",
+  "intro": "Make sure you record your answers in your Answer Sheets!\n\nResearchers at NACLO Labs are working on machine-to-machine communication, and they need your help with something! They are trying to program two robots to talk to each other about cards with shapes on them. Here are some shapes they are using: The two robots are called Describo and Selectrix. Describo’s job will be to choose a card at random and describe it. Selectrix’s job will be to select the correct card that Describo described. It would be easy for Describo to describe each card uniquely. For example, it could say “filled circle”, “unfilled circle”, and “unfilled square.” But NACLO Labs wants the descriptions to be more efficient. They want the robots to follow something called Rational Speech Acts theory. This theory says that a rational speaker, when deciding what to say, will consider both the cost of their utterance as well as the likelihood that they will be understood. To make matters simple, we will say that the cost of an utterance will just be the number of words it contains: Saying nothing has a cost of zero; saying “filled”, “unfilled”, “square”, or “circle” has a cost of one; and saying “filled circle”, “unfilled circle”, or “unfilled square” has a cost of two.",
   "corpus": {
     "sourceLabel": "At a Loss for Words",
-    "targetLabel": "English / Gloss",
+    "targetLabel": "English / Notes",
     "entries": [
       {
         "id": "r-1",
-        "source": "masasevalit",
-        "target": "to take a turn"
+        "source": "(G) At a Loss for Words (1/5) [15 Points]",
+        "target": ""
       },
       {
         "id": "r-2",
-        "source": "(f)",
-        "target": "taking turns"
+        "source": "Now the question is how Describo can make the shortest utterance that Selectrix can understand. If Describo",
+        "target": ""
       },
       {
         "id": "r-3",
-        "source": "1. “filled”",
-        "target": "2. “unfilled”"
-      },
-      {
-        "id": "r-4",
-        "source": "3. “striped”",
-        "target": "4. “spotted”"
+        "source": "correctly. Therefore, it would make sense for Describo to say “filled” instead of “filled circle.”",
+        "target": ""
       }
     ]
   },
   "tasks": [
     {
       "id": "t1",
-      "label": "1",
-      "prompt": "Solve the tasks in the Official Problem PDF and record your rules and translations here."
+      "label": "G1",
+      "prompt": "Here is a question to ponder: Suppose that, instead of machines, you and one other (rational) person had to communicate in this way, which is logical but not normal for humans. The other person is Describo and you are Selectrix, and the two of you are looking at the set of three cards shown above. The other person told you to choose the “circle.” Which object does the other person want you to pick? Circle this object on your Answer Sheet. (Remember, the other person is using the Rational Speech Acts theory)."
+    },
+    {
+      "id": "t2",
+      "label": "G2",
+      "prompt": "Describe each shape in a way that has the smallest cost while remaining understandable. Your descriptions should come from the list below. You should provide each answer by writing a number from 1 to 11 next to each shape on your Answer Sheet. If multiple descriptions are tied for having the smallest cost while being understandable, you should only write one. If your descriptions were given to a (rational) listener, they should be able to understand exactly which card each description refers to—so make sure to"
+    },
+    {
+      "id": "t3",
+      "label": "G2.1",
+      "prompt": "“filled”"
+    },
+    {
+      "id": "t4",
+      "label": "G2.2",
+      "prompt": "“unfilled”"
+    },
+    {
+      "id": "t5",
+      "label": "G2.3",
+      "prompt": "“striped”"
+    },
+    {
+      "id": "t6",
+      "label": "G2.4",
+      "prompt": "“circle”"
+    },
+    {
+      "id": "t7",
+      "label": "G2.5",
+      "prompt": "“triangle”"
+    },
+    {
+      "id": "t8",
+      "label": "G2.6",
+      "prompt": "“square”"
+    },
+    {
+      "id": "t9",
+      "label": "G2.7",
+      "prompt": "“filled triangle”"
+    },
+    {
+      "id": "t10",
+      "label": "G2.8",
+      "prompt": "“filled circle”"
+    },
+    {
+      "id": "t11",
+      "label": "G2.9",
+      "prompt": "“unfilled circle”"
+    },
+    {
+      "id": "t12",
+      "label": "G2.10",
+      "prompt": "“unfilled square”"
+    },
+    {
+      "id": "t13",
+      "label": "G2.11",
+      "prompt": "“striped square”"
+    },
+    {
+      "id": "t14",
+      "label": "14",
+      "prompt": "Make sure you record your answers in your Answer Sheets! Now, to push the Rational Speech Acts theory even further, you look at an even bigger set of cards:"
+    },
+    {
+      "id": "t15",
+      "label": "G3",
+      "prompt": "How would you describe each of these shapes with the shortest possible utterance that will still be understood? Record each description on your answer sheet by selecting a description from the list below and writing its number next to the shape it would describe. Note: A pentagon is a five-sided shape, and a hexagon is a six-sided shape. If multiple descriptions are tied for being the shortest one that will be understood, you should only write one."
+    },
+    {
+      "id": "t16",
+      "label": "G3.4",
+      "prompt": "“spotted”"
+    },
+    {
+      "id": "t17",
+      "label": "G3.8",
+      "prompt": "“pentagon”"
+    },
+    {
+      "id": "t18",
+      "label": "G3.9",
+      "prompt": "“hexagon”"
+    },
+    {
+      "id": "t19",
+      "label": "G3.11",
+      "prompt": "“unfilled triangle”"
+    },
+    {
+      "id": "t20",
+      "label": "G3.14",
+      "prompt": "“filled square”"
+    },
+    {
+      "id": "t21",
+      "label": "G3.15",
+      "prompt": "“striped circle”"
+    },
+    {
+      "id": "t22",
+      "label": "G3.16",
+      "prompt": "“filled pentagon”"
+    },
+    {
+      "id": "t23",
+      "label": "G3.17",
+      "prompt": "“spotted square”"
+    },
+    {
+      "id": "t24",
+      "label": "G3.18",
+      "prompt": "“spotted hexagon”"
+    },
+    {
+      "id": "t25",
+      "label": "34",
+      "prompt": "Now we fast-forward several years. Researchers at NACLO are looking through an abandoned lab when they find two robots, along with three envelopes containing cards. The robots had nametags saying “Descriptron” and “Identylizer”, and the envelopes were labeled SMALL, MEDIUM, and LARGE. When they looked in the envelopes, they found that they contained the same cards that NACLO Labs had been working with! The wor"
     }
   ],
+  "round": "Problems",
+  "problem_number": "7",
   "pdf_url": "https://olimpicos.net/files/naclo/NACLO_2024_1_Q1-8.pdf",
   "solution_pdf_url": "https://olimpicos.net/files/naclo/NACLO_2024_1_S1-8.pdf"
 }

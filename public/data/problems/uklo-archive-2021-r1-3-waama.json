@@ -1,0 +1,61 @@
+{
+  "id": "uklo-archive-2021-r1-3-waama",
+  "title": "Waama",
+  "olympiad": "UKLO",
+  "year": 2021,
+  "language": "Waama",
+  "type": "kibuzi",
+  "difficulty": "Foundation",
+  "source_url": "https://www.uklo.org/past-exam-papers/",
+  "intro": "Problem 3. Waama (10 marks) Waama, also called Yoabu, is spoken by about 120,000 people in Benin, in West Africa. It has its own writing system which uses the Roman alphabet. The table below shows fifteen Waama sentences (1-15) and their English translations (A-O) in a different order.\n\nTchando's father died, and he inherited his car.\n\nLanguage family: Altantic-Congo, Gur | Author: Aleka Blackwell | UKLO official level/mean score: Breakthrough / Foundation [42% // 54%]",
+  "corpus": {
+    "sourceLabel": "Waama",
+    "targetLabel": "Translations (Scrambled)",
+    "sourceItems": [
+      {
+        "id": "s-1",
+        "text": "Waama"
+      },
+      {
+        "id": "s-2",
+        "text": "10 Tiibu dori puŋa mii."
+      },
+      {
+        "id": "s-3",
+        "text": "13 Suka miiki pɔmpɔmma."
+      }
+    ],
+    "targetItems": [
+      {
+        "id": "t-1",
+        "label": "A",
+        "text": "English"
+      },
+      {
+        "id": "t-2",
+        "label": "B",
+        "text": "J"
+      },
+      {
+        "id": "t-3",
+        "label": "C",
+        "text": "M The soldiers assembled."
+      }
+    ]
+  },
+  "tasks": [
+    {
+      "id": "t1",
+      "label": "Q3",
+      "prompt": "Write A-O in the bottom row below to show which English sentences translate the Waama sentences 1-15. Waama 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 English"
+    }
+  ],
+  "round": "R1 · Breakthrough, Foundation",
+  "problem_number": "3",
+  "pdf_url": "https://www.uklo.org/wp-content/uploads/2022/05/2021_3-Waama.pdf",
+  "solution_pdf_url": "https://www.uklo.org/wp-content/uploads/2022/05/2021_3-Waama.pdf",
+  "solution": {
+    "notes": "Your name:\n\n           The UK Linguistics Olympiad 2021\n                                 Round 1\n\nSolution and marking.\nScoring: (max 15)\n\n   •   1 point for each correct letter. (max 15)\n\n Waama        1     2   3    4    5     6    7     8     9   10    11   12   13    14   15\n English      J     F   H    O    M     N    K     L     I    A    C     E    B    D    G\n\n\n\n\nCommentary\n1. There is no possessive marker. The structures Tchando house and friend house work similarly to\n   phrases like garage door in English.\n2. Word order is SVO except with object pronouns.\n3. In compound sentences, the coordinating conjunction follows the subject NP.\n4. The word ǹ can mean either and or but depending on the context.\n5. Definiteness is not marked by means of definite or indefinite articles. Definiteness is determined\n   by context.\n6. Instead of prepositions, the language has postpositions (tree under, forest in).\n7. Lexical observations: take means ‘go to’; miiki means ‘pass by’; kpi means ‘die’ in the larger sense\n   of ‘come to an end’; yɔkɔɔti means ‘have fun’ as well as ‘play’.\n8. The nouns in this problem become plural as follows: bika(sg) – bisu(pl).\n9. The third person personal and possessive pronoun o is not gender marked (o = he/she, his/her).",
+    "answers": {}
+  }
+}

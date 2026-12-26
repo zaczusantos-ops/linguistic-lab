@@ -1,0 +1,107 @@
+{
+  "id": "uklo-archive-2020-r1-8-papiamentu",
+  "title": "Papiamentu",
+  "olympiad": "UKLO",
+  "year": 2020,
+  "language": "Papiamentu",
+  "type": "phonology",
+  "difficulty": "Advanced",
+  "source_url": "https://www.uklo.org/past-exam-papers/",
+  "intro": "Problem 8. Stressed out in the Caribbean (20 marks) Papiamentu is a Portuguese creole with many words taken from other European, African and local languages, spoken in the Caribbean islands of the Netherlands Antilles, and recognised there as one of the official languages. In the list of words below, the stressed (i.e. loudest) syllable is underlined. Where there is no underlining, the stress is even. Note that the accent written above some vowels (e.g. è) has nothing to do with stress.\n\nLanguage family: Creole, Portuguese-based | Author: Harold Sommers | UKLO official level/mean score: Advanced_ [46%]",
+  "corpus": {
+    "formALabel": "Form A",
+    "formBLabel": "Form B / Gloss",
+    "entries": [
+      {
+        "id": "p-1",
+        "formA": "apel",
+        "formB": "apple"
+      },
+      {
+        "id": "p-2",
+        "formA": "karson",
+        "formB": "trousers"
+      },
+      {
+        "id": "p-3",
+        "formA": "awero",
+        "formB": "to see"
+      },
+      {
+        "id": "p-4",
+        "formA": "kome",
+        "formB": "to eat"
+      },
+      {
+        "id": "p-5",
+        "formA": "bèrdè",
+        "formB": "green"
+      },
+      {
+        "id": "p-6",
+        "formA": "makamba",
+        "formB": "white man"
+      },
+      {
+        "id": "p-7",
+        "formA": "bòter",
+        "formB": "bottle"
+      },
+      {
+        "id": "p-8",
+        "formA": "retené",
+        "formB": "to hold back"
+      },
+      {
+        "id": "p-9",
+        "formA": "buriku",
+        "formB": "donkey"
+      },
+      {
+        "id": "p-10",
+        "formA": "sinta",
+        "formB": "to sit"
+      },
+      {
+        "id": "p-11",
+        "formA": "falta",
+        "formB": "to lack"
+      },
+      {
+        "id": "p-12",
+        "formA": "sombré",
+        "formB": "hat"
+      },
+      {
+        "id": "p-13",
+        "formA": "hospital",
+        "formB": "hospital"
+      },
+      {
+        "id": "p-14",
+        "formA": "yongotá",
+        "formB": "to kneel"
+      },
+      {
+        "id": "p-15",
+        "formA": "kachó",
+        "formB": "dog"
+      }
+    ]
+  },
+  "tasks": [
+    {
+      "id": "t1",
+      "label": "Q8",
+      "prompt": "For each of the words a-z, write a number in your answer sheet showing which syllable carries the stress; for example, ‘1’ means that the first syllable is stressed. If the stress is even, write ‘0’. a barbulèt butterfly n kunuku farm b barbulètè butterfly o manteca butter c buki book p maribomba wasp d chògògò flamingo q orkan hurricane"
+    }
+  ],
+  "round": "R1 · Advanced",
+  "problem_number": "8",
+  "pdf_url": "https://www.uklo.org/wp-content/uploads/2022/05/2020_8.-Papiamentu.pdf",
+  "solution_pdf_url": "https://www.uklo.org/wp-content/uploads/2022/05/2020_8.-Papiamentu.pdf",
+  "solution": {
+    "notes": "Your name:\n\n             The UK Linguistics Olympiad 2020\n                                    Round 1\n\nSolution and marking.\nScoring: (max 26)\n\n a       b       c       d      e       f       g       h       i       j       k       l       m\n\n 3       3       1       2      1       3       3       2       4       0       1       3       0\n\n n       o       p       q      r       s       t       u       v       w       x       y       z\n\n 2       2       3       2      3       3       1       3       2       3       0       0       2\n\n\n\nCommentary\n\nRules:\n1. When a word other than a verb ends in a vowel, the stress is on the penultimate syllable.\n2. When a word other than a verb ends with a consonant, the stress is on the last syllable.\n3. When a verb has two syllables, the syllables are equally stressed.\n4. When a verb has more than two syllables, the stress is on the last syllable.\n\n\n[Alternative to #1, 2: A non-verb has stress on the last vowel which is followed by a\nconsonant.]\nComment: Of interest, at least to judge from these examples, is that stress placement can serve to\nindicate part of speech: if a final vowel is stressed, it must be a verb. Note also that these rules\nsometimes mean that the stress pattern is different to the pattern in the word’s original language,\ne.g. apel (Dutch appel), hòmber (Spanish hombre)",
+    "answers": {}
+  }
+}

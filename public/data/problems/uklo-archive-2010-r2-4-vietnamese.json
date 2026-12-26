@@ -1,0 +1,88 @@
+{
+  "id": "uklo-archive-2010-r2-4-vietnamese",
+  "title": "Vietnamese",
+  "olympiad": "UKLO",
+  "year": 2010,
+  "language": "Vietnamese",
+  "type": "kibuzi",
+  "difficulty": "Olympiad",
+  "source_url": "https://www.uklo.org/past-exam-papers/",
+  "intro": "2010 R2\n\nVietnamese is now written with a writing system consisting of Roman letters, just like English, but with lots of special markers or “diacritics” to show many distinctions between the sounds of many different vowels and six different tones. That writing system, called Quốc Ngữ, was developed by European missionaries, which is why Vietnamese is written with the same letters as European languages. However, writing first came to Vietnam from China. At first, Vietnamese scholars actually wrote in Chinese, and because of the status of Chinese – as a language of government, literature, and culture – many Chinese words were borrowed into Vietnamese. When Vietnamese scholars started writing their own language, it was easy to see how to write these borrowed words: just use the same character that was used when writing Chinese. The following table gives a number of such characters used to write borrowings from Chinese into Vietnamese, their pronunciations in Vietnamese, and their approximate\n\nLanguage family: Austroasiatic | Author: David Mortensen | UKLO official level/mean score: Round 2 [No Data]",
+  "corpus": {
+    "sourceLabel": "Vietnamese",
+    "targetLabel": "Translations (Scrambled)",
+    "sourceItems": [
+      {
+        "id": "s-1",
+        "text": "A hundred years—in this life span on earth"
+      },
+      {
+        "id": "s-2",
+        "text": "talent and destiny are apt to feud."
+      },
+      {
+        "id": "s-3",
+        "text": "You must go through a play of ebb and flow"
+      },
+      {
+        "id": "s-4",
+        "text": "and watch such things that make you sick at heart."
+      },
+      {
+        "id": "s-5",
+        "text": "Is it so strange that losses balance gains?"
+      },
+      {
+        "id": "s-6",
+        "text": "Blue Heaven‘s habit is to strike a rose from spite."
+      }
+    ],
+    "targetItems": [
+      {
+        "id": "t-1",
+        "label": "A",
+        "text": "(i)"
+      },
+      {
+        "id": "t-2",
+        "label": "B",
+        "text": "(ii)"
+      },
+      {
+        "id": "t-3",
+        "label": "C",
+        "text": "(iii)"
+      },
+      {
+        "id": "t-4",
+        "label": "D",
+        "text": "(iv)"
+      },
+      {
+        "id": "t-5",
+        "label": "E",
+        "text": "(v)"
+      },
+      {
+        "id": "t-6",
+        "label": "F",
+        "text": "(vi)"
+      }
+    ]
+  },
+  "tasks": [
+    {
+      "id": "t1",
+      "label": "4.1",
+      "prompt": "English i ii iii iv v vi Chữ Nôm (a-f) Quốc Ngữ (1-6) 6 4.2"
+    }
+  ],
+  "round": "R2 · Round 2",
+  "problem_number": "4",
+  "pdf_url": "https://www.uklo.org/wp-content/uploads/2022/09/2010r2.4-Vietnamese.pdf",
+  "solution_pdf_url": "https://www.uklo.org/wp-content/uploads/2022/09/2010r2.4-Vietnamese.pdf",
+  "solution": {
+    "notes": "2010 R2\n\nSolutions\n\n                                                      11\n4.1. English     i   ii   iii   iv   v     vi\n\nChữ Nôm (a-f)    f   a    e     d    b     c\n\nQuốc Ngữ (1-6)   2   5    1     4    (6)   3\n\n\n\n                                                      4\n4.2",
+    "answers": {}
+  }
+}

@@ -7,8 +7,6 @@
   "type": "rosetta",
   "difficulty": "Olympiad",
   "source_url": "https://olimpicos.net/iol/#2011",
-  "round": "Individual Contest",
-  "problem_number": "4",
   "intro": "—Olga Kuznetsova\n\nProblem #4 (20 points). Given are words in Nahuatl as well as their English translations in arbitrary order:\n\nacalhuah, achilli , atl , callah, calhuah, chilatl , chilli , colli , coltzintli , conehuah, conehuahcapil , conetl , oquichconetl , oquichhuah, oquichtotoltzintli , tehuah, tetlah, totoltetl\n\nwater, child, master of house, water pepper, revered turkey-cock, mother, village, chili water, grandfather/ancestor, stony ground, boy, possessor of stones (= person who lives in a stony place), chili, turkey egg, canoe owner, mum(my), wife, revered grandfather/ancestor",
   "corpus": {
     "sourceLabel": "Nahuatl",
@@ -29,69 +27,11 @@
     {
       "id": "t3",
       "label": "c",
-      "prompt": "Translate into English: cacahuatl , cacahuatetl , cacahuaatl , cacahuahuah. ! !   Classical Nahuatl was the language of the Aztec Empire in Mexico. c = qu = k , ch = ch in church, hu = w in win, tl and tz are consonants. Water pepper (Polygonum hydropiper ) is a wild plant. Chili water is a Aztec drink containing chili pepper.                                                                         —Liudmila Fedorova Individual Contest Problems"
-    },
-    {
-      "id": "t4",
-      "label": "a",
-      "prompt": "Here are some facts about barcodes A–I, in no particular order. Give the letter of the barcode in each case, and answer any other questions:"
-    },
-    {
-      "id": "t5",
-      "label": "1",
-      "prompt": "toilet paper (Spain) is barcode E;"
-    },
-    {
-      "id": "t6",
-      "label": "2",
-      "prompt": "smoked salmon (Ireland), product code = 02661, checksum = ?;"
-    },
-    {
-      "id": "t7",
-      "label": "3",
-      "prompt": "The Lost Symbol (ISBN book);"
-    },
-    {
-      "id": "t8",
-      "label": "4",
-      "prompt": "pork steak (packed in the store), cost = 4 euros and 16 cents;"
-    },
-    {
-      "id": "t9",
-      "label": "5",
-      "prompt": "mop head (from where?), full code = 4-023103-075702;"
-    },
-    {
-      "id": "t10",
-      "label": "6",
-      "prompt": "cholesterol-lowering spread (Finland);"
-    },
-    {
-      "id": "t11",
-      "label": "7",
-      "prompt": "sirloin steak (packed in the store), cost = ?;"
-    },
-    {
-      "id": "t12",
-      "label": "8",
-      "prompt": "Korsordboken (puzzle magazine, Sweden), full code = ?;"
-    },
-    {
-      "id": "t13",
-      "label": "9",
-      "prompt": "Mots Codés (puzzle magazine, France)."
-    },
-    {
-      "id": "t14",
-      "label": "b",
-      "prompt": "Draw the (imaginary) barcode 1-453927-348790 in the grid that you will find on one of your sheets. Some of it has been filled in to help you."
-    },
-    {
-      "id": "t15",
-      "label": "c",
-      "prompt": "The barcode below is from Dagbladet, a newspaper from Norway. Write out the full code. What is the system number or country code for Norway?                              —Hugh Dobbs Individual Contest Problems A. B. C. D. E. F. G. H. I. Name: Place number:                                                  Problem #5   Sheet # (b) If you need another copy of this sheet, ask the invigilator."
+      "prompt": "Translate into English: cacahuatl , cacahuatetl , cacahuaatl , cacahuahuah."
     }
   ],
+  "round": "Individual Contest",
+  "problem_number": "4",
   "pdf_url": "https://olimpicos.net/files/iol/IOL_2011_Q1-5.pdf",
   "solution_pdf_url": "https://olimpicos.net/files/iol/IOL_2011_S1-5.pdf"
 }

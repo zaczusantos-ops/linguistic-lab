@@ -7,9 +7,7 @@
   "type": "rosetta",
   "difficulty": "Intermediate",
   "source_url": "https://olimpicos.net/naclo/#2015",
-  "round": "Problems",
-  "problem_number": "10",
-  "intro": "Georgian (Kartuli) is the official language of the country Georgia that is unrelated to neighboring Russian and Turkish. Below are twelve Georgian sentences with their English translations. (sg.) stands for singular; (pl.) stands for plural. J1. Translate the following sentences into English: a. წერილს აღებენ. b. კომპუტერი შეაკეთეთ. c. ადამ მუზეუმს აშენებს. Khachapuri is a traditional Georgian dish of cheese-filled bread. d. ისტორია დავწერეთ. J2. Translate the following sentences into Georgian: a. You (sg.) are opening a barn. b. I have repaired the car.",
+  "intro": "Georgian (Kartuli) is the official language of the country Georgia that is unrelated to neighboring Russian and Turkish. Below are twelve Georgian sentences with their English translations. (sg.) stands for singular; (pl.) stands for plural.",
   "corpus": {
     "sourceLabel": "Georgian Transitive Verbs",
     "targetLabel": "English / Gloss",
@@ -74,10 +72,57 @@
   "tasks": [
     {
       "id": "t1",
-      "label": "1",
-      "prompt": "Solve the tasks in the Official Problem PDF and record your rules and translations here."
+      "label": "J1",
+      "prompt": "Translate the following sentences into English:"
+    },
+    {
+      "id": "t2",
+      "label": "J1.a",
+      "prompt": "წერილს აღებენ."
+    },
+    {
+      "id": "t3",
+      "label": "J1.b",
+      "prompt": "კომპუტერი შეაკეთეთ."
+    },
+    {
+      "id": "t4",
+      "label": "J1.c",
+      "prompt": "ადამ მუზეუმს აშენებს. Khachapuri is a traditional Georgian dish of cheese-filled bread."
+    },
+    {
+      "id": "t5",
+      "label": "J1.d",
+      "prompt": "ისტორია დავწერეთ."
+    },
+    {
+      "id": "t6",
+      "label": "J2",
+      "prompt": "Translate the following sentences into Georgian:"
+    },
+    {
+      "id": "t7",
+      "label": "J2.a",
+      "prompt": "You (sg.) are opening a barn."
+    },
+    {
+      "id": "t8",
+      "label": "J2.b",
+      "prompt": "I have repaired the car."
+    },
+    {
+      "id": "t9",
+      "label": "J2.c",
+      "prompt": "We are receiving dinner."
+    },
+    {
+      "id": "t10",
+      "label": "J2.d",
+      "prompt": "They have made a gift."
     }
   ],
+  "round": "Problems",
+  "problem_number": "10",
   "pdf_url": "https://olimpicos.net/files/naclo/NACLO_2015_2_Q10.pdf",
   "solution_pdf_url": "https://olimpicos.net/files/naclo/NACLO_2015_2_S10.pdf"
 }

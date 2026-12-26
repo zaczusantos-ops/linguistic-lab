@@ -7,9 +7,7 @@
   "type": "numerals",
   "difficulty": "Intermediate",
   "source_url": "https://olimpicos.net/naclo/#2012",
-  "round": "Problems",
-  "problem_number": "8",
-  "intro": "[10 points] Waorani is an indigenous language from Ecuador. The following arithmetic expressions involve the numbers from 1 to 10 in Waorani. The × symbol is used to denote multiplication. The square of a number n is marked as n2. Each underlined sequence represents one number from 1 to 10. H-1 Can you write these numbers in Waorani? 3= 5= 7= 10 =",
+  "intro": "[10 points] Waorani is an indigenous language from Ecuador. The following arithmetic expressions involve the numbers from 1 to 10 in Waorani. The × symbol is used to denote multiplication. The square of a number n is marked as n2. Each underlined sequence represents one number from 1 to 10.",
   "corpus": {
     "kind": "equations",
     "entries": [
@@ -35,9 +33,11 @@
     {
       "id": "t1",
       "label": "1",
-      "prompt": "Solve the tasks in the Official Problem PDF and record your rules and translations here."
+      "prompt": "H-1 Can you write these numbers in Waorani? 3= 5= 7= 10 ="
     }
   ],
+  "round": "Problems",
+  "problem_number": "8",
   "pdf_url": "https://olimpicos.net/files/naclo/NACLO_2012_1_Q8.pdf",
   "solution_pdf_url": "https://olimpicos.net/files/naclo/NACLO_2012_1_S8.pdf"
 }

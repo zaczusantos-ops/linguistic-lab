@@ -3,91 +3,79 @@
   "title": "Interstellar First Contact",
   "olympiad": "NACLO",
   "year": 2012,
-  "language": "Interstellar First Contact",
+  "language": "Centauri",
   "type": "rosetta",
   "difficulty": "Intermediate",
   "source_url": "https://olimpicos.net/naclo/#2012",
-  "round": "Problems",
-  "problem_number": "3",
-  "intro": "[10 points] It's hard enough to translate between languages when you understand both languages. It's harder still when you only understand one. But what do computers do? They don't truly understand either language. To illustrate the challenge that computers face, Kevin Knight posed this classic puzzle (Knight 1997): given two equivalent texts in two unknown alien languages, how would you go about translating one to another? It is the year 2354 AD. Our scientists have been eavesdropping on messages between two alien civilizations for a very long time, but we have never met either. The closest aliens, the Centauri, have finally begun to communicate with us. Their first message was a message of peace, “Farok crrok hihok yorok clok kantok ok -yurp.” Now, we know that the Centauri have been in contact for some time with the Arcturan race, who live in an- other solar system. We have never had contact with the Arcturans, but newly developed technology makes it possible for us to send them a message. We would like to send them, first, a message of peace, but be-",
+  "intro": "[10 points] It's hard enough to translate between languages when you understand both languages. It's harder still when you only understand one. But what do computers do? They don't truly understand either language. To illustrate the challenge that computers face, Kevin Knight posed this classic puzzle (Knight 1997): given two equivalent texts in two unknown alien languages, how would you go about translating one to another? It is the year 2354 AD. Our scientists have been eavesdropping on messages between two alien civilizations for a very long time, but we have never met either. The closest aliens, the Centauri, have finally begun to communicate with us. Their first message was a message of peace, “Farok crrok hihok yorok clok kantok ok -yurp.” Now, we know that the Centauri have been in contact for some time with the Arcturan race, who live in an- other solar system. We have never had contact with the Arcturans, but newly developed technology makes it possible for us to send them a message. We would like to send them, first, a message of peace, but be- cause we do not understand their language, this is not an easy task. Luckily, we have intercepted communications from the Centauri that include both languages. Here are 12",
   "corpus": {
-    "sourceLabel": "Interstellar First Contact",
+    "sourceLabel": "Centauri",
     "targetLabel": "English / Gloss",
     "entries": [
       {
         "id": "r-1",
-        "source": "YOUR NAME:",
-        "target": "REGISTRATION #"
-      },
-      {
-        "id": "r-2",
         "source": "CENTAURI",
         "target": "ARCTURAN"
       },
       {
-        "id": "r-3",
+        "id": "r-2",
         "source": "ok-voon ororok sprok.",
         "target": "at-voon bichat dat."
       },
       {
-        "id": "r-4",
+        "id": "r-3",
         "source": "ok-drubel ok-voon anok plok sprok.",
         "target": "at-drubel at-voon pippat rrat dat."
       },
       {
-        "id": "r-5",
+        "id": "r-4",
         "source": "erok sprok izok hihok ghirok.",
         "target": "totat dat arrat vat hilat."
       },
       {
-        "id": "r-6",
+        "id": "r-5",
         "source": "ok-voon anok drok brok jok.",
         "target": "at-voon krat pippat sat lat."
       },
       {
-        "id": "r-7",
+        "id": "r-6",
         "source": "wiwok farok izok stok.",
         "target": "totat jjat quat cat."
       },
       {
-        "id": "r-8",
+        "id": "r-7",
         "source": "lalok sprok izok jok stok.",
         "target": "wat dat krat quat cat."
       },
       {
-        "id": "r-9",
+        "id": "r-8",
         "source": "lalok farok ororok lalok sprok izok enemok.",
         "target": "wat jjat bichat wat dat vat eneat."
       },
       {
-        "id": "r-10",
+        "id": "r-9",
         "source": "lalok brok anok plok nok.",
         "target": "iat lat pippat rrat nnat."
       },
       {
-        "id": "r-11",
+        "id": "r-10",
         "source": "wiwok nok izok kantok ok-yurp.",
         "target": "totat nnat quat oloat at-yurp."
       },
       {
-        "id": "r-12",
+        "id": "r-11",
         "source": "lalok mok nok yorok ghirok clok.",
         "target": "wat nnat gat mat bat hilat."
       },
       {
-        "id": "r-13",
+        "id": "r-12",
         "source": "lalok nok crrok hihok yorok zanzanok.",
         "target": "wat nnat arrat mat zanzanat."
       },
       {
-        "id": "r-14",
+        "id": "r-13",
         "source": "lalok rarok nok izok hihok mok.",
         "target": "wat nnat forat arrat vat gat."
-      },
-      {
-        "id": "r-15",
-        "source": "YOUR NAME:",
-        "target": "REGISTRATION #"
       }
     ]
   },
@@ -95,9 +83,11 @@
     {
       "id": "t1",
       "label": "1",
-      "prompt": "Solve the tasks in the Official Problem PDF and record your rules and translations here."
+      "prompt": "Translate this message into Centauri. There may be more than one correct reply."
     }
   ],
+  "round": "Problems",
+  "problem_number": "3",
   "pdf_url": "https://olimpicos.net/files/naclo/NACLO_2012_1_Q3.pdf",
   "solution_pdf_url": "https://olimpicos.net/files/naclo/NACLO_2012_1_S3.pdf"
 }

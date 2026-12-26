@@ -7,8 +7,6 @@
   "type": "rosetta",
   "difficulty": "Olympiad",
   "source_url": "https://olimpicos.net/iol/#2021",
-  "round": "Individual Contest",
-  "problem_number": "1",
   "intro": "Problem 1 (20 points). Here are some numerals in Ekari and their values:",
   "corpus": {
     "sourceLabel": "Ekari",
@@ -75,9 +73,11 @@
     {
       "id": "t2",
       "label": "b",
-      "prompt": "Write out in Ekari: 1, 19, 26, 104, 292. One of these numbers can be expressed in two ways. Give them both. △ !    Ekari belongs to the Paniai Lakes group of the Trans-New Guinea family. It is spoken by approx. 100,000 people in the Indonesian province of Papua.       —Aleksejs Peguševs Individual Contest Problems"
+      "prompt": "Write out in Ekari: 1, 19, 26, 104, 292. One of these numbers can be expressed in two ways. Give them both."
     }
   ],
+  "round": "Individual Contest",
+  "problem_number": "1",
   "pdf_url": "https://olimpicos.net/files/iol/IOL_2021_Q1-5.pdf",
   "solution_pdf_url": "https://olimpicos.net/files/iol/IOL_2021_S1-5.pdf"
 }

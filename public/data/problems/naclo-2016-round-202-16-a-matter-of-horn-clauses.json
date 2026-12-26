@@ -7,9 +7,7 @@
   "type": "rosetta",
   "difficulty": "Intermediate",
   "source_url": "https://olimpicos.net/naclo/#2016",
-  "round": "Problems",
-  "problem_number": "16",
-  "intro": "A Horn clause, named for logician Alfred Horn, is a notation used in mathematics and in logic programs such as Prolog. Horn clauses offer a flexible way to write the rules of grammar for a language. This problem will introduce you to Horn clause notation and ask you to use the notation to describe English and Swiss German. Let's start with English, since you already know it. To capture a simple fragment of English, we might say that a sentence consists of a noun followed by a verb. If we write S to mean sentence, N to mean noun, and V to mean verb, the following Horn clause captures this intuition: S(xy) :- N(x), V(y). This rule says that if we have a noun x and a verb y, we can make a sentence by putting x and y together in that order. Horn clauses with the ‘:-’ symbol are called rules, and they tell us how to derive the thing on the left side of the ‘:-’ from the things on the right side of the ‘:-’. Note that the labels S, N, and V don't affect how the rule behaves; they are simply chosen to help us remember what we're representing. However, so far we haven't given ourselves any nouns or verbs, so we can't make a sentence. The following",
+  "intro": "A Horn clause, named for logician Alfred Horn, is a notation used in mathematics and in logic programs such as Prolog. Horn clauses offer a flexible way to write the rules of grammar for a language. This problem will introduce you to Horn clause notation and ask you to use the notation to describe English and Swiss German.\n\nLet's start with English, since you already know it. To capture a simple fragment of English, we might say that a sentence consists of a noun followed by a verb. If we write S to mean sentence, N to mean noun, and V to mean verb, the following Horn clause captures this intuition:\n\nS(xy) :- N(x), V(y).\n\nThis rule says that if we have a noun x and a verb y, we can make a sentence by putting x and y together in that order. Horn clauses with the ‘:-’ symbol are called rules, and they tell us how to derive the thing on the left side of the ‘:-’ from the things on the right side of the ‘:-’. Note that the labels S, N, and V don't affect how the rule behaves; they are simply chosen to help us remember what we're representing.\n\nHowever, so far we haven't given ourselves any nouns or verbs, so we can't make a sentence. The following Horn clauses give us nouns and verbs to work with:",
   "corpus": {
     "sourceLabel": "A matter of Horn clauses",
     "targetLabel": "English / Gloss",
@@ -54,10 +52,17 @@
   "tasks": [
     {
       "id": "t1",
-      "label": "1",
-      "prompt": "Solve the tasks in the Official Problem PDF and record your rules and translations here."
+      "label": "P1",
+      "prompt": "The rules above can only generate a fixed, finite number of sentences, but there is no clear upper limit on the length of grammatical English sentences. For example, consider the following sentences: We helped Mary help John paint the house. We helped Mary help John help Kim paint the house. We helped Mary help John help Kim help John paint the house. We let Mary let John let Kim paint the house. We let Mary help John let Kim paint the house. We let Mary help John help Kim let Mary help John let Mary paint the house."
+    },
+    {
+      "id": "t2",
+      "label": "P2",
+      "prompt": "Let's look at similar sentences in Swiss German: Jan säit das mer em Hans em Jan es huus hälfed hälfe aastriiche. Jan says that we helped Hans help Jan paint the house. Jan säit das mer em Hans em Jan em Hans es huus hälfed hälfe hälfe aastriiche. Jan says that we helped Hans help Jan help Hans paint the house. Jan säit das mer em Hans em Jan em Hans em Jan es huus hälfed hälfe hälfe hälfe aastriiche. Jan says that we helped Hans help Jan help Hans help Jan paint the house."
     }
   ],
+  "round": "Problems",
+  "problem_number": "16",
   "pdf_url": "https://olimpicos.net/files/naclo/NACLO_2016_2_Q16.pdf",
   "solution_pdf_url": "https://olimpicos.net/files/naclo/NACLO_2016_2_S16.pdf"
 }

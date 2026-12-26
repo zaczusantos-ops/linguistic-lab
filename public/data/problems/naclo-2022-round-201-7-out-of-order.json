@@ -7,9 +7,7 @@
   "type": "rosetta",
   "difficulty": "Intermediate",
   "source_url": "https://olimpicos.net/naclo/#2022",
-  "round": "Problems",
-  "problem_number": "7",
-  "intro": "We are used to hearing sentences one word at a time. Sometimes, this can cause confusion. Think about this sentence: Katherine believes Lydia is lying. If you read the sentence from left to right, you would first read Katherine, then believes, and then Lydia. At this point, you would think that Katherine believes Lydia. After reading the rest of the words, you would need to go back and fix your incorrect first impression. Instead of receiving words one at a time, some computers take in the entire sentence at once. This approach can help avoid the confusion illustrated above. In addition, it is often more efficient because the computer does not have to wait while it processes one word before it can move on to the next one. For the all-at-once approach to work, the computer needs its input to be in a representation that does not depend on the order of its elements. In this problem, we focus on some representations of this type. To simplify the scenario, we will only talk about sentences as sequences of letters, even though most language",
+  "intro": "We are used to hearing sentences one word at a time. Sometimes, this can cause confusion. Think about this sentence: Katherine believes Lydia is lying. If you read the sentence from left to right, you would first read Katherine, then believes, and then Lydia. At this point, you would think that Katherine believes Lydia. After reading the rest of the words, you would need to go back and fix your incorrect first impression. Instead of receiving words one at a time, some computers take in the entire sentence at once. This approach can help avoid the confusion illustrated above. In addition, it is often more efficient because the computer does not have to wait while it processes one word before it can move on to the next one. For the all-at-once approach to work, the computer needs its input to be in a representation that does not depend on the order of its elements. In this problem, we focus on some representations of this type. To simplify the scenario, we will only talk about sentences as sequences of letters, even though most language technology today is based around larger units such as words. For example, a word-based system would view “good morning” as two words (“good” and “morning”), while a letter-based system would view “good",
   "corpus": {
     "sourceLabel": "Out of Order",
     "targetLabel": "English / Notes",
@@ -21,122 +19,62 @@
       },
       {
         "id": "r-2",
-        "source": "technology today is based around larger units such as words. For example, a word-based system would view",
-        "target": ""
-      },
-      {
-        "id": "r-3",
-        "source": "“good morning” as two words (“good” and “morning”), while a letter-based system would view “good",
-        "target": ""
-      },
-      {
-        "id": "r-4",
         "source": "morning” as eleven letters (“g”, “o”, “o”, “d”, “m”, “o”, “r”, “n”, “i”, “n”, and “g”).",
         "target": ""
       },
       {
-        "id": "r-5",
+        "id": "r-3",
         "source": "In the Bag",
         "target": ""
       },
       {
-        "id": "r-6",
+        "id": "r-4",
         "source": "One very simple representation that avoids using a sequence is called a bag of words (or, in our case, a bag",
         "target": ""
       },
       {
-        "id": "r-7",
+        "id": "r-5",
         "source": "of letters). For example, the word GREEN would be represented as the bag of letters [E,E,G,N,R]. Note that",
         "target": ""
       },
       {
-        "id": "r-8",
+        "id": "r-6",
         "source": "[E,E,G,N,R] is the same bag of letters as [G,E,N,E,R] or [G,R,E,E,N] - although these look different on the",
         "target": ""
       },
       {
-        "id": "r-9",
+        "id": "r-7",
         "source": "printed page, they are the same to a bag-of-letters computer system.",
         "target": ""
       },
       {
-        "id": "r-10",
+        "id": "r-8",
         "source": "Using a bag of letters can cause some confusion. Recently, Professor Eliza Shrdlu asked her computer",
         "target": ""
       },
       {
-        "id": "r-11",
+        "id": "r-9",
         "source": "assistant to prepare dinner for an enormous party. The computer asked how many people were attending,",
         "target": ""
       },
       {
-        "id": "r-12",
+        "id": "r-10",
         "source": "and Professor Shrdlu answered OVERFIFTY. Unfortunately, the computer received this answer as the bag of",
         "target": ""
       },
       {
-        "id": "r-13",
+        "id": "r-11",
         "source": "letters [E,F,F,I,O,R,T,V,Y], which the computer misinterpreted: it rearranged these letters to get a smaller",
         "target": ""
       },
       {
-        "id": "r-14",
+        "id": "r-12",
         "source": "number than what Professor Shrdlu had intended. As a result, there was not enough food at the party for all",
         "target": ""
       },
       {
-        "id": "r-15",
+        "id": "r-13",
         "source": "of the guests.",
-        "target": ""
-      },
-      {
-        "id": "r-16",
-        "source": "G1. How many people did the computer think would be at the party? You don’t need to include any",
-        "target": ""
-      },
-      {
-        "id": "r-17",
-        "source": "punctuation or spaces in your answer. [HINT: The answer is a number between one and fifty.]",
-        "target": ""
-      },
-      {
-        "id": "r-18",
-        "source": "(G) Out of Order (2/3)",
-        "target": ""
-      },
-      {
-        "id": "r-19",
-        "source": "Location, Location, Location",
-        "target": ""
-      },
-      {
-        "id": "r-20",
-        "source": "In order to avoid this sort of confusion, we need to insert information about the order of the letters. We can",
-        "target": ""
-      },
-      {
-        "id": "r-21",
-        "source": "do this by annotating each letter with its position in the sequence.",
-        "target": ""
-      },
-      {
-        "id": "r-22",
-        "source": "G2. What message does the following representation encode? You don’t need to include any punctuation or",
-        "target": ""
-      },
-      {
-        "id": "r-23",
-        "source": "spaces in your answer.",
-        "target": ""
-      },
-      {
-        "id": "r-24",
-        "source": "must be inferred from the numbers they are associated with, not from the order that the letters appear on",
-        "target": ""
-      },
-      {
-        "id": "r-25",
-        "source": "the page. The representation would not be changed if we rearranged it as [P:10, E:20, O:11, A:21, Y:9, I:13,",
         "target": ""
       }
     ]
@@ -144,10 +82,32 @@
   "tasks": [
     {
       "id": "t1",
-      "label": "1",
-      "prompt": "Solve the tasks in the Official Problem PDF and record your rules and translations here."
+      "label": "G1",
+      "prompt": "How many people did the computer think would be at the party? You don’t need to include any punctuation or spaces in your answer. [HINT: The answer is a number between one and fifty.] Location, Location, Location In order to avoid this sort of confusion, we need to insert information about the order of the letters. We can do this by annotating each letter with its position in the sequence."
+    },
+    {
+      "id": "t2",
+      "label": "G2",
+      "prompt": "What message does the following representation encode? You don’t need to include any punctuation or spaces in your answer. [O:16, N:17, E:7, A:21, O:11, E:20, P:10, C:18, M:4, L:19, E:3, D:6, I:15, A:5, I:1, Y:9, S:12, V:2, M:8, T:14, R:22, I:13] Note that, like the bag of letters, the representation just above is still not a sequence: the order of the letters must be inferred from the numbers they are associated with, not from the order that the letters appear on"
+    },
+    {
+      "id": "t3",
+      "label": "G3",
+      "prompt": "There are other possible ways to represent linear position besides the approach shown in G2. What message does the following representation encode? You don’t need to include any punctuation or spaces in your answer. [6:U, 4:P, 10:B, 1:N, 9:A, 5:P, 2:A, 7:K, 3:L, 8:C] Barking Up the Right Tree In linguistics, words and phrases are usually analyzed using a tree structure rather than a sequential structure. For example, we might use the following tree for IN THE SEA:"
+    },
+    {
+      "id": "t4",
+      "label": "G4",
+      "prompt": "What message does the following representation encode? You don’t need to include any punctuation or spaces in your answer. [T:RR, N:LRRL, A:LLRL, U:RLR, R:LLLR, H:LLRRRR, B:LLLL, C:LLRRRL, O:RLL, N:LLRRL, G:LRRR, I:LRL] Wickelphones An influential paper by Rumelhart and McClelland (1986) modeled English verbs using representational units called Wickelphones. Wickelphones are named after psychologist Wayne Wickelgren; the phone part of the name refers to the fact that they were representing sounds, also known as phones. Since we are instead"
+    },
+    {
+      "id": "t5",
+      "label": "G5",
+      "prompt": "What message does the following representation encode? You don’t need to include any punctuation or spaces in your answer. [O:I_N, I:T_O, T:N_O, T:A_T, R:U_S, N:U_D, N:E_T, O:T_Y, N:O_T, D:N_I, A:Y_T, R:R_O, I:D_N, T:T_E, P:#_A, E:T_N, Y:O_O, T:N_I, Y:A_A, G:N_S, S:G_#, U:O_N, O:R_U, N:I_G, O:Y_U, U:S_R, R:U_R, A:P_Y, U:O_R, S:R_U]"
     }
   ],
+  "round": "Problems",
+  "problem_number": "7",
   "pdf_url": "https://olimpicos.net/files/naclo/NACLO_2022_1_Q7.pdf",
   "solution_pdf_url": "https://olimpicos.net/files/naclo/NACLO_2022_1_S7.pdf"
 }

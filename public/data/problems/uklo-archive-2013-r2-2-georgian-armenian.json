@@ -1,0 +1,67 @@
+{
+  "id": "uklo-archive-2013-r2-2-georgian-armenian",
+  "title": "Georgian, Armenian",
+  "olympiad": "UKLO",
+  "year": 2013,
+  "language": "Georgian, Armenian",
+  "type": "kibuzi",
+  "difficulty": "Olympiad",
+  "source_url": "https://www.uklo.org/past-exam-papers/",
+  "intro": "Round 2 2013 Soon after Maya Delgado was hired by accounting giant Jensen&Nakamura, she was sent on a consulting assignment abroad. Once at her destination, she was given two boxes (yellow and green) of statements from Jensen&Nakamura's branch offices in two countries in the region. Each box contained thirteen folders. Maya immediately figured out what the labels on the folders meant. Not only that, but she soon realized that one folder in each box was a fake. The table labelled ‘Logical order’ is included merely for your convenience; your answers should be entered in the Answer sheet. Questions\n\nLanguage family: Multiple (Kartvelian, Indo-European) | Author: Drago Radev | UKLO official level/mean score: Round 2 [15%]",
+  "corpus": {
+    "sourceLabel": "Georgian, Armenian",
+    "targetLabel": "Translations (Scrambled)",
+    "sourceItems": [
+      {
+        "id": "s-1",
+        "text": "Putting the books in order [10 marks]"
+      }
+    ],
+    "targetItems": []
+  },
+  "tasks": [
+    {
+      "id": "t1",
+      "label": "2.1",
+      "prompt": "How do you translate the labels of folders IX and H into English?"
+    },
+    {
+      "id": "t2",
+      "label": "2.2",
+      "prompt": "Which were the fake folders in each box?"
+    },
+    {
+      "id": "t3",
+      "label": "2.3",
+      "prompt": "How does each of the remaining folders from the yellow box match a folder in the green box? (Enter ‘-‘ against the Yellow folder which is a fake.)"
+    },
+    {
+      "id": "t4",
+      "label": "2",
+      "prompt": "Putting the books in order (Answer sheet)"
+    },
+    {
+      "id": "t5",
+      "label": "2.1",
+      "prompt": "9 = H="
+    },
+    {
+      "id": "t6",
+      "label": "2.2",
+      "prompt": "Yellow: Green:"
+    },
+    {
+      "id": "t7",
+      "label": "2.3",
+      "prompt": "I II III IV V VI VII VIII IX X XI XII XIII"
+    }
+  ],
+  "round": "R2 · Round 2",
+  "problem_number": "2",
+  "pdf_url": "https://www.uklo.org/wp-content/uploads/2022/09/2013r2.2-Georgian-Armenian.pdf",
+  "solution_pdf_url": "https://www.uklo.org/wp-content/uploads/2022/09/2013r2.2-Georgian-Armenian.pdf",
+  "solution": {
+    "notes": "2. Putting the books in order (solutions and marking)\n2.1: 2 points for each part [4]\n2.2: 2 points for each part [4]\n2.3: 1 point for each part [13]\ntotal: 21 points\n\n 2.1. 9 = September                      H = February\n\n 2.2. Yellow: XIII                       Green: G\n\n 2.3. I   II   III    IV     V    VI   VII   VIII   IX   X   XI   XII   XIII\n    A     J    E      M      C    B    F     D      K    H   I    L     -\n\n\nExplanation:",
+    "answers": {}
+  }
+}

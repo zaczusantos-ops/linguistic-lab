@@ -1,0 +1,289 @@
+{
+  "id": "uklo-archive-2019-r2-3-polish",
+  "title": "Polish",
+  "olympiad": "UKLO",
+  "year": 2019,
+  "language": "Polish",
+  "type": "phonology",
+  "difficulty": "Olympiad",
+  "source_url": "https://www.uklo.org/past-exam-papers/",
+  "intro": "Problem 3. Polish your Polish! (10 marks) Polish is a West Slavic language spoken by about 50 million people in Poland, some bordering regions and in the Polish diaspora. The table on this page shows some Polish masculine nouns and adjectives in singular and plural. Note that sz, rz, cz, dz, ń, and ł are consonants and that ą, ó, and y are vowels.\n\nLanguage family: Indo-European, Balto-Slavic | Author: Ms Veneva | UKLO official level/mean score: Round 2 [54%]",
+  "corpus": {
+    "formALabel": "Form A",
+    "formBLabel": "Form B",
+    "entries": [
+      {
+        "id": "p-1",
+        "formA": "singular",
+        "formB": "plural",
+        "gloss": "meaning"
+      },
+      {
+        "id": "p-2",
+        "formA": "adwokat",
+        "formB": "adwokaci",
+        "gloss": "advocate (a person who supports a cause)"
+      },
+      {
+        "id": "p-3",
+        "formA": "ambaras",
+        "formB": "ambarasy",
+        "gloss": "problem"
+      },
+      {
+        "id": "p-4",
+        "formA": "autor",
+        "formB": "autorzy",
+        "gloss": "author"
+      },
+      {
+        "id": "p-5",
+        "formA": "biedny napis",
+        "formB": "biedne napisy",
+        "gloss": "poor subtitle"
+      },
+      {
+        "id": "p-6",
+        "formA": "blady indyk",
+        "formB": "blade indyki",
+        "gloss": "pale turkey"
+      },
+      {
+        "id": "p-7",
+        "formA": "blady optymista",
+        "formB": "bladzi optymiści",
+        "gloss": "pale optimist (with a positive outlook)"
+      },
+      {
+        "id": "p-8",
+        "formA": "błotnisty artysta",
+        "formB": "błotniści artyści",
+        "gloss": "muddy artist"
+      },
+      {
+        "id": "p-9",
+        "formA": "chiński antropolog",
+        "formB": "chińscy antropolodzy",
+        "gloss": "Chinese anthropologist"
+      },
+      {
+        "id": "p-10",
+        "formA": "cienki gnat",
+        "formB": "cienkie gnaty",
+        "gloss": "weak bone"
+      },
+      {
+        "id": "p-11",
+        "formA": "dochód",
+        "formB": "dochody",
+        "gloss": "income"
+      },
+      {
+        "id": "p-12",
+        "formA": "drobniuśki granat",
+        "formB": "drobniuśkie granaty",
+        "gloss": "tiny pomegranate"
+      },
+      {
+        "id": "p-13",
+        "formA": "dystrybutor",
+        "formB": "dystrybutorzy",
+        "gloss": "distributor"
+      },
+      {
+        "id": "p-14",
+        "formA": "egipski adwersarz",
+        "formB": "egipscy adwersarze",
+        "gloss": "Egyptian soothsayer (fortune teller)"
+      },
+      {
+        "id": "p-15",
+        "formA": "emir",
+        "formB": "emirowie",
+        "gloss": "emir (the ruler of a Muslim country)"
+      },
+      {
+        "id": "p-16",
+        "formA": "kacyk",
+        "formB": "kacykowie",
+        "gloss": "cacique (the chief of an indigenous tribe)"
+      },
+      {
+        "id": "p-17",
+        "formA": "kardynał",
+        "formB": "kardynałowie",
+        "gloss": "cardinal (official in the Church)"
+      },
+      {
+        "id": "p-18",
+        "formA": "kardynał",
+        "formB": "kardynały",
+        "gloss": "cardinal (the bird)"
+      },
+      {
+        "id": "p-19",
+        "formA": "kolega",
+        "formB": "koledzy",
+        "gloss": "colleague"
+      },
+      {
+        "id": "p-20",
+        "formA": "nijaki zasób",
+        "formB": "nijakie zasoby",
+        "gloss": "unremarkable resource"
+      },
+      {
+        "id": "p-21",
+        "formA": "notariusz",
+        "formB": "notariusze",
+        "gloss": "notary (who certifies legal documents)"
+      },
+      {
+        "id": "p-22",
+        "formA": "objazd",
+        "formB": "objazdy",
+        "gloss": "detour"
+      },
+      {
+        "id": "p-23",
+        "formA": "obojczyk",
+        "formB": "obojczyki",
+        "gloss": "collarbone"
+      },
+      {
+        "id": "p-24",
+        "formA": "odcinek",
+        "formB": "odcinki",
+        "gloss": "episode (of a TV show)"
+      },
+      {
+        "id": "p-25",
+        "formA": "pancerz",
+        "formB": "pancerze",
+        "gloss": "armor"
+      },
+      {
+        "id": "p-26",
+        "formA": "Polak",
+        "formB": "Polacy",
+        "gloss": "Pole (someone from Poland)"
+      },
+      {
+        "id": "p-27",
+        "formA": "szacunek",
+        "formB": "szacunki",
+        "gloss": "respect"
+      }
+    ]
+  },
+  "tasks": [
+    {
+      "id": "t1",
+      "label": "Q.3.1",
+      "prompt": "The Polish word darmozjad means \"a loafer,\" or a person who lives on others' expense. You might expect the plural to be darmozjadzi. However, the plural is actually darmozjady."
+    },
+    {
+      "id": "t2",
+      "label": "2",
+      "prompt": "Explain why this is the case in your answer sheets."
+    },
+    {
+      "id": "t3",
+      "label": "Q.3.2",
+      "prompt": "The noun wielkolud ('giant') has two plurals. What are they, and when would each be used?"
+    },
+    {
+      "id": "t4",
+      "label": "Q.3.3",
+      "prompt": "Give the plural forms of the following phrases."
+    },
+    {
+      "id": "t5",
+      "label": "Q.3.3.a",
+      "prompt": "kalendar [should be          calendar"
+    },
+    {
+      "id": "t6",
+      "label": "Q.3.3.i",
+      "prompt": "chybki pilot    swift pilot"
+    },
+    {
+      "id": "t7",
+      "label": "7",
+      "prompt": "kalendarz]"
+    },
+    {
+      "id": "t8",
+      "label": "Q.3.3.b",
+      "prompt": "jarski kapelusz              vegetarian hat"
+    },
+    {
+      "id": "t9",
+      "label": "Q.3.3.j",
+      "prompt": "czepek          bonnet"
+    },
+    {
+      "id": "t10",
+      "label": "Q.3.3.c",
+      "prompt": "łotr                         villain"
+    },
+    {
+      "id": "t11",
+      "label": "Q.3.3.k",
+      "prompt": "grzejnik        heater"
+    },
+    {
+      "id": "t12",
+      "label": "Q.3.3.d",
+      "prompt": "robotnik                     worker"
+    },
+    {
+      "id": "t13",
+      "label": "Q.3.3.l",
+      "prompt": "rudy grób       red tomb"
+    },
+    {
+      "id": "t14",
+      "label": "Q.3.3.e",
+      "prompt": "chorowity chirurg            sickly surgeon"
+    },
+    {
+      "id": "t15",
+      "label": "Q.3.3.m",
+      "prompt": "szympans        chimpanzee"
+    },
+    {
+      "id": "t16",
+      "label": "Q.3.3.f",
+      "prompt": "partner                      partner"
+    },
+    {
+      "id": "t17",
+      "label": "Q.3.3.n",
+      "prompt": "pan             lord"
+    },
+    {
+      "id": "t18",
+      "label": "Q.3.3.g",
+      "prompt": "zwalisty golfista            stocky golfer"
+    },
+    {
+      "id": "t19",
+      "label": "Q.3.3.o",
+      "prompt": "zalążek         seed"
+    },
+    {
+      "id": "t20",
+      "label": "Q.3.3.h",
+      "prompt": "zachodnioeuropejski Western European akordeonista accordionist"
+    }
+  ],
+  "round": "R2 · Round 2",
+  "problem_number": "3",
+  "pdf_url": "https://www.uklo.org/wp-content/uploads/2022/05/2019_R2_3.-Polish-nouns.pdf",
+  "solution_pdf_url": "https://www.uklo.org/wp-content/uploads/2022/05/2019_R2_3.-Polish-nouns.pdf",
+  "solution": {
+    "notes": "The UK Linguistics Olympiad 2019\n                                    Round 2\n\nSolution and marking.\nScoring (max 35)\n\n    •     Q3.1: 1 point for the main idea. (max 1)\n    •     Q3.2: 1 point for the forms, one for their meanings. (max 2)\n    •     Q3.3: 1 point for each correct single word, so 2 for some items a-o (max 22)\n             o ignore item (a)\n             o pay attention to ó~o, ś~s, i~y+\n\n Q.3.1.\n           Loafers are classified as nonhuman due to their laziness.\n\n\n Q.3.2. wielkoludy (a nonhuman giant, like in a fairy tale) and wielkoludzi (a tall person)\n\n Q.3.3. a. kalendarze [ignore – sing = kalendarz]         i. chybcy piloci\n\n           b. jarskie kapelusze                           j. czepki\n\n           c. łotrzy                                      k. grzejniki\n\n           d. robotnicy                                   l. rude groby\n\n           e. chorowici chirurdzy                         m. szympansy\n\n           f. partnerzy OR partnrzy                       n. panowie\n\n           g. zwaliści golfiści                           o. zalążeki\n\n           h. zachodnioeuropejscy akordeoniści\n\nThe UK Linguistics Olympiad 2019\n                             Round 2\n\nCommentary\n  ❖ Nouns: the masculine nouns in Polish language can be divided into several groups:\n       ➢ nouns (no matter persons/nonpersons) with a soft stem (excluding the ones\n          which end in -c/-ca/-ec), i.e. -ń/-ć/-sz/-rz/-l\n          => pl. := stem + -e;\n       ➢ nonpersons with a stem which ends in -c/-ca/-ec\n          => pl. := stem + -e;\n       ➢ persons with a stem which ends in -c/-ca/-ec\n          => pl. := stem + -y;\n       ➢ persons with a hard stem (excluding the ones which end in -k/-g/-r)\n          => pl. := modified (softened) stem + -i; (!) For the softening see below!\n       ➢ persons with a (hard) stem which ends in -k/-g/-r\n          => pl. := modified (softened) stem + -y; (!) For the softening see below!\n       ➢ nonpersons with a hard stem (excluding the ones which end in -k/-g/-r)\n          => pl. := stem + -y;\n       ➢ nonpersons with a (hard) stem which ends in -k/-g/-r\n          => pl. := stem + -i;\n       ➢ nouns (for persons) that mean titles/ranks/positions/kinship terms\n          => pl. := stem + -owie;\n       ➢ persons who are treated as nonpersons (darmozjad/łotr/pijak/zabójca)\n          => pl. := stem + -y.\n\n  ❖ Adjectives: they can be formed in two ways:\n       ➢ if the adjective modifies a nonperson\n           => pl. := stem + -e      or pl. := stem + -ie (after -g/-k);\n       ➢ if the adjective modifies a person\n           => pl. := modified (softened) stem + -i        or\n             pl. := modified (softened) stem + -y (after -dz/-c/-rz).\n\nThe UK Linguistics Olympiad 2019\n                                Round 2\n\n   ❖ Softening:\n\n                             hard version             soft version\n                                   g                       dz\n                                   k                        c\n                                   r                       rz\n                                   st                      ść\n                                  zn                       źń\n                                   t                        ć\n                                  ch                        ś\n                                   ł                        l\n                                  sn                       śń\n                                   sł                      śl\n                                   zł                      źl\n\n\n\n   ❖ Additional rules (for the nouns):\n…",
+    "answers": {}
+  }
+}

@@ -7,71 +7,14 @@
   "type": "rosetta",
   "difficulty": "Advanced",
   "source_url": "https://olimpicos.net/plo/#2017",
-  "round": "Junior and Senior",
-  "problem_number": "1",
-  "intro": "Adapted from “Compilation of Russian Olympiad problems between 1965 and 1975” by Vladimir Belikov, Elena Muravenko, Alekseev Mikhail Egorovic “Did you know that the Hawaiian language and the Maori language spoken by the Maori people of your country are related?” said Akamu, the tourist guide, to Tia, the tourist from New Zealand, who was visiting Hawaii for the first time. “That’s impossible!” exclaimed Tia. “The two archipelagos are separated by 7500 km of water. How could two languages spoken in islands so far apart could be similar?” Akamu smiled. “Well, it is not only these two languages. There are at least 30 other languages spread across the islands of the Pacific Ocean that evolved from the same common ancestor. Linguists call this the Polynesian family of languages”. He took out a piece of paper and wrote down the words for the cardinal numbers (first, second, third etc.) in 5 Polynesian languages that he could recall. He handed it over to Tia and said “You don’t have to believe me; see it for yourself. How would a set of unrelated languages have so similar words for the cardinal numbers?”",
+  "intro": "Adapted from “Compilation of Russian Olympiad problems between 1965 and 1975” by Vladimir Belikov, Elena Muravenko, Alekseev Mikhail Egorovic “Did you know that the Hawaiian language and the Maori language spoken by the Maori people of your country are related?” said Akamu, the tourist guide, to Tia, the tourist from New Zealand, who was visiting Hawaii for the first time. “That’s impossible!” exclaimed Tia. “The two archipelagos are separated by 7500 km of water. How could two languages spoken in islands so far apart could be similar?” Akamu smiled. “Well, it is not only these two languages. There are at least 30 other languages spread across the islands of the Pacific Ocean that evolved from the same common ancestor. Linguists call this the Polynesian family of languages”. He took out a piece of paper and wrote down the words for the cardinal numbers (first, second, third etc.) in 5 Polynesian languages that he could recall. He handed it over to Tia and said “You don’t have to believe me; see it for yourself. How would a set of unrelated languages have so similar words for the cardinal numbers?” Tia looked at Akamu’s table with utmost surprise (‘ and wh are specific consonants): Language         1      2        3        4        5       6        7          8        9",
   "corpus": {
     "sourceLabel": "Akamu's Table",
-    "targetLabel": "English / Notes",
+    "targetLabel": "Notes",
     "entries": [
       {
         "id": "r-1",
-        "source": "1. Akamu’s Table (20 marks)",
-        "target": ""
-      },
-      {
-        "id": "r-2",
-        "source": "Tia looked at Akamu’s table with utmost surprise (‘ and wh are specific consonants):",
-        "target": ""
-      },
-      {
-        "id": "r-3",
-        "source": "Language         1      2        3        4        5       6        7          8        9",
-        "target": ""
-      },
-      {
-        "id": "r-4",
-        "source": "Hawaiian       kahi    lua      (a)      ha       lima    ono      hiku     walu       (b)",
-        "target": ""
-      },
-      {
-        "id": "r-5",
-        "source": "Maori        tahi    rua     toru     wha       (c)     ono     whitu     waru       iwa",
-        "target": ""
-      },
-      {
-        "id": "r-6",
-        "source": "Nuku Hiva      tahi    (d)     to’u      ha       (e)     ono       (f)      va’u      (g)",
-        "target": ""
-      },
-      {
-        "id": "r-7",
-        "source": "Rarotonga       ta’i   (h)      (i)      ‘a       rima    ono      ‘itu     varu       iva",
-        "target": ""
-      },
-      {
-        "id": "r-8",
-        "source": "Samoa         tasi    lua      (j)     (k)       lima    ono      fitu        (l)     iva",
-        "target": ""
-      },
-      {
-        "id": "r-9",
-        "source": "It was not hard to see the pattern. Akamu had forgotten some of the words – the gray cells in the table.",
-        "target": ""
-      },
-      {
-        "id": "r-10",
-        "source": "Tia could fill in the gaps simply by studying the pattern. She showed Akamu her guesses, and Akamu",
-        "target": ""
-      },
-      {
-        "id": "r-11",
-        "source": "exclaimed “Woah! You got everything right. When did you learn all these languages?” “It’s actually",
-        "target": ""
-      },
-      {
-        "id": "r-12",
-        "source": "simple”, said Tia.",
+        "source": "Akamu’s Table (20 marks)",
         "target": ""
       }
     ]
@@ -80,9 +23,16 @@
     {
       "id": "t1",
       "label": "1",
-      "prompt": "[Answer Booklet]: Guess the 12 missing words. Assignment 2: Explain the rules that you used to convert words from one language to another. Here is one example rule (as well as a hint) for you: ‘the consonant l in Hawaiian is transformed to r in Maori’."
+      "prompt": "[Answer Booklet]: Guess the 12 missing words."
+    },
+    {
+      "id": "t2",
+      "label": "2",
+      "prompt": "Explain the rules that you used to convert words from one language to another. Here is one example rule (as well as a hint) for you: ‘the consonant l in Hawaiian is transformed to r in Maori’."
     }
   ],
+  "round": "Junior and Senior",
+  "problem_number": "1",
   "pdf_url": "https://olimpicos.net/files/plo/PLO_2017_Q1.pdf",
   "solution_pdf_url": "https://olimpicos.net/files/plo/PLO_2017_S1.pdf"
 }

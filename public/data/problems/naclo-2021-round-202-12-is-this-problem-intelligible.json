@@ -4,90 +4,191 @@
   "olympiad": "NACLO",
   "year": 2021,
   "language": "Hawu",
-  "type": "kibuzi",
+  "type": "phonology",
   "difficulty": "Intermediate",
   "source_url": "https://olimpicos.net/naclo/#2021",
-  "round": "Problems",
-  "problem_number": "12",
   "intro": "Hawu1 (with around 110,000 speakers in 5 dialects) and Dhao2 (with around 5000 speakers) are spoken on three islands in the southernmost province of Indonesia. Similarities between the vocabularies of Hawu and Dhao have led some writers to conclude that Dhao should be classified as another dialect of Hawu. For ex- ample, here are some related words in Hawu and Dhao (with one cell intentionally left blank): Below on the left are twelve sentences, six in Hawu and six in Dhao. The Hawu and Dhao sentences are mixed together. On the right are their English translations in an arbitrary order. Each English translation cor- responds to one sentence in Hawu and one sentence in Dhao. _____________ Until conversions in the 1970s, most Hawu people maintained their traditional religion and ways of life. The Hawu people re- member genealogies spanning hundreds of years that preserve Hawu history and structure Hawu society. The Dhao people recount that their island was first settled by people from the island of Hawu. The Hawu also tell a version of this history. Traditionally, Dhao women are weavers, while Dhao men are gold- and silver-smiths.",
   "corpus": {
-    "sourceLabel": "Hawu",
-    "targetLabel": "Translations (Scrambled)",
-    "sourceItems": [
+    "formALabel": "Form A",
+    "formBLabel": "Form B",
+    "entries": [
       {
-        "id": "s-1",
-        "text": "Ra pasanède na."
+        "id": "p-1",
+        "formA": "Hawu",
+        "formB": "Dhao",
+        "gloss": "English"
       },
       {
-        "id": "s-2",
-        "text": "Na kako madhutu sebhe dhasi."
+        "id": "p-2",
+        "formA": "hupa",
+        "formB": "subha",
+        "gloss": "swear an oath"
       },
       {
-        "id": "s-3",
-        "text": "Ki ta hewina ke ne ina noo, b’ole pekèd’i."
+        "id": "p-3",
+        "formA": "puru",
+        "formB": "puru",
+        "gloss": "descend"
       },
       {
-        "id": "s-4",
-        "text": "Ta ngède ke ri roo ne kètu noo."
+        "id": "p-4",
+        "formA": "d’ue",
+        "formB": "dua",
+        "gloss": "two"
       },
       {
-        "id": "s-5",
-        "text": "Ta nèru ke roo teruu la Hèb’a."
+        "id": "p-5",
+        "formA": "b’èhi",
+        "formB": "bèsi",
+        "gloss": "iron, steel"
       },
       {
-        "id": "s-6",
-        "text": "Ra ladhe kètu na."
+        "id": "p-6",
+        "formA": "d’ida",
+        "formB": "dedha",
+        "gloss": "above"
       },
       {
-        "id": "s-7",
-        "text": "Hawu           Dhao                  2.      Hawu           Dhao"
+        "id": "p-7",
+        "formA": "ana telora",
+        "formB": "ana talora",
+        "gloss": "middle child"
       },
       {
-        "id": "s-8",
-        "text": "Hawu           Dhao                  4.      Hawu           Dhao"
+        "id": "p-8",
+        "formA": "bèj’i",
+        "formB": "bhèj’i",
+        "gloss": "sleep"
       },
       {
-        "id": "s-9",
-        "text": "Hawu           Dhao                  6.      Hawu           Dhao"
+        "id": "p-9",
+        "formA": "pepuru",
+        "formB": "papuru",
+        "gloss": "lower (something)"
       },
       {
-        "id": "s-10",
-        "text": "Hawu           Dhao                  8.      Hawu           Dhao"
+        "id": "p-10",
+        "formA": "do",
+        "formB": "dhu",
+        "gloss": "relativizer “which”"
       },
       {
-        "id": "s-11",
-        "text": "Hawu           Dhao                  10.     Hawu           Dhao"
+        "id": "p-11",
+        "formA": "1. Èi suti.",
+        "formB": "a.",
+        "gloss": "She is walking along the edge of the sea."
       },
       {
-        "id": "s-12",
-        "text": "Hawu           Dhao                  12.     Hawu           Dhao"
-      }
-    ],
-    "targetItems": [
-      {
-        "id": "t-1",
-        "label": "L",
-        "text": "Is This Problem Intelligible? (1/3) [10 Points]"
+        "id": "p-12",
+        "formA": "2. Pehewina noo ri roo.",
+        "formB": "b.",
+        "gloss": "They keep walking to Seba."
       },
       {
-        "id": "t-2",
-        "label": "L",
-        "text": "Is This Problem Intelligible? (2/3)"
+        "id": "p-13",
+        "formA": "3. Ra kako taruu asa Sèba.",
+        "formB": "c.",
+        "gloss": "They see her head."
       },
       {
-        "id": "t-3",
-        "label": "L",
-        "text": "Is This Problem Intelligible? (3/3)"
+        "id": "p-14",
+        "formA": "4. Ladhe ina na sanède, baku pakèdi.",
+        "formB": "d.",
+        "gloss": "They reminded her."
+      },
+      {
+        "id": "p-15",
+        "formA": "5. Ta nèru ke noo oro ngidi dahi.",
+        "formB": "e.",
+        "gloss": "If her mother remembers, don’t leave."
+      },
+      {
+        "id": "p-16",
+        "formA": "6. Huti ne èi.",
+        "formB": "f.",
+        "gloss": "The water spilled."
       }
     ]
   },
   "tasks": [
     {
       "id": "t1",
-      "label": "1",
-      "prompt": "Solve the tasks in the Official Problem PDF and record your rules and translations here."
+      "label": "L1",
+      "prompt": "For each sentence (1-12), indicate whether it is in Hawu or in Dhao by circling the correct option. Then"
+    },
+    {
+      "id": "t2",
+      "label": "2",
+      "prompt": "match it to the corresponding English translation by writing the correct letter in the box."
+    },
+    {
+      "id": "t3",
+      "label": "L1.1",
+      "prompt": "Hawu           Dhao"
+    },
+    {
+      "id": "t4",
+      "label": "L2",
+      "prompt": "Translate the following sentences (from Hawu or Dhao as appropriate) into English:"
+    },
+    {
+      "id": "t5",
+      "label": "L2.a",
+      "prompt": "Ra pasanède ina."
+    },
+    {
+      "id": "t6",
+      "label": "L2.b",
+      "prompt": "Ki ta pedutu ke roo ri ina noo, ta ngède ke noo ri roo."
+    },
+    {
+      "id": "t7",
+      "label": "L2.c",
+      "prompt": "Pehewina roo ri noo."
+    },
+    {
+      "id": "t8",
+      "label": "L2.d",
+      "prompt": "Ladhe na puru, na ladhe sebhe."
+    },
+    {
+      "id": "t9",
+      "label": "L2.e",
+      "prompt": "B’ole bèj’i."
+    },
+    {
+      "id": "t10",
+      "label": "L3",
+      "prompt": "Translate into Hawu and into Dhao:"
+    },
+    {
+      "id": "t11",
+      "label": "L3.a",
+      "prompt": "Don’t walk to the sea. Hawu: Dhao:"
+    },
+    {
+      "id": "t12",
+      "label": "L3.b",
+      "prompt": "They keep seeing their mother. Hawu: Dhao:"
+    },
+    {
+      "id": "t13",
+      "label": "L3.c",
+      "prompt": "She spilled the water. Hawu: Dhao:"
+    },
+    {
+      "id": "t14",
+      "label": "L4",
+      "prompt": "In the table of Hawu and Dhao words at the beginning of the problem, the Dhao word related to the Hawu word pedutu was left blank. Fill in the blank with the related Dhao word. (Hint: it appears somewhere in this problem!) Dhao relative of pedutu:"
+    },
+    {
+      "id": "t15",
+      "label": "L5",
+      "prompt": "Dialects of a language tend to be largely mutually intelligible — that is, speakers of two dialects can un- derstand each other without much effort. Based on the features of Hawu and Dhao that you have observed, are Hawu and Dhao mutually intelligible? Answer in three sentences or less."
     }
   ],
+  "round": "Problems",
+  "problem_number": "12",
   "pdf_url": "https://olimpicos.net/files/naclo/NACLO_2021_2_Q12.pdf",
   "solution_pdf_url": "https://olimpicos.net/files/naclo/NACLO_2021_2_S12.pdf"
 }

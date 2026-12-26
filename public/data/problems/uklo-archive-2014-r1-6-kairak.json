@@ -1,0 +1,478 @@
+{
+  "id": "uklo-archive-2014-r1-6-kairak",
+  "title": "Kairak",
+  "olympiad": "UKLO",
+  "year": 2014,
+  "language": "Kairak",
+  "type": "rosetta",
+  "difficulty": "Advanced",
+  "source_url": "https://www.uklo.org/past-exam-papers/",
+  "intro": "2014\n\nKairak is spoken by about 750 people on the New Guinea Islands, off the Papua New Guinea mainland. It is a member of the Baining (Papuan) language family. The data on the next page (slightly simplified) illustrate how Kairak speakers express the past, present, and future tenses with different types of verbs. Your job is to identify the patterns involved, then answer the questions below. Notes: • 1/2/3 indicate 1st, 2nd and 3rd person; ‘sg’ is singular, ‘pl’ is plural, ‘du’ is dual, i.e. when two people are involved (translated here as ‘both’). • Kairak distinguishes masculine (‘m’) and feminine (‘f’), and also human vs non- human. For example, the '1sg present' for a verb meaning 'to smoke' means 'I smoke', and the '3pl future' of the same verb means 'they will smoke'.\n\nLanguage family: Baining | Author: Cindy Schneider | UKLO official level/mean score: Intermediate / Advanced [55% // 79%]",
+  "corpus": {
+    "sourceLabel": "Kairak",
+    "targetLabel": "English / Gloss",
+    "entries": [
+      {
+        "id": "r-1",
+        "source": "tpɐs",
+        "target": "to hold"
+      },
+      {
+        "id": "r-2",
+        "source": "1sg",
+        "target": "ŋut sup"
+      },
+      {
+        "id": "r-3",
+        "source": "ŋu sup",
+        "target": "ŋa sup"
+      },
+      {
+        "id": "r-4",
+        "source": "2sg",
+        "target": "ɲit sup"
+      },
+      {
+        "id": "r-5",
+        "source": "ɲi sup",
+        "target": "ɲa sup"
+      },
+      {
+        "id": "r-6",
+        "source": "3sg m",
+        "target": "kɐt sup"
+      },
+      {
+        "id": "r-7",
+        "source": "kɐ sup",
+        "target": "ka sup"
+      },
+      {
+        "id": "r-8",
+        "source": "3sg f",
+        "target": "yit sup"
+      },
+      {
+        "id": "r-9",
+        "source": "yi sup",
+        "target": "ya sup"
+      },
+      {
+        "id": "r-10",
+        "source": "1du",
+        "target": "unit sup"
+      },
+      {
+        "id": "r-11",
+        "source": "uni sup",
+        "target": "un sup"
+      },
+      {
+        "id": "r-12",
+        "source": "2du/",
+        "target": "anit sup"
+      },
+      {
+        "id": "r-13",
+        "source": "ani sup",
+        "target": "an sup"
+      },
+      {
+        "id": "r-14",
+        "source": "1pl",
+        "target": "urit sup"
+      },
+      {
+        "id": "r-15",
+        "source": "uri sup",
+        "target": "ut sup"
+      },
+      {
+        "id": "r-16",
+        "source": "2pl",
+        "target": "ŋɐnit sup"
+      },
+      {
+        "id": "r-17",
+        "source": "ŋɐni sup",
+        "target": "ŋɐni sup"
+      },
+      {
+        "id": "r-18",
+        "source": "3pl",
+        "target": "rit sup"
+      },
+      {
+        "id": "r-19",
+        "source": "ri sup",
+        "target": "ra sup"
+      },
+      {
+        "id": "r-20",
+        "source": "3pl non-human",
+        "target": "ŋɐrit sup"
+      },
+      {
+        "id": "r-21",
+        "source": "ŋɐri sup",
+        "target": "ŋɐri sup"
+      },
+      {
+        "id": "r-22",
+        "source": "1sg",
+        "target": "ŋu yam"
+      },
+      {
+        "id": "r-23",
+        "source": "ŋu yam",
+        "target": "ŋa yam"
+      },
+      {
+        "id": "r-24",
+        "source": "2sg",
+        "target": "ɲi yam"
+      },
+      {
+        "id": "r-25",
+        "source": "ɲi yam",
+        "target": "ɲa yam"
+      },
+      {
+        "id": "r-26",
+        "source": "3sg m",
+        "target": "kɐ yam"
+      },
+      {
+        "id": "r-27",
+        "source": "kɐ yam",
+        "target": "ka yam"
+      },
+      {
+        "id": "r-28",
+        "source": "3sg f",
+        "target": "yi yam"
+      },
+      {
+        "id": "r-29",
+        "source": "yi yam",
+        "target": "ya yam"
+      },
+      {
+        "id": "r-30",
+        "source": "1du",
+        "target": "uni yam"
+      },
+      {
+        "id": "r-31",
+        "source": "uni yam",
+        "target": "un yam"
+      },
+      {
+        "id": "r-32",
+        "source": "2du/",
+        "target": "ani yam"
+      },
+      {
+        "id": "r-33",
+        "source": "ani yam",
+        "target": "an yam"
+      },
+      {
+        "id": "r-34",
+        "source": "1pl",
+        "target": "uri yam"
+      },
+      {
+        "id": "r-35",
+        "source": "uri yam",
+        "target": "ut yam"
+      },
+      {
+        "id": "r-36",
+        "source": "2pl",
+        "target": "ŋɐni yam"
+      },
+      {
+        "id": "r-37",
+        "source": "ŋɐni yam",
+        "target": "ŋɐn yam"
+      },
+      {
+        "id": "r-38",
+        "source": "3pl",
+        "target": "ri yam"
+      },
+      {
+        "id": "r-39",
+        "source": "ri yam",
+        "target": "ra yam"
+      },
+      {
+        "id": "r-40",
+        "source": "3pl non-human",
+        "target": "ŋɐri yam"
+      },
+      {
+        "id": "r-41",
+        "source": "ŋɐri yam",
+        "target": "ŋɐ yam"
+      },
+      {
+        "id": "r-42",
+        "source": "1sg",
+        "target": "ŋa tet"
+      },
+      {
+        "id": "r-43",
+        "source": "ŋa ret",
+        "target": "ŋa met"
+      },
+      {
+        "id": "r-44",
+        "source": "2sg",
+        "target": "ɲa tet"
+      },
+      {
+        "id": "r-45",
+        "source": "ɲa ret",
+        "target": "ɲa met"
+      },
+      {
+        "id": "r-46",
+        "source": "3sg m",
+        "target": "ka tet"
+      },
+      {
+        "id": "r-47",
+        "source": "ka ret",
+        "target": "ka met"
+      },
+      {
+        "id": "r-48",
+        "source": "3sg f",
+        "target": "ya tet"
+      },
+      {
+        "id": "r-49",
+        "source": "ya ret",
+        "target": "ya met"
+      },
+      {
+        "id": "r-50",
+        "source": "1du",
+        "target": "un tet"
+      },
+      {
+        "id": "r-51",
+        "source": "un ret",
+        "target": "un met"
+      },
+      {
+        "id": "r-52",
+        "source": "2du/ 3du",
+        "target": "an tet"
+      },
+      {
+        "id": "r-53",
+        "source": "an ret",
+        "target": "an met"
+      },
+      {
+        "id": "r-54",
+        "source": "1pl",
+        "target": "ut tet"
+      },
+      {
+        "id": "r-55",
+        "source": "ut ret",
+        "target": "ut met"
+      }
+    ]
+  },
+  "tasks": [
+    {
+      "id": "t1",
+      "label": "Q6",
+      "prompt": "1. Translate the following into Kairak."
+    },
+    {
+      "id": "t2",
+      "label": "Q6.a",
+      "prompt": "I tried"
+    },
+    {
+      "id": "t3",
+      "label": "Q6.b",
+      "prompt": "They both dig"
+    },
+    {
+      "id": "t4",
+      "label": "Q6.c",
+      "prompt": "We cooked"
+    },
+    {
+      "id": "t5",
+      "label": "Q6.d",
+      "prompt": "They [the dogs] will kill"
+    },
+    {
+      "id": "t6",
+      "label": "Q6.e",
+      "prompt": "You (sg.) sleep"
+    },
+    {
+      "id": "t7",
+      "label": "Q6.f",
+      "prompt": "He came"
+    },
+    {
+      "id": "t8",
+      "label": "Q6.g",
+      "prompt": "You (pl.) will go inside"
+    },
+    {
+      "id": "t9",
+      "label": "Q6.h",
+      "prompt": "She sets fire to a bush"
+    },
+    {
+      "id": "t10",
+      "label": "Q6",
+      "prompt": "2. Translate the following into English:"
+    },
+    {
+      "id": "t11",
+      "label": "Q6.a",
+      "prompt": "rit vɐstɐmna"
+    },
+    {
+      "id": "t12",
+      "label": "Q6.b",
+      "prompt": "ani kur"
+    },
+    {
+      "id": "t13",
+      "label": "Q6.c",
+      "prompt": "ra sek"
+    },
+    {
+      "id": "t14",
+      "label": "Q6.d",
+      "prompt": "ŋɐn sameŋ"
+    },
+    {
+      "id": "t15",
+      "label": "Q6.e",
+      "prompt": "ra monɐk"
+    },
+    {
+      "id": "t16",
+      "label": "Q6.f",
+      "prompt": "un ton"
+    },
+    {
+      "id": "t17",
+      "label": "Q6.g",
+      "prompt": "ɲa rɐn"
+    },
+    {
+      "id": "t18",
+      "label": "Q6.h",
+      "prompt": "ut mudɐbɐt"
+    },
+    {
+      "id": "t19",
+      "label": "Q6",
+      "prompt": "3. Provide the translations as indicated."
+    },
+    {
+      "id": "t20",
+      "label": "Q6.a",
+      "prompt": "If yit sal means ‘she gives birth’, what is ‘to give birth’?"
+    },
+    {
+      "id": "t21",
+      "label": "Q6.b",
+      "prompt": "If ra ru means ‘they will put’, translate ‘he put’."
+    },
+    {
+      "id": "t22",
+      "label": "Q6.c",
+      "prompt": "If unit nari means ‘we both feel’, what does ani nari mean? 2014"
+    },
+    {
+      "id": "t23",
+      "label": "Q6.6.1",
+      "prompt": "a. b. c. d. e. f. g. h."
+    },
+    {
+      "id": "t24",
+      "label": "Q6.6.3",
+      "prompt": "a. b. c. 2014"
+    },
+    {
+      "id": "t25",
+      "label": "Q6.5",
+      "prompt": "Kairak (15 marks, 41 points) Assigning points: • 7.1,2: 2 points for each completely correct answer; 1 point for almost correct answers with just one error. (total 32) o Give benefit of the doubt if IPA symbols are unclear (e.g. ɐ or e?) • 7.3: 3 points for a completely correct answer; no partial credit (total 9)"
+    },
+    {
+      "id": "t26",
+      "label": "Q6.6.1",
+      "prompt": "a. ŋa siqut"
+    },
+    {
+      "id": "t27",
+      "label": "Q6.b",
+      "prompt": "anit ŋes"
+    },
+    {
+      "id": "t28",
+      "label": "Q6.c",
+      "prompt": "ut monɐk"
+    },
+    {
+      "id": "t29",
+      "label": "Q6.d",
+      "prompt": "ŋɐri vɐlɐŋ"
+    },
+    {
+      "id": "t30",
+      "label": "Q6.e",
+      "prompt": "ɲi mɐnatɐm"
+    },
+    {
+      "id": "t31",
+      "label": "Q6.f",
+      "prompt": "ka mɐn"
+    },
+    {
+      "id": "t32",
+      "label": "Q6.g",
+      "prompt": "ŋɐni ron"
+    },
+    {
+      "id": "t33",
+      "label": "Q6.h",
+      "prompt": "ya dudɐbɐt"
+    },
+    {
+      "id": "t34",
+      "label": "Q6.6.2",
+      "prompt": "a. ‘they meet’"
+    },
+    {
+      "id": "t35",
+      "label": "Q6.b",
+      "prompt": "‘the two of you/them [or: you/they both] will show (it)’ [or: .... (dual) ...]"
+    },
+    {
+      "id": "t36",
+      "label": "Q6.c",
+      "prompt": "‘they raised/rose[!] (it)’ [or: they pulled (it) up]"
+    }
+  ],
+  "round": "R1 · Intermediate, Advanced",
+  "problem_number": "6",
+  "pdf_url": "https://www.uklo.org/wp-content/uploads/2022/08/2014.6-Kairak.pdf",
+  "solution_pdf_url": "https://www.uklo.org/wp-content/uploads/2022/08/2014.6-Kairak.pdf"
+}

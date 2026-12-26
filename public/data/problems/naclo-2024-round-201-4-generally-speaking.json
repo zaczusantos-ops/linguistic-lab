@@ -4,113 +4,28 @@
   "olympiad": "NACLO",
   "year": 2024,
   "language": "Generally Speaking",
-  "type": "kibuzi",
+  "type": "rosetta",
   "difficulty": "Intermediate",
   "source_url": "https://olimpicos.net/naclo/#2024",
-  "round": "Problems",
-  "problem_number": "4",
-  "intro": "Below are calendars for January and February 2024, which may be helpful for answering the questions on the previous page.\n\nThink about these two examples: It’s unlikely that you have seen either of these examples before. Nonetheless, you can probably tell that example A is a possible English sentence (it’s certainly strange, but it is grammatical—that is, it obeys all the rules of English sentence structure), while example B could not be an English sentence. How are we able to make judgments about sentences we have never seen before? This question relates to the broader topic of generalization—applying what you have learned to new situations or examples. Generalization is an important concept in computational linguistics because we want to build computers that can effectively generalize to sentences they have never seen before. At NACLO Labs, to study generalization, we have created four different computers that are able to learn from",
+  "intro": "Below are calendars for January and February 2024, which may be helpful for answering the questions on the previous page.\n\nThink about these two examples: It’s unlikely that you have seen either of these examples before. Nonetheless, you can probably tell that example A is a possible English sentence (it’s certainly strange, but it is grammatical—that is, it obeys all the rules of English sentence structure), while example B could not be an English sentence.",
   "corpus": {
     "sourceLabel": "Generally Speaking",
-    "targetLabel": "Translations (Scrambled)",
-    "sourceItems": [
+    "targetLabel": "English / Notes",
+    "entries": [
       {
-        "id": "s-1",
-        "text": "The programmer visited the blacksmith."
+        "id": "r-1",
+        "source": "(D) Generally Speaking (1/4) [20 Points]",
+        "target": ""
       },
       {
-        "id": "s-2",
-        "text": "The main detective visited the ballerina.          G         G         G        G         G"
+        "id": "r-2",
+        "source": "A. The hummingbird interviewed the penguin.",
+        "target": ""
       },
       {
-        "id": "s-3",
-        "text": "The linguist is tall.                              G         G         G        G         G"
-      },
-      {
-        "id": "s-4",
-        "text": "The cartoonist saw the spy.                        G         G         G        G         G"
-      },
-      {
-        "id": "s-5",
-        "text": "The linguist visited the spy.                      U         G         G        G         G"
-      },
-      {
-        "id": "s-6",
-        "text": "The main concierge saw the blacksmith.             U         G         G        G         G"
-      },
-      {
-        "id": "s-7",
-        "text": "The ballerina is asleep.                           U         G         G        G         G"
-      },
-      {
-        "id": "s-8",
-        "text": "The cartoonist met the programmer.                 U         G         G        G         G"
-      },
-      {
-        "id": "s-9",
-        "text": "The woodcarver visited the programmer.             U         U         G        G         G"
-      },
-      {
-        "id": "s-10",
-        "text": "The linguist saw the haberdasher.                  U         U         G        G         G"
-      },
-      {
-        "id": "s-11",
-        "text": "The famous concierge visited the watchmaker.       U         U         G        G         G"
-      },
-      {
-        "id": "s-12",
-        "text": "The linguist is cheerful.                          U         U         G        G         G"
-      },
-      {
-        "id": "s-13",
-        "text": "The calligrapher watchmaker visited met.           U         U         U        G         U"
-      },
-      {
-        "id": "s-14",
-        "text": "The knowledgeable cheerful talented.               U         U         U        G         U"
-      },
-      {
-        "id": "s-15",
-        "text": "The tall detective saw the ballerina.              U             (a)   G        G         G"
-      },
-      {
-        "id": "s-16",
-        "text": "The linguist saw the yodeler.                      U             (b)   G        G         G"
-      },
-      {
-        "id": "s-17",
-        "text": "The visited met linguist programmer.               U             (c)   U        G         U"
-      },
-      {
-        "id": "s-18",
-        "text": "The yodeler met the woodcarver.                    U             (d)   G        G         G"
-      },
-      {
-        "id": "s-19",
-        "text": "The watchmaker is famous.                          U             (e)   G        G         G"
-      }
-    ],
-    "targetItems": [
-      {
-        "id": "t-1",
-        "label": "D",
-        "text": "Generally Speaking (1/4) [20 Points]"
-      },
-      {
-        "id": "t-2",
-        "label": "A",
-        "text": "The hummingbird interviewed the penguin."
-      },
-      {
-        "id": "t-3",
-        "label": "B",
-        "text": "The the interviewed penguin hummingbird."
-      },
-      {
-        "id": "t-4",
-        "label": "D",
-        "text": "Generally Speaking (2/4)"
+        "id": "r-3",
+        "source": "B. The the interviewed penguin hummingbird.",
+        "target": ""
       }
     ]
   },
@@ -118,9 +33,186 @@
     {
       "id": "t1",
       "label": "1",
-      "prompt": "Solve the tasks in the Official Problem PDF and record your rules and translations here."
+      "prompt": "How are we able to make judgments about sentences we have never seen before? This question relates to the broader topic of generalization—applying what you have learned to new situations or examples. Generalization is an important concept in computational linguistics because we want to build computers that can effectively generalize to sentences they have never seen before. At NACLO Labs, to study generalization, we have created four different computers that are able to learn from"
+    },
+    {
+      "id": "t2",
+      "label": "1",
+      "prompt": "The linguist met the programmer."
+    },
+    {
+      "id": "t3",
+      "label": "10",
+      "prompt": "The detective met the yodeler."
+    },
+    {
+      "id": "t4",
+      "label": "2",
+      "prompt": "The cartoonist saw the spy."
+    },
+    {
+      "id": "t5",
+      "label": "11",
+      "prompt": "The spy is happy."
+    },
+    {
+      "id": "t6",
+      "label": "3",
+      "prompt": "The watchmaker is asleep."
+    },
+    {
+      "id": "t7",
+      "label": "12",
+      "prompt": "The ballerina is famous."
+    },
+    {
+      "id": "t8",
+      "label": "4",
+      "prompt": "The happy concierge met the ballerina."
+    },
+    {
+      "id": "t9",
+      "label": "13",
+      "prompt": "The linguist is tall."
+    },
+    {
+      "id": "t10",
+      "label": "5",
+      "prompt": "The spy saw the woodcarver."
+    },
+    {
+      "id": "t11",
+      "label": "14",
+      "prompt": "The talented watchmaker visited the astronaut."
+    },
+    {
+      "id": "t12",
+      "label": "6",
+      "prompt": "The spy is knowledgeable."
+    },
+    {
+      "id": "t13",
+      "label": "15",
+      "prompt": "The famous programmer visited the blacksmith."
+    },
+    {
+      "id": "t14",
+      "label": "7",
+      "prompt": "The main detective visited the ballerina."
+    },
+    {
+      "id": "t15",
+      "label": "16",
+      "prompt": "The cheerful concierge met the ballerina."
+    },
+    {
+      "id": "t16",
+      "label": "8",
+      "prompt": "The main calligrapher saw the astronaut."
+    },
+    {
+      "id": "t17",
+      "label": "17",
+      "prompt": "The haberdasher saw the linguist."
+    },
+    {
+      "id": "t18",
+      "label": "9",
+      "prompt": "The programmer visited the blacksmith. Note that all of the nouns in these sentences are types of occupations (for example, a haberdasher is someone who sells men’s clothing), but for this problem you do not need to know the meanings of these words. We now show the computers 21 more sentences, which are listed in the table on the next page. For each sentence, we ask each computer whether it thinks the sentence is grammatical (G) or ungrammatical (U). Their answers are recorded in the table. We have also included the answers that a human provide"
+    },
+    {
+      "id": "t19",
+      "label": "D1",
+      "prompt": "Some of the cells in the table are empty. On your Answer Sheets, provide the missing entries. Sentence C1 C2 C3 C4 Human"
+    },
+    {
+      "id": "t20",
+      "label": "D1.18",
+      "prompt": "The main detective visited the ballerina. G G G G G"
+    },
+    {
+      "id": "t21",
+      "label": "D1.19",
+      "prompt": "The linguist is tall. G G G G G"
+    },
+    {
+      "id": "t22",
+      "label": "D1.20",
+      "prompt": "The cartoonist saw the spy. G G G G G"
+    },
+    {
+      "id": "t23",
+      "label": "D1.21",
+      "prompt": "The linguist visited the spy. U G G G G"
+    },
+    {
+      "id": "t24",
+      "label": "D1.22",
+      "prompt": "The main concierge saw the blacksmith. U G G G G"
+    },
+    {
+      "id": "t25",
+      "label": "D1.23",
+      "prompt": "The ballerina is asleep. U G G G G"
+    },
+    {
+      "id": "t26",
+      "label": "D1.24",
+      "prompt": "The cartoonist met the programmer. U G G G G"
+    },
+    {
+      "id": "t27",
+      "label": "D1.25",
+      "prompt": "The woodcarver visited the programmer. U U G G G"
+    },
+    {
+      "id": "t28",
+      "label": "D1.26",
+      "prompt": "The linguist saw the haberdasher. U U G G G"
+    },
+    {
+      "id": "t29",
+      "label": "D1.27",
+      "prompt": "The famous concierge visited the watchmaker. U U G G G"
+    },
+    {
+      "id": "t30",
+      "label": "D1.28",
+      "prompt": "The linguist is cheerful. U U G G G"
+    },
+    {
+      "id": "t31",
+      "label": "D1.29",
+      "prompt": "The calligrapher watchmaker visited met. U U U G U"
+    },
+    {
+      "id": "t32",
+      "label": "D1.30",
+      "prompt": "The knowledgeable cheerful talented. U U U G U"
+    },
+    {
+      "id": "t33",
+      "label": "D1.31",
+      "prompt": "The tall detective saw the ballerina.              U"
+    },
+    {
+      "id": "t34",
+      "label": "D1.a",
+      "prompt": "G        G         G"
+    },
+    {
+      "id": "t35",
+      "label": "D1.32",
+      "prompt": "The linguist saw the yodeler.                      U"
+    },
+    {
+      "id": "t36",
+      "label": "D1.33",
+      "prompt": "The visited met linguist programmer.               U"
     }
   ],
+  "round": "Problems",
+  "problem_number": "4",
   "pdf_url": "https://olimpicos.net/files/naclo/NACLO_2024_1_Q1-8.pdf",
   "solution_pdf_url": "https://olimpicos.net/files/naclo/NACLO_2024_1_S1-8.pdf"
 }

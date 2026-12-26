@@ -7,9 +7,7 @@
   "type": "rosetta",
   "difficulty": "Intermediate",
   "source_url": "https://olimpicos.net/naclo/#2025",
-  "round": "Problems",
-  "problem_number": "13",
-  "intro": "Irish, also known as Gaeilge or Irish Gaelic, is spoken fluently by approximately 80,000 people in Ireland. It is a Celtic language, distantly related to English and many other languages of Europe. Here are five Irish sentences: M1. Below are three of the translations. To what Irish sentences do they correspond? Write one letter (A-E) beside each translation to match it to an Irish sentence above: A short sister has a kind brother. A smart brother has a greedy grandson. A shy nephew has a kind daughter. M2. Translate the remaining sentences, indicating the letter for each one: M3. Translate the following sentences to Irish: (a) A smart grandson has a shy daughter. (b) A greedy sister has a short nephew.",
+  "intro": "Irish, also known as Gaeilge or Irish Gaelic, is spoken fluently by approximately 80,000 people in Ireland. It is a Celtic language, distantly related to English and many other languages of Europe. Here are five Irish sentences:",
   "corpus": {
     "sourceLabel": "Relative Clauses",
     "targetLabel": "English / Gloss",
@@ -38,26 +36,43 @@
         "id": "r-5",
         "source": "E.",
         "target": "Tá iníon shantach ag deirfiúr chúthail."
-      },
-      {
-        "id": "r-6",
-        "source": "Letter",
-        "target": "English translation"
-      },
-      {
-        "id": "r-7",
-        "source": "Letter",
-        "target": "English translation"
       }
     ]
   },
   "tasks": [
     {
       "id": "t1",
-      "label": "1",
-      "prompt": "Solve the tasks in the Official Problem PDF and record your rules and translations here."
+      "label": "M1",
+      "prompt": "Below are three of the translations. To what Irish sentences do they correspond? Write one letter (A-E) beside each translation to match it to an Irish sentence above: Letter English translation A short sister has a kind brother. A smart brother has a greedy grandson. A shy nephew has a kind daughter."
+    },
+    {
+      "id": "t2",
+      "label": "M2",
+      "prompt": "Translate the remaining sentences, indicating the letter for each one: Letter English translation"
+    },
+    {
+      "id": "t3",
+      "label": "M3",
+      "prompt": "Translate the following sentences to Irish:"
+    },
+    {
+      "id": "t4",
+      "label": "M3.a",
+      "prompt": "A smart grandson has a shy daughter."
+    },
+    {
+      "id": "t5",
+      "label": "M3.b",
+      "prompt": "A greedy sister has a short nephew."
+    },
+    {
+      "id": "t6",
+      "label": "M4",
+      "prompt": "Justify your answers. That is, by referencing the evidence provided in the problem, explain why you think your answers are correct. You should include any observations you made about the Irish language. Competition, Round 2 With thanks to: Ivan Derzhanski Language consultant: Daniel Herlihy"
     }
   ],
+  "round": "Problems",
+  "problem_number": "13",
   "pdf_url": "https://olimpicos.net/files/naclo/NACLO_2025_2_Q13.pdf",
   "solution_pdf_url": "https://olimpicos.net/files/naclo/NACLO_2025_2_S13.pdf"
 }

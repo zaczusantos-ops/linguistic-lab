@@ -7,9 +7,7 @@
   "type": "rosetta",
   "difficulty": "Intermediate",
   "source_url": "https://olimpicos.net/naclo/#2018",
-  "round": "Problems",
-  "problem_number": "18",
-  "intro": "Alice and Bob belong to a secret organization called People Avoiding Really Sinister Eavesdroppers (PARSE). Unfortunately for them, all of their messages are intercepted by an enemy named Eve (who loves to eavesdrop), so Alice and Bob come up with a scheme for encrypting their messages to prevent Eve from reading them. Their scheme is based on a device called a shift-reduce parser. This device makes use of a set of rules (below, left) and a table of part-of-speech tags (below, right): → Sent                  → NP                     → CP              NP    Salvador → VP                    → VP                     → NP              V     saw, felt, heard Comp that → PP                    → VP                     → SRel            Adv   really Prep on → Adj                   →     V                  →      N          PP    here",
+  "intro": "Alice and Bob belong to a secret organization called People Avoiding Really Sinister Eavesdroppers (PARSE). Unfortunately for them, all of their messages are intercepted by an enemy named Eve (who loves to eavesdrop), so Alice and Bob come up with a scheme for encrypting their messages to prevent Eve from reading them. Their scheme is based on a device called a shift-reduce parser. This device makes use of a set of rules (below, left) and a table of part-of-speech tags (below, right): → Sent                  → NP                     → CP              NP    Salvador → VP                    → VP                     → NP              V     saw, felt, heard Comp that → PP                    → VP                     → SRel            Adv   really Prep on → Adj                   →     V                  →      N          PP    here The shift-reduce parser has two segments, called the stack and the buffer, and it takes a series of words as its input. To run the device, you first input the words, assign a tag from the part-of-speech tag table (above,",
   "corpus": {
     "sourceLabel": "A Make-Shift Code",
     "targetLabel": "English / Gloss",
@@ -143,31 +141,58 @@
         "id": "r-26",
         "source": "STACK",
         "target": "STACK"
-      },
-      {
-        "id": "r-27",
-        "source": "b.",
-        "target": "Where were Alice and Bob actually meeting?"
-      },
-      {
-        "id": "r-28",
-        "source": "a.",
-        "target": "Which of these six cities is the one where they can meet?"
-      },
-      {
-        "id": "r-29",
-        "source": "b.",
-        "target": "Why wouldn’t the other five cities work?"
       }
     ]
   },
   "tasks": [
     {
       "id": "t1",
-      "label": "1",
-      "prompt": "Solve the tasks in the Official Problem PDF and record your rules and translations here."
+      "label": "R1",
+      "prompt": "The first message Eve intercepted after she broke the code was this sentence: Salvador saw the orange spots on the giraffe With mounting excitement, she decoded the message...but was utterly perplexed at the result. Does this mean that PARSE owns some sort of spaceship?!?!, she wondered to herself as she threw away the useless message."
+    },
+    {
+      "id": "t2",
+      "label": "R1.a",
+      "prompt": "What did Eve think the message said?"
+    },
+    {
+      "id": "t3",
+      "label": "R1.b",
+      "prompt": "Where were Alice and Bob actually meeting?"
+    },
+    {
+      "id": "t4",
+      "label": "R2",
+      "prompt": "A few weeks later, Eve intercepted a second message between Alice and Bob: the glass saw that the really soft orange felt really heard the giraffe Once again, she decoded the message, and this time it actually made sense! As soon as she figured it out, she hopped on a plane to the country it named and waited there for Alice and Bob, but they never showed up! At least the trip wasn’t a total waste--it was Eve’s first visit to Africa."
+    },
+    {
+      "id": "t5",
+      "label": "R2.a",
+      "prompt": "Where had Eve gone?"
+    },
+    {
+      "id": "t6",
+      "label": "R3",
+      "prompt": "It’s time for Alice to choose a new place to meet. When she and Bob last met, it took them a long time to find each other because all that Alice knew was the country where Bob wanted to meet, and countries are pretty big. To fix this, Alice has decided to send Bob the name of a city instead of a country. She’s made a list of the six cities she most wants to visit: Ottawa, Quito, Oslo, Fez, Irkutsk, and Perth. The map below shows where these cities are located:"
+    },
+    {
+      "id": "t7",
+      "label": "R3.a",
+      "prompt": "Which of these six cities is the one where they can meet?"
+    },
+    {
+      "id": "t8",
+      "label": "R3.b",
+      "prompt": "Why wouldn’t the other five cities work?"
+    },
+    {
+      "id": "t9",
+      "label": "R3.c",
+      "prompt": "Write a sentence that Alice could send to Bob to represent the name of the city that would work."
     }
   ],
+  "round": "Problems",
+  "problem_number": "18",
   "pdf_url": "https://olimpicos.net/files/naclo/NACLO_2018_2_Q18.pdf",
   "solution_pdf_url": "https://olimpicos.net/files/naclo/NACLO_2018_2_S18.pdf"
 }

@@ -7,8 +7,6 @@
   "type": "rosetta",
   "difficulty": "Foundation",
   "source_url": "https://olimpicos.net/plo/#2026",
-  "round": "Junior",
-  "problem_number": "5",
   "intro": "Given below are some sentences in English: And here are their translations into Dhivehi, in arbitrary order:",
   "corpus": {
     "sourceLabel": "Dhivehi",
@@ -124,22 +122,22 @@
     },
     {
       "id": "t3",
-      "label": "a",
+      "label": "2.a",
       "prompt": "The white donkey hits the small banana."
     },
     {
       "id": "t4",
-      "label": "b",
+      "label": "2.b",
       "prompt": "I accidentally ask you."
     },
     {
       "id": "t5",
-      "label": "c",
+      "label": "2.c",
       "prompt": "Your child will accidentally start the coconut’s fire."
     },
     {
       "id": "t6",
-      "label": "d",
+      "label": "2.d",
       "prompt": "Your fire will accidentally start my fire."
     },
     {
@@ -149,22 +147,22 @@
     },
     {
       "id": "t8",
-      "label": "a",
+      "label": "3.a",
       "prompt": "Aharena’ dūni veṭṭēne."
     },
     {
       "id": "t9",
-      "label": "b",
+      "label": "3.b",
       "prompt": "Aharenge raṭṭehīge raṭṭessa’ kalēge raṭṭehīge raṭṭehi jehē."
     },
     {
       "id": "t10",
-      "label": "c",
+      "label": "3.c",
       "prompt": "Himāru donkeyo balā."
     },
     {
       "id": "t11",
-      "label": "d",
+      "label": "3.d",
       "prompt": "Darifuḷu alifān faṣāne."
     },
     {
@@ -173,5 +171,7 @@
       "prompt": "(13 marks) Explain any patterns and rules you found in the data. Dhivehi is an Indo-European language of the Indo-Aryan branch spoken in Maldives. It is the official language of Maldives, and has over 500,000 speakers. It is closely related to Hindi and distantly related to English. – Advay Misra, Vaageesan Surendran"
     }
   ],
+  "round": "Junior",
+  "problem_number": "5",
   "pdf_url": "https://olimpicos.net/files/plo/PLO_2026_Q5.pdf"
 }

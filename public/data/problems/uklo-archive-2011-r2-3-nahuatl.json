@@ -1,0 +1,108 @@
+{
+  "id": "uklo-archive-2011-r2-3-nahuatl",
+  "title": "Nahuatl",
+  "olympiad": "UKLO",
+  "year": 2011,
+  "language": "Nahuatl",
+  "type": "rosetta",
+  "difficulty": "Olympiad",
+  "source_url": "https://www.uklo.org/past-exam-papers/",
+  "intro": "2011 R2\n\nNahuatl was the language of the Aztec empire, which dominated central Mexico in the fifteenth century. Some Nahuatl sentences have been translated into English below:\n\nLanguage family: Uto-Aztecan | Author: Patrick Littell | UKLO official level/mean score: Round 2 [No Data]",
+  "corpus": {
+    "sourceLabel": "Nahuatl",
+    "targetLabel": "English / Gloss",
+    "entries": [
+      {
+        "id": "r-1",
+        "source": "Nacatl itlacual in itzcuintli.",
+        "target": "The dog eats the meat."
+      },
+      {
+        "id": "r-2",
+        "source": "Xocolatl notlacual.",
+        "target": "I eat the chocolate."
+      },
+      {
+        "id": "r-3",
+        "source": "Niquitta in itzcuintli.",
+        "target": "I see the dog."
+      },
+      {
+        "id": "r-4",
+        "source": "Quitta in itzcuintli in calli.",
+        "target": "The dog sees the house."
+      },
+      {
+        "id": "r-5",
+        "source": "Nechixcuepa in axolotl ipan in atl.",
+        "target": "The axolotl1 in the water confuses me."
+      },
+      {
+        "id": "r-6",
+        "source": "Ical in oquichtli ipan in tepetl.",
+        "target": "The man’s house is on top of the hill."
+      },
+      {
+        "id": "r-7",
+        "source": "Quixcuepa in itzcuintli in cihuatl.",
+        "target": "The dog confuses the woman."
+      },
+      {
+        "id": "r-8",
+        "source": "Nipantlalia ipan in milli.",
+        "target": "I ride (horseback) on the field."
+      },
+      {
+        "id": "r-9",
+        "source": "Nechitta notah.",
+        "target": "My father sees me."
+      }
+    ]
+  },
+  "tasks": [
+    {
+      "id": "t1",
+      "label": "3.1",
+      "prompt": "Translate the following:"
+    },
+    {
+      "id": "t2",
+      "label": "a",
+      "prompt": "Axolotl tlacualli ipan nocal."
+    },
+    {
+      "id": "t3",
+      "label": "b",
+      "prompt": "Itzcuintli nopan."
+    },
+    {
+      "id": "t4",
+      "label": "c",
+      "prompt": "My father’s father sees the axolotl."
+    },
+    {
+      "id": "t5",
+      "label": "3.2",
+      "prompt": "Describe Nahuatl word and sentence formation as concisely and as clearly as possible; if you prefer, use formulae rather than prose. Someone with no background knowledge should be able to translate sentences 1-9 and a-c given your description and a dictionary. The axolotl is a freshwater salamander native to Lakes Xochimilco and Chalco in the vicinity of Mexico City. 2011 R2 Axolotl in the water (16 marks) 3.1 (6 marks) a. b. c. 3.2 (10 marks) 2011 R2 Axolotl in the water (15 marks)"
+    },
+    {
+      "id": "t6",
+      "label": "a",
+      "prompt": "In my house , the axolotl is food / eaten 1"
+    },
+    {
+      "id": "t7",
+      "label": "b",
+      "prompt": "The dog is on top of me 2"
+    },
+    {
+      "id": "t8",
+      "label": "c",
+      "prompt": "Quitta itah notah in axolotl [deduct 1 per error] 3 3.2 (10 marks) • Word order is VSO (verb-subject-object). 1 • There is no copula ‘to be.’ 1 • Verbs take prefixes for the persons of their subjects and 2 objects: • qu- for third person object, • ni- for first person subject, • nech- for first person object. • We also know that ni- appears before qu-."
+    }
+  ],
+  "round": "R2 · Round 2",
+  "problem_number": "3",
+  "pdf_url": "https://www.uklo.org/wp-content/uploads/2022/09/2011r2.3-Nahuatl.pdf",
+  "solution_pdf_url": "https://www.uklo.org/wp-content/uploads/2022/09/2011r2.3-Nahuatl.pdf"
+}

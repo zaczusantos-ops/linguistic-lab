@@ -1,0 +1,91 @@
+{
+  "id": "uklo-archive-2020-r1-3-norwedish",
+  "title": "Norwedish",
+  "olympiad": "UKLO",
+  "year": 2020,
+  "language": "Norwedish",
+  "type": "rosetta",
+  "difficulty": "Foundation",
+  "source_url": "https://www.uklo.org/past-exam-papers/",
+  "intro": "Problem 3. Norwedish? (10 marks) Norwegian and Swedish are said to be so closely related that speakers of one can understand the other – they are mutually comprehensible. Like English, German and Dutch, the languages are classified as ‘Germanic’, but they are less closely related to English than Dutch is.\n\nBelow are some sentences in both languages with their English translations. Note: the accents matter as “a” is different from “ä” or “å” and the meaning of a word may depend on exactly which vowel is used.\n\nlangsommere? [The questions for you are on the next page.]\n\nLanguage family: Indo-European, Germanic | Author: Babette Verhoeven | UKLO official level/mean score: Breakthrough / Foundation [56% // 67%]",
+  "corpus": {
+    "sourceLabel": "Norwedish",
+    "targetLabel": "Translation",
+    "entries": [
+      {
+        "id": "r-1",
+        "source": "Norwegian",
+        "target": "Swedish",
+        "note": "English"
+      },
+      {
+        "id": "r-2",
+        "source": "Kan du snakke litt",
+        "target": "Kan du tala lite långsammere?",
+        "note": "Can you speak a little more slowly?"
+      },
+      {
+        "id": "r-3",
+        "source": "Jeg forstår ikke.",
+        "target": "Jag förstår inte.",
+        "note": "I don’t understand."
+      },
+      {
+        "id": "r-4",
+        "source": "Snakker du norsk?",
+        "target": "Talar du svenska?",
+        "note": "Do you speak Norwegian/Swedish?"
+      },
+      {
+        "id": "r-5",
+        "source": "Vi liker engelsk.",
+        "target": "Vi gillar engelska.",
+        "note": "We like English."
+      },
+      {
+        "id": "r-6",
+        "source": "Han spiser middag.",
+        "target": "Han äter middag.",
+        "note": "He is eating dinner."
+      },
+      {
+        "id": "r-7",
+        "source": "Når går neste tog?",
+        "target": "När går näste tåg?",
+        "note": "When does (the) next train go?"
+      },
+      {
+        "id": "r-8",
+        "source": "Hun liker frokost.",
+        "target": "Hon gillar frukost.",
+        "note": "She likes breakfast."
+      },
+      {
+        "id": "r-9",
+        "source": "Dette er ikke Storbritannia.",
+        "target": "Det här är inte Storbritannien.",
+        "note": "This is not Great Britain."
+      }
+    ]
+  },
+  "tasks": [
+    {
+      "id": "t1",
+      "label": "Q3",
+      "prompt": "1. Write N or S in the last column to show whether the sentence is in Norwegian or Swedish. Sentence: English translation: N or S? Dette er flott. This is beautiful. Jeg kan ikke spise frokost veldig tidlig. I can’t eat breakfast very early. Tåget är mycket tidigt. The train is very early. Hon gör frukost bra. She does breakfast well."
+    },
+    {
+      "id": "t2",
+      "label": "Q3",
+      "prompt": "2. Supply the Norwegian and Swedish translations below. Pay attention to the accents! Norwegian Swedish English When is dinner? This is not the train. Can you understand Swedish? We like the house. She understands Norwegian very well. I cannot speak English very well."
+    }
+  ],
+  "round": "R1 · Breakthrough, Foundation",
+  "problem_number": "3",
+  "pdf_url": "https://www.uklo.org/wp-content/uploads/2022/05/2020_3.-Norwedish.pdf",
+  "solution_pdf_url": "https://www.uklo.org/wp-content/uploads/2022/05/2020_3.-Norwedish.pdf",
+  "solution": {
+    "notes": "Your name:\n\n           The UK Linguistics Olympiad 2020\n                                     Round 1\n\nSolution and marking.\nScoring: (max 34)\n\n    •   3.1: 1 for each correct answer. (max 10)\n    •   3.2: 2 for each correct answer; 1 with one wrong, extra or missing word. (max 24)\n            o Expect correct accents! But don’t insist on clear shapes.\n            o Expect correct inflections (e.g. forstå, not forstår)\n            o Ignore capital letters (e.g. Norsk for norsk)\n            o Ignore minor copying errors (e.g. englesk for engelsk)\n\n Q3.1. Sentence:                                English translation:                        N or S?\n\n Dette er flott.                                This is beautiful.                          N\n\n Jeg kan ikke spise frokost veldig tidlig.      I can’t eat breakfast very early.           N\n\n Tåget är mycket tidigt.                        The train is very early.                    S\n\n Hon gör frukost bra.                           She does breakfast well.                    S\n\n Dette var ikke bra.                            This was not great.                         N\n\n Det här är bra.                                This is great.                              S\n\n Han har inte ett hus.                          He doesn’t have a house.                    S\n\n Ett tåg var sent i går.                        A train was late yesterday.                 S\n\n Norsk är inte mycket svår.                     Norwegian is not very difficult.            S\n\n Huset er flott.                                The house is beautiful.                     N\n\n Q3.2. Norwegian                        Swedish                        English\n\n Når er middag?                         När är middag?                 When is dinner?\n\n Dette er ikke toget.                   Det här är inte tåget.         This is not the train.\n\n Kan du forstå svensk?                  Kan du förstå svenska?         Can you understand\n                                                                       Swedish?\n\n Vi liker huset.                        Vi gillar huset.               We like the house.\n\n Hun forstår norsk veldig bra.          Hon förstår norsk mycket       She understands\n                                        bra.                           Norwegian very well.\n\n Jeg kan ikke snakke engelsk veldig     Jag kan inte tala engelska     I cannot speak English very\n bra.                                   mycket bra.                    well.\n\nYour name:\n\n          The UK Linguistics Olympiad 2020\n                                   Round 1\n\n\n\nCommentary\nSome key differences (apart from obvious lexical differences such as the verbs “eat” or “like”) are:\n\n    •   the formation of the negative: “ikke” for Norwegian, “inte” for Swedish;\n    •   the demonstrative pronoun in Norwegian is the one-word demonstrative pronoun “dette” while\n        Swedish has the two-word phrase “det här” (literally: “this here”).\n    •   Most of the language names used in this problem end in -sk in Norwegian, but -ska in Swedish:\n        “svenska” for example. The exception, however is “norsk”, which is the same in both Norwegian and\n        Swedish (and this can be worked out in task 3.1 sentence number 9)!\n\nGrammar-points for the translation task:\n\n    •   Norwegian and Swedish verbs have the same inflection for every person singular and plural.\n    •   The negators “ikke” or “inte” go after the finite verb (the verb that they are negating).\n    •   These languages differ in the use of articles from other Germanic languages such as English.\n…",
+    "answers": {}
+  }
+}

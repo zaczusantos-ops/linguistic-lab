@@ -7,8 +7,6 @@
   "type": "numerals",
   "difficulty": "Foundation",
   "source_url": "https://olimpicos.net/plo/#2014",
-  "round": "Junior",
-  "problem_number": "4",
   "intro": "Problem #1: Solving Lakota Equations (15 marks) Here are some equations written in Lakota involving only positive natural numbers:\n\nwanji  nunpa = nunpa nepcunka – šakpe = yamni wikcemna  ake wanji = opawing’e sam wikcemna šaglohan – topa = topa in the United States by approximately 6,000 states of North Dakota and South Dakota. Which numbers do the following Lakota language is that men exclusively speak certain",
   "corpus": {
     "kind": "equations",
@@ -38,20 +36,27 @@
   "tasks": [
     {
       "id": "t1",
-      "label": "1",
-      "prompt": "Assignment 3: Assignment 1: Express the following numbers in Lakota? Complete the following equations in Lakota."
+      "label": "3",
+      "prompt": "Assignment 3:"
     },
     {
       "id": "t2",
-      "label": "f",
-      "prompt": "13"
+      "label": "1",
+      "prompt": "Assignment 1: Express the following numbers in Lakota? Complete the following equations in Lakota."
     },
     {
       "id": "t3",
-      "label": "a",
-      "prompt": "wikcemna + nunpa = _________                         g) 20 – Nilai Sarda Problem #2: Abracadabra (15 marks) Prof Lewos Caril, a computational linguist, has designed an artificial language Abracadabra that uses only five letters A, B, C, D and R. A peculiar characteristic of this language is that words are written one after another without any space or punctuation marks in between. In fact, the name of the language is actually Abra cad abra meaning “word after word”, but it is written as Abracada"
+      "label": "1.a",
+      "prompt": "wikcemna + nunpa = _________"
+    },
+    {
+      "id": "t4",
+      "label": "5",
+      "prompt": "– Nilai Sarda Problem #2: Abracadabra (15 marks) Prof Lewos Caril, a computational linguist, has designed an artificial language Abracadabra that uses only five letters A, B, C, D and R. A peculiar characteristic of this language is that words are written one after another without any space or punctuation marks in between. In fact, the name of the language is actually Abra cad abra meaning “word after word”, but it is written as Abracadabra. It could also be decomposed into another sequence of valid Abracadabra words: Ab rac adabra which"
     }
   ],
+  "round": "Junior",
+  "problem_number": "4",
   "pdf_url": "https://olimpicos.net/files/plo/PLO_2014_Q4.pdf",
   "solution_pdf_url": "https://olimpicos.net/files/plo/PLO_2014_S4.pdf"
 }

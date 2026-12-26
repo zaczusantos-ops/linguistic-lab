@@ -7,47 +7,101 @@
   "type": "rosetta",
   "difficulty": "Advanced",
   "source_url": "https://olimpicos.net/plo/#2013",
-  "round": "Junior and Senior",
-  "problem_number": "1",
-  "intro": "Problem no 3. Simte Verbs\n\nFollowing is the data given from Simte language. Simte is a language of the Kuki-Chin group spoken in southern parts of Manipur.\n\nKa puanaahtung lian ahi = my coat is big. Guul lian = big snake Kei puanaahtung silh = I am wearing a coat Amah lalluh khuh paat= He is wearing a crown Ka puan asan rong ahi = my dress is red in colour Kei puan teng = I am wearing a dress Chi puanaahtung asang rong ahi = this coat is red in colour Na khi bangtan akhat ahi = your necklace is pretty Ka puan bangtan akhat ahi = my dress is pretty Nang puannah silh = you are wearing a shirt Amah puanten teng = she is wearing a puanten (a traditional wear worn like a wrap- around skirt by the women) Chi lukhuh maidawh aeng rong ahi = this cap is yellow in colour Kei khi awh = I am wearing a necklace Chi kengtophah lian ahi = these shoes are big Kei kengtophah deih = I like shoes Kei kengtophah but = I am wearing shoes Nang tau but = you are wearing bangles Amah tokatual teng = he is wearing pants Samuldial akang ahi = the muffler is white in colour Nang samuldial awh = you are wearing a muffler Lalluh khuh neo ahi = the crowns are small Amah lukhuh maidawh paat = she is wearing a cap\n\nQ1. Translate the following:",
+  "intro": "Problem no 3. Simte Verbs\n\nFollowing is the data given from Simte language. Simte is a language of the Kuki-Chin group spoken in southern parts of Manipur.\n\nKa puanaahtung lian ahi = my coat is big. Guul lian = big snake Kei puanaahtung silh = I am wearing a coat Amah lalluh khuh paat= He is wearing a crown Ka puan asan rong ahi = my dress is red in colour Kei puan teng = I am wearing a dress Chi puanaahtung asang rong ahi = this coat is red in colour Na khi bangtan akhat ahi = your necklace is pretty Ka puan bangtan akhat ahi = my dress is pretty Nang puannah silh = you are wearing a shirt Amah puanten teng = she is wearing a puanten (a traditional wear worn like a wrap- around skirt by the women) Chi lukhuh maidawh aeng rong ahi = this cap is yellow in colour Kei khi awh = I am wearing a necklace Chi kengtophah lian ahi = these shoes are big Kei kengtophah deih = I like shoes Kei kengtophah but = I am wearing shoes Nang tau but = you are wearing bangles Amah tokatual teng = he is wearing pants Samuldial akang ahi = the muffler is white in colour Nang samuldial awh = you are wearing a muffler Lalluh khuh neo ahi = the crowns are small Amah lukhuh maidawh paat = she is wearing a cap",
   "corpus": {
     "sourceLabel": "Simte",
-    "targetLabel": "English / Gloss",
-    "entries": [
-      {
-        "id": "r-1",
-        "source": "1) Samul puanaah (sweater)",
-        "target": "a) teng"
-      },
-      {
-        "id": "r-2",
-        "source": "2) Bil bah (earring)",
-        "target": "b) silh"
-      },
-      {
-        "id": "r-3",
-        "source": "3) Ngwang tuamna dial (scarf)",
-        "target": "c) but"
-      },
-      {
-        "id": "r-4",
-        "source": "4) Lukhuh (hat)",
-        "target": "d) paat"
-      },
-      {
-        "id": "r-5",
-        "source": "5) Tokatual (trouser)",
-        "target": "e) awh"
-      }
-    ]
+    "targetLabel": "English / Notes",
+    "entries": []
   },
   "tasks": [
     {
       "id": "t1",
-      "label": "1",
-      "prompt": "Solve the tasks in the Official Problem PDF and record your rules and translations here."
+      "label": "Q1",
+      "prompt": "Translate the following:"
+    },
+    {
+      "id": "t2",
+      "label": "Q1.1",
+      "prompt": "He is wearing a big white muffler"
+    },
+    {
+      "id": "t3",
+      "label": "Q1.2",
+      "prompt": "I like necklaces"
+    },
+    {
+      "id": "t4",
+      "label": "Q1.3",
+      "prompt": "Your dress is yellow in colour"
+    },
+    {
+      "id": "t5",
+      "label": "Q1.4",
+      "prompt": "She is wearing a red bangle"
+    },
+    {
+      "id": "t6",
+      "label": "Q1.5",
+      "prompt": "He is wearing this small cap."
+    },
+    {
+      "id": "t7",
+      "label": "Q2",
+      "prompt": "Match the following:"
+    },
+    {
+      "id": "t8",
+      "label": "Q2.1",
+      "prompt": "Samul puanaah (sweater)"
+    },
+    {
+      "id": "t9",
+      "label": "Q2.a",
+      "prompt": "teng"
+    },
+    {
+      "id": "t10",
+      "label": "Q2.2",
+      "prompt": "Bil bah (earring)"
+    },
+    {
+      "id": "t11",
+      "label": "Q2.b",
+      "prompt": "silh"
+    },
+    {
+      "id": "t12",
+      "label": "Q2.3",
+      "prompt": "Ngwang tuamna dial (scarf)"
+    },
+    {
+      "id": "t13",
+      "label": "Q2.c",
+      "prompt": "but"
+    },
+    {
+      "id": "t14",
+      "label": "Q2.4",
+      "prompt": "Lukhuh (hat)"
+    },
+    {
+      "id": "t15",
+      "label": "Q2.d",
+      "prompt": "paat"
+    },
+    {
+      "id": "t16",
+      "label": "Q2.5",
+      "prompt": "Tokatual (trouser)"
+    },
+    {
+      "id": "t17",
+      "label": "Q2.e",
+      "prompt": "awh"
     }
   ],
+  "round": "Junior and Senior",
+  "problem_number": "1",
   "pdf_url": "https://olimpicos.net/files/plo/PLO_2013_Q1.pdf",
   "solution_pdf_url": "https://olimpicos.net/files/plo/PLO_2013_S1.pdf"
 }

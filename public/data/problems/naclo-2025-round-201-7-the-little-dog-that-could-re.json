@@ -7,9 +7,7 @@
   "type": "rosetta",
   "difficulty": "Intermediate",
   "source_url": "https://olimpicos.net/naclo/#2025",
-  "round": "Problems",
-  "problem_number": "7",
-  "intro": "Sakata (also known as Kisakata or Kesakata) is a language in the Bantu family spoken by several thousand people in the Democratic Republic of the Congo. It consists of several quite distinct dialects; this problem features the dialect spoken in the village of Bosobe in the 1980s. Below are some Sakata sentences, alongside their English translations. Note that ə and ü are both vowels, and that one Sakata noun is slightly irregular. G1. Translate into English: G2. Translate into Sakata: Below are some numerical phrases in Sakata, alongside their English translations. G3. Translate into Sakata:",
+  "intro": "Sakata (also known as Kisakata or Kesakata) is a language in the Bantu family spoken by several thousand people in the Democratic Republic of the Congo. It consists of several quite distinct dialects; this problem features the dialect spoken in the village of Bosobe in the 1980s. Below are some Sakata sentences, alongside their English translations. Note that ə and ü are both vowels, and that one Sakata noun is slightly irregular.",
   "corpus": {
     "sourceLabel": "The Little Dog That Could Read",
     "targetLabel": "English / Gloss",
@@ -73,76 +71,78 @@
         "id": "r-12",
         "source": "Ngombe nekikə nemwi lecher lenini.",
         "target": "The little cow saw the big peanut."
-      },
-      {
-        "id": "r-13",
-        "source": "a.",
-        "target": "Mva imwi ntaw nebibə."
-      },
-      {
-        "id": "r-14",
-        "source": "b.",
-        "target": "Munjir nekikə netang mekan melülü."
-      },
-      {
-        "id": "r-15",
-        "source": "c.",
-        "target": "Nə adzo beto be munkar?"
-      },
-      {
-        "id": "r-16",
-        "source": "a.",
-        "target": "The cows heard the big dogs."
-      },
-      {
-        "id": "r-17",
-        "source": "b.",
-        "target": "The white man learned to eat wings."
-      },
-      {
-        "id": "r-18",
-        "source": "c.",
-        "target": "The snakes of the field read the big books."
-      },
-      {
-        "id": "r-19",
-        "source": "ledze lemo",
-        "target": "one finger"
-      },
-      {
-        "id": "r-20",
-        "source": "ipyao lemo",
-        "target": "one shoulder"
-      },
-      {
-        "id": "r-21",
-        "source": "nchungə ipə",
-        "target": "two pigs"
-      },
-      {
-        "id": "r-22",
-        "source": "befwa besa",
-        "target": "three bones"
-      },
-      {
-        "id": "r-23",
-        "source": "mete meni",
-        "target": "four trees"
-      },
-      {
-        "id": "r-24",
-        "source": "d. two shoulders",
-        "target": "e. three fingers"
       }
     ]
   },
   "tasks": [
     {
       "id": "t1",
-      "label": "1",
-      "prompt": "Solve the tasks in the Official Problem PDF and record your rules and translations here."
+      "label": "G1",
+      "prompt": "Translate into English:"
+    },
+    {
+      "id": "t2",
+      "label": "G1.a",
+      "prompt": "Mva imwi ntaw nebibə."
+    },
+    {
+      "id": "t3",
+      "label": "G1.b",
+      "prompt": "Munjir nekikə netang mekan melülü."
+    },
+    {
+      "id": "t4",
+      "label": "G1.c",
+      "prompt": "Nə adzo beto be munkar?"
+    },
+    {
+      "id": "t5",
+      "label": "G2",
+      "prompt": "Translate into Sakata:"
+    },
+    {
+      "id": "t6",
+      "label": "G2.a",
+      "prompt": "The cows heard the big dogs."
+    },
+    {
+      "id": "t7",
+      "label": "G2.b",
+      "prompt": "The white man learned to eat wings."
+    },
+    {
+      "id": "t8",
+      "label": "G2.c",
+      "prompt": "The snakes of the field read the big books. Below are some numerical phrases in Sakata, alongside their English translations. ledze lemo one finger ipyao lemo one shoulder nchungə ipə two pigs befwa besa three bones mete meni four trees"
+    },
+    {
+      "id": "t9",
+      "label": "G3.a",
+      "prompt": "one pig"
+    },
+    {
+      "id": "t10",
+      "label": "G3.b",
+      "prompt": "one tree"
+    },
+    {
+      "id": "t11",
+      "label": "G3.c",
+      "prompt": "one bone"
+    },
+    {
+      "id": "t12",
+      "label": "G3.d",
+      "prompt": "two shoulders"
+    },
+    {
+      "id": "t13",
+      "label": "G3.e",
+      "prompt": "three fingers"
     }
   ],
+  "round": "Problems",
+  "problem_number": "7",
   "pdf_url": "https://olimpicos.net/files/naclo/NACLO_2025_1_Q7.pdf",
   "solution_pdf_url": "https://olimpicos.net/files/naclo/NACLO_2025_1_S7.pdf"
 }

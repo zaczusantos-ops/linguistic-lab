@@ -7,8 +7,6 @@
   "type": "phonology",
   "difficulty": "Olympiad",
   "source_url": "https://olimpicos.net/iol/#2023",
-  "round": "Individual Contest",
-  "problem_number": "1",
   "intro": "Problem 1 (20 points). Here are two different forms of some verbs in Guazacapán Xinka and their English translations:\n\nbelieve",
   "corpus": {
     "formALabel": "Form A",
@@ -139,99 +137,161 @@
     {
       "id": "t2",
       "label": "19",
-      "prompt": "ɨmbiiriʔ      I was seen"
+      "prompt": "ɨmbiiriʔ I was seen"
     },
     {
       "id": "t3",
       "label": "20",
-      "prompt": "hɨkʼaŋ        I sewed, wove (it)"
+      "prompt": "hɨkʼaŋ I sewed, wove (it)"
     },
     {
       "id": "t4",
       "label": "21",
-      "prompt": "ɨŋkʼataʔ      I lie down"
+      "prompt": "ɨŋkʼataʔ I lie down"
     },
     {
       "id": "t5",
       "label": "22",
-      "prompt": "kɨrɨnʼ        I pulled (it)"
+      "prompt": "kɨrɨnʼ I pulled (it)"
     },
     {
       "id": "t6",
       "label": "23",
-      "prompt": "ɨnsiiruʔ      I hurried"
+      "prompt": "ɨnsiiruʔ I hurried"
     },
     {
       "id": "t7",
       "label": "24",
-      "prompt": "ɨniʂapaʔ      I leave"
+      "prompt": "ɨniʂapaʔ I leave"
     },
     {
       "id": "t8",
       "label": "25",
-      "prompt": "ɨnimaʔ        I am being told // (it) is being said to me"
+      "prompt": "ɨnimaʔ I am being told // (it) is being said to me"
     },
     {
       "id": "t9",
       "label": "26",
-      "prompt": "ʂawʂanʼ       I planted (it)"
+      "prompt": "ʂawʂanʼ I planted (it)"
     },
     {
       "id": "t10",
       "label": "27",
-      "prompt": "ʂurʼuŋ        I chose (it)"
+      "prompt": "ʂurʼuŋ I chose (it)"
     },
     {
       "id": "t11",
       "label": "28",
-      "prompt": "ɨndeeroʔ      I was killed; I died"
+      "prompt": "ɨndeeroʔ I was killed; I died"
     },
     {
       "id": "t12",
       "label": "29",
-      "prompt": "ɨmbiriʔ       I am being seen"
+      "prompt": "ɨmbiriʔ I am being seen"
     },
     {
       "id": "t13",
       "label": "30",
-      "prompt": "heeroʔ        it was smoothed out"
+      "prompt": "heeroʔ it was smoothed out"
     },
     {
       "id": "t14",
       "label": "31",
-      "prompt": "pʼɨhnaʔ       it leaped"
+      "prompt": "pʼɨhnaʔ it leaped"
     },
     {
       "id": "t15",
       "label": "32",
-      "prompt": "ʂawʂaʔ        it was planted"
+      "prompt": "ʂawʂaʔ it was planted"
     },
     {
       "id": "t16",
       "label": "33",
-      "prompt": "akʼokamaʔ     it kneels"
+      "prompt": "akʼokamaʔ it kneels"
     },
     {
       "id": "t17",
       "label": "34",
-      "prompt": "ateroʔ        it is being killed; it dies"
+      "prompt": "ateroʔ it is being killed; it dies"
     },
     {
       "id": "t18",
       "label": "35",
-      "prompt": "kʼaataʔ       it lay down"
+      "prompt": "kʼaataʔ it lay down"
     },
     {
       "id": "t19",
       "label": "36",
-      "prompt": "asiruʔ        it hurries"
+      "prompt": "asiruʔ it hurries"
     },
     {
       "id": "t20",
       "label": "37",
-      "prompt": "iʂpaʔ         it left"
+      "prompt": "iʂpaʔ it left"
+    },
+    {
+      "id": "t21",
+      "label": "38",
+      "prompt": "aʂakaʂaʔ it is being stolen"
+    },
+    {
+      "id": "t22",
+      "label": "39",
+      "prompt": "herʼoŋ ?"
+    },
+    {
+      "id": "t23",
+      "label": "40",
+      "prompt": "ɨniʂpaʔ ?"
+    },
+    {
+      "id": "t24",
+      "label": "41",
+      "prompt": "aplaʔ ?"
+    },
+    {
+      "id": "t25",
+      "label": "42",
+      "prompt": "? it chose (it)"
+    },
+    {
+      "id": "t26",
+      "label": "43",
+      "prompt": "? I saw (it)"
+    },
+    {
+      "id": "t27",
+      "label": "44",
+      "prompt": "? I plant (it)"
+    },
+    {
+      "id": "t28",
+      "label": "45",
+      "prompt": "? it was trapped"
+    },
+    {
+      "id": "t29",
+      "label": "46",
+      "prompt": "? I leap"
+    },
+    {
+      "id": "t30",
+      "label": "47",
+      "prompt": "? it is being sewn, woven"
+    },
+    {
+      "id": "t31",
+      "label": "48",
+      "prompt": "? I was bathed"
+    },
+    {
+      "id": "t32",
+      "label": "b",
+      "prompt": "Fill in the gaps in rows 39–48."
     }
   ],
+  "round": "Individual Contest",
+  "problem_number": "1",
   "pdf_url": "https://olimpicos.net/files/iol/IOL_2023_Q1-5.pdf",
   "solution_pdf_url": "https://olimpicos.net/files/iol/IOL_2023_S1-5.pdf"
 }

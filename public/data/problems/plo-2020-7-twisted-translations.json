@@ -7,8 +7,6 @@
   "type": "rosetta",
   "difficulty": "Advanced",
   "source_url": "https://olimpicos.net/plo/#2020",
-  "round": "Senior",
-  "problem_number": "7",
   "intro": "$VVLJQPHQW \u0014 \u0019 PDUNV 7UDQVODWH WKH IROORZLQJ (QJOLVK VHQWHQFHV WR $OWDL\n\nD 7KH PRWKHU IRXQG WKLV ERRN LQ WKH VFKRRO\u0011 E :H SOD\\HG RQ WKH PRXQWDLQ \\HVWHUGD\\\u0011 F 7KH ER\\ IHG D KRUVH RQ WKH ODZQ\u0011 G <RX ZURWH D OHWWHU \\HVWHUGD\\\u0011\n\n$VVLJQPHQW \u0015 \u0019 PDUNV 7UDQVODWH WKH IROORZLQJ $OWDLDQ VHQWHQFHV WR (QJOLVK\n\nD RϦ RϦ Ϭϛϧϛϫϛϟ϶ ϥ϶ϲ϶ϫϟ϶\u0011 E ϜϛϦϛ ϧϠϨϟϣ Ϭϛϥϟ϶\u0011 F RϦϩϫ ϥϠϲϠ ϥҒϦϟH ЃҜϬϞHϨ\u0011 G ϧϠϨ ϥϠϲϠ ϳϥϩϦ϶Ϫϟ϶ ϜϛϫϞDϨϧ\u0011\n\n$VVLJQPHQW \u0016 \u001b PDUNV +RZ DUH ZRUGV RU SDUWV RI ZRUGV SXW WRJHWKHU WR IRUP D YDOLG $OWDLDQ VHQWHQFH\" :KDW DUH WKHLU PHDQLQJV DQG IXQFWLRQV\"\n\nߪ $SDUQD *XSWH\n\n3UREOHP \u0019",
   "corpus": {
     "sourceLabel": "Twisted Translations",
@@ -90,9 +88,11 @@
     {
       "id": "t1",
       "label": "1",
-      "prompt": "Solve the tasks in the Official Problem PDF and record your rules and translations here."
+      "prompt": "$IWHU WKH H[DP LV RYHU\u000f SOHDVH YLVLW ?iiT,ffiBMvX++fTHQkykyb2MBQ`@722/#"
     }
   ],
+  "round": "Senior",
+  "problem_number": "7",
   "pdf_url": "https://olimpicos.net/files/plo/PLO_2020_Q7.pdf",
   "solution_pdf_url": "https://olimpicos.net/files/plo/PLO_2020_S7.pdf"
 }

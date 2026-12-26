@@ -5,11 +5,9 @@
   "year": 2022,
   "language": "Mapudungun",
   "type": "rosetta",
-  "difficulty": "Intermediate",
-  "source_url": "https://olimpicos.net/uklo/#2022",
-  "round": "Problems",
-  "problem_number": "1",
-  "intro": "Your name:\n\nThe UK Linguistics Olympiad 2022 - Round 2\n\nProblem 1. Mapudungun (15 marks) Mapudungun is an Araucanian language spoken by approximately 258,000 people (as of 2012) in Chile and Argentina.\n\nNote that in Mapudungun, y is a vowel; c, č, ʎ, θ, ŋ, n̪ and l ̪ are consonants; an acute accent as in á marks a stressed syllable.\n\nNouns in Mapudungun can be classified into two types: simplex nouns and nominal compounds. Here are some simplex nouns, with the stress marked and meanings given:",
+  "difficulty": "Olympiad",
+  "source_url": "https://www.uklo.org/past-exam-papers/",
+  "intro": "Problem 1. Mapudungun (15 marks) Mapudungun is an Araucanian language spoken by approximately 258,000 people (as of 2012) in Chile and Argentina.\n\nNote that in Mapudungun, y is a vowel; c, č, ʎ, θ, ŋ, n̪ and l ̪ are consonants; an acute accent as in á marks a stressed syllable.\n\nNouns in Mapudungun can be classified into two types: simplex nouns and nominal compounds. Here are some simplex nouns, with the stress marked and meanings given:\n\nLanguage family: Araucanian | Author: Junnosuke Kajita, translated by Kazune Sato | UKLO official level/mean score: Round 2 [51%]",
   "corpus": {
     "sourceLabel": "Mapudungun",
     "targetLabel": "English / Gloss",
@@ -33,116 +31,132 @@
         "id": "r-4",
         "source": "elkoɲíwe womb",
         "target": "acuʎpéɲ floating ash"
-      },
-      {
-        "id": "r-5",
-        "source": "(a) yna itch",
-        "target": "(c) la̪ fken̪ sea"
-      },
-      {
-        "id": "r-6",
-        "source": "(b) puɲpuja armpit",
-        "target": "(d) piwke heart"
-      },
-      {
-        "id": "r-7",
-        "source": "cafó-kučán cold (lit. ‘cough-disease’)",
-        "target": "kuθi-fóro spine (lit. ‘mortar-bone’)"
-      },
-      {
-        "id": "r-8",
-        "source": "caŋúʎ-namýn̪ toe (lit. ‘finger-foot’)",
-        "target": "iló-čewa dogmeat (lit. ‘meat-dog’)"
-      },
-      {
-        "id": "r-9",
-        "source": "loŋkó-kacíʎa head of wheat (lit. ‘head-wheat’)",
-        "target": "ŋé-čewa dog’s eye (lit. ‘eye-dog’)"
-      },
-      {
-        "id": "r-10",
-        "source": "myta-píru snail (lit. ‘horn-worm’)",
-        "target": "wecóθ-yu nostril (lit. ‘hole-nose’)"
-      },
-      {
-        "id": "r-11",
-        "source": "(a) mapu-ce Mapuche people (lit. ‘land-people’)",
-        "target": "(e) wenu-mapu heaven (lit. ‘high-land’)"
-      },
-      {
-        "id": "r-12",
-        "source": "(b) lypi-acawaʎ chicken wing (lit. ‘wing-chicken’)",
-        "target": "(f) foro-caʎwa fishbone (lit. ‘bone-fish’)"
-      },
-      {
-        "id": "r-13",
-        "source": "(c) kyčal-ko petroleum (lit. ‘fire-water’)",
-        "target": "(g) loŋko-moyo nipple (lit. ‘head-breast’)"
-      },
-      {
-        "id": "r-14",
-        "source": "(d) θomo-lamŋen sister (lit. ‘woman-sister’)",
-        "target": "(h) ciʎkatuwe-ruka school (lit. ‘writing-house’)"
-      },
-      {
-        "id": "r-15",
-        "source": "yčýfkelafíjmi you do not usually throw it",
-        "target": "lá̪ ŋlawájmi you will not die"
-      },
-      {
-        "id": "r-16",
-        "source": "čipákelájmi you do not usually go out",
-        "target": "yčyffín I throw it"
-      },
-      {
-        "id": "r-17",
-        "source": "θewmálawafíj s/he will not make it",
-        "target": "amulájmi you do not go"
-      },
-      {
-        "id": "r-18",
-        "source": "la̪ ŋýmkefín I usually kill it",
-        "target": "yčyfŋélajmi you are not thrown"
-      },
-      {
-        "id": "r-19",
-        "source": "leliŋékelájmi you are not usually watched",
-        "target": "lelifíjmi you watch it"
-      },
-      {
-        "id": "r-20",
-        "source": "amuýmfij s/he causes it to come",
-        "target": "jékeláj s/he does not usually bring"
-      },
-      {
-        "id": "r-21",
-        "source": "θewmafín I make it",
-        "target": "θewmaýmwafíj s/he will cause it to make"
-      },
-      {
-        "id": "r-22",
-        "source": "(a) leliŋelawan",
-        "target": "(d) jeŋekelawaj"
-      },
-      {
-        "id": "r-23",
-        "source": "(b) jeŋelajmi",
-        "target": "(e) θewmakejmi"
-      },
-      {
-        "id": "r-24",
-        "source": "(c) čipalawan",
-        "target": "(f) yčyfymkelawafij"
       }
     ]
   },
   "tasks": [
     {
       "id": "t1",
-      "label": "1",
-      "prompt": "Solve the tasks in the Official Problem PDF and record your rules and translations here."
+      "label": "1.1",
+      "prompt": "On your answer sheet, assign stress to the following simplex nouns:"
+    },
+    {
+      "id": "t2",
+      "label": "a",
+      "prompt": "yna itch"
+    },
+    {
+      "id": "t3",
+      "label": "c",
+      "prompt": "la̪ fken̪ sea"
+    },
+    {
+      "id": "t4",
+      "label": "b",
+      "prompt": "puɲpuja armpit"
+    },
+    {
+      "id": "t5",
+      "label": "d",
+      "prompt": "piwke heart"
+    },
+    {
+      "id": "t6",
+      "label": "6",
+      "prompt": "Here are some compound nouns, with the stress marked, and both the meaning and literal translations given: cafó-kučán cold (lit. ‘cough-disease’) kuθi-fóro spine (lit. ‘mortar-bone’) caŋúʎ-namýn̪ toe (lit. ‘finger-foot’) iló-čewa dogmeat (lit. ‘meat-dog’) loŋkó-kacíʎa head of wheat (lit. ‘head-wheat’) ŋé-čewa dog’s eye (lit. ‘eye-dog’) myta-píru snail (lit. ‘horn-worm’) wecóθ-yu nostril (lit. ‘hole-nose’)"
+    },
+    {
+      "id": "t7",
+      "label": "1.2",
+      "prompt": "Assign stress to the following nominal compounds."
+    },
+    {
+      "id": "t8",
+      "label": "a",
+      "prompt": "mapu-ce Mapuche people (lit. ‘land-people’)"
+    },
+    {
+      "id": "t9",
+      "label": "e",
+      "prompt": "wenu-mapu heaven (lit. ‘high-land’)"
+    },
+    {
+      "id": "t10",
+      "label": "b",
+      "prompt": "lypi-acawaʎ chicken wing (lit. ‘wing-chicken’)"
+    },
+    {
+      "id": "t11",
+      "label": "f",
+      "prompt": "foro-caʎwa fishbone (lit. ‘bone-fish’)"
+    },
+    {
+      "id": "t12",
+      "label": "c",
+      "prompt": "kyčal-ko petroleum (lit. ‘fire-water’)"
+    },
+    {
+      "id": "t13",
+      "label": "g",
+      "prompt": "loŋko-moyo nipple (lit. ‘head-breast’)"
+    },
+    {
+      "id": "t14",
+      "label": "d",
+      "prompt": "θomo-lamŋen sister (lit. ‘woman-sister’)"
+    },
+    {
+      "id": "t15",
+      "label": "h",
+      "prompt": "ciʎkatuwe-ruka school (lit. ‘writing-house’)"
+    },
+    {
+      "id": "t16",
+      "label": "16",
+      "prompt": "Below are some Mapudungun verb forms and their translations, with stress marked. yčýfkelafíjmi you do not usually throw it lá̪ ŋlawájmi you will not die čipákelájmi you do not usually go out yčyffín I throw it θewmálawafíj s/he will not make it amulájmi you do not go la̪ ŋýmkefín I usually kill it yčyfŋélajmi you are not thrown leliŋékelájmi you are not usually watched lelifíjmi you watch it"
+    },
+    {
+      "id": "t17",
+      "label": "1.3",
+      "prompt": "Assign stress to and translate the following verbs:"
+    },
+    {
+      "id": "t18",
+      "label": "a",
+      "prompt": "leliŋelawan"
+    },
+    {
+      "id": "t19",
+      "label": "d",
+      "prompt": "jeŋekelawaj"
+    },
+    {
+      "id": "t20",
+      "label": "b",
+      "prompt": "jeŋelajmi"
+    },
+    {
+      "id": "t21",
+      "label": "e",
+      "prompt": "θewmakejmi"
+    },
+    {
+      "id": "t22",
+      "label": "c",
+      "prompt": "čipalawan"
+    },
+    {
+      "id": "t23",
+      "label": "f",
+      "prompt": "yčyfymkelawafij"
     }
   ],
-  "pdf_url": "https://olimpicos.net/files/uklo/UKLO_2022_2_Q1.pdf",
-  "solution_pdf_url": "https://olimpicos.net/files/uklo/UKLO_2022_2_S1.pdf"
+  "round": "R2 · Round 2",
+  "problem_number": "1",
+  "pdf_url": "https://www.uklo.org/wp-content/uploads/2022/05/2022_R2_1_Mapudungun.pdf",
+  "solution_pdf_url": "https://olimpicos.net/files/uklo/UKLO_2022_2_S1.pdf",
+  "solution": {
+    "notes": "Your name:\n\n                 The UK Linguistics Olympiad 2022 - Round 2\n\nSolution and marking.\nScoring: (max 38)\n1.1: Max 4 – 1 per correct word\n1.2 Max 16 – 2 per correct word\n1.3 Max 18 – 2 per correct stress assignment, 1 per correct translation. Accept translations with the same\nmeaning. Accept any 3rd person pronoun(s) for s/he, it.\n\n Q 1.1     (a) ýna                      Q 1.2    (a) mapu-cé                    (e) wenu-mápu\n\n\n           (b) puɲpúja                           (b) lypí-acawáʎ               (f) foró-caʎwa\n\n\n           (c) l ̪afkén̪                         (c) kyčal-kó                  (g) loŋkó-moyo\n\n\n           (d) píwke                             (d) θomó-lamŋén               (h) ciʎkatuwe-rúka\n\n\n Q 1.3     (a) leliŋélawán                      (d) jeŋékelawáj\n           I will not be watched                 s/he will not usually be brought\n           (b) jeŋélajmi                         (e) θewmakéjmi\n           you are not brought                   you usually make\n           (c) čipálawán                       (f) yčyfýmkelawafíj\n           I will not go out                     s/he will not usually cause it to throw\n\nYour name:\n\n                 The UK Linguistics Olympiad 2022 - Round 2\n\nCommentary\nWe describe three stress rules, used to assign stress to a segment X:\n    a) If X is monosyllabic, X is stressed\n    b) Else if the final syllable of X is closed, stress the final syllable\n    c) Else stress the penultimate syllable.\nIn simplex nouns, apply rules (a)-(c).\nIn compound nouns, stress the final syllable of the first element, and apply (a)-(c) to the second. If two\nstressed syllables are adjacent, discard the stress in the modifying noun and keep the stress in the head\nnoun.\nIn verbs, stress the final syllable of the root, stress a voice suffix if present, then apply (a)-(c) to the other\naffixes. If two stressed syllables are adjacent, discard a stress in the root, and keep the stress in a voice\nsuffix.\nThe verb has the following form:\n\n ROOT          VOICE          ASPECT         POLARITY       TENSE         OBJECT       SUBJECT\n               SUFFIX\n               -ym            -ke            -la            -wa future    -fi 3s       -n 1s\n               causative      habitual       negative                                  -jmi 2s\n               -ŋe                                                                     -j 3s\n               passive\n\n\nAn alternative analysis of the verb treats it in the same way as a compound noun, with the first part being\nthe root + voice affixes, and the second part being the remaining suffixes. The “head” is then usually the\nsecond part, unless there is a voice suffix present.",
+    "answers": {}
+  }
 }

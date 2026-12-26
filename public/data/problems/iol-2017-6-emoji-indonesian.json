@@ -7,8 +7,6 @@
   "type": "rosetta",
   "difficulty": "Olympiad",
   "source_url": "https://olimpicos.net/iol/#2017",
-  "round": "Team Contest",
-  "problem_number": "6",
   "intro": "en Dublin (Ireland), 31 July – 4 August 2017 Team Contest Problem\n\nHere are 87 emoji and their descriptions in Indonesian, in alphabetical order. Some emoji are described more than once. Some emoji are not described at all.",
   "corpus": {
     "sourceLabel": "Emoji/Indonesian",
@@ -34,89 +32,11 @@
     {
       "id": "t4",
       "label": "d",
-      "prompt": "Write a short grammar of Indonesian based on the problem. △ !    Indonesian belongs to the Malayic group of the Malayo-Polynesian branch of the Aus- tronesian family. It is spoken by approx. 23,000,000 people in Indonesia and East Timor. —Boris Iomdin English text: Boris Iomdin. Good luck! AA awan hujan                              BV kotak-kotak AB barat                                   BW kue AC barat daya                              BX kue ulang tahun"
-    },
-    {
-      "id": "t5",
-      "label": "1",
-      "prompt": "!    2. \"    3. #"
-    },
-    {
-      "id": "t6",
-      "label": "4",
-      "prompt": "\u0003    5. $    6. %"
-    },
-    {
-      "id": "t7",
-      "label": "7",
-      "prompt": "←    8. &    9. '"
-    },
-    {
-      "id": "t8",
-      "label": "10",
-      "prompt": "→   11. ⚫   12. )"
-    },
-    {
-      "id": "t9",
-      "label": "13",
-      "prompt": "↖   14. *   15. +"
-    },
-    {
-      "id": "t10",
-      "label": "16",
-      "prompt": "↗   17. ,   18. -"
-    },
-    {
-      "id": "t11",
-      "label": "19",
-      "prompt": "↙   20. .   21. /"
-    },
-    {
-      "id": "t12",
-      "label": "22",
-      "prompt": "⌛   23. 0   24. 1"
-    },
-    {
-      "id": "t13",
-      "label": "25",
-      "prompt": "⛔   26. 3   27. 4"
-    },
-    {
-      "id": "t14",
-      "label": "28",
-      "prompt": "5   29. 6   30. 7"
-    },
-    {
-      "id": "t15",
-      "label": "31",
-      "prompt": "⬛   32. 9   33. :"
-    },
-    {
-      "id": "t16",
-      "label": "34",
-      "prompt": ";   35. <   36. ="
-    },
-    {
-      "id": "t17",
-      "label": "37",
-      "prompt": ">   38. ?   39. @"
-    },
-    {
-      "id": "t18",
-      "label": "40",
-      "prompt": "\u0001   41. A   42. B"
-    },
-    {
-      "id": "t19",
-      "label": "43",
-      "prompt": "C   44. D   45."
-    },
-    {
-      "id": "t20",
-      "label": "46",
-      "prompt": "E   47. F   48. G"
+      "prompt": "Write a short grammar of Indonesian based on the problem."
     }
   ],
+  "round": "Team Contest",
+  "problem_number": "6",
   "pdf_url": "https://olimpicos.net/files/iol/IOL_2017_Q6.pdf",
   "solution_pdf_url": "https://olimpicos.net/files/iol/IOL_2017_S6.pdf"
 }

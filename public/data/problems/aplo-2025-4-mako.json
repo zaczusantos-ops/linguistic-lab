@@ -7,9 +7,7 @@
   "type": "rosetta",
   "difficulty": "Advanced",
   "source_url": "https://olimpicos.net/aplo/#2025",
-  "round": "Problems",
-  "problem_number": "4",
-  "intro": "APLO 2025 (Problems) — Problem 4: Mako.\n\nOpen the Official Problem PDF above to inspect any diagrams, scripts, or full formatting.",
+  "intro": "APLO 2025 — Mako.",
   "corpus": {
     "sourceLabel": "Mako",
     "targetLabel": "English / Gloss",
@@ -85,37 +83,37 @@
     {
       "id": "t2",
       "label": "1",
-      "prompt": "wãmedukʷa iwo                                       A.    three lakes"
+      "prompt": "wãmedukʷa iwo A. three lakes"
     },
     {
       "id": "t3",
       "label": "2",
-      "prompt": "wãmedukʷa bolodo ʦuhu                               B.    three washbasins"
+      "prompt": "wãmedukʷa bolodo ʦuhu B. three washbasins"
     },
     {
       "id": "t4",
       "label": "3",
-      "prompt": "wãpɨdekʷa buberide                                  C.    three arch bridges"
+      "prompt": "wãpɨdekʷa buberide C. three arch bridges"
     },
     {
       "id": "t5",
       "label": "4",
-      "prompt": "wãpuˀbokʷa baleˀbo                                  D.    three male sloths"
+      "prompt": "wãpuˀbokʷa baleˀbo D. three male sloths"
     },
     {
       "id": "t6",
       "label": "5",
-      "prompt": "wãpuˀdokʷa pãlãkaˀdo                                E.    three plantains"
+      "prompt": "wãpuˀdokʷa pãlãkaˀdo E. three plantains"
     },
     {
       "id": "t7",
       "label": "6",
-      "prompt": "wãpɨ ̃pɨ ̃kʷa mɨ ̃pɨ ̃                              F.    three seje fruits"
+      "prompt": "wãpɨ ̃pɨ ̃kʷa mɨ ̃pɨ ̃ F. three seje fruits"
     },
     {
       "id": "t8",
       "label": "7",
-      "prompt": "wãpobukʷa iʦobu                                     G.    three female monkeys"
+      "prompt": "wãpobukʷa iʦobu G. three female monkeys"
     },
     {
       "id": "t9",
@@ -125,14 +123,36 @@
     {
       "id": "t10",
       "label": "8",
-      "prompt": "one male monkey                   10.   two eyes            12.    three ropes"
+      "prompt": "one male monkey"
     },
     {
       "id": "t11",
+      "label": "10",
+      "prompt": "two eyes"
+    },
+    {
+      "id": "t12",
+      "label": "12",
+      "prompt": "three ropes"
+    },
+    {
+      "id": "t13",
       "label": "9",
-      "prompt": "one bucket                        11.   two tails           13.    one female worker △ !    Mako belongs to the Sáliban family. It is spoken by approx. 2,500 people in the Venezuelan state of Amazonas. ʦ, ʤ, ˀb, ˀd, ˀʤ, pʰ, tʰ, kʷ, and ʔ are consonants. ɨ is a vowel. The mark ˜ over a vowel indicates that it is nasalised. Nestea is a brand of iced tea. A plantain is a kind of starchy banana. guama fruits                    seje fruits                   — Arul Kolla"
+      "prompt": "one bucket"
+    },
+    {
+      "id": "t14",
+      "label": "11",
+      "prompt": "two tails"
+    },
+    {
+      "id": "t15",
+      "label": "13",
+      "prompt": "one female worker"
     }
   ],
+  "round": "Problems",
+  "problem_number": "4",
   "pdf_url": "https://olimpicos.net/files/aplo/APLO_2025_Q4.pdf",
   "solution_pdf_url": "https://olimpicos.net/files/aplo/APLO_2025_S4.pdf"
 }

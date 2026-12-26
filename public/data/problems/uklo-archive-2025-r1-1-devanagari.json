@@ -1,0 +1,123 @@
+{
+  "id": "uklo-archive-2025-r1-1-devanagari",
+  "title": "Devanagari",
+  "olympiad": "UKLO",
+  "year": 2025,
+  "language": "Devanagari",
+  "type": "kibuzi",
+  "difficulty": "Foundation",
+  "source_url": "https://www.uklo.org/past-exam-papers/",
+  "intro": "Problem 1. Devanagari (5 marks) Cricket is probably the most popular sport in India, and many people follow the Indian Premier League, the main cricket league. Here are the 10 teams’ names written in the Devanagari script used to write Hindi, one of the official languages of India. It may be helpful to know that there are no capital letters in Devanagari.\n\nLanguage family: Indo-European, Indo-Aryan | Author: Babette Verhoeven | UKLO official level/mean score: Breakthrough [71%]",
+  "corpus": {
+    "sourceLabel": "Devanagari",
+    "targetLabel": "Translations (Scrambled)",
+    "sourceItems": [
+      {
+        "id": "s-1",
+        "text": "गुजरात तै तन् स्"
+      },
+      {
+        "id": "s-2",
+        "text": "लखनऊ सुपेर् गिअन् त्स्"
+      },
+      {
+        "id": "s-3",
+        "text": "सुन्रैसे र्स् है दराबाद"
+      },
+      {
+        "id": "s-4",
+        "text": "मुंबई इन् दियन् स्"
+      },
+      {
+        "id": "s-5",
+        "text": "राजस् थान रोयल् स्"
+      },
+      {
+        "id": "s-6",
+        "text": "दिल् ली चपितल् स्"
+      },
+      {
+        "id": "s-7",
+        "text": "चे न्नई सुपेर् किन् ग्स्"
+      },
+      {
+        "id": "s-8",
+        "text": "पं जाब किन् ग्स्"
+      },
+      {
+        "id": "s-9",
+        "text": "कोलकाता क्नै त् रै दे र् स्"
+      },
+      {
+        "id": "s-10",
+        "text": "रोयल् छल् लेन्गेर्स् बैं गलोर"
+      }
+    ],
+    "targetItems": []
+  },
+  "tasks": [
+    {
+      "id": "t1",
+      "label": "Q1.1",
+      "prompt": "Match the Hindi team name to the correct English version. In the square brackets, you can see the actual Hindi pronunciations of several words and cities; the Devanagari spelling of words reflects the Hindi pronunciation, not the English spelling!"
+    },
+    {
+      "id": "t2",
+      "label": "Q1.1.a",
+      "prompt": "Lucknow [Lakhanoo] Super Giants"
+    },
+    {
+      "id": "t3",
+      "label": "Q1.1.f",
+      "prompt": "Rajastan [Raajasthaan] Royals"
+    },
+    {
+      "id": "t4",
+      "label": "Q1.1.b",
+      "prompt": "Chennai [Chenni] Super Kings"
+    },
+    {
+      "id": "t5",
+      "label": "Q1.1.g",
+      "prompt": "Gujarat Titans [Taitans]"
+    },
+    {
+      "id": "t6",
+      "label": "Q1.1.c",
+      "prompt": "Punjab [Panjaab] Kings"
+    },
+    {
+      "id": "t7",
+      "label": "Q1.1.h",
+      "prompt": "Mumbai [Mumbi] Indians [Indiyans]"
+    },
+    {
+      "id": "t8",
+      "label": "Q1.1.d",
+      "prompt": "Kolkata [Kolakaataa] Knight [Knait] Riders [Raiders] i. Sunrisers Hyderabad [Haidaraabaad]"
+    },
+    {
+      "id": "t9",
+      "label": "Q1.1.e",
+      "prompt": "Delhi [Dilli] Capitals"
+    },
+    {
+      "id": "t10",
+      "label": "Q1.1.j",
+      "prompt": "Royal Challengers Bangalore [Baingalor]"
+    },
+    {
+      "id": "t11",
+      "label": "11",
+      "prompt": "Map credit: BishkekRocks; Base map template: demis.nl, CC BY-SA 3.0, https://commons.wikimedia.org/w/index.php?curid=3425812. Source for map data: Language families and branches, languages and dialects in A Historical Atlas of South Asia, 1978."
+    }
+  ],
+  "round": "R1 · Breakthrough",
+  "problem_number": "1",
+  "pdf_url": "https://www.uklo.org/wp-content/uploads/2025/04/2025R1-1-Devanagari.pdf",
+  "solution_pdf_url": "https://www.uklo.org/wp-content/uploads/2025/04/2025R1-1-Devanagari.pdf",
+  "solution": {
+    "notes": "2025 – Round 1\n\n Problem 1. Devanagari Answers\n    For Q1.1 write the corresponding letter under each item.\n    1.       2.        3.       4.         5.       6.       7.          8.        9.       10.\n\n     g         a         i        h         f         e        b         c         d         j\n\n\n Maximum 10 pts.\n\nQ 1.1 Max 10. 1 pt per correct correspondence.\n\n\n Problem 1. Devanagari Commentary\n     Devanagari is an abugida: a script where letters represent consonants with an ‘inbuilt’ vowel,\n standard the short -a-. For writing a consonant that is followed by another vowel, you add an accent\n or additional symbol to indicate -i- or -u- for example.\n    References & Further Reading\n\n    • https://www.omniglot.com/writing/devanagari.htm",
+    "answers": {}
+  }
+}

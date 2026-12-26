@@ -1,0 +1,36 @@
+{
+  "id": "uklo-archive-2021-r1-4-ditema",
+  "title": "Ditema",
+  "olympiad": "UKLO",
+  "year": 2021,
+  "language": "Sesotho",
+  "type": "rosetta",
+  "difficulty": "Intermediate",
+  "source_url": "https://www.uklo.org/past-exam-papers/",
+  "intro": "Problem 4. Ditema tsa Dinoko (10 marks) The Ditema tsa Dinoko writing system is a recent invention used to transcribe several Bantu languages of southern Africa. The writing system was designed to reflect the southern African mural art form known as Ditema or Litema, which is made up of decorative geometric patterns. Below are some representations of words in the Sesotho language (spoken mainly in Lesotho) in the Ditema tsa Dinoko script, along with their equivalents in Roman script and their English meanings (which are not relevant to the problem).\n\nlebitso (name)\n\nmaseru (Maseru, capital of Lesotho)\n\nŋgoana (child)\n\ntoeba (mouse)\n\npikitla (to rub)\n\nlintoa (wars)\n\n(The tasks for Problem 4 are on the following page.)\n\nLanguage family: Altantic-Congo, Bantu | Author: Michael Salter | UKLO official level/mean score: Foundation / Intermediate [28% // 51%]",
+  "corpus": {
+    "sourceLabel": "Sesotho",
+    "targetLabel": "English / Notes",
+    "entries": []
+  },
+  "tasks": [
+    {
+      "id": "t1",
+      "label": "Q4",
+      "prompt": "1. Convert the following Ditema tsa Dinoko words into Roman script:"
+    },
+    {
+      "id": "t2",
+      "label": "Q4",
+      "prompt": "2. Which of the following examples represents the words “Ditema tsa Dinoko\" in Ditema tsa Dinoko? Put 'X' in the first column to show which is the correct one."
+    }
+  ],
+  "round": "R1 · Foundation, Intermediate",
+  "problem_number": "4",
+  "pdf_url": "https://www.uklo.org/wp-content/uploads/2022/05/2021_4-Ditema.pdf",
+  "solution_pdf_url": "https://www.uklo.org/wp-content/uploads/2022/05/2021_4-Ditema.pdf",
+  "solution": {
+    "notes": "Your name:\n\n           The UK Linguistics Olympiad 2021\n                                 Round 1\n\nSolution and marking.\nScoring: (max 12)\n\n     •   4.1: 1 point for each correct element (separated by +). Max 10.\n     •   4.2: 2 points for the correct choice. Max 2\nQ4.1.\n\n\n                                  ka+mo+ra+o (back/rear)\n\n\n                                  i+po+tsa (wonder)\n\n\n                                  u+tlo+a (hear)\n\n\n\nQ4.2.\n\n\n\n\n x\n\nYour name:\n\n         The UK Linguistics Olympiad 2021\n                               Round 1\n\nCommentary\nThe vowel nucleus of a syllable forms the basic “shape” of a Ditema tsa Dinoko symbol, and the\nconsonant markings rotate to match the orientation of the vowel shape. The letter shapes reflect\nthe phonetic classification of the sounds concerned and (according to Wikipedia) can be displayed\nin the familiar vowel triangle and consonant chart.\nVowels\n\nYour name:\n\n        The UK Linguistics Olympiad 2021\n                    Round 1\n\nConsonants",
+    "answers": {}
+  }
+}

@@ -7,8 +7,6 @@
   "type": "rosetta",
   "difficulty": "Olympiad",
   "source_url": "https://olimpicos.net/iol/#2015",
-  "round": "Individual Contest",
-  "problem_number": "3",
   "intro": "Problem 3 (20 points). Soundex is an algorithm for coding names. It was developed in the USA in 1918–1922 by Robert C. Russell and Margaret King Odell in order to facilitate searching for similar-sounding surnames. In the middle of the 20th century, Soundex was extensively used in the USA to analyse results of 1890–1920 censuses. Below is a sample card with data from the 1910 census. You can see the Soundex code for Wilson, which is W425.\n\nSource: https://familysearch.org/learn/wiki/en/Soundex\n\nHere is a list of surnames, with the corresponding Soundex codes in arbitrary order. Some characters are missing: (a) Describe how a Soundex code is produced, step by step.",
   "corpus": {
     "sourceLabel": "Soundex",
@@ -39,10 +37,17 @@
   "tasks": [
     {
       "id": "t1",
-      "label": "1",
-      "prompt": "Solve the tasks in the Official Problem PDF and record your rules and translations here."
+      "label": "b",
+      "prompt": "Match the surnames with the corresponding Soundex codes and restore the omitted characters."
+    },
+    {
+      "id": "t2",
+      "label": "c",
+      "prompt": "Generate Soundex codes for the following surnames: Ferguson, Fitzgerald, Hamnett, Keefe, Maxwell, Razey, Shaw, Upﬁeld."
     }
   ],
+  "round": "Individual Contest",
+  "problem_number": "3",
   "pdf_url": "https://olimpicos.net/files/iol/IOL_2015_Q1-5.pdf",
   "solution_pdf_url": "https://olimpicos.net/files/iol/IOL_2015_S1-5.pdf"
 }

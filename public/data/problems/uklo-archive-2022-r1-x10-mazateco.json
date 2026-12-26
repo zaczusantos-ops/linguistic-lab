@@ -1,0 +1,289 @@
+{
+  "id": "uklo-archive-2022-r1-x10-mazateco",
+  "title": "Mazateco",
+  "olympiad": "UKLO",
+  "year": 2022,
+  "language": "Mazateco",
+  "type": "kibuzi",
+  "difficulty": "Advanced",
+  "source_url": "https://www.uklo.org/past-exam-papers/",
+  "intro": "Problem 10. You Know How To Whistle, Don’t You? (25 marks) The Mazateco people of Oaxaca, Mexico, sometimes communicate over long distances by whistling. But these whistles are more than simply disconnected signals: since Mazateco is a tonal language1, its speakers can reproduce spoken conversations by whistling the successive tones of the words they wish to use. Although these whistles can be ambiguous without the normal speech sounds that accompany the tones, the Mazateco are able to communicate with great accuracy and sophistication using the whistles, along with contextual clues. Below are several Mazateco whistle-sentences, with the tones of the whistles given in order, followed by their English meanings. The Mazateco language has four distinct tones, and a hyphen between two tones in the whistle-sentences indicates a sliding tone (which indicates a similar sliding tone in the matching word from the language).\n\nLanguage family: Otomanguean | Author: Michael Salter | UKLO official level/mean score: Advanced_ [37%]",
+  "corpus": {
+    "sourceLabel": "Mazateco",
+    "targetLabel": "Translations (Scrambled)",
+    "sourceItems": [
+      {
+        "id": "s-1",
+        "text": "Mazateco (whistle)"
+      },
+      {
+        "id": "s-2",
+        "text": "2, 3, 2, 3"
+      },
+      {
+        "id": "s-3",
+        "text": "1, 2, 4, 3"
+      },
+      {
+        "id": "s-4",
+        "text": "3, 3, 4, 2, 4"
+      },
+      {
+        "id": "s-5",
+        "text": "3, 2, 2, 3, 1-3"
+      },
+      {
+        "id": "s-6",
+        "text": "3, 1, 2, 3, 4-3"
+      },
+      {
+        "id": "s-7",
+        "text": "1, 3, 2, 4, 3, 4"
+      },
+      {
+        "id": "s-8",
+        "text": "3, 1, 3, 1, 4, 4"
+      },
+      {
+        "id": "s-9",
+        "text": "3, 2, 4, 2, 3, 4"
+      },
+      {
+        "id": "s-10",
+        "text": "1, 3, 2, 4, 3, 3-2"
+      },
+      {
+        "id": "s-11",
+        "text": "2, 3, 3, 1, 2, 3, 3"
+      },
+      {
+        "id": "s-12",
+        "text": "2, 3, 4, 2, 4, 3, 3-2, 4, 2, 4"
+      },
+      {
+        "id": "s-13",
+        "text": "Mazateco"
+      },
+      {
+        "id": "s-14",
+        "text": "(a) hña¹"
+      },
+      {
+        "id": "s-15",
+        "text": "(b) sɁai⁴"
+      },
+      {
+        "id": "s-16",
+        "text": "(c) či³ki¹"
+      },
+      {
+        "id": "s-17",
+        "text": "(d) ka³vhe²"
+      },
+      {
+        "id": "s-18",
+        "text": "(e) khoi²Ɂe⁴"
+      },
+      {
+        "id": "s-19",
+        "text": "(f) li²hme³"
+      },
+      {
+        "id": "s-20",
+        "text": "(g) li²hña³"
+      },
+      {
+        "id": "s-21",
+        "text": "(h) nči³se³"
+      },
+      {
+        "id": "s-22",
+        "text": "(i) vhi³kɁa⁴ˉ³"
+      },
+      {
+        "id": "s-23",
+        "text": "(j) vɁe³škoa¹ˉ³"
+      },
+      {
+        "id": "s-24",
+        "text": "(k) khoa²Ɂai⁴ni³"
+      },
+      {
+        "id": "s-25",
+        "text": "(l) te³na²nko⁴"
+      }
+    ],
+    "targetItems": [
+      {
+        "id": "t-1",
+        "label": "A",
+        "text": "English"
+      },
+      {
+        "id": "t-2",
+        "label": "B",
+        "text": "I am going nowhere."
+      },
+      {
+        "id": "t-3",
+        "label": "C",
+        "text": "Where are you coming from?"
+      },
+      {
+        "id": "t-4",
+        "label": "D",
+        "text": "I’ll probably come at noon."
+      },
+      {
+        "id": "t-5",
+        "label": "E",
+        "text": "I am gathering coffee."
+      },
+      {
+        "id": "t-6",
+        "label": "F",
+        "text": "I am going to get firewood."
+      },
+      {
+        "id": "t-7",
+        "label": "G",
+        "text": "What time this afternoon will you come?"
+      },
+      {
+        "id": "t-8",
+        "label": "H",
+        "text": "Is there firewood there?"
+      },
+      {
+        "id": "t-9",
+        "label": "I",
+        "text": "I am taking it to Tenango."
+      },
+      {
+        "id": "t-10",
+        "label": "J",
+        "text": "What time tomorrow will you come?"
+      },
+      {
+        "id": "t-11",
+        "label": "K",
+        "text": "Nothing, I am cutting firewood."
+      },
+      {
+        "id": "t-12",
+        "label": "L",
+        "text": "I will probably not come until tomorrow, probably *."
+      },
+      {
+        "id": "t-13",
+        "label": "M",
+        "text": "English"
+      },
+      {
+        "id": "t-14",
+        "label": "N",
+        "text": "(i) nothing"
+      },
+      {
+        "id": "t-15",
+        "label": "O",
+        "text": "(ii) Tenango"
+      },
+      {
+        "id": "t-16",
+        "label": "P",
+        "text": "(iii) gather"
+      },
+      {
+        "id": "t-17",
+        "label": "Q",
+        "text": "(iv) where?"
+      },
+      {
+        "id": "t-18",
+        "label": "R",
+        "text": "(v) later"
+      },
+      {
+        "id": "t-19",
+        "label": "S",
+        "text": "(vi) firewood"
+      },
+      {
+        "id": "t-20",
+        "label": "T",
+        "text": "(vii) you will come"
+      },
+      {
+        "id": "t-21",
+        "label": "U",
+        "text": "(viii) coffee"
+      },
+      {
+        "id": "t-22",
+        "label": "V",
+        "text": "(ix) nowhere"
+      },
+      {
+        "id": "t-23",
+        "label": "W",
+        "text": "(x) noon"
+      },
+      {
+        "id": "t-24",
+        "label": "X",
+        "text": "(xi) go to get"
+      },
+      {
+        "id": "t-25",
+        "label": "Y",
+        "text": "(xii) probably"
+      }
+    ]
+  },
+  "tasks": [
+    {
+      "id": "t1",
+      "label": "Q10.1",
+      "prompt": "Determine the correct correspondences. On your answer sheet, write the corresponding roman numeral in the answer boxes"
+    },
+    {
+      "id": "t2",
+      "label": "Q10.2",
+      "prompt": "hme¹ is a question-word (e.g. who, what, when, why) in Mazateco. Which one is it?"
+    },
+    {
+      "id": "t3",
+      "label": "Q10.3",
+      "prompt": "A syllable ti² is attached to several of the verbs in the sentences which are conveyed by the whistles shown above. What does it mean?"
+    },
+    {
+      "id": "t4",
+      "label": "Q10.4",
+      "prompt": "Give the meaning of the following Mazateco words:"
+    },
+    {
+      "id": "t5",
+      "label": "Q10.4.a",
+      "prompt": "nčao³ˉ²"
+    },
+    {
+      "id": "t6",
+      "label": "Q10.4.b",
+      "prompt": "va³te³"
+    },
+    {
+      "id": "t7",
+      "label": "Q10.5",
+      "prompt": "What tonal pattern does the verb “take (it)” have?"
+    }
+  ],
+  "round": "R1 · Advanced",
+  "problem_number": "x10",
+  "pdf_url": "https://www.uklo.org/wp-content/uploads/2022/05/10_Adv_UKLO-2022-Mazateco_You-Know-How-To-Whistle-Dont-You_Complete-Script.pdf",
+  "solution_pdf_url": "https://www.uklo.org/wp-content/uploads/2022/05/10_Adv_UKLO-2022-Mazateco_You-Know-How-To-Whistle-Dont-You_Complete-Script.pdf",
+  "solution": {
+    "notes": "Your name:\n\n                   The UK Linguistics Olympiad 2022 - Round 1\n\nSolution and marking.\nScoring: (max 24)\n\n   •   Q10.1: 1 point per correct roman number.                                  max 12\n   •   Q10.2: 2 points                                                           max 2\n          o on the analogy of hña¹- li²hña³, “where-nowhere”\n   •   Q10.3: 2 points                                                           max 2\n          o accept any correct characterisation: I, me, 1st person singular, I am\n   •   Q10.4: 2 points per word                                                  max 4\n          o for (b), accept cutting or to cut\n          o but 0 points if there are extra words, e.g. I am cutting, I cut\n   •   Q10.5: 2 points per number                                                max 4\n          o 0 points if there are extra numbers, e.g. 2, 3, 4\n          o accept 34 or 3 4, but not 3-4 or 4, 3\n\n Q 10.1    (a) iv                  (d) viii              (g) ix                   (j) iii\n\n           (b) v                   (e) xii               (h) x                    (k) vii\n\n           (c) vi                  (f) i                 (i) xi                   (l) ii\n                                                                                            12\n Q 10.2    What                                                                              2\n\n Q 10.3    I/me                                                                             2\n\n Q 10.4    (a) tomorrow                                  (b) cut\n                                                                                             4\n\n Q 10.5    3, 4                                                                              4\n\nYour name:\n\n                The UK Linguistics Olympiad 2022 - Round 1\n\nCommentary\nThis is a logic puzzle as much as a linguistic puzzle, but there are certainly some linguistic elements in it.\n10.1. For the first part of the puzzle (the correspondences), the first thing to notice is that a couple of the\nMazateco words appear to match the English words, with a couple of small changes in phonology\n(te³na²nko⁴ - Tenango, ka³vhe² - coffee). On checking the data, we find that there is a 3, 2, 4 pattern of\nwhistle tones in the sentence involving Tenango, matching the Mazateco word given, and a 3, 2 pattern in\nthe one involving coffee. So these correspondences can be safely “pencilled in”.\nNext, it makes sense to deal with the words involving sliding tones, which are not as frequent in the data.\nFor vhi³kɁa⁴ˉ³, we see that the relevant sentence (with a 3, 4-3 pattern) means “I am going to get\nfirewood”. So the two clear possibilities for vhi³kɁa⁴ˉ³ are “firewood” or “go to get”. But “firewood”\nappears in some other sentences in which the 3, 4-3 pattern does not appear, so “go to get” is the likely\ncorrespondence. Notice, in passing, that this would fit the syntactical pattern we have already seen in the\nTenango sentence, with the verb coming at the end.\nThen there is vɁe³škoa¹ˉ³, and the only 3, 1-3 pattern in the data comes in the sentence “I am gathering\ncoffee”. We have already established that the word for “coffee” probably has a 3, 2 pattern, so we are left\nwith “gather”. And again, this would fit the pattern of the verb coming at the end.\nIt is instructive to compare the sixth and ninth pairs of sentences in the data: only one word/expression is\ndifferent in the English gloss, and only one tone is different in Mazateco. We can see that the 4 tone\n…",
+    "answers": {}
+  }
+}

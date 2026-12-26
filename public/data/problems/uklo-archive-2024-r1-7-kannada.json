@@ -1,0 +1,62 @@
+{
+  "id": "uklo-archive-2024-r1-7-kannada",
+  "title": "Kannada",
+  "olympiad": "UKLO",
+  "year": 2024,
+  "language": "Kannada",
+  "type": "kibuzi",
+  "difficulty": "Advanced",
+  "source_url": "https://www.uklo.org/past-exam-papers/",
+  "intro": "Problem 7. Kannada (20 marks) Kannada is a Dravidian language spoken by around 60 million people, primarily in the Karnataka state in south-west India. It is written in the Kannada script, and has a literary tradition dating back over 1000 years. Below are the names of fifteen towns in Karnataka, written in the Kannada script. On the right are their names written in the Latin alpha- bet, given in alphabetical order. The bracketed forms give better-known English names.\n\nLanguage family: Dravidian | Author: Michael Salter | UKLO official level/mean score: Intermediate / Advanced [41% // 39%]",
+  "corpus": {
+    "sourceLabel": "Kannada",
+    "targetLabel": "Translations (Scrambled)",
+    "sourceItems": [],
+    "targetItems": []
+  },
+  "tasks": [
+    {
+      "id": "t1",
+      "label": "Q7.1",
+      "prompt": "Determine the correct correspondences."
+    },
+    {
+      "id": "t2",
+      "label": "Q7.2",
+      "prompt": "The following are the names of four European capital cities in the Kannada script. Give their English versions:"
+    },
+    {
+      "id": "t3",
+      "label": "Q7.2.a",
+      "prompt": "ಾಯ್ರಿ£್"
+    },
+    {
+      "id": "t4",
+      "label": "Q7.2.c",
+      "prompt": "ಬು ಾ ೆ£್ಟ್"
+    },
+    {
+      "id": "t5",
+      "label": "Q7.2.b",
+      "prompt": "ಲಂಡ ್"
+    },
+    {
+      "id": "t6",
+      "label": "Q7.2.d",
+      "prompt": "ಾರ್ ್"
+    },
+    {
+      "id": "t7",
+      "label": "Q7.3",
+      "prompt": "Write the name of the language Kannaḍa in the Kannada script."
+    }
+  ],
+  "round": "R1 · Intermediate, Advanced",
+  "problem_number": "7",
+  "pdf_url": "https://www.uklo.org/wp-content/uploads/2024/04/2024_R1_7-Kannada.pdf",
+  "solution_pdf_url": "https://www.uklo.org/wp-content/uploads/2024/04/2024_R1_7-Kannada.pdf",
+  "solution": {
+    "notes": "2024 – Round 1\n\n Problem 7. Kannada Answers\n       For Q7.1 write the corresponding letter under each item.\n  1.       2.    3.    4.     5.    6.      7.   8.     9.   10.    11.       12.   13.   14.   15.\n\n  e        j     m     o      n     h       f    l      k    a      g         c     d     b     i\n\n\n  7.2     (a) Paris                      (c) Budapest\n                                                                        7.3       ಕನನ್ಡ\n          (b) London                     (d) Prague\n\n\n\n\nQ 7.1 Max 15. 1 pt per correct letter.\n\nQ 7.2 Max 8. 2 pts per correct city.\n\nQ 7.3 Max 3. 3 pts if fully correct. 2 pts with one mistake (extra / missing / incorrect symbol). 1 pt\n      with two mistakes. Be kind when interpreting hand-writing.\n\n2024 – Round 1\n\nProblem 7. Kannada Explanations\n   Kannada is written from left to right. It is an abugida, which means its consonant characters\nautomatically contain the vowel sound a. Other vowel sounds, as well as consonant clusters, are\nmarked with diacritics.\n   Vowels and vowel diacritics with ka:\n\n\n\n\n   Consonants:\n\n\n\n\n                                                      Image source: https://www.omniglot.com",
+    "answers": {}
+  }
+}

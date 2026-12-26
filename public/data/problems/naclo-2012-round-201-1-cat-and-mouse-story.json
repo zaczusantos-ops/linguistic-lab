@@ -7,32 +7,15 @@
   "type": "rosetta",
   "difficulty": "Intermediate",
   "source_url": "https://olimpicos.net/naclo/#2012",
-  "round": "Problems",
-  "problem_number": "1",
-  "intro": "[10 points] “Okay, so my cat pombled gwee the trowby, and she pombled gwee the foba. She pombled ippip the foba and pombled gorch the foba, and eventually she pombled ippip the trowby.” Your friend has apparently joined some strange new subculture and is trying out the slang. Either that or he hit his head. Whatever the cause, it looks like your friend has replaced the words down, into, up, run, mouse, and street with the words gwee, ippip, trowby, foba, pomble, and gorch. You can’t yet tell which is which, so you have this conversation: You: So, it started off with the cat pombling the trowby gwee. Him: That’s nonsense; that’s not even a good sentence. You: Could I say “The cat pombled the foba gwee?” Him: That’s just as bad. You: It was gwee the foba that the cat pombled, right?",
+  "intro": "[10 points] “Okay, so my cat pombled gwee the trowby, and she pombled gwee the foba. She pombled ippip the foba and pombled gorch the foba, and eventually she pombled ippip the trowby.” Your friend has apparently joined some strange new subculture and is trying out the slang. Either that or he hit his head. Whatever the cause, it looks like your friend has replaced the words down, into, up, run, mouse, and street with the words gwee, ippip, trowby, foba, pomble, and gorch. You can’t yet tell which is which, so you have this conversation: You: So, it started off with the cat pombling the trowby gwee. Him: That’s nonsense; that’s not even a good sentence. You: Could I say “The cat pombled the foba gwee?” Him: That’s just as bad.",
   "corpus": {
     "sourceLabel": "Cat and Mouse Story",
-    "targetLabel": "English / Gloss",
+    "targetLabel": "English / Notes",
     "entries": [
       {
         "id": "r-1",
-        "source": "YOUR NAME:",
-        "target": "REGISTRATION #"
-      },
-      {
-        "id": "r-2",
-        "source": "foba",
-        "target": "ippip"
-      },
-      {
-        "id": "r-3",
-        "source": "gwee",
-        "target": "pomble"
-      },
-      {
-        "id": "r-4",
-        "source": "gorch",
-        "target": "trowby"
+        "source": "A. Cat and Mouse Story (1/1)",
+        "target": ""
       }
     ]
   },
@@ -40,9 +23,11 @@
     {
       "id": "t1",
       "label": "1",
-      "prompt": "Solve the tasks in the Official Problem PDF and record your rules and translations here."
+      "prompt": "You: It was gwee the foba that the cat pombled, right? Him: Correct. You: Then the cat pombled gorch the foba and ippip the foba. Him: Yes. You: And the cat pombled gorch the foba and ippip the trowby? Him: You’re talking nonsense again. You: But it was ippip the trowby that the cat pombled? Him: You don’t know how to use words, do you? You: The cat pombled the trowby ippip. Him: That sounds a lot better. A-1 What do the following words mean? Context clues are useful to give you hints, but to prove which"
     }
   ],
+  "round": "Problems",
+  "problem_number": "1",
   "pdf_url": "https://olimpicos.net/files/naclo/NACLO_2012_1_Q1.pdf",
   "solution_pdf_url": "https://olimpicos.net/files/naclo/NACLO_2012_1_S1.pdf"
 }

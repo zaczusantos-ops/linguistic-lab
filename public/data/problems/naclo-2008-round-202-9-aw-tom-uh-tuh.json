@@ -7,107 +7,67 @@
   "type": "rosetta",
   "difficulty": "Intermediate",
   "source_url": "https://olimpicos.net/naclo/#2008",
-  "round": "Problems",
-  "problem_number": "9",
-  "intro": "( 15 points ) Finite-state automata (FSA) are a type of abstract “machine” with many possible uses. One possible use is to guess what language a document (such as a webpage) is in. If we make an automaton that can distinguish between possible English words and impossible ones, and then give it a webpage with a bunch of words that are impossible in English (like “aioaepa” or “ragaiiare”), we can be pretty sure that the webpage isn’t written in English. (Or, at least, isn’t entirely written in English.) a,e,i,o,u a,e,i, Here is a finite state automaton that can distin-   o,u                 p,t,k,v,r,g guish between possible and impossible words in Rotokas, a language spoken on the island of",
+  "intro": "( 15 points )\n\nFinite-state automata (FSA) are a type of abstract “machine” with many possible uses. One possible use is to guess what language a document (such as a webpage) is in. If we make an automaton that can distinguish between possible English words and impossible ones, and then give it a webpage with a bunch of words that are impossible in English (like “aioaepa” or “ragaiiare”), we can be pretty sure that the webpage isn’t written in English. (Or, at least, isn’t entirely written in English.) a,e,i,o,u a,e,i, Here is a finite state automaton that can distin-   o,u                 p,t,k,v,r,g guish between possible and impossible words in Rotokas, a language spoken on the island of Bougainville off the coast of New Guinea.",
   "corpus": {
     "sourceLabel": "Rotokas",
     "targetLabel": "English / Gloss",
     "entries": [
       {
         "id": "r-1",
-        "source": "YOUR NAME:",
-        "target": "REGISTRATION #:"
-      },
-      {
-        "id": "r-2",
         "source": "Possible Rotokas words",
         "target": "Impossible Rotokas words"
       },
       {
-        "id": "r-3",
+        "id": "r-2",
         "source": "tauo",
         "target": "kareveiepa"
       },
       {
-        "id": "r-4",
+        "id": "r-3",
         "source": "grio",
         "target": "ouag"
       },
       {
-        "id": "r-5",
+        "id": "r-4",
         "source": "puraveva",
         "target": "ovokirovuia"
       },
       {
-        "id": "r-6",
+        "id": "r-5",
         "source": "ovgi",
         "target": "vonoka"
       },
       {
-        "id": "r-7",
+        "id": "r-6",
         "source": "avaopa",
         "target": "ouragaveva"
       },
       {
-        "id": "r-8",
+        "id": "r-7",
         "source": "gataap",
         "target": "oappa"
-      },
-      {
-        "id": "r-9",
-        "source": "YOUR NAME:",
-        "target": "REGISTRATION #:"
-      },
-      {
-        "id": "r-10",
-        "source": "t",
-        "target": "a,e,i,o,u"
-      },
-      {
-        "id": "r-11",
-        "source": "a,e,o,u",
-        "target": "s"
-      },
-      {
-        "id": "r-12",
-        "source": "oisio",
-        "target": "tiravau"
-      },
-      {
-        "id": "r-13",
-        "source": "saiuu",
-        "target": "kotoe"
-      },
-      {
-        "id": "r-14",
-        "source": "uasau",
-        "target": "utsa"
-      },
-      {
-        "id": "r-15",
-        "source": "sioparoia",
-        "target": "parauos"
-      },
-      {
-        "id": "r-16",
-        "source": "puapuata",
-        "target": "sisigarue"
-      },
-      {
-        "id": "r-17",
-        "source": "porouativeve",
-        "target": "aasiia"
       }
     ]
   },
   "tasks": [
     {
       "id": "t1",
-      "label": "1",
-      "prompt": "Solve the tasks in the Official Problem PDF and record your rules and translations here."
+      "label": "I1",
+      "prompt": "Now, using the automaton above, put a check mark next to each possible Rotokas word: ___ iu ___ uente ___ voav ___ idau ___ urioo ___ uaia ___ oire ___ raorao ___ oratreopaveiepa"
+    },
+    {
+      "id": "t2",
+      "label": "I2",
+      "prompt": "Actually, the system that people on Bougainville use to write Rotokas is a little more com- plicated than the one we’ve presented here. In addition to the eleven letters above, the real Ro- tokas alphabet has a twelfth letter, S. This letter represents the sound “s” or “ts”, which in Ro- tokas only occurs in very specific situations. Below is a skeleton of an FSA for Rotokas with all the path labels removed and set to one side. Start a,e,i,o,u i"
+    },
+    {
+      "id": "t3",
+      "label": "I3",
+      "prompt": "Why do T and S get their own paths? What is special about these letters?"
     }
   ],
+  "round": "Problems",
+  "problem_number": "9",
   "pdf_url": "https://olimpicos.net/files/naclo/NACLO_2008_2_Q9.pdf",
   "solution_pdf_url": "https://olimpicos.net/files/naclo/NACLO_2008_2_S9.pdf"
 }

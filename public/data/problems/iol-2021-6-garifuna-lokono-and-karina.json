@@ -7,9 +7,7 @@
   "type": "kibuzi",
   "difficulty": "Olympiad",
   "source_url": "https://olimpicos.net/iol/#2021",
-  "round": "Team Contest",
-  "problem_number": "6",
-  "intro": "Ventspils (Latvia), 19–23 July 2021 Team Contest Problem\n\nHere are some sentences in Garífuna. Most of them were taken from two texts (Garinagu and Áfaruwati méisturu luagu mua).\n\nhani, abanti hadeiruni. houdin waguburigu óuchaha. runiwa kei haidamuni. ñeingiñe tidan IDES, Elmer. giñe, anurarügütiwa ñein giñe tidan ǘrüwa guríara. [Sp. casco ‘helmet’].",
+  "intro": "Ventspils (Latvia), 19–23 July 2021 Team Contest Problem\n\nHere are some sentences in Garífuna. Most of them were taken from two texts (Garinagu and Áfaruwati méisturu luagu mua).\n\nhani, abanti hadeiruni. houdin waguburigu óuchaha. runiwa kei haidamuni. ñeingiñe tidan IDES, Elmer. giñe, anurarügütiwa ñein giñe tidan ǘrüwa guríara. [Sp. casco ‘helmet’]. Team Contest Problem lun hadügun heigin umada hadüga durudia.",
   "corpus": {
     "sourceLabel": "Garífuna, Lokono and Kari’ña",
     "targetLabel": "Translations (Scrambled)",
@@ -376,8 +374,35 @@
       "id": "t20",
       "label": "57",
       "prompt": "Where do you sleep?"
+    },
+    {
+      "id": "t21",
+      "label": "58",
+      "prompt": "What did you do?"
+    },
+    {
+      "id": "t22",
+      "label": "59",
+      "prompt": "Whom will you do it for?"
+    },
+    {
+      "id": "t23",
+      "label": "60",
+      "prompt": "What will you do tomorrow?"
+    },
+    {
+      "id": "t24",
+      "label": "61",
+      "prompt": "Who will recommend you?"
+    },
+    {
+      "id": "t25",
+      "label": "62",
+      "prompt": "How much did you pay for the dress? Team Contest Problem"
     }
   ],
+  "round": "Team Contest",
+  "problem_number": "6",
   "pdf_url": "https://olimpicos.net/files/iol/IOL_2021_Q6.pdf",
   "solution_pdf_url": "https://olimpicos.net/files/iol/IOL_2021_S6.pdf"
 }

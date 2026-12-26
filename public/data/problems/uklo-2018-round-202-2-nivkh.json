@@ -4,85 +4,104 @@
   "olympiad": "UKLO",
   "year": 2018,
   "language": "Nivkh",
-  "type": "rosetta",
-  "difficulty": "Intermediate",
-  "source_url": "https://olimpicos.net/uklo/#2018",
-  "round": "Problems",
-  "problem_number": "2",
-  "intro": "The UK Linguistics Olympiad 2018 Round 2 Problem 2 Nivkh Nivkh (also known as Gilyak) is a language (apparently unrelated to any other language) spoken by approximately 1,000 people in Outer Manchuria. In the following problem, someone called Balda (a male Nivkh name) needs supplies quickly because he must leave for a long journey immediately, where he must accomplish many quests. If he doesn’t have all of these items, he will not be able to complete the quests he has been assigned. Figure out how to say what Balda is asking for so that he can get going in time! Note that p', t', and k' are single sounds in Nivkh.\n\nHere are some Nivkh statements and (in a different order) their English translations, followed by some further Nivkh nouns.\n\nThe UK Linguistics Olympiad 2018 Q.2.1. Match the Nivkh statements 1-23 to their English translations A-W.\n\nQ.2.2. Translate the following into English:",
+  "type": "kibuzi",
+  "difficulty": "Olympiad",
+  "source_url": "https://www.uklo.org/past-exam-papers/",
+  "intro": "Round 2 Problem 2 Nivkh Nivkh (also known as Gilyak) is a language (apparently unrelated to any other language) spoken by approximately 1,000 people in Outer Manchuria. In the following problem, someone called Balda (a male Nivkh name) needs supplies quickly because he must leave for a long journey immediately, where he must accomplish many quests. If he doesn’t have all of these items, he will not be able to complete the quests he has been assigned. Figure out how to say what Balda is asking for so that he can get going in time! Note that p', t', and k' are single sounds in Nivkh.\n\nHere are some Nivkh statements and (in a different order) their English translations, followed by some further Nivkh nouns.\n\nLanguage family: Isolate | Author: Heather Newell | UKLO official level/mean score: Round 2 [63%]",
   "corpus": {
     "sourceLabel": "Nivkh",
-    "targetLabel": "English / Gloss",
-    "entries": [
-      {
-        "id": "r-1",
-        "source": "a.",
-        "target": "ñi ţpilamuxekiḑ"
-      },
-      {
-        "id": "r-2",
-        "source": "b.",
-        "target": "ñi hәzɣәfk’ekiḑ"
-      },
-      {
-        "id": "r-3",
-        "source": "c.",
-        "target": "ñi tәfləŋgxekiḑ"
-      },
-      {
-        "id": "r-4",
-        "source": "d.",
-        "target": "ñi p’eţusk’ekiḑ"
-      },
-      {
-        "id": "r-5",
-        "source": "e.",
-        "target": "ñi ahaqxekiḑ"
-      },
-      {
-        "id": "r-6",
-        "source": "a.",
-        "target": "I need your big track."
-      },
-      {
-        "id": "r-7",
-        "source": "b.",
-        "target": "I need my knife."
-      },
-      {
-        "id": "r-8",
-        "source": "c.",
-        "target": "I need that cap over there."
-      },
-      {
-        "id": "r-9",
-        "source": "d.",
-        "target": "I need your hare."
-      },
-      {
-        "id": "r-10",
-        "source": "e.",
-        "target": "I need my nail."
-      },
-      {
-        "id": "r-11",
-        "source": "c.",
-        "target": "d."
-      },
-      {
-        "id": "r-12",
-        "source": "c.",
-        "target": "d."
-      }
-    ]
+    "targetLabel": "Translations (Scrambled)",
+    "sourceItems": [],
+    "targetItems": []
   },
   "tasks": [
     {
       "id": "t1",
-      "label": "1",
-      "prompt": "Solve the tasks in the Official Problem PDF and record your rules and translations here."
+      "label": "Q.2.1",
+      "prompt": "Match the Nivkh statements 1-23 to their English translations A-W."
+    },
+    {
+      "id": "t2",
+      "label": "Q.2.2",
+      "prompt": "Translate the following into English:"
+    },
+    {
+      "id": "t3",
+      "label": "Q.2.2.a",
+      "prompt": "ñi ţpilamuxekiḑ"
+    },
+    {
+      "id": "t4",
+      "label": "Q.2.2.b",
+      "prompt": "ñi hәzɣәfk’ekiḑ"
+    },
+    {
+      "id": "t5",
+      "label": "Q.2.2.c",
+      "prompt": "ñi tәfləŋgxekiḑ"
+    },
+    {
+      "id": "t6",
+      "label": "Q.2.2.d",
+      "prompt": "ñi p’eţusk’ekiḑ"
+    },
+    {
+      "id": "t7",
+      "label": "Q.2.2.e",
+      "prompt": "ñi ahaqxekiḑ"
+    },
+    {
+      "id": "t8",
+      "label": "Q.2.3",
+      "prompt": "Translate the following into Nivkh:"
+    },
+    {
+      "id": "t9",
+      "label": "Q.2.3.a",
+      "prompt": "I need your big track."
+    },
+    {
+      "id": "t10",
+      "label": "Q.2.3.b",
+      "prompt": "I need my knife."
+    },
+    {
+      "id": "t11",
+      "label": "Q.2.3.c",
+      "prompt": "I need that cap over there."
+    },
+    {
+      "id": "t12",
+      "label": "Q.2.3.d",
+      "prompt": "I need your hare."
+    },
+    {
+      "id": "t13",
+      "label": "Q.2.3.e",
+      "prompt": "I need my nail."
+    },
+    {
+      "id": "t14",
+      "label": "Q.2.3.2",
+      "prompt": "Nivkh 2.1 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 2.2 a. b."
+    },
+    {
+      "id": "t15",
+      "label": "Q.2.3.c",
+      "prompt": "d. e. 2.3 a. b."
+    },
+    {
+      "id": "t16",
+      "label": "Q.2.3.c",
+      "prompt": "d. e."
     }
   ],
-  "pdf_url": "https://olimpicos.net/files/uklo/UKLO_2018_2_Q2.pdf",
-  "solution_pdf_url": "https://olimpicos.net/files/uklo/UKLO_2018_2_S2.pdf"
+  "round": "R2 · Round 2",
+  "problem_number": "2",
+  "pdf_url": "https://www.uklo.org/wp-content/uploads/2022/05/2018_R2_2-Nivkh.pdf",
+  "solution_pdf_url": "https://olimpicos.net/files/uklo/UKLO_2018_2_S2.pdf",
+  "solution": {
+    "notes": "The UK Linguistics Olympiad 2018\n\nSolution and marking.\nScoring (max 43)\n\n       •   2.1 1 point for each correct cell (max 23)\n       •   2.2 2 points for each correct answer. (max 10)\n               o 1 point with one word wrong\n       •   2.3 2 points for each correct answer. (max 10)\n               o 1 point with one letter wrong.\n\n 2.1       1       2         3       4     5      6         7       8         9     10   11   12\n\n           G       Q         T       K     B      M         P       A         R     N    I    W\n\n           13      14        15      16    17     18        19      20        21    22   23\n\n           D       F         V       S     E      U         H       O         L     C    J\n\n 2.2       a. I need your big boat                          b. I need that bear\n\n           c. I need this big ash                           d. I need my own meat\n\n           e. I need that cap over there\n\n 2.3       a. ñi ţpilaţifk’ekiḑ / xekiḑ                     b. ñi ñzaqoxekiḑ\n\n           c. ñi ahaqxekiḑ                                  d. ñi ţәjkxekiḑ\n\n           e. ñi ñzrovsk’ekiḑ / xekiḑ\n\nThe UK Linguistics Olympiad 2018\nCommentary\n(From NACLO solution – presumably written by the author.)\n\nHow to solve:\n\nEasy step 1\n\n   •      See that ñi = I\n   •      See that xekiḑ = need (x k’ aft er f and s)\n   •      alternate analysis zɣәfk ’ and liɣsk’ end in k’ (x /aft er k ’)\n   •      These analyses might not pop out at fi rst, but they are seeable.\n\nEasy step 2\n\n   •      Count the nouns in the English translations.\n   •      See that fi sh shows up 3 times.\n   •      See that cap shows up 5 times.\n   •      See that hut shows up 1 time.\n   •      See that all other nouns show up twice.\n\nStep 3a\n\n   •      Look for correspondences in the Nivkh data (looking for fish, cap, and hut)\n\nStep 3b\n\n   •      Notice ‘pila’ (could initially mean ‘big’ or ‘over there’ by factoring out all of the nouns – cap\n          is tricky, but the others are easy)\n   •      Noti ce ţo 3 ti mes (after segmentati on of pila), ţo = fish\n   •      Noti ce ñivra = my hut, so ivra = hut, ñ means my, which is nice because it goes with ñi=I\n   •      Noti ce (h)aq = hut (5 ti mes) – the h will be tricky\n\nStep 4\n\n   •      figure out if pila is ‘big’ or ‘over there’\n   •      compare ţpilazɣәfk ’ and tәpilaţo = ??(that or this)- pila –fi sh\n   •      Notice that the two words containing pila have diff erent prefixes (t vs. ţ)\n   •      Look at the other sentences that contain ‘big’ or ‘over there’ in their translations.\n   •      zɣәfk ’ = either boat or bear\n   •      Compare I need that boat over there vs I need that fish over there\n   •      Notice that the prefixes don’t match\n   •      Compare I need this big fish with I need your big bear\n   •      Notice they have different prefixes, so tә = this, ţ=your\n   •      Now you can match up 13 with D, 19 with H, 7 with P and 8 with A, …\n\nStep 5\n\n   •      You still have ţo and a -ţo – one means a fish and the other means that fish over there\n   •      Notice a -mu and ñ-mu. ñmu is my ___. Of the nouns that appear twice, boat, branch, and\n          picture have ‘my’ in their translation.\n\nThe UK Linguistics Olympiad 2018\n    •    Only ‘boat’ also goes with ‘that over there’, none have ‘a’ translations. So mu = boat, ñ = my,\n         and a= ’that over there.\n    •    So 1=G, 16=S, 14=F and 20=O\n\nStep 6 : Cap\n\n    •    aq shows up 5 times (it is haq, and x /after a prefix) :\n              o 2: ñi hә-haq-xekiḑ\n              o 5: ñi ñ-aq-xekiḑ\n              o 12: ñi ţ-aq-xekiḑ\n…",
+    "answers": {}
+  }
 }

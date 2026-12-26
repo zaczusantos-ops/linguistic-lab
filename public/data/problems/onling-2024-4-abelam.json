@@ -7,9 +7,7 @@
   "type": "rosetta",
   "difficulty": "Intermediate",
   "source_url": "https://olimpicos.net/onling/#2024",
-  "round": "Problems",
-  "problem_number": "4",
-  "intro": "OnLing 2024 (Problems) — Problem 4: Abelam.\n\nOpen the Official Problem PDF above to inspect any diagrams, scripts, or full formatting.",
+  "intro": "OnLing 2024 — Problem 4: Abelam\n\nOnLing 2024 publishes its official analysis booklet for Abelam. Work through the language system and use Reveal All Answers in the Tasks panel to compare with the official solution.",
   "corpus": {
     "sourceLabel": "Abelam",
     "targetLabel": "English / Notes",
@@ -18,9 +16,20 @@
   "tasks": [
     {
       "id": "t1",
-      "label": "1",
-      "prompt": "Solve the tasks in the Official Problem PDF and record your rules and translations here."
+      "label": "1.",
+      "prompt": "Analyze the grammatical/phonological system of Abelam and formulate the governing rules."
+    },
+    {
+      "id": "t2",
+      "label": "2.",
+      "prompt": "Verify your predictions against the official OnLing 2024 solution notes."
     }
   ],
-  "solution_pdf_url": "https://olimpicos.net/files/onling/OnLing_2024_S1-4.pdf"
+  "round": "Problems",
+  "problem_number": "4",
+  "solution_pdf_url": "https://olimpicos.net/files/onling/OnLing_2024_S1-4.pdf",
+  "solution": {
+    "notes": "4. Abelam\n\n   •        1 nakyrak, 2 vyndyk, 3 kymbyk, 4 vyndyk vyndyk, 5 tammba\n\n   •        5 × α [+β] (1 ≤ α ≤ 3, 1 ≤ β ≤ 4): α tammba [β]\n\n   •        5 × α [+β] (1 ≤ α ≤ 19, 1 ≤ β ≤ 4): α tammba [β]\n\n               –    Exception: in numbers 25–29, α = 5 uses the construction for α = 4 and adds tammba\n\n                    before β: α – 1 tammba tammba [β]\n\n   •        100 × α [+β] (1 ≤ α ≤ 20, 1 ≤ β ≤ 99): α vyndyk vyndyk tammba tammba [β]\n\n   •        no prefix for α = 1 is used\n\n\n(a) 25 = vyndyk vyndyk tammba tammba\n\n(b):\n\n              vyndyk                                                             2\n\n              vyndyk vyndyk tammba tammba vyndyk                                 27 and 102\n\n              kymbyk tammba kymbyk tammba kymbyk                                 93\n\n              vyndyk vyndyk vyndyk tammba tammba tammba                          205\n\n              vyndyk tammba vyndyk vyndyk vyndyk vyndyk tammba                   1472\n              tammba vyndyk tammba vyndyk vyndyk tammba vyndyk\n\n\n\n(c) tammba vyndyk vyndyk (= 9)\n\n(d):\n\n       3           kymbyk\n\n       31          tammba nakyrak tammba nakyrak\n\n       456         vyndyk vyndyk vyndyk vyndyk tammba tammba vyndyk tammba nakyrak\n                   tammba nakyrak\n\n       1337        vyndyk tammba kymbyk vyndyk vyndyk tammba tammba tammba vyndyk\n                   tammba vyndyk",
+    "answers": {}
+  }
 }

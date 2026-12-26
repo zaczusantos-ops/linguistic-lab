@@ -4,108 +4,35 @@
   "olympiad": "NACLO",
   "year": 2015,
   "language": "Aymara Rules",
-  "type": "numerals",
+  "type": "rosetta",
   "difficulty": "Intermediate",
   "source_url": "https://olimpicos.net/naclo/#2015",
-  "round": "Problems",
-  "problem_number": "3",
-  "intro": "Languages have rules or constraints about how sounds should be put together to make words. Not just any combination of sounds can be a word. Linguists refer to these restrictions on word formation as the phono- tactics of a language. There are many types of rules one can write to describe sound patterns. Consider the following three rule types: Counting Mod 2: These constraints require that a certain sound occur either an even or odd number of times. We write Counting Mod 2 constraints as follows: either X=Even, meaning the sound X must occur an even number of times, or X=Odd, meaning the sound X must occur an odd number of times. For example, b=Even requires that there be an even number of b's in every word. Thus, b=Even rules out words like “bas” or “bisbanib” while allowing words like “tas” or “bistanib”. The rule b=Odd would do the exact opposite: allow “bas” and “bisbanib” but rule out “tas” and “bistanib”. Strictly 2-Local: These constraints prohibit two sounds from occurring right next to each other...meaning that X and Y cannot occur right next to each other in any order. For example, *bn prohibits a b right before an n",
+  "intro": "Languages have rules or constraints about how sounds should be put together to make words. Not just any combination of sounds can be a word. Linguists refer to these restrictions on word formation as the phono- tactics of a language. There are many types of rules one can write to describe sound patterns. Consider the following three rule types:\n\nCounting Mod 2: These constraints require that a certain sound occur either an even or odd number of times. We write Counting Mod 2 constraints as follows: either X=Even, meaning the sound X must occur an even number of times, or X=Odd, meaning the sound X must occur an odd number of times. For example, b=Even requires that there be an even number of b's in every word. Thus, b=Even rules out words like “bas” or “bisbanib” while allowing words like “tas” or “bistanib”. The rule b=Odd would do the exact opposite: allow “bas” and “bisbanib” but rule out “tas” and “bistanib”.\n\nStrictly 2-Local: These constraints prohibit two sounds from occurring right next to each other...meaning that X and Y cannot occur right next to each other in any order. For example, *bn prohibits a b right before an n and an n right before a b. Thus, *bn rules out “abnik” and “anbik” as possible words, while allowing words like “atnik” or “abanik”.\n\nStrictly 2-Piecewise: These constraints prohibit two sounds from occurring together in the same word… mean- ing that X and Y must not occur in the same word, no matter what may or may not come in between them. For example, *[bn] prohibits words with both b and n. Like *bn, *[bn] allows words like “atnik” and rules out “abnik”, but unlike *bn, *[bn] also rules out “abanik” and “anabik”.\n\nOut of these three types of rules, only two are known to be needed when describing the phonotactics of hu- man languages. In this problem, you will write constraints in the forms just described in order to account for some of the phonotactics of Bolivian Aymara, an indigenous language spoken in Bolivia. The following is a list of acceptable and unacceptable words in Aymara:",
   "corpus": {
-    "kind": "list",
+    "sourceLabel": "Aymara Rules",
+    "targetLabel": "English / Gloss",
     "entries": [
       {
-        "id": "n-1",
-        "expression": "(C) Aymara Rules (1/1)"
-      },
-      {
-        "id": "n-2",
-        "expression": "and an n right before a b. Thus, *bn rules out “abnik” and “anbik” as possible words, while allowing words"
-      },
-      {
-        "id": "n-3",
-        "expression": "like “atnik” or “abanik”."
-      },
-      {
-        "id": "n-4",
-        "expression": "Strictly 2-Piecewise: These constraints prohibit two sounds from occurring together in the same word… mean-"
-      },
-      {
-        "id": "n-5",
-        "expression": "ing that X and Y must not occur in the same word, no matter what may or may not come in between them."
-      },
-      {
-        "id": "n-6",
-        "expression": "For example, *[bn] prohibits words with both b and n. Like *bn, *[bn] allows words like “atnik” and rules out"
-      },
-      {
-        "id": "n-7",
-        "expression": "“abnik”, but unlike *bn, *[bn] also rules out “abanik” and “anabik”."
-      },
-      {
-        "id": "n-8",
-        "expression": "Out of these three types of rules, only two are known to be needed when describing the phonotactics of hu-"
-      },
-      {
-        "id": "n-9",
-        "expression": "man languages. In this problem, you will write constraints in the forms just described in order to account for"
-      },
-      {
-        "id": "n-10",
-        "expression": "some of the phonotactics of Bolivian Aymara, an indigenous language spoken in Bolivia. The following is a list"
-      },
-      {
-        "id": "n-11",
-        "expression": "of acceptable and unacceptable words in Aymara:"
-      },
-      {
-        "id": "n-12",
-        "expression": "Acceptable:                                                           Unacceptable:"
-      },
-      {
-        "id": "n-13",
-        "expression": "tama          pisi          kikpa        putu          jaqet          waketi        kutaqa        maqetaqi"
-      },
-      {
-        "id": "n-14",
-        "expression": "weqo          janana        oqara        qolqeni       mayni          uteka         qaqira        taqaki"
-      },
-      {
-        "id": "n-15",
-        "expression": "unoqeña       purapa        kunka        taqe          nayra          jakaqe        temaka        kape"
-      },
-      {
-        "id": "n-16",
-        "expression": "kawki         alwa          tarkaka      jiliri        tukjata"
-      },
-      {
-        "id": "n-17",
-        "expression": "sipita        qawa          qemi         qapa          tiwula"
-      },
-      {
-        "id": "n-18",
-        "expression": "C1. Write a set of constraints that will rule out all of the bad forms while permitting all of the good forms."
-      },
-      {
-        "id": "n-19",
-        "expression": "Use as few constraints as possible. Follow the format described above for writing constraints. Note: you"
-      },
-      {
-        "id": "n-20",
-        "expression": "forms, failing to rule out the unacceptable forms, or using more constraints than necessary."
-      },
-      {
-        "id": "n-21",
-        "expression": "C2. Which type of constraint isn't needed?"
+        "id": "r-1",
+        "source": "Acceptable:",
+        "target": "Unacceptable:"
       }
     ]
   },
   "tasks": [
     {
       "id": "t1",
-      "label": "1",
-      "prompt": "Solve the tasks in the Official Problem PDF and record your rules and translations here."
+      "label": "C1",
+      "prompt": "Write a set of constraints that will rule out all of the bad forms while permitting all of the good forms. Use as few constraints as possible. Follow the format described above for writing constraints. Note: you don't need to account for every pattern you might find. You will lose points only for ruling out the acceptable forms, failing to rule out the unacceptable forms, or using more constraints than necessary."
+    },
+    {
+      "id": "t2",
+      "label": "C2",
+      "prompt": "Which type of constraint isn't needed?"
     }
   ],
+  "round": "Problems",
+  "problem_number": "3",
   "pdf_url": "https://olimpicos.net/files/naclo/NACLO_2015_1_Q3.pdf",
   "solution_pdf_url": "https://olimpicos.net/files/naclo/NACLO_2015_1_S3.pdf"
 }

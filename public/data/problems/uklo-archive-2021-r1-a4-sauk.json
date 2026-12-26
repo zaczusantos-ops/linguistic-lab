@@ -1,0 +1,146 @@
+{
+  "id": "uklo-archive-2021-r1-a4-sauk",
+  "title": "Sauk",
+  "olympiad": "UKLO",
+  "year": 2021,
+  "language": "Sauk",
+  "type": "kibuzi",
+  "difficulty": "Advanced",
+  "source_url": "https://www.uklo.org/past-exam-papers/",
+  "intro": "Problem A4. Sauk (25 marks) Sauk is an Algonquian language spoken by members of the 3000- strong Sac and Fox Nation. Although the Sauk people originated from present-day Wisconsin, they were forced to relocate in the 19th century and currently live in central Oklahoma. A flexible language, Sauk has adapted with the times, coining words for a wide range of modern concepts. On the next page are some Sauk words (1-18) and their English translations (A-R) in a different order. The standard orthography for Sauk is used here except that double vowels are normally written with a circumflex (e.g. aa is normally â).\n\nQ.A4.1. In the following table, show how the Sauk words are paired with the English translations by putting numbers (1-18) in the shaded column next to the chosen meaning.\n\nQ.A4.2. Fill the shaded gaps in the following table:\n\nLanguage family: Algic | Author: Ryan Chi | UKLO official level/mean score: Advanced_ [29%]",
+  "corpus": {
+    "sourceLabel": "Sauk",
+    "targetLabel": "Translations (Scrambled)",
+    "sourceItems": [
+      {
+        "id": "s-1",
+        "text": "•"
+      },
+      {
+        "id": "s-2",
+        "text": "•"
+      },
+      {
+        "id": "s-3",
+        "text": "•"
+      }
+    ],
+    "targetItems": [
+      {
+        "id": "t-1",
+        "label": "A",
+        "text": "A Ferris wheel is an amusement ride consisting of a large, rotating wheel that carries"
+      },
+      {
+        "id": "t-2",
+        "label": "B",
+        "text": "Oklahoma City is the capital of Oklahoma."
+      },
+      {
+        "id": "t-3",
+        "label": "C",
+        "text": "A gym is a facility where exercise is performed (e.g. weightlifting)."
+      }
+    ]
+  },
+  "tasks": [
+    {
+      "id": "t1",
+      "label": "1",
+      "prompt": "Fill in blank (1): 1 | aachimowa | A | computer"
+    },
+    {
+      "id": "t2",
+      "label": "2",
+      "prompt": "Fill in blank (2): 2 | anemooha | B | dog"
+    },
+    {
+      "id": "t3",
+      "label": "3",
+      "prompt": "Fill in blank (3): 3 | anemooheeha | C | Ferris wheel"
+    },
+    {
+      "id": "t4",
+      "label": "4",
+      "prompt": "Fill in blank (4): 4 | chiitapikaaneki | D | gym"
+    },
+    {
+      "id": "t5",
+      "label": "5",
+      "prompt": "Fill in blank (5): 5 | chiitapiwa | E | library"
+    },
+    {
+      "id": "t6",
+      "label": "6",
+      "prompt": "Fill in blank (6): 6 | kothekwanikaaneki | F | living room"
+    },
+    {
+      "id": "t7",
+      "label": "7",
+      "prompt": "Fill in blank (7): 7 | Mehikowiithenikaaneki | G | metal"
+    },
+    {
+      "id": "t8",
+      "label": "8",
+      "prompt": "Fill in blank (8): 8 | meshiteeteepithoni | H | Mexican restaurant"
+    },
+    {
+      "id": "t9",
+      "label": "9",
+      "prompt": "Fill in blank (9): 9 | meshoteeneki | I | newspaper"
+    },
+    {
+      "id": "t10",
+      "label": "10",
+      "prompt": "Fill in blank (10): 10 | meshweeha | J | Oklahoma City"
+    },
+    {
+      "id": "t11",
+      "label": "11",
+      "prompt": "Fill in blank (11): 11 | meshweehi wiitheniweni | K | paper"
+    },
+    {
+      "id": "t12",
+      "label": "12",
+      "prompt": "Fill in blank (12): 12 | methenahikanani aachimooni | L | puppy"
+    },
+    {
+      "id": "t13",
+      "label": "13",
+      "prompt": "Fill in blank (13): 13 | methenahikani | M | rabbit"
+    },
+    {
+      "id": "t14",
+      "label": "14",
+      "prompt": "Fill in blank (14): 14 | methenahikanikaaneki | N | roller skates"
+    },
+    {
+      "id": "t15",
+      "label": "15",
+      "prompt": "Fill in blank (15): 15 | piiwaapehkwi | O | salad / lettuce"
+    },
+    {
+      "id": "t16",
+      "label": "16",
+      "prompt": "Fill in blank (16): 16 | piiwaapehkwi aachimooni | P | telephone"
+    },
+    {
+      "id": "t17",
+      "label": "17",
+      "prompt": "Fill in blank (17): 17 | piiwaapehkwi wiineetepi | Q | to sit"
+    },
+    {
+      "id": "t18",
+      "label": "18",
+      "prompt": "Fill in blank (18): 18 | teeteepithonani mahkatheehani | R | to tell"
+    }
+  ],
+  "round": "R1 · Advanced",
+  "problem_number": "A4",
+  "pdf_url": "https://www.uklo.org/wp-content/uploads/2022/05/2021_A4-Sauk.pdf",
+  "solution_pdf_url": "https://www.uklo.org/wp-content/uploads/2022/05/2021_A4-Sauk.pdf",
+  "solution": {
+    "notes": "Your name:\n\n              The UK Linguistics Olympiad 2021\n                                   Round 1\n\nSolution and marking.\nScoring: (max 21)\n\n   •        A4.1: 1 point for each correct number. (max 18)\n   •        A4.2:\n               o 1 point for each fully correct answer. (max 3)\nQ.A4.1.\n\n       1       achimowa                            A      17      computer\n       2       anemoha                             B      2       dog\n       3       anemoheha                           C      8       Ferris wheel\n       4       chitapikaneki                       D      6       gym\n       5       chitapiwa                           E      14      library\n       6       kothekwanikaneki                    F      4       living room\n       7       Mehikowithenikaneki                 G      15      metal\n       8       meshitetepithoni                    H      7       Mexican restaurant\n       9       meshoteneki                         I      12      newspaper\n       10      meshweha                            J      9       Oklahoma City\n       11      meshwehi witheniweni                K      13      paper\n       12      methenahikanani achimoni            L      3       puppy\n       13      methenahikani                       M      10      rabbit\n       14      methenahikanikaneki                 N      18      roller skates\n       15      piwapehkwi                          O      11      salad / lettuce\n       16      piwapehkwi achimoni                 P      16      telephone\n       17      piwapehkwi winetepi                 Q      5       to sit\n       18      tetepithonani mahkathehani          R      1       to tell\n\nYour name:\n\n           The UK Linguistics Olympiad 2021\n                          Round 1\n\nQ.A4.2.\n\n meshweeheeha                       young rabbit / bunny\n kothekwanwa                        to be heavy\n wiineetepi                         brain\n\n\nCommentary\n\n1. R\n2. B\n3. L (dog-little)\n4. F (to sit-LOC)\n\n5. Q\n6. D (to be heavy-LOC)\n7. H (Mexican-food-LOC)\n8. C (big-wheel)\n9. J (big-town)\n10.M\n11.O (rabbit-food)\n12.I (paper-to tell)\n13.K\n14.E (paper-LOC)\n15.G\n16.P (metal-to tell)\n17.A (metal-brain)\n18.N (wheels-shoes)",
+    "answers": {}
+  }
+}

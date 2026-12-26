@@ -7,9 +7,7 @@
   "type": "rosetta",
   "difficulty": "Advanced",
   "source_url": "https://olimpicos.net/aplo/#2024",
-  "round": "Problems",
-  "problem_number": "3",
-  "intro": "Problem 3 (20 points). Some words in the Bambara language are derived from French. Below are some such words along with their origins in French and their meanings: French        Bambara         meaning        French      Bambara       meaning bɑ ̃k           bãki            bank           bʀɔs        bɔrɔsi        brush tʀɛ spɔʀ          sipɔri          sport          enɛʀʒi      enɛrizi       energy mɛʀsənɛʀ      mɛrisenɛri      mercenary      ɛskʀo       ɛsikoro       crook maʀto         marito          hammer         aʀikovɛʀ    arikowɛri     green bean vɛʀ           wɛrɛ            glass          tɔʀʃ            (1)       torch mɛʀkyʀ        mɛrikiri        mercury        ɡitaʀ           (2)       guitar tʀɑ",
+  "intro": "Problem 3 (20 points). Some words in the Bambara language are derived from French. Below are some such words along with their origins in French and their meanings: French        Bambara         meaning        French      Bambara       meaning bɑ ̃k           bãki            bank           bʀɔs        bɔrɔsi        brush tʀɛ spɔʀ          sipɔri          sport          enɛʀʒi      enɛrizi       energy mɛʀsənɛʀ      mɛrisenɛri      mercenary      ɛskʀo       ɛsikoro       crook maʀto         marito          hammer         aʀikovɛʀ    arikowɛri     green bean vɛʀ           wɛrɛ            glass          tɔʀʃ            (1)       torch mɛʀkyʀ        mɛrikiri        mercury        ɡitaʀ           (2)       guitar tʀɑ epinaʀ        epinari         spinach        mɑʀs            (5)       March sɛktœʀ        sɛkitɛrɛ        sector         diʀɛktœʀ        (7)       director",
   "corpus": {
     "sourceLabel": "Bambara",
     "targetLabel": "English / Gloss",
@@ -138,11 +136,6 @@
         "id": "r-25",
         "source": "Greece",
         "target": "̃"
-      },
-      {
-        "id": "r-26",
-        "source": "!",
-        "target": "Bambara belongs to the Mande family. It is spoken by approx. 4.1 million people in Mali."
       }
     ]
   },
@@ -150,9 +143,11 @@
     {
       "id": "t1",
       "label": "1",
-      "prompt": "Solve the tasks in the Official Problem PDF and record your rules and translations here."
+      "prompt": "Fill in the blanks (1–10)."
     }
   ],
+  "round": "Problems",
+  "problem_number": "3",
   "pdf_url": "https://olimpicos.net/files/aplo/APLO_2024_Q3.pdf",
   "solution_pdf_url": "https://olimpicos.net/files/aplo/APLO_2024_S3.pdf"
 }

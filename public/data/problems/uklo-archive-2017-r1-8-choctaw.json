@@ -1,0 +1,206 @@
+{
+  "id": "uklo-archive-2017-r1-8-choctaw",
+  "title": "Choctaw",
+  "olympiad": "UKLO",
+  "year": 2017,
+  "language": "Choctaw",
+  "type": "rosetta",
+  "difficulty": "Advanced",
+  "source_url": "https://www.uklo.org/past-exam-papers/",
+  "intro": "Problem 8. Choctaw (20 marks) Choctaw is a native American language spoken in Oklahoma and Mississippi by around 10,000 people. Here are some Choctaw sentences with their English translations.\n\nLanguage family: Muskogean | Author: Babette Verhoeven | UKLO official level/mean score: Advanced_ [56%]",
+  "corpus": {
+    "sourceLabel": "Choctaw",
+    "targetLabel": "English / Notes",
+    "entries": []
+  },
+  "tasks": [
+    {
+      "id": "t1",
+      "label": "Q.8.1",
+      "prompt": "Write the missing sentences 13-17 on your answer sheet. Choctaw English"
+    },
+    {
+      "id": "t2",
+      "label": "Q.8.1.1",
+      "prompt": "Baliililitok. I ran."
+    },
+    {
+      "id": "t3",
+      "label": "Q.8.1.2",
+      "prompt": "Baliilitok. He / she ran."
+    },
+    {
+      "id": "t4",
+      "label": "Q.8.1.3",
+      "prompt": "Baliililih. I’ve run / I am running."
+    },
+    {
+      "id": "t5",
+      "label": "Q.8.1.4",
+      "prompt": "Johnat niyah. John is fat."
+    },
+    {
+      "id": "t6",
+      "label": "Q.8.1.5",
+      "prompt": "Pamat kayyah. Pam is pregnant."
+    },
+    {
+      "id": "t7",
+      "label": "Q.8.1.6",
+      "prompt": "Baliilih. He / she has run or He /she is running."
+    },
+    {
+      "id": "t8",
+      "label": "Q.8.1.7",
+      "prompt": "Chikayyah. You’re pregnant."
+    },
+    {
+      "id": "t9",
+      "label": "Q.8.1.8",
+      "prompt": "Saniyah. I’m fat."
+    },
+    {
+      "id": "t10",
+      "label": "Q.8.1.9",
+      "prompt": "Hattakat chaahah. The man is tall."
+    },
+    {
+      "id": "t11",
+      "label": "Q.8.1.10",
+      "prompt": "Hattakat taloowatok. The man sang."
+    },
+    {
+      "id": "t12",
+      "label": "Q.8.1.11",
+      "prompt": "Hattak chaahah piisalitok. I saw the tall man."
+    },
+    {
+      "id": "t13",
+      "label": "Q.8.1.12",
+      "prompt": "Hattak chaahah ishpiisatok. You saw the tall man."
+    },
+    {
+      "id": "t14",
+      "label": "Q.8.1.13",
+      "prompt": "answer sheet: 13 He / she saw John"
+    },
+    {
+      "id": "t15",
+      "label": "Q.8.1.14",
+      "prompt": "answer sheet: 14 I sang"
+    },
+    {
+      "id": "t16",
+      "label": "Q.8.1.15",
+      "prompt": "answer sheet: 15 You’re singing"
+    },
+    {
+      "id": "t17",
+      "label": "Q.8.1.16",
+      "prompt": "answer sheet: 16 I’m pregnant"
+    },
+    {
+      "id": "t18",
+      "label": "Q.8.1.17",
+      "prompt": "answer sheet: 17 He / she saw the fat man"
+    },
+    {
+      "id": "t19",
+      "label": "Q.8.2",
+      "prompt": "Here are some more examples. Once again, your task is to write the missing translations for 28-32 in your answer sheet."
+    },
+    {
+      "id": "t20",
+      "label": "Q.8.2.18",
+      "prompt": "Sayyit sabashah. My leg is cut."
+    },
+    {
+      "id": "t21",
+      "label": "Q.8.2.19",
+      "prompt": "Sapiisatok. He / she saw me."
+    },
+    {
+      "id": "t22",
+      "label": "Q.8.2.20",
+      "prompt": "Issapiisatok. You saw me."
+    },
+    {
+      "id": "t23",
+      "label": "Q.8.2.21",
+      "prompt": "Hattak anolitok. He/she told the man."
+    },
+    {
+      "id": "t24",
+      "label": "Q.8.2.22",
+      "prompt": "Ofit sayyi sakopolitok. The dog bit my leg."
+    },
+    {
+      "id": "t25",
+      "label": "Q.8.2.23",
+      "prompt": "Ofit amofi kopolitok. The dog bit my dog."
+    },
+    {
+      "id": "t26",
+      "label": "Q.8.2.24",
+      "prompt": "Chimanolilitok. I told you."
+    },
+    {
+      "id": "t27",
+      "label": "Q.8.2.25",
+      "prompt": "Amanolitok. He / she told me."
+    },
+    {
+      "id": "t28",
+      "label": "Q.8.2.26",
+      "prompt": "Sashkit hattak piisatok. My mother saw the man."
+    },
+    {
+      "id": "t29",
+      "label": "Q.8.2.27",
+      "prompt": "Sashkit chibaliilitok. Your mother ran."
+    },
+    {
+      "id": "t30",
+      "label": "Q.8.2.28",
+      "prompt": "Chiyyit chibashah. answer sheet: 28"
+    },
+    {
+      "id": "t31",
+      "label": "Q.8.2.29",
+      "prompt": "Chiyyit bashah. answer sheet: 29"
+    },
+    {
+      "id": "t32",
+      "label": "Q.8.2.30",
+      "prompt": "Amofi ishpiisatok. answer sheet: 30"
+    },
+    {
+      "id": "t33",
+      "label": "Q.8.2.31",
+      "prompt": "Shki ampiisalitok. answer sheet: 31"
+    },
+    {
+      "id": "t34",
+      "label": "Q.8.2.32",
+      "prompt": "Amofit chiyyi chikopolitok. answer sheet: 32 Answer sheet for Problem 8. Choctaw"
+    },
+    {
+      "id": "t35",
+      "label": "8.1",
+      "prompt": "Question 8.2"
+    },
+    {
+      "id": "t36",
+      "label": "8.1.13",
+      "prompt": "28."
+    }
+  ],
+  "round": "R1 · Advanced",
+  "problem_number": "8",
+  "pdf_url": "https://www.uklo.org/wp-content/uploads/2022/05/2017_8.-Choctaw.pdf",
+  "solution_pdf_url": "https://www.uklo.org/wp-content/uploads/2022/05/2017_8.-Choctaw.pdf",
+  "solution": {
+    "notes": "Your name:\n\nThe UK Linguistics Olympiad 2017\nSolution and marking.\nScoring (max 23)\n\n      Q.8.1. (max 13)\n           o 2 points for each correct Choctaw verb (underlined).\n                    1 for one error\n           o 1 for each other correct word.\n      Q.8.2. 2 points for each correct English sentence. (max 10)\n           o 1 for one mistake.\n      Score positively – give credit for each target Choctaw word, ignore extra non-target words.\n           o But in Choctaw insist on correct affixes and order;\n                    if A … B should be B … A, accept A but not B.\n           o Insist on correct number (singular/plural) and tense/aspect in English.\n           o Accept an English noun only if its grammatical function is right.\n           o Reject active-passive exchanges even if the meaning is the same.\n           o But accept minor copying errors in Choctaw.\n      Score generously – if different scores are possible, choose the highest.\n\n\n             Question 8.1          pts                       Question 8.2                   pts\n\n 13.   John piisatok.              3     28.   Your leg is cut. [not: You cut your leg]     2\n\n 14.   Taloowalitok.               2     29.   Your leg is cut. [not: You cut your leg]     2\n\n 15.   Ishtaloowah.                2     30.   You saw my dog.                              2\n\n 16.   Sakayyah.                   2     31.   I saw my mother.                             2\n\n 17.   Hattak niyah piisatok.      4     32.   My dog bit your leg.                         2\n\nYour name:\n\nThe UK Linguistics Olympiad 2017\nCommentary\nThis problem is mainly about the pronouns for first and second persons singular. Just like languages\nsuch as French, Spanish, Modern Greek and Arabic, Choctaw treats these as affixes, rather than as\nseparate words as in English. The main issue in this problem is how these pronouns are used for\nshowing possession, as in ‘my dog’ or ‘your mother’.\n\nA verb can in principle consist of 5 morphemes: #-2 + #-1 + Base + #1 + #2\n\n       Slots #-2 and #1 are for subject pronouns. If there is no such pronoun, the subject is third\n        person ‘he/she’.\n       Slot #-1 is for object pronouns (e.g. is-sa-piisa-tok, ‘you saw me’)\n       Slot #2 is for a tense marker (-tok ‘past’, -h ‘present’ plus details not relevant here)\n\nEach of the first two persons has three different sets of pronoun affixes, which we can call sets A, B\nand C:\n\n                             Set A                        Set B                        Set C\n\n first person singular       -li                          sa-                          am-\n\n second person singula       ish- (is- before s)          chi-                         chim-\n\n\n\n       Set A: subject of a verb (-li is a suffix at #1, but ish- is a prefix at #-2),e.g. piisa-li-tok, ‘I saw’,\n        ish-piisa-tok, ‘you saw’.\n       Set B:\n            o direct object of a verb at #-1, e.g. sa-piisa-tok ‘he/she saw me’\n            o subject of an adjective, e.g. sa-niya-h ‘I am fat’\n            o ‘inalienable’ possessor of a noun, e.g. sa-yyi ‘my leg’, sa-shki ‘my mother’\n       Set C:\n            o indirect object of a verb at #-1, e.g. am-anoli-tok ‘he/she told me’\n            o ‘alienable’ possessor of a noun, e.g. am-ofi ‘my dog’\n\nAlienable possession is for things that we may or may not have (e.g. ‘dog’), in contrast with the\ninalienable possession of family members (e.g. ‘mother’) and body parts (e.g. ‘leg’). The distinction is\nrelevant to Choctaw grammar in two ways:\n…",
+    "answers": {}
+  }
+}

@@ -1,0 +1,82 @@
+{
+  "id": "uklo-archive-2025-r1-4-icelandic",
+  "title": "Icelandic",
+  "olympiad": "UKLO",
+  "year": 2025,
+  "language": "Icelandic",
+  "type": "kibuzi",
+  "difficulty": "Intermediate",
+  "source_url": "https://www.uklo.org/past-exam-papers/",
+  "intro": "Problem 4. Icelandic (10 marks) Unlike many of the world’s languages, Icelandic has not simply copied English terms for modern technology. Icelanders are proud of the rich his- tory of their language, and have opted instead to coin authentic Icelandic words for various 21st century necessities. Nevertheless, since Icelandic, like English, is a Germanic language, some parts of the words below will look familiar (and have familiar meanings). Here are fourteen Icelandic technological terms, followed by their En- glish translations in a random order.\n\nLanguage family: Indo-European, Germanic | Author: Michael Salter | UKLO official level/mean score: Foundation / Intermediate [27% // 47%]",
+  "corpus": {
+    "sourceLabel": "Icelandic",
+    "targetLabel": "Translations (Scrambled)",
+    "sourceItems": [],
+    "targetItems": []
+  },
+  "tasks": [
+    {
+      "id": "t1",
+      "label": "Q4.1",
+      "prompt": "Determine the correct correspondences."
+    },
+    {
+      "id": "t2",
+      "label": "Q4.2",
+      "prompt": "Give the Icelandinc words for:"
+    },
+    {
+      "id": "t3",
+      "label": "Q4.2.15",
+      "prompt": "image"
+    },
+    {
+      "id": "t4",
+      "label": "Q4.2.16",
+      "prompt": "speech"
+    },
+    {
+      "id": "t5",
+      "label": "Q4.3",
+      "prompt": "Give an English expression for:"
+    },
+    {
+      "id": "t6",
+      "label": "Q4.3.17",
+      "prompt": "símisnúru"
+    },
+    {
+      "id": "t7",
+      "label": "Q4.3.18",
+      "prompt": "tölvuljós"
+    },
+    {
+      "id": "t8",
+      "label": "Q4.4",
+      "prompt": "The adjective mobile in English can have two similar, but slightly different meanings. Give the Icelandic word-part that corresponds to each of the following meanings:"
+    },
+    {
+      "id": "t9",
+      "label": "Q4.4.19",
+      "prompt": "portable, can be moved"
+    },
+    {
+      "id": "t10",
+      "label": "Q4.4.20",
+      "prompt": "moving"
+    },
+    {
+      "id": "t11",
+      "label": "11",
+      "prompt": "Map credit: TUBS, CC BY-SA 3.0, https://commons.wikimedia.org/w/index.php?curid=15469441"
+    }
+  ],
+  "round": "R1 · Foundation, Intermediate",
+  "problem_number": "4",
+  "pdf_url": "https://www.uklo.org/wp-content/uploads/2025/04/2025R1-4-Icelandic.pdf",
+  "solution_pdf_url": "https://www.uklo.org/wp-content/uploads/2025/04/2025R1-4-Icelandic.pdf",
+  "solution": {
+    "notes": "2025 – Round 1\n\n Problem 4. Icelandic Answers\n     For Q4.1 write the corresponding letter under each item.\n    1.    2.     3.     4.     5.    6.      7.     8.     9.       10.      11.      12.   13.   14.\n\n    m      h       g       i      n       e   d      a        l      k        j       b      f      c\n\n\n  4.2   15. mynd                                         16. tal\n\n\n\n  4.3   17. phone cable                                  18. computer light, screen\n\n\n\n  4.4   19. far                                          20. kvik\n\n\n Maximum 26 pts.\n\nQ 4.1 Max 14. 1 pt each.\n\nQ 4.2 Max 4. 2 pts each. No partial marks.\n\nQ 4.3 Max 4. 2 pts each. No partial marks, but allow any reasonable translation of the literal phrases\n      phone-string and computer-light. Allow phone charger for 17.\n\nQ 4.4 Max 4. 2 pts each. No partial marks.\n\n\n Problem 4. Icelandic Commentary\n    The key to this problem is breaking down the words into their component parts. Note that for\n Q5.4, that distinction between far and kvik is only true in compounds; as standalone words, fara is\n a verb meaning to go, and kvika means to move.\n\n                                farar-tæki    =      going-device = vehicle\n                                   far-sími   =      mobile-phone\n                                  far-tölva   =      mobile-computer = laptop\n                               kvik-mynd      =      moving-picture = film, movie\n                            mynd-sím-tal      =      picture-phone-talk = video call\n                                  rafmagn     =      electricity (lit. amber-power)\n                           rafmagns-ljós      =      electric-light = electric light\n                         rafmagns-snúru       =      electric-string = cable (electric)\n                             síma-númer       =      phone-number\n                       síma-hleðslu-tæki      =      phone-charge-device\n                                    sím-tal   =      phone-talk = phone call\n                                      tölva   =      computer\n                             tölvu-póstur     =      computer-post = email message\n                              tölvu-snúru     =      computer-string = computer cable",
+    "answers": {}
+  }
+}

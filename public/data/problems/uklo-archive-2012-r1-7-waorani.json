@@ -1,0 +1,60 @@
+{
+  "id": "uklo-archive-2012-r1-7-waorani",
+  "title": "Waorani",
+  "olympiad": "UKLO",
+  "year": 2012,
+  "language": "Waorani",
+  "type": "numerals",
+  "difficulty": "Advanced",
+  "source_url": "https://www.uklo.org/past-exam-papers/",
+  "intro": "UKLO Round 1 2012 Waorani is spoken by about 600 native Americans in Ecuador. They have fewer single-word expressions for numbers than English, and are in fact said rarely to count above ten. However, in principle their number system can be combined, as in the following examples, with our mathematical symbols such as =, +, x and 2 (with their usual meanings; x and and 2 mean ‘times’ and ‘squared’). Each of the underlined expressions below represents a number less than ten.\n\nLanguage family: Isolate | Author: Drago Radev | UKLO official level/mean score: Intermediate / Advanced [49% // 60%]",
+  "corpus": {
+    "kind": "list",
+    "entries": [
+      {
+        "id": "n-1",
+        "expression": "7. Waorani numbers (20 marks)"
+      }
+    ]
+  },
+  "tasks": [
+    {
+      "id": "t1",
+      "label": "1",
+      "prompt": "mẽña mẽña mẽña mẽña + mẽña go mẽña = ãẽmãẽmpoke go aroke x 2"
+    },
+    {
+      "id": "t2",
+      "label": "2",
+      "prompt": "aroke2 + mẽña2 = ãẽmãẽmpoke"
+    },
+    {
+      "id": "t3",
+      "label": "3",
+      "prompt": "ãẽmãẽmpoke go aroke2 = mẽña go mẽña x ãẽmãẽmpoke mẽña go mẽña"
+    },
+    {
+      "id": "t4",
+      "label": "4",
+      "prompt": "mẽña x ãẽmãẽmpoke = tipãẽmpoke"
+    },
+    {
+      "id": "t5",
+      "label": "7.",
+      "prompt": "(Write your answers on the separate answer sheet.)"
+    },
+    {
+      "id": "t6",
+      "label": "6",
+      "prompt": "Give the Waorani translations of the numbers from 4 to 10 inclusive. 4= 8= 5= 9= 6= 10 = 7="
+    }
+  ],
+  "round": "R1 · Intermediate, Advanced",
+  "problem_number": "7",
+  "pdf_url": "https://www.uklo.org/wp-content/uploads/2022/09/2012.7-Waorani.pdf",
+  "solution_pdf_url": "https://www.uklo.org/wp-content/uploads/2022/09/2012.7-Waorani.pdf",
+  "solution": {
+    "notes": "SOLUTION\n                     How to mark an UKLO script\nTerminology\n    •   target: the correct answer; e.g. ‘A B C d’ (where X, Y and Z are wrong)\n    •   script answer: the answer in the script you’re marking; e.g. ‘A X C D’.\n    •   point: a number that you assign, which the spreadsheet eventually translates\n        into a ‘mark’; e.g. 1 for A\n    •   unit: a part of the target that carries a point; e.g. A, X and C. Typically a unit\n        is a word, a phrase or a word-part.\n    •   sign: a ‘mark’ that you make on each unit in the script.\n             o tick: on a completely right unit; e.g. on A and C\n             o cross: on a completely wrong unit; e.g. on X\n             o half: on a partly right unit; e.g. on D (for d)\n\nExample:\n\n                                                                      ½\nA                       X                      C                      d\n\n    •   score: the number you assign to the entire script, following the directions in\n        the marking scheme.\n\nPrinciples\n    •   Each correct unit or partly right unit in the script answer increases the score.\n    •   Completely wrong units in the script answer are penalised simply by not\n        increasing the score.\n            o e.g. A X C d scores 3 because X scores 0.\n    •   Similarly, units in the target that are missing from the script answer are\n        penalised simply by not increasing the score.\n            o e.g. A C d scores 3 because only A, C and d score anything.\n    •   But if the script answer contains more units than the target, the surplus units\n        should be penalised.\n            o e.g. A B C d X scores 3 because X scores -1, though A B C d score 4.\n    •   No score should be worse than a completely blank answer, so there are no\n        negative scores.\n            o e.g. A B C d X Y Z Z Z scores 0, because althought each X, Y and Z\n                reduces the score by 1, the effect stops when the score reaches 0.\n\nHow to score\n    1. Follow the marking sheet for\n           a. recognising units\n           b. assigning ticks and halves\n           c. assigning points for ticks and halves.\n\n2. Count the units in the script answer and compare this number with the\n     number of units in the target. If the script answer contains more units than the\n     target, go to 4. Otherwise (i.e. in the vast majority of cases) go to 3.\n  3. Add up all the points for ticks and halves. That’s the score.\n  4. As in 3, but then deduct the number of surplus units, i.e. the difference\n     between the numbers of units in the script answer and in the target.\n\n\n7. Waorani numbers (20 marks, 21 points)\n  •   Units: item 4-10\n  •   Points per unit: 3. No ½ marks – not even if the only error is the omission of\n      go.\n  •   Accept: missing accents etc.\n\n4 = mẽña go mẽña                         8 = mẽña mẽña mẽña mẽña\n5 = ãẽmãẽmpoke                           9 = ãẽmãẽmpoke mẽña go mẽña       3\n6 = ãẽmãẽmpoke go aroke                  10 = tipãẽmpoke\n7 = ãẽmãẽmpoke go mẽña",
+    "answers": {}
+  }
+}

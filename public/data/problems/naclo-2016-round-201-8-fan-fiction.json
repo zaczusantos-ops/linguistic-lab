@@ -7,32 +7,99 @@
   "type": "rosetta",
   "difficulty": "Intermediate",
   "source_url": "https://olimpicos.net/naclo/#2016",
-  "round": "Problems",
-  "problem_number": "8",
-  "intro": "MARY SU.0 is a fan-fiction writing robot. Fan fiction is a fiction written by people using another author’s char- acters. Unfortunately, she’s not very good at what she does. MARY writes fan-fiction by reading the text of a book (or series of books) and randomly generating new sentences based on the text. Her latest effort is fan- fiction based on the Harry Potter book series. MARY SU.0 has a few different methods that she’s able to use for generating sentences. The first class of methods are called n-gram methods. The simplest of these methods is the unigram method. In the unigram method, MARY chooses each token of the sentence completely randomly from the entire vocabulary of the book she read. (A token can also be a punctuation mark.) An example of a sentence generated using this method might look like this: gave spiral the truly poisoned, Neville the shoulder Invisibility A second method is the bigram method. In this method, MARY first finds all the tokens that were used to start a sentence in the text and randomly chooses one of these to start the sentence. Then she builds the rest",
+  "intro": "MARY SU.0 is a fan-fiction writing robot. Fan fiction is a fiction written by people using another author’s char- acters. Unfortunately, she’s not very good at what she does. MARY writes fan-fiction by reading the text of a book (or series of books) and randomly generating new sentences based on the text. Her latest effort is fan- fiction based on the Harry Potter book series.\n\nMARY SU.0 has a few different methods that she’s able to use for generating sentences. The first class of methods are called n-gram methods. The simplest of these methods is the unigram method. In the unigram method, MARY chooses each token of the sentence completely randomly from the entire vocabulary of the book she read. (A token can also be a punctuation mark.) An example of a sentence generated using this method might look like this:\n\ngave spiral the truly poisoned, Neville the shoulder Invisibility\n\nA second method is the bigram method. In this method, MARY first finds all the tokens that were used to start a sentence in the text and randomly chooses one of these to start the sentence. Then she builds the rest of the sentence by looking at the most recent token generated, finding all tokens that occur immediately after that token in the text, and randomly choosing one of these. For example, if the most recently generated token was “red”, MARY would find all the tokens in the text that immediately follow “red”, {“hair”, “curtains”, “as”, …} and randomly choose one of these to be the next word. A sentence generated using the bigram method might look like this:\n\nFace your nose noisily after you saying stuff.\n\nA third method is called the trigram method. This method is very similar to the bigram method, but uses the previous two tokens (instead of the previous one) to decide what the next token will be. A sentence generat- ed using the trigram method might look like this:\n\nBut Harry hardly noticed that six extra chairs.”\n\nThe last method that MARY can use to generate sentences is called the Context Free method. This method starts by taking each sentence in the text and generating a grammar tree, like the one below, for it. S",
   "corpus": {
     "sourceLabel": "Fan Fiction",
-    "targetLabel": "English / Gloss",
+    "targetLabel": "Translation",
     "entries": [
       {
         "id": "r-1",
-        "source": "i.",
-        "target": "j."
+        "source": "NP",
+        "target": "VP",
+        "note": "."
       },
       {
         "id": "r-2",
-        "source": "k.",
-        "target": "l."
+        "source": "it",
+        "target": "to",
+        "note": "PRP"
       }
     ]
   },
   "tasks": [
     {
       "id": "t1",
-      "label": "1",
-      "prompt": "Solve the tasks in the Official Problem PDF and record your rules and translations here."
+      "label": "H1",
+      "prompt": "Below is a collection of sentences. Two of them are real sentences from the Harry Potter series. The rest were generated using one of the methods above; each method generated at least two sentences. Write either “u” for unigram, “b” for bigram, “t” for trigram, or “c” for context-free to indicate the method that most likely generated that sentence, or if you think the sentence was not automatically generated, write “r” for real."
+    },
+    {
+      "id": "t2",
+      "label": "H1.a",
+      "prompt": "Headmaster uninjured could that was Malfoy that badges"
+    },
+    {
+      "id": "t3",
+      "label": "H1.b",
+      "prompt": "He bent over top of the water blushing furiously."
+    },
+    {
+      "id": "t4",
+      "label": "H1.c",
+      "prompt": "There were crouching in your bedroom."
+    },
+    {
+      "id": "t5",
+      "label": "H1.d",
+      "prompt": "He lived about a hundred wizards were closing."
+    },
+    {
+      "id": "t6",
+      "label": "H1.e",
+      "prompt": "Ron spooned iron bolts, keyholes, and a heavy wooden breadboard on to her"
+    },
+    {
+      "id": "t7",
+      "label": "H1.e",
+      "prompt": "back and picked up a fistful."
+    },
+    {
+      "id": "t8",
+      "label": "H1.f",
+      "prompt": "\"What?\" said Harry."
+    },
+    {
+      "id": "t9",
+      "label": "H1.g",
+      "prompt": "‘Sorry!’ he said,\" said Mr. Malfoy's eyes."
+    },
+    {
+      "id": "t10",
+      "label": "H1.h",
+      "prompt": "Harry wasn't,\" said Dumbledore went slightly surprised."
+    },
+    {
+      "id": "t11",
+      "label": "H1.i",
+      "prompt": "years beginning at to annoyance spider!\" just months Harry"
+    },
+    {
+      "id": "t12",
+      "label": "H1.j",
+      "prompt": "You might have been an impostor."
+    },
+    {
+      "id": "t13",
+      "label": "H1.k",
+      "prompt": "They'll be the first to rise up in the Invisibility Cloak on,\" said Professor Flitwick pressed a box into his bag."
+    },
+    {
+      "id": "t14",
+      "label": "H1.l",
+      "prompt": "The broom gave them an enormous wink."
     }
   ],
+  "round": "Problems",
+  "problem_number": "8",
   "pdf_url": "https://olimpicos.net/files/naclo/NACLO_2016_1_Q8.pdf",
   "solution_pdf_url": "https://olimpicos.net/files/naclo/NACLO_2016_1_S8.pdf"
 }

@@ -1,0 +1,198 @@
+{
+  "id": "uklo-archive-2016-r1-x10-nung",
+  "title": "Nung",
+  "olympiad": "UKLO",
+  "year": 2016,
+  "language": "Nung",
+  "type": "rosetta",
+  "difficulty": "Advanced",
+  "source_url": "https://www.uklo.org/past-exam-papers/",
+  "intro": "Problem 10. Don’t sell the house! (25 marks) This problem involves the Nung language which is spoken by about a million people in northeastern Vietnam. In this problem, the Nùng Phạn Slinh variety of Nung will be used. The marks above vowels indicate tone and the length of the vowel, and đ and sl are single consonants. You do not need to know how to pronounce Nung in order to solve the problem, but you do need to know that word order is fixed: there is only one way to properly order the words in a sentence to give the meaning indicated.\n\nThe table contains a list of sentences and their English translations.\n\nnow. previously?\n\nLanguage family: Kra-Dai | Author: Alex Wade | UKLO official level/mean score: Advanced_ [46%]",
+  "corpus": {
+    "sourceLabel": "Nung",
+    "targetLabel": "English / Gloss",
+    "entries": [
+      {
+        "id": "r-1",
+        "source": "1. Cáu ca vử hn nhahng kíhn.",
+        "target": "I was about to continue to eat it."
+      },
+      {
+        "id": "r-2",
+        "source": "2. Cáu cháhn slờ ng páy mi?",
+        "target": "Do I truly want to go?"
+      },
+      {
+        "id": "r-3",
+        "source": "3. Cáu mi slày kíhn.",
+        "target": "I don’t have to eat it."
+      },
+      {
+        "id": "r-4",
+        "source": "4. Cáu ngám hẻht pehn tế.",
+        "target": "I did it like that just now."
+      },
+      {
+        "id": "r-5",
+        "source": "5. Cáu tan đohc hảhn mưhng.",
+        "target": "I only saw you."
+      },
+      {
+        "id": "r-6",
+        "source": "6. Cáu vử hn nhahng bô sạhm tảhng hẻht hơn.",
+        "target": "I also continue to build the house alone."
+      },
+      {
+        "id": "r-7",
+        "source": "7. Da kíhn!",
+        "target": "Don’t eat it!"
+      },
+      {
+        "id": "r-8",
+        "source": "8. Da khải hơn!",
+        "target": "Don’t sell the house!"
+      },
+      {
+        "id": "r-9",
+        "source": "9. Mưhn chớ ng ca cháhn fải khải.",
+        "target": "Then she truly was about to have to sell it."
+      },
+      {
+        "id": "r-10",
+        "source": "10. Mưhn mi cháhn đày non.",
+        "target": "She truly can’t sleep."
+      },
+      {
+        "id": "r-11",
+        "source": "11. Mưhn náhc-thày chớ ng bô sạhm kíhn.",
+        "target": "Then she also just previously ate it."
+      },
+      {
+        "id": "r-12",
+        "source": "12. Mưhng náhc-thày slờ ng tảhng páy.",
+        "target": "You wanted to go alone just previously."
+      },
+      {
+        "id": "r-13",
+        "source": "17.",
+        "target": "I wasn’t about to eat it just previously."
+      },
+      {
+        "id": "r-14",
+        "source": "18.",
+        "target": "She didn’t have to eat it alone like that just"
+      },
+      {
+        "id": "r-15",
+        "source": "19.",
+        "target": "The house truly can’t eat you."
+      },
+      {
+        "id": "r-16",
+        "source": "20.",
+        "target": "Then were you also about to go just"
+      }
+    ]
+  },
+  "tasks": [
+    {
+      "id": "t1",
+      "label": "10.1",
+      "prompt": "Write the missing translations in the table in the answer paper."
+    },
+    {
+      "id": "t2",
+      "label": "10.2.",
+      "prompt": "Explain as clearly and concisely as you can the main features of Nung that you discovered and how you discovered them. [Your answer to this question will only be marked if your script is shortlisted.]"
+    },
+    {
+      "id": "t3",
+      "label": "10.2..10.",
+      "prompt": "Don’t sell the house! (25 marks) 10.1. Nung English"
+    },
+    {
+      "id": "t4",
+      "label": "10.2..17",
+      "prompt": "13."
+    },
+    {
+      "id": "t5",
+      "label": "10.2..18",
+      "prompt": "14."
+    },
+    {
+      "id": "t6",
+      "label": "10.2..19",
+      "prompt": "15."
+    },
+    {
+      "id": "t7",
+      "label": "10.2..20",
+      "prompt": "16."
+    },
+    {
+      "id": "t8",
+      "label": "10.2",
+      "prompt": "Explain as clearly and concisely as you can the main features of Nung that you discovered and"
+    },
+    {
+      "id": "t9",
+      "label": "9",
+      "prompt": "how you discovered them. If your answer runs over to an extra sheet, please write your name on the sheet and tick here:"
+    },
+    {
+      "id": "t10",
+      "label": "10.2..17",
+      "prompt": "Cáu náhc-thà y ca mi ki ́hn. (5)"
+    },
+    {
+      "id": "t11",
+      "label": "10.2..13",
+      "prompt": "I can truly sleep."
+    },
+    {
+      "id": "t12",
+      "label": "10.2..18",
+      "prompt": "Mưhn ngám mi slày tảhng kíhn pehn tế. (8)"
+    },
+    {
+      "id": "t13",
+      "label": "10.2..14",
+      "prompt": "Don’t go (to/and) sleep!"
+    },
+    {
+      "id": "t14",
+      "label": "10.2..19",
+      "prompt": "Hơn mi cháhn đày kíhn mưhng. (6)"
+    },
+    {
+      "id": "t15",
+      "label": "10.2..15",
+      "prompt": "Is she also unwilling to build the house?"
+    },
+    {
+      "id": "t16",
+      "label": "10.2..20",
+      "prompt": "Mưhng náhc-thày chớ ng ca bô sạhm páy"
+    },
+    {
+      "id": "t17",
+      "label": "10.2..16",
+      "prompt": "She also went home/to the house just now."
+    },
+    {
+      "id": "t18",
+      "label": "19",
+      "prompt": "mi? (8)"
+    },
+    {
+      "id": "t19",
+      "label": "10.2",
+      "prompt": "Open-ended analysis of Nung. (Don’t try to mark this!) Scoring: Question 10.1 (max = 35)  One point for each correct Nung word. (Maximums per sentence are shown, so max = 27.) o In Nung, the order of words is crucial so a word is wrong if it is in the wrong position. So:  B A where A B is correct: only one word is correct  A Z where A B ...Z is correct: both words are correct  accept correct words so as to maximize the score. o But accept Nung misspellings."
+    }
+  ],
+  "round": "R1 · Advanced",
+  "problem_number": "x10",
+  "pdf_url": "https://www.uklo.org/wp-content/uploads/2022/05/2016_10.-Nung.pdf",
+  "solution_pdf_url": "https://www.uklo.org/wp-content/uploads/2022/05/2016_10.-Nung.pdf"
+}

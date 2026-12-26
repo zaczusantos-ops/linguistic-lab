@@ -1,0 +1,143 @@
+{
+  "id": "uklo-archive-2012-r2-2-luiseno",
+  "title": "Luiseno",
+  "olympiad": "UKLO",
+  "year": 2012,
+  "language": "Luiseño",
+  "type": "rosetta",
+  "difficulty": "Olympiad",
+  "source_url": "https://www.uklo.org/past-exam-papers/",
+  "intro": "UKLO Round 2 2012 Luiseño is a Uto-Aztecan language spoken in southern California. Although it has only about 30 or 40 native speakers now, there is an active campaign to teach it to children. It has no standard written form, and is not widely used in writing except in schools. One way to represent it is to use the International Phonetic Alphabet, as in the following examples; by convention, IPA symbols are enclosed in square brackets. The pronunciations don’t matter for the problem, but you may like to know that: [ʔ] is a glottal stop, the sound in the middle of uh-oh. [q] is like a k but made further back in the mouth. [ʃ] is a “sh” sound as in shout [j] is a “y” sound as in yellow. [ʂ] is like an “s”, but made with the tongue-tip curled back. [x] is a “ch” sound roughly as in Irish deich, or Scots loch, or German Bach. [ŋ] is the nasal “ng” sound in singer.\n\nLanguage family: Uto-Aztecan | Author: Ronald Langacker (via Dick Hudson) | UKLO official level/mean score: Round 2 [97%]",
+  "corpus": {
+    "sourceLabel": "Luiseño",
+    "targetLabel": "English / Gloss",
+    "entries": [
+      {
+        "id": "r-1",
+        "source": "[nawitmalqajwukalaqpoki:k]",
+        "target": "The girl does not walk home."
+      },
+      {
+        "id": "r-2",
+        "source": "[jaʔaʃpolo:v]",
+        "target": "The man is good."
+      },
+      {
+        "id": "r-3",
+        "source": "[hu:ʔunikatqajtʃipomkat]",
+        "target": "The teacher is not a liar."
+      },
+      {
+        "id": "r-4",
+        "source": "[haxʂuxetʃiqʂuŋa:li]",
+        "target": "Who hits the woman?"
+      },
+      {
+        "id": "r-5",
+        "source": "[jaʔaʃwukalaq]",
+        "target": "The man walks."
+      },
+      {
+        "id": "r-6",
+        "source": "[to:wqʂuʂuŋa:lihu:ʔunikat]",
+        "target": "Does the teacher see the woman?"
+      },
+      {
+        "id": "r-7",
+        "source": "[ʔiviʂuŋa:lnona:jixetʃiq]",
+        "target": "This woman hits my father."
+      },
+      {
+        "id": "r-8",
+        "source": "[nona:jiʂuxetʃiqʔiviʂuŋa:l]",
+        "target": "Does this woman hit my father?"
+      },
+      {
+        "id": "r-9",
+        "source": "[ʔiviʂuŋa:lxetʃiqnona:ji]",
+        "target": "This woman hits my father."
+      },
+      {
+        "id": "r-10",
+        "source": "[hu:ʔunikattʃipomkat]",
+        "target": "The teacher is a liar."
+      },
+      {
+        "id": "r-11",
+        "source": "[ʔivihu:ʔunikatnona:jito:wq]",
+        "target": "This teacher sees my father."
+      },
+      {
+        "id": "r-12",
+        "source": "[hu:ʔunikatʂuto:wqʂuŋa:li]",
+        "target": "Does the teacher see the woman?"
+      }
+    ]
+  },
+  "tasks": [
+    {
+      "id": "t1",
+      "label": "Q2",
+      "prompt": "1. Translate the following into English."
+    },
+    {
+      "id": "t2",
+      "label": "Q2.a",
+      "prompt": "[jaʔaʃwukalaqpoki:k]"
+    },
+    {
+      "id": "t3",
+      "label": "Q2.b",
+      "prompt": "[xetʃiqʂuʂuŋa:lnona:ji]"
+    },
+    {
+      "id": "t4",
+      "label": "Q2.c",
+      "prompt": "[haxʂuqajtʃipomkat]"
+    },
+    {
+      "id": "t5",
+      "label": "Q2.d",
+      "prompt": "[ʂuŋa:liʂuto:wqhu:ʔunikat]"
+    },
+    {
+      "id": "t6",
+      "label": "Q2",
+      "prompt": "2. Translate the following into Luiseño."
+    },
+    {
+      "id": "t7",
+      "label": "Q2.e",
+      "prompt": "Is the teacher a liar?"
+    },
+    {
+      "id": "t8",
+      "label": "Q2.f",
+      "prompt": "The teacher sees the woman."
+    },
+    {
+      "id": "t9",
+      "label": "Q2.g",
+      "prompt": "This girl does not see my father."
+    },
+    {
+      "id": "t10",
+      "label": "Q2.h",
+      "prompt": "Who is good?"
+    },
+    {
+      "id": "t11",
+      "label": "Q2",
+      "prompt": "Who is good? a b c d e f g h"
+    },
+    {
+      "id": "t12",
+      "label": "Q2",
+      "prompt": "Who is good? • Accept either ‘the’ or ‘a’ in a-d. • Accept any order in e-h. a The man walks home. 3 b Does the woman hit my father? Or: Does my father hit the woman? 3 c Who is not a liar? 3 d Does the teacher see the woman? Or: Does the woman see the teacher? 3 e [hu:ʔunikat ʂu tʃipomkat] 3"
+    }
+  ],
+  "round": "R2 · Round 2",
+  "problem_number": "2",
+  "pdf_url": "https://www.uklo.org/wp-content/uploads/2022/09/2012r2.2-Luiseno.pdf",
+  "solution_pdf_url": "https://www.uklo.org/wp-content/uploads/2022/09/2012r2.2-Luiseno.pdf"
+}

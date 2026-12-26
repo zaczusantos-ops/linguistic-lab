@@ -7,8 +7,6 @@
   "type": "rosetta",
   "difficulty": "Intermediate",
   "source_url": "https://olimpicos.net/hklo/#2020",
-  "round": "Problems",
-  "problem_number": "4",
   "intro": "Individual Contest Problems\n\nProblem 4 (25 points). Thai\n\nHere are some words in Thai4 that were loaned from English written in the Thai script, as well as the English words they were loaned from, both in arbitrary order:",
   "corpus": {
     "sourceLabel": "Thai",
@@ -75,19 +73,61 @@
     {
       "id": "t3",
       "label": "19",
-      "prompt": "ฟรี                   22.   พาสปอร์ ต                    25.    บาสเก็ตบอล                       27.    รักบี้"
+      "prompt": "ฟรี"
     },
     {
       "id": "t4",
-      "label": "20",
-      "prompt": "แท็กซี่            23.   แบดมินตัน                    26.    อินโดนีเซีย                      28.    โกโก้"
+      "label": "22",
+      "prompt": "พาสปอร์ ต"
     },
     {
       "id": "t5",
+      "label": "25",
+      "prompt": "บาสเก็ตบอล"
+    },
+    {
+      "id": "t6",
+      "label": "27",
+      "prompt": "รักบี้"
+    },
+    {
+      "id": "t7",
+      "label": "20",
+      "prompt": "แท็กซี่"
+    },
+    {
+      "id": "t8",
+      "label": "23",
+      "prompt": "แบดมินตัน"
+    },
+    {
+      "id": "t9",
+      "label": "26",
+      "prompt": "อินโดนีเซีย"
+    },
+    {
+      "id": "t10",
+      "label": "28",
+      "prompt": "โกโก้"
+    },
+    {
+      "id": "t11",
       "label": "21",
-      "prompt": "ปาร์ ตี้           24.   เค็ก (!) No additional explanation besides the answers is required, nor will be marked. —Pengye Yang, Tung-Le Pan Editors: Xuefeng Gao†, Chu-Ren Huang (editor-in-chief), Xin Luo, Vlad A. Neacșu, Tung-Le Pan, Yin Zhong. Good Luck! This year’s HKLO problem set is dedicated to the memory of Xuefeng Gao 4 Thai (historically: Siamese) is the official language of Thailand and the first language of the Central Thai people. It is a member of the"
+      "prompt": "ปาร์ ตี้"
+    },
+    {
+      "id": "t12",
+      "label": "24",
+      "prompt": "เค็ก"
+    },
+    {
+      "id": "t13",
+      "label": "13",
+      "prompt": "(!) No additional explanation besides the answers is required, nor will be marked."
     }
   ],
+  "round": "Problems",
+  "problem_number": "4",
   "pdf_url": "https://olimpicos.net/files/hklo/HKLO_2020_Q4.pdf",
   "solution_pdf_url": "https://olimpicos.net/files/hklo/HKLO_2020_S4.pdf"
 }

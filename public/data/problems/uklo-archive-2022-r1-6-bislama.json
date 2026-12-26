@@ -1,0 +1,28 @@
+{
+  "id": "uklo-archive-2022-r1-6-bislama",
+  "title": "Bislama",
+  "olympiad": "UKLO",
+  "year": 2022,
+  "language": "Bislama",
+  "type": "kibuzi",
+  "difficulty": "Advanced",
+  "source_url": "https://www.uklo.org/past-exam-papers/",
+  "intro": "UKLO 2022 (R1 · Intermediate, Advanced) — Bislama.\n\nLanguage family: Creole, English-based | Author: Michael Salter | UKLO official level/mean score: Intermediate / Advanced [50% // 52%]\n\nThe original PDF for this archival problem uses scanned imagery or non-Unicode font encoding. Use the Problem PDF button above to inspect the original sheet while recording your glossary, rules, and answers here.",
+  "corpus": {
+    "sourceLabel": "Bislama",
+    "targetLabel": "Translations (Scrambled)",
+    "sourceItems": [],
+    "targetItems": []
+  },
+  "tasks": [
+    {
+      "id": "t1",
+      "label": "1",
+      "prompt": "Refer to the archival Problem PDF (Bislama) and enter your full translation, correspondence, or rules here."
+    }
+  ],
+  "round": "R1 · Intermediate, Advanced",
+  "problem_number": "6",
+  "pdf_url": "https://www.uklo.org/wp-content/uploads/2022/08/6_UKLO-2022-Bislama_Back-And-Forth-In-Bislama_-Complete-Script.zip",
+  "solution_pdf_url": "https://www.uklo.org/wp-content/uploads/2022/08/6_UKLO-2022-Bislama_Back-And-Forth-In-Bislama_-Complete-Script.zip"
+}

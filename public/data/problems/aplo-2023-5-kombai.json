@@ -7,9 +7,7 @@
   "type": "rosetta",
   "difficulty": "Advanced",
   "source_url": "https://olimpicos.net/aplo/#2023",
-  "round": "Problems",
-  "problem_number": "5",
-  "intro": "Problem 5 (20 points). Here are some sentences in Kombai and their English translations. For most sentences, an example is provided between square brackets to clarify the context in which the sentence could be used:\n\nHis uncle's friends are usually in the jungle [having tea]. Is my father there [sleeping in his bed]? My wife’s snake is in the tree [resting on a branch]. Is the father's wife there [ill in hospital]? My uncles are in the bird jungle [hunting pigs]. Is his dog there [barking up a tree]? The tree snakes are in the house [crawling around]. Are the house dogs there [standing at the gate]?",
+  "intro": "Problem 5 (20 points). Here are some sentences in Kombai and their English translations. For most sentences, an example is provided between square brackets to clarify the context in which the sentence could be used:\n\nHis uncle's friends are usually in the jungle [having tea]. Is my father there [sleeping in his bed]? My wife’s snake is in the tree [resting on a branch]. Is the father's wife there [ill in hospital]? My uncles are in the bird jungle [hunting pigs]. Is his dog there [barking up a tree]? The tree snakes are in the house [crawling around]. Are the house dogs there [standing at the gate]? Is his father’s bird in the water [bathing itself]? The yam worm is in the house [on the floor].",
   "corpus": {
     "sourceLabel": "Kombai",
     "targetLabel": "English / Gloss",
@@ -155,9 +153,11 @@
     {
       "id": "t13",
       "label": "24",
-      "prompt": "Is my dog usually in the jungle [running around]? △ !   Kombai is a Greater Awyu language of the Trans-New Guinea family. It is spoken by approx. 6000 speakers in South Papua Province, Indonesia. A yam is a root vegetable. kh, gw and y are consonants. ü is pronounced like i but with rounded lips. — Farhan Ishraq, Jerome Jochems (consultant: Lourens de Vries) Editor-in-Chief: •   Vlad A. Neacșu Editors: • Gustavo Baracat                               • Tamila Krashtan"
+      "prompt": "Is my dog usually in the jungle [running around]?"
     }
   ],
+  "round": "Problems",
+  "problem_number": "5",
   "pdf_url": "https://olimpicos.net/files/aplo/APLO_2023_Q5.pdf",
   "solution_pdf_url": "https://olimpicos.net/files/aplo/APLO_2023_S5.pdf"
 }

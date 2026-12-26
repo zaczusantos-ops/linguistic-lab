@@ -4,105 +4,282 @@
   "olympiad": "UKLO",
   "year": 2019,
   "language": "Polish",
-  "type": "rosetta",
+  "type": "phonology",
   "difficulty": "Intermediate",
   "source_url": "https://olimpicos.net/uklo/#2019",
-  "round": "Problems",
-  "problem_number": "3",
-  "intro": "The UK Linguistics Olympiad 2019 Round 2\n\nProblem 3. Polish your Polish! (10 marks) Polish is a West Slavic language spoken by about 50 million people in Poland, some bordering regions and in the Polish diaspora. The table on this page shows some Polish masculine nouns and adjectives in singular and plural. Note that sz, rz, cz, dz, ń, and ł are consonants and that ą, ó, and y are vowels. The UK Linguistics Olympiad 2019 Round 2 Q.3.1. The Polish word darmozjad means \"a loafer,\" or a person who lives on others' expense. You might expect the plural to be darmozjadzi. However, the plural is actually darmozjady.",
+  "intro": "Problem 3. Polish your Polish! (10 marks) Polish is a West Slavic language spoken by about 50 million people in Poland, some bordering regions and in the Polish diaspora. The table on this page shows some Polish masculine nouns and adjectives in singular and plural. Note that sz, rz, cz, dz, ń, and ł are consonants and that ą, ó, and y are vowels.",
   "corpus": {
-    "sourceLabel": "Polish",
-    "targetLabel": "English / Gloss",
+    "formALabel": "Form A",
+    "formBLabel": "Form B",
     "entries": [
       {
-        "id": "r-1",
-        "source": "a. kalendar [should be",
-        "target": "calendar"
+        "id": "p-1",
+        "formA": "singular",
+        "formB": "plural",
+        "gloss": "meaning"
       },
       {
-        "id": "r-2",
-        "source": "i. chybki pilot",
-        "target": "swift pilot"
+        "id": "p-2",
+        "formA": "adwokat",
+        "formB": "adwokaci",
+        "gloss": "advocate (a person who supports a cause)"
       },
       {
-        "id": "r-3",
-        "source": "b. jarski kapelusz",
-        "target": "vegetarian hat"
+        "id": "p-3",
+        "formA": "ambaras",
+        "formB": "ambarasy",
+        "gloss": "problem"
       },
       {
-        "id": "r-4",
-        "source": "j. czepek",
-        "target": "bonnet"
+        "id": "p-4",
+        "formA": "autor",
+        "formB": "autorzy",
+        "gloss": "author"
       },
       {
-        "id": "r-5",
-        "source": "c. łotr",
-        "target": "villain"
+        "id": "p-5",
+        "formA": "biedny napis",
+        "formB": "biedne napisy",
+        "gloss": "poor subtitle"
       },
       {
-        "id": "r-6",
-        "source": "k. grzejnik",
-        "target": "heater"
+        "id": "p-6",
+        "formA": "blady indyk",
+        "formB": "blade indyki",
+        "gloss": "pale turkey"
       },
       {
-        "id": "r-7",
-        "source": "d. robotnik",
-        "target": "worker"
+        "id": "p-7",
+        "formA": "blady optymista",
+        "formB": "bladzi optymiści",
+        "gloss": "pale optimist (with a positive outlook)"
       },
       {
-        "id": "r-8",
-        "source": "l. rudy grób",
-        "target": "red tomb"
+        "id": "p-8",
+        "formA": "błotnisty artysta",
+        "formB": "błotniści artyści",
+        "gloss": "muddy artist"
       },
       {
-        "id": "r-9",
-        "source": "e. chorowity chirurg",
-        "target": "sickly surgeon"
+        "id": "p-9",
+        "formA": "chiński antropolog",
+        "formB": "chińscy antropolodzy",
+        "gloss": "Chinese anthropologist"
       },
       {
-        "id": "r-10",
-        "source": "m. szympans",
-        "target": "chimpanzee"
+        "id": "p-10",
+        "formA": "cienki gnat",
+        "formB": "cienkie gnaty",
+        "gloss": "weak bone"
       },
       {
-        "id": "r-11",
-        "source": "f. partner",
-        "target": "partner"
+        "id": "p-11",
+        "formA": "dochód",
+        "formB": "dochody",
+        "gloss": "income"
       },
       {
-        "id": "r-12",
-        "source": "n. pan",
-        "target": "lord"
+        "id": "p-12",
+        "formA": "drobniuśki granat",
+        "formB": "drobniuśkie granaty",
+        "gloss": "tiny pomegranate"
       },
       {
-        "id": "r-13",
-        "source": "g. zwalisty golfista",
-        "target": "stocky golfer"
+        "id": "p-13",
+        "formA": "dystrybutor",
+        "formB": "dystrybutorzy",
+        "gloss": "distributor"
       },
       {
-        "id": "r-14",
-        "source": "o. zalążek",
-        "target": "seed"
+        "id": "p-14",
+        "formA": "egipski adwersarz",
+        "formB": "egipscy adwersarze",
+        "gloss": "Egyptian soothsayer (fortune teller)"
       },
       {
-        "id": "r-15",
-        "source": "h. zachodnioeuropejski",
-        "target": "Western European"
+        "id": "p-15",
+        "formA": "emir",
+        "formB": "emirowie",
+        "gloss": "emir (the ruler of a Muslim country)"
       },
       {
-        "id": "r-16",
-        "source": "akordeonista",
-        "target": "accordionist"
+        "id": "p-16",
+        "formA": "kacyk",
+        "formB": "kacykowie",
+        "gloss": "cacique (the chief of an indigenous tribe)"
+      },
+      {
+        "id": "p-17",
+        "formA": "kardynał",
+        "formB": "kardynałowie",
+        "gloss": "cardinal (official in the Church)"
+      },
+      {
+        "id": "p-18",
+        "formA": "kardynał",
+        "formB": "kardynały",
+        "gloss": "cardinal (the bird)"
+      },
+      {
+        "id": "p-19",
+        "formA": "kolega",
+        "formB": "koledzy",
+        "gloss": "colleague"
+      },
+      {
+        "id": "p-20",
+        "formA": "nijaki zasób",
+        "formB": "nijakie zasoby",
+        "gloss": "unremarkable resource"
+      },
+      {
+        "id": "p-21",
+        "formA": "notariusz",
+        "formB": "notariusze",
+        "gloss": "notary (who certifies legal documents)"
+      },
+      {
+        "id": "p-22",
+        "formA": "objazd",
+        "formB": "objazdy",
+        "gloss": "detour"
+      },
+      {
+        "id": "p-23",
+        "formA": "obojczyk",
+        "formB": "obojczyki",
+        "gloss": "collarbone"
+      },
+      {
+        "id": "p-24",
+        "formA": "odcinek",
+        "formB": "odcinki",
+        "gloss": "episode (of a TV show)"
+      },
+      {
+        "id": "p-25",
+        "formA": "pancerz",
+        "formB": "pancerze",
+        "gloss": "armor"
+      },
+      {
+        "id": "p-26",
+        "formA": "Polak",
+        "formB": "Polacy",
+        "gloss": "Pole (someone from Poland)"
+      },
+      {
+        "id": "p-27",
+        "formA": "szacunek",
+        "formB": "szacunki",
+        "gloss": "respect"
       }
     ]
   },
   "tasks": [
     {
       "id": "t1",
-      "label": "1",
-      "prompt": "Solve the tasks in the Official Problem PDF and record your rules and translations here."
+      "label": "Q.3.1",
+      "prompt": "The Polish word darmozjad means \"a loafer,\" or a person who lives on others' expense. You might expect the plural to be darmozjadzi. However, the plural is actually darmozjady."
+    },
+    {
+      "id": "t2",
+      "label": "2",
+      "prompt": "Explain why this is the case in your answer sheets."
+    },
+    {
+      "id": "t3",
+      "label": "Q.3.2",
+      "prompt": "The noun wielkolud ('giant') has two plurals. What are they, and when would each be used?"
+    },
+    {
+      "id": "t4",
+      "label": "Q.3.3",
+      "prompt": "Give the plural forms of the following phrases."
+    },
+    {
+      "id": "t5",
+      "label": "Q.3.3.a",
+      "prompt": "kalendar [should be          calendar"
+    },
+    {
+      "id": "t6",
+      "label": "Q.3.3.i",
+      "prompt": "chybki pilot    swift pilot"
+    },
+    {
+      "id": "t7",
+      "label": "7",
+      "prompt": "kalendarz]"
+    },
+    {
+      "id": "t8",
+      "label": "Q.3.3.b",
+      "prompt": "jarski kapelusz              vegetarian hat"
+    },
+    {
+      "id": "t9",
+      "label": "Q.3.3.j",
+      "prompt": "czepek          bonnet"
+    },
+    {
+      "id": "t10",
+      "label": "Q.3.3.c",
+      "prompt": "łotr                         villain"
+    },
+    {
+      "id": "t11",
+      "label": "Q.3.3.k",
+      "prompt": "grzejnik        heater"
+    },
+    {
+      "id": "t12",
+      "label": "Q.3.3.d",
+      "prompt": "robotnik                     worker"
+    },
+    {
+      "id": "t13",
+      "label": "Q.3.3.l",
+      "prompt": "rudy grób       red tomb"
+    },
+    {
+      "id": "t14",
+      "label": "Q.3.3.e",
+      "prompt": "chorowity chirurg            sickly surgeon"
+    },
+    {
+      "id": "t15",
+      "label": "Q.3.3.m",
+      "prompt": "szympans        chimpanzee"
+    },
+    {
+      "id": "t16",
+      "label": "Q.3.3.f",
+      "prompt": "partner                      partner"
+    },
+    {
+      "id": "t17",
+      "label": "Q.3.3.n",
+      "prompt": "pan             lord"
+    },
+    {
+      "id": "t18",
+      "label": "Q.3.3.g",
+      "prompt": "zwalisty golfista            stocky golfer"
+    },
+    {
+      "id": "t19",
+      "label": "Q.3.3.o",
+      "prompt": "zalążek         seed"
+    },
+    {
+      "id": "t20",
+      "label": "Q.3.3.h",
+      "prompt": "zachodnioeuropejski Western European akordeonista accordionist"
     }
   ],
+  "round": "Problems",
+  "problem_number": "3",
   "pdf_url": "https://olimpicos.net/files/uklo/UKLO_2019_2_Q3.pdf",
   "solution_pdf_url": "https://olimpicos.net/files/uklo/UKLO_2019_2_S3.pdf"
 }

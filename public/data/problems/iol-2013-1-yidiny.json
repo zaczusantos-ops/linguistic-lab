@@ -7,9 +7,7 @@
   "type": "rosetta",
   "difficulty": "Olympiad",
   "source_url": "https://olimpicos.net/iol/#2013",
-  "round": "Individual Contest",
-  "problem_number": "1",
-  "intro": "Your answers must be well-argumented. Even a perfectly correct answer will be given a low score unless accompanied by an explanation.\n\nProblem #1 (20 points). Here are some words in Yidiny and their English translations: The mark “:” indicates that the preceding vowel is long.",
+  "intro": "low score unless accompanied by an explanation.\n\nProblem #1 (20 points). Here are some words in Yidiny and their English translations: The mark “:” indicates that the preceding vowel is long. (a) Mark the long vowels (if any): (b) Mark the long vowels (if any) and translate into English: baman, buñabi, maéurmuéay, muéamni.",
   "corpus": {
     "sourceLabel": "Yidiny",
     "targetLabel": "English / Gloss",
@@ -123,41 +121,23 @@
         "id": "r-22",
         "source": "mugaóumu",
         "target": "from a ﬁshing net"
+      },
+      {
+        "id": "r-23",
+        "source": "waNalgu",
+        "target": "for a boomerang"
       }
     ]
   },
   "tasks": [
     {
       "id": "t1",
-      "label": "a",
-      "prompt": "Mark the long vowels (if any): waNalgu        for a boomerang"
-    },
-    {
-      "id": "t2",
-      "label": "b",
-      "prompt": "Mark the long vowels (if any) and translate into English: baman, buñabi, maéurmuéay, muéamni."
-    },
-    {
-      "id": "t3",
       "label": "c",
-      "prompt": "Translate into Yidiny: of a stranger, for a ﬁshing net, father, from a frog, without a man, of a pigeon, tortoise, without a boomerang. △ !   The Yidiny language belongs to the Pama–Nyungan family. It is spoken by approx. 150 people in the state of Queensland, Australia. é, N, ñ, ó are consonants. —Bozhidar Bozhanov, Ivan Derzhanski Individual Contest Problems Problem #2 (20 points). Here are some words in Tundra Yukaghir and their English"
-    },
-    {
-      "id": "t4",
-      "label": "a",
-      "prompt": "Determine the correct correspondences."
-    },
-    {
-      "id": "t5",
-      "label": "b",
-      "prompt": "The word ewce means ‘tip, point’. Translate into English: aarii, aariidoŋoj, ciremedawur, ile, johudewce, legul, saal, saannime, uo. Two of these words have the same meanings as two of the words in the data."
-    },
-    {
-      "id": "t6",
-      "label": "c",
-      "prompt": "The word cuo means ‘iron’. Translate into Yukaghir: iron bird, snoring, tip of knife’s blade, sack for provisions. If you aren’t sure how to translate some word, explain why. △ !    Tundra Yukaghir is the language of a small population in Northeast Siberia. It is only spoken by several dozen mostly aged people, as many Yukaghirs have abandoned it in favour of Russian or one of the languages of their more numerous neighbours, who are often bearers"
+      "prompt": "Translate into Yidiny: of a stranger, for a ﬁshing net, father, from a frog, without a man, of a pigeon, tortoise, without a boomerang."
     }
   ],
+  "round": "Individual Contest",
+  "problem_number": "1",
   "pdf_url": "https://olimpicos.net/files/iol/IOL_2013_Q1-5.pdf",
   "solution_pdf_url": "https://olimpicos.net/files/iol/IOL_2013_S1-5.pdf"
 }

@@ -4,48 +4,94 @@
   "olympiad": "NACLO",
   "year": 2024,
   "language": "Follow the Rules",
-  "type": "phonology",
+  "type": "rosetta",
   "difficulty": "Intermediate",
   "source_url": "https://olimpicos.net/naclo/#2024",
-  "round": "Problems",
-  "problem_number": "18",
-  "intro": "Q4. Explain the structure of the Jakaltek numbering system.\n\nMake sure you record your answers in your Answer Sheets!\n\nLanguages change over time in systematic ways. For example, Old English had many words beginning with the letter f followed by n, which in Modern English has become s. Thus, Old English fnesen became Modern English sneeze. Luckily, the computational linguists at NACLO, IncTM have discovered a machine in their basement which can model these changes. To do so, the machine takes phonological rules as input, which follow the pattern shown below: f → s / #_n This rule means: f becomes s in the following context: after the beginning of the word (#) and before the letter n. Here’s another example of a rule, this time about the plural suffix -s. In earlier forms of English, this",
+  "intro": "Make sure you record your answers in your Answer Sheets!\n\nLanguages change over time in systematic ways. For example, Old English had many words beginning with the letter f followed by n, which in Modern English has become s. Thus, Old English fnesen became Modern English sneeze. Luckily, the computational linguists at NACLO, IncTM have discovered a machine in their basement which can model these changes. To do so, the machine takes phonological rules as input, which follow the pattern shown below: f → s / #_n This rule means: f becomes s in the following context: after the beginning of the word (#) and before the letter n. Here’s another example of a rule, this time about the plural suffix -s. In earlier forms of English, this suffix was always pronounced s: this is still true for many words, like “laps” or “leeks.” However, in words ending with a voiced1 sound (consonant or vowel), this suffix is actually pronounced -z (say, in “bags” or “lambs”). Writing this phenomenon down is a little more complicated, because many consonants can trigger it, so to model this using an algorithm, we must define the concept of features. Each sound can be positive",
   "corpus": {
-    "formALabel": "Form A",
-    "formBLabel": "Form B",
+    "sourceLabel": "Follow the Rules",
+    "targetLabel": "English / Gloss",
     "entries": [
       {
-        "id": "p-1",
-        "formA": "[+Stop, +Voiced] → [+Stop, -Voiced] / _#",
-        "formB": "a.",
-        "gloss": "\"I am relly soked after my jorney to the"
+        "id": "r-1",
+        "source": "+Const: all English consonants",
+        "target": "+Vow: all English vowels or sequences of vowels"
       },
       {
-        "id": "p-2",
-        "formA": "[+Const]{2} → [+Const]{1} / _",
-        "formB": "b.",
-        "gloss": "\"Aggplant fual has truly axcallant anargy"
+        "id": "r-2",
+        "source": "+Stop: p",
+        "target": "b, t"
       },
       {
-        "id": "p-3",
-        "formA": "s → z / #_",
-        "formB": "c.",
-        "gloss": "\"Can you realy believe things were so"
-      },
-      {
-        "id": "p-4",
-        "formA": "deleted.”",
-        "formB": "d.",
-        "gloss": "“I neet to get a new robotic arm! Mine is"
+        "id": "r-3",
+        "source": "d, k",
+        "target": "g"
       }
     ]
   },
   "tasks": [
     {
       "id": "t1",
-      "label": "1",
-      "prompt": "Solve the tasks in the Official Problem PDF and record your rules and translations here."
+      "label": "R1",
+      "prompt": "On your Answer Sheets, indicate the correct correspondences between the rules and the sentences. Dialect Rules Sentences"
+    },
+    {
+      "id": "t2",
+      "label": "R1.1",
+      "prompt": "[+Stop, +Voiced] → [+Stop, -Voiced] / _#"
+    },
+    {
+      "id": "t3",
+      "label": "R1.a",
+      "prompt": "\"I am relly soked after my jorney to the"
+    },
+    {
+      "id": "t4",
+      "label": "4",
+      "prompt": "“All final stops become devoiced.” floting osis.\""
+    },
+    {
+      "id": "t5",
+      "label": "R1.2",
+      "prompt": "[+Const]{2} → [+Const]{1} / _"
+    },
+    {
+      "id": "t6",
+      "label": "R1.b",
+      "prompt": "\"Aggplant fual has truly axcallant anargy"
+    },
+    {
+      "id": "t7",
+      "label": "7",
+      "prompt": "“All doubled consonants become single afficiancy, far battar than an Earthling's consonants.” alactric sockat.\""
+    },
+    {
+      "id": "t8",
+      "label": "R1.3",
+      "prompt": "s → z / #_"
+    },
+    {
+      "id": "t9",
+      "label": "R1.c",
+      "prompt": "\"Can you realy believe things were so"
+    },
+    {
+      "id": "t10",
+      "label": "10",
+      "prompt": "“All s’s at the beginning of a word be- cheap back in 2251? Crazy that carots come z’s.” cost only 5 trilion dolars back then. It'd"
+    },
+    {
+      "id": "t11",
+      "label": "R1.4",
+      "prompt": "[+Vow] → Ø / [+Vow]_ be a masive steal to get it for a quadrilion “All vowels that follow another vowel are now.\" deleted.” d. “I neet to get a new robotic arm! Mine is"
+    },
+    {
+      "id": "t12",
+      "label": "R1.5",
+      "prompt": "e → a"
     }
   ],
+  "round": "Problems",
+  "problem_number": "18",
   "pdf_url": "https://olimpicos.net/files/naclo/NACLO_2024_2_Q9-18.pdf"
 }

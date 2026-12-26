@@ -7,26 +7,20 @@
   "type": "rosetta",
   "difficulty": "Intermediate",
   "source_url": "https://olimpicos.net/plo/#2012",
-  "round": "Problems",
-  "problem_number": "3",
-  "intro": "Problem No. 4 (15 Points):",
+  "intro": "PLO 2012 (Problems) — Coptic Stress.\n\nThe original PDF for this archival problem uses scanned imagery or non-Unicode font encoding. Use the Problem PDF button above to inspect the original sheet while recording your glossary, rules, and answers here.",
   "corpus": {
     "sourceLabel": "Coptic Stress",
-    "targetLabel": "English / Notes",
-    "entries": [
-      {
-        "id": "r-1",
-        "source": "-   S. Malyshev",
-        "target": ""
-      }
-    ]
+    "targetLabel": "English / Gloss",
+    "entries": []
   },
   "tasks": [
     {
       "id": "t1",
       "label": "1",
-      "prompt": "Solve the tasks in the Official Problem PDF and record your rules and translations here."
+      "prompt": "Refer to the archival Problem PDF (Coptic Stress) and enter your full translation, correspondence, or rules here."
     }
   ],
+  "round": "Problems",
+  "problem_number": "3",
   "pdf_url": "https://olimpicos.net/files/plo/PLO_2012_Q3.pdf"
 }

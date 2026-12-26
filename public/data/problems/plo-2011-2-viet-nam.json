@@ -7,8 +7,6 @@
   "type": "rosetta",
   "difficulty": "Intermediate",
   "source_url": "https://olimpicos.net/plo/#2011",
-  "round": "Problems",
-  "problem_number": "2",
   "intro": "Problem No. 2 (10 Points): Vietnamese\n\nConsider the names of some European states written in Vietnamese and their unordered English translations:\n\nÁo, Ba Lan, Bỉ, Ðan Mạch, Hà Lan, Na Uy, Phần Lan, Thụy Ðiển, Thụy Sỹ, Ý.\n\nItaly, Austria, Denmark, Norway, Switzerland, Netherlands, Belgium, Sweden, Finland, Poland.",
   "corpus": {
     "sourceLabel": "Viet Nam",
@@ -18,10 +16,17 @@
   "tasks": [
     {
       "id": "t1",
-      "label": "1",
-      "prompt": "Assignment 1. Match the Vietnamese country names with the corresponding English translations. Assignment 2. What can you say about the origin of the name Hà Lan? Note. â and ê are pronounced as e, y is pronounced as i, đ is pronounced as d, ph is pronounced as f, ch is pronounced similarly to English k as in keep, uy is pronounced similarly to English we or French oui. The diacritic symbols ,́ ,̀ ,̉ ̃ mark specific ways of pronouncing the vowels (so called tones)."
+      "label": "1.",
+      "prompt": "Match the Vietnamese country names with the corresponding English translations."
+    },
+    {
+      "id": "t2",
+      "label": "2.",
+      "prompt": "What can you say about the origin of the name Hà Lan? Note. â and ê are pronounced as e, y is pronounced as i, đ is pronounced as d, ph is pronounced as f, ch is pronounced similarly to English k as in keep, uy is pronounced similarly to English we or French oui. The diacritic symbols ,́ ,̀ ,̉ ̃ mark specific ways of pronouncing the vowels (so called tones). - A. Somin"
     }
   ],
+  "round": "Problems",
+  "problem_number": "2",
   "pdf_url": "https://olimpicos.net/files/plo/PLO_2011_Q2.pdf",
   "solution_pdf_url": "https://olimpicos.net/files/plo/PLO_2011_S2.pdf"
 }

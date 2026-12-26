@@ -4,32 +4,141 @@
   "olympiad": "HKLO",
   "year": 2022,
   "language": "Lutos",
-  "type": "numerals",
+  "type": "kibuzi",
   "difficulty": "Intermediate",
   "source_url": "https://olimpicos.net/hklo/#2022",
-  "round": "Problems",
-  "problem_number": "4",
-  "intro": "Problem 4 (25 points). Here are all the positive multiples of 9 smaller than 100 written out in Lutos, in random order:\n\n(a) Make the correct correspondences. (b) Write the following equations with numbers: (c) Write in Lutos: 16, 20, 39, 46, 100, 363, 477, 800. △ It is spoken by approx. 19,000 people in the Central African Republic and Chad. b’, d’, and ᵐb are consonants; ɛ is a vowel. The language has two tones, but they were not considered in this problem for the sake of simplicity. —Vlad A. Neacșu",
+  "intro": "Problem 4 (25 points). Here are all the positive multiples of 9 smaller than 100 written out in Lutos, in random order:\n\n(a) Make the correct correspondences.",
   "corpus": {
-    "kind": "equations",
-    "entries": [
+    "sourceLabel": "Lutos",
+    "targetLabel": "Translations (Scrambled)",
+    "sourceItems": [
       {
-        "id": "n-1",
-        "expression": "(1)                        ᵐbakad’ɛ × unda d’oi zo mi = ᵐbambo zio"
+        "id": "s-1",
+        "text": "a."
       },
       {
-        "id": "n-2",
-        "expression": "(2) unda so zo d’oi + unda muta zo b’u zo kal b’u = ᵐbambo d’oi zo unda muta"
+        "id": "s-2",
+        "text": "g."
+      },
+      {
+        "id": "s-3",
+        "text": "b."
+      },
+      {
+        "id": "s-4",
+        "text": "h."
+      },
+      {
+        "id": "s-5",
+        "text": "c."
+      },
+      {
+        "id": "s-6",
+        "text": "i."
+      },
+      {
+        "id": "s-7",
+        "text": "d."
+      },
+      {
+        "id": "s-8",
+        "text": "j."
+      },
+      {
+        "id": "s-9",
+        "text": "e."
+      },
+      {
+        "id": "s-10",
+        "text": "k."
+      },
+      {
+        "id": "s-11",
+        "text": "f."
+      }
+    ],
+    "targetItems": [
+      {
+        "id": "t-1",
+        "label": "A",
+        "text": "b’u zo ᵐbakad’ɛ"
+      },
+      {
+        "id": "t-2",
+        "label": "B",
+        "text": "unda so zo b’u"
+      },
+      {
+        "id": "t-3",
+        "label": "C",
+        "text": "kal b’u"
+      },
+      {
+        "id": "t-4",
+        "label": "D",
+        "text": "unda so zo b’u zo kal b’u"
+      },
+      {
+        "id": "t-5",
+        "label": "E",
+        "text": "unda d’oi zo b’u zo mi zo d’oi"
+      },
+      {
+        "id": "t-6",
+        "label": "F",
+        "text": "unda so zo d’oi"
+      },
+      {
+        "id": "t-7",
+        "label": "G",
+        "text": "unda d’oi zo kal ᵐbakad’ɛ"
+      },
+      {
+        "id": "t-8",
+        "label": "H",
+        "text": "unda zio zo b’u zo so"
+      },
+      {
+        "id": "t-9",
+        "label": "I",
+        "text": "unda muta zo b’u zo zio"
+      },
+      {
+        "id": "t-10",
+        "label": "J",
+        "text": "unda zio zo mi"
+      },
+      {
+        "id": "t-11",
+        "label": "K",
+        "text": "unda muta zo muta"
       }
     ]
   },
   "tasks": [
     {
       "id": "t1",
+      "label": "b",
+      "prompt": "Write the following equations with numbers:"
+    },
+    {
+      "id": "t2",
       "label": "1",
-      "prompt": "Solve the tasks in the Official Problem PDF and record your rules and translations here."
+      "prompt": "ᵐbakad’ɛ × unda d’oi zo mi = ᵐbambo zio"
+    },
+    {
+      "id": "t3",
+      "label": "2",
+      "prompt": "unda so zo d’oi + unda muta zo b’u zo kal b’u = ᵐbambo d’oi zo unda muta"
+    },
+    {
+      "id": "t4",
+      "label": "2.c",
+      "prompt": "Write in Lutos: 16, 20, 39, 46, 100, 363, 477, 800."
     }
   ],
+  "round": "Problems",
+  "problem_number": "4",
   "pdf_url": "https://olimpicos.net/files/hklo/HKLO_2022_Q4.pdf",
   "solution_pdf_url": "https://olimpicos.net/files/hklo/HKLO_2022_S4.pdf"
 }

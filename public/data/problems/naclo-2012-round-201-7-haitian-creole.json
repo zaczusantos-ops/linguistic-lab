@@ -7,157 +7,130 @@
   "type": "rosetta",
   "difficulty": "Intermediate",
   "source_url": "https://olimpicos.net/naclo/#2012",
-  "round": "Problems",
-  "problem_number": "7",
-  "intro": "[25 points] Haitian Creole is a language spoken by 10 million people in Haiti. It is based on French and some African lan- guages. The combinations an, en, and on denote nasal vowels (partially produced through the nose). The table below gives you nouns in Haitian Creole with definite articles and the corresponding English transla- tions: (Continued on Next Page) Complete the tables below. If more than one answer is possible, pick the singular one. Note that the two columns are aligned (“lalin” means “moon”). To get credit, please use the same formatting as in the previous table, that is the Creole column should contain a noun followed by an article whereas the English column should contain an article followed by a noun. You need to add the missing four Creole nouns, twelve Creole articles, and two English nouns. l a   l   i   n                                        t h e        m o o n",
+  "intro": "[25 points] Haitian Creole is a language spoken by 10 million people in Haiti. It is based on French and some African lan- guages. The combinations an, en, and on denote nasal vowels (partially produced through the nose). The table below gives you nouns in Haitian Creole with definite articles and the corresponding English transla- tions: (Continued on Next Page)",
   "corpus": {
     "sourceLabel": "Haitian Creole",
     "targetLabel": "English / Gloss",
     "entries": [
       {
         "id": "r-1",
-        "source": "YOUR NAME:",
-        "target": "REGISTRATION #"
-      },
-      {
-        "id": "r-2",
         "source": "kòl la",
         "target": "the necktie"
       },
       {
-        "id": "r-3",
+        "id": "r-2",
         "source": "jaden an",
         "target": "the garden"
       },
       {
-        "id": "r-4",
+        "id": "r-3",
         "source": "lanp lan",
         "target": "the lamp"
       },
       {
-        "id": "r-5",
+        "id": "r-4",
         "source": "kouto yo",
         "target": "the knives"
       },
       {
-        "id": "r-6",
+        "id": "r-5",
         "source": "mayi a",
         "target": "the maize"
       },
       {
-        "id": "r-7",
+        "id": "r-6",
         "source": "lanmou an",
         "target": "the love"
       },
       {
-        "id": "r-8",
+        "id": "r-7",
         "source": "ri a",
         "target": "the street"
       },
       {
-        "id": "r-9",
+        "id": "r-8",
         "source": "pant lan",
         "target": "the slope"
       },
       {
-        "id": "r-10",
+        "id": "r-9",
         "source": "manman an",
         "target": "the mother"
       },
       {
-        "id": "r-11",
+        "id": "r-10",
         "source": "kabann nan",
         "target": "the bed"
       },
       {
-        "id": "r-12",
+        "id": "r-11",
         "source": "sant yo",
         "target": "the odours"
       },
       {
-        "id": "r-13",
+        "id": "r-12",
         "source": "lèt la",
         "target": "the letter"
       },
       {
-        "id": "r-14",
+        "id": "r-13",
         "source": "sans lan",
         "target": "the sense"
       },
       {
-        "id": "r-15",
+        "id": "r-14",
         "source": "telefòn nan",
         "target": "the telephone"
       },
       {
-        "id": "r-16",
+        "id": "r-15",
         "source": "kò a",
         "target": "the body"
       },
       {
-        "id": "r-17",
+        "id": "r-16",
         "source": "mi an",
         "target": "the wall"
       },
       {
-        "id": "r-18",
+        "id": "r-17",
         "source": "fanm nan",
         "target": "the woman"
       },
       {
-        "id": "r-19",
+        "id": "r-18",
         "source": "joumou an",
         "target": "the pumpkin"
       },
       {
-        "id": "r-20",
+        "id": "r-19",
         "source": "ban an",
         "target": "the bench, the ban"
       },
       {
-        "id": "r-21",
+        "id": "r-20",
         "source": "kay la",
         "target": "the house"
       },
       {
-        "id": "r-22",
+        "id": "r-21",
         "source": "fanmi an",
         "target": "the family"
       },
       {
-        "id": "r-23",
+        "id": "r-22",
         "source": "pon an",
         "target": "the bridge"
       },
       {
-        "id": "r-24",
+        "id": "r-23",
         "source": "liv yo",
         "target": "the books"
       },
       {
-        "id": "r-25",
+        "id": "r-24",
         "source": "dam nan",
         "target": "the lady"
-      },
-      {
-        "id": "r-26",
-        "source": "YOUR NAME:",
-        "target": "REGISTRATION #"
-      },
-      {
-        "id": "r-27",
-        "source": "r a d y o",
-        "target": "t"
-      },
-      {
-        "id": "r-28",
-        "source": "h",
-        "target": "e"
-      },
-      {
-        "id": "r-29",
-        "source": "t h e",
-        "target": "b o o k"
       }
     ]
   },
@@ -165,9 +138,11 @@
     {
       "id": "t1",
       "label": "1",
-      "prompt": "Solve the tasks in the Official Problem PDF and record your rules and translations here."
+      "prompt": "Complete the tables below. If more than one answer is possible, pick the singular one. Note that the two columns are aligned (“lalin” means “moon”). To get credit, please use the same formatting as in the previous table, that is the Creole column should contain a noun followed by an article whereas the English column should contain an article followed by a noun. You need to add the missing four Creole nouns, twelve Creole articles, and two English nouns. l a l i n t h e m o o n"
     }
   ],
+  "round": "Problems",
+  "problem_number": "7",
   "pdf_url": "https://olimpicos.net/files/naclo/NACLO_2012_1_Q7.pdf",
   "solution_pdf_url": "https://olimpicos.net/files/naclo/NACLO_2012_1_S7.pdf"
 }

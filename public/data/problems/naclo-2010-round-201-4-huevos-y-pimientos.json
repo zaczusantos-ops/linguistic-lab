@@ -7,37 +7,56 @@
   "type": "rosetta",
   "difficulty": "Intermediate",
   "source_url": "https://olimpicos.net/naclo/#2010",
-  "round": "Problems",
-  "problem_number": "4",
-  "intro": "(10 points) Paula went shopping while her mother was sick in bed. The only items that Paula had to buy were (according to her mother's instructions) \"red peppers and cucumbers\". On the way to the corner store, Paula thought more about her shopping order. It was clear that the peppers had to be red while the cucumbers didn't have to be red (after all, Paula didn't think that red cucumbers existed). Paula imagined what she would have had to do if her mom had sent her to buy \"red peppers and grapefruit\". In that case, she thought, maybe she would have to make sure that the grapefruit were red as well. Or maybe not... Paula was confused. In linguistics, the problem pondered by Paula is called \"attachment ambiguity\". Does the adjective (\"red\") at- tach to (describe) the nearest noun (\"peppers\") only or does it attach to the entire noun phrase \"peppers and cucumbers\")? In some cases, world knowledge can help. We agree with Paula that cucumbers cannot be red so one of the possible interpretations of \"red peppers and cucumbers\" is actually unlikely. In other cases, e.g., \"old boys and girls\", both interpretations (\"old boys and old girls\" and \"old boys and girls of any age\") are",
+  "intro": "(10 points)\n\nPaula went shopping while her mother was sick in bed. The only items that Paula had to buy were (according to her mother's instructions) \"red peppers and cucumbers\". On the way to the corner store, Paula thought more about her shopping order. It was clear that the peppers had to be red while the cucumbers didn't have to be red (after all, Paula didn't think that red cucumbers existed). Paula imagined what she would have had to do if her mom had sent her to buy \"red peppers and grapefruit\". In that case, she thought, maybe she would have to make sure that the grapefruit were red as well. Or maybe not... Paula was confused.\n\nIn linguistics, the problem pondered by Paula is called \"attachment ambiguity\". Does the adjective (\"red\") at- tach to (describe) the nearest noun (\"peppers\") only or does it attach to the entire noun phrase \"peppers and cucumbers\")? In some cases, world knowledge can help. We agree with Paula that cucumbers cannot be red so one of the possible interpretations of \"red peppers and cucumbers\" is actually unlikely. In other cases, e.g., \"old boys and girls\", both interpretations (\"old boys and old girls\" and \"old boys and girls of any age\") are reasonable.\n\nPaula's best friend, Cecilia, speaks Spanish at home. Cecilia and Paula often help each other with homework or with household chores. On her way to the store, Paula ran into Cecilia and wanted to tell her about the linguistic problem that was on her mind. She remembered the Spanish words for \"red\" (\"rojos\" in plural) , \"peppers\" (\"pimientos\"), \"and\" (\"y\"), \"cucumbers\" (\"pepinos\"), and \"grapefruit\" (\"pomelos\" in plural) and also remembered that in Spanish the adjective comes after the noun that it describes (e.g., \"pomelos rojos\", liter- ally meaning \"grapefruit (plural) red\" or \"niñas pequeñas\" which literally translates as \"girls small\"). When she told Cecilia that she was on her way to buy some \"pimientos y pepinos rojos\" (\"peppers and cucumbers red\"), Cecilia started to laugh. Paula realized that in her Spanish translation, not only did the cucumbers now appear to be red but it was now also unclear whether the peppers themselves had to be red.",
   "corpus": {
     "sourceLabel": "Huevos y Pimientos",
-    "targetLabel": "English / Gloss",
-    "entries": [
-      {
-        "id": "r-1",
-        "source": "YOUR NAME:",
-        "target": "REGISTRATION #:"
-      },
-      {
-        "id": "r-2",
-        "source": "YOUR NAME:",
-        "target": "REGISTRATION #:"
-      },
-      {
-        "id": "r-3",
-        "source": "D3.",
-        "target": "Consider the following translations from English into Spanish. (3 points)"
-      }
-    ]
+    "targetLabel": "English / Notes",
+    "entries": []
   },
   "tasks": [
     {
       "id": "t1",
-      "label": "1",
-      "prompt": "Solve the tasks in the Official Problem PDF and record your rules and translations here."
+      "label": "D1",
+      "prompt": "How could Paula translate each of the following phrases into Spanish and preserve all ambiguities (“uncertainties”) as well as all certainties present in their English versions? (4 points)"
+    },
+    {
+      "id": "t2",
+      "label": "D1.a",
+      "prompt": "red peppers and cucumbers (give two distinct answers that work —one per line)"
+    },
+    {
+      "id": "t3",
+      "label": "D1.b",
+      "prompt": "red peppers and grapefruit (give one answer)"
+    },
+    {
+      "id": "t4",
+      "label": "D2",
+      "prompt": "A very popular children's book by Dr. Seuss is called \"Green Eggs and Ham\". Ignoring the actual contents of the book, can you determine based solely on the book’s title whether these statements are true. (2 points each)"
+    },
+    {
+      "id": "t5",
+      "label": "D2.a",
+      "prompt": "the eggs are unambiguously green (T/F)"
+    },
+    {
+      "id": "t6",
+      "label": "D2.b",
+      "prompt": "the ham is unambiguously green (T/F) (10 points)"
+    },
+    {
+      "id": "t7",
+      "label": "D3",
+      "prompt": "Consider the following translations from English into Spanish. (3 points) ham = jamón eggs = huevos green (plural) = verdes"
+    },
+    {
+      "id": "t8",
+      "label": "8",
+      "prompt": "How would you translate the title of the book into Spanish (again disregard the actual translation, if you happen to know it) in order to preserve any ambiguities and certainties present in the English title? This problem is based on the following paper: Kevin Knight and Irene Langkilde. Preserving Ambiguities in Generation via Automata Intersection. In Proceedings of AAAI 2000."
     }
   ],
+  "round": "Problems",
+  "problem_number": "4",
   "pdf_url": "https://olimpicos.net/files/naclo/NACLO_2010_1_Q4.pdf",
   "solution_pdf_url": "https://olimpicos.net/files/naclo/NACLO_2010_1_S4.pdf"
 }

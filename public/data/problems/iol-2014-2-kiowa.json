@@ -7,9 +7,7 @@
   "type": "rosetta",
   "difficulty": "Olympiad",
   "source_url": "https://olimpicos.net/iol/#2014",
-  "round": "Individual Contest",
-  "problem_number": "2",
-  "intro": "Individual Contest Problems\n\nProblem #2 (20 points). Here are the singular, dual and plural forms of some Kiowa nouns and their English translations. Not all forms are given, although all exist. sh Fill in the cells with the question marks. △! The Kiowa language belongs to the Kiowa\u0015Tanoan family. It is an endangered lan- guage, only spoken by a few hundred people in Oklahoma, USA. The Kiowa words are given in a simpli ed transcription. k’, t’, p’, kh , ph , th are Individual Contest Problems Problem #3 (20 points). Once upon a time in the Tangut Empire (\u0010the Great State of",
+  "intro": "Individual Contest Problems\n\nProblem #2 (20 points). Here are the singular, dual and plural forms of some Kiowa nouns and their English translations. Not all forms are given, although all exist. sh",
   "corpus": {
     "sourceLabel": "Kiowa",
     "targetLabel": "English / Gloss",
@@ -183,66 +181,6 @@
         "id": "r-34",
         "source": "?",
         "target": "chair"
-      },
-      {
-        "id": "r-35",
-        "source": "consonants; O is a vowel.",
-        "target": "\u0016Aleksejs Pegu²evs"
-      },
-      {
-        "id": "r-36",
-        "source": "△",
-        "target": "△"
-      },
-      {
-        "id": "r-37",
-        "source": "⃝",
-        "target": "⃝"
-      },
-      {
-        "id": "r-38",
-        "source": "@",
-        "target": "@"
-      },
-      {
-        "id": "r-39",
-        "source": "@",
-        "target": "@"
-      },
-      {
-        "id": "r-40",
-        "source": "@",
-        "target": "@"
-      },
-      {
-        "id": "r-41",
-        "source": "1 Nie2 tse1 'yn1 kâj1 ngu2 .",
-        "target": "19. Lhie nyn"
-      },
-      {
-        "id": "r-42",
-        "source": "2",
-        "target": "2 Wa2 nie1 'yn1 wia1 ngu2 ."
-      },
-      {
-        "id": "r-43",
-        "source": ".",
-        "target": "."
-      },
-      {
-        "id": "r-44",
-        "source": "2 Ngwi1 mbyn2 'yn1 lio2 ngu2 .",
-        "target": "20. Ldiu ±e"
-      },
-      {
-        "id": "r-45",
-        "source": "2",
-        "target": "1 Sei1 na1 'yn1 ¹wej1 ngu2 ."
-      },
-      {
-        "id": "r-46",
-        "source": ".",
-        "target": "."
       }
     ]
   },
@@ -250,9 +188,11 @@
     {
       "id": "t1",
       "label": "1",
-      "prompt": "Solve the tasks in the Official Problem PDF and record your rules and translations here."
+      "prompt": "Fill in the cells with the question marks."
     }
   ],
+  "round": "Individual Contest",
+  "problem_number": "2",
   "pdf_url": "https://olimpicos.net/files/iol/IOL_2014_Q1-5.pdf",
   "solution_pdf_url": "https://olimpicos.net/files/iol/IOL_2014_S1-5.pdf"
 }

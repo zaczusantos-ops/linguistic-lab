@@ -5,11 +5,9 @@
   "year": 2022,
   "language": "Niuean",
   "type": "rosetta",
-  "difficulty": "Intermediate",
-  "source_url": "https://olimpicos.net/uklo/#2022",
-  "round": "Problems",
-  "problem_number": "3",
-  "intro": "Your name:\n\nThe UK Linguistics Olympiad 2022 - Round 2\n\nProblem 3. Niuean (20 marks) Niuean is a Polynesian language spoken by nearly 8,000 people around the world. It is the official language of Niue, although most of its speakers live in other countries, such as New Zealand. Below are some sentences in Niuean with a possible translation into English. Note that ā and ū are long vowels, and that g represents the ng sound in “sing”.",
+  "difficulty": "Olympiad",
+  "source_url": "https://www.uklo.org/past-exam-papers/",
+  "intro": "Problem 3. Niuean (20 marks) Niuean is a Polynesian language spoken by nearly 8,000 people around the world. It is the official language of Niue, although most of its speakers live in other countries, such as New Zealand. Below are some sentences in Niuean with a possible translation into English. Note that ā and ū are long vowels, and that g represents the ng sound in “sing”.\n\nbird will see.\n\nLanguage family: Austronesian, Oceanic | Author: Simi Hellsten | UKLO official level/mean score: Round 2 [45%]",
   "corpus": {
     "sourceLabel": "Niuean",
     "targetLabel": "English / Gloss",
@@ -94,10 +92,61 @@
   "tasks": [
     {
       "id": "t1",
-      "label": "1",
-      "prompt": "Solve the tasks in the Official Problem PDF and record your rules and translations here."
+      "label": "3.1",
+      "prompt": "On your answer sheet, translate the following sentences into English. If there are multiple possible translations, give only one."
+    },
+    {
+      "id": "t2",
+      "label": "a",
+      "prompt": "Fai moa noa."
+    },
+    {
+      "id": "t3",
+      "label": "b",
+      "prompt": "Kua holoholo foki he faiaoga ne takafaga e au a ia."
+    },
+    {
+      "id": "t4",
+      "label": "c",
+      "prompt": "To muhu vaka e tama ne kitia he moa ka holoholo e Sione."
+    },
+    {
+      "id": "t5",
+      "label": "3.2",
+      "prompt": "Translate the following sentences into Niuean."
+    },
+    {
+      "id": "t6",
+      "label": "a",
+      "prompt": "He will also read."
+    },
+    {
+      "id": "t7",
+      "label": "b",
+      "prompt": "Sione has only had fish that the teacher will eat."
+    },
+    {
+      "id": "t8",
+      "label": "c",
+      "prompt": "The teacher that Mele saw built the canoe."
+    },
+    {
+      "id": "t9",
+      "label": "d",
+      "prompt": "There have always been plenty of carpenters."
+    },
+    {
+      "id": "t10",
+      "label": "3.3",
+      "prompt": "Explain your solution."
     }
   ],
-  "pdf_url": "https://olimpicos.net/files/uklo/UKLO_2022_2_Q3.pdf",
-  "solution_pdf_url": "https://olimpicos.net/files/uklo/UKLO_2022_2_S3.pdf"
+  "round": "R2 · Round 2",
+  "problem_number": "3",
+  "pdf_url": "https://www.uklo.org/wp-content/uploads/2022/05/2022_R2_3_Niuean.pdf",
+  "solution_pdf_url": "https://olimpicos.net/files/uklo/UKLO_2022_2_S3.pdf",
+  "solution": {
+    "notes": "Your name:\n\n                  The UK Linguistics Olympiad 2022 - Round 2\n\n\nSolution and marking.\nScoring: (max 54)\nQ 3.1: Max 12 - In each main clause and bracketed relative clause: award 2 points if correct, 1 point with\none mistake. If the relative clause is misplaced, treat that as a mistake in the relative clause.\n         E.g., “(b) The teacher has also washed him, who I caught” gains 2 for the main clause, 1 for the relative.\n\nIn (c) only mark one answer, and award the highest number of possible marks.\nQ 3.2: Max 18 - In each main clause and bracketed relative clause: 3 marks if all correct, 2 marks if one\nmistake, 1 mark if two mistakes. If the relative clause is misplaced, treat that as a mistake in the relative\nclause.\n         E.g., “(c) Ne tā he faiaoga e vaka ne kitia e Mele” gains 3 for the main clause, 2 for the relative.\n\n Q 3.1     (a) There are only birds.       (Max 2)\n\n\n           (b) The teacher [that I caught] has also washed him.            (Max 4)\n\n\n           (c) The child [that the bird saw] will have plenty of canoes [that Sione will wash.]\n\n           The child [that the bird [that Sione will wash] saw] will have plenty of canoes.\n\n           The child will have plenty of canoes [that the bird [that Sione will wash] saw.]              (Max 6)\n\n Q 3.2     (a) To totou foki a ia.       (Max 3)\n\n\n           (b) Kua fai ika noa a Sione [ka kai he faiaoga].           (Max 6)\n\n\n           (c) Ne tā he faiaoga [ne kitia e Mele] e vaka.          (Max 6)\n\n\n           (d) Kua muhu kāmuta tūmau.            (Max 3)\n\n\n\n\nQ 3.3: Max 24 – Broken down as follows:\n       Basic syntax: 3\n       Relative clauses: 3\n       Tense marking: 3\n       Case marking: 6\n       Existential verbs: 4\n       Fronting: 5\n\nYour name:\n\n               The UK Linguistics Olympiad 2022 - Round 2\n\nCommentary\n   •   The default word order is Tense + Verb + (Adverb) + Subject + Object\n   •   Tense markers are as follows:\n            Past       ne\n            Perfect kua\n            Present Ø\n            Future     to\n   •   Nouns must be preceded by a case marker:\n                                   Ergative       Absolutive\n               Name /              e              a\n               Pronoun\n               Else                he             e\n          o The ergative is used for the subject of a relative clause, or a subject if it is followed by an\n              object; the absolutive is used elsewhere.\n   •   They can be followed by a relative clause.\n          o Relative clauses are introduced by ne if the clause is in the past tense, and ka in the future,\n              then follow typical syntax.\n   •   Verbs come in two types: existential verbs, fai be/have and muhu be/have plenty; and general\n       verbs.\n          o Existential verbs are translated as there + be without a subject, and as have with a subject.\n          o The object is compulsory. The head noun is moved to come directly after the verb, and does\n              not appear with case markers. Relative clauses stay in the object position.\n          o Note that existential verbs are always treated as intransitive, i.e., subjects of existential\n              verbs are absolutive.\n\n\nMassam (2001), Pseudo Noun Incorporation in Niuean: http://www.jstor.org/stable/404791.\nMassam (2000), VSO and VOS: Aspects of Niuean Word Order. In Andrew Carnie and Eithne Guilfoyle (eds),\nThe Syntax of Verb Initial Languages.",
+    "answers": {}
+  }
 }

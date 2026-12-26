@@ -1,0 +1,67 @@
+{
+  "id": "uklo-archive-2025-r1-5-armenian",
+  "title": "Armenian",
+  "olympiad": "UKLO",
+  "year": 2025,
+  "language": "Armenian",
+  "type": "kibuzi",
+  "difficulty": "Intermediate",
+  "source_url": "https://www.uklo.org/past-exam-papers/",
+  "intro": "Problem 5. Armenian (15 marks) Armenian, the official language of Armenia, is part of the Indo- European language family, the language family that contains most Eu- ropean languages like English and Russian, as well as many South Asian languages like Punjabi and Hindi. Its alphabet, developed in the early 5th century CE, is also related to the Latin alphabet we use for English, since both descend from an archaic form of the Greek alphabet. Below are the names of several of the world’s countries in the Armenian script, and their English equivalents in a random order. Note that some of the names of countries are slightly different in the Armenian language.\n\nLanguage family: Indo-European | Author: Michael Salter | UKLO official level/mean score: Foundation / Intermediate [18% // 45%]",
+  "corpus": {
+    "sourceLabel": "Armenian",
+    "targetLabel": "Translations (Scrambled)",
+    "sourceItems": [],
+    "targetItems": []
+  },
+  "tasks": [
+    {
+      "id": "t1",
+      "label": "Q5.1",
+      "prompt": "Determine the correct correspondences."
+    },
+    {
+      "id": "t2",
+      "label": "Q5.2",
+      "prompt": "Write (in the Latin alphabet) how you think the Armenian names for England and Russia are pronounced."
+    },
+    {
+      "id": "t3",
+      "label": "Q5.3",
+      "prompt": "Write the names of the following countries in the Armenian script:"
+    },
+    {
+      "id": "t4",
+      "label": "Q5.3.16",
+      "prompt": "Iran"
+    },
+    {
+      "id": "t5",
+      "label": "Q5.3.17",
+      "prompt": "Pakistan"
+    },
+    {
+      "id": "t6",
+      "label": "Q5.3.18",
+      "prompt": "Cameroon"
+    },
+    {
+      "id": "t7",
+      "label": "Q5.3.19",
+      "prompt": "Burundi"
+    },
+    {
+      "id": "t8",
+      "label": "8",
+      "prompt": "The names of all of these are pronounced the same in Armenian as in English. Map credit: TUBS, CC BY-SA 3.0, https://commons.wikimedia.org/w/index.php?curid=15311256"
+    }
+  ],
+  "round": "R1 · Foundation, Intermediate",
+  "problem_number": "5",
+  "pdf_url": "https://www.uklo.org/wp-content/uploads/2025/04/2025R1-5-Armenian.pdf",
+  "solution_pdf_url": "https://www.uklo.org/wp-content/uploads/2025/04/2025R1-5-Armenian.pdf",
+  "solution": {
+    "notes": "2025 – Round 1\n\n Problem 5. Armenian Answers\n     For Q5.1 write the corresponding letter under each item.\n    1.    2.   3.     4.     5.    6.     7.    8.    9.    10.      11.    12.     13.   14.     15.\n\n    j     k      a     n      c      h     o      b      l      f     g      e       d     i      m\n\n\n  5.2   England = Anglia                                Russia = Rusastan or Rosastan\n\n\n\n  5.3   16. Իրան                                        18. Կամերուն\n\n\n        17. Պակիստան                                    19. Բուրունդի\n\n\n Maximum 27 pts.\n\nQ 5.1 Max 15. 1 pt per correct correspondence.\n\nQ 5.2 Max 4. 2 pt each. Allow 1 pt for a reasonable attempt, with at most 2 incorrect letters. Do\n      not require capital letters.\n\nQ 5.3 Max 8. 2 pt each. 1 pt with one or two letters wrong. Be generous - the letters do not have\n      to look exactly like the print forms, so long as it is clear which Armenian letter was intended.\n      Note that ու counts as a single Armenian letter.\n\n\n Problem 5. Armenian Commentary\n    Armenian uses an alphabet (really two, as there are some differences between the Eastern and\n Western alphabets) very similar to the Latin alphabet, although adjusted to suit the Armenian\n language better. The main difficulty in this problem is seeing through the small differences in country\n names in Armenian and English, as in Q4.2, which makes the problem more than just matching letters.\n Although the difference between uppercase and lowercase letters is usually mostly size, such as Գ / գ\n which makes the g sound in Germany, some have more difference, such as Ա / ա A / a.",
+    "answers": {}
+  }
+}

@@ -7,9 +7,7 @@
   "type": "rosetta",
   "difficulty": "Intermediate",
   "source_url": "https://olimpicos.net/naclo/#2017",
-  "round": "Problems",
-  "problem_number": "16",
-  "intro": "Proto-Algonquian was spoken about 3000 years ago by the ancestors of the current speakers of the various Algonquian languages, which are spoken in Canada and the USA. The ‘:’ in the data below indicates a long vowel. The ‘θ’ indicates a ‘th’ sound, as in ‘thing’. (sg) is short for singular and (pl) is short for plural; you (pl) could be translated as y’all. (excl) is short for exclusive; we (excl) refers to a group of people including the speaker and someone else, but not the listener. The Proto-Algonquian words below can be translated as entire sentences in English. Consider the following sentences constructed using the verb wapam ‘to see’. (Simplified data) Answer these questions in the Answer Sheets. P1. Translate the following Proto-Algonquian sentences into English, and English sentences into Proto- Algonquian. a. kewa:pamiehmena:n b. ‘we see them’",
+  "intro": "Proto-Algonquian was spoken about 3000 years ago by the ancestors of the current speakers of the various Algonquian languages, which are spoken in Canada and the USA. The ‘:’ in the data below indicates a long vowel. The ‘θ’ indicates a ‘th’ sound, as in ‘thing’. (sg) is short for singular and (pl) is short for plural; you (pl) could be translated as y’all. (excl) is short for exclusive; we (excl) refers to a group of people including the speaker and someone else, but not the listener. The Proto-Algonquian words below can be translated as entire sentences in English. Consider the following sentences constructed using the verb wapam ‘to see’. (Simplified data) Answer these questions in the Answer Sheets.",
   "corpus": {
     "sourceLabel": "Do you see what I see?",
     "targetLabel": "English / Gloss",
@@ -79,10 +77,62 @@
   "tasks": [
     {
       "id": "t1",
-      "label": "1",
-      "prompt": "Solve the tasks in the Official Problem PDF and record your rules and translations here."
+      "label": "P1",
+      "prompt": "Translate the following Proto-Algonquian sentences into English, and English sentences into Proto- Algonquian."
+    },
+    {
+      "id": "t2",
+      "label": "P1.a",
+      "prompt": "kewa:pamiehmena:n"
+    },
+    {
+      "id": "t3",
+      "label": "P1.b",
+      "prompt": "‘we see them’"
+    },
+    {
+      "id": "t4",
+      "label": "P1.c",
+      "prompt": "‘they see me’ a. b. c."
+    },
+    {
+      "id": "t5",
+      "label": "P2",
+      "prompt": "Give translations of the following morphemes (suffixes or prefixes) of Proto-Algonquian:"
+    },
+    {
+      "id": "t6",
+      "label": "P2.a",
+      "prompt": "ne-"
+    },
+    {
+      "id": "t7",
+      "label": "P2.b",
+      "prompt": "-wa:"
+    },
+    {
+      "id": "t8",
+      "label": "P2.c",
+      "prompt": "-eθ"
+    },
+    {
+      "id": "t9",
+      "label": "P2.e",
+      "prompt": "-ehm"
+    },
+    {
+      "id": "t10",
+      "label": "P2.f",
+      "prompt": "-aki a. b. c. d. e. f."
+    },
+    {
+      "id": "t11",
+      "label": "P3",
+      "prompt": "Explain your answer."
     }
   ],
+  "round": "Problems",
+  "problem_number": "16",
   "pdf_url": "https://olimpicos.net/files/naclo/NACLO_2017_2_Q16.pdf",
   "solution_pdf_url": "https://olimpicos.net/files/naclo/NACLO_2017_2_S16.pdf"
 }

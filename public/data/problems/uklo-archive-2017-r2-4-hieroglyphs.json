@@ -1,0 +1,70 @@
+{
+  "id": "uklo-archive-2017-r2-4-hieroglyphs",
+  "title": "Hieroglyphs",
+  "olympiad": "UKLO",
+  "year": 2017,
+  "language": "Hieroglyphs",
+  "type": "kibuzi",
+  "difficulty": "Olympiad",
+  "source_url": "https://www.uklo.org/past-exam-papers/",
+  "intro": "Round 2 Problem 4. Muddled hieroglyphs Why was it so hard to work out how Egyptian hieroglyphs worked? Here's a taste of the complexities in the system, which explain why it was such a leap forward not only when Champollion deciphered the hieroglyphs in 1822, but even more impressively when the Phoenicians developed their alphabet out of the hieroglyphic system. The Egyptian system was extremely complicated because there were eventually 5,000 different 'glyphs' (shapes) which were combined in complicated and inconsistent ways to represent words. Each hieroglyph-pattern might combine glyphs relating to its meaning, to its grammar, and/or to its pronunciation.\n\nThe first table illustrate all the main possibilities for relating a hieroglyph-pattern (in the first column) to a word (defined by pronunciation and meaning in the second and third columns).\n\nYou will notice that the pronunciations in the second column don't include any vowels; this is because, although Egyptian (like every other language) had vowels in speech, the vowels weren't\n\nLanguage family: Afro-Asiatic | Author: Dick Hudson | UKLO official level/mean score: Round 2 [60%]",
+  "corpus": {
+    "sourceLabel": "Hieroglyphs",
+    "targetLabel": "Translations (Scrambled)",
+    "sourceItems": [
+      {
+        "id": "s-1",
+        "text": "/yw/"
+      },
+      {
+        "id": "s-2",
+        "text": "/nfr/"
+      },
+      {
+        "id": "s-3",
+        "text": "/nfr/"
+      },
+      {
+        "id": "s-4",
+        "text": "/nfrt/"
+      }
+    ],
+    "targetItems": [
+      {
+        "id": "t-1",
+        "label": "A",
+        "text": "is"
+      },
+      {
+        "id": "t-2",
+        "label": "B",
+        "text": "happily"
+      },
+      {
+        "id": "t-3",
+        "label": "C",
+        "text": "good, beautiful"
+      },
+      {
+        "id": "t-4",
+        "label": "D",
+        "text": "cows"
+      }
+    ]
+  },
+  "tasks": [
+    {
+      "id": "t1",
+      "label": "Q.4",
+      "prompt": "The tables below show more words written in hieroglyphs, but although the words in the second table (A-N) pair pronunciations and meanings correctly, the tables don’t show how the words are paired with the hieroglyph-patterns (1-14) in the first table. The challenge for you is to work out this pairing and enter it in the answer sheet. Only 13 of the hieroglyph patterns can be correctly paired, so you will have one hieroglyph pattern and one word left over."
+    }
+  ],
+  "round": "R2 · Round 2",
+  "problem_number": "4",
+  "pdf_url": "https://www.uklo.org/wp-content/uploads/2022/05/2017_R2.4-Hieroglyphs.pdf",
+  "solution_pdf_url": "https://www.uklo.org/wp-content/uploads/2022/05/2017_R2.4-Hieroglyphs.pdf",
+  "solution": {
+    "notes": "Your name:\n\nThe UK Linguistics Olympiad 2017\nProblem 2.4 Muddled hieroglyphs (answer blank)\n 1     2     3    4    5    6    7    8\n\n\n\n 9     10    11   12   13   14   15   16\n\nYour name:\n\nThe UK Linguistics Olympiad 2017\nSolution and marking.\nScoring: one point for each correct cell (max 16)\n\n    1       2       3      4       5      6       7      8\n\n    M       J       I      E       F      C       K      ---\n\n    9       10      11     12      13     14      15     16\n\n    L       N       D      G       A      H       P      O\n\n\n\n\nCommentary\nThis problem illustrates the inefficiency of the hieroglyph system, in that it requires a lot of\nguesswork because there’s so little that’s systematic. However, there are clues which will take you\ninto the data.\n\n       The last example (‘cows’) in the first table (in the introduction) suggested that plurality may be\n        shown by three vertical lines. In that example, the lines are in a column, but three examples in\n        the problem data have three vertical lines in a row: |||; since layout in general seems very\n        variable, it’s reasonable to assume that these three lines also mark plurality. Three of the\n        hieroglyph patterns (2, 15, 16) include three lines, and three of the translations are plural (gifts,\n        offerings, divine offerings). Hieroglyph patterns 15 and 16 share two glyphs, so let’s assume that\n        these are ‘offerings’ or ‘divine offerings’.\n       Of these two, 15 starts with a little flag which is repeated, again at the start, in two other\n        patterns: 12 and 14. Maybe this means ‘divine’, i.e. to do with religion? If so, 15 = P and 16=O.\n        The other two patterns could mean ‘priest’ or ‘priestess’ (G, H). These contain glyphs\n        representing people who could be men and women, and at a guess G looks more like a man and\n        H like a woman. So 12 = G and 14 = H.\n       Pattern 12 is the same as 11, apart from the ‘divine’ flag, so maybe 11 means ‘male slave’ and 12\n        means ‘male slave of the gods’ (i.e. ‘male priest’). So 11 = D. Similarly, 14 is very similar to 13,\n        except for the divine flag, though here 13 has a single vertical line (like the ones in 11 and 12)\n        which is not 14. So 13 = A.\n       Now that we have the glyph for ‘woman’, we can identify the only other pattern that contains it,\n        10, as ‘woman’. So 10 = N. We also notice that this glyph occurs with the little half-circle glyph in\n        10, 13 and 14, which was also found in the pattern for /nfrt/, ‘cows’ (but not in /nfr/); and that\n        /hmt/, meaning either ‘woman’ (N) or ‘female slave’ (A), contains /t/. So maybe the half-circle\n        glyph means /t/ and/or ‘female’? The phonetic interpretation fits with the two t’s matched by\n        two half-circles in /htpt/, ‘offerings’ (O=16).\n       One way forward now is to develop the idea that the little half-circle is /t/ and to apply this to\n        two glyph patterns that are distinguished only by the half-circle: 7 and 3. If we look through the\n        translations, we find a pair of pronunciations distinguished only by /t/: /pr/ and /prt/.\n        Unfortunately, each of these pronunciation is found in two different words: /pr/ ‘house’ (C) and\n        /pr/ ‘to go out’ (K); and /prt/ ‘procession’ (I) and /prt/ ‘seed’ (J). However, our two glyph\n\nYour name:\n\nThe UK Linguistics Olympiad 2017\n    patterns (3 and 7) also include the walking-legs glyph which makes good sense with ‘to go out’\n    (K) and ‘procession’ (I). So 7 = K and 3 = I.\n…",
+    "answers": {}
+  }
+}

@@ -7,8 +7,6 @@
   "type": "rosetta",
   "difficulty": "Advanced",
   "source_url": "https://olimpicos.net/aplo/#2021",
-  "round": "Problems",
-  "problem_number": "4",
   "intro": "/ it gave birth to it",
   "corpus": {
     "sourceLabel": "Hdi",
@@ -70,39 +68,66 @@
     {
       "id": "t1",
       "label": "a",
-      "prompt": "Translate into English:                        (b) Translate into Hdi:"
+      "prompt": "Translate into English:"
     },
     {
       "id": "t2",
-      "label": "1",
-      "prompt": "ksaghaksi                                    5.   it caught you (PL)"
+      "label": "b",
+      "prompt": "Translate into Hdi:"
     },
     {
       "id": "t3",
-      "label": "2",
-      "prompt": "kakataghunikakatamu                          6.   we hide it"
+      "label": "1",
+      "prompt": "ksaghaksi"
     },
     {
       "id": "t4",
-      "label": "3",
-      "prompt": "katakataxən                                  7.   they fell"
+      "label": "5",
+      "prompt": "it caught you (PL)"
     },
     {
       "id": "t5",
-      "label": "4",
-      "prompt": "ɓadza                                        8.   they gave birth to them"
+      "label": "2",
+      "prompt": "kakataghunikakatamu"
     },
     {
       "id": "t6",
+      "label": "6",
+      "prompt": "we hide it"
+    },
+    {
+      "id": "t7",
+      "label": "3",
+      "prompt": "katakataxən"
+    },
+    {
+      "id": "t8",
+      "label": "7",
+      "prompt": "they fell"
+    },
+    {
+      "id": "t9",
+      "label": "4",
+      "prompt": "ɓadza"
+    },
+    {
+      "id": "t10",
+      "label": "8",
+      "prompt": "they gave birth to them"
+    },
+    {
+      "id": "t11",
       "label": "9",
       "prompt": "you (SG) stole them"
     },
     {
-      "id": "t7",
+      "id": "t12",
       "label": "10",
-      "prompt": "I knew △ !    Hdi belongs to the Chadic branch of the Afro-Asiatic family. It is spoken by approx. 29,000 people in Cameroon and Nigeria. x and gh are consonants that are pronounced using the same part of the tongue as k. ɓ, ɗ, dz and y are consonants. ə is a vowel. The language has two tones, but they were not considered in this problem for the sake of simplicity. SG = singular; PL = plural.                                               —Chih-Chun Wang"
+      "prompt": "I knew"
     }
   ],
+  "round": "Problems",
+  "problem_number": "4",
   "pdf_url": "https://olimpicos.net/files/aplo/APLO_2021_Q4.pdf",
   "solution_pdf_url": "https://olimpicos.net/files/aplo/APLO_2021_S4.pdf"
 }

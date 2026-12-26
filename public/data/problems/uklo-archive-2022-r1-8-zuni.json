@@ -1,0 +1,202 @@
+{
+  "id": "uklo-archive-2022-r1-8-zuni",
+  "title": "Zuni",
+  "olympiad": "UKLO",
+  "year": 2022,
+  "language": "Zuni",
+  "type": "rosetta",
+  "difficulty": "Advanced",
+  "source_url": "https://www.uklo.org/past-exam-papers/",
+  "intro": "Problem 8. Zuni Tunes (20 marks) Below are some verbs from the Zuni language of New Mexico:\n\nLanguage family: Isolate | Author: Michael Salter | UKLO official level/mean score: Advanced_ [59%]",
+  "corpus": {
+    "sourceLabel": "Zuni",
+    "targetLabel": "English / Gloss",
+    "entries": [
+      {
+        "id": "r-1",
+        "source": "ho’ a:waptsi",
+        "target": "I chop them"
+      },
+      {
+        "id": "r-2",
+        "source": "a:p’ɔtuna:we",
+        "target": "they fill them"
+      },
+      {
+        "id": "r-3",
+        "source": "ho’ aptsi",
+        "target": "I chop it"
+      },
+      {
+        "id": "r-4",
+        "source": "a:p’alo",
+        "target": "he buries them"
+      },
+      {
+        "id": "r-5",
+        "source": "a:pehe’a",
+        "target": "he is tying them up"
+      },
+      {
+        "id": "r-6",
+        "source": "p’alona:we",
+        "target": "they bury it"
+      },
+      {
+        "id": "r-7",
+        "source": "pehe’anapkä",
+        "target": "they were tying it up"
+      },
+      {
+        "id": "r-8",
+        "source": "la’a",
+        "target": "he grows"
+      },
+      {
+        "id": "r-9",
+        "source": "a:hanlikä",
+        "target": "he stole them"
+      },
+      {
+        "id": "r-10",
+        "source": "p’iyana:we",
+        "target": "they hang it"
+      },
+      {
+        "id": "r-11",
+        "source": "hanlikä",
+        "target": "he stole it"
+      },
+      {
+        "id": "r-12",
+        "source": "a:welatenapkä",
+        "target": "they overtook them"
+      },
+      {
+        "id": "r-13",
+        "source": "a:wanhatiawa",
+        "target": "listen to them!"
+      },
+      {
+        "id": "r-14",
+        "source": "elatekä",
+        "target": "he overtook him"
+      },
+      {
+        "id": "r-15",
+        "source": "anhatiawa",
+        "target": "listen to him!"
+      },
+      {
+        "id": "r-16",
+        "source": "a:ne",
+        "target": "he goes"
+      },
+      {
+        "id": "r-17",
+        "source": "ho’ a:witcema",
+        "target": "I love them"
+      },
+      {
+        "id": "r-18",
+        "source": "a:wa:ne",
+        "target": "they go"
+      },
+      {
+        "id": "r-19",
+        "source": "uttenapkä",
+        "target": "they bit it"
+      },
+      {
+        "id": "r-20",
+        "source": "a:wa:kä",
+        "target": "they went"
+      },
+      {
+        "id": "r-21",
+        "source": "a:we’a",
+        "target": "they are sick"
+      },
+      {
+        "id": "r-22",
+        "source": "ho’ a:kä",
+        "target": "I went"
+      },
+      {
+        "id": "r-23",
+        "source": "we’a",
+        "target": "he is sick"
+      }
+    ]
+  },
+  "tasks": [
+    {
+      "id": "t1",
+      "label": "Q8.1",
+      "prompt": "On your answer sheet, translate the following into English. (If you think multiple translations are possible, only give one.)"
+    },
+    {
+      "id": "t2",
+      "label": "Q8.1.a",
+      "prompt": "ho’ elate"
+    },
+    {
+      "id": "t3",
+      "label": "Q8.1.b",
+      "prompt": "a:p’alokä"
+    },
+    {
+      "id": "t4",
+      "label": "Q8.1.c",
+      "prompt": "hanlina:we."
+    },
+    {
+      "id": "t5",
+      "label": "Q8.2",
+      "prompt": "Translate into Zuni:"
+    },
+    {
+      "id": "t6",
+      "label": "Q8.2.a",
+      "prompt": "he went"
+    },
+    {
+      "id": "t7",
+      "label": "Q8.2.d",
+      "prompt": "I bite them"
+    },
+    {
+      "id": "t8",
+      "label": "Q8.2.b",
+      "prompt": "they chopped it"
+    },
+    {
+      "id": "t9",
+      "label": "Q8.2.e",
+      "prompt": "they are tying it up"
+    },
+    {
+      "id": "t10",
+      "label": "Q8.2.c",
+      "prompt": "they grew"
+    },
+    {
+      "id": "t11",
+      "label": "Q8.3",
+      "prompt": "Which of the Zuni verbs above could be considered “irregular”?"
+    },
+    {
+      "id": "t12",
+      "label": "Q8.4",
+      "prompt": "The data above allow for two possible translations of “he loves it” into Zuni. What are they?"
+    }
+  ],
+  "round": "R1 · Advanced",
+  "problem_number": "8",
+  "pdf_url": "https://www.uklo.org/wp-content/uploads/2022/06/8_Adv_UKLO-2022-Zuni_Zuni-Tunes__Complete-Script.pdf",
+  "solution_pdf_url": "https://www.uklo.org/wp-content/uploads/2022/06/8_Adv_UKLO-2022-Zuni_Zuni-Tunes__Complete-Script.pdf",
+  "solution": {
+    "notes": "Your name:\n\n                  The UK Linguistics Olympiad 2022 - Round 1\n\nSolution and marking.\nScoring: (max 39)\nSee the general principle explained in Problem 7.\n\n   •     Q8.1: 1 point per word + 1 for verb tense (past/present), as in (a).                   [max 12]\n            o Accept either him or it.\n            o Accept both simple and continuous aspect (e.g. I overtake or I am overtaking)\n   •     Q8.2: 1 point per word part, as exemplified in 8.2(a).                                 [max 21]\n            o Assume every verb has four parts: subject + stem + ergative + tense.\n            o So 1 point is assigned for omitting a possible morpheme – i.e. for a gap (_).\n            o Ignore minor spelling errors, e.g. a for ä, apsti for aptsI\n            o But don't accept : for '.\n   •     Q8.3: 2 points for either English (to) go or Zuni a: or a:ne.                          [max 2]\n                    ▪ 1 point if other verbs are added.\n   •     Q8.4: 2 points per word.                                                               [max 4]\n\n\n\n Q 8.1     (a) I overtake him/it       4    Q 8.2    (a) a:kä = _+a:+_+kä    4   (d) ho’ a:w+utte+_+_   5\n              1   1+1       1                                  1 1 1 1\n\n\n           (b) he buried them          4             (b) _+aptsi+nap+kä      4   (e) _+pehe’a+na:we+_ 4\n\n\n                                                                                 or: _+pehe’a+na:+we\n\n\n           (c) they steal him/it       4             (c) a:+la’a+_+kä        4\n\n\n Q 8.3     The verb “to go” a:(ne)\n\n Q 8.4     itcema and witcema\n\nYour name:\n\n                The UK Linguistics Olympiad 2022 - Round 1\n\nCommentary\nThe pointers for Zuni verbs can be described in the following table:\n\n                                 he/she/it (3rd person        they (3rd person plural)\n                                 singular)\n Transitive subject (ergative)   Ø                            -na:we in present\n                                                              -nap in past\n Object/intransitive subject     Ø                            a:(w)-\n (absolutive)\nThe -w- is added to the 3rd person plural object form if the verb begins with a vowel. The past tense is\nindicated in Zuni by –kä on the end of the verb. ho’ indicates “I”.\nSource: https://archive.org/details/tonkawaindianlan03hoij",
+    "answers": {}
+  }
+}

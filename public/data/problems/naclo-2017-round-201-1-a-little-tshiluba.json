@@ -7,9 +7,7 @@
   "type": "rosetta",
   "difficulty": "Intermediate",
   "source_url": "https://olimpicos.net/naclo/#2017",
-  "round": "Problems",
-  "problem_number": "1",
-  "intro": "Tshiluba, spoken by about 6 million people, is one of the official languages of the Democratic Republic of the Congo. Below are some sentences in Tshiluba, along with their English translations: Answer these questions in the Answer Sheets. A1. Translate the following into Tshiluba: a. the dog b. The man saw the child. c. The chicken saw the dogs. d. The adult found the goat. e. The small goats found the small child. a. b. c.",
+  "intro": "Tshiluba, spoken by about 6 million people, is one of the official languages of the Democratic Republic of the Congo. Below are some sentences in Tshiluba, along with their English translations: Answer these questions in the Answer Sheets.",
   "corpus": {
     "sourceLabel": "Tshiluba",
     "targetLabel": "English / Gloss",
@@ -79,10 +77,57 @@
   "tasks": [
     {
       "id": "t1",
-      "label": "1",
-      "prompt": "Solve the tasks in the Official Problem PDF and record your rules and translations here."
+      "label": "A1",
+      "prompt": "Translate the following into Tshiluba:"
+    },
+    {
+      "id": "t2",
+      "label": "A1.a",
+      "prompt": "the dog"
+    },
+    {
+      "id": "t3",
+      "label": "A1.b",
+      "prompt": "The man saw the child."
+    },
+    {
+      "id": "t4",
+      "label": "A1.c",
+      "prompt": "The chicken saw the dogs."
+    },
+    {
+      "id": "t5",
+      "label": "A1.d",
+      "prompt": "The adult found the goat."
+    },
+    {
+      "id": "t6",
+      "label": "A1.e",
+      "prompt": "The small goats found the small child. a. b. c. d. e."
+    },
+    {
+      "id": "t7",
+      "label": "A2",
+      "prompt": "Tshiluba belongs to a group of languages known as the Bantu languages. What does bantu mean in Tshiluba?"
+    },
+    {
+      "id": "t8",
+      "label": "A3",
+      "prompt": "The Tshiluba word for “fruit” is cimuma, and the Tshiluba word for “fruits” is bimuma. Translate the fol- lowing into English:"
+    },
+    {
+      "id": "t9",
+      "label": "A3.a",
+      "prompt": "cimuma civwa cimona ntambwe."
+    },
+    {
+      "id": "t10",
+      "label": "A3.b",
+      "prompt": "ntambwe uvwa mumona tubimuma. a. b."
     }
   ],
+  "round": "Problems",
+  "problem_number": "1",
   "pdf_url": "https://olimpicos.net/files/naclo/NACLO_2017_1_Q1.pdf",
   "solution_pdf_url": "https://olimpicos.net/files/naclo/NACLO_2017_1_S1.pdf"
 }

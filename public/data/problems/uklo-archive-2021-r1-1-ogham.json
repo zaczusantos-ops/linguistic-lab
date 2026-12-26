@@ -1,0 +1,42 @@
+{
+  "id": "uklo-archive-2021-r1-1-ogham",
+  "title": "Ogham",
+  "olympiad": "UKLO",
+  "year": 2021,
+  "language": "Ogham",
+  "type": "kibuzi",
+  "difficulty": "Foundation",
+  "source_url": "https://www.uklo.org/past-exam-papers/",
+  "intro": "Problem 1. Ogham (5 marks) Ogham is an alphabet that was the earliest form of writing in Ireland; it was used between the 4th and 9th centuries when it was replaced by the Roman alphabet (i.e. our alphabet). Ogham was used initially to write inscriptions on standing stones set up to commemorate people; the language of these inscriptions was an early form of Irish. The Ogham alphabet is made up of a series of strokes across a sharp edge on the stone, which is represented below by a narrow horizontal line. It does not have capital letters, accents on its letters or spaces between words. What you see on the next page are Irish words given in the Roman alphabet and in Ogham. Unfortunately the two columns show the words in different orders.\n\nLanguage family: Indo-European, Celtic | Author: Babette Verhoeven | UKLO official level/mean score: Breakthrough_ [46%]",
+  "corpus": {
+    "sourceLabel": "Ogham",
+    "targetLabel": "Translations (Scrambled)",
+    "sourceItems": [],
+    "targetItems": []
+  },
+  "tasks": [
+    {
+      "id": "t1",
+      "label": "Q1",
+      "prompt": "1. Put letters (a-g) into the spaces below the number of the corresponding spelling in the Roman alphabet (1-7). 1 2 3 4 5 6 7"
+    },
+    {
+      "id": "t2",
+      "label": "Q1",
+      "prompt": "2. Below is the Ogham spelling of the Irish for ‘I love you’: ᚈᚐ ᚋᚓ ᚔ ᚅᚌᚏᚐ ᚂᚓᚐᚈ"
+    },
+    {
+      "id": "t3",
+      "label": "3",
+      "prompt": "Write down the Irish for ‘I love you’ in its Roman alphabet transliteration (you can ignore accents for this task). Roman alphabet Ogham ᚈᚓᚐᚌᚆᚂᚐᚉᚆ 1 grá (love) a ᚌᚏᚐ ᚋᚑ ᚉᚆᚏᚑᚔ 2 teaghlach (family) b ᚅᚓᚐᚏᚈ 3 Éire (Ireland) c ᚌᚏᚐ 4 neart (strength) d ᚄᚔᚑᚉᚆᚐᚔᚅ 5 saol (life) e ᚓᚔᚏᚓ 6 síocháin (peace) f ᚄᚐᚑᚂ 7 grá mo chroí (love of g my heart)"
+    }
+  ],
+  "round": "R1 · Breakthrough",
+  "problem_number": "1",
+  "pdf_url": "https://www.uklo.org/wp-content/uploads/2022/05/2021_1-Ogham.pdf",
+  "solution_pdf_url": "https://www.uklo.org/wp-content/uploads/2022/05/2021_1-Ogham.pdf",
+  "solution": {
+    "notes": "Your name:\n\n          The UK Linguistics Olympiad 2021\n                               Round 1\n\nSolution and marking.\nScoring: (max 12)\n\n     •   Q1.1: 1 for each correct letter. (max = 7)\n     •   Q1.2: 1 for each correct word. (max =5)\n            o No half marks.\n            o Ignore word spaces and their absence.\nQ1.1.\n\n 1             2           3           4              5   6   7\n\n d             a           f           c              g   e   b\n\n\nQ1.2.\n\n ta me i ngra leat\n\nYour name:\n\n         The UK Linguistics Olympiad 2021\n                                Round 1\n\nCommentary\nOgham is an alphabet. Each combination of dots or lines stands for a letter.\n\nHere is the key to the alphabet as shown in Wikipedia, with the left-hand end of the line at the foot:\n\n\n\n\nSince Ogham does not incorporate accents, in task 2 candidates cannot be expected to know (apart\nfrom grá) where accents occur. The actual Irish for ‘I love you’ is: Tá mé i ngrá leat.\n\nFurther reading:\nhttps://ogham.co/\n\nOmniglot’s entry on Ogham:\nhttps://omniglot.com/writing/ogham.htm#:~:text=Ogham%20(%E1%9A%9B%E1%9A%91%E1%9A%\n8C%E1%9A%90%E1%9A%8B%E1%9A%9C),Old%20Welsh%2C%20Pictish%20and%20Latin.",
+    "answers": {}
+  }
+}

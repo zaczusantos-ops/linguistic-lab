@@ -4,63 +4,18 @@
   "olympiad": "NACLO",
   "year": 2022,
   "language": "To Make a Long Story Short",
-  "type": "phonology",
+  "type": "rosetta",
   "difficulty": "Intermediate",
   "source_url": "https://olimpicos.net/naclo/#2022",
-  "round": "Problems",
-  "problem_number": "3",
-  "intro": "Every day, the Internet brings a flood of new information: scientific articles, blog posts, Tweets, news stories, Wikipedia pages, and more. One way we can take advantage of this information without being overwhelmed is through automatic summarization, where a computer condenses a long document into a summary that is much shorter. With this summary, you can get the main points of the document without reading the whole thing. You can also read the summaries of many documents to help decide which of the documents are worth reading in their entirety. Below is a news article that we wish to summarize (written out as a list of numbered sentences): A STICKY SITUATION SS1: On January 22, Ronald McBubble, president of the Bigger Bubble corporation, was found chewing a stick of gum from rival company Made to Stick. SS2: The incident set off an uproar among Bigger Bubble faithfuls, with over 10,000 gum enthusiasts in just one week signing a petition for McBubble to step down.",
+  "intro": "Every day, the Internet brings a flood of new information: scientific articles, blog posts, Tweets, news stories, Wikipedia pages, and more. One way we can take advantage of this information without being overwhelmed is through automatic summarization, where a computer condenses a long document into a summary that is much shorter. With this summary, you can get the main points of the document without reading the whole thing. You can also read the summaries of many documents to help decide which of the documents are worth reading in their entirety. Below is a news article that we wish to summarize (written out as a list of numbered sentences): A STICKY SITUATION SS1: On January 22, Ronald McBubble, president of the Bigger Bubble corporation, was found chewing a stick of gum from rival company Made to Stick. SS2: The incident set off an uproar among Bigger Bubble faithfuls, with over 10,000 gum enthusiasts in just one week signing a petition for McBubble to step down. SS3: According to USA Today, the nine-year-long \"great gum war\" may soon be over, as Bigger Bubble's stock price has fallen 50 percent since that fateful day.",
   "corpus": {
-    "formALabel": "Form A",
-    "formBLabel": "Form B",
+    "sourceLabel": "To Make a Long Story Short",
+    "targetLabel": "English / Gloss",
     "entries": [
       {
-        "id": "p-1",
-        "formA": "on Language",
-        "formB": "The NACLO News",
-        "gloss": "a comeback? Story on G3."
-      },
-      {
-        "id": "p-2",
-        "formA": "Sentence",
-        "formB": "Features",
-        "gloss": "Sum of"
-      },
-      {
-        "id": "p-3",
-        "formA": "on Language",
-        "formB": "The NACLO News",
-        "gloss": "sleeping. More on E1."
-      },
-      {
-        "id": "p-4",
-        "formA": "Sentence",
-        "formB": "Features",
-        "gloss": "Sum of"
-      },
-      {
-        "id": "p-5",
-        "formA": "on Language",
-        "formB": "The NACLO News",
-        "gloss": "reference. Turn to C4."
-      },
-      {
-        "id": "p-6",
-        "formA": "Sentence",
-        "formB": "Features",
-        "gloss": "Sum of"
-      },
-      {
-        "id": "p-7",
-        "formA": "First sentence:",
-        "formB": "Second sentence:",
-        "gloss": "Third sentence:"
-      },
-      {
-        "id": "p-8",
-        "formA": "First sentence:",
-        "formB": "Second sentence:",
-        "gloss": "Third sentence:"
+        "id": "r-1",
+        "source": "The Final Word",
+        "target": "Are Wickelphones making"
       }
     ]
   },
@@ -68,9 +23,61 @@
     {
       "id": "t1",
       "label": "1",
-      "prompt": "Solve the tasks in the Official Problem PDF and record your rules and translations here."
+      "prompt": "How would a computer summarize this story? One approach is to have the computer select a few sentences from the document to serve as the summary. In order to choose which sentences to use, the computer first assigns values to features of every sentence. In this context, features are things that you can observe or count that help determine whether the sentence will be useful in a summary."
+    },
+    {
+      "id": "t2",
+      "label": "C1",
+      "prompt": "At the top of the next page, on the left, are definitions of the features that we will use. Further down is a table showing the feature values that would be assigned to each sentence. Unfortunately, some words are missing from the feature definitions! In addition, in the table, the sentences are in scrambled order, and some of the sentence numbers are missing."
+    },
+    {
+      "id": "t3",
+      "label": "C1.i",
+      "prompt": "Fill in the blanks a. through g. by choosing words or numbers from the word bank at the top of the next page, on the right. You will not use all of the entries in the word bank; you might use some entries more than once. ii. Determine which sentences correspond to h. through k. You should answer using the sentence numbers that start with SS."
+    },
+    {
+      "id": "t4",
+      "label": "F1",
+      "prompt": "Assign 1 point if the sentence contains at least one a._____________; otherwise, assign 0 points."
+    },
+    {
+      "id": "t5",
+      "label": "F2",
+      "prompt": "Assign 1 point for every proper noun in the sentence."
+    },
+    {
+      "id": "t6",
+      "label": "F3",
+      "prompt": "Take the number of words in the sentence minus b. _____________. If this value is negative,"
+    },
+    {
+      "id": "t7",
+      "label": "7",
+      "prompt": "give the sentence that many points. Otherwise,"
+    },
+    {
+      "id": "t8",
+      "label": "8",
+      "prompt": "give the sentence 0 points."
+    },
+    {
+      "id": "t9",
+      "label": "F4",
+      "prompt": "Assign 1 point for every c.___________ __ in the sentence."
+    },
+    {
+      "id": "t10",
+      "label": "F5",
+      "prompt": "Assign 1 point for every d.___________ __ or e.___________ __ that is repeated in at least one other sentence in the story."
+    },
+    {
+      "id": "t11",
+      "label": "F6",
+      "prompt": "Assign 1 point if this sentence is the f.____________ _ or g.____________ _ one in the story; otherwise, assign 0 points."
     }
   ],
+  "round": "Problems",
+  "problem_number": "3",
   "pdf_url": "https://olimpicos.net/files/naclo/NACLO_2022_1_Q3.pdf",
   "solution_pdf_url": "https://olimpicos.net/files/naclo/NACLO_2022_1_S3.pdf"
 }

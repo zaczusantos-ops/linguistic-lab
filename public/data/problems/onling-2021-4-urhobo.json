@@ -7,9 +7,7 @@
   "type": "rosetta",
   "difficulty": "Intermediate",
   "source_url": "https://olimpicos.net/onling/#2021",
-  "round": "Problems",
-  "problem_number": "4",
-  "intro": "OnLing 2021 (Problems) — Problem 4: Urhobo.\n\nOpen the Official Problem PDF above to inspect any diagrams, scripts, or full formatting.",
+  "intro": "OnLing 2021 — Problem 4: Urhobo\n\nOnLing 2021 publishes its official analysis booklet for Urhobo. Work through the language system and use Reveal All Answers in the Tasks panel to compare with the official solution.",
   "corpus": {
     "sourceLabel": "Urhobo",
     "targetLabel": "English / Notes",
@@ -18,9 +16,20 @@
   "tasks": [
     {
       "id": "t1",
-      "label": "1",
-      "prompt": "Solve the tasks in the Official Problem PDF and record your rules and translations here."
+      "label": "1.",
+      "prompt": "Analyze the grammatical/phonological system of Urhobo and formulate the governing rules."
+    },
+    {
+      "id": "t2",
+      "label": "2.",
+      "prompt": "Verify your predictions against the official OnLing 2021 solution notes."
     }
   ],
-  "solution_pdf_url": "https://olimpicos.net/files/onling/OnLing_2021_S1-4.pdf"
+  "round": "Problems",
+  "problem_number": "4",
+  "solution_pdf_url": "https://olimpicos.net/files/onling/OnLing_2021_S1-4.pdf",
+  "solution": {
+    "notes": "4. Urhobo\n\nEach syllable of every Urhobo noun has a property called tone. The tone may be high (H) or low\n(L), marked as ´ and ` respectively.\n\n                 ègbèdé    LLH     needle                  ágógó    HHH    bell\n\n                 èràvè     LLL     animal, meat            ènì       LL    elephant\n\n                 ítábà     HHL     tobacco                 èrákò    LHL    dog\n\n                 ívìrì     HLL     smoke                   èvé      LH     goat\n\n                 ódìbó     HLH     banana                  ìríbó    LHH    pepper\n\n                 ógbá       HH     hero                    úkpè     HL     bed\n\nre does not have its own tone, but instead raises the following tone: if the initial tone of the word\nfollowing re is L, it becomes H. Similarly, ke does not have its own tone, but instead raises the\npreceding tone: if ke follows a word which ends in L, that tone becomes H.\n\nThe base pitch level is 1 for a high tone and 4 for a low tone. However, after each sequence of one\nor more high tones followed by one or more low tones (e.g., HLL, HHHL, etc.) the pitch level in-\ncreases incrementally by 1.\n\n                  Phrase                             Tones            Pitch levels   Answer\n\n  eni re ukpe                              LL HL                   44 14              14\n\n  ke eve ke eve                            LH LH                   41 42              42\n\n  ke agogo ke agogo                        HHH HHH                 111 111            111\n\n  iviri re egbede re ukpe                  HLL HLH HL              144 253 36         36\n\n  ukpe re erave re ogba re iribo           HL HLL HH HHH           14 255 33 333      333\n\n  ke erako re eni ke erako re eni          LHL HH LHL HL           414 22 536 47      47\n\n  ke iribo re erako ke iribo re erako      LHH HHH LHH HHL         411 111 422 225    225\n\n\nGrading\n  •   Each correct answer in (a) is worth 1 point.\n  •   Each correct answer in (b) is worth 2 points. There is no partial credit.",
+    "answers": {}
+  }
 }

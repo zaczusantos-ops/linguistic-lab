@@ -5,11 +5,9 @@
   "year": 2016,
   "language": "Malay",
   "type": "rosetta",
-  "difficulty": "Intermediate",
-  "source_url": "https://olimpicos.net/uklo/#2016",
-  "round": "Problems",
-  "problem_number": "1",
-  "intro": "UKLO Round 2 March 2016\n\nMalay is an Austronesian language spoken by the Malay people and people of other ethnic groups in the Malay Peninsula, southern Thailand, the Philippines and Singapore. Here are eight Malay sentences and their English translations. singer. Q.1. Translate the following into Malay. a. Beauty is not a gift. b. The rich girl is not a singer. c. His wealth is not for the girl. d. The man is not coming.",
+  "difficulty": "Olympiad",
+  "source_url": "https://www.uklo.org/past-exam-papers/",
+  "intro": "UKLO Round 2 March 2016\n\nMalay is an Austronesian language spoken by the Malay people and people of other ethnic groups in the Malay Peninsula, southern Thailand, the Philippines and Singapore. Here are eight Malay sentences and their English translations. singer.\n\nLanguage family: Austronesian, Malayo-Polynesian | Author: Bozhidar Bozhanov | UKLO official level/mean score: Round 2 [96%]",
   "corpus": {
     "sourceLabel": "Malay",
     "targetLabel": "English / Gloss",
@@ -59,10 +57,42 @@
   "tasks": [
     {
       "id": "t1",
-      "label": "1",
-      "prompt": "Solve the tasks in the Official Problem PDF and record your rules and translations here."
+      "label": "Q.1",
+      "prompt": "Translate the following into Malay."
+    },
+    {
+      "id": "t2",
+      "label": "Q.1.a",
+      "prompt": "Beauty is not a gift."
+    },
+    {
+      "id": "t3",
+      "label": "Q.1.b",
+      "prompt": "The rich girl is not a singer."
+    },
+    {
+      "id": "t4",
+      "label": "Q.1.c",
+      "prompt": "His wealth is not for the girl."
+    },
+    {
+      "id": "t5",
+      "label": "Q.1.d",
+      "prompt": "The man is not coming."
+    },
+    {
+      "id": "t6",
+      "label": "Q.1.e",
+      "prompt": "The gift from the singer is not beautiful."
+    },
+    {
+      "id": "t7",
+      "label": "Q.1.2",
+      "prompt": "Malay: not a hard problem Scoring: 1 point for each completely correct Malay word; no half marks. (max 24)  Accept itu ‘the’ after Kecantikan in a, showing it’s generic. a Kecantikan bukan hadiah. b Gadis kaya itu bukan penyani. c Kekayaannya bukan untuk gadis itu. d Manusia itu tidak datang. e Hadiah itu dari penyani itu tidak cantik. Comment  Abstract nouns (\"beauty\") are formed by surrounding the respective adjective (beautiful) with ke~an.  Words that modify a noun, such as adjectives and itu (‘the’) follow it,"
     }
   ],
-  "pdf_url": "https://olimpicos.net/files/uklo/UKLO_2016_2_Q1.pdf",
+  "round": "R2 · Round 2",
+  "problem_number": "1",
+  "pdf_url": "https://www.uklo.org/wp-content/uploads/2022/05/2016_R2.1-Malay.pdf",
   "solution_pdf_url": "https://olimpicos.net/files/uklo/UKLO_2016_2_S1.pdf"
 }

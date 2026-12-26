@@ -4,211 +4,35 @@
   "olympiad": "UKLO",
   "year": 2015,
   "language": "Hmong Hmong",
-  "type": "phonology",
+  "type": "rosetta",
   "difficulty": "Intermediate",
   "source_url": "https://olimpicos.net/uklo/#2015",
-  "round": "Problems",
-  "problem_number": "3",
-  "intro": "UKLO Round 2 March 2015\n\nHmong is a language of Southern China and Southeast Asia, especially the countries of Vietnam, Laos, and Thailand. One dialect of Hmong that is spoken in all of these countries is called Hmong Daw (or White Hmong). The sentences and phrases that you see below are from Hmong Daw, written in a writing system called RPA (Romanized Popular Alphabet). In this writing system, a doubled vowel character is pronounced as nasalized or with a following “ng” sound, and a following consonant symbol is used to show the tone of the syllable (high, mid, low, rising, or falling pitch). Hmong Daw has seven tones, one of which is indicated by the absence of any symbol. For instance, in this system, Hmong is written as Hmoob.",
+  "intro": "UKLO Round 2 March 2015\n\nHmong is a language of Southern China and Southeast Asia, especially the countries of Vietnam, Laos, and Thailand. One dialect of Hmong that is spoken in all of these countries is called Hmong Daw (or White Hmong). The sentences and phrases that you see below are from Hmong Daw, written in a writing system called RPA (Romanized Popular Alphabet). In this writing system, a doubled vowel character is pronounced as nasalized or with a following “ng” sound, and a following consonant symbol is used to show the tone of the syllable (high, mid, low, rising, or falling pitch). Hmong Daw has seven tones, one of which is indicated by the absence of any symbol. For instance, in this system, Hmong is written as Hmoob. The table on the next page contains 31 Hmong Daw sentences and phrases, and 31 English translations. Note that:",
   "corpus": {
-    "formALabel": "Form A",
-    "formBLabel": "Form B",
+    "sourceLabel": "Hmong Hmong",
+    "targetLabel": "Notes",
     "entries": [
       {
-        "id": "p-1",
-        "formA": "Neeg them nyiaj rau koj.",
-        "formB": "1.",
-        "gloss": "a very tall tree"
-      },
-      {
-        "id": "p-2",
-        "formA": "Nej sib pom lawm.",
-        "formB": "2.",
-        "gloss": "behave as one group"
-      },
-      {
-        "id": "p-3",
-        "formA": "phem dab phem tuag",
-        "formB": "3.",
-        "gloss": "grass sprouts"
-      },
-      {
-        "id": "p-4",
-        "formA": "Kuv lub tsev nqeeb phem heev.",
-        "formB": "4.",
-        "gloss": "He planted a grass plant."
-      },
-      {
-        "id": "p-5",
-        "formA": "Ua ib pawg.",
-        "formB": "5.",
-        "gloss": "People fear spirits."
-      },
-      {
-        "id": "p-6",
-        "formA": "Wb sib ntsib.",
-        "formB": "6.",
-        "gloss": "some legal proceedings"
-      },
-      {
-        "id": "p-7",
-        "formA": "Khib kuv heev.",
-        "formB": "7.",
-        "gloss": "He is very upset."
-      },
-      {
-        "id": "p-8",
-        "formA": "Dab tsis ntshai.",
-        "formB": "8.",
-        "gloss": "It offends me very much."
-      },
-      {
-        "id": "p-9",
-        "formA": "Nwg cog ib tsob tauj.",
-        "formB": "9.",
-        "gloss": "We (du.) are very ugly."
-      },
-      {
-        "id": "p-10",
-        "formA": "Nej tsis tau pom kuv.",
-        "formB": "10.",
-        "gloss": "speak Hmong language"
-      },
-      {
-        "id": "p-11",
-        "formA": "Ntuj no lawm.",
-        "formB": "11.",
-        "gloss": "Heaven is cold now."
-      },
-      {
-        "id": "p-12",
-        "formA": "Neeg Nplog pe mlom.",
-        "formB": "12.",
-        "gloss": "petition deities"
-      },
-      {
-        "id": "p-13",
-        "formA": "tej plaub tej ntug",
-        "formB": "13.",
-        "gloss": "a band of monkeys"
-      },
-      {
-        "id": "p-14",
-        "formA": "Kuv tsis tau ntsib nwg.",
-        "formB": "14.",
-        "gloss": "You (pl.) did not see me."
-      },
-      {
-        "id": "p-15",
-        "formA": "tsev hais plaub",
-        "formB": "15.",
-        "gloss": "You (pl.) see each other now."
-      },
-      {
-        "id": "p-16",
-        "formA": "neeg loj neeg siab",
-        "formB": "16.",
-        "gloss": "ugly as spirits and death"
-      },
-      {
-        "id": "p-17",
-        "formA": "hais lus Hmoob",
-        "formB": "17.",
-        "gloss": "People pay silver to you."
-      },
-      {
-        "id": "p-18",
-        "formA": "sib ntsib sib pom",
-        "formB": "18.",
-        "gloss": "Lao people reverence images."
-      },
-      {
-        "id": "p-19",
-        "formA": "tsis khib tsis chim",
-        "formB": "19.",
-        "gloss": "not angry or offended"
-      },
-      {
-        "id": "p-20",
-        "formA": "pe dab pe mlom",
-        "formB": "20.",
-        "gloss": "My grass house is very ugly."
-      },
-      {
-        "id": "p-21",
-        "formA": "ib pab liab",
-        "formB": "21.",
-        "gloss": "big and tall people"
-      },
-      {
-        "id": "p-22",
-        "formA": "Koj muaj kub.",
-        "formB": "22.",
-        "gloss": "Apes are like people."
-      },
-      {
-        "id": "p-23",
-        "formA": "ntau pab ntau pawg",
-        "formB": "23.",
-        "gloss": "Spirits dont fear."
-      },
-      {
-        "id": "p-24",
-        "formA": "Nej muaj tej tsev loj.",
-        "formB": "24.",
-        "gloss": "You (sg.) have gold."
-      },
-      {
-        "id": "p-25",
-        "formA": "Wb phem heev.",
-        "formB": "25.",
-        "gloss": "many factions"
-      },
-      {
-        "id": "p-26",
-        "formA": "Neeg ntshai dab.",
-        "formB": "26.",
-        "gloss": "I did not meet him."
-      },
-      {
-        "id": "p-27",
-        "formA": "Nwg chim heev.",
-        "formB": "27.",
-        "gloss": "worship images and spirits"
-      },
-      {
-        "id": "p-28",
-        "formA": "ntsis tauj ntsis nqeeb",
-        "formB": "28.",
-        "gloss": "court (house of speaking legal"
-      },
-      {
-        "id": "p-29",
-        "formA": "Cuam zoo li neeg.",
-        "formB": "29.",
-        "gloss": "encounter one another"
-      },
-      {
-        "id": "p-30",
-        "formA": "thov ntuj thov dab",
-        "formB": "30.",
-        "gloss": "You (pl.) have some big houses."
-      },
-      {
-        "id": "p-31",
-        "formA": "ib tsob ntoo siab heev",
-        "formB": "31.",
-        "gloss": "We (du.) met each other."
+        "id": "r-1",
+        "source": "Do-This-Do-That in Hmong",
+        "target": ""
       }
     ]
   },
   "tasks": [
     {
       "id": "t1",
-      "label": "1",
-      "prompt": "Solve the tasks in the Official Problem PDF and record your rules and translations here."
+      "label": "Q.3.1",
+      "prompt": "Pair each Hmong expression with its English translation by writing the latter’s number in the first column of the table."
+    },
+    {
+      "id": "t2",
+      "label": "Q.3.2",
+      "prompt": "Translate the following into Hmong: Lao and Hmong people behave as primates have precious metals # Hmong # English Neeg them nyiaj rau koj. 1. a very tall tree Nej sib pom lawm. 2. behave as one group phem dab phem tuag 3. grass sprouts Kuv lub tsev nqeeb phem heev. 4. He planted a grass plant. Ua ib pawg. 5. People fear spirits. Wb sib ntsib. 6. some legal proceedings"
     }
   ],
+  "round": "Problems",
+  "problem_number": "3",
   "pdf_url": "https://olimpicos.net/files/uklo/UKLO_2015_2_Q3.pdf",
   "solution_pdf_url": "https://olimpicos.net/files/uklo/UKLO_2015_2_S3.pdf"
 }

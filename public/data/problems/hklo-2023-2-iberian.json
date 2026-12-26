@@ -7,8 +7,6 @@
   "type": "rosetta",
   "difficulty": "Intermediate",
   "source_url": "https://olimpicos.net/hklo/#2023",
-  "round": "Problems",
-  "problem_number": "2",
   "intro": "Problem 2 (25 points). Below is given an inscribed lead tablet discovered in 1994 in Alicante, Spain. It shows a text in the Iberian language, written in the Levantine system:\n\nBelow are given, in random order, the Latin transcriptions of 13 of the words that appear on the tablet. One of the words contains a mistake!\n\narbais, aurelen, bantaśkalir, bantubailkunḿi, belśtaukui, beŕenultiteś, iumabeleś, kitei, kuteŕnaniśil, śebiŕin, sonai, taubaśtetaś, toroś\n\n(continued on next page)",
   "corpus": {
     "sourceLabel": "Iberian",
@@ -29,34 +27,51 @@
     {
       "id": "t3",
       "label": "d",
-      "prompt": "…uki…ŕe                e. keke…r…ban            f. …n…le…s                   g. n…i Write the full transcription of these words."
+      "prompt": "…uki…ŕe"
     },
     {
       "id": "t4",
+      "label": "e",
+      "prompt": "keke…r…ban"
+    },
+    {
+      "id": "t5",
+      "label": "f",
+      "prompt": "…n…le…s"
+    },
+    {
+      "id": "t6",
+      "label": "g",
+      "prompt": "n…i"
+    },
+    {
+      "id": "t7",
+      "label": "7",
+      "prompt": "Write the full transcription of these words."
+    },
+    {
+      "id": "t8",
       "label": "c",
       "prompt": "The number 31 appears somewhere on the tablet. Below are given some more numerals in the same notation system: | |||"
     },
     {
-      "id": "t5",
+      "id": "t9",
       "label": "a",
-      "prompt": "\u0013 \u0013                              b. ||                                 \u001a || |||"
+      "prompt": "\u0013 \u0013 b. || \u001a || |||"
     },
     {
-      "id": "t6",
+      "id": "t10",
       "label": "c",
       "prompt": "\u001a Write them using Arabic numerals."
     },
     {
-      "id": "t7",
+      "id": "t11",
       "label": "d",
-      "prompt": "Write the Latin transcription of the remaining words, in the order in which they appear on the tablet. △ !    Iberian is an extinct unclassified language which used to be spoken in the regions of present-day Spain and France around the 1st c. AD. ŕ, ś, and ḿ are consonants similar to r, s, and m, respectively. —Vlad A. Neacșu"
-    },
-    {
-      "id": "t8",
-      "label": "3",
-      "prompt": "(25 points). Reading a book about Yao people and the Yao language, you stumble across a chapter explaining the different meanings of kinship terms with other kinship terms: Kinshp term        Description atati jua amao amao jua atati ambuje atati jua atati amao jua amao acimweni jua atati atati              mwanache ŵandu jua akwelume jua amao mwanache ŵandu jua atati ŵakongwe jua amao cemwali jua atati atati ŵakongwe     mwanache ŵakongwe jua akwelume jua amao"
+      "prompt": "Write the Latin transcription of the remaining words, in the order in which they appear on the tablet."
     }
   ],
+  "round": "Problems",
+  "problem_number": "2",
   "pdf_url": "https://olimpicos.net/files/hklo/HKLO_2023_Q2.pdf",
   "solution_pdf_url": "https://olimpicos.net/files/hklo/HKLO_2023_S2.pdf"
 }

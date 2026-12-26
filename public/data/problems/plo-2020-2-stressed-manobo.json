@@ -7,17 +7,15 @@
   "type": "rosetta",
   "difficulty": "Advanced",
   "source_url": "https://olimpicos.net/plo/#2020",
-  "round": "Junior and Senior",
-  "problem_number": "2",
   "intro": "Given below are some words in Sarangani Manobo2 . Each word has the location of stress (i.e. emphasis) marked with ˈ at the beginning of the stressed syllable. ˈbaso, deˈitek, meneˈnoo, meˈama, beˈgas, leˈkat, ˈotaw, eteˈbay, bineleˈsan, ˈdeget, ˈbenget, miˈneles, ˈikan, ˈdoen",
   "corpus": {
     "sourceLabel": "Sarangani Manobo",
-    "targetLabel": "English / Notes",
+    "targetLabel": "English / Gloss",
     "entries": [
       {
         "id": "r-1",
-        "source": "Problem 2: Stressed Manobo                                                                      (15 marks)",
-        "target": ""
+        "source": "Problem 2: Stressed Manobo",
+        "target": "(15 marks)"
       }
     ]
   },
@@ -25,29 +23,61 @@
     {
       "id": "t1",
       "label": "1",
-      "prompt": "Assignment 1: (10 marks) Mark the stress in the following Sarangani Manobo words with ˈ at the beginning of the stressed syllable:"
+      "prompt": "(10 marks) Mark the stress in the following Sarangani Manobo words with ˈ at the beginning of the stressed syllable:"
     },
     {
       "id": "t2",
-      "label": "a",
-      "prompt": "mengabat                                              (e) tadon"
+      "label": "1.a",
+      "prompt": "mengabat"
     },
     {
       "id": "t3",
-      "label": "b",
-      "prompt": "migbasa                                               (f) belegkong"
+      "label": "1.e",
+      "prompt": "tadon"
     },
     {
       "id": "t4",
-      "label": "c",
-      "prompt": "iselem                                                (g) mola"
+      "label": "1.b",
+      "prompt": "migbasa"
     },
     {
       "id": "t5",
-      "label": "d",
-      "prompt": "benal                                                 (h) medaet Assignment 2: (5 marks) Given a new word in Sarangani Manobo, how would you identify the syllables in the word? Once you have identified the syllables, how would you determine which syllable is stressed? – Saujas Vaduguru Problem 3: Tenji Braille                                                                        (15 marks) Here are five Japanese words and their corresponding Tenji Braille3 transliterations:"
+      "label": "1.f",
+      "prompt": "belegkong"
+    },
+    {
+      "id": "t6",
+      "label": "1.c",
+      "prompt": "iselem"
+    },
+    {
+      "id": "t7",
+      "label": "1.g",
+      "prompt": "mola"
+    },
+    {
+      "id": "t8",
+      "label": "1.d",
+      "prompt": "benal"
+    },
+    {
+      "id": "t9",
+      "label": "1.h",
+      "prompt": "medaet"
+    },
+    {
+      "id": "t10",
+      "label": "2",
+      "prompt": "(5 marks) Given a new word in Sarangani Manobo, how would you identify the syllables in the word? Once you have identified the syllables, how would you determine which syllable is stressed? – Saujas Vaduguru"
+    },
+    {
+      "id": "t11",
+      "label": "2.3",
+      "prompt": "Tenji Braille (15 marks) Here are five Japanese words and their corresponding Tenji Braille3 transliterations: asa morning ⠁⠱ kaigi meeting ⠡⠃⠐⠣ fukuro pocket ⠭⠩⠚ sakura cherry blossom ⠱⠩⠑ otokonoko boy ⠊⠞⠪⠎⠪ Sarangani Manobo is one of the languages comprising the Manobo subgroup within the Philippine"
     }
   ],
+  "round": "Junior and Senior",
+  "problem_number": "2",
   "pdf_url": "https://olimpicos.net/files/plo/PLO_2020_Q2.pdf",
   "solution_pdf_url": "https://olimpicos.net/files/plo/PLO_2020_S2.pdf"
 }

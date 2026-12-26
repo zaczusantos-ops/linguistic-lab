@@ -7,8 +7,6 @@
   "type": "rosetta",
   "difficulty": "Intermediate",
   "source_url": "https://olimpicos.net/hklo/#2019",
-  "round": "Problems",
-  "problem_number": "5",
   "intro": "Individual Contest Problems\n\nProblem 5 (20 points). Mongolian\n\nYou plan to travel in Inner Mongolia. When you read a map of Inner Mongolia, you saw a number of place names in Mongolian and you would like to choose the place you want to go. Now look at the following place names on the map:\n\nᠦᠵᠦᠮᠦᠴᠢᠨ ᠬᠦᠨᠳᠡᠯᠡᠨ ᠰᠥᠨᠢᠳ ᠮᠣᠩᠭᠣᠯ\n\nᠬᠤᠷᠢᠨᠭᠡᠷ\n\nᠤᠷᠳᠥᠰ ᠵᠠᠷᠦᠳ\n\nᠨᠠᠢᠮᠠᠨ",
   "corpus": {
     "sourceLabel": "Mongolian",
@@ -33,101 +31,6 @@
         "id": "r-4",
         "source": "7",
         "target": "8"
-      },
-      {
-        "id": "r-5",
-        "source": "Mongolian",
-        "target": "Latin transliteration"
-      },
-      {
-        "id": "r-6",
-        "source": "a",
-        "target": "ordos"
-      },
-      {
-        "id": "r-7",
-        "source": "b",
-        "target": "bugutu"
-      },
-      {
-        "id": "r-8",
-        "source": "c",
-        "target": "xöndelen"
-      },
-      {
-        "id": "r-9",
-        "source": "d",
-        "target": "jarud"
-      },
-      {
-        "id": "r-10",
-        "source": "e",
-        "target": "tümed"
-      },
-      {
-        "id": "r-11",
-        "source": "f",
-        "target": "arun"
-      },
-      {
-        "id": "r-12",
-        "source": "g",
-        "target": "xaraqin"
-      },
-      {
-        "id": "r-13",
-        "source": "h",
-        "target": "üjümüqin"
-      },
-      {
-        "id": "r-14",
-        "source": "i",
-        "target": "naiman"
-      },
-      {
-        "id": "r-15",
-        "source": "j",
-        "target": "xoringer"
-      },
-      {
-        "id": "r-16",
-        "source": "k",
-        "target": "buiir"
-      },
-      {
-        "id": "r-17",
-        "source": "l",
-        "target": "dalat"
-      },
-      {
-        "id": "r-18",
-        "source": "m",
-        "target": "sönid"
-      },
-      {
-        "id": "r-19",
-        "source": "n",
-        "target": "xölün"
-      },
-      {
-        "id": "r-20",
-        "source": "o",
-        "target": "dörbed"
-      },
-      {
-        "id": "r-21",
-        "source": "p",
-        "target": "darxan"
-      },
-      {
-        "id": "r-22",
-        "source": "q",
-        "target": "xoolin"
-      },
-      {
-        "id": "r-23",
-        "source": "i.",
-        "target": "ᠬᠤᠷᠴᠢᠨ"
       }
     ]
   },
@@ -135,9 +38,31 @@
     {
       "id": "t1",
       "label": "1",
-      "prompt": "Solve the tasks in the Official Problem PDF and record your rules and translations here."
+      "prompt": "Match each Mongolian name with its Latin transliteration. Fill in the blank by writing down the number of the Mongolian place names listed above. Hint: As Mongolian scripts reflect Mongolian pronunciations long time ago, different letters in modern Mongolian may be written in the exactly same form in Mongolian scripts. Individual Contest Problems Mongolian Latin transliteration example 0 mongol a ordos"
+    },
+    {
+      "id": "t2",
+      "label": "2",
+      "prompt": "Write down the correct Latin transliterations for the following place names. Hints:"
+    },
+    {
+      "id": "t3",
+      "label": "2.a",
+      "prompt": "Please use the following vowels: a, e, i, o, u. Answers with vowels outside the list are incorrect."
+    },
+    {
+      "id": "t4",
+      "label": "2.b",
+      "prompt": "The ending letters of the Latin transliterations of the following four words are different. No. Mongolian Latin transliteration"
+    },
+    {
+      "id": "t5",
+      "label": "2.i",
+      "prompt": "ᠬᠤᠷᠴᠢᠨ ᠵᠠᠯᠠᠶᠢᠳ ii. ᠤᠷᠤᠰ iii. ᠬᠠᠶᠢᠯᠠᠷ iv."
     }
   ],
+  "round": "Problems",
+  "problem_number": "5",
   "pdf_url": "https://olimpicos.net/files/hklo/HKLO_2019_Q5.pdf",
   "solution_pdf_url": "https://olimpicos.net/files/hklo/HKLO_2019_S5.pdf"
 }

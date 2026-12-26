@@ -1,0 +1,158 @@
+{
+  "id": "uklo-archive-2013-r1-5-bulgarian",
+  "title": "Bulgarian",
+  "olympiad": "UKLO",
+  "year": 2013,
+  "language": "Bulgarian",
+  "type": "rosetta",
+  "difficulty": "Advanced",
+  "source_url": "https://www.uklo.org/past-exam-papers/",
+  "intro": "2013\n\nHere are some Bulgarian noun phrases in the form ‘quantifier’ (i.e. numeral or “many”) + noun. Note: Bulgarian normally uses the Cyrillic alphabet (as in български език), but this problem uses the Roman alphabet instead, with c for a \"ts\" sound and ə for the sound at the end of sofa. Otherwise, the letters sound as in English. Question\n\nLanguage family: Indo-European, Balto-Slavic | Author: Bozhidar Bozhanov | UKLO official level/mean score: Foundation / Intermediate / Advanced [59% // 70% // 72%]",
+  "corpus": {
+    "sourceLabel": "Bulgarian",
+    "targetLabel": "English / Gloss",
+    "entries": [
+      {
+        "id": "r-1",
+        "source": "5",
+        "target": "Bulgarian (15 marks)"
+      },
+      {
+        "id": "r-2",
+        "source": "•",
+        "target": "dvama uchenici - two students"
+      },
+      {
+        "id": "r-3",
+        "source": "•",
+        "target": "devet garderoba - nine wardrobes"
+      },
+      {
+        "id": "r-4",
+        "source": "•",
+        "target": "mnogo uchenici - many students"
+      },
+      {
+        "id": "r-5",
+        "source": "•",
+        "target": "edin sandək - one chest"
+      },
+      {
+        "id": "r-6",
+        "source": "•",
+        "target": "tri sandəka - three chests"
+      },
+      {
+        "id": "r-7",
+        "source": "•",
+        "target": "mnogo sandəci - many chests"
+      },
+      {
+        "id": "r-8",
+        "source": "•",
+        "target": "devetima baləci - nine morons"
+      },
+      {
+        "id": "r-9",
+        "source": "•",
+        "target": "mnogo garderobi - many wardrobes"
+      },
+      {
+        "id": "r-10",
+        "source": "•",
+        "target": "shestima programisti - six programmers"
+      },
+      {
+        "id": "r-11",
+        "source": "•",
+        "target": "chetiri kapaka - four covers"
+      },
+      {
+        "id": "r-12",
+        "source": "•",
+        "target": "mnogo programisti - many programmers"
+      },
+      {
+        "id": "r-13",
+        "source": "•",
+        "target": "trima chistachi - three cleaners"
+      },
+      {
+        "id": "r-14",
+        "source": "•",
+        "target": "edin balək - one moron"
+      }
+    ]
+  },
+  "tasks": [
+    {
+      "id": "t1",
+      "label": "5",
+      "prompt": "Translate the following into Bulgarian:"
+    },
+    {
+      "id": "t2",
+      "label": "1",
+      "prompt": "six covers"
+    },
+    {
+      "id": "t3",
+      "label": "2",
+      "prompt": "many morons"
+    },
+    {
+      "id": "t4",
+      "label": "3",
+      "prompt": "four cleaners"
+    },
+    {
+      "id": "t5",
+      "label": "4",
+      "prompt": "many covers"
+    },
+    {
+      "id": "t6",
+      "label": "5",
+      "prompt": "one programmer"
+    },
+    {
+      "id": "t7",
+      "label": "6",
+      "prompt": "three students 2013 5 Bulgarian [15 marks] 12 points: • 2 points each for 1-6. • 1 point for 1 word completely correct. Require exact spelling. • No half points."
+    },
+    {
+      "id": "t8",
+      "label": "1",
+      "prompt": "shest kapaka"
+    },
+    {
+      "id": "t9",
+      "label": "2",
+      "prompt": "mnogo baləci"
+    },
+    {
+      "id": "t10",
+      "label": "3",
+      "prompt": "chetirima chistachi"
+    },
+    {
+      "id": "t11",
+      "label": "4",
+      "prompt": "mnogo kapaci"
+    },
+    {
+      "id": "t12",
+      "label": "5",
+      "prompt": "edin programist"
+    },
+    {
+      "id": "t13",
+      "label": "6",
+      "prompt": "trima uchenici"
+    }
+  ],
+  "round": "R1 · Foundation, Intermediate, Advanced",
+  "problem_number": "5",
+  "pdf_url": "https://www.uklo.org/wp-content/uploads/2022/09/2013.5-Bulgarian.pdf",
+  "solution_pdf_url": "https://www.uklo.org/wp-content/uploads/2022/09/2013.5-Bulgarian.pdf"
+}

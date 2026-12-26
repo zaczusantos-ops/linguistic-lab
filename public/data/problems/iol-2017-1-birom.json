@@ -7,8 +7,6 @@
   "type": "numerals",
   "difficulty": "Olympiad",
   "source_url": "https://olimpicos.net/iol/#2017",
-  "round": "Individual Contest",
-  "problem_number": "1",
   "intro": "Problem 1 (20 points). Here are some arithmetic equalities in Birom:\n\nAll numbers in this problem are greater than 0 and less than 125.",
   "corpus": {
     "kind": "equations",
@@ -59,9 +57,11 @@
     {
       "id": "t5",
       "label": "c",
-      "prompt": "Write out in Birom: 6, 22, 97, 120. △ !      Birom belongs to the Plateau group of the Benue-Congo branch of the Atlantic-Congo family. It is spoken by approx. 1,000,000 people in Nigeria. ɛ is a vowel. ŋ and ʃ are consonants. The doubling of a vowel denotes length. The marks ˊ, ˉ and ˋ indicate high, middle, and low tone, respectively. ak = |a × a ×{z· · · × a}; a1 = a.                                      —Milena Veneva"
+      "prompt": "Write out in Birom: 6, 22, 97, 120."
     }
   ],
+  "round": "Individual Contest",
+  "problem_number": "1",
   "pdf_url": "https://olimpicos.net/files/iol/IOL_2017_Q1-5.pdf",
   "solution_pdf_url": "https://olimpicos.net/files/iol/IOL_2017_S1-5.pdf"
 }

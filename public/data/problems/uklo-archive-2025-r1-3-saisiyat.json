@@ -1,0 +1,142 @@
+{
+  "id": "uklo-archive-2025-r1-3-saisiyat",
+  "title": "Saisiyat",
+  "olympiad": "UKLO",
+  "year": 2025,
+  "language": "Saisiyat",
+  "type": "rosetta",
+  "difficulty": "Foundation",
+  "source_url": "https://www.uklo.org/past-exam-papers/",
+  "intro": "Problem 3. Saisiyat (10 marks) Saisiyat is an indigenous language spoken by the Saisiyat people in the mountainous regions of North-West Taiwan. It is spoken by just under 6,000 people. It is considered endangered as few young people use it, but in recent years with help from the Taiwanese government, there is an effort to save Saisiyat as an indigenous language. Below are some Saisiyat sentences with possible English translations. Note that in some instances, some context about the situation affects the grammar of the Saisiyat sentence, but not the English translation. This context is given to you in [square brackets]. The two symbols ‘ and ’ represent a particular pronunciation of the vowel after or before it.\n\n[It is his own child] [It is the father’s own child]\n\nLanguage family: Austronesian | Author: Babette Verhoeven | UKLO official level/mean score: Breakthrough / Foundation [32% // 49%]",
+  "corpus": {
+    "sourceLabel": "Saisiyat",
+    "targetLabel": "English / Gloss",
+    "entries": [
+      {
+        "id": "r-1",
+        "source": "Tatini’ tomalek ka ‘aewpir.",
+        "target": "The old man cooks some sweet potato."
+      },
+      {
+        "id": "r-2",
+        "source": "Sia komaat ka kinaat no korkoring.",
+        "target": "He writes the child a letter."
+      },
+      {
+        "id": "r-3",
+        "source": "Yaba’ somatel ka kakaat no korkoring.",
+        "target": "The father sends the child a pen."
+      },
+      {
+        "id": "r-4",
+        "source": "Sia mobay ka kakaat ka korkoring.",
+        "target": "He gives the child a pen."
+      },
+      {
+        "id": "r-5",
+        "source": "Yaba’ saeoe ka talor ka korkoring.",
+        "target": "The father offers the child some aubergine."
+      },
+      {
+        "id": "r-6",
+        "source": "Sia mobay ka ‘aehoe’ ka korkoring.",
+        "target": "She gives the child a dog."
+      },
+      {
+        "id": "r-7",
+        "source": "Tatini’ mobay ka ‘aewpir no ‘aehoe’.",
+        "target": "The old man gives the dog some sweet potato."
+      },
+      {
+        "id": "r-8",
+        "source": "Sia mobay ka kakaat hisia.",
+        "target": "She gives him a pen."
+      },
+      {
+        "id": "r-9",
+        "source": "‘Oya’ pasibaeaeh ka kakaat ‘inisia.",
+        "target": "The mother lends him a pen."
+      }
+    ]
+  },
+  "tasks": [
+    {
+      "id": "t1",
+      "label": "Q3.1",
+      "prompt": "Translate the following sentences into Saisiyat, taking the context into account if it is given."
+    },
+    {
+      "id": "t2",
+      "label": "Q3.1.1",
+      "prompt": "The child writes mother a letter."
+    },
+    {
+      "id": "t3",
+      "label": "Q3.1.2",
+      "prompt": "The father gives him some aubergine. [The father is angry with him]"
+    },
+    {
+      "id": "t4",
+      "label": "Q3.1.3",
+      "prompt": "She gives him some sweet potato. [She is not angry with him]"
+    },
+    {
+      "id": "t5",
+      "label": "Q3.1.4",
+      "prompt": "The child offers the old man some sweet potato. [The old man is away in hospital, and the child sends some sweet potato into hospital for him] [This problem continues on the next page.] Here are some more Saisiyat words: rayhil = money amilika = foreigner kaibaaen = clothes ayam = pork ‘aehael = sibling, brother or sister"
+    },
+    {
+      "id": "t6",
+      "label": "Q3.2",
+      "prompt": "Translate the following into English. If the Saisiyat sentence conveys extra context, suggest one option of what it might be."
+    },
+    {
+      "id": "t7",
+      "label": "Q3.2.5",
+      "prompt": "Yaba’ mobay ka rayhil ‘inisia."
+    },
+    {
+      "id": "t8",
+      "label": "Q3.2.6",
+      "prompt": "‘Oya’ pasibaeaeh ka kaibaaen no korkoring."
+    },
+    {
+      "id": "t9",
+      "label": "Q3.2.7",
+      "prompt": "‘Oya’ pasibaeaeh ka kaibaaen ka korkoring."
+    },
+    {
+      "id": "t10",
+      "label": "Q3.3",
+      "prompt": "Translate the following into Saisiyat, taking the context into account:"
+    },
+    {
+      "id": "t11",
+      "label": "Q3.3.8",
+      "prompt": "The old man gives the father the money. [The old man does not really want to give the father any money]"
+    },
+    {
+      "id": "t12",
+      "label": "Q3.3.9",
+      "prompt": "The mother offers the money to the child. [The mother is happy to give her child money]"
+    },
+    {
+      "id": "t13",
+      "label": "Q3.3.10",
+      "prompt": "The child offers sweet potato to the sibling. [It is the child’s own sibling]"
+    },
+    {
+      "id": "t14",
+      "label": "Q3.3.11",
+      "prompt": "He offers pork to the foreigner. [He does not know the foreigner] Map credit: Kwamikagami, CC BY-SA 3.0, https://commons.wikimedia.org/w/index.php?curid=5694372"
+    }
+  ],
+  "round": "R1 · Breakthrough, Foundation",
+  "problem_number": "3",
+  "pdf_url": "https://www.uklo.org/wp-content/uploads/2025/04/2025R1-3-Saisiyat.pdf",
+  "solution_pdf_url": "https://www.uklo.org/wp-content/uploads/2025/04/2025R1-3-Saisiyat.pdf",
+  "solution": {
+    "notes": "2025 – Round 1\n\n Problem 3. Saisiyat Answers\n  3.1    1. Korkoring komaat + ka kinaat + no ‘oya’.\n\n\n         2. Yaba’ mobay + ka talor + ‘inisia.\n\n\n         3. Sia mobay + ka ‘aewpir + hisia.\n\n\n         4. Korkoring saeoe + ka ‘aewpir + no tatini’.\n\n\n\n  3.2    5. The father gives money to him. [e.g. He is far away, the father doesn’t like him]\n\n\n         6. The mother lends the child (the/some) clothes. [e.g. not her child, she is angry with the child,\n         the child is far away]\n\n\n         7. The mother lends the child (the/some) clothes. [e.g. it is her child, the child is close by]\n\n\n\n  3.3    8. Tatini’ mobay + ka rayhil + no yaba’.\n\n\n         9. ‘Oya’ saeoe + ka rayhil + ka korkoring.\n\n\n         10. Korkoring saeoe + ka ‘aewpir + ka ‘aehael.\n\n\n         11. Sia saeoe + ka ayam + no amilika.\n\n\n Maximum 33 pts.\n\nQ 3.1 Max 12. 1 pt per component separated by a +, in the correct order. Do not distinguish between\n      ‘ and ’. Allow minor misspellings, e.g. komat for komaat. Do not require capital letters.\n\nQ 3.2 Max 9. 3 pt if correct translation and a valid context. Award 1 pt if either just the translation\n      is correct, or the context is valid.\n\n        A context is valid for 5 and 6 if it conveys a sense of distance, either physical or emotional. It\n        is valid for 7 if it conveys a sense of closeness, either physical or emotional.\n\nQ 3.3 Max 12. 1 pt per component separated by a + in the correct order. Do not distinguish between\n      ‘ and ’. Allow minor misspellings, e.g. tatini for tatini’. Do not require capital letters.\n\n2025 – Round 1\n\nProblem 3. Saisiyat Commentary\n   • Word order: Agent - Verb - (ka) Direct Object - (ka/no) Indirect Object\n\n   • ka sia > hisia, no sia > ‘inisia\n\n   • no is used to indicate either physical or emotional distance between the agent and the indirect\n     object; ka is used otherwise.\n\n\n    In Saisiyat, case is marked with prefixes. In this case, the accusative case is marked with ka\nbefore the noun, as in ka korkoring and the dative case with no, as in no korkoring.\n    When a verb is ditransitive, such as the English verb give, it takes two nouns or noun phrases as\nobjects: we tend to refer to these as direct object and indirect object.\n    For example:\n    Ali gives the child a book – here the child is the receiver (indirect object) and a book is the thing being\ngiven (direct object). In many languages, such as Saisiyat, these different roles can be indicated with\ndifferent cases: the accusative case for direct objects (marked with ka in Saisiyat) and the dative case\nfor indirect objects (marked with no in Saisiyat).\n    Unlike English, which has only a few ditransitive verbs, Saisiyat has more verbs that can be used\nin a ditransitive construction with two nouns / noun phrases, such as offer (saeoe).\n    There is also a twist in Saisiyat when it comes to using dative case for indirect objects, as you\ncan also use the accusative case for indirect objects in situations where the indirect object is close\neither physically or emotionally. As in the example sentence: Sia mobay ka kakaat ka korkoring (He\ngives the child a pen), where ka is used for both kakaat (pen) and korkoring (child). Here, the child is\nclose by, so ka is used.\n    But where there is a distance (either physical or emotional), the no (dative) prefix is used:\n\n   • Sia komaat ka kinaat no korkoring. – He writes the child a letter – pragmatically, you write letters\n     to people who are not in the same place, so the dative no is used.\n…",
+    "answers": {}
+  }
+}

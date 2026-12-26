@@ -1,0 +1,65 @@
+{
+  "id": "uklo-archive-2012-r1-2-danish",
+  "title": "Danish",
+  "olympiad": "UKLO",
+  "year": 2012,
+  "language": "Danish",
+  "type": "numerals",
+  "difficulty": "Foundation",
+  "source_url": "https://www.uklo.org/past-exam-papers/",
+  "intro": "UKLO Round 1 2012 Here are some examples of Danish numbers: 3 = tre 4 = fire 5 = fem 6 = seks 7 = syv 20 = tyve 30 = tredive 40 = fyrre 57 = syvoghalvtreds 60 = tres 78 = otteoghalvfjerds 80 = firs\n\nLanguage family: Indo-European, Germanic | Author: Mike Swan | UKLO official level/mean score: Foundation_ [58%]",
+  "corpus": {
+    "kind": "list",
+    "entries": [
+      {
+        "id": "n-1",
+        "expression": "2. Danish numbers (5 marks)"
+      }
+    ]
+  },
+  "tasks": [
+    {
+      "id": "t1",
+      "label": "2.",
+      "prompt": "(Write your answers on the separate answer sheet.) Express the following Danish numbers in figures:"
+    },
+    {
+      "id": "t2",
+      "label": "2..a",
+      "prompt": "treogtyve"
+    },
+    {
+      "id": "t3",
+      "label": "2..b",
+      "prompt": "seksoghalvtreds"
+    },
+    {
+      "id": "t4",
+      "label": "2..c",
+      "prompt": "fireogtres"
+    },
+    {
+      "id": "t5",
+      "label": "2..d",
+      "prompt": "femoghalvfjerds"
+    },
+    {
+      "id": "t6",
+      "label": "2..e",
+      "prompt": "syvoghalvfems What is the Danish for these figures:"
+    },
+    {
+      "id": "t7",
+      "label": "Q2",
+      "prompt": "Danish numbers (5 marks)"
+    }
+  ],
+  "round": "R1 · Foundation",
+  "problem_number": "2",
+  "pdf_url": "https://www.uklo.org/wp-content/uploads/2022/09/2012.2-Danish.pdf",
+  "solution_pdf_url": "https://www.uklo.org/wp-content/uploads/2022/09/2012.2-Danish.pdf",
+  "solution": {
+    "notes": "SOLUTION\n                     How to mark an UKLO script\nTerminology\n    •   target: the correct answer; e.g. ‘A B C d’ (where X, Y and Z are wrong)\n    •   script answer: the answer in the script you’re marking; e.g. ‘A X C D’.\n    •   point: a number that you assign, which the spreadsheet eventually translates\n        into a ‘mark’; e.g. 1 for A\n    •   unit: a part of the target that carries a point; e.g. A, X and C. Typically a unit\n        is a word, a phrase or a word-part.\n    •   sign: a ‘mark’ that you make on each unit in the script.\n             o tick: on a completely right unit; e.g. on A and C\n             o cross: on a completely wrong unit; e.g. on X\n             o half: on a partly right unit; e.g. on D (for d)\n\nExample:\n\n                                                                      ½\nA                       X                      C                      d\n\n    •   score: the number you assign to the entire script, following the directions in\n        the marking scheme.\n\nPrinciples\n    •   Each correct unit or partly right unit in the script answer increases the score.\n    •   Completely wrong units in the script answer are penalised simply by not\n        increasing the score.\n            o e.g. A X C d scores 3 because X scores 0.\n    •   Similarly, units in the target that are missing from the script answer are\n        penalised simply by not increasing the score.\n            o e.g. A C d scores 3 because only A, C and d score anything.\n    •   But if the script answer contains more units than the target, the surplus units\n        should be penalised.\n            o e.g. A B C d X scores 3 because X scores -1, though A B C d score 4.\n    •   No score should be worse than a completely blank answer, so there are no\n        negative scores.\n            o e.g. A B C d X Y Z Z Z scores 0, because althought each X, Y and Z\n                reduces the score by 1, the effect stops when the score reaches 0.\n\nHow to score\n    1. Follow the marking sheet for\n           a. recognising units\n           b. assigning ticks and halves\n           c. assigning points for ticks and halves.\n\n2. Count the units in the script answer and compare this number with the number\n       of units in the target. If the script answer contains more units than the target,\n       go to 4. Otherwise (i.e. in the vast majority of cases) go to 3.\n    3. Add up all the points for ticks and halves. That’s the score.\n    4. As in 3, but then deduct the number of surplus units, i.e. the difference\n       between the numbers of units in the script answer and in the target.\n\n\n\nQ2. Danish numbers (5 marks, 10 points)\n a. 23          b. 56            c. 64               d. 75           e. 97\n f. otte        g. syvogtyve     h. seksogtredive    i. femogtres    j.             1\n                                                                     otteoghalvfems\n\n\nComments:\nComments on Danish\nThis is slightly tricky because some Danish numbers are based not on ten (as in\nEnglish) but on scores (a score is 20), as in English ‘three score and ten’, and of these\nnumbers, some count ten (halv = half a score) back from the next (rather like the\nGerman time system, where halb sechs literally means ‘half six’ but actually means\n‘half past five’). Once you’ve grasped this general point about the system, everything\nis straightforward:\n     • og means ‘and’,\n     • the individual numbers are more or less obvious\n     • but the ‘scores’ numbers have two forms, for use with and without halv; for\n         example, 80 is firs but in 78, firs is replaced by fjerds.\n…",
+    "answers": {}
+  }
+}

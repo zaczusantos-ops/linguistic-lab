@@ -4,117 +4,80 @@
   "olympiad": "NACLO",
   "year": 2026,
   "language": "Kogi",
-  "type": "kibuzi",
+  "type": "rosetta",
   "difficulty": "Intermediate",
   "source_url": "https://olimpicos.net/naclo/#2026",
-  "round": "Problems",
-  "problem_number": "3",
-  "intro": "akhiengua nigukú Kogi is a language spoken by around 10,000 people in Colombia. Two Kogi‐speaking friends are talking to each other. The picture on the right shows an illustration of one situation where the phrase akhiengua nigukú might occur in their dialogue. Below are eight more excerpts of dialogue in Kogi and illustrations of situations in which they might occur, in arbitrary order. C1. Match each excerpt of dialogue 1–8 to its corresponding situation A–H: C2. Here are three more situations: Write the Kogi dialogue that would be appropriate for each of the situations above:",
+  "intro": "akhiengua nigukú Kogi is a language spoken by around 10,000 people in Colombia. Two Kogi‐speaking friends are talking to each other. The picture on the right shows an illustration of one situation where the phrase akhiengua nigukú might occur in their dialogue. Below are eight more excerpts of dialogue in Kogi and illustrations of situations in which they might occur, in arbitrary order.",
   "corpus": {
     "sourceLabel": "Kogi",
-    "targetLabel": "Translations (Scrambled)",
-    "sourceItems": [
+    "targetLabel": "English / Gloss",
+    "entries": [
       {
-        "id": "s-1",
-        "text": "1. akhiengua nagukú"
+        "id": "r-1",
+        "source": "1. akhiengua nagukú",
+        "target": "3. ga nigukú"
       },
       {
-        "id": "s-2",
-        "text": "5. kwisaté nagukú"
+        "id": "r-2",
+        "source": "5. kwisaté nagukú",
+        "target": "7. mowi nagukú"
       },
       {
-        "id": "s-3",
-        "text": "2. akhiengua namagu"
+        "id": "r-3",
+        "source": "2. akhiengua namagu",
+        "target": "4. ga nimagu"
       },
       {
-        "id": "s-4",
-        "text": "6. kwisaté nigukú"
+        "id": "r-4",
+        "source": "6. kwisaté nigukú",
+        "target": "8. mowi nimagu"
       },
       {
-        "id": "s-5",
-        "text": "A."
+        "id": "r-5",
+        "source": "A.",
+        "target": "C."
       },
       {
-        "id": "s-6",
-        "text": "E."
+        "id": "r-6",
+        "source": "E.",
+        "target": "G."
       },
       {
-        "id": "s-7",
-        "text": "B."
+        "id": "r-7",
+        "source": "B.",
+        "target": "D."
       },
       {
-        "id": "s-8",
-        "text": "F."
-      },
-      {
-        "id": "s-9",
-        "text": "10."
-      },
-      {
-        "id": "s-10",
-        "text": "10."
-      }
-    ],
-    "targetItems": [
-      {
-        "id": "t-1",
-        "label": "A",
-        "text": "3. ga nigukú"
-      },
-      {
-        "id": "t-2",
-        "label": "B",
-        "text": "7. mowi nagukú"
-      },
-      {
-        "id": "t-3",
-        "label": "C",
-        "text": "4. ga nimagu"
-      },
-      {
-        "id": "t-4",
-        "label": "D",
-        "text": "8. mowi nimagu"
-      },
-      {
-        "id": "t-5",
-        "label": "E",
-        "text": "C."
-      },
-      {
-        "id": "t-6",
-        "label": "F",
-        "text": "G."
-      },
-      {
-        "id": "t-7",
-        "label": "G",
-        "text": "D."
-      },
-      {
-        "id": "t-8",
-        "label": "H",
-        "text": "H."
-      },
-      {
-        "id": "t-9",
-        "label": "I",
-        "text": "11."
-      },
-      {
-        "id": "t-10",
-        "label": "J",
-        "text": "11."
+        "id": "r-8",
+        "source": "F.",
+        "target": "H."
       }
     ]
   },
   "tasks": [
     {
       "id": "t1",
-      "label": "1",
-      "prompt": "Solve the tasks in the Official Problem PDF and record your rules and translations here."
+      "label": "C1",
+      "prompt": "Match each excerpt of dialogue 1–8 to its corresponding situation A–H:"
+    },
+    {
+      "id": "t2",
+      "label": "C2",
+      "prompt": "Here are three more situations:"
+    },
+    {
+      "id": "t3",
+      "label": "C2.10",
+      "prompt": "11."
+    },
+    {
+      "id": "t4",
+      "label": "5",
+      "prompt": "Write the Kogi dialogue that would be appropriate for each of the situations above:"
     }
   ],
+  "round": "Problems",
+  "problem_number": "3",
   "pdf_url": "https://olimpicos.net/files/naclo/NACLO_2026_1_Q3.pdf",
   "solution_pdf_url": "https://olimpicos.net/files/naclo/NACLO_2026_1_S3.pdf"
 }

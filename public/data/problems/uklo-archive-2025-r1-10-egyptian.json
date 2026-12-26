@@ -1,0 +1,104 @@
+{
+  "id": "uklo-archive-2025-r1-10-egyptian",
+  "title": "Egyptian",
+  "olympiad": "UKLO",
+  "year": 2025,
+  "language": "Egyptian",
+  "type": "kibuzi",
+  "difficulty": "Advanced",
+  "source_url": "https://www.uklo.org/past-exam-papers/",
+  "intro": "Problem 10. Egyptian (25 marks) The Ancient Egyptian language is most known for one of its writing systems, the hieroglyphic script, which was deciphered in the 1820s after the discovery of the Rosetta stone. Although it is now long extinct, its descendant Coptic may have been spoken in some communities as late as the 19th century. One dialect of Coptic is even used as the liturgical language of the Coptic Chrisian churches, in a similar way to how Latin is used in the Catholic church. The ancient Egyptians were not Christians, instead having gods like Ra the sun god, and Zeker the god of death. The Saqqara Tablet is a list of Egyptian pharaohs engraved over 3,000 years ago. Here are some Egyptian inscriptions from the tablet written in the hieroglyphic script:\n\nScholars use two systems of rendering Egyptian inscriptions in the Latin alphabet. The system\n\nLanguage family: Afro-Asiatic | Author: Evan Hochstein | UKLO official level/mean score: Advanced_ [19%]",
+  "corpus": {
+    "sourceLabel": "Egyptian",
+    "targetLabel": "Translations (Scrambled)",
+    "sourceItems": [
+      {
+        "id": "s-1",
+        "text": "6."
+      },
+      {
+        "id": "s-2",
+        "text": "7."
+      },
+      {
+        "id": "s-3",
+        "text": "8."
+      },
+      {
+        "id": "s-4",
+        "text": "9."
+      },
+      {
+        "id": "s-5",
+        "text": "10."
+      }
+    ],
+    "targetItems": [
+      {
+        "id": "t-1",
+        "label": "A",
+        "text": "11."
+      },
+      {
+        "id": "t-2",
+        "label": "B",
+        "text": "12."
+      },
+      {
+        "id": "t-3",
+        "label": "C",
+        "text": "13."
+      },
+      {
+        "id": "t-4",
+        "label": "D",
+        "text": "14."
+      },
+      {
+        "id": "t-5",
+        "label": "E",
+        "text": "15."
+      }
+    ]
+  },
+  "tasks": [
+    {
+      "id": "t1",
+      "label": "Q10.1",
+      "prompt": "Determine the correspondences between 1 - 15 and a - o."
+    },
+    {
+      "id": "t2",
+      "label": "Q10.2",
+      "prompt": "Fill in gaps (1 - 7). Note that some gaps may correspond to more than one hieroglyph."
+    },
+    {
+      "id": "t3",
+      "label": "Q10.3",
+      "prompt": "Khufu usually has a different inscription. What is that inscription? (Do not stack hieroglyphs on top of each other. Your hieroglyphs do not have to be perfect, so long as it is clear what is meant.)"
+    },
+    {
+      "id": "t4",
+      "label": "Q10.4",
+      "prompt": "Give the transliterations of the following inscriptions. For 16 and 17, also give the Egyptological pronunciations."
+    },
+    {
+      "id": "t5",
+      "label": "Q10.4.17",
+      "prompt": "18."
+    },
+    {
+      "id": "t6",
+      "label": "Q10.5",
+      "prompt": "is read A B Zeker. What are A and B? Map credit: ArdadN, Public Domain, https://commons.wikimedia.org/w/index.php?curid=3206365"
+    }
+  ],
+  "round": "R1 · Advanced",
+  "problem_number": "10",
+  "pdf_url": "https://www.uklo.org/wp-content/uploads/2025/04/2025R1-10-Egyptian.pdf",
+  "solution_pdf_url": "https://www.uklo.org/wp-content/uploads/2025/04/2025R1-10-Egyptian.pdf",
+  "solution": {
+    "notes": "2025 – Round 1\n\n  Problem 10. Egyptian Answers\n      For Q10.1 write the corresponding letter under each item.\n     1.    2.   3.     4.     5.   6.     7.     8.    9.    10.                 11.     12.      13.       14.   15.\n\n     c      b         d           m    l   n    h         k      i           f    j       a       o         g     e\n\n\n    10.2    1. rꜤ | :nb | -kꜢ [3]              4. w [1]                                6. n [1]\n\n\n            2. rꜤ | -s [2]                     5. ḏsr | -r [2]                         7. t | :t | -j [3]\n\n\n            3. s [1]\n\n\n\n    10.3\n\n\n            Transliteration                                          Egyptological pronunciations\n\n    10.4    16. rꜤ | -xꜤ | -nfr [3]                                  16. Kha nefer Ra\n\n\n            17. t | :t | -j [3]                                      17. Teti\n\n\n            18. p | :p | -j | -j [4]\n\n\n\n    10.5    A. Nefer                                                 B. ka\n\n\n  Maximum 62 pts.\n\nQ 10.1 Max 30. 2 pts each.\n\nQ 10.2 Max 13. 1 pt for each component separated by a bar | in the correct order. Each component\n       must have the correct hyphens (-) and/or colons (:). They should not contain any bars.\n\n         If all correct components are given, and extra components are also given, deduct 1 pt. Only do\n         this if all correct components are given. E.g. -sꜤ scores 1 pt as an answer for 2 (for containing\n         -s) but 0 pt as an answer for 3, as a point is deducted.\n\n         Pay close attention to bars under letters. E.g. dsr-r for 5 scores only 1 pt.\n\n         Do not penalise ʾ for Ꜥ.\n\nQ 10.3 Max 5. 5 pts if correct. Ignore whether or not the cartouche (oval+line) is drawn, award credit\n       for the hieroglyphs inside. If not correct, award 1 pt per correct hieroglyph in the correct order.\n       Do not penalise stacking hieroglyphs. Do not penalise poor drawings, so long as it is clear what\n       was intended. Do not allow e.g., reeds for chicks, or water for the horned viper.\n\n2025 – Round 1\n\nQ 10.4 Max 12. 1 pt for each component separated by a |, exactly as in 10.2. 1 pt for correct\n       Egyptological pronunciation in 16 and 17.\n\n       Allow the transliteration in the second column and the Egyptological pronunciation in the first\n       column, if done consistently.\n\nQ 10.5 Max 2. 1 pt each.\n\n  Problem 10. Egyptian Commentary\n      The direction of writing is toward the vertical line at the end of the oval (which together with the\n  line is known as a cartouche) and top to bottom. Hieroglyphs face away from the vertical line. Scribes\n  moved the names of gods like Ra to the beginning of phrases in inscriptions (to show reverence).\n      Hieroglyphs can stand for words or consonant combinations. Sometimes they clarify the reading\n  of previous hieroglyphs. In the transliteration, the mark - indicates separate hieroglyphs horizontally,\n  and the mark : indicates separate hieroglyphs vertically.\n      Egyptological pronunciation: Ꜥ → a, Ꜣ → a, j,y → i, w → u, jj → y, ḏ → dj, ḥ → h, x → kh;\n  otherwise X → X. Usually, CC → CeC, (C = consonant), although this is more irregular.",
+    "answers": {}
+  }
+}

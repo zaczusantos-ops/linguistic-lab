@@ -1,0 +1,243 @@
+{
+  "id": "uklo-archive-2014-r1-5-turkish",
+  "title": "Turkish",
+  "olympiad": "UKLO",
+  "year": 2014,
+  "language": "Turkish",
+  "type": "rosetta",
+  "difficulty": "Advanced",
+  "source_url": "https://www.uklo.org/past-exam-papers/",
+  "intro": "2014\n\nTurkish is spoken by about 63 million people, of whom most live in Turkey but about 100,000 live in the UK. It is a non-Indoeuropean language, so it is unrelated to English but related to languages of Central Asia such as Azeri and Uzbek.. Turkish words are built up by adding one or more endings to a root word; the vowels in most word endings vary depending on the vowels in the root word (\"vowel harmony\"), as you will see in the following examples. Here are some sentences in Turkish, with their English translations. Notes • The Turkish letters \"ş\", \"ç\" and \"ı\" are pronounced like English \"sh\", \"ch\" and the \"a\" in \"above\". • The letters i and ı represent different vowels. • The letter \"ğ\" is usually silent (like the \"gh\" in \"although\").\n\nLanguage family: Turkic | Author: David Palfreyman | UKLO official level/mean score: Foundation / Intermediate / Advanced [9% // 24% // 33%]",
+  "corpus": {
+    "sourceLabel": "Turkish",
+    "targetLabel": "English / Gloss",
+    "entries": [
+      {
+        "id": "r-1",
+        "source": "1. Arkadaşlarım şehirde mutlu",
+        "target": "My friends [are] happy in [the] city."
+      },
+      {
+        "id": "r-2",
+        "source": "2. Baban İstanbul'u seviyor mu?",
+        "target": "Does your father like Istanbul?"
+      },
+      {
+        "id": "r-3",
+        "source": "3. Fakirler Van'dan İstanbul'a gelmek",
+        "target": "Poor [people] want to come from [the"
+      },
+      {
+        "id": "r-4",
+        "source": "istiyor",
+        "target": "city of] Van to Istanbul."
+      },
+      {
+        "id": "r-5",
+        "source": "4. İstanbul en büyük şehir",
+        "target": "Istanbul [is the] biggest city."
+      },
+      {
+        "id": "r-6",
+        "source": "5. Eve geliyorlar",
+        "target": "They come home."
+      },
+      {
+        "id": "r-7",
+        "source": "6. Babam \"Merhaba! Gel, arkadaşımız",
+        "target": "My father says \"Hello! Come [and] be"
+      },
+      {
+        "id": "r-8",
+        "source": "ol\", diyor",
+        "target": "our friend\"."
+      },
+      {
+        "id": "r-9",
+        "source": "7. Evimizde büyük pencereler var",
+        "target": "There are big windows in our house."
+      },
+      {
+        "id": "r-10",
+        "source": "8. Pencereden atlıyoruz",
+        "target": "We jump from [the] window."
+      },
+      {
+        "id": "r-11",
+        "source": "9. Ev almak mı istiyorsun?",
+        "target": "Do you want to buy [a] house?"
+      }
+    ]
+  },
+  "tasks": [
+    {
+      "id": "t1",
+      "label": "Q5",
+      "prompt": "1. How would you translate the following into English?"
+    },
+    {
+      "id": "t2",
+      "label": "Q5.a",
+      "prompt": "Baban mutlu mu?"
+    },
+    {
+      "id": "t3",
+      "label": "Q5.b",
+      "prompt": "\"Şehrimize gel\" diyoruz."
+    },
+    {
+      "id": "t4",
+      "label": "Q5.c",
+      "prompt": "Arkadaşım doktor olmak istiyor."
+    },
+    {
+      "id": "t5",
+      "label": "Q5.d",
+      "prompt": "Fakir evimi seviyorlar mı?"
+    },
+    {
+      "id": "t6",
+      "label": "Q5.e",
+      "prompt": "İstanbul'dan mı geliyorsun?"
+    },
+    {
+      "id": "t7",
+      "label": "Q5",
+      "prompt": "2. The following examples introduce a new pattern. What do you think these examples mean?"
+    },
+    {
+      "id": "t8",
+      "label": "Q5.a",
+      "prompt": "Geldiğimde \"merhaba\" diyorlar."
+    },
+    {
+      "id": "t9",
+      "label": "Q5.b",
+      "prompt": "Baban geldiğimizden mutlu mu?"
+    },
+    {
+      "id": "t10",
+      "label": "Q5.c",
+      "prompt": "Fakir olduğunu diyorlar."
+    },
+    {
+      "id": "t11",
+      "label": "Q5.d",
+      "prompt": "Aldığın ev büyük mü?"
+    },
+    {
+      "id": "t12",
+      "label": "Q5.e",
+      "prompt": "En mutlu olduğum şehir, Van."
+    },
+    {
+      "id": "t13",
+      "label": "Q5.f",
+      "prompt": "Fakir olduğumuz halde mutluyuz. 2014"
+    },
+    {
+      "id": "t14",
+      "label": "Q5.5.1",
+      "prompt": "a. b. c. d. e."
+    },
+    {
+      "id": "t15",
+      "label": "Q5.5.2",
+      "prompt": "a. b. c. d. e. f. 2014 Turkish (15 marks, 23 points) Assigning points: 5.1: 2 points per sentence, 1 if one word is wrong. (total 10) 5.2: 1 point for the underlined part, 1 for the rest of the sentence, 1 for 'although' in f. (total 6+6+1 = 13)"
+    },
+    {
+      "id": "t16",
+      "label": "Q5.5.1",
+      "prompt": "a. Is your father happy? [or: Your father is happy?]"
+    },
+    {
+      "id": "t17",
+      "label": "Q5.b",
+      "prompt": "We say/said “come to our city”. [or: \"Come to our city\" we say/said.]"
+    },
+    {
+      "id": "t18",
+      "label": "Q5.c",
+      "prompt": "My friend wants to be/become a doctor."
+    },
+    {
+      "id": "t19",
+      "label": "Q5.d",
+      "prompt": "Do they like my poor house? [or: They like my poor house? or: Do the poor like my house?]"
+    },
+    {
+      "id": "t20",
+      "label": "Q5.e",
+      "prompt": "Are you coming [or: Do you come] from Istanbul? [or: You come/are coming from Istanbul?]"
+    },
+    {
+      "id": "t21",
+      "label": "Q5.5.2",
+      "prompt": "a. When I come/came they say/said “hello”. [or: ... \"hello\" they say/said.]"
+    },
+    {
+      "id": "t22",
+      "label": "Q5.b",
+      "prompt": "Is/was your father happy that we came/come/are coming? [or: Does/did your father like us to come?]"
+    },
+    {
+      "id": "t23",
+      "label": "Q5.c",
+      "prompt": "They say/said (that) you are poor."
+    },
+    {
+      "id": "t24",
+      "label": "Q5.d",
+      "prompt": "Is the house that/which you bought/are buying big?"
+    },
+    {
+      "id": "t25",
+      "label": "Q5.e",
+      "prompt": "The/a city where I am/ was happiest is/was Van. [or: Van is/was the/a city where I am/was happiest]"
+    },
+    {
+      "id": "t26",
+      "label": "Q5.f",
+      "prompt": "Although we are/were poor, we are/were happy. Comment The examples in part 1 provide vocabulary and show some basic sentence patterns for Turkish, e.g. the verb usually comes at the end of the sentence, and nouns take endings which show possession (e.g. -im/-um means “my”) and case (e.g. -den/-dan means “from”, -u/i shows a definite object). The sentences in part 2 are similar to those in part 1, requiring the pupil to analyse new forms using the same rules as in"
+    },
+    {
+      "id": "t27",
+      "label": "1.",
+      "prompt": "The sentences in part 3 use a gerund-type affix (-diğ-/-duğ-, similar to English “-ing”) so that verbs can take the same suffixes used in parts 1 and 2, but with a metaphorical meaning. The sentences in part 3 translate literally as:"
+    },
+    {
+      "id": "t28",
+      "label": "1..a",
+      "prompt": "At my coming they say “hello”."
+    },
+    {
+      "id": "t29",
+      "label": "1..b",
+      "prompt": "Is your father happy from our coming?"
+    },
+    {
+      "id": "t30",
+      "label": "1..c",
+      "prompt": "They state your being poor."
+    },
+    {
+      "id": "t31",
+      "label": "1..d",
+      "prompt": "Is your buying house big?"
+    },
+    {
+      "id": "t32",
+      "label": "1..e",
+      "prompt": "My happiest-being city is Van."
+    },
+    {
+      "id": "t33",
+      "label": "1..f",
+      "prompt": "uses a linking word (halde) which isn't in the preceding parts; solving this one requires the pupil to guess from the preceding examples and from the context of the sentence that the meaning is something like \"In spite of our being poor, we're happy\"."
+    }
+  ],
+  "round": "R1 · Foundation, Intermediate, Advanced",
+  "problem_number": "5",
+  "pdf_url": "https://www.uklo.org/wp-content/uploads/2022/08/2014.5-Turkish.pdf",
+  "solution_pdf_url": "https://www.uklo.org/wp-content/uploads/2022/08/2014.5-Turkish.pdf"
+}

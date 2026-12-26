@@ -7,9 +7,7 @@
   "type": "rosetta",
   "difficulty": "Intermediate",
   "source_url": "https://olimpicos.net/hklo/#2020",
-  "round": "Problems",
-  "problem_number": "2",
-  "intro": "Individual Contest Problems\n\nProblem 2 (25 points). Semitic semi-Seminar on Cognates\n\nArabic and Hebrew2 today are two different, mutually unintelligible languages, but apart from grammatical similarities they do share a number of lexical correspondences as well. Besides loanwords (mostly from Arabic to Hebrew) from different historical periods, scholars identified over a thousand cognates: words with a common etymological origin from Proto-Semitic, the partially reconstructed common ancestor language spoken around 6000 years ago. The two lists below show pairs of cognates, but the pairs are mixed: Arabic on the left, Hebrew on the right. The first match (1- a) is given for you.",
+  "intro": "Individual Contest Problems\n\nProblem 2 (25 points). Semitic semi-Seminar on Cognates\n\nArabic and Hebrew2 today are two different, mutually unintelligible languages, but apart from grammatical similarities they do share a number of lexical correspondences as well. Besides loanwords (mostly from Arabic to Hebrew) from different historical periods, scholars identified over a thousand cognates: words with a common etymological origin from Proto-Semitic, the partially reconstructed common ancestor language spoken around 6000 years ago. The two lists below show pairs of cognates, but the pairs are mixed: Arabic on the left, Hebrew on the right. The first match (1- a) is given for you.\n\nׁ ‫ׁשמ‬ Thanks to regular and consistent sound changes, we have some easily identifiable patterns. Take for example",
   "corpus": {
     "sourceLabel": "Arabic and Hebrew",
     "targetLabel": "English / Gloss",
@@ -119,10 +117,42 @@
   "tasks": [
     {
       "id": "t1",
+      "label": "a",
+      "prompt": "What is the transliteration of the two word-pairs in the lists that we did not give in the examples above?"
+    },
+    {
+      "id": "t2",
+      "label": "a",
+      "prompt": "_________ → _________"
+    },
+    {
+      "id": "t3",
+      "label": "b",
+      "prompt": "The chart below shows a few letters in both scripts. with their transliteration. Note that some letters may have different forms depending on the context they appear in. Fill in the gaps (1) - (15): Hebrew: ‫ר‬ ‫צ‬/‫ץ‬ ‫ע‬ ‫ ׁנ‬/ ‫ן‬ ‫ ּׁכ‬/ ‫ּך‬ ‫י‬ ‫ט‬ ‫ח‬ ‫ד‬ ‫ב‬ ‫ּב‬ ‫א‬"
+    },
+    {
+      "id": "t4",
       "label": "1",
-      "prompt": "Solve the tasks in the Official Problem PDF and record your rules and translations here."
+      "prompt": "(2) (3) (4) k (5) t ẖ (6) (7) b  (alef) Arabic: ‫ ـط‬/ ‫ ـطـ‬/ ‫طـ‬ ‫ ـر‬/ ‫ر‬ ‫ ـد‬/ ‫د‬ ‫ ـح‬/ ‫ ـحـ‬/ ‫حـ‬ ‫ ـب‬/ ‫ ـبـ‬/ ‫بـ‬ ‫أ‬ ṭ (8) (9) ḥ (10)  (alif) ‫ ـو‬/ ‫و‬ ‫ ـن‬/ ‫ ـنـ‬/ ‫نـ‬ ‫ ـل‬/ ‫ ـلـ‬/ ‫لـ‬ ‫ ـك‬/ ‫ ـكـ‬/ ‫كـ‬ ‫ض‬"
+    },
+    {
+      "id": "t5",
+      "label": "11",
+      "prompt": "(12) (13) (14) (15)"
+    },
+    {
+      "id": "t6",
+      "label": "11.c",
+      "prompt": "Pair the matching cognates on the first page together."
+    },
+    {
+      "id": "t7",
+      "label": "11.d",
+      "prompt": "If thousand in Arabic is ‫ ألف‬and the final letter ‘f’ in Hebrew is ‫ף‬, what is the transliteration of ‫ – אלף‬also meaning thousand in Hebrew? (!) No additional explanation besides the answers is required, nor will be marked. The apostrophe () in both languages represents a glottal stop /ʔ/. In Arabic it is written by a hamza, that often “sits” on top of an alif, in Hebrew it is represented by an alef, and often omitted in pronunciation. Here, you should just consider it a consonant, and treat it like you would treat any other consonant!"
     }
   ],
+  "round": "Problems",
+  "problem_number": "2",
   "pdf_url": "https://olimpicos.net/files/hklo/HKLO_2020_Q2.pdf",
   "solution_pdf_url": "https://olimpicos.net/files/hklo/HKLO_2020_S2.pdf"
 }

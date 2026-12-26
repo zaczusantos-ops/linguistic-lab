@@ -7,9 +7,7 @@
   "type": "rosetta",
   "difficulty": "Intermediate",
   "source_url": "https://olimpicos.net/naclo/#2025",
-  "round": "Problems",
-  "problem_number": "16",
-  "intro": "Kwomtari is a Senu River language spoken by several hundred people in Papua New Guinea. Below are some sentences in Kwomtari, alongside their English translations: Notes: Breadfruit is the large fruit of the breadfruit tree, related to jackfruit. Usually eaten cooked, it is a staple food in many tropical areas. In this problem, “breadfruit” is singular everywhere it occurs. P1. Translate the following sentences from Kwomtari to English: P2. Translate the following sentences from English to Kwomtari: P3. Explain your observations about the Kwomtari language. You do not need to justify your explanation (that is, you don’t need to say why you think your explanation is correct).",
+  "intro": "Kwomtari is a Senu River language spoken by several hundred people in Papua New Guinea. Below are some sentences in Kwomtari, alongside their English translations: Notes: Breadfruit is the large fruit of the breadfruit tree, related to jackfruit. Usually eaten cooked, it is a staple food in many tropical areas. In this problem, “breadfruit” is singular everywhere it occurs.",
   "corpus": {
     "sourceLabel": "Kwomtari",
     "targetLabel": "English / Gloss",
@@ -53,46 +51,58 @@
         "id": "r-8",
         "source": "Menele naolane.",
         "target": "They are telling me a story."
-      },
-      {
-        "id": "r-9",
-        "source": "(a)",
-        "target": "Menele naomelee."
-      },
-      {
-        "id": "r-10",
-        "source": "(b)",
-        "target": "Nalime natelane."
-      },
-      {
-        "id": "r-11",
-        "source": "(c)",
-        "target": "Wameie."
-      },
-      {
-        "id": "r-12",
-        "source": "(a)",
-        "target": "He will be going for breadfruit soon."
-      },
-      {
-        "id": "r-13",
-        "source": "(b)",
-        "target": "He was going to him a while ago."
-      },
-      {
-        "id": "r-14",
-        "source": "(c)",
-        "target": "The breadfruit will be boiling in a while."
       }
     ]
   },
   "tasks": [
     {
       "id": "t1",
-      "label": "1",
-      "prompt": "Solve the tasks in the Official Problem PDF and record your rules and translations here."
+      "label": "P1",
+      "prompt": "Translate the following sentences from Kwomtari to English:"
+    },
+    {
+      "id": "t2",
+      "label": "P1.a",
+      "prompt": "Menele naomelee."
+    },
+    {
+      "id": "t3",
+      "label": "P1.b",
+      "prompt": "Nalime natelane."
+    },
+    {
+      "id": "t4",
+      "label": "P1.c",
+      "prompt": "Wameie."
+    },
+    {
+      "id": "t5",
+      "label": "P2",
+      "prompt": "Translate the following sentences from English to Kwomtari:"
+    },
+    {
+      "id": "t6",
+      "label": "P2.a",
+      "prompt": "He will be going for breadfruit soon."
+    },
+    {
+      "id": "t7",
+      "label": "P2.b",
+      "prompt": "He was going to him a while ago."
+    },
+    {
+      "id": "t8",
+      "label": "P2.c",
+      "prompt": "The breadfruit will be boiling in a while."
+    },
+    {
+      "id": "t9",
+      "label": "P3",
+      "prompt": "Explain your observations about the Kwomtari language. You do not need to justify your explanation (that is, you don’t need to say why you think your explanation is correct)."
     }
   ],
+  "round": "Problems",
+  "problem_number": "16",
   "pdf_url": "https://olimpicos.net/files/naclo/NACLO_2025_2_Q16.pdf",
   "solution_pdf_url": "https://olimpicos.net/files/naclo/NACLO_2025_2_S16.pdf"
 }

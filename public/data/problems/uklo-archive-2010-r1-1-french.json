@@ -1,0 +1,77 @@
+{
+  "id": "uklo-archive-2010-r1-1-french",
+  "title": "French",
+  "olympiad": "UKLO",
+  "year": 2010,
+  "language": "French",
+  "type": "rosetta",
+  "difficulty": "Foundation",
+  "source_url": "https://www.uklo.org/past-exam-papers/",
+  "intro": "2010\n\nIf you buy red onions and peppers, what colour are your purchases? The onions are red, but what about the peppers? Now consider the following French phrases and their translations: N.B. You don’t have to know French to answer this question, and even if you do know French, it won’t be much of an advantage to you! 1.1 (2 marks)\n\nLanguage family: Indo-European, Italic | Author: Dragomir Radev | UKLO official level/mean score: Foundation_ [No Data]",
+  "corpus": {
+    "sourceLabel": "French",
+    "targetLabel": "English / Gloss",
+    "entries": [
+      {
+        "id": "r-1",
+        "source": "Question 1: Sorry we have no red cucumbers",
+        "target": "(5 marks)"
+      },
+      {
+        "id": "r-2",
+        "source": "oignons rouges",
+        "target": "red onions"
+      },
+      {
+        "id": "r-3",
+        "source": "poivrons rouges",
+        "target": "red peppers"
+      },
+      {
+        "id": "r-4",
+        "source": "oignons et poivrons",
+        "target": "onions and peppers"
+      }
+    ]
+  },
+  "tasks": [
+    {
+      "id": "t1",
+      "label": "1",
+      "prompt": "Translate each of the following phrases into French maintaining the meanings indicated in the second column. (The French for ‘cucumbers’ is concombres.)"
+    },
+    {
+      "id": "t2",
+      "label": "a",
+      "prompt": "red peppers and cucumbers [the cucumbers are definitely not red]"
+    },
+    {
+      "id": "t3",
+      "label": "b",
+      "prompt": "red peppers and onions [the peppers may or may not be red] 1.2 (2 marks) A dish is described as “Scottish beef and mushrooms”. Can you determine if these statements are true:"
+    },
+    {
+      "id": "t4",
+      "label": "a",
+      "prompt": "The beef is unambiguously Scottish."
+    },
+    {
+      "id": "t5",
+      "label": "b",
+      "prompt": "the mushrooms are unambiguously Scottish. 1.3 (1 mark)"
+    },
+    {
+      "id": "t6",
+      "label": "6",
+      "prompt": "Translate the dish described in 1.2 into French, preserving any ambiguities and certainties present in the English? (Here are the French words you need: beef = boeuf, mushrooms = champignons, Scottish = écossais.) 1.1a b 1.2a b 1.3"
+    }
+  ],
+  "round": "R1 · Foundation",
+  "problem_number": "1",
+  "pdf_url": "https://www.uklo.org/wp-content/uploads/2022/09/2010.1-French.pdf",
+  "solution_pdf_url": "https://www.uklo.org/wp-content/uploads/2022/09/2010.1-French.pdf",
+  "solution": {
+    "notes": "2010\n\n\nSolutions\n\n 1.1a poivrons rouges et concombres\n\n   b poivrons et oignons rouges\n\n 1.2a yes\n\n   b no\n\n 1.3   champignons et boeuf écossais",
+    "answers": {}
+  }
+}

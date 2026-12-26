@@ -1,0 +1,32 @@
+{
+  "id": "uklo-archive-2017-r1-7-tamil",
+  "title": "Tamil",
+  "olympiad": "UKLO",
+  "year": 2017,
+  "language": "Tamil",
+  "type": "kibuzi",
+  "difficulty": "Advanced",
+  "source_url": "https://www.uklo.org/past-exam-papers/",
+  "intro": "Problem 7. On the right track Tamil is predominantly spoken by the Tamil people of Tamil Nadu (in India) and Sri Lanka. Tamil is also one of the official languages of Singapore, along with English, Malay, and Mandarin. It is written using a script called the vaṭṭeḻuttu in which each character stands for a consonant followed by a vowel, which is ‘a’ unless an added sign modifies it. In Singapore, one of the train operators shows station names in English, Mandarin and Tamil. Here is a list of the stations on one of its lines, shown first in Tamil and then in English. Your task is to pair the Tamil names A-Y with the English names 1-25.\n\nLanguage family: Dravidian | Author: Kai Low | UKLO official level/mean score: Intermediate / Advanced [25% // 24%]",
+  "corpus": {
+    "sourceLabel": "Tamil",
+    "targetLabel": "Translations (Scrambled)",
+    "sourceItems": [],
+    "targetItems": []
+  },
+  "tasks": [
+    {
+      "id": "t1",
+      "label": "Q.7",
+      "prompt": "Write A-Y for the Tamil names against their English equivalents 1-25 in the second table. 1 Jurong East 6 Kranji 11 Yishun 16 Braddell 21 Somerset 2 Bukit Batok 7 Marsling 12 Khatib 17 Toa Payoh 22 Dhoby Ghaut 3 Bukit Gombak 8 Woodlands 13 Yio Chu Kang 18 Novena 23 City Hall"
+    }
+  ],
+  "round": "R1 · Intermediate, Advanced",
+  "problem_number": "7",
+  "pdf_url": "https://www.uklo.org/wp-content/uploads/2022/05/2017_7.-Tamil.pdf",
+  "solution_pdf_url": "https://www.uklo.org/wp-content/uploads/2022/05/2017_7.-Tamil.pdf",
+  "solution": {
+    "notes": "Your name:\n\nThe UK Linguistics Olympiad 2017\nSolution and marking.\nScoring : 1 point for each correct entry (max 25)\n\n\n\n 1 A       Jurong East        6    I     Kranji           11   X    Yishun         16   R   Braddell         21    J   Somerset\n 2 U       Bukit Batok        7    W     Marsling         12   H    Khatib         17   N   Toa Payoh        22    M   Dhoby Ghaut\n 3 T       Bukit Gombak       8    G     Woodlands        13   F    Yio Chu Kang   18   Q   Novena           23    O   City Hall\n 4 K       Choa Chu Kang 9         C     Admiralty        14   B    Ang Mo Kio     19   P   Newton           24    Y   Raffles Place\n 5 E       Yew Tee            10 L       Sembawang        15   S    Bishan         20   D   Orchard          25    V   Marina Bay\n\n\n\n\n     A           B            C           D          E         F         G         H        I           J         K        L       M\n\n     1           14           9          20          5         13        8         12       6           21        4       10       22\n\n     N           O            P           Q          R         S         T         U        V           W         X        Y\n\n    17           23          19          18          16        15        3         2        25          7         11      24\n\nYour name:\n\nThe UK Linguistics Olympiad 2017\nCommentary\nAs explained in the introduction, the Tamil script pairs each character with a consonant and a following vowel, as shown in this table for most (but not all) of the\nconsonants. As explained, the simple consonant symbol implies a following ‘a’.\n\nYour name:\n\nThe UK Linguistics Olympiad 2017\nThe question is how to get from the data to some understanding of the script.\n\n      Which direction? Must be from left to right because the words are aligned to the left.\n      How many words? Find the 3-word and 2-word names in each script, and assume they correspond. (They do!)\n      Look at the 3-word names (2, 6, 11): two contain two shared characters for Chu Kang, so the one that doesn’t (2) must be Ang Mo Kio (N). Of the other two, D\n       has two words in ch-, so this must be 11, which has a very similar character at the start of two words. This character must be ‘ch’.\n      There are two two-word names that share a word: B, C (Bukit Gombak and Bukit Batok). In the Tamil, these must be 20 and 21, and we can link Bukit Batok to\n       21 because of the very similar initial characters in the two words. Moreover, the first character of Batok is repeated in the middle of Gombak, so this must be\n       ‘ba’.\n      And so on.\n      After all possible deductions are drawn, candidates will be left with City Hall station. This station’s name is not transliterated but, instead, translated. The\n       answer for City Hall can be deduced by elimination.",
+    "answers": {}
+  }
+}

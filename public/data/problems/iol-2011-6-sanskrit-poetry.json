@@ -7,8 +7,6 @@
   "type": "rosetta",
   "difficulty": "Olympiad",
   "source_url": "https://olimpicos.net/iol/#2011",
-  "round": "Team Contest",
-  "problem_number": "6",
   "intro": "Pittsburgh (United States of America), 24–31 July 2011 Team Contest Problem\n\nThe following ten lines are incorrect examples of Sanskrit poetry. They were originally written correctly, but there have been five deleted macra, four added macra, three changed letters and two deleted words, so that only one line remained unchanged. No syllables have been added or lost (except in the deleted words). For instance, sentence 9 was originally syād indravajrā yadi tau jagau gah    . . We can restore the deleted macron over the a in syād for metrical reasons, but to purge the added macron over the second a in indravajrā requires knowing the word (or comparison with line 10). Fortunately, the poets wrote in such a way that it’s possible to correct all the changes except that one without any prior knowledge of Sanskrit. The mark “¯”, called a macron (pl. macra), denotes vowel length; bh , dh , gh , h . , j , ñ, n h . , ś, t and y are consonants. There is one more rule of transliteration relevant to the metre that you will have to discover. The translations correspond to the lines after the two words were deleted and the three letters changed, but before any macra were added or deleted.",
   "corpus": {
     "sourceLabel": "Sanskrit Poetry",
@@ -78,86 +76,98 @@
         "id": "r-13",
         "source": "lagh au sā",
         "target": "the first is lagh u."
-      },
-      {
-        "id": "r-14",
-        "source": "(b)",
-        "target": "• Deleted words:"
-      },
-      {
-        "id": "r-15",
-        "source": ",",
-        "target": "."
-      },
-      {
-        "id": "r-16",
-        "source": "(b)",
-        "target": "• Deleted words:"
-      },
-      {
-        "id": "r-17",
-        "source": ",",
-        "target": "."
-      },
-      {
-        "id": "r-18",
-        "source": "(b)",
-        "target": "• Deleted words:"
-      },
-      {
-        "id": "r-19",
-        "source": ",",
-        "target": "."
-      },
-      {
-        "id": "r-20",
-        "source": "1. The last g in line 1 was originally",
-        "target": "."
-      },
-      {
-        "id": "r-21",
-        "source": "(b)",
-        "target": "• Deleted words:"
-      },
-      {
-        "id": "r-22",
-        "source": ",",
-        "target": "."
-      },
-      {
-        "id": "r-23",
-        "source": "1. The last g in line 1 was originally",
-        "target": "."
-      },
-      {
-        "id": "r-24",
-        "source": "(b)",
-        "target": "• Deleted words:"
-      },
-      {
-        "id": "r-25",
-        "source": ",",
-        "target": "."
-      },
-      {
-        "id": "r-26",
-        "source": "1. The last g in line 1 was originally",
-        "target": "."
-      },
-      {
-        "id": "r-27",
-        "source": "1. The last g in line 1 was originally",
-        "target": "."
       }
     ]
   },
   "tasks": [
     {
       "id": "t1",
+      "label": "a",
+      "prompt": "What is the additional rule of transliteration?"
+    },
+    {
+      "id": "t2",
+      "label": "b",
+      "prompt": "Restore the two deleted words, revert the three changed letters, remove the four added macra, and restore the five deleted macra."
+    },
+    {
+      "id": "t3",
+      "label": "c",
+      "prompt": "The macra have been removed from the Sanskrit mnemonic yamatarajabh anasalagam. Which syllables were guru? ! ! A mnemonic is a word or sentence that helps remembering something (How I wish I could recollect . . . → 3.14159 ≈ π). Indra and his younger brother Upendra are Hindu gods. —Adam Hesterberg Team Contest Problem Distribute at 0 minutes The following insights will at some point be given as hints: the meaning of guru, the constraints of the poetry, and (in 3 hints) the use of yamatarajabh anasalagam."
+    },
+    {
+      "id": "t4",
+      "label": "a",
+      "prompt": "What is the additional rule of transliteration? ."
+    },
+    {
+      "id": "t5",
+      "label": "b",
+      "prompt": "• Deleted words: , . • Changed letters: 1. 2. 3. • Words with added macra:"
+    },
+    {
+      "id": "t6",
       "label": "1",
-      "prompt": "Solve the tasks in the Official Problem PDF and record your rules and translations here."
+      "prompt": "The second a in the word indravājrā in line 9. 2. 3. 4. • Words with deleted macra:"
+    },
+    {
+      "id": "t7",
+      "label": "1",
+      "prompt": "The a in the word syad in line 9. 2. 3. 4. 5."
+    },
+    {
+      "id": "t8",
+      "label": "c",
+      "prompt": "Which syllables in yamatarajabh anasalagam were guru? (+) Insights into the problem matter (use the back of the paper if necessary): Team Contest Problem Distribute at 30 minutes We suggest that you compare lines 3 and 8, and lines 9 and 10. (This is just a hint, not the sort of insight you’d get points for.) A syllable is guru if and only if it has a long vowel or a diphthong or ends in a consonant. Division into syllables ignores word divisions. A sequence of type VCV is divided as V-CV; of type VCCV, as"
+    },
+    {
+      "id": "t9",
+      "label": "1",
+      "prompt": "The second a in the word indravājrā in line 9."
+    },
+    {
+      "id": "t10",
+      "label": "2",
+      "prompt": "The a in syllable 12 in line 2. 3. 4. • Words with deleted macra:"
+    },
+    {
+      "id": "t11",
+      "label": "c",
+      "prompt": "Which syllables in yamatarajabh anasalagam were guru? (+) Insights into the problem matter (use the back of the paper if necessary): A syllable is guru if and only if it has a long vowel or a diphthong or ends in a consonant. Division into syllables ignores word divisions. A sequence of type VCV is divided as V-CV; of type VCCV, as VC-CV. Team Contest Problem Distribute at 60 minutes We suggest that everyone on the team read every part of the problem and all the hints, since some of"
+    },
+    {
+      "id": "t12",
+      "label": "b",
+      "prompt": "• Deleted words: , . • Changed letters:"
+    },
+    {
+      "id": "t13",
+      "label": "1",
+      "prompt": "The last g in line 1 was originally . 2. 3. • Words with added macra:"
+    },
+    {
+      "id": "t14",
+      "label": "c",
+      "prompt": "Which syllables in yamatarajabh anasalagam were guru? (+) Insights into the problem matter (use the back of the paper if necessary): A syllable is guru if and only if it has a long vowel or a diphthong or ends in a consonant. Division into syllables ignores word divisions. A sequence of type VCV is divided as V-CV; of type VCCV, as VC-CV. Each line describes the metre in which it’s written. Team Contest Problem Distribute at 90 minutes If a scribe knew Sanskrit but not the mnemonic system, they’re more likely to have changed, say, a ta"
+    },
+    {
+      "id": "t15",
+      "label": "1",
+      "prompt": "The a in the word syad in line 9."
+    },
+    {
+      "id": "t16",
+      "label": "2",
+      "prompt": "The a in syllable 2 in line 7. 3. 4. 5."
+    },
+    {
+      "id": "t17",
+      "label": "c",
+      "prompt": "Which syllables in yamatarajabh anasalagam were guru? (+) Insights into the problem matter (use the back of the paper if necessary): A syllable is guru if and only if it has a long vowel or a diphthong or ends in a consonant. Division into syllables ignores word divisions. A sequence of type VCV is divided as V-CV; of type VCCV, as VC-CV. Each line describes the metre in which it’s written. Each metre can be described by a unique sequence of the consonants of yamatarajabh anasala-"
     }
   ],
+  "round": "Team Contest",
+  "problem_number": "6",
   "pdf_url": "https://olimpicos.net/files/iol/IOL_2011_Q6.pdf",
   "solution_pdf_url": "https://olimpicos.net/files/iol/IOL_2011_S6.pdf"
 }

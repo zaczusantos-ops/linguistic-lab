@@ -4,250 +4,168 @@
   "olympiad": "NACLO",
   "year": 2018,
   "language": "By the Same Token",
-  "type": "rosetta",
+  "type": "phonology",
   "difficulty": "Intermediate",
   "source_url": "https://olimpicos.net/naclo/#2018",
-  "round": "Problems",
-  "problem_number": "7",
-  "intro": "While sifting through some old papers in a computer science department, you come across a table of words and numbers. At first glance, it seemed as if these numbers were behaving completely...unpredictably. Here is what the table looked like: G1. Fill in possible values for the missing cells. For (e), (g), (h), (i), (j), and (k), you will receive more points for answers that are real English words than for ones that are not. g. h. i. j. k. G2. You find one more mysterious table amongst the papers. This table shows some words in Shilha, a Berber language spoken in Morocco that is also known as Tasusiyt, along with information about their types, tokens,",
+  "intro": "While sifting through some old papers in a computer science department, you come across a table of words and numbers. At first glance, it seemed as if these numbers were behaving completely...unpredictably. Here is what the table looked like:",
   "corpus": {
-    "sourceLabel": "By the Same Token",
-    "targetLabel": "English / Gloss",
+    "formALabel": "Form A",
+    "formBLabel": "Form B",
     "entries": [
       {
-        "id": "r-1",
-        "source": "a.",
-        "target": "b."
+        "id": "p-1",
+        "formA": "Word",
+        "formB": "Types",
+        "gloss": "Tokens"
       },
       {
-        "id": "r-2",
-        "source": "c.",
-        "target": "d."
+        "id": "p-2",
+        "formA": "rock",
+        "formB": "4",
+        "gloss": "4"
       },
       {
-        "id": "r-3",
-        "source": "e.",
-        "target": "f."
+        "id": "p-3",
+        "formA": "paper",
+        "formB": "4",
+        "gloss": "5"
       },
       {
-        "id": "r-4",
-        "source": "Shilha word [CORRUPTED]",
-        "target": "English translation"
+        "id": "p-4",
+        "formA": "scissors",
+        "formB": "5",
+        "gloss": "8"
       },
       {
-        "id": "r-5",
-        "source": "Shilha word",
-        "target": "Shilha word"
+        "id": "p-5",
+        "formA": "shoot",
+        "formB": "4",
+        "gloss": "5"
       },
       {
-        "id": "r-6",
-        "source": "LSFAFUALUSA",
-        "target": "5"
+        "id": "p-6",
+        "formA": "shaping",
+        "formB": "7",
+        "gloss": "7"
       },
       {
-        "id": "r-7",
-        "source": "6",
-        "target": "male chicken"
+        "id": "p-7",
+        "formA": "add",
+        "formB": "2",
+        "gloss": "3"
       },
       {
-        "id": "r-8",
-        "source": "ZPSIAFLULRUQSNTFS",
-        "target": "6"
+        "id": "p-8",
+        "formA": "senselessness",
+        "formB": "4",
+        "gloss": "13"
       },
       {
-        "id": "r-9",
-        "source": "7",
-        "target": "male chickens"
+        "id": "p-9",
+        "formA": "metal",
+        "formB": "5",
+        "gloss": "5"
       },
       {
-        "id": "r-10",
-        "source": "QZPTLSALFUALRUSTFS",
-        "target": "6"
+        "id": "p-10",
+        "formA": "assesses",
+        "formB": "3",
+        "gloss": "8"
       },
       {
-        "id": "r-11",
-        "source": "8",
-        "target": "female chicken"
+        "id": "p-11",
+        "formA": "hemidemisemiquaver",
+        "formB": "(a)",
+        "gloss": "(b)"
       },
       {
-        "id": "r-12",
-        "source": "QZPSTAILFLUSLQRUSINTFS",
-        "target": "7"
+        "id": "p-12",
+        "formA": "squeegee",
+        "formB": "(c)",
+        "gloss": "(d)"
       },
       {
-        "id": "r-13",
-        "source": "9",
-        "target": "female chickens"
+        "id": "p-13",
+        "formA": "(e)",
+        "formB": "(f)",
+        "gloss": "1"
       },
       {
-        "id": "r-14",
-        "source": "AAAATTBBBBIRRRRRR",
-        "target": "5"
+        "id": "p-14",
+        "formA": "(g)",
+        "formB": "3",
+        "gloss": "3"
       },
       {
-        "id": "r-15",
-        "source": "5",
-        "target": "male pigeon"
+        "id": "p-15",
+        "formA": "(h)",
+        "formB": "8",
+        "gloss": "8"
       },
       {
-        "id": "r-16",
-        "source": "IIITBIIRINIII",
-        "target": "5"
+        "id": "p-16",
+        "formA": "(i)",
+        "formB": "2",
+        "gloss": "4"
       },
       {
-        "id": "r-17",
-        "source": "6",
-        "target": "male pigeons"
+        "id": "p-17",
+        "formA": "(j)",
+        "formB": "4",
+        "gloss": "7"
       },
       {
-        "id": "r-18",
-        "source": "TATBIRT",
-        "target": "5"
-      },
-      {
-        "id": "r-19",
-        "source": "7",
-        "target": "female pigeon"
-      },
-      {
-        "id": "r-20",
-        "source": "IITITBIRINI",
-        "target": "5"
-      },
-      {
-        "id": "r-21",
-        "source": "8",
-        "target": "female pigeons"
-      },
-      {
-        "id": "r-22",
-        "source": "AMFGUQNARS",
-        "target": "5"
-      },
-      {
-        "id": "r-23",
-        "source": "6",
-        "target": "ox (male bovine)"
-      },
-      {
-        "id": "r-24",
-        "source": "IFUNASN",
-        "target": "6"
-      },
-      {
-        "id": "r-25",
-        "source": "7",
-        "target": "oxen (male bovines)"
-      },
-      {
-        "id": "r-26",
-        "source": "ZSPTACFHUXNAVSTLQF",
-        "target": "6"
-      },
-      {
-        "id": "r-27",
-        "source": "8",
-        "target": "cow (female bovine)"
-      },
-      {
-        "id": "r-28",
-        "source": "TIFUNASIN",
-        "target": "7"
-      },
-      {
-        "id": "r-29",
-        "source": "9",
-        "target": "cows (female bovines)"
-      },
-      {
-        "id": "r-30",
-        "source": "ASHLHIY",
-        "target": "6"
-      },
-      {
-        "id": "r-31",
-        "source": "7",
-        "target": "male speaker of Shilha"
-      },
-      {
-        "id": "r-32",
-        "source": "ISHLATRHIYN",
-        "target": "6"
-      },
-      {
-        "id": "r-33",
-        "source": "8",
-        "target": "male speakers of Shilha"
-      },
-      {
-        "id": "r-34",
-        "source": "TASHLHIYT",
-        "target": "7"
-      },
-      {
-        "id": "r-35",
-        "source": "9",
-        "target": "female speaker of Shilha"
-      },
-      {
-        "id": "r-36",
-        "source": "TISHLHIYIN",
-        "target": "7"
-      },
-      {
-        "id": "r-37",
-        "source": "10",
-        "target": "female speakers of Shilha"
-      },
-      {
-        "id": "r-38",
-        "source": "QPZFIATPNDTNRTLNARTRTNR",
-        "target": "3"
-      },
-      {
-        "id": "r-39",
-        "source": "5",
-        "target": "mountain (masculine)"
-      },
-      {
-        "id": "r-40",
-        "source": "QZPIBXDZWRPLANTSRLYXNFS",
-        "target": "5"
-      },
-      {
-        "id": "r-41",
-        "source": "6",
-        "target": "mountains (masculine)"
-      },
-      {
-        "id": "r-42",
-        "source": "QPZNTIIAIPNDNILRANRNITNFS",
-        "target": "4"
-      },
-      {
-        "id": "r-43",
-        "source": "7",
-        "target": "mountain (feminine)1"
-      },
-      {
-        "id": "r-44",
-        "source": "QPZTFMITPDNMRLTANFRSHILYNV",
-        "target": "6"
-      },
-      {
-        "id": "r-45",
-        "source": "8",
-        "target": "mountains (feminine)"
+        "id": "p-18",
+        "formA": "(k)",
+        "formB": "13",
+        "gloss": "13"
       }
     ]
   },
   "tasks": [
     {
       "id": "t1",
-      "label": "1",
-      "prompt": "Solve the tasks in the Official Problem PDF and record your rules and translations here."
+      "label": "G1",
+      "prompt": "Fill in possible values for the missing cells. For (e), (g), (h), (i), (j), and (k), you will receive more points for answers that are real English words than for ones that are not."
+    },
+    {
+      "id": "t2",
+      "label": "G1.e",
+      "prompt": "f. g. h. i. j. k."
+    },
+    {
+      "id": "t3",
+      "label": "G2",
+      "prompt": "You find one more mysterious table amongst the papers. This table shows some words in Shilha, a Berber language spoken in Morocco that is also known as Tasusiyt, along with information about their types, tokens, and English translations: Types in the correct Tokens in the correct Shilha word [CORRUPTED] English translation Shilha word Shilha word LSFAFUALUSA 5 6 male chicken"
+    },
+    {
+      "id": "t4",
+      "label": "G2.l",
+      "prompt": "female pigeon"
+    },
+    {
+      "id": "t5",
+      "label": "G2.m",
+      "prompt": "male pigeon"
+    },
+    {
+      "id": "t6",
+      "label": "G2.n",
+      "prompt": "cow (female bovine)"
+    },
+    {
+      "id": "t7",
+      "label": "G2.o",
+      "prompt": "mountain (masculine)"
+    },
+    {
+      "id": "t8",
+      "label": "G2.p",
+      "prompt": "mountains (feminine) l. m. n. o. p."
     }
   ],
+  "round": "Problems",
+  "problem_number": "7",
   "pdf_url": "https://olimpicos.net/files/naclo/NACLO_2018_1_Q7.pdf",
   "solution_pdf_url": "https://olimpicos.net/files/naclo/NACLO_2018_1_S7.pdf"
 }

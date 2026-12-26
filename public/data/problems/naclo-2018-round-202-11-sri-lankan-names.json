@@ -7,9 +7,7 @@
   "type": "rosetta",
   "difficulty": "Intermediate",
   "source_url": "https://olimpicos.net/naclo/#2018",
-  "round": "Problems",
-  "problem_number": "11",
-  "intro": "Your job at the State Department is to educate people about the named entities (that is, the places and peo- ple) in Sri Lanka. From your reference book, you have learned that Sinhala is a language used in Sri Lanka and that it follows a subject-object-verb structure (which would, for example, rearrange the English sentence “I bought a book” to “I a book bought”). You have just arrived in Sri Lanka, where you were greeted by this sign containing the country’s name (śrī laṁkā in transliterated Sinhala) written in the script of the Sinhala lan- guage: You have also clipped a short snippet from a Sri Lankan newspaper, and have decided to perform a task called named entity recognition on this snippet. To make this task easier, you’ve added numbers between all of the words in the text. Here is what the snippet looks like with your numbers added: 1 ඔහු 2 ක ොළඹ 3 දිස්ත්රික් කේ 4 ජීව්කේ 5 . 6 සමහර 7 විට 8 ෑමට 9 සිරිකස්තන 10 මහ්ිය 11 ඔහුව 12 මුණගැකස්ත 13 . 14 ගුණකස්තන 15 මහතො 16",
+  "intro": "Your job at the State Department is to educate people about the named entities (that is, the places and peo- ple) in Sri Lanka. From your reference book, you have learned that Sinhala is a language used in Sri Lanka and that it follows a subject-object-verb structure (which would, for example, rearrange the English sentence “I bought a book” to “I a book bought”). You have just arrived in Sri Lanka, where you were greeted by this sign containing the country’s name (śrī laṁkā in transliterated Sinhala) written in the script of the Sinhala lan- guage: You have also clipped a short snippet from a Sri Lankan newspaper, and have decided to perform a task called named entity recognition on this snippet. To make this task easier, you’ve added numbers between all of the words in the text. Here is what the snippet looks like with your numbers added: 1 ඔහු 2 ක ොළඹ 3 දිස්ත්රික් කේ 4 ජීව්කේ 5 . 6 සමහර 7 විට 8 ෑමට 9 සිරිකස්තන 10 මහ්ිය 11 ඔහුව 12 මුණගැකස්ත 13 . 14 ගුණකස්තන 15 මහතො 16 ඔවුන් 17 සමග 18 ආහොර 19 ගනී 20 . 21 ගිය 22 සතිකේ 23 කෙහිවලට 24 පැිණියො 25 . 26 වීරර්න",
   "corpus": {
     "sourceLabel": "Sinhala",
     "targetLabel": "English / Gloss",
@@ -18,16 +16,6 @@
         "id": "r-1",
         "source": "ශ්‍රී ලංක",
         "target": "ා"
-      },
-      {
-        "id": "r-2",
-        "source": "5",
-        "target": "Person"
-      },
-      {
-        "id": "r-3",
-        "source": "8",
-        "target": "Place"
       }
     ]
   },
@@ -35,9 +23,16 @@
     {
       "id": "t1",
       "label": "1",
-      "prompt": "Solve the tasks in the Official Problem PDF and record your rules and translations here."
+      "prompt": "Your task is to identify each named entity in this snippet and to indicate whether it is a person or a place. To identify a named entity, you need to indicate the number that appears right before the entity begins and the number that appears right after the entity ends. For example, if you were working with the following English sentence: 1 the 2 great 3 King 4 Arthur 5 lived 6 in 7 Camelot 8 . 9 Then the correct named entity identification would look like this:"
+    },
+    {
+      "id": "t2",
+      "label": "K1",
+      "prompt": "Fill in the following table with the named entity information for the Sinhalese snippet above. Start End Type"
     }
   ],
+  "round": "Problems",
+  "problem_number": "11",
   "pdf_url": "https://olimpicos.net/files/naclo/NACLO_2018_2_Q11.pdf",
   "solution_pdf_url": "https://olimpicos.net/files/naclo/NACLO_2018_2_S11.pdf"
 }

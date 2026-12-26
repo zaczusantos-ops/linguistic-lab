@@ -7,9 +7,7 @@
   "type": "rosetta",
   "difficulty": "Olympiad",
   "source_url": "https://olimpicos.net/iol/#2006",
-  "round": "Individual Contest",
-  "problem_number": "5",
-  "intro": "Problem №5 (20 marks) Below you see sentences in English and their translations into the Ngoni5 language. In fact each English sentence can be translated into Ngoni in more than one way, but only one variant is given here. Assignment. Each of the Ngoni sentences 11–16 contains an error. Translate these sentences into English, explain what the error is in each case, and then correct it, giving for each example four correct sentences in Ngoni that describe the same situation. Olga Fyodorova Editors: Alexander Berdichevsky (editor-in-chief), Svetlana Burlak, Ivan Derzhanski, Dmitry Gerasimov, Xenia Guiliarova, Stanislav Gurevich, Boris Iomdin, Axel Jagau, Elena Muravenko, Maria Rubinstein, Michiel de Vaan",
+  "intro": "Problem №5 (20 marks) Below you see sentences in English and their translations into the Ngoni5 language. In fact each English sentence can be translated into Ngoni in more than one way, but only one variant is given here.",
   "corpus": {
     "sourceLabel": "Ngoni",
     "targetLabel": "English / Gloss",
@@ -69,10 +67,42 @@
   "tasks": [
     {
       "id": "t1",
-      "label": "1",
-      "prompt": "Solve the tasks in the Official Problem PDF and record your rules and translations here."
+      "label": ".",
+      "prompt": "Each of the Ngoni sentences 11–16 contains an error. Translate these sentences into English, explain what the error is in each case, and then correct it, giving for each example four correct sentences in Ngoni that describe the same situation."
+    },
+    {
+      "id": "t2",
+      "label": "..11",
+      "prompt": "Mdala guli ugimbi Mwangi."
+    },
+    {
+      "id": "t3",
+      "label": "..12",
+      "prompt": "Mdala mguli Mwangi ugimbi."
+    },
+    {
+      "id": "t4",
+      "label": "..13",
+      "prompt": "Mdala aguli ugimbi Mwangi."
+    },
+    {
+      "id": "t5",
+      "label": "..14",
+      "prompt": "Kamau vamguli vabuya mene."
+    },
+    {
+      "id": "t6",
+      "label": "..15",
+      "prompt": "Kamau guli mene vabuya."
+    },
+    {
+      "id": "t7",
+      "label": "..16",
+      "prompt": "Kamau vaguli vabuya mene. Olga Fyodorova Editors: Alexander Berdichevsky (editor-in-chief), Svetlana Burlak, Ivan Derzhanski, Dmitry Gerasimov, Xenia Guiliarova, Stanislav Gurevich, Boris Iomdin, Axel Jagau, Elena Muravenko, Maria Rubinstein, Michiel de Vaan Translated by: Ivan Derzhanski Good luck! 5 Ngoni (Chingoni) is one of the many languages of Tanzania, spoken by approx. 200 thousand people ."
     }
   ],
+  "round": "Individual Contest",
+  "problem_number": "5",
   "pdf_url": "https://olimpicos.net/files/iol/IOL_2006_Q1-5.pdf",
   "solution_pdf_url": "https://olimpicos.net/files/iol/IOL_2006_S1-5.pdf"
 }

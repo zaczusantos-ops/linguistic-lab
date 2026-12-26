@@ -1,0 +1,147 @@
+{
+  "id": "uklo-archive-2012-r1-3d-dutch",
+  "title": "Dutch",
+  "olympiad": "UKLO",
+  "year": 2012,
+  "language": "Dutch",
+  "type": "rosetta",
+  "difficulty": "Intermediate",
+  "source_url": "https://www.uklo.org/past-exam-papers/",
+  "intro": "UKLO Round 1 2012 3d. Dutch past participles (10 marks) Here are some examples of regular Dutch verbs and their past participles; for instance, slibben means ‘to silt up’, and its past participle geslibd means silted up, as in It has silted up.\n\nQuestion 3d. (Write your answers on the separate answer sheet.)\n\nLanguage family: Indo-European, Germanic | Author: Babette Verhoeven | UKLO official level/mean score: Foundation / Intermediate [17% // 23%]",
+  "corpus": {
+    "sourceLabel": "Dutch",
+    "targetLabel": "English / Gloss",
+    "entries": [
+      {
+        "id": "r-1",
+        "source": "verb:",
+        "target": "past participle:"
+      },
+      {
+        "id": "r-2",
+        "source": "slibben to silt up",
+        "target": "geslibd"
+      },
+      {
+        "id": "r-3",
+        "source": "klagen to complain",
+        "target": "geklaagd"
+      },
+      {
+        "id": "r-4",
+        "source": "branden to burn",
+        "target": "gebrand"
+      },
+      {
+        "id": "r-5",
+        "source": "weren to resist",
+        "target": "geweerd"
+      },
+      {
+        "id": "r-6",
+        "source": "tochten to make a draft (wind)",
+        "target": "getocht"
+      },
+      {
+        "id": "r-7",
+        "source": "tellen to count",
+        "target": "geteeld"
+      },
+      {
+        "id": "r-8",
+        "source": "raken to hit (target)",
+        "target": "geraakt"
+      },
+      {
+        "id": "r-9",
+        "source": "lijmen to glue",
+        "target": "gelijmd"
+      },
+      {
+        "id": "r-10",
+        "source": "kunnen can, be able",
+        "target": "gekund"
+      },
+      {
+        "id": "r-11",
+        "source": "vertellen to tell",
+        "target": "verteld"
+      },
+      {
+        "id": "r-12",
+        "source": "telen to cultivate",
+        "target": "geteeld"
+      },
+      {
+        "id": "r-13",
+        "source": "verhoren to interrogate",
+        "target": "verhoord"
+      },
+      {
+        "id": "r-14",
+        "source": "trouwen to marry",
+        "target": "getrouwd"
+      },
+      {
+        "id": "r-15",
+        "source": "schaven to shave( woodwork)",
+        "target": "geschaafd"
+      },
+      {
+        "id": "r-16",
+        "source": "razen to storm",
+        "target": "geraasd"
+      },
+      {
+        "id": "r-17",
+        "source": "prijzen to put a price on",
+        "target": "geprijsd"
+      },
+      {
+        "id": "r-18",
+        "source": "lappen to clean",
+        "target": "gelapt"
+      },
+      {
+        "id": "r-19",
+        "source": "smaken to taste",
+        "target": "gesmaakt"
+      },
+      {
+        "id": "r-20",
+        "source": "praten to talk",
+        "target": "gepraat"
+      },
+      {
+        "id": "r-21",
+        "source": "fietsen to cycle",
+        "target": "gefietst"
+      },
+      {
+        "id": "r-22",
+        "source": "boffen to be lucky",
+        "target": "geboft"
+      }
+    ]
+  },
+  "tasks": [
+    {
+      "id": "t1",
+      "label": "1",
+      "prompt": "What are the past participles for the following regular verbs? 1 delen to 2 horen to 3 tappen to 4 verhuizen to 5 landen to share hear pour a beer move house land 6 kloppen to 7 mokken to 8 roken to 9 rotten to rot 10 tobben to knock sulk smoke worry"
+    },
+    {
+      "id": "t2",
+      "label": "Q3",
+      "prompt": "d. Dutch past participles (10 marks) 1 2 3 4 5 6 7 8 9 10"
+    }
+  ],
+  "round": "R1 · Foundation, Intermediate",
+  "problem_number": "3d",
+  "pdf_url": "https://www.uklo.org/wp-content/uploads/2022/09/2012.3d-Dutch.pdf",
+  "solution_pdf_url": "https://www.uklo.org/wp-content/uploads/2022/09/2012.3d-Dutch.pdf",
+  "solution": {
+    "notes": "SOLUTION\n                     How to mark an UKLO script\nTerminology\n    •   target: the correct answer; e.g. ‘A B C d’ (where X, Y and Z are wrong)\n    •   script answer: the answer in the script you’re marking; e.g. ‘A X C D’.\n    •   point: a number that you assign, which the spreadsheet eventually translates\n        into a ‘mark’; e.g. 1 for A\n    •   unit: a part of the target that carries a point; e.g. A, X and C. Typically a unit\n        is a word, a phrase or a word-part.\n    •   sign: a ‘mark’ that you make on each unit in the script.\n             o tick: on a completely right unit; e.g. on A and C\n             o cross: on a completely wrong unit; e.g. on X\n             o half: on a partly right unit; e.g. on D (for d)\n\nExample:\n\n                                                                      ½\nA                       X                      C                      d\n\n    •   score: the number you assign to the entire script, following the directions in\n        the marking scheme.\n\nPrinciples\n    •   Each correct unit or partly right unit in the script answer increases the score.\n    •   Completely wrong units in the script answer are penalised simply by not\n        increasing the score.\n            o e.g. A X C d scores 3 because X scores 0.\n    •   Similarly, units in the target that are missing from the script answer are\n        penalised simply by not increasing the score.\n            o e.g. A C d scores 3 because only A, C and d score anything.\n    •   But if the script answer contains more units than the target, the surplus units\n        should be penalised.\n            o e.g. A B C d X scores 3 because X scores -1, though A B C d score 4.\n    •   No score should be worse than a completely blank answer, so there are no\n        negative scores.\n            o e.g. A B C d X Y Z Z Z scores 0, because althought each X, Y and Z\n                reduces the score by 1, the effect stops when the score reaches 0.\n\nHow to score\n    1. Follow the marking sheet for\n           a. recognising units\n           b. assigning ticks and halves\n           c. assigning points for ticks and halves.\n\n2. Count the units in the script answer and compare this number with the number\n      of units in the target. If the script answer contains more units than the target,\n      go to 4. Otherwise (i.e. in the vast majority of cases) go to 3.\n   3. Add up all the points for ticks and halves. That’s the score.\n   4. As in 3, but then deduct the number of surplus units, i.e. the difference\n      between the numbers of units in the script answer and in the target.\n\n\nQ3d. Dutch past participles (10 marks, 10 points)\n 1 gedeeld        2 gehoord        3 getapt          4 verhuisd      5 geland     1\n 6 geklopt        7 gemokt         8 gerookt         9 gerot         10 getobd\n\n\nComments:\nComments on Dutch past participles\nThis problem explores the rather complicated rules that every Dutch child is meant to\nlearn. The challenge is to work out the rules from the examples, as follows (with ‘pp’\nfor ‘past participle’):\n    1. the pp prefix is ge, but not if the word already has prefix ver.\n    2. the pp suffix is d or t, but nothing if the word already ends in d (gebrand) or t\n        (getocht, praten); the suffix is d if the verb basically ends in a voiced\n        consonant (b, g, l, m, n, r, v, w, z) and t after a voiceless consonant (but see\n        rule 5!).\n    3. a single vowel of the pp is doubled if followed by a single consonant\n        (geklaagd, geweerd, geraakt, etc).\n…",
+    "answers": {}
+  }
+}

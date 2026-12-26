@@ -7,112 +7,21 @@
   "type": "rosetta",
   "difficulty": "Intermediate",
   "source_url": "https://olimpicos.net/naclo/#2009",
-  "round": "Problems",
-  "problem_number": "12",
-  "intro": "(15 points) *!\u00070 1\u00072\u000e1\u00072\u000f \u0012\u0007\u001f$%(!\u0007 6\b \u0014\u0006\u0010\u0003 \u0005\u0006\u0003 \b\u0011\u0011\b \u0012\u0003\u0013\u0010 \u0005\u0017\u0006 \u0007\u0003\u0006&\u0015\u0010\u0006 \b \u0003 \u00037\u000f\u000e \u0003F\u0013\u0003\u0011\u0013 \u0012\u000f\u0013\u0012\u0006\u0003 \u0010\b\u0017\u0003 \b\u000f \u0005\u0006\u0013 \u0006\u0010 \u0003 ! \u0014 \u0013I:\u0003 \u0003 @ \u00123\u0007\u0012\u0003&\u0003\u0007\u00123 \u0006A\u0003B\u0003@\u0004\u00023\u0003&\u0003\u00123\u0005\u0012A\u0003C\u0003@ \u00123\u0007\u0012\u0003&\u0003\u0001\u0002\u0007A\u0003B\u0003@\u0007\u00023\u0003&\u0003\u0007\u00123\u0005\u0012A\u0003 \u0003 \u000e\b \u0006\u0011\u0002\u00030\u0011\u0011\u0003 \u0006\u000e\u0006 \u0003 %\b\u000f\u0010\u0003 \u0013 \"\u0003 \u0003 \b\u0003\b\u0010\u0014\u0006\u0010\u0003 \u0005\u0006\u0003 \b\u0011\u0011\b \u0012\u0003\u0006&\u0015\u0010\u0006 \b \u0003\u0016\u001f\u0003\u000e\u0013\u0011\u000f\u0006\u0003F \u0003 \u0007\u0010\u0006\u0013 \u0012\u0003\b\u0010\u0014\u0006\u0010I\u0002\u00032\b\u0003",
+  "intro": "NACLO 2009 (Problems) — Yak, Du, Dray.\n\nThe original PDF for this archival problem uses scanned imagery or non-Unicode font encoding. Use the Problem PDF button above to inspect the original sheet while recording your glossary, rules, and answers here.",
   "corpus": {
     "sourceLabel": "Yak, Du, Dray",
     "targetLabel": "English / Gloss",
-    "entries": [
-      {
-        "id": "r-1",
-        "source": "YOUR NAME:",
-        "target": "REGISTRATION #:"
-      },
-      {
-        "id": "r-2",
-        "source": "\u0004\u0005\u0006\u0003-&-\u0003",
-        "target": "\u0017\u0016\b\u0011\u0003\u0013\u0016\b\u000e\u0006\u0003 \u0003 \u0005\u0006\u0003\u0017\u000f\u0011 \u0015\u0011 \u0007\u0013 \b \u0003"
-      },
-      {
-        "id": "r-3",
-        "source": "\u0017\u0016\b\u0011\u0002\u0003\u0004\u0005\u0006\u0003-:E\u0003",
-        "target": "\u0017\u0016\b\u0011\u0003\u0014\u0006 \b \u0006 \u0003\u0013\u0003\u0011\b \u0012\u0003"
-      },
-      {
-        "id": "r-4",
-        "source": "\b\u0010\u0014 \u0003 \u0003 \u0005\u0006\u0003\u0006&\u0015\u0010\u0006 \b \u0003\u0013\u0016\b\u000e\u0006\u0003\u0013\u0010\u0006\u0003\u0014",
-        "target": "\u0007 \u0003 \u0006\u0012\u0006\u0010 \u0003 \u0010\b\u0017\u0003\u0001\u0003 \b\u0003\u0001)\u0002\u0003"
-      },
-      {
-        "id": "r-5",
-        "source": "\u0003",
-        "target": "F0I\u0003"
-      },
-      {
-        "id": "r-6",
-        "source": "\u00123\u0005\u0012\u0003D\u0003 \u0006\u0004\u0001\u0006\u0003\u0003",
-        "target": "F \u00037\u000f\u000e I\u0003"
-      },
-      {
-        "id": "r-7",
-        "source": "\u0003",
-        "target": "F6I\u0003"
-      },
-      {
-        "id": "r-8",
-        "source": "\u0012\u0007 \u0005\u0003D\u0003\u0007 \u0003",
-        "target": "F \u0003"
-      },
-      {
-        "id": "r-9",
-        "source": "\u0003",
-        "target": "F1I\u0003"
-      },
-      {
-        "id": "r-10",
-        "source": "\u0007G\u0003D\u0003\bH\u00065\u0003",
-        "target": "F \u0003!\u0010 \u0005I\u0003"
-      },
-      {
-        "id": "r-11",
-        "source": "\u0003",
-        "target": "F(I\u0003"
-      },
-      {
-        "id": "r-12",
-        "source": "\b \u0012\u0003D\u0003\b \u00123 \u0003",
-        "target": "F \u00032\u0006\u0015\u0013\u0011 I\u0003"
-      },
-      {
-        "id": "r-13",
-        "source": "\u0003",
-        "target": "F"
-      },
-      {
-        "id": "r-14",
-        "source": "\u0003",
-        "target": "F\u0019I\u0003"
-      },
-      {
-        "id": "r-15",
-        "source": "\u0001\u0012\u0007\u0003D\u0003\u0005\u0006\u0004\u0003\u0003",
-        "target": "F \u00038\u0006 \u0012\bI\u0003"
-      },
-      {
-        "id": "r-16",
-        "source": "F4I\u0003",
-        "target": "\u0012I\u0005 \u0002\u0004\u0006\u0003D\u0003 \u0004-\u0006\u0003 F \u0003> \u0005\u000f\u0013 \u0013 I\u0003"
-      },
-      {
-        "id": "r-17",
-        "source": "YOUR NAME:",
-        "target": "REGISTRATION #:"
-      },
-      {
-        "id": "r-18",
-        "source": "YOUR NAME:",
-        "target": "REGISTRATION #:"
-      }
-    ]
+    "entries": []
   },
   "tasks": [
     {
       "id": "t1",
       "label": "1",
-      "prompt": "Solve the tasks in the Official Problem PDF and record your rules and translations here."
+      "prompt": "Refer to the archival Problem PDF (Yak, Du, Dray) and enter your full translation, correspondence, or rules here."
     }
   ],
+  "round": "Problems",
+  "problem_number": "12",
   "pdf_url": "https://olimpicos.net/files/naclo/NACLO_2009_2_Q12.pdf",
   "solution_pdf_url": "https://olimpicos.net/files/naclo/NACLO_2009_2_S12.pdf"
 }

@@ -1,0 +1,43 @@
+{
+  "id": "uklo-archive-2010-r1-4-armenian",
+  "title": "Armenian",
+  "olympiad": "UKLO",
+  "year": 2010,
+  "language": "Armenian",
+  "type": "kibuzi",
+  "difficulty": "Advanced",
+  "source_url": "https://www.uklo.org/past-exam-papers/",
+  "intro": "2010\n\nMillie has got lost in Yerevan, the capital of Armenia. She is at the station named Shengavit but her friends are waiting for her at the station named Barekamoutyun. Some other stations are called Gortsaranain, Zoravar Andranik, Charbakh and Garegin Njdehi Hraparak. Your answers on the question sheet, based on this metro map, can help Millie meet up with her friends. 4.1 (5 marks) Assuming Millie takes a train in the right direction, which will be the first stop after Shengavit? (Give the name of the station transcribed into English.) 4.2 (2 marks)\n\nLanguage family: Indo-European | Author: Dragomir Radev | UKLO official level/mean score: Foundation/Advanced [No Data]",
+  "corpus": {
+    "sourceLabel": "Armenian",
+    "targetLabel": "Translations (Scrambled)",
+    "sourceItems": [
+      {
+        "id": "s-1",
+        "text": "Question 4: Lost in Yerevan"
+      }
+    ],
+    "targetItems": [
+      {
+        "id": "t-1",
+        "label": "A",
+        "text": "(10 marks)"
+      }
+    ]
+  },
+  "tasks": [
+    {
+      "id": "t1",
+      "label": "1",
+      "prompt": "How many stops will it take Millie to get from Shengavit to Barekamoutyun (counting the next stop as one, the one after that as two, and so on)? 4.3 (3 marks) Transcribe into English the name of the station at the end of the side-line which has four stations. (The character that looks like S is, in fact, T!) 2010 4.1 4.2 4.3"
+    }
+  ],
+  "round": "R1 · Foundation, Advanced",
+  "problem_number": "4",
+  "pdf_url": "https://www.uklo.org/wp-content/uploads/2022/09/2010.4-Armenian.pdf",
+  "solution_pdf_url": "https://www.uklo.org/wp-content/uploads/2022/09/2010.4-Armenian.pdf",
+  "solution": {
+    "notes": "2010\n\nSolutions\n\n 4.1   Gortsaranain\n\n 4.2   seven\n\n 4.3   Avtogortsaran [ignore upper/lower case differences]",
+    "answers": {}
+  }
+}

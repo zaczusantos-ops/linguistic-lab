@@ -1,0 +1,298 @@
+{
+  "id": "uklo-archive-2013-r2-3-beja",
+  "title": "Beja",
+  "olympiad": "UKLO",
+  "year": 2013,
+  "language": "Beja",
+  "type": "rosetta",
+  "difficulty": "Olympiad",
+  "source_url": "https://www.uklo.org/past-exam-papers/",
+  "intro": "Round 2 2013 ‘Beja’ is the Arabic name for the language which calls itself ‘ti bedawye’, the unwritten language of a group of mainly nomadic tribes that have probably occupied the north-east corner of the Sudan (between the Nile and the Red Sea) for thousands of years. It is classified as an ‘Afro-Asiatic’ language, which means that it is distantly related to Arabic, Hebrew and Ancient Egyptian. In the following examples, ’ stands for a glottal stop. Questions\n\nLanguage family: Afro-Asiatic | Author: Dick Hudson | UKLO official level/mean score: Round 2 [39%]",
+  "corpus": {
+    "sourceLabel": "Beja",
+    "targetLabel": "English / Gloss",
+    "entries": [
+      {
+        "id": "r-1",
+        "source": "a. ilaga diwiini",
+        "target": "The male calf is sleeping."
+      },
+      {
+        "id": "r-2",
+        "source": "b. doobaab rhitni",
+        "target": "She sees a bridegroom."
+      },
+      {
+        "id": "r-3",
+        "source": "c. gwibu",
+        "target": "It is a mouse."
+      },
+      {
+        "id": "r-4",
+        "source": "d. oomeek kiike",
+        "target": "He is not the donkey."
+      },
+      {
+        "id": "r-5",
+        "source": "e. tuukaam b’ata",
+        "target": "The female camel lay down."
+      },
+      {
+        "id": "r-6",
+        "source": "f. iragad winu",
+        "target": "The leg is big."
+      },
+      {
+        "id": "r-7",
+        "source": "g. tilaga wint kitte",
+        "target": "The female calf is not big."
+      },
+      {
+        "id": "r-8",
+        "source": "h. uutak tim’ari tamya",
+        "target": "The man ate the food."
+      },
+      {
+        "id": "r-9",
+        "source": "i. yoob tidbil",
+        "target": "She collected an ox."
+      },
+      {
+        "id": "r-10",
+        "source": "j. oofaar rhita",
+        "target": "She saw the flower."
+      },
+      {
+        "id": "r-11",
+        "source": "k. tidooba kadiwta",
+        "target": "The bride is not sleeping."
+      },
+      {
+        "id": "r-12",
+        "source": "l. uumeek b’iini",
+        "target": "The donkey is lying down."
+      },
+      {
+        "id": "r-13",
+        "source": "m. uuyaas ookaam danbiil",
+        "target": "The dog is collecting the camel."
+      },
+      {
+        "id": "r-14",
+        "source": "n. hataay tamaabu",
+        "target": "He has eaten a horse."
+      },
+      {
+        "id": "r-15",
+        "source": "o. ooyoo diblaab kiike",
+        "target": "He has not collected the ox."
+      },
+      {
+        "id": "r-16",
+        "source": "p. kil’oob kiidbil",
+        "target": "He is not collecting a shell."
+      },
+      {
+        "id": "r-17",
+        "source": "q. m’ariit tamtiniit kitte",
+        "target": "She cannot eat food."
+      },
+      {
+        "id": "r-18",
+        "source": "r. ootak kanriifu",
+        "target": "He can meet the man."
+      },
+      {
+        "id": "r-19",
+        "source": "s. yam kitdibil",
+        "target": "She is not collecting water."
+      }
+    ]
+  },
+  "tasks": [
+    {
+      "id": "t1",
+      "label": "3.1",
+      "prompt": "Translate into English:"
+    },
+    {
+      "id": "t2",
+      "label": "1",
+      "prompt": "uukaam ootak rhaabu."
+    },
+    {
+      "id": "t3",
+      "label": "2",
+      "prompt": "faar katamya."
+    },
+    {
+      "id": "t4",
+      "label": "3",
+      "prompt": "hataay tamtiniitu."
+    },
+    {
+      "id": "t5",
+      "label": "4",
+      "prompt": "uutak yam danbiilu."
+    },
+    {
+      "id": "t6",
+      "label": "5",
+      "prompt": "meek rhitniit kitte."
+    },
+    {
+      "id": "t7",
+      "label": "3.2",
+      "prompt": "Translate into Beja:"
+    },
+    {
+      "id": "t8",
+      "label": "6",
+      "prompt": "A man meets the mouse."
+    },
+    {
+      "id": "t9",
+      "label": "7",
+      "prompt": "The bridegroom is not eating."
+    },
+    {
+      "id": "t10",
+      "label": "8",
+      "prompt": "The donkey has not eaten the flower."
+    },
+    {
+      "id": "t11",
+      "label": "9",
+      "prompt": "The mouse is not big."
+    },
+    {
+      "id": "t12",
+      "label": "10",
+      "prompt": "The female dog cannot collect oxen."
+    },
+    {
+      "id": "t13",
+      "label": "3.3",
+      "prompt": "Explain the relevant parts of Beja grammar as clearly and concisely as you can, including examples of your generalisations."
+    },
+    {
+      "id": "t14",
+      "label": "3",
+      "prompt": "Beja (Answer sheet) 3.1.1. 2. 3. 4. 5. 3.2.6. 7. 8. 9. 10."
+    },
+    {
+      "id": "t15",
+      "label": "3.3",
+      "prompt": "Your explanation [Continue on a separate sheet if necessary; don’t forget to add your name]"
+    },
+    {
+      "id": "t16",
+      "label": "3",
+      "prompt": "Beja (solutions and marking) 3.1,2: 2 points for a perfect answer; 1 point for up to two mistakes. [20] 3.3: 1 point per bullet covered. [12] 3.1.1. The camel has seen the man"
+    },
+    {
+      "id": "t17",
+      "label": "2",
+      "prompt": "He does not eat a flower"
+    },
+    {
+      "id": "t18",
+      "label": "3",
+      "prompt": "She can eat a horse"
+    },
+    {
+      "id": "t19",
+      "label": "4",
+      "prompt": "The man can collect water"
+    },
+    {
+      "id": "t20",
+      "label": "5",
+      "prompt": "She cannot see a donkey 3.2.6. Tak oogwib kanriif"
+    },
+    {
+      "id": "t21",
+      "label": "7",
+      "prompt": "Idooba katamya"
+    },
+    {
+      "id": "t22",
+      "label": "8",
+      "prompt": "Uumeek oofaar tamaab kiike"
+    },
+    {
+      "id": "t23",
+      "label": "9",
+      "prompt": "Uugwib win kiike"
+    },
+    {
+      "id": "t24",
+      "label": "10",
+      "prompt": "Tuuyaas yooaab danbiilt kitte"
+    },
+    {
+      "id": "t25",
+      "label": "3.3",
+      "prompt": "How Beja works"
+    },
+    {
+      "id": "t26",
+      "label": "1",
+      "prompt": "gender: masculine (no t: -y, e.g. tamya; -b, e.g. tamaabu) vs feminine (t-/-t, e.g. tilaga, rhitni, tidbil; tilaga wint kitte)."
+    },
+    {
+      "id": "t27",
+      "label": "2",
+      "prompt": "case: nominative/subjective (prefix = uu, e.g. uutak, tuukaam, uumeek) vs accusative/objective (prefix = oo, e.g. ootak, oomeek, oofaar); neutralized to i before two or more syllables."
+    },
+    {
+      "id": "t28",
+      "label": "3",
+      "prompt": "definiteness: indefinite (no prefix, e.g. yooaab, doobaab) vs definite (uu/oo/i-, e.g. ooyoo, tidooba, )"
+    },
+    {
+      "id": "t29",
+      "label": "a",
+      "prompt": "Also suffix –b marks masculine accusative/objective indefinite (e.g. yoob, kil’oob)"
+    },
+    {
+      "id": "t30",
+      "label": "4",
+      "prompt": "person/number/tense: some verbs take suffixes (e.g. diwiini, kadiwta), others take prefixes and infixes (e.g. tidbil, danbiil)"
+    },
+    {
+      "id": "t31",
+      "label": "5",
+      "prompt": "past participle: suffix –aa for all verbs (e.g. tamaabu, diblaab)"
+    },
+    {
+      "id": "t32",
+      "label": "6",
+      "prompt": "negative: marked by prefix ka- + suffixing verb, or k- + prefixing verb."
+    },
+    {
+      "id": "t33",
+      "label": "7",
+      "prompt": "negative present: k(a) + past tense [odd!]"
+    },
+    {
+      "id": "t34",
+      "label": "8",
+      "prompt": "‘be’/copula: suffix –u (e.g. gwibu, winu)"
+    },
+    {
+      "id": "t35",
+      "label": "a",
+      "prompt": "added to accusative/objective (e.g. tamaabu)"
+    },
+    {
+      "id": "t36",
+      "label": "9",
+      "prompt": "negative ‘be’: negative iike/itte (e.g. k-iike/k-itte)"
+    }
+  ],
+  "round": "R2 · Round 2",
+  "problem_number": "3",
+  "pdf_url": "https://www.uklo.org/wp-content/uploads/2022/09/2013r2.3-Beja.pdf",
+  "solution_pdf_url": "https://www.uklo.org/wp-content/uploads/2022/09/2013r2.3-Beja.pdf"
+}

@@ -1,0 +1,132 @@
+{
+  "id": "uklo-archive-2027-r1-a3-kalamang",
+  "title": "Kalamang",
+  "olympiad": "UKLO",
+  "year": 2027,
+  "language": "Kalamang",
+  "type": "rosetta",
+  "difficulty": "Advanced",
+  "source_url": "https://www.uklo.org/past-exam-papers/",
+  "intro": "Problem 3. Kalamang (20 marks) Kalamang is a language from the Trans-New Guinea family, spo- ken by around 130 people on Karas island off the coast of Papua New Guinea. Below are 10 sentences in Kalamang along with their English translations.\n\nLanguage family: Greater West Bomberai | Author: Max Fisher-Ayres | UKLO official level/mean score: Advanced [31%]",
+  "corpus": {
+    "sourceLabel": "Kalamang",
+    "targetLabel": "English / Gloss",
+    "entries": [
+      {
+        "id": "r-1",
+        "source": "an se keweat reidaki kome",
+        "target": "I already saw many houses."
+      },
+      {
+        "id": "r-2",
+        "source": "an kanyuotat pepki",
+        "target": "I give the clam to the pig."
+      },
+      {
+        "id": "r-3",
+        "source": "hukat temun maat natnin",
+        "target": "The big net doesn’t drink it."
+      },
+      {
+        "id": "r-4",
+        "source": "ma se goras temunat paruotnin",
+        "target": "It doesn’t make the big crow any more."
+      },
+      {
+        "id": "r-5",
+        "source": "ma pepat etkaruoki muap",
+        "target": "It eats the three pigs."
+      },
+      {
+        "id": "r-6",
+        "source": "goras etkaruok se rorat muap",
+        "target": "The three crows already ate the tree."
+      },
+      {
+        "id": "r-7",
+        "source": "7.",
+        "target": "canam tor mingtunat boloni kuar The man is still cooking a little palm oil."
+      },
+      {
+        "id": "r-8",
+        "source": "tumun taukon se perat na",
+        "target": "Some children already drank the water."
+      },
+      {
+        "id": "r-9",
+        "source": "pas reidak ror lutenat tumunki",
+        "target": "Many women give the cold tree to the child."
+      },
+      {
+        "id": "r-10",
+        "source": "an tor im kerkapat canamki nin",
+        "target": "I haven’t given the red banana to the man yet."
+      }
+    ]
+  },
+  "tasks": [
+    {
+      "id": "t1",
+      "label": "Q3.1",
+      "prompt": "Translate into English:"
+    },
+    {
+      "id": "t2",
+      "label": "Q3.1.11",
+      "prompt": "im luten hukatat kuarnin"
+    },
+    {
+      "id": "t3",
+      "label": "Q3.1.12",
+      "prompt": "kanyuot etkaruok tor perat taukoni na"
+    },
+    {
+      "id": "t4",
+      "label": "Q3.1.13",
+      "prompt": "canam se anat goraski nin"
+    },
+    {
+      "id": "t5",
+      "label": "Q3.1.14",
+      "prompt": "pas kewe temunat paruo"
+    },
+    {
+      "id": "t6",
+      "label": "Q3.2",
+      "prompt": "Translate into Kalamang:"
+    },
+    {
+      "id": "t7",
+      "label": "Q3.2.15",
+      "prompt": "The red man hasn’t seen the three clams yet."
+    },
+    {
+      "id": "t8",
+      "label": "Q3.2.16",
+      "prompt": "I am still giving the cold water to the house."
+    },
+    {
+      "id": "t9",
+      "label": "Q3.2.17",
+      "prompt": "The child already made many nets."
+    },
+    {
+      "id": "t10",
+      "label": "Q3.2.18",
+      "prompt": "It doesn’t give the palm oil to the woman any more."
+    },
+    {
+      "id": "t11",
+      "label": "Q3.2.19",
+      "prompt": "Many pigs haven’t eaten some crows yet."
+    }
+  ],
+  "round": "R1 · Advanced",
+  "problem_number": "A3",
+  "pdf_url": "https://www.uklo.org/wp-content/uploads/2026/12/A3-Kalamang.pdf",
+  "solution_pdf_url": "https://www.uklo.org/wp-content/uploads/2026/12/A3-Kalamang.pdf",
+  "solution": {
+    "notes": "2027 – Round 1\n\n Problem 3. Kalamang Answers\n   3.1    11. The cold banana + doesn’t cook + the net.\n\n\n          12. The three clams + are still drinking + some water.\n\n\n          13. The man + doesn’t give + me to the crow + any more.\n\n\n          14. The woman + makes + the big house.\n\n\n   3.2    15. canam kerkap tor kanyuotat etkaruoki kometnin\n\n\n          16. an tor per lutenat keweki\n\n\n          17. tumun se hukatat reidaki paruo\n\n\n          18. ma se mingtunat paski nin\n\n\n          19. pep reidak tor gorasat taukoni muapnin\n\n\n Maximum 43 pts.\nQ 3.1 Max 16. Each sentence to be marked as follows.\n      Step 1. Split the sentence into 3 sections. One section is verb phrase – this should\n      contain the verb/verbs, and any adverbs such as still/yet/any more/not. This is underlined\n      in the examples above, and may not consist of only consecutive words. The other two\n      sections should consist of the remaining words (articles/nouns/adjectives), one section\n      before the verb (consisting of the subject) and one after (consisting of the object(s)).\n      Step 2. For the verb phrase, award 2 pts if it is completely correct. Else, award 1 pt if\n      either the root verb and presence/absence of not is correct OR if the tense and adverb\n      is correct. E.g., all of still drink, have drunk, still don't drink, still run, will drink score 1 pt in 12.\n      Step 3. For each of the two noun phrases, award 1 pt if it is correct.\n      Do not penalise different word orders with the same meaning, (e.g. The man does not any\n      more give the crow me scores full marks for 13). Do not penalise minor English errors,\n      or incorrect articles a/the. Do penalise incorrect plurality on nouns. Do not penalise\n      correct verb agreement to an incorrect subject, e.g. The women make a big house scores\n      0+2+1 = 3 pts for 14.\nQ 3.2 Max 27. Each sentence to be marked as follows. Award 1 pt per correct word in the\n      correct order (e.g. C A B and A D C for A B C score 2 pts out of 3). Then, if more\n      total Kalamang words are given than the expected number (indicated above), deduct\n      1 pt per extra word, down to a minimum of 0 pts (e.g. A B C X Y Z for A B C D E\n      scores 3 − 1 = 2 pts out of 5.\n\n2027 – Round 1\n\nProblem 3. Kalamang Commentary\n   Kalamang word order is:\n\n   • Subject + Aspect + Object + Indirect object + Verb-NEG;\n\n   • Noun + Adjective + (=at/ki) + Quantifier-(i);\n\n        – =at and -i appear for objects;\n        – -ki appears for indirect objects, which are never modified in the problem.\n\n   • The negative marker on the verb (NEG) is -(t)nin.\n\n    Aspect is conveyed by a combination of the negative marker and the aspectual markers\nse and tor, which occur after the Subject NP:\n\n   • 0 = V-s                                      • 0 + NEG = doesn't V\n\n   • tor = is still V-ing                         • tor + NEG = hasn't V-ed yet\n\n   • se = already V-ed                            • se + NEG = doesn't V any more\n\n  The verb give is represented by an empty root slot; thus, doesn’t give is just nin, and the\nmeaning is largely conveyed through the benefactive marker =ki.",
+    "answers": {}
+  }
+}

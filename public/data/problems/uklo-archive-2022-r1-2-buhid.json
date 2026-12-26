@@ -1,0 +1,71 @@
+{
+  "id": "uklo-archive-2022-r1-2-buhid",
+  "title": "Buhid",
+  "olympiad": "UKLO",
+  "year": 2022,
+  "language": "Buhid",
+  "type": "rosetta",
+  "difficulty": "Foundation",
+  "source_url": "https://www.uklo.org/past-exam-papers/",
+  "intro": "Problem 2. Buhid Script (5 marks) Buhid is spoken by the Mangyan people on the island of Mindoro in the Philippines. In 2009 there were about 9,300 Buhid speakers. Buhid is also known as Mangyan. It is written in the Buhid script, which is descended from Southern Indian scripts which spread east via the Indonesian islands of Sumatra, Java, and Bali.\n\nIn the table below left is the text of a Buhid song, with some of it transliterated into the Roman alphabet. However some of the transliteration is missing: each number refers to a complete word in Buhid, and each underscore _ indicates where there is a letter missing.\n\nLanguage family: Austronesian, Philippine | Author: Babette Verhoeven | UKLO official level/mean score: Breakthrough / Foundation [55% // 65%]",
+  "corpus": {
+    "sourceLabel": "Buhid",
+    "targetLabel": "English / Notes",
+    "entries": []
+  },
+  "tasks": [
+    {
+      "id": "t1",
+      "label": "Q2.1",
+      "prompt": "Complete the missing words of the transliteration. Buhid script Transliteration in Roman alphabet kahu (1) _ _ _ _ ku malagu"
+    },
+    {
+      "id": "t2",
+      "label": "2",
+      "prompt": "_ _ _ _ _ _ buya si ulu"
+    },
+    {
+      "id": "t3",
+      "label": "3",
+      "prompt": "_ _ _ _ _ _ (4)_ _ _ _ si dagu dalika (5) _ _ parumiya sihamu ka (6) _ _ (7) _ _ _ _ (8) _ _ _ _ ana umabu ka nimu"
+    },
+    {
+      "id": "t4",
+      "label": "3.1",
+      "prompt": "__ __ __ __"
+    },
+    {
+      "id": "t5",
+      "label": "3.5",
+      "prompt": "__ __"
+    },
+    {
+      "id": "t6",
+      "label": "3.2",
+      "prompt": "__ __ __ __ __ __"
+    },
+    {
+      "id": "t7",
+      "label": "12",
+      "prompt": "Buhid is a type of script that is known as “abugida”."
+    },
+    {
+      "id": "t8",
+      "label": "Q2.2",
+      "prompt": "Write “abugida” in the Buhid script:"
+    },
+    {
+      "id": "t9",
+      "label": "Q2.2.9",
+      "prompt": "abugida ="
+    }
+  ],
+  "round": "R1 · Breakthrough, Foundation",
+  "problem_number": "2",
+  "pdf_url": "https://www.uklo.org/wp-content/uploads/2022/05/2_UKLO-2022-Buhid_Buhid-Script_Complete-Script.pdf",
+  "solution_pdf_url": "https://www.uklo.org/wp-content/uploads/2022/05/2_UKLO-2022-Buhid_Buhid-Script_Complete-Script.pdf",
+  "solution": {
+    "notes": "Your name:\n\n                The UK Linguistics Olympiad 2022 - Round 1\n\nSolution and marking.\nScoring: (max 20)\n\n   •   Q2.1: 1 point per 'slot' (i.e. syllables separated by +)            [max 16]\n          o expect the specified number of slots, so extra syllables have to be squeezed into one of\n              these slots and therefore create an error; e.g. for ka+hu, baka+hu = 0 + 1.\n   •   Q2.2: 1 point per glyph/character                                   [max 4]\n          o ignore extra characters.\nQ 2.1 Complete the missing words of the transliteration.\n\n 1. ka+hu           2                             5. sa         1\n 2. ka+bu+ya        3                             6. sa         1\n 3. ka+du+ya        3                             7. ba+la      2\n 4. du+ya           2                             8. ba+ku      2\n\n\nBuhid is a type of script that is known as “abugida”.\n\nQ 2.2 Write “abugida” in the Buhid script:\n\n9. abugida =\n\nYour name:\n\n                The UK Linguistics Olympiad 2022 - Round 1\n\nCommentary\nTranslation of the text: (for information only, not needed for solving the puzzle).\n“like a tree with overgrown branches\nmy mind is full of turmoil\nthough loaded with pain and grief\nmy dreams continually seek for an end\nlet it be known that I am on my way\nperchance you’ll catch up with me.”\n\n\nBuhid is a syllabic script (abugida), which means its consonant characters automatically contain the vowel\nsound ‘a’. The list of consonant-vowel pairs pasted below comes from the Wikipedia article on this script.\nWhere the vowels, a, i, and u occur independently, there is an independent vowel character, but\notherwise, vowels are indicated with the characters of the consonants. A character without a diacritic\nmark has an inherent ‘a’, a character with a short horizontal line at the top right of it, means the inherent\nvowel is ‘i’ and a short horizontal line at the bottom right of the character means the inherent vowel is ‘u’.\nFor example, when writing in Buhid script, there is no spacing between words:\n\n\n\n\nReferences:\n\nAger, S. (1998 – 2021) Buhid. Omniglot [website]. Retrieved from: https://omniglot.com/writing/buhid.htm\nLopez, V.B. (1976) The Mangyans of Mindoro. An ethnohistory. Quezon City: The University of the\nPhilippines Press",
+    "answers": {}
+  }
+}

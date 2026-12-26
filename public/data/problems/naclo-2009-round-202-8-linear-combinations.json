@@ -7,77 +7,21 @@
   "type": "rosetta",
   "difficulty": "Intermediate",
   "source_url": "https://olimpicos.net/naclo/#2009",
-  "round": "Problems",
-  "problem_number": "8",
-  "intro": "( 15 points) )!\u0007*\u0011\u0003\u0005 \u000f\u0007\u0001\u0002 \u0014\u0011\u0003 \u0004\u0011\u0002\u0003\u0006\u0007\u001f$%(!\u0007\u0007 \u0004\u0005\u0006\u0003 \u0007\u0010 \u0015 \u0003> \u0006\u0013\u0010\u00035\u0018\u0003\u0014\u0006\u0007 \u0015\u0005\u0006\u0010\u0006\u0014\u0003\u0016\u001f\u0003 \u0005\u0006\u0003\u0013\u0010\u0007\u0005 \u0006\u0007 \u0003\u0013 \u0014\u0003\u0013\u0017\u0013 \u0006\u000f\u0010\u0003\u0006\u0015 \u0012\u0010\u0013\u0015\u0005\u0006\u0010\u0003\u001a \u0007\u0005\u0013\u0006\u0011\u0003O\u0006 @ \u0010 \u0003 \u0003\u0001?' \u0018\u0003 \u0013 \u0003\u000f \u0006\u0014\u0003 \b\u0003 \u0010 \u0006\u0003\u001a\u001f\u0007\u0006 \u0006\u0013 \u0003\u0019\u0010\u0006\u0006\"\u0003\u0013\u0010\b\u000f \u0014\u0003 \u0005\u0006\u0003\u0001' \u0005\u0003\u0007\u0006 \u000f\u0010\u001f\u000356(\u0002\u0003> \u0006\u0013\u0010\u0003 5\u0003 \u0013\u0016\u0011\u0006 \u0018\u0003\u0013\u0011\u0011\u0003\b \u0003 \u0005 \u0007\u0005\u0003 \u000e\u0013\u0010 \b\u000f \u0003\u001a\u001f\u0007\u0006 \u0013\u0006\u0013 \u0003 \u0006 \u0003\b \u0003 \u0005\u0006\u0003\u0019\u0010\u0006\u0006\"\u0003\u0017\u0013 \u0011\u0013 \u0014\u0002\u0003 > \u0006\u0013\u0010\u00035\u0003 A \u0003\u0015\u0006\u0010 \u0006\u0007 \u0011\u001f\u0003 \u000f \u0006\u0014\u0003 \b\u0010\u0003\u0019\u0010\u0006\u0006\"P\u0003 \u0003 \u0003\u0013 \u0003\u0013\u0014\u0013\u0015 \u0013 \b \u0003\b \u0003\u0013 \b \u0005\u0006\u0010\u0003 \u0007\u0010 \u0015 \u0003F> \u0006\u0013\u0010\u00030I\u0003 \u0005\u0013 \u0003 \u0013 \u0003\u000f \u0006\u0014\u0003 \b\u0003",
+  "intro": "NACLO 2009 (Problems) — Linear Combinations.\n\nThe original PDF for this archival problem uses scanned imagery or non-Unicode font encoding. Use the Problem PDF button above to inspect the original sheet while recording your glossary, rules, and answers here.",
   "corpus": {
     "sourceLabel": "Linear Combinations",
     "targetLabel": "English / Gloss",
-    "entries": [
-      {
-        "id": "r-1",
-        "source": "YOUR NAME:",
-        "target": "REGISTRATION #:"
-      },
-      {
-        "id": "r-2",
-        "source": "\u0006\u0010\u0006\u0003\u0013\u0007\u0007\b\u000f",
-        "target": "\u0012\u0003\u0010\u0006\u0007\b\u0010\u0014 \u0018\u0003\u0005\u0013\u000e\u0006\u0003\u0016\u0006\u0006 \u0003 \b\u000f \u0014\u0003\u0016\b \u0005\u0003\b \u00036\u0010\u0006 \u0006\u0003\u0013 \u0014\u0003\u0013 \u0003"
-      },
-      {
-        "id": "r-3",
-        "source": "\u0014",
-        "target": "\u0012\u000f \u0005\u0003 L\u0011L\u0003 \u0013 \u0014\u0003 L\u0010L\u0018\u0003 \b\u0010\u0003 \u0014 \u0014\u0003 \u0003 \u0005\u0013\u000e\u0006\u0003 \u0013\u0003"
-      },
-      {
-        "id": "r-4",
-        "source": "\u0013\u001f\u0003 \b\u0003 \u0014",
-        "target": "\u0012\u000f \u0005\u0003 \u0017 \u0011\u0013\u0010\u0003 \u0010 \u0015\u0011\u0006 \u0003 \b \u0003 \b\u000f \u0014 \u0003"
-      },
-      {
-        "id": "r-5",
-        "source": "\u0006\u0010\u0006\u0003\u0014",
-        "target": "\u0007 \u0003 \b\u000f \u0014 \u0003 \u0003\u0019\u0010\u0006\u0006\"I\u0018\u0003\u0013 \u0014\u0003\u0013\u0015\u0015\u0013\u0010\u0006 \u0011\u001f\u0003\u0007\b\u000f\u0011\u0014\u0003"
-      },
-      {
-        "id": "r-6",
-        "source": "\u0003\u0016\u0006\u0003\u0013 \"\u0006\u0014\u0003 \b\u0003\u0014\u0006\u0007 \u0015\u0005\u0006\u0010\u0003\u0013\u0003\u0015\b\u0010 \b \u0003\b \u0003 \u0005\u0006\u0003> \u0006\u0013\u0010\u00035\u0003",
-        "target": "\u0017\u0016\b\u0011\u0003 \u0006 \u0002\u0003"
-      },
-      {
-        "id": "r-7",
-        "source": "YOUR NAME:",
-        "target": "REGISTRATION #:"
-      },
-      {
-        "id": "r-8",
-        "source": "7\u0002\u0003 !\u0014\u0006",
-        "target": "\u0003 \u0005\u0006\u0003 \u0014 \u0010\u0013\u0007 \b\u0010\u0003 \u0017\u0006 \b \u0006\u0014\u0003 \b \u0003 \u0005\u0006\u0003 \u0015\u0010\u0006\u000e \b\u000f \u0003 \u0015\u0013\u0012\u0006\u0002\u0003 /\u0005\u0013 \u0003"
-      },
-      {
-        "id": "r-9",
-        "source": "\u0011\u0011\u0003\u0006\u000e\u0006 \u0003\u0012 \u000e\u0006\u0003\u001f\b\u000f\u0003\u0013\u0003\u0005 :\u0003 \u0005\u0013 \u0003",
-        "target": "\u0017@"
-      },
-      {
-        "id": "r-10",
-        "source": "YOUR NAME:",
-        "target": "REGISTRATION #:"
-      },
-      {
-        "id": "r-11",
-        "source": "8\u0002\u0003/\u0005\u0013 \u0003\u0013\u0010\u0006\u0003 \u0005\u0006\u0003\u0015\u0010\b\u0016\u0013\u0016\u0011\u0006\u0003\u0015\u0010\b \u000f \u0007 \u0013 \b",
-        "target": "\u0003\b \u0003 \u0005\u0006\u0003 \b\u0011\u0011\b"
-      }
-    ]
+    "entries": []
   },
   "tasks": [
     {
       "id": "t1",
       "label": "1",
-      "prompt": "Solve the tasks in the Official Problem PDF and record your rules and translations here."
+      "prompt": "Refer to the archival Problem PDF (Linear Combinations) and enter your full translation, correspondence, or rules here."
     }
   ],
+  "round": "Problems",
+  "problem_number": "8",
   "pdf_url": "https://olimpicos.net/files/naclo/NACLO_2009_2_Q8.pdf",
   "solution_pdf_url": "https://olimpicos.net/files/naclo/NACLO_2009_2_S8.pdf"
 }

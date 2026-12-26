@@ -7,8 +7,6 @@
   "type": "rosetta",
   "difficulty": "Advanced",
   "source_url": "https://olimpicos.net/plo/#2023",
-  "round": "Junior and Senior",
-  "problem_number": "3",
   "intro": "Assignment 2: (6 marks) Translate to Romanian. If multiple translations are possible, write only one: (a) the brave cousinsM of the dead foalsM\n\n(b) the satiated thiefF of the underdressed nomadsM\n\n(c) the curious cousinF of the skilled childF",
   "corpus": {
     "sourceLabel": "Icari Dargwa",
@@ -18,99 +16,156 @@
   "tasks": [
     {
       "id": "t1",
-      "label": "1",
-      "prompt": "Assignment 3: (4 marks) Translate into Romanian in all possible ways:"
+      "label": "3",
+      "prompt": "(4 marks) Translate into Romanian in all possible ways:"
     },
     {
       "id": "t2",
-      "label": "a",
-      "prompt": "the small citizensM of the underdressed nomadM Assignment 4: (9 marks) Explain how these phrases are structured in Romanian. – Vlad A. Neasçu Problem 3: Icari Dargwa                                                              (15 marks) Here are some sentences in Icari Dargwa6 and their English translations in random order:7"
+      "label": "3.a",
+      "prompt": "the small citizensM of the underdressed nomadM"
     },
     {
       "id": "t3",
-      "label": "A",
-      "prompt": "dul mazi ucibda               i. I caught the cat."
+      "label": "4",
+      "prompt": "(9 marks) Explain how these phrases are structured in Romanian. – Vlad A. Neasçu"
     },
     {
       "id": "t4",
-      "label": "B",
-      "prompt": "nusal tati ucibda             ii. The chief caught me."
+      "label": "4.3",
+      "prompt": "Icari Dargwa (15 marks) Here are some sentences in Icari Dargwa6 and their English translations in random order:7"
     },
     {
       "id": "t5",
-      "label": "C",
-      "prompt": "nusal tati ucibdi           iii. The chief caught the cat."
+      "label": "4.A",
+      "prompt": "dul mazi ucibda"
     },
     {
       "id": "t6",
-      "label": "D",
-      "prompt": "tatil mazi čidažib           iv. The father saw the cat."
+      "label": "4.i",
+      "prompt": "I caught the cat."
     },
     {
       "id": "t7",
-      "label": "E",
-      "prompt": "ul kurta čidažibdi           v. The girl saw the horse."
+      "label": "4.B",
+      "prompt": "nusal tati ucibda"
     },
     {
       "id": "t8",
-      "label": "F",
-      "prompt": "ustal du ucibda             vi. We caught the father."
+      "label": "4.C",
+      "prompt": "nusal tati ucibdi iii. The chief caught the cat."
     },
     {
       "id": "t9",
-      "label": "G",
-      "prompt": "ustal mazi ucib             vii. Youpl caught the father."
+      "label": "4.D",
+      "prompt": "tatil mazi čidažib"
     },
     {
       "id": "t10",
-      "label": "H",
-      "prompt": "rirsil jabu čidažib         viii. Yousg saw the fox. Assignment 1: (4 marks) Determine the correct correspondences. Assignment 2: (2 marks) Translate into English:"
+      "label": "4.E",
+      "prompt": "ul kurta čidažibdi"
     },
     {
       "id": "t11",
-      "label": "a",
-      "prompt": "rirsil nusa ucibdi"
+      "label": "4.v",
+      "prompt": "The girl saw the horse."
     },
     {
       "id": "t12",
-      "label": "b",
-      "prompt": "mazil du čidažibda Icari Dargwa is a variant of the Dargwa language, which belongs to the Northeast Caucasian (Nakh- Dagestani) family. It is spoken by approx. 497 thousand people in the Republic of Dagestan, Russia. c = ts in tsar, č = ch in chop, ž = s in vision. Assignment 3: (6 marks) Translate into Icari Dargwa:"
+      "label": "4.F",
+      "prompt": "ustal du ucibda"
     },
     {
       "id": "t13",
-      "label": "a",
-      "prompt": "The father caught the girl."
+      "label": "4.G",
+      "prompt": "ustal mazi ucib vii. Youpl caught the father."
     },
     {
       "id": "t14",
-      "label": "b",
-      "prompt": "The horse caught me."
+      "label": "4.H",
+      "prompt": "rirsil jabu čidažib viii. Yousg saw the fox."
     },
     {
       "id": "t15",
-      "label": "c",
-      "prompt": "The fox saw us. Assignment 4: (3 marks) Explain your solution. – Kazune Sato Problem 4: Epun                                                                         (22 marks) Here are some sentences in Epun8 and their English translations:9 Fa midebiniz kakolus fa vakvepiz.                   The kings see the walrusesM . Chavetius fa koviniz gub afa midep.                 The childrenM won’t love the queen. Asa hasmingus afa chegodiniz.                       The dogsF haven’t kissed them."
+      "label": "1",
+      "prompt": "(4 marks) Determine the correct correspondences."
     },
     {
       "id": "t16",
-      "label": "a",
-      "prompt": "Uza hapanibu."
+      "label": "2",
+      "prompt": "(2 marks) Translate into English:"
     },
     {
       "id": "t17",
-      "label": "b",
-      "prompt": "Uza havetigu guza."
+      "label": "2.a",
+      "prompt": "rirsil nusa ucibdi"
     },
     {
       "id": "t18",
-      "label": "c",
-      "prompt": "Fa pelikop nisa hakakolnis. Assignment 2: (8 marks) Translate into Epun:"
+      "label": "2.b",
+      "prompt": "mazil du čidažibda Icari Dargwa is a variant of the Dargwa language, which belongs to the Northeast Caucasian (Nakh- Dagestani) family. It is spoken by approx. 497 thousand people in the Republic of Dagestan, Russia. c = ts in tsar, č = ch in chop, ž = s in vision."
     },
     {
       "id": "t19",
-      "label": "a",
+      "label": "3",
+      "prompt": "(6 marks) Translate into Icari Dargwa:"
+    },
+    {
+      "id": "t20",
+      "label": "3.a",
+      "prompt": "The father caught the girl."
+    },
+    {
+      "id": "t21",
+      "label": "3.b",
+      "prompt": "The horse caught me."
+    },
+    {
+      "id": "t22",
+      "label": "3.c",
+      "prompt": "The fox saw us."
+    },
+    {
+      "id": "t23",
+      "label": "4",
+      "prompt": "(3 marks) Explain your solution. – Kazune Sato"
+    },
+    {
+      "id": "t24",
+      "label": "4",
+      "prompt": "Epun (22 marks) Here are some sentences in Epun8 and their English translations:9 Fa midebiniz kakolus fa vakvepiz. The kings see the walrusesM . Chavetius fa koviniz gub afa midep. The childrenM won’t love the queen. Asa hasmingus afa chegodiniz. The dogsF haven’t kissed them. Guza hakakolgu afa zenadin. The girl hasn’t seen her."
+    },
+    {
+      "id": "t25",
+      "label": "1",
+      "prompt": "(6 marks) Translate into English:"
+    },
+    {
+      "id": "t26",
+      "label": "1.a",
+      "prompt": "Uza hapanibu."
+    },
+    {
+      "id": "t27",
+      "label": "1.b",
+      "prompt": "Uza havetigu guza."
+    },
+    {
+      "id": "t28",
+      "label": "1.c",
+      "prompt": "Fa pelikop nisa hakakolnis."
+    },
+    {
+      "id": "t29",
+      "label": "2",
+      "prompt": "(8 marks) Translate into Epun:"
+    },
+    {
+      "id": "t30",
+      "label": "2.a",
       "prompt": "The walrusF will see us. Epun is an invented language, deliberately devised to contain constructions which violated universal grammatical principles. ch = ch in chop. The subscripts M and F refer to masculine and feminine, respectively."
     }
   ],
+  "round": "Junior and Senior",
+  "problem_number": "3",
   "pdf_url": "https://olimpicos.net/files/plo/PLO_2023_Q3.pdf"
 }

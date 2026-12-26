@@ -7,50 +7,43 @@
   "type": "rosetta",
   "difficulty": "Intermediate",
   "source_url": "https://olimpicos.net/naclo/#2014",
-  "round": "Problems",
-  "problem_number": "14",
-  "intro": "The grid below represents a field divided into a 7 x 7 grid, aligned north-south and east-west. In some of the squares of the grid are rocks represented by X. There are four Hungarians – Dorottya, László, Erika, and Balázs – standing in the field, each in a different square not containing a rock, and each facing in one of the four cardinal directions (north, south, east west) - not necessarily different from each other. Each person makes some statements describing the positions of the rocks. For instance, Dorottya’s first statement means “(Due) east (behind me) there is one stone.” Find each person’s place in the field and the direction they are facing. References to directions are to be un- derstood as describing a single line in the field: “due east”, “directly behind me”, and so on. Dorottya says: Keletre (mögöttem) egy kő van. Délre két kő van. Jobbra nincs kő. Északra egy kő van.",
+  "intro": "The grid below represents a field divided into a 7 x 7 grid, aligned north-south and east-west. In some of the squares of the grid are rocks represented by X. There are four Hungarians – Dorottya, László, Erika, and Balázs – standing in the field, each in a different square not containing a rock, and each facing in one of the four cardinal directions (north, south, east west) - not necessarily different from each other. Each person makes some statements describing the positions of the rocks. For instance, Dorottya’s first statement means “(Due) east (behind me) there is one stone.” Find each person’s place in the field and the direction they are facing. References to directions are to be un- derstood as describing a single line in the field: “due east”, “directly behind me”, and so on. Dorottya says: Keletre (mögöttem) egy kő van. Délre két kő van. Jobbra nincs kő. Északra egy kő van. Mögöttem két kő van. Nyugatra egy kő van.",
   "corpus": {
     "sourceLabel": "Hungarian Rocks",
     "targetLabel": "English / Gloss",
     "entries": [
       {
         "id": "r-1",
-        "source": "YOUR NAME:",
-        "target": "REGISTRATION #"
-      },
-      {
-        "id": "r-2",
         "source": "Position",
         "target": "Direction"
       },
       {
-        "id": "r-3",
+        "id": "r-2",
         "source": "László says:",
         "target": "Délre (balra) nincs kő."
       },
       {
-        "id": "r-4",
+        "id": "r-3",
         "source": "Erika says:",
         "target": "Északra (előttem) nincs kő."
       },
       {
-        "id": "r-5",
+        "id": "r-4",
         "source": "Balázs says:",
         "target": "Nyugatra (jobbra) két kő van."
       },
       {
-        "id": "r-6",
+        "id": "r-5",
         "source": "1",
         "target": "X"
       },
       {
-        "id": "r-7",
+        "id": "r-6",
         "source": "X",
         "target": "X"
       },
       {
-        "id": "r-8",
+        "id": "r-7",
         "source": "7",
         "target": "X"
       }
@@ -59,10 +52,22 @@
   "tasks": [
     {
       "id": "t1",
-      "label": "1",
-      "prompt": "Solve the tasks in the Official Problem PDF and record your rules and translations here."
+      "label": "2",
+      "prompt": "Fill in blank (2): 2 | X | X | X"
+    },
+    {
+      "id": "t2",
+      "label": "4",
+      "prompt": "Fill in blank (4): 4 | X | X | X"
+    },
+    {
+      "id": "t3",
+      "label": "5",
+      "prompt": "Fill in blank (5): 5 | X | X"
     }
   ],
+  "round": "Problems",
+  "problem_number": "14",
   "pdf_url": "https://olimpicos.net/files/naclo/NACLO_2014_2_Q14.pdf",
   "solution_pdf_url": "https://olimpicos.net/files/naclo/NACLO_2014_2_S14.pdf"
 }

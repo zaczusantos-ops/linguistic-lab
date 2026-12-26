@@ -7,17 +7,15 @@
   "type": "rosetta",
   "difficulty": "Advanced",
   "source_url": "https://olimpicos.net/plo/#2019",
-  "round": "Junior and Senior",
-  "problem_number": "3",
   "intro": "Given below are some Hungarian2 words and phrases, and their English translations, in random order. IHK«UY«UĳV«J\u000f KDMKDJ\\PD\u000f N«N I¾JJ¸Q\\\u000f N«NY«U\u000f SLURV NDE£W\u000f SLURV UDNHQQXV\u000f V¸W«W Y¸U¸V V]HP\u000f V¸W«W SLURV FLSē\u000f V¸W«WN«N V]HP\u000f V¸W«W]¸OG NXSROD\u000f YLO£JRVN«N NDE£W\u000f YLO£JRV SLURV UXKD\u000f Y¸U¸VKDJ\\PD\u000f Y¸U¸VY«UVHMW\u000f ]¸OGV«J red blood cell, red coat, dark red shoes, dark red eyes, light red dress, red building, dark green dome, light blue coat, dark blue eyes, blue curtain, blue blood, vegetable, onion, hair bulb3 , leukemia4",
   "corpus": {
     "sourceLabel": "Prussian Blue, Hungarian Red",
-    "targetLabel": "English / Notes",
+    "targetLabel": "English / Gloss",
     "entries": [
       {
         "id": "r-1",
-        "source": "Problem 5: Prussian Blue, Hungarian Red                                                 (10 marks)",
-        "target": ""
+        "source": "Problem 5: Prussian Blue, Hungarian Red",
+        "target": "(10 marks)"
       }
     ]
   },
@@ -25,48 +23,60 @@
     {
       "id": "t1",
       "label": "1",
-      "prompt": "Assignment 1: (6 marks) Match the Hungarian words and phrases to their English translations. Assignment 2: (1 marks) Translate the following into English:"
+      "prompt": "(6 marks) Match the Hungarian words and phrases to their English translations."
     },
     {
       "id": "t2",
-      "label": "a",
-      "prompt": "N«NHV]¸OG"
+      "label": "2",
+      "prompt": "(1 marks) Translate the following into English:"
     },
     {
       "id": "t3",
-      "label": "b",
-      "prompt": "IHK«UY«UVHMWߢ"
+      "label": "2.a",
+      "prompt": "N«NHV]¸OG"
     },
     {
       "id": "t4",
-      "label": "c",
-      "prompt": "KDJ\\PD NXSROD Assignment 3: (3 marks) Translate the following into Hungarian:"
+      "label": "2.b",
+      "prompt": "IHK«UY«UVHMWߢ"
     },
     {
       "id": "t5",
-      "label": "a",
-      "prompt": "red hair"
+      "label": "2.c",
+      "prompt": "KDJ\\PD NXSROD"
     },
     {
       "id": "t6",
-      "label": "b",
-      "prompt": "light red curtain"
+      "label": "3",
+      "prompt": "(3 marks) Translate the following into Hungarian:"
     },
     {
       "id": "t7",
-      "label": "c",
-      "prompt": "dark blue building"
+      "label": "3.a",
+      "prompt": "red hair"
     },
     {
       "id": "t8",
-      "label": "d",
-      "prompt": "green onion"
+      "label": "3.b",
+      "prompt": "light red curtain"
     },
     {
       "id": "t9",
-      "label": "e",
+      "label": "3.c",
+      "prompt": "dark blue building"
+    },
+    {
+      "id": "t10",
+      "label": "3.d",
+      "prompt": "green onion"
+    },
+    {
+      "id": "t11",
+      "label": "3.e",
       "prompt": "dark red dome – Monojit Choudhury Hungarian is the official language of Hungary and an official language of the European Union. It is spoken by over 13 million people mostly in Hungary and neighboring countries. Hair bulbs are the source of hair in animals/humans, shaped like a tear drop or rain drop. They are located under the skin and continuously generate a single strand of hair. Leukemia is a type of cancer of the blood or bone marrow characterized by an abnormal increase of"
     }
   ],
+  "round": "Junior and Senior",
+  "problem_number": "3",
   "pdf_url": "https://olimpicos.net/files/plo/PLO_2019_Q3.pdf"
 }

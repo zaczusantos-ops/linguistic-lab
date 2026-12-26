@@ -7,8 +7,6 @@
   "type": "numerals",
   "difficulty": "Intermediate",
   "source_url": "https://olimpicos.net/plo/#2016",
-  "round": "Problems",
-  "problem_number": "4",
   "intro": "Problem 4: Divehi Numerals (15 marks) Given below are some traditional numbers in Divehi with their Hindu-Arabic numeral translations, not necessarily in order.\n\nfaheh, dholhas dhihaeh, fassihi dhihaeh, fanas, dholhas faheh, hatheh, thin dholhas faheh, thineh, dholhas hatheh, fassihi, dholhas hathareh, hatheh dholhas hathareh\n\n7, 19, 48, 88, 17, 3, 24, 16, 22, 5, 34, 41",
   "corpus": {
     "kind": "list",
@@ -18,14 +16,26 @@
     {
       "id": "t1",
       "label": "1",
-      "prompt": "Assignment 1: Match the numbers to their corresponding traditional Divehi translations. Assignment 2: Translate the following numbers to traditional Divehi numerals. If you are unable to translate a number based on the given data, write “NP” in your answer booklet, and explain your reasoning in your solution."
+      "prompt": "Assignment 1: Match the numbers to their corresponding traditional Divehi translations."
     },
     {
       "id": "t2",
-      "label": "a",
-      "prompt": "15         b. 53      c. 67     d. 76 Divehi, also called Maldivian, is an Indo-Aryan language predominantly spoken by about 350,000 people in the Maldives, where it is the national language. Divehi is a descendant of Maharashtri Prakrit and is closely related to Marathi, Konkani and Sinhalese, but not mutually intelligible with them. The traditional Divehi number system was used until the middle of the 19th century, when the number system was"
+      "label": "2",
+      "prompt": "Assignment 2: Translate the following numbers to traditional Divehi numerals. If you are unable to translate a number based on the given data, write “NP” in your answer booklet, and explain your reasoning in your solution."
+    },
+    {
+      "id": "t3",
+      "label": "7",
+      "prompt": "Divehi, also called Maldivian, is an Indo-Aryan language predominantly spoken by about 350,000 people in the Maldives, where it is the national language. Divehi is a descendant of Maharashtri Prakrit and is closely related to Marathi, Konkani and Sinhalese, but not mutually intelligible with them. The traditional Divehi number system was used until the middle of the 19th century, when the number system was restored to a modern decimal system. - Sesh Sadasivam"
+    },
+    {
+      "id": "t4",
+      "label": "2.5",
+      "prompt": "Önge (20 marks) Given below are some sentences in Önge along with their corresponding English translations. Sl. No. Önge English 1 mi chogegantitebe tukirikotalotaga I pierced the fish with all the spears. 2 uemetabetebe The dog drowned. 3 etia niko angibete belebe We gave you a matchbox. 4 uemekotalotagatekkebe All the dogs barked."
     }
   ],
+  "round": "Problems",
+  "problem_number": "4",
   "pdf_url": "https://olimpicos.net/files/plo/PLO_2016_Q4.pdf",
   "solution_pdf_url": "https://olimpicos.net/files/plo/PLO_2016_S4.pdf"
 }

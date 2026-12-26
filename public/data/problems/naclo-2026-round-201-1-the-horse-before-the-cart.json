@@ -4,297 +4,195 @@
   "olympiad": "NACLO",
   "year": 2026,
   "language": "Sranan Tongo",
-  "type": "kibuzi",
+  "type": "rosetta",
   "difficulty": "Intermediate",
   "source_url": "https://olimpicos.net/naclo/#2026",
-  "round": "Problems",
-  "problem_number": "1",
-  "intro": "Sranan Tongo is a language spoken by around 670,000 people in Suriname, a country on the northern coast of South America. Much of its vocabulary is based on English. For example, the Sranan Tongo word kaw is borrowed from English cow. It is also heavily influenced by various African languages and by Dutch, as Suriname is a former colony of the Netherlands. You came across a Sranan Tongo calendar for this month, January 2026. A portion of the calendar is pictured below. (It may be helpful to know that January 29, 2026 is a Thursday.) A1. Below are five days of the week in Sranan Tongo. Identify the English day of the week they Below are some more words in Sranan Tongo, along with their English translations, given in arbitrary order. A2. Match each Sranan Tongo word or phrase 6–14 to its English translation A–Ɪ: Below are some more words in Sranan Tongo, along with their English translations, given in arbitrary order. Notes: An airstrip is a strip of land where airplanes land and take off. A gadfly is a fly that feeds on the blood of",
+  "intro": "Sranan Tongo is a language spoken by around 670,000 people in Suriname, a country on the northern coast of South America. Much of its vocabulary is based on English. For example, the Sranan Tongo word kaw is borrowed from English cow. It is also heavily influenced by various African languages and by Dutch, as Suriname is a former colony of the Netherlands. You came across a Sranan Tongo calendar for this month, January 2026. A portion of the calendar is pictured below. (It may be helpful to know that January 29, 2026 is a Thursday.)",
   "corpus": {
     "sourceLabel": "Sranan Tongo",
-    "targetLabel": "Translations (Scrambled)",
-    "sourceItems": [
+    "targetLabel": "English / Notes",
+    "entries": [
       {
-        "id": "s-1",
-        "text": "each correspond to:"
-      },
-      {
-        "id": "s-2",
-        "text": "munde —"
-      },
-      {
-        "id": "s-3",
-        "text": "satra"
-      },
-      {
-        "id": "s-4",
-        "text": "2."
-      },
-      {
-        "id": "s-5",
-        "text": "3"
-      },
-      {
-        "id": "s-6",
-        "text": "10"
-      },
-      {
-        "id": "s-7",
-        "text": "17"
-      },
-      {
-        "id": "s-8",
-        "text": "5. dridewroko —"
-      },
-      {
-        "id": "s-9",
-        "text": "tin‐na‐seibi"
-      },
-      {
-        "id": "s-10",
-        "text": "6. amerkankondre"
-      },
-      {
-        "id": "s-11",
-        "text": "7. asipen"
-      },
-      {
-        "id": "s-12",
-        "text": "8. asiwagi"
-      },
-      {
-        "id": "s-13",
-        "text": "9. babywagi"
-      },
-      {
-        "id": "s-14",
-        "text": "10. fokanti"
-      },
-      {
-        "id": "s-15",
-        "text": "11. liba"
-      },
-      {
-        "id": "s-16",
-        "text": "12. libakanti"
-      },
-      {
-        "id": "s-17",
-        "text": "13. osowroko"
-      },
-      {
-        "id": "s-18",
-        "text": "14. pikin kaw"
-      },
-      {
-        "id": "s-19",
-        "text": "15. baiman"
-      },
-      {
-        "id": "s-20",
-        "text": "16. bakra"
-      },
-      {
-        "id": "s-21",
-        "text": "17. bakrakawfrei"
-      },
-      {
-        "id": "s-22",
-        "text": "18. bakratongo"
-      },
-      {
-        "id": "s-23",
-        "text": "19. fayadosu"
-      },
-      {
-        "id": "s-24",
-        "text": "20. fayatongo"
-      },
-      {
-        "id": "s-25",
-        "text": "21. freigron"
-      },
-      {
-        "id": "s-26",
-        "text": "22. gadobuku"
-      },
-      {
-        "id": "s-27",
-        "text": "23. gadokondre"
-      },
-      {
-        "id": "s-28",
-        "text": "24. gronman"
-      },
-      {
-        "id": "s-29",
-        "text": "25. manpikin"
-      },
-      {
-        "id": "s-30",
-        "text": "26. onifrei"
-      }
-    ],
-    "targetItems": [
-      {
-        "id": "t-1",
-        "label": "A",
-        "text": "Januari 2026"
-      },
-      {
-        "id": "t-2",
-        "label": "B",
-        "text": "freida"
-      },
-      {
-        "id": "t-3",
-        "label": "C",
-        "text": "sonde"
-      },
-      {
-        "id": "t-4",
-        "label": "D",
-        "text": "sonde —"
-      },
-      {
-        "id": "t-5",
-        "label": "E",
-        "text": "4"
-      },
-      {
-        "id": "t-6",
-        "label": "F",
-        "text": "11"
-      },
-      {
-        "id": "t-7",
-        "label": "G",
-        "text": "18"
-      },
-      {
-        "id": "t-8",
-        "label": "H",
-        "text": "tin‐na‐siksi"
-      },
-      {
-        "id": "t-9",
-        "label": "I",
-        "text": "tin‐na‐aiti"
-      },
-      {
-        "id": "t-10",
-        "label": "J",
-        "text": "A. calf"
-      },
-      {
-        "id": "t-11",
-        "label": "K",
-        "text": "B. horse cart"
-      },
-      {
-        "id": "t-12",
-        "label": "L",
-        "text": "C. horse pen"
-      },
-      {
-        "id": "t-13",
-        "label": "M",
-        "text": "D. housework"
-      },
-      {
-        "id": "t-14",
-        "label": "N",
-        "text": "E. river"
-      },
-      {
-        "id": "t-15",
-        "label": "O",
-        "text": "F. riverside"
-      },
-      {
-        "id": "t-16",
-        "label": "P",
-        "text": "G. square"
-      },
-      {
-        "id": "t-17",
-        "label": "Q",
-        "text": "H. stroller"
-      },
-      {
-        "id": "t-18",
-        "label": "R",
-        "text": "Ɪ. the USA"
-      },
-      {
-        "id": "t-19",
-        "label": "S",
-        "text": "J. airstrip"
-      },
-      {
-        "id": "t-20",
-        "label": "T",
-        "text": "K. bee"
-      },
-      {
-        "id": "t-21",
-        "label": "U",
-        "text": "L. Bible"
-      },
-      {
-        "id": "t-22",
-        "label": "V",
-        "text": "M. customer"
-      },
-      {
-        "id": "t-23",
-        "label": "W",
-        "text": "N. dictionary"
-      },
-      {
-        "id": "t-24",
-        "label": "X",
-        "text": "O. Dutch language"
-      },
-      {
-        "id": "t-25",
-        "label": "Y",
-        "text": "P. employee"
-      },
-      {
-        "id": "t-26",
-        "label": "Z",
-        "text": "Q. farmer"
-      },
-      {
-        "id": "t-27",
-        "label": "A",
-        "text": "R. flame"
-      },
-      {
-        "id": "t-28",
-        "label": "B",
-        "text": "S. heaven"
-      },
-      {
-        "id": "t-29",
-        "label": "C",
-        "text": "T. lighter (fire‐producing device)"
-      },
-      {
-        "id": "t-30",
-        "label": "D",
-        "text": "U. radio"
+        "id": "r-1",
+        "source": "(A) The Horse Before the Cart (1/2) [10 Points]",
+        "target": ""
       }
     ]
   },
   "tasks": [
     {
       "id": "t1",
-      "label": "1",
-      "prompt": "Solve the tasks in the Official Problem PDF and record your rules and translations here."
+      "label": "A1",
+      "prompt": "Below are five days of the week in Sranan Tongo. Identify the English day of the week they each correspond to: Januari 2026"
+    },
+    {
+      "id": "t2",
+      "label": "A1.1",
+      "prompt": "munde — freida satra sonde"
+    },
+    {
+      "id": "t3",
+      "label": "A1.2",
+      "prompt": "sonde — 2 3 4 tu dri fo"
+    },
+    {
+      "id": "t4",
+      "label": "A1.3",
+      "prompt": "tudewroko — 9 10 11 neigi tin erfu"
+    },
+    {
+      "id": "t5",
+      "label": "A1.4",
+      "prompt": "fodewroko — 16 17 18"
+    },
+    {
+      "id": "t6",
+      "label": "A1.5",
+      "prompt": "dridewroko — tin‐na‐siksi tin‐na‐seibi tin‐na‐aiti Below are some more words in Sranan Tongo, along with their English translations, given in arbitrary order."
+    },
+    {
+      "id": "t7",
+      "label": "A1.6",
+      "prompt": "amerkankondre A. calf"
+    },
+    {
+      "id": "t8",
+      "label": "A1.7",
+      "prompt": "asipen B. horse cart"
+    },
+    {
+      "id": "t9",
+      "label": "A1.8",
+      "prompt": "asiwagi C. horse pen"
+    },
+    {
+      "id": "t10",
+      "label": "A1.9",
+      "prompt": "babywagi D. housework"
+    },
+    {
+      "id": "t11",
+      "label": "A1.10",
+      "prompt": "fokanti E. river"
+    },
+    {
+      "id": "t12",
+      "label": "A1.11",
+      "prompt": "liba F. riverside"
+    },
+    {
+      "id": "t13",
+      "label": "A1.12",
+      "prompt": "libakanti G. square"
+    },
+    {
+      "id": "t14",
+      "label": "A1.13",
+      "prompt": "osowroko H. stroller"
+    },
+    {
+      "id": "t15",
+      "label": "A1.14",
+      "prompt": "pikin kaw Ɪ. the USA"
+    },
+    {
+      "id": "t16",
+      "label": "A2",
+      "prompt": "Match each Sranan Tongo word or phrase 6–14 to its English translation A–Ɪ:"
+    },
+    {
+      "id": "t17",
+      "label": "A2.13",
+      "prompt": "14."
+    },
+    {
+      "id": "t18",
+      "label": "18",
+      "prompt": "Below are some more words in Sranan Tongo, along with their English translations, given in arbitrary order."
+    },
+    {
+      "id": "t19",
+      "label": "A2.15",
+      "prompt": "baiman J. airstrip"
+    },
+    {
+      "id": "t20",
+      "label": "A2.16",
+      "prompt": "bakra K. bee"
+    },
+    {
+      "id": "t21",
+      "label": "A2.17",
+      "prompt": "bakrakawfrei L. Bible"
+    },
+    {
+      "id": "t22",
+      "label": "A2.18",
+      "prompt": "bakratongo M. customer"
+    },
+    {
+      "id": "t23",
+      "label": "A2.19",
+      "prompt": "fayadosu N. dictionary"
+    },
+    {
+      "id": "t24",
+      "label": "A2.20",
+      "prompt": "fayatongo O. Dutch language"
+    },
+    {
+      "id": "t25",
+      "label": "A2.21",
+      "prompt": "freigron P. employee"
+    },
+    {
+      "id": "t26",
+      "label": "A2.22",
+      "prompt": "gadobuku Q. farmer"
+    },
+    {
+      "id": "t27",
+      "label": "A2.23",
+      "prompt": "gadokondre R. flame"
+    },
+    {
+      "id": "t28",
+      "label": "A2.24",
+      "prompt": "gronman S. heaven"
+    },
+    {
+      "id": "t29",
+      "label": "A2.25",
+      "prompt": "manpikin T. lighter (fire‐producing device)"
+    },
+    {
+      "id": "t30",
+      "label": "A2.26",
+      "prompt": "onifrei U. radio"
+    },
+    {
+      "id": "t31",
+      "label": "A2.27",
+      "prompt": "pikintongo V. son"
+    },
+    {
+      "id": "t32",
+      "label": "A2.28",
+      "prompt": "pokudosu W. uvula"
+    },
+    {
+      "id": "t33",
+      "label": "A2.29",
+      "prompt": "wortubuku X. white gadfly"
+    },
+    {
+      "id": "t34",
+      "label": "A2.30",
+      "prompt": "wrokoman Y. white person"
     }
   ],
+  "round": "Problems",
+  "problem_number": "1",
   "pdf_url": "https://olimpicos.net/files/naclo/NACLO_2026_1_Q1.pdf",
   "solution_pdf_url": "https://olimpicos.net/files/naclo/NACLO_2026_1_S1.pdf"
 }

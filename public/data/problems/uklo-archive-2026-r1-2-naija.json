@@ -1,0 +1,38 @@
+{
+  "id": "uklo-archive-2026-r1-2-naija",
+  "title": "Naija",
+  "olympiad": "UKLO",
+  "year": 2026,
+  "language": "Wafi",
+  "type": "phonology",
+  "difficulty": "Foundation",
+  "source_url": "https://www.uklo.org/past-exam-papers/",
+  "intro": "Problem 2. Naijá (5 marks) Naijá, also called Nigerian pidgin, is a creole language spoken predom- inantly in Nigeria. It is the native language of around 5 million people, but has well over 100 million speakers in total. Despite most of its words coming from English, it is a language in its own right with its own (often very different!) grammatical rules. Words in Naijá also uses different sounds and letters to English. The letters ɛ and ɔ represents vowels similar to e and o respectively; ʃ = sh in shop. The symbol ː after a vowel indicates that it is a long vowel. The symbol ˜ above a vowel marks that is is a nasal vowel, like French ‘an’, ‘en’, ‘un’. Naijá is also a tonal language, like Mandarin: the symbols ˊ, ˋ, and ˆ above a vowel mark high, low, and falling tone respectively. The table below contains some pairs of words in the Wafi variety of Naijá, with a possible English translation, to demonstrate one of these differences.\n\nLanguage family: Creole, English-based | Author: Simi Hellsten | UKLO official level/mean score: Breakthrough/ Foundation [28% // 42%]",
+  "corpus": {
+    "formALabel": "Form A",
+    "formBLabel": "Form B",
+    "entries": [
+      {
+        "id": "p-1",
+        "formA": "màʃĩ ̂",
+        "formB": "machine",
+        "gloss": "̀ â"
+      }
+    ]
+  },
+  "tasks": [
+    {
+      "id": "t1",
+      "label": "Q2.1",
+      "prompt": "Fill in the gaps (a)–(m) in the table. Your answer to (h) should consist of two words; all other answers should be a single word. When two gaps are labelled with the same letter (as with (j), (l), or (m)), the same word can fill both gaps."
+    }
+  ],
+  "round": "R1 · Breakthrough, Foundation",
+  "problem_number": "2",
+  "pdf_url": "https://www.uklo.org/wp-content/uploads/2026/08/UKLO___R1_2026___2-Naija.pdf",
+  "solution_pdf_url": "https://www.uklo.org/wp-content/uploads/2026/08/UKLO___R1_2026___2-Naija.pdf",
+  "solution": {
+    "notes": "2026 – Round 1\n\n Problem 2. Naijá Answers\n\n  2.1    a. bɔ̀dí                                        h. e.g. bad/painful/ugly toe\n\n\n         b. pápà                                         i. vítîː\n\n\n         c. ûːd                                          j. lady\n\n\n         d. gètmã́                                       k. frízà\n\n\n         e. lôːv                                         l. freezer\n\n\n         f. làwòbábà                                     m. bank\n\n\n         g. pɛ́sĩ ̀\n\n\n Maximum 13 pts.\n\nQ 2.1 Max 13. 1 pt per correct answer. Insist on correct diacritics. For h, allow any negative adjective\n      before ‘toe’.\n\n2026 – Round 1\n\nProblem 2. Naijá Commentary\n  1. To form the “unconventional positive” form:\n\n       • for a 2-syllable word, swap the tones, but keep everything else the same.\n\n  2. To form the “unconventional negative” form:\n\n       • for a 1-syllable word, remove the initial consonant.\n       • for a 2-syllable word, swap the first and second syllables, but keep tones and length on the\n         same syllables.\n       • for a 4-syllable word, swap the first and second and second syllables with the third and\n         fourth, but keep tones and length on the same syllables.\n\n     Nasal vowels appear in two places: either replacing a following n in the English source, or\n     following m.\n\n   The meanings of the unconventional negative and positive are variable:\n\n     “For example, when the form màmá (mother) is marked for unconventional positive, the de-\n     rived form mámà can express multiple meanings, including beautiful, strong, charismatic,\n     powerful, good, important, pious, etc. [...] The unconventional negative is similar to the\n     unconventional positive in this regard, as its meaning includes cheap, small, fake, bad,\n     unremarkable, etc. The semantic variability of the unconventional positive and negative\n     is from their semantic dependency on context and speaker’s intention.”\n\n\n   References\n\n   • Akinbo, S. & Ekiugbo, P. (2024). Iconicity as the motivation for morphophonological metathesis\n     and truncation in Nigerian Pidgin. Open Linguistics, 10(1), 20240013.\n\n  Image credits: Ukabia, CC BY-SA 3.0 <https://creativecommons.org/licenses/by-sa/3.0>, via\nWikimedia Commons",
+    "answers": {}
+  }
+}

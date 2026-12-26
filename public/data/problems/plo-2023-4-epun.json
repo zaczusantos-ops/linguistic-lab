@@ -7,8 +7,6 @@
   "type": "rosetta",
   "difficulty": "Advanced",
   "source_url": "https://olimpicos.net/plo/#2023",
-  "round": "Junior and Senior",
-  "problem_number": "4",
   "intro": "Here are some sentences in Epun8 and their English translations:9",
   "corpus": {
     "sourceLabel": "Epun",
@@ -95,48 +93,70 @@
     {
       "id": "t1",
       "label": "1",
-      "prompt": "Assignment 1: (3 marks) Translate into English:"
+      "prompt": "(3 marks) Translate into English:"
     },
     {
       "id": "t2",
-      "label": "a",
+      "label": "1.a",
       "prompt": "Tak hugupat panib?"
     },
     {
       "id": "t3",
-      "label": "b",
+      "label": "1.b",
       "prompt": "Uza havetigu guza."
     },
     {
       "id": "t4",
-      "label": "c",
-      "prompt": "Pelikop nisa hakakolnis. Assignment 2: (8 marks) Translate into Epun:"
+      "label": "1.c",
+      "prompt": "Pelikop nisa hakakolnis."
     },
     {
       "id": "t5",
-      "label": "a",
-      "prompt": "The walrusF will kiss us."
+      "label": "2",
+      "prompt": "(8 marks) Translate into Epun:"
     },
     {
       "id": "t6",
-      "label": "b",
-      "prompt": "This man hasn’t written a letter."
+      "label": "2.a",
+      "prompt": "The walrusF will kiss us."
     },
     {
       "id": "t7",
-      "label": "c",
-      "prompt": "Some turtlesF don’t look at a woman."
+      "label": "2.b",
+      "prompt": "This man hasn’t written a letter."
     },
     {
       "id": "t8",
-      "label": "d",
-      "prompt": "The boys have loved the queens. Assignment 3: (6 marks) Translate into Epun in all possible ways:"
+      "label": "2.c",
+      "prompt": "Some turtlesF don’t look at a woman."
     },
     {
       "id": "t9",
-      "label": "a",
-      "prompt": "What do they love? Epun is an invented language, deliberately devised to contain constructions which violated universal grammatical principles. ch = ch in chop. The subscripts M and F refer to masculine and feminine, respectively. Old Persian            (b) What will return? Old Persian        Assignment 4: (8 marks) OldwasPersian Persian Explain your solution. spoken from 600-300 BCE in Achaemenid Persia. It was written in cuneiform, a writing"
+      "label": "2.d",
+      "prompt": "The boys have loved the queens."
+    },
+    {
+      "id": "t10",
+      "label": "3",
+      "prompt": "(6 marks) Translate into Epun in all possible ways:"
+    },
+    {
+      "id": "t11",
+      "label": "3.a",
+      "prompt": "What do they love? Epun is an invented language, deliberately devised to contain constructions which violated universal grammatical principles. ch = ch in chop. The subscripts M and F refer to masculine and feminine, respectively. Old Persian (b) What will return? Old Persian Assignment 4: (8 marks) OldwasPersian Persian"
+    },
+    {
+      "id": "t12",
+      "label": "12",
+      "prompt": "Explain your solution. spoken from 600-300 BCE in Achaemenid Persia. It was written in cuneiform, a writing Old Old Old Old Persian tem produced using wedge-shaped marks in clay tablets inherited from the Sumerian Empire. Since Persian Old Persian Persian was Persian spoken from was spoken from 600-300 600-300 BCE BCE inin Achaemenid Achaemenid Persia. Persia. It It was was written written in in cuneiform, cuneiform, aa writing writing"
+    },
+    {
+      "id": "t13",
+      "label": "a5",
+      "prompt": "a5: Grotefend, travelers afromcityOld city from in aIran. had 600-300 in 600-300 Persian German noticed Iran. BCEthe However,philologist, in However, BCE in OldthePersian Achaemenid the Achaemenid script scriptmanaged inscriptions remained Persia. It remained toundeciphered (almost in cuneiform undeciphered was Persia.ItItItwas waswritten written writtenin correctly) carved in(20till till 18 cuneiform, incuneiform, cuneiform, decipher th marks)"
     }
   ],
+  "round": "Junior and Senior",
+  "problem_number": "4",
   "pdf_url": "https://olimpicos.net/files/plo/PLO_2023_Q4.pdf"
 }

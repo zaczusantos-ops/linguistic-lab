@@ -1,0 +1,82 @@
+{
+  "id": "uklo-archive-2019-r1-7-mongolian",
+  "title": "Mongolian",
+  "olympiad": "UKLO",
+  "year": 2019,
+  "language": "Mongolian",
+  "type": "rosetta",
+  "difficulty": "Advanced",
+  "source_url": "https://www.uklo.org/past-exam-papers/",
+  "intro": "Problem 7. Harmongolian (20 marks) Here are some words in Mongolian. Normally, Mongolian is written in the Cyrillic script, but for ease of reading, these words have been transcribed into Latin script. For each word, the singular, plural, and ‘directive’ (meaning ‘to’ or ‘towards’) forms are given, as well as the pronunciation of the singular form. Some forms have been replaced by numbers (1) to (10). Note: in the Pronunciation column, • a colon (:) after a vowel marks vowel length Singular        Plural            Directive           Pronunciation (sing.)      Translation havčaar         havčaaruud        havčaarluu          [xavčá:r]                 ‘dog’ örh             örhüüd            örhrüü              [ɵ́rx]                     ‘household’ mangar          mangar nar        mangarluu           [mánɢar]                  ‘fool’ hun             hun nar           hunruu              [xʊ́ŋ]                     ‘man’ övs             övsüüd            övsrüü              [ɵ́vs]                     ‘grass’ heer            heerüüd           heerlüü             [xé:r]                    ‘field’\n\nLanguage family: Mongolic | Author: Ethan Chi | UKLO official level/mean score: Intermediate / Advanced [42% // 55%]",
+  "corpus": {
+    "sourceLabel": "Mongolian",
+    "targetLabel": "English / Gloss",
+    "entries": [
+      {
+        "id": "r-1",
+        "source": "•",
+        "target": "´ over a vowel marks stress"
+      },
+      {
+        "id": "r-2",
+        "source": "•",
+        "target": "[ɢ] denotes a consonant like [g], but pronounced further back in the mouth."
+      }
+    ]
+  },
+  "tasks": [
+    {
+      "id": "t1",
+      "label": "Q.1",
+      "prompt": "Fill in the missing forms (1-10) in the table."
+    },
+    {
+      "id": "t2",
+      "label": "Q.2",
+      "prompt": "One of the following Mongolian words was originally a loanword from another language: nutag, künda, šoron, gudamž, ehner. Which one is it? How do you know?"
+    },
+    {
+      "id": "t3",
+      "label": "Q.3",
+      "prompt": "Complete the table below."
+    },
+    {
+      "id": "t4",
+      "label": "Q.3",
+      "prompt": "Singular Plural Directive Pronunciation (sing.) Translation"
+    },
+    {
+      "id": "t5",
+      "label": "Q.3.a",
+      "prompt": "haančlah ‘king’"
+    },
+    {
+      "id": "t6",
+      "label": "Q.3.b",
+      "prompt": "gürvel ‘lizard’"
+    },
+    {
+      "id": "t7",
+      "label": "Q.3.c",
+      "prompt": "delgüür ‘store’"
+    },
+    {
+      "id": "t8",
+      "label": "Q.3.d",
+      "prompt": "zuun 'century'"
+    },
+    {
+      "id": "t9",
+      "label": "Q.3.e",
+      "prompt": "čanar 'quality'"
+    }
+  ],
+  "round": "R1 · Intermediate, Advanced",
+  "problem_number": "7",
+  "pdf_url": "https://www.uklo.org/wp-content/uploads/2022/05/2019_7-Mongolian-I.pdf",
+  "solution_pdf_url": "https://www.uklo.org/wp-content/uploads/2022/05/2019_7-Mongolian-I.pdf",
+  "solution": {
+    "notes": "The UK Linguistics Olympiad 2019\n                                   Round 1\n\nSolution and marking.\nScoring (max 27)\n\n   •    Q.1: 1 point per correct answer, no half marks (max 10)\n   •    Q.2: 1 for künda, 1 for mentioning vowel harmony (max 2)\n   •    Q.3: 1 for each correct word or pronunciation, no half marks (max 15)\n        o Accept ɑ for a in pronunciation column.\n        o Accept alternative diacritics for consonants in transcription: s~š, c~č~ĉ.\n        o Accept pronunciations without […], and uu for u:.\n        o But insist on\n                 ▪ umlauts in transcription\n                 ▪ accents and u vs ʊ, g vs G in pronunciation.\n\n\n Q.1.     1) negrüü              2) šülegüüd            3) šülegrüü             4) nökör nar\n\n          5) nökörlüü            6) dargačuud           7) dargaruu             8) [dárɢa]\n\n          9) ovoguud                                    10) ovogruu\n\n Q.2.     künda because it violates vowel harmony. (Accept equivalent explanations such as “…\n          because the vowels should match”.)\n\n\nQ.3.\n   Singular       Plural            Directive           Pronunciation (sing.)          Translation\n\n   haančlah       haančlah nar      haančlahruu         [xá:nčlax]                    ‘king’\n\n   gürvel         gürvelüüd         gürvelrüü           [ɡúrvel]                      ‘lizard’\n\n   delgüür        delgüürüüd        delgüürlüü          [delgú:r]                      ‘store’\n\n   zuun           zuunuud           zuunruu             [zʊ́:ŋ]                        'century'\n\n   čanar          čanaruud          čanarluu            [čánar]                       'quality'\n\nThe UK Linguistics Olympiad 2019\n                                  Round 1\n\nCommentary\nMongolian displays vowel harmony. Vowels are divided into two categories: advanced tongue root\n(+ATR: e, ö, ü) and retracted tongue root (-ATR: a, o, u) depending on the position of the tongue in\nthe mouth. (This distinction is sometimes expressed in terms of ‘front’ and ‘back’ vowels.) In native\nMongol words, either all vowels are +ATR or all vowels are -ATR.\n\n    ● To form the plural:\n          ○ use the word nar for human nouns;\n          ○ otherwise, add -ch- if the noun ends with a vowel;\n          ○ add -üüd if the vowels are +ATR, otherwise -uud\n    ● To form the directive:\n          ○ add -l- if the noun ends with -r, otherwise, -r-;\n          ○ add -üü if the vowels are +ATR, otherwise -uu\n    ● To find the pronunciation:\n          ○ h → [x]\n          ○ u → [ʊ], ö → [ɵ], ü → [u]\n          ○ in +ATR words, g → [ɡ]; in -ATR words, g → [ɢ]\n          ○ Stress falls on the leftmost long vowel. If there are no long vowels, it falls on the\n                leftmost syllable.\n                    ■ (Note: the Mongolian stress system is much more complex than this, but in\n                        the two-syllable words above, this rule suffices. See this paper for more\n                        information.)",
+    "answers": {}
+  }
+}

@@ -7,9 +7,7 @@
   "type": "rosetta",
   "difficulty": "Intermediate",
   "source_url": "https://olimpicos.net/onling/#2024",
-  "round": "Problems",
-  "problem_number": "2",
-  "intro": "OnLing 2024 (Problems) — Problem 2: Biloxi.\n\nOpen the Official Problem PDF above to inspect any diagrams, scripts, or full formatting.",
+  "intro": "OnLing 2024 — Problem 2: Biloxi\n\nOnLing 2024 publishes its official analysis booklet for Biloxi. Work through the language system and use Reveal All Answers in the Tasks panel to compare with the official solution.",
   "corpus": {
     "sourceLabel": "Biloxi",
     "targetLabel": "English / Notes",
@@ -18,9 +16,20 @@
   "tasks": [
     {
       "id": "t1",
-      "label": "1",
-      "prompt": "Solve the tasks in the Official Problem PDF and record your rules and translations here."
+      "label": "1.",
+      "prompt": "Analyze the grammatical/phonological system of Biloxi and formulate the governing rules."
+    },
+    {
+      "id": "t2",
+      "label": "2.",
+      "prompt": "Verify your predictions against the official OnLing 2024 solution notes."
     }
   ],
-  "solution_pdf_url": "https://olimpicos.net/files/onling/OnLing_2024_S1-4.pdf"
+  "round": "Problems",
+  "problem_number": "2",
+  "solution_pdf_url": "https://olimpicos.net/files/onling/OnLing_2024_S1-4.pdf",
+  "solution": {
+    "notes": "2. Biloxi\n\n(a):\n\n       1 ãya                         H     people\n       2 ãyasăhi                     P     Native Americans (people + long time)\n       3 ăde                         D     language, speech\n       4 ădetcgo ti                  A     church (speech + house)\n       5 ădegădeg(h)ăyi              B     northern mockingbird (language + imitate)\n       6 ămăs(i)gitêhăyi ãya         K     blacksmiths (metal + hit continuously + people)\n       7 ãya ixi                     N     leaders (people + chief)\n       8 ăgătisi                     O     yellow paper\n       9 ăgăti ăde ti                G     library (paper + language + house)\n   10 ămăs(i)păsõti                  M     knife (pointed + metal)\n   11 ăxisăhi                        J     money\n   12 ăxisăhi si                     L     gold (yellow + money)\n   13 tănêksãyade                    F     first people’s language\n   14 ãdĕs(i)xi                      C     rattlesnake (snake + chief)\n   15 săhi                           I     longtime\n   16 tãs(i)păsõti                   E     Solanum nigrum (pointed + leaves)\n\n\n\n (b):                                                 (c):\n        păsõti            sharp, pointed               snake             ądêês(i)\n\n        ăxisăh(i) ăgăti   banknote                     to imitate        kadekayi\n                          (money + paper)\n                                                       to hit people     ąyaakithêhayi\n                                                                         (people + hit continuously)",
+    "answers": {}
+  }
 }

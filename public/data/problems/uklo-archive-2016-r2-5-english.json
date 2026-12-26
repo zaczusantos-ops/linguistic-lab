@@ -1,0 +1,275 @@
+{
+  "id": "uklo-archive-2016-r2-5-english",
+  "title": "English",
+  "olympiad": "UKLO",
+  "year": 2016,
+  "language": "English",
+  "type": "kibuzi",
+  "difficulty": "Olympiad",
+  "source_url": "https://www.uklo.org/past-exam-papers/",
+  "intro": "UKLO Round 2 March 2016\n\nGet edumacated! “Homeric infixation is a morphological construction that has recently gained currency in Vernacular American English. People who are familiar with this construction invariably credit the TV animation series, The Simpsons, particularly the speech of the main character Homer Simpson, for popularizing this construction.” (Yu, A. C. L. 2004. Reduplication in English Homeric infixation. NELS 34)\n\nMany speakers of American English, particularly younger speakers, can insert the syllable “ma” into a word to produce a humorous variant like “edumacation” or “saxomaphone”. For many words, everyone agrees on how the “edumacated” variant should be formed, but there’s some disagreement, too.\n\nBelow, three people give what they feel are the correct “edumacated” versions of twelve words. We’ve underlined the stressed vowels of all the words; you should likewise indicate stress with underlining in your answers.\n\nLanguage family: Indo-European, Germanic | Author: Patrick Littell | UKLO official level/mean score: Round 2 [69%]",
+  "corpus": {
+    "sourceLabel": "English",
+    "targetLabel": "Translations (Scrambled)",
+    "sourceItems": [
+      {
+        "id": "s-1",
+        "text": "Alabama"
+      },
+      {
+        "id": "s-2",
+        "text": "Alamabama"
+      },
+      {
+        "id": "s-3",
+        "text": "capital"
+      },
+      {
+        "id": "s-4",
+        "text": "capimatal"
+      },
+      {
+        "id": "s-5",
+        "text": "captain"
+      },
+      {
+        "id": "s-6",
+        "text": "captamatain"
+      },
+      {
+        "id": "s-7",
+        "text": "congratulations"
+      },
+      {
+        "id": "s-8",
+        "text": "congratumalations"
+      },
+      {
+        "id": "s-9",
+        "text": "hypothermia"
+      },
+      {
+        "id": "s-10",
+        "text": "hypomathermia"
+      },
+      {
+        "id": "s-11",
+        "text": "oboe"
+      },
+      {
+        "id": "s-12",
+        "text": "oboemaboe"
+      },
+      {
+        "id": "s-13",
+        "text": "octagon"
+      },
+      {
+        "id": "s-14",
+        "text": "octamagon"
+      },
+      {
+        "id": "s-15",
+        "text": "octet"
+      },
+      {
+        "id": "s-16",
+        "text": "tuba"
+      },
+      {
+        "id": "s-17",
+        "text": "wonder"
+      },
+      {
+        "id": "s-18",
+        "text": "wondermader"
+      },
+      {
+        "id": "s-19",
+        "text": "wonderful"
+      },
+      {
+        "id": "s-20",
+        "text": "wondermaful"
+      }
+    ],
+    "targetItems": [
+      {
+        "id": "t-1",
+        "label": "A",
+        "text": "Alamabama"
+      },
+      {
+        "id": "t-2",
+        "label": "B",
+        "text": "Alamabama"
+      },
+      {
+        "id": "t-3",
+        "label": "C",
+        "text": "capimatal"
+      },
+      {
+        "id": "t-4",
+        "label": "D",
+        "text": "capimatal"
+      },
+      {
+        "id": "t-5",
+        "label": "E",
+        "text": "capamatain"
+      },
+      {
+        "id": "t-6",
+        "label": "F",
+        "text": "uh... i’m not sure"
+      },
+      {
+        "id": "t-7",
+        "label": "G",
+        "text": "congratumalations"
+      },
+      {
+        "id": "t-8",
+        "label": "H",
+        "text": "congratumalations"
+      },
+      {
+        "id": "t-9",
+        "label": "I",
+        "text": "hypomathermia"
+      },
+      {
+        "id": "t-10",
+        "label": "J",
+        "text": "hypomathermia"
+      },
+      {
+        "id": "t-11",
+        "label": "K",
+        "text": "obamaboe"
+      },
+      {
+        "id": "t-12",
+        "label": "L",
+        "text": "ooomaboe"
+      },
+      {
+        "id": "t-13",
+        "label": "M",
+        "text": "octamagon"
+      },
+      {
+        "id": "t-14",
+        "label": "N",
+        "text": "octamagon"
+      },
+      {
+        "id": "t-15",
+        "label": "O",
+        "text": "i dunno..."
+      },
+      {
+        "id": "t-16",
+        "label": "P",
+        "text": "tubamaba"
+      },
+      {
+        "id": "t-17",
+        "label": "Q",
+        "text": "wondamader"
+      },
+      {
+        "id": "t-18",
+        "label": "R",
+        "text": "wonnnmader?"
+      },
+      {
+        "id": "t-19",
+        "label": "S",
+        "text": "wondermaful"
+      },
+      {
+        "id": "t-20",
+        "label": "T",
+        "text": "wondermaful"
+      }
+    ]
+  },
+  "tasks": [
+    {
+      "id": "t1",
+      "label": "Q.5.1",
+      "prompt": "We’ve left out some of their responses. In the table on the answer sheet, fill in the blanks with the appropriate words from the list below. purpamaple octematet tubamaba tuuumaba purplemaple ocamatet purrrmaple"
+    },
+    {
+      "id": "t2",
+      "label": "Q.5.2",
+      "prompt": "How would each respondent say the words listed? We’ve given you a few to get started."
+    },
+    {
+      "id": "t3",
+      "label": "Q.5.3",
+      "prompt": "What motivates Alan’s, Barbara’s, and Chris’s eventual answers and uncertainties? Scoring (max 35)  5.1 1 point for each correct cell. (max 7)  5.2 1 point for each correct cell. (max 18)  5.3 10 points for a really clear and well argued answer. (max 10) Alan Barbara Chris"
+    },
+    {
+      "id": "t4",
+      "label": "Q.5.1",
+      "prompt": "octet ocamatet octematet i dunno... purple purpamaple purplemaple purrrmaple tuba tubamaba tubamaba tuuumaba"
+    },
+    {
+      "id": "t5",
+      "label": "Q.5.2",
+      "prompt": "antiseptic antimaseptic antimaseptic antimaseptic Canada Canamada Canamada Canamada feudalism feudamalism feudamalism feudamalism optics opamatics optimatics i dunno; (oppmatics also permitted)"
+    },
+    {
+      "id": "t6",
+      "label": "Q.5.2.y",
+      "prompt": "partamaty partymaty paarrmaty or paarty table tabamable tablemable taamable water watamater watermater waaamater"
+    },
+    {
+      "id": "t7",
+      "label": "Q.5.3",
+      "prompt": "Q.5.3 Various kinds of answers would be acceptable here; what we’re looking for is nontrivial insight into what might be going on rather than an answer according to"
+    },
+    {
+      "id": "t8",
+      "label": "8",
+      "prompt": "what a phonologist might answer. Nonetheless, a top-quality answer should probably bring up the idea that the respondents are trying to achieve contradictory goals, and that different respondents’ strategies here are prioritizing different goals. The important parts are these:"
+    },
+    {
+      "id": "t9",
+      "label": "Q.5.3.a",
+      "prompt": "They all make a single word sound like two words by o maintaining the original stressed vowel (V’) o adding word stress to another of the original vowels (V’+):  a preceding one that already has secondary stress (Alabama, congratulations, hypothermia), and which therefore is not adjacent to V’.  otherwise, the next vowel but one after V’ (capital, octagon, wonderful). o adding ma just before the second stressed vowel, whether this was originally stressed or newly stressed."
+    },
+    {
+      "id": "t10",
+      "label": "Q.5.3.b",
+      "prompt": "These rules presuppose at least three syllables in the original word, so they need supplementary rules for bisyllabic words (V1 [C-] C V2):"
+    },
+    {
+      "id": "t11",
+      "label": "Q.5.3.c",
+      "prompt": "They all add stress to V2: V1’....V2’."
+    },
+    {
+      "id": "t12",
+      "label": "Q.5.3.d",
+      "prompt": "Alan produces Cama before C: o ama between C- and C if possible (capamatain), o otherwise: C*ama, where C* = C (obamaboe)."
+    },
+    {
+      "id": "t13",
+      "label": "Q.5.3.e",
+      "prompt": "Barbara o repeats the final syllable before ma: C*V*ma, where CV = CV2 o adding this before C (captamatain, octematet, oboemaboe)."
+    },
+    {
+      "id": "t14",
+      "label": "Q.5.3.f",
+      "prompt": "Chris o lengthens the first syllable and adds ma. o So if lengthening isn’t possible (e.g. if the vowel is short and the consonant is a stop) he has no strategy."
+    }
+  ],
+  "round": "R2 · Round 2",
+  "problem_number": "5",
+  "pdf_url": "https://www.uklo.org/wp-content/uploads/2022/05/2016_R2.5-Edumacated.pdf",
+  "solution_pdf_url": "https://www.uklo.org/wp-content/uploads/2022/05/2016_R2.5-Edumacated.pdf"
+}

@@ -7,8 +7,6 @@
   "type": "rosetta",
   "difficulty": "Olympiad",
   "source_url": "https://olimpicos.net/iol/#2023",
-  "round": "Individual Contest",
-  "problem_number": "2",
   "intro": "Problem 2 (20 points). Here are some sentences in Apurinã and their approximate English equivalents: } I gave my canoe to her.",
   "corpus": {
     "sourceLabel": "Apurinã",
@@ -135,9 +133,11 @@
     {
       "id": "t13",
       "label": "26",
-      "prompt": "Yousg ate my banana. △ !    The Apurinã language belongs to the Purus group of the Arawakan family. It is spoken by no more than 30% of a total ethnic population of ca. 9,500 Apurinã along the Purus River, in the northwestern Amazon region of Brazil. nh ≈ ny in canyon; tx = ch in church; x = sh in sheesh. y = oo in goose but with the lips unrounded. ã, ẽ, ĩ are nasal vowels.                                     —Ksenia Gilyarova"
+      "prompt": "Yousg ate my banana."
     }
   ],
+  "round": "Individual Contest",
+  "problem_number": "2",
   "pdf_url": "https://olimpicos.net/files/iol/IOL_2023_Q1-5.pdf",
   "solution_pdf_url": "https://olimpicos.net/files/iol/IOL_2023_S1-5.pdf"
 }

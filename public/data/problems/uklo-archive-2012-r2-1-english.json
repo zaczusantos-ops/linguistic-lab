@@ -1,0 +1,217 @@
+{
+  "id": "uklo-archive-2012-r2-1-english",
+  "title": "English",
+  "olympiad": "UKLO",
+  "year": 2012,
+  "language": "English",
+  "type": "phonology",
+  "difficulty": "Olympiad",
+  "source_url": "https://www.uklo.org/past-exam-papers/",
+  "intro": "UKLO Round 2 2012 Spencer is working on an online biology reference, and he is currently working on the information retrieval program, so that people can type in things like “What do whales eat?” or “How much does a bee weigh?” and get the relevant answers. Part of this task involves a process called stemming – taking text and figuring out what the “stem” of each word is. (The stem is the form of the word without any prefixes or suffixes, so dance is the stem of dancing, happy is the stem of unhappiness, etc.) The program needs the stem so that it can determine that a request about “walruses” needs data from the article WALRUS, and that one about “fungi” needs data from the article FUNGUS). So Spencer writes a series of rules for determining the singular form of plural nouns. He writes a rule “Remove final S” to handle cats → cat, a rule “Replace final I with US” to handle fungi → fungus, a rule “Remove final E” to handle vertebrae → vertebra, and so on. He ends up with the following rules:\n\nLanguage family: Indo-European, Germanic | Author: Patrick Littell | UKLO official level/mean score: Round 2 [75%]",
+  "corpus": {
+    "formALabel": "Form A",
+    "formBLabel": "Form B",
+    "entries": [
+      {
+        "id": "p-1",
+        "formA": "INPUT",
+        "formB": "INTENDED OUTPUT",
+        "gloss": "ACTUAL OUTPUT"
+      },
+      {
+        "id": "p-2",
+        "formA": "cats",
+        "formB": "cat",
+        "gloss": "cat"
+      },
+      {
+        "id": "p-3",
+        "formA": "dogs",
+        "formB": "dog",
+        "gloss": "dog"
+      },
+      {
+        "id": "p-4",
+        "formA": "walruses",
+        "formB": "walrus",
+        "gloss": "walrus"
+      },
+      {
+        "id": "p-5",
+        "formA": "foxes",
+        "formB": "fox",
+        "gloss": "fox"
+      },
+      {
+        "id": "p-6",
+        "formA": "oxen",
+        "formB": "ox",
+        "gloss": "ox"
+      },
+      {
+        "id": "p-7",
+        "formA": "bacteria",
+        "formB": "bacterium",
+        "gloss": "bacterium"
+      },
+      {
+        "id": "p-8",
+        "formA": "fungi",
+        "formB": "fungus",
+        "gloss": "fungus"
+      },
+      {
+        "id": "p-9",
+        "formA": "horses",
+        "formB": "horse",
+        "gloss": "hors"
+      },
+      {
+        "id": "p-10",
+        "formA": "chimpanzees",
+        "formB": "chimpanzee",
+        "gloss": "chimpanze"
+      },
+      {
+        "id": "p-11",
+        "formA": "algae",
+        "formB": "alga",
+        "gloss": "algum"
+      },
+      {
+        "id": "p-12",
+        "formA": "guppies",
+        "formB": "guppy",
+        "gloss": "guppi"
+      },
+      {
+        "id": "p-13",
+        "formA": "hens",
+        "formB": "hen",
+        "gloss": "h"
+      },
+      {
+        "id": "p-14",
+        "formA": "mice",
+        "formB": "mouse",
+        "gloss": "mous"
+      }
+    ]
+  },
+  "tasks": [
+    {
+      "id": "t1",
+      "label": "Q1",
+      "prompt": "1. What output would Spencer’s program produce for the following words?"
+    },
+    {
+      "id": "t2",
+      "label": "Q1.a",
+      "prompt": "bees"
+    },
+    {
+      "id": "t3",
+      "label": "Q1.b",
+      "prompt": "kiwis"
+    },
+    {
+      "id": "t4",
+      "label": "Q1.c",
+      "prompt": "flies"
+    },
+    {
+      "id": "t5",
+      "label": "Q1.d",
+      "prompt": "fleas"
+    },
+    {
+      "id": "t6",
+      "label": "Q1.e",
+      "prompt": "geese"
+    },
+    {
+      "id": "t7",
+      "label": "Q1",
+      "prompt": "2. What went wrong with the program?"
+    },
+    {
+      "id": "t8",
+      "label": "Q1",
+      "prompt": "3. What can you determine about the order in which Spencer’s program applied the rules?"
+    },
+    {
+      "id": "t9",
+      "label": "Q1",
+      "prompt": "4. Could putting the rules in a different order cause the program to work? If so,"
+    },
+    {
+      "id": "t10",
+      "label": "10",
+      "prompt": "what is the order?"
+    },
+    {
+      "id": "t11",
+      "label": "Q1",
+      "prompt": "A fox among the h."
+    },
+    {
+      "id": "t12",
+      "label": "14",
+      "prompt": "1.2. 1.3. 1.4."
+    },
+    {
+      "id": "t13",
+      "label": "Q1",
+      "prompt": "A fox among the h. 17"
+    },
+    {
+      "id": "t14",
+      "label": "Q1.b",
+      "prompt": "KIWUS                           5"
+    },
+    {
+      "id": "t15",
+      "label": "Q1.c",
+      "prompt": "FLI"
+    },
+    {
+      "id": "t16",
+      "label": "Q1.d",
+      "prompt": "FLEUM"
+    },
+    {
+      "id": "t17",
+      "label": "Q1.e",
+      "prompt": "GEES"
+    },
+    {
+      "id": "t18",
+      "label": "Q1.1.2",
+      "prompt": "Spencer's program doesn't stop applying rules when one of them 2 succeeds – it keeps looking for applicable rules and then applies them to the output of the previous rules. This gives the right output for \"walruses\" and \"foxes\" – it removes the \"s\", then continues on and removes the \"e\" – but goes very wrong with \"horses\", \"hens\", etc."
+    },
+    {
+      "id": "t19",
+      "label": "Q1.1.3",
+      "prompt": "\"Remove S\" must come before \"Remove E\"; otherwise, we would get 5 WALRUSE, FOXE, MOU, etc. instead. \"Remove S\" must come before \"Remove EN\"; if it came after, we would get HEN instead. \"Remove S\" must come before \"Replace IES with Y\"; if it came after, we would get GUPPY instead. \"Remove S\" must come before \"Replace I with US\"; if it came after, we would get FUNGU instead. \"Replace I with US\" must come before \"Remove E\"; if it came after, we would get GUPPUS instead."
+    },
+    {
+      "id": "t20",
+      "label": "Q1.1.4",
+      "prompt": "There is no one order of rules that will make Spencer's program work, 5 for several reasons:"
+    },
+    {
+      "id": "t21",
+      "label": "Q1.1",
+      "prompt": "Applying \"Remove S\" before \"Remove E\" is necessary to get \"walrus\" and \"fox\" correct, but it's exactly this interaction that produces \"hors\" and \"chimpanze.”"
+    },
+    {
+      "id": "t22",
+      "label": "Q1.2",
+      "prompt": "No order will correctly produce \"mouse.” Consider the two rules (A) \"Remove E\" and (B) \"Replace ICE with OUSE\". If A comes before B, we get \"mic\"; if B comes before A, we get \"mous\" (or even \"mou\")."
+    }
+  ],
+  "round": "R2 · Round 2",
+  "problem_number": "1",
+  "pdf_url": "https://www.uklo.org/wp-content/uploads/2022/09/2012r2.1-English.pdf",
+  "solution_pdf_url": "https://www.uklo.org/wp-content/uploads/2022/09/2012r2.1-English.pdf"
+}

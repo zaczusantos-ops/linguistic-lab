@@ -7,37 +7,26 @@
   "type": "rosetta",
   "difficulty": "Intermediate",
   "source_url": "https://olimpicos.net/plo/#2021",
-  "round": "Problems",
-  "problem_number": "4",
-  "intro": "Kubeo\n\nGiven below is a list of Kubeo1 words with their translations, in no particular order. Note that two Kubeo words given translate to ‘cave’ in English. You are given the fact that jabe means ‘seed’ in Kubeo. You are also given some pictures that illustrate what some of these words mean. Using this information, match the words in the lists given below.\n\n(a) dẽĩjabe (b) dẽĩkũ (c) xiajokũ (d) tãũjo (e) tãũbɨ (f) hokebɨ (g) ũejo (h) ũekobe (i) kᵻ ̃r̃ãkobe (j) kɨr̃ãjãbĩ (k) kɨr̃ãbo (l) jãbĩ (m) xia\n\n(1) river (2) house (3) cave (4) cave (5) rat’s nose (6) heap of moriche fruit (7) fishtrap (8) nostril (9) raft (10) iron nail (11) rock (12) metal can (13) moriche seed\n\nNote: Moriche palm is a palm tree species that grows in and near swamps and other wet areas in tropical South America. A raft is a means of water transport which has traditionally been constructed of wood or reeds tied together to stay afloat a water body.",
+  "intro": "Kubeo\n\nGiven below is a list of Kubeo1 words with their translations, in no particular order. Note that two Kubeo words given translate to ‘cave’ in English. You are given the fact that jabe means ‘seed’ in Kubeo. You are also given some pictures that illustrate what some of these words mean. Using this information, match the words in the lists given below.\n\n(a) dẽĩjabe (b) dẽĩkũ (c) xiajokũ (d) tãũjo (e) tãũbɨ (f) hokebɨ (g) ũejo (h) ũekobe (i) kᵻ ̃r̃ãkobe (j) kɨr̃ãjãbĩ (k) kɨr̃ãbo (l) jãbĩ (m) xia",
   "corpus": {
     "sourceLabel": "Kubeo",
     "targetLabel": "English / Notes",
-    "entries": [
-      {
-        "id": "r-1",
-        "source": "Raft                                Rat                         Fishtrap",
-        "target": ""
-      }
-    ]
+    "entries": []
   },
   "tasks": [
     {
       "id": "t1",
       "label": "1",
-      "prompt": "Assignment 1: Here is a list of some of the units of meaning that make up these words. Guess what they mean on their own."
+      "prompt": "river (2) house (3) cave (4) cave (5) rat’s nose (6) heap of moriche fruit (7) fishtrap"
     },
     {
       "id": "t2",
-      "label": "1",
-      "prompt": "dẽĩ    (2) kũ   (3) jo   (4) tãũ    (5) bɨ    (6) ũe   (7) hoke    (8) kobe    (9) kɨrã ̃ Kubeo is a language from the Eastern Tukanoan family, spoken in the Northwest Amazon. Assignment 2: Here are the meanings of some additional words in Kubeo: Kubeo    English toiwai    writing bẽ       thread bu͡tʃi   tobacco hɨoi    healing jukira      salt toa     fire, light Using these, translate the following Diaboa words to English:"
-    },
-    {
-      "id": "t3",
-      "label": "1",
-      "prompt": "toiwaixũe      (2) tãũbẽ      (3) hɨoijãbĩ        (4) jukirajabe   (5) toabɨ – Abhinav Menon and Mukund Choudhary Note: Since PLO 2021 Round 1 was held as an online contest, this problem was presented in an obfuscated form, with the real facts about the language modified/omitted."
+      "label": "8",
+      "prompt": "nostril (9) raft (10) iron nail (11) rock (12) metal can (13) moriche seed"
     }
   ],
+  "round": "Problems",
+  "problem_number": "4",
   "pdf_url": "https://olimpicos.net/files/plo/PLO_2021_Q4.pdf",
   "solution_pdf_url": "https://olimpicos.net/files/plo/PLO_2021_S4.pdf"
 }

@@ -7,40 +7,33 @@
   "type": "rosetta",
   "difficulty": "Intermediate",
   "source_url": "https://olimpicos.net/naclo/#2013",
-  "round": "Problems",
-  "problem_number": "12",
-  "intro": "The introduction of the Yesbot onto the corporate scene has revolutionized upper management across the nation. Cost-savvy CEOs have saved billions in salaries by replacing expensive vice presidents and board members with Yesbots, guaranteed to agree with everything the CEO has said.    “Yes, sir or ma’am, it is true that George from accounting has released a factual earnings report.” Although shiny and impressive-looking, the Yesbot is not very smart – in fact, it resembles the very first com- puter programs to attempt to communicate with humans. These systems (such as Eliza) “pretended” to un- derstand the human input and operated on the following principle: for a specific input pattern they generated an output pattern from a set of patterns they could choose from. The original Yesbot had only one pattern: when a Yesbot hears its owner make a statement (as opposed to a",
+  "intro": "The introduction of the Yesbot onto the corporate scene has revolutionized upper management across the nation. Cost-savvy CEOs have saved billions in salaries by replacing expensive vice presidents and board members with Yesbots, guaranteed to agree with everything the CEO has said.    “Yes, sir or ma’am, it is true that George from accounting has released a factual earnings report.” Although shiny and impressive-looking, the Yesbot is not very smart – in fact, it resembles the very first com- puter programs to attempt to communicate with humans. These systems (such as Eliza) “pretended” to un- derstand the human input and operated on the following principle: for a specific input pattern they generated an output pattern from a set of patterns they could choose from. The original Yesbot had only one pattern: when a Yesbot hears its owner make a statement (as opposed to a question, command, request, etc.), it says “Yes, sir or ma’am, it is true that...” and then repeats whatever its owner just said. But reports started coming in that the Yesbots were making mistakes left and right, telling lies and formulat- ing untruths (where “true” means, of course, whatever the owner believes). The Yesbots are quickly re- called and engineers attempt to figure out what went wrong.",
   "corpus": {
     "sourceLabel": "Yesbot",
     "targetLabel": "English / Gloss",
     "entries": [
       {
         "id": "r-1",
-        "source": "YOUR NAME:",
-        "target": "REGISTRATION #"
-      },
-      {
-        "id": "r-2",
         "source": "",
         "target": "“George from accounting has released a factual earnings report!”"
       },
       {
-        "id": "r-3",
+        "id": "r-2",
         "source": "",
         "target": "“It will be the downfall of the company!”"
       },
       {
-        "id": "r-4",
+        "id": "r-3",
         "source": "",
         "target": "“Yes, sir or ma’am, it is true that it will be the downfall of the company.”"
       },
       {
-        "id": "r-5",
+        "id": "r-4",
         "source": "",
         "target": "“The press will have a field day!”"
       },
       {
-        "id": "r-6",
+        "id": "r-5",
         "source": "",
         "target": "“Yes, sir or ma’am, it is true that the press will have a field day.”"
       }
@@ -49,15 +42,22 @@
   "tasks": [
     {
       "id": "t1",
-      "label": "1",
-      "prompt": "question, command, request, etc.), it says “Yes, sir or ma’am, it is true that...” and then repeats whatever its owner just said. But reports started coming in that the Yesbots were making mistakes left and right, telling lies and formulat- ing untruths (where “true” means, of course, whatever the owner believes). The Yesbots are quickly re- called and engineers attempt to figure out what went wrong. L1. Give an example of a sentence that, when said by the CEO, will cause Yesbot to make a mistak"
+      "label": "L1",
+      "prompt": "Give an example of a sentence that, when said by the CEO, will cause Yesbot to make a mistake."
     },
     {
       "id": "t2",
-      "label": "L",
-      "prompt": "Yesbot (2/2) L2. Provide two examples of words that, when the CEO uses them in a sentence, will sometimes cause Yesbot to make a mistake, but sometimes won’t. Explain why. L3. Are there any words that will always cause Yesbot to make a mistake, (that is, say a lie) any time the CEO uses them? List any you can, and explain why or why not."
+      "label": "L2",
+      "prompt": "Provide two examples of words that, when the CEO uses them in a sentence, will sometimes cause Yesbot to make a mistake, but sometimes won’t. Explain why."
+    },
+    {
+      "id": "t3",
+      "label": "L3",
+      "prompt": "Are there any words that will always cause Yesbot to make a mistake, (that is, say a lie) any time the CEO uses them? List any you can, and explain why or why not."
     }
   ],
+  "round": "Problems",
+  "problem_number": "12",
   "pdf_url": "https://olimpicos.net/files/naclo/NACLO_2013_2_Q12.pdf",
   "solution_pdf_url": "https://olimpicos.net/files/naclo/NACLO_2013_2_S12.pdf"
 }

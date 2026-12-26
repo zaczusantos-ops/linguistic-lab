@@ -7,32 +7,62 @@
   "type": "rosetta",
   "difficulty": "Intermediate",
   "source_url": "https://olimpicos.net/naclo/#2013",
-  "round": "Problems",
-  "problem_number": "15",
-  "intro": "The Warlpiri people in Australia organize themselves into eight different groups, called “skins.” Your skin, which influences your interactions with the Warlpiri people around you, is determined by your parents' skins and does not change during your entire life. In the diagram above, the eight boxes correspond to the eight skins. The horizontal rows indicate marriage correspondences. The arrows point from mother to child. For example: - If you are in skin number 7, you must marry someone in skin number 3 (of the opposite gender). - If you are a female in skin number 6, then all your children will be in skin number 8. You ask some members of the Warlpiri community about their family relations and they give you the follow- ing information. All the information is correct, including the spellings. Based on the data, determine the female names for the eight skins. For skin number 1, the males are \"Jakamarra\" and the females are \"Nakamarra.\" - “I am a Jangala. My daughter is Nampijinpa.”",
+  "intro": "The Warlpiri people in Australia organize themselves into eight different groups, called “skins.” Your skin, which influences your interactions with the Warlpiri people around you, is determined by your parents' skins and does not change during your entire life. In the diagram above, the eight boxes correspond to the eight skins. The horizontal rows indicate marriage correspondences. The arrows point from mother to child. For example: - If you are in skin number 7, you must marry someone in skin number 3 (of the opposite gender). - If you are a female in skin number 6, then all your children will be in skin number 8. You ask some members of the Warlpiri community about their family relations and they give you the follow- ing information. All the information is correct, including the spellings. Based on the data, determine the female names for the eight skins. For skin number 1, the males are \"Jakamarra\" and the females are \"Nakamarra.\" - “I am a Jangala. My daughter is Nampijinpa.” - “I am a Nakamarra. My brother’s son is Jupurrula.” - “I am a Nampijinpa. My mother’s grandfathers were Jungarrayi and Jupurrula.”",
   "corpus": {
     "sourceLabel": "Warlpiri Kinship Groups",
-    "targetLabel": "English / Gloss",
+    "targetLabel": "English / Notes",
     "entries": [
       {
         "id": "r-1",
-        "source": "YOUR NAME:",
-        "target": "REGISTRATION #"
+        "source": "(O) Warlpiri Kinship Groups (1/2) [10 points]",
+        "target": ""
       },
       {
         "id": "r-2",
-        "source": "YOUR NAME:",
-        "target": "REGISTRATION #"
+        "source": "- “I am a Napangardi. My husband’s sister’s husband’s father’s father’s mother was Napurrula.”",
+        "target": ""
+      },
+      {
+        "id": "r-3",
+        "source": "- “I am a Napanangka. Some of my good friends are Napaljarri and Nangala and Nungarrayi. Oh, you",
+        "target": ""
+      },
+      {
+        "id": "r-4",
+        "source": "wanted me to talk about my family? Oops.”",
+        "target": ""
+      },
+      {
+        "id": "r-5",
+        "source": "- “I am a Japanangka. My wife’s father’s mother’s brother’s wife’s father’s mother’s brother’s wife’s",
+        "target": ""
+      },
+      {
+        "id": "r-6",
+        "source": "father’s mother’s brother’s wife’s father’s mother’s brother’s wife’s father’s mother’s brother’s",
+        "target": ""
+      },
+      {
+        "id": "r-7",
+        "source": "wife’s father’s mother’s brother’s wife was Napurrula. I know my family tree very well.”",
+        "target": ""
       }
     ]
   },
   "tasks": [
     {
       "id": "t1",
-      "label": "1",
-      "prompt": "Solve the tasks in the Official Problem PDF and record your rules and translations here."
+      "label": "O1",
+      "prompt": "________________________"
+    },
+    {
+      "id": "t2",
+      "label": "O9",
+      "prompt": "Explain your answers."
     }
   ],
+  "round": "Problems",
+  "problem_number": "15",
   "pdf_url": "https://olimpicos.net/files/naclo/NACLO_2013_2_Q15.pdf",
   "solution_pdf_url": "https://olimpicos.net/files/naclo/NACLO_2013_2_S15.pdf"
 }

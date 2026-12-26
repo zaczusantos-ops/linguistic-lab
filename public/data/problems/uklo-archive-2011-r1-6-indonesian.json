@@ -1,0 +1,36 @@
+{
+  "id": "uklo-archive-2011-r1-6-indonesian",
+  "title": "Indonesian",
+  "olympiad": "UKLO",
+  "year": 2011,
+  "language": "Indonesian",
+  "type": "rosetta",
+  "difficulty": "Advanced",
+  "source_url": "https://www.uklo.org/past-exam-papers/",
+  "intro": "2011\n\nQuestion 6 Tiger Tale (16 marks) You will see at the end of this problem a pair of news articles, one in Indonesian and one in English. They are not translations of one another, but they cover roughly the same events: the killing of a tiger by poachers in a zoo in Indonesia and the subsequent investigation. Both articles have been slightly abridged from their original format. Read the articles as best you can and answer the following questions on the answer sheet:\n\n6.1. (1 mark) What word should replace the **** in the English text?\n\n6.2. (4 marks) Give the most likely translations of the following Indonesian words into English:\n\na. polisi b. harimau c. bernama d. Jumat\n\n6.3. (4 marks) Give the most likely Indonesian translations of the following words:\n\na. south b. said c. Wednesday d. million\n\n6.4. (7 marks) Do the following capitalized words and phrases refer to persons (P), locations (L), or times or dates (T)? Put P, L or T for each word or phrase indicating what category it most likely falls into.\n\na. Palembang b. Sabtu c. Kapoltabes Jambi d. Minggu dinihari e. Sungai Maram f. Syamsuddin g. Kebun Binatang\n\nLanguage family: Austronesian, Malayo-Polynesian | Author: Dragomir Radev | UKLO official level/mean score: Advanced_ [No Data]",
+  "corpus": {
+    "sourceLabel": "Indonesian",
+    "targetLabel": "English / Notes",
+    "entries": []
+  },
+  "tasks": [
+    {
+      "id": "t1",
+      "label": "6",
+      "prompt": "Tiger tale (16 marks) 6.1 6.2 a. b. c. d. 6.3 a. b. c. d. 6.4 a. b. c. d."
+    },
+    {
+      "id": "t2",
+      "label": "3",
+      "prompt": "2011 Tersangka Pencurian Harimau Dibayar Rp18 Juta Rabu, 2 September 2009 00:52 WIB | Peristiwa Hukum/Kriminal | Dibaca 683 kali Jambi (ANTARA News) - Syamsuddin alias Udin Bolu (27), salah satu tersangka pelaku pencurian harimau Sumatera (panthera tigris Sumatrae) mengaku menerima bayaran Rp18 juta untuk melakukan aksinya. \"Untuk melakukan aksi itu saya dijanjikan mendapat bayaran Rp18 juta namun baru dibayar Rp8 juta,\" kata Udin Bolu saat ditanya Kapoltabes Jambi, Kombes Bobyanto R"
+    }
+  ],
+  "round": "R1 · Advanced",
+  "problem_number": "6",
+  "pdf_url": "https://www.uklo.org/wp-content/uploads/2022/09/2011.6-Indonesian.pdf",
+  "solution_pdf_url": "https://www.uklo.org/wp-content/uploads/2022/09/2011.6-Indonesian.pdf",
+  "solution": {
+    "notes": "2011\n\nSolutions\n\nQuestion 6 Tiger tale (16 marks)\n\n\n 6.1 Syamsuddin                                                               @1\n 6.2 a. police        b. tiger     c. named                    d. Friday\n     Accept                        Accept ‘(he was) called’,\n     ‘authorities’                 ‘known as’, ‘name’\n     or\n     ‘investigator’\n 6.3 a. Selatan       b. kata      c. Rabu                     d. juta\n 6.4 a. L             b. T         c. P                        d. T\n     e. L             f. P         g. L",
+    "answers": {}
+  }
+}

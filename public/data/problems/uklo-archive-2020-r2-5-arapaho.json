@@ -1,0 +1,117 @@
+{
+  "id": "uklo-archive-2020-r2-5-arapaho",
+  "title": "Arapaho",
+  "olympiad": "UKLO",
+  "year": 2020,
+  "language": "Arapaho",
+  "type": "rosetta",
+  "difficulty": "Olympiad",
+  "source_url": "https://www.uklo.org/past-exam-papers/",
+  "intro": "Problem 5. Arapaho nouns (20 marks) Arapaho is an Algonquian language spoken by about 1,000 people in Wyoming and Oklahoma in the United States.\n\nHere are some Arapaho nouns in the language’s official written form, plus the English meaning. Each noun has several grammatical forms.\n\nFor further explanations (including the meanings marked with *) and the questions, see the next page.\n\nsingular hisei           hiseinoʔ              hisein            hiseineweʔ          woman hotii           hotiiwoʔ              hotiiw            hotiiwoweʔ          car nebi            nebihoʔ               hibio             nebiheweʔ           my* older sister\n\nLanguage family: Algic | Author: Daniel Lovsted | UKLO official level/mean score: Round 2 [14%]",
+  "corpus": {
+    "sourceLabel": "Arapaho",
+    "targetLabel": "English / Gloss",
+    "entries": [
+      {
+        "id": "r-1",
+        "source": "obviative",
+        "target": "locative singular"
+      },
+      {
+        "id": "r-2",
+        "source": "singular",
+        "target": "plural"
+      },
+      {
+        "id": "r-3",
+        "source": "neicet",
+        "target": "neicetino"
+      },
+      {
+        "id": "r-4",
+        "source": "neicetineʔ",
+        "target": "my* hand"
+      },
+      {
+        "id": "r-5",
+        "source": "(b)",
+        "target": "ooto"
+      },
+      {
+        "id": "r-6",
+        "source": "ooteʔ",
+        "target": "leg"
+      },
+      {
+        "id": "r-7",
+        "source": "beici3",
+        "target": "beicito"
+      },
+      {
+        "id": "r-8",
+        "source": "beiciteʔ",
+        "target": "tooth"
+      },
+      {
+        "id": "r-9",
+        "source": "ceʔeinox",
+        "target": "ceʔeino3o"
+      },
+      {
+        "id": "r-10",
+        "source": "ceʔeino3eʔ",
+        "target": "bag"
+      },
+      {
+        "id": "r-11",
+        "source": "•",
+        "target": "The greyed-out cells indicate that the form does not exist."
+      },
+      {
+        "id": "r-12",
+        "source": "•",
+        "target": "ʔ and 3 are both consonants. ʔ is a glottal stop, the sound in the middle of “uh-oh,” and"
+      },
+      {
+        "id": "r-13",
+        "source": "•",
+        "target": "Arapaho pronunciation also involves tones, which have not been included in this"
+      },
+      {
+        "id": "r-14",
+        "source": "•",
+        "target": "The ‘obviative’, sometimes called the ‘fourth person’, is a noun form used in some"
+      },
+      {
+        "id": "r-15",
+        "source": "•",
+        "target": "*: One example of how obviation works involves the words whose meaning is shown as"
+      },
+      {
+        "id": "r-16",
+        "source": "•",
+        "target": "The ‘locative’ is a noun form used to indicate a location – e.g., the locative form of ‘field’"
+      }
+    ]
+  },
+  "tasks": [
+    {
+      "id": "t1",
+      "label": "Q5",
+      "prompt": "1. On your answer sheet, add the missing forms (a)-(v). If you think the form does not exist, write N/A."
+    },
+    {
+      "id": "t2",
+      "label": "Q5",
+      "prompt": "2. Explain your solution on a separate sheet."
+    }
+  ],
+  "round": "R2 · Round 2",
+  "problem_number": "5",
+  "pdf_url": "https://www.uklo.org/wp-content/uploads/2022/05/2020_R2_5-Arapaho.pdf",
+  "solution_pdf_url": "https://www.uklo.org/wp-content/uploads/2022/05/2020_R2_5-Arapaho.pdf",
+  "solution": {
+    "notes": "Your name:\n\n             The UK Linguistics Olympiad 2020\n                                   Round 2\n\nSolution and marking.\nMarking (max 22)\n   • 1 point for each completely correct word. No half marks. (max 22)\n\n\n a   hiseeteweʔ or …oweʔ      b      oo3                      c   coo3oʔ\n d   coo3                     e      coo3oweʔ or …eweʔ        f   hinenin\n g   hinenineweʔ or           h      wotooho                  i   N/A\n     …oweʔ\n j   wo3onohoe                k      N/A                      l   niiʔeihii\n m   niiʔeihiihoʔ             n      niiʔeihiiheweʔ or        o   N/A\n                                     …oweʔ\n p   ceʔibexeʔ                q      benexo                   r   N/A\n s   benexeʔ                  t      nesi                     u   hisio\n v   nesiheweʔ\n\n\n\nCommentary\nSemantics\nNouns are classified as animate or inanimate semantically – note, body parts are inanimate,\nwhile “pine tree” and “car” are animate (all others are obvious).\nThree of the examples (one’s older sister, one’s hand, one’s uncle) are possessed and contain\na possessive prefix ne~hi.\nMorphology\nStems\nNouns have two “stems”, S1 and S2, related by the following rules for going from S2 → S1:\n               S1     ←       S2\n        a.     -V             -Vh, -Vn, or -Vw\n        b.     -t             -tin\n        c.     -n             -nin\n        d.     -3             -t\n        e.     -x             -3\n        f.     -s             -x\nAll rules except (a.) can be performed in either direction. Another way of analysing the\nchanges between S2 and S1 would be to assimilate many of the stem changes into a single\n\nYour name:\n\n           The UK Linguistics Olympiad 2020\n                                  Round 2\n\n\"chain\", as in: s -- x -- 3 -- t -- tin [if S2 ends in any of these, change to S1 by shifting one\nplace to the left, on this chain], each step showing a kind of softening or reduction. The same\nreduction process would extend beyond the chain to Vh/n/w > V and nin > n. This process is\nsimilar to the ‘soft mutation’ of Welsh.\nInflectional rules\n                      singular           plural              obv. sing           loc sing\n animate              S1                 S2+oʔ               S1+o if S2= -h      S2+Vwe?\n                                                             otherwise S2        V = o/e if stem\n                                                                                 contains o/e\n inanimate            S1                 S2+o                N/A                 S2+eʔ\n\n\nNote the limited vowel harmony in the locative singular. Note that this rule can be described,\nconsistently with the data, in several consistent ways, including:\n    • if root contains e, then V = e\n    • else V = o\n*Alternative solution: consistently with the data, this pattern can be explained as:\n    • V = e (for humans)\n    • V = o (for non-humans)\nThis alternate solution is not an actual rule in Arapaho, but dince it fits the data given, it was\nscored identically, in both parts (R1 and R2), to the vowel harmony solution.\nPossessive prefixes\nThe prefix “ne-” indicates possession (in English, “*my …”). In the obviative singular, when this\nform exists (i.e., for animate nouns):\n    • ne- → hi-\n(One way of explaining why this change happens is that the grammatical person is different in the\nobviative.)",
+    "answers": {}
+  }
+}

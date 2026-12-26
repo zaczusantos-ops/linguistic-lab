@@ -1,0 +1,172 @@
+{
+  "id": "uklo-archive-2019-r1-9-ndebele",
+  "title": "Ndebele",
+  "olympiad": "UKLO",
+  "year": 2019,
+  "language": "Ndebele",
+  "type": "rosetta",
+  "difficulty": "Advanced",
+  "source_url": "https://www.uklo.org/past-exam-papers/",
+  "intro": "Problem 9. You speak Ndebele, don’t you? (25 marks) Below are some phrases from the Ndebele language, spoken in parts of southern Africa (mainly Zimbabwe), along with their English translations.\n\nLanguage family: Altantic-Congo, Bantu | Author: Michael Salter | UKLO official level/mean score: Advanced_ [49%]",
+  "corpus": {
+    "sourceLabel": "Ndebele",
+    "targetLabel": "English / Gloss",
+    "entries": [
+      {
+        "id": "r-1",
+        "source": "Ufuna ukunatha itiye na?",
+        "target": "Do you want to drink tea?"
+      },
+      {
+        "id": "r-2",
+        "source": "Yebo, ngiyafuna.",
+        "target": "Yes, I do (want to)."
+      },
+      {
+        "id": "r-3",
+        "source": "Sifuna ukuhamba.",
+        "target": "We want to go."
+      },
+      {
+        "id": "r-4",
+        "source": "Umfana uyapheka.",
+        "target": "The boy is cooking."
+      },
+      {
+        "id": "r-5",
+        "source": "Ngifunda ukupheka.",
+        "target": "I am learning to cook."
+      },
+      {
+        "id": "r-6",
+        "source": "Abafana bayahamba.",
+        "target": "The boys are going."
+      },
+      {
+        "id": "r-7",
+        "source": "Abangane bayahamba na?",
+        "target": "Are the friends going?"
+      },
+      {
+        "id": "r-8",
+        "source": "Umngane uyahamba angithi?",
+        "target": "The friend is going, isn’t he?"
+      },
+      {
+        "id": "r-9",
+        "source": "Abafana banatha itiye na?",
+        "target": "Are the boys drinking tea?"
+      },
+      {
+        "id": "r-10",
+        "source": "Umngane uyanatha.",
+        "target": "The friend is drinking."
+      },
+      {
+        "id": "r-11",
+        "source": "Banjani abantwana?",
+        "target": "How are the children?"
+      },
+      {
+        "id": "r-12",
+        "source": "Uthunga njani?",
+        "target": "How do you sew?"
+      },
+      {
+        "id": "r-13",
+        "source": "Ufuna ukufunda angithi?",
+        "target": "He wants to learn, doesn't he?"
+      },
+      {
+        "id": "r-14",
+        "source": "Yebo, uyafuna.",
+        "target": "Yes, he does (want to)."
+      },
+      {
+        "id": "r-15",
+        "source": "Bangaphi abafana?",
+        "target": "Where are the boys?"
+      },
+      {
+        "id": "r-16",
+        "source": "Ubaba ubona umfana.",
+        "target": "Father sees the boy."
+      },
+      {
+        "id": "r-17",
+        "source": "Ngifunda ukukhuluma indebele ngaphi?",
+        "target": "Where do I learn to speak Ndebele?"
+      }
+    ]
+  },
+  "tasks": [
+    {
+      "id": "t1",
+      "label": "Q.1",
+      "prompt": "Translate the following sentences into English:"
+    },
+    {
+      "id": "t2",
+      "label": "Q.1.a",
+      "prompt": "Yebo, bafuna ukubona."
+    },
+    {
+      "id": "t3",
+      "label": "Q.1.b",
+      "prompt": "Umfana ufunda ukuthunga njani?"
+    },
+    {
+      "id": "t4",
+      "label": "Q.1.c",
+      "prompt": "Singaphi?"
+    },
+    {
+      "id": "t5",
+      "label": "Q.1.d",
+      "prompt": "Ngipheka itiye."
+    },
+    {
+      "id": "t6",
+      "label": "Q.2",
+      "prompt": "Translate the following sentences into Ndebele:"
+    },
+    {
+      "id": "t7",
+      "label": "Q.2.a",
+      "prompt": "How is the child?"
+    },
+    {
+      "id": "t8",
+      "label": "Q.2.b",
+      "prompt": "We are learning to cook, aren’t we?"
+    },
+    {
+      "id": "t9",
+      "label": "Q.2.c",
+      "prompt": "Yes, they are speaking."
+    },
+    {
+      "id": "t10",
+      "label": "Q.2.d",
+      "prompt": "Do they want to see the father?"
+    },
+    {
+      "id": "t11",
+      "label": "Q.3",
+      "prompt": "From the list of Ndebele sentences, select one that has two possible meanings, and explain why both meanings are possible."
+    },
+    {
+      "id": "t12",
+      "label": "Q.4",
+      "prompt": "(This question will only be marked as a tie-breaker.) On a separate sheet of paper, explain the relevant parts of Ndebele grammar as clearly and concisely as possible. Don’t forget to write your name on your answer!"
+    }
+  ],
+  "round": "R1 · Advanced",
+  "problem_number": "9",
+  "pdf_url": "https://www.uklo.org/wp-content/uploads/2022/05/2019_9-Ndebele.pdf",
+  "solution_pdf_url": "https://www.uklo.org/wp-content/uploads/2022/05/2019_9-Ndebele.pdf",
+  "solution": {
+    "notes": "The UK Linguistics Olympiad 2019\n                                    Round 1\n\nSolution and marking.\nScoring (max 17)\n\n   •    Q.1: 2 points per correct English sentence, 1 with one error. (max 8)\n   •    Q.2: 2 per correct sentence, 1 with one error. (max 8)\n            o Wrong word order is an error.\n   •    Q.3: This is a bad question, so just 1 for a reasonable attempt. (max 1)\n            o Accept either the sentence’s number or the whole sentence.\n            o Insist on an explanation, not just a sentence.\n            o Accept any explanation for ambiguity, including:\n                      ▪ Uncertainty about person: u- can mean either ‘you’ or ‘he/she’ (or second or\n                         third person).\n                      ▪ Uncertainty about aspect: any present verb can translate as either present\n                         simple or present progressive.\n\n Q.1.   a) Yes, they want to see.      b) How does the boy learn to sew? (accept How is the boy\n                                       learning to sew? )\n        c) Where are we?               d) I am cooking (the) tea. (accept I cook (the) tea. )\n\n Q.2.   a) Unjani umntwana?            b) Sifunda ukupheka angithi?\n\n        c) Yebo, bayakhuluma.          d) Bafuna ukubona ubaba na?\n\n Q.3.   Any sentence + an explanation as explained above.\n\nThe UK Linguistics Olympiad 2019\n                                      Round 1\n\nCommentary\nNdebele verbs have prefixes to mark the subject:\n\nngi-    -       1st person singular\n\nu-      -       2nd person singular or 3rd person singular\n\nsi-     -       1st person plural\n\nba-     -       3rd person plural\n\nThere is also the prefix uku-, marking the infinitive, and the infix -ya-, which marks a verb with no\n“following” word, either an object or an adverb. It is still used when the verb is followed by the\nquestion particles na or angithi (marking a “tag” question).\n\nThe question-word adverbs njani and ngaphi can also act as verbs (“Where is she?” = “She\nwheres?”), in which case they take the subject prefixes above.\n\nThe Ndebele nouns given here are marked by the prefix um- in the singular and aba- in the plural.\n\nSource: http://northernndebele.blogspot.com/p/lessons.html",
+    "answers": {}
+  }
+}

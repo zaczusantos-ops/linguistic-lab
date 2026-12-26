@@ -4,128 +4,113 @@
   "olympiad": "HKLO",
   "year": 2024,
   "language": "Outuan Hmong",
-  "type": "kibuzi",
+  "type": "numerals",
   "difficulty": "Intermediate",
   "source_url": "https://olimpicos.net/hklo/#2024",
-  "round": "Problems",
-  "problem_number": "2",
-  "intro": "Problem 2 (25 points). Here are some mathematical expressions in Outuan Hmong, all of which have only a single result: (1)     pei³³ pai⁵⁵ au³³ tʲʰu¹³ sau³³     ÷   tʲʰu¹³ i¹³                                            = 18 (2)     pei³³ pai⁵⁵ qei⁴³                 −   (tʲʰu¹³ tsi³³        ×    tʲʰu¹³ tʲu⁵⁵) (4)     au³³ pai⁵⁵ ɕoŋ⁵² tʲʰu¹³ tsi³³     +   sau³³ pai⁵⁵ qei⁴³    −    tʲu⁵⁵ pai⁵⁵ ljɛn³¹ tʲou³¹ (6)     tsi³³ pai⁵⁵ ljɛn³¹ qei⁴³          ÷   pei³³                −    sau³³ tʲʰu¹³ qei⁴³ Here are the results of the expressions above in random order (the result 18 is already given): 9, 18, 70, 76, 126, 152",
+  "intro": "Problem 2 (25 points). Here are some mathematical expressions in Outuan Hmong, all of which have only a single result: (1)     pei³³ pai⁵⁵ au³³ tʲʰu¹³ sau³³     ÷   tʲʰu¹³ i¹³                                            = 18",
   "corpus": {
-    "sourceLabel": "Outuan Hmong",
-    "targetLabel": "Translations (Scrambled)",
-    "sourceItems": [
-      {
-        "id": "s-1",
-        "text": "(3)"
-      },
-      {
-        "id": "s-2",
-        "text": "+"
-      },
-      {
-        "id": "s-3",
-        "text": "(5)"
-      },
-      {
-        "id": "s-4",
-        "text": "−"
-      }
-    ],
-    "targetItems": [
-      {
-        "id": "t-1",
-        "label": "A",
-        "text": "ɕoŋ⁵² tʲʰu¹³ qei⁴³"
-      },
-      {
-        "id": "t-2",
-        "label": "B",
-        "text": "i¹³ tʲʰu¹³ qei⁴³"
-      },
-      {
-        "id": "t-3",
-        "label": "C",
-        "text": "au³³ tʲʰu¹³"
-      },
-      {
-        "id": "t-4",
-        "label": "D",
-        "text": "tʲʰu¹³ qei⁴³"
-      }
-    ]
+    "kind": "list",
+    "entries": []
   },
   "tasks": [
     {
       "id": "t1",
-      "label": "a",
-      "prompt": "Determine the correct correspondences. The following expressions all equate to the same number (some of them, however, can produce multiple results)."
+      "label": "2",
+      "prompt": "pei³³ pai⁵⁵ qei⁴³ − (tʲʰu¹³ tsi³³ × tʲʰu¹³ tʲu⁵⁵)"
     },
     {
       "id": "t2",
-      "label": "7",
-      "prompt": "i¹³ pai⁵⁵ ljɛn³¹ tʲu⁵⁵          +   i¹³"
+      "label": "3",
+      "prompt": "ɕoŋ⁵² tʲʰu¹³ qei⁴³ + i¹³ tʲʰu¹³ qei⁴³"
     },
     {
       "id": "t3",
-      "label": "8",
-      "prompt": "i¹³ pai⁵⁵ sau³³ tʲʰu¹³ tʲou³¹   −   sau³³ tʲʰu¹³ au³³"
+      "label": "4",
+      "prompt": "au³³ pai⁵⁵ ɕoŋ⁵² tʲʰu¹³ tsi³³ + sau³³ pai⁵⁵ qei⁴³ − tʲu⁵⁵ pai⁵⁵ ljɛn³¹ tʲou³¹"
     },
     {
       "id": "t4",
-      "label": "9",
-      "prompt": "tʲou³¹ tʲʰu¹³ au³³              +   (i¹³ pai⁵⁵ ljɛn³¹ tsi³³   ÷   ɕoŋ⁵²)"
+      "label": "5",
+      "prompt": "au³³ tʲʰu¹³ − tʲʰu¹³ qei⁴³"
     },
     {
       "id": "t5",
-      "label": "10",
-      "prompt": "tʲʰu¹³ tʲou³¹                   +   i¹³ tʲʰu¹³ i¹³"
+      "label": "6",
+      "prompt": "tsi³³ pai⁵⁵ ljɛn³¹ qei⁴³ ÷ pei³³ − sau³³ tʲʰu¹³ qei⁴³ Here are the results of the expressions above in random order (the result 18 is already given): 9, 18, 70, 76, 126, 152"
     },
     {
       "id": "t6",
-      "label": "11",
-      "prompt": "i¹³ pai⁵⁵ tsi³³ tʲʰu¹³ tʲu⁵⁵    ÷   i¹³"
+      "label": "6.a",
+      "prompt": "Determine the correct correspondences. The following expressions all equate to the same number (some of them, however, can produce multiple results)."
     },
     {
       "id": "t7",
-      "label": "b",
-      "prompt": "What is the number that all expressions (7-11) equate to?"
+      "label": "7",
+      "prompt": "i¹³ pai⁵⁵ ljɛn³¹ tʲu⁵⁵ + i¹³"
     },
     {
       "id": "t8",
-      "label": "c",
-      "prompt": "Write expressions (7-11) with digits in all possible ways."
+      "label": "8",
+      "prompt": "i¹³ pai⁵⁵ sau³³ tʲʰu¹³ tʲou³¹ − sau³³ tʲʰu¹³ au³³"
     },
     {
       "id": "t9",
-      "label": "d",
-      "prompt": "Write in digits:"
+      "label": "9",
+      "prompt": "tʲou³¹ tʲʰu¹³ au³³ + (i¹³ pai⁵⁵ ljɛn³¹ tsi³³ ÷ ɕoŋ⁵²)"
     },
     {
       "id": "t10",
-      "label": "a",
-      "prompt": "tsi³³"
+      "label": "10",
+      "prompt": "tʲʰu¹³ tʲou³¹ + i¹³ tʲʰu¹³ i¹³"
     },
     {
       "id": "t11",
-      "label": "b",
-      "prompt": "au³³ tʲʰu¹³"
+      "label": "11",
+      "prompt": "i¹³ pai⁵⁵ tsi³³ tʲʰu¹³ tʲu⁵⁵ ÷ i¹³"
     },
     {
       "id": "t12",
-      "label": "c",
-      "prompt": "tʲou³¹ pai⁵⁵ qei⁴³"
+      "label": "11.b",
+      "prompt": "What is the number that all expressions (7-11) equate to?"
     },
     {
       "id": "t13",
-      "label": "d",
-      "prompt": "tʲu⁵⁵ pai⁵⁵ ljɛn³¹ i¹³"
+      "label": "11.c",
+      "prompt": "Write expressions (7-11) with digits in all possible ways."
     },
     {
       "id": "t14",
-      "label": "e",
-      "prompt": "Write in Outuan Hmong: 1, 17, 96, 102, 540. △ !    Outuan Hmong is a variety belonging to the Eastern dialects of Hmu, a Hmong-Mien language. It is spoken by around 250,000 people in Hunan, China. —Pan Tung-Le"
+      "label": "11.d",
+      "prompt": "Write in digits:"
+    },
+    {
+      "id": "t15",
+      "label": "11.a",
+      "prompt": "tsi³³"
+    },
+    {
+      "id": "t16",
+      "label": "11.b",
+      "prompt": "au³³ tʲʰu¹³"
+    },
+    {
+      "id": "t17",
+      "label": "11.c",
+      "prompt": "tʲou³¹ pai⁵⁵ qei⁴³"
+    },
+    {
+      "id": "t18",
+      "label": "11.d",
+      "prompt": "tʲu⁵⁵ pai⁵⁵ ljɛn³¹ i¹³"
+    },
+    {
+      "id": "t19",
+      "label": "11.e",
+      "prompt": "Write in Outuan Hmong: 1, 17, 96, 102, 540."
     }
   ],
+  "round": "Problems",
+  "problem_number": "2",
   "pdf_url": "https://olimpicos.net/files/hklo/HKLO_2024_Q2.pdf",
   "solution_pdf_url": "https://olimpicos.net/files/hklo/HKLO_2024_S2.pdf"
 }

@@ -7,9 +7,7 @@
   "type": "rosetta",
   "difficulty": "Intermediate",
   "source_url": "https://olimpicos.net/uklo/#2018",
-  "round": "Problems",
-  "problem_number": "1",
-  "intro": "The UK Linguistics Olympiad 2018 Round 2 Problem 1 Hark the Heraldry Angels Sing Heraldry is the study of rank and heraldic arms, and there is a part which looks particularly at the way that coats-of-arms and shields are put together. The language for describing arms is known as blazon and derives many of its terms from French. The aim of blazon is to describe heraldic arms unambiguously and as concisely as possible.\n\nOn the next page are some blazon descriptions that correspond to the shields (escutcheons) A-L. However, the descriptions and the shields are not in the same order.\n\nOn your answer sheet:",
+  "intro": "Round 2 Problem 1 Hark the Heraldry Angels Sing Heraldry is the study of rank and heraldic arms, and there is a part which looks particularly at the way that coats-of-arms and shields are put together. The language for describing arms is known as blazon and derives many of its terms from French. The aim of blazon is to describe heraldic arms unambiguously and as concisely as possible.\n\nOn the next page are some blazon descriptions that correspond to the shields (escutcheons) A-L. However, the descriptions and the shields are not in the same order.\n\nOn your answer sheet:",
   "corpus": {
     "sourceLabel": "Hark the Heraldry Angels Sing",
     "targetLabel": "Notes",
@@ -105,29 +103,26 @@
     {
       "id": "t6",
       "label": "d",
-      "prompt": "Explain how the language of blazon works. The UK Linguistics Olympiad 2018"
+      "prompt": "Explain how the language of blazon works."
     },
     {
       "id": "t7",
       "label": "A",
-      "prompt": "B.        C.             D."
+      "prompt": "B. C. D."
     },
     {
       "id": "t8",
       "label": "E",
-      "prompt": "F.        G.             H."
+      "prompt": "F. G. H."
     },
     {
       "id": "t9",
       "label": "I",
-      "prompt": "J.        K.             L."
-    },
-    {
-      "id": "t10",
-      "label": "M",
-      "prompt": "N."
+      "prompt": "J. K. L."
     }
   ],
+  "round": "Problems",
+  "problem_number": "1",
   "pdf_url": "https://olimpicos.net/files/uklo/UKLO_2018_2_Q1.pdf",
   "solution_pdf_url": "https://olimpicos.net/files/uklo/UKLO_2018_2_S1.pdf"
 }

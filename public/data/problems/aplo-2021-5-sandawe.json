@@ -7,9 +7,7 @@
   "type": "rosetta",
   "difficulty": "Advanced",
   "source_url": "https://olimpicos.net/aplo/#2021",
-  "round": "Problems",
-  "problem_number": "5",
-  "intro": "A hunter (F) brought roosters. A cook (F) skinned a hen. A cow didn’t bring hens. Roosters hit [=did hit] a cow. Apparently, hunters didn’t hit a bull. Apparently, a cook (M) didn’t bring a hunter (M). Apparently, hunters skinned a hen. Hunters hit [=did hit] hens. A rooster brought a hunter (M). Apparently, a cook (F) didn’t hit hens. Apparently, a hunter (M) hit [=did hit] cooks. Hunters didn’t skin cooks.",
+  "intro": "A hunter (F) brought roosters. A cook (F) skinned a hen. A cow didn’t bring hens. Roosters hit [=did hit] a cow. Apparently, hunters didn’t hit a bull. Apparently, a cook (M) didn’t bring a hunter (M). Apparently, hunters skinned a hen. Hunters hit [=did hit] hens. A rooster brought a hunter (M). Apparently, a cook (F) didn’t hit hens. Apparently, a hunter (M) hit [=did hit] cooks. Hunters didn’t skin cooks. Roosters didn’t bring hunters. A cook (M) didn’t hit roosters.",
   "corpus": {
     "sourceLabel": "Sandawe",
     "targetLabel": "English / Gloss",
@@ -145,9 +143,11 @@
     {
       "id": "t11",
       "label": "23",
-      "prompt": "Apparently, a hunter (M) brought blacksmiths. △ !    Sandawe is a language isolate. It is spoken by approx. 60,000 people in the Dodoma region of Tanzania. x, th, tsh, kh, k’, ŋ, ŋ!, ʔ, !’ and ǁ’ are consonants. The marks ̀ , ́ , ˇ indicate low, high, and rising (low ↗ high) tone, respectively. A circle under a vowel (e.g. ḁ) indicates a devoiced vowel. M = masculine; F = feminine. In this problem, a cow is a female cattle and a bull is a male"
+      "prompt": "Apparently, a hunter (M) brought blacksmiths."
     }
   ],
+  "round": "Problems",
+  "problem_number": "5",
   "pdf_url": "https://olimpicos.net/files/aplo/APLO_2021_Q5.pdf",
   "solution_pdf_url": "https://olimpicos.net/files/aplo/APLO_2021_S5.pdf"
 }

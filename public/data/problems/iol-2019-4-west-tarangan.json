@@ -7,8 +7,6 @@
   "type": "rosetta",
   "difficulty": "Olympiad",
   "source_url": "https://olimpicos.net/iol/#2019",
-  "round": "Individual Contest",
-  "problem_number": "4",
   "intro": "Problem 4 (20 points). Here are some words and verb roots in West Tarangan. Each is also given in its so-called reduplicated form in two dialects of the language. The reduplicated form is used as a participle or adjective. Individual Contest Problems",
   "corpus": {
     "sourceLabel": "West Tarangan",
@@ -205,9 +203,11 @@
     {
       "id": "t1",
       "label": "1",
-      "prompt": "Fill in the gaps: North dialect   Coast dialect ɛtaleŋa        he hears         ?               ? jaga           to guard         ?               ? gasírana       she is old       ?               ? daramota       they vomit       ?               ? pɔwna          he is smelly     ?               ? ɛrtɔpa         he washes        ?               ? dabuka         they dream       ?               ? ŋuŋim          it is damp       ?               ?"
+      "prompt": "Fill in the gaps: North dialect Coast dialect ɛtaleŋa he hears ? ? jaga to guard ? ? gasírana she is old ? ? daramota they vomit ? ? pɔwna he is smelly ? ? ɛrtɔpa he washes ? ? dabuka they dream ? ? ŋuŋim it is damp ? ? igɔ́ ŋ he sells ? ?"
     }
   ],
+  "round": "Individual Contest",
+  "problem_number": "4",
   "pdf_url": "https://olimpicos.net/files/iol/IOL_2019_Q1-5.pdf",
   "solution_pdf_url": "https://olimpicos.net/files/iol/IOL_2019_S1-5.pdf"
 }
