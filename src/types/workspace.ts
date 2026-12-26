@@ -1,4 +1,4 @@
-import type { ProblemStatus } from './problem';
+import type { ProblemStatus, RosettaEntry } from './problem';
 
 export type MorphemeCategory =
   | 'root'
@@ -63,6 +63,8 @@ export interface ProblemWorkspaceState {
   scratchpad: string;
   /** User answers to tasks, keyed by task.id */
   taskAnswers: Record<string, string>;
+  /** Optional local override for Rosetta Stone corpus entries (to fix PDF extraction glitches) */
+  rosettaEntriesOverride?: RosettaEntry[];
   /** Last updated timestamp */
   updatedAt: string;
 }

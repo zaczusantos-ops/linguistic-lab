@@ -1,9 +1,11 @@
 import {
+  Check,
   Download,
   FileUp,
   Home,
   PanelLeft,
   PanelRight,
+  Pencil,
 } from 'lucide-react';
 import type { Problem, ProblemStatus } from '../types/problem';
 import { STATUS_META } from '../data/constants';
@@ -14,9 +16,11 @@ interface HeaderProps {
   status: ProblemStatus;
   leftOpen: boolean;
   rightOpen: boolean;
+  rosettaEditMode?: boolean;
   onGoHome: () => void;
   onToggleLeft: () => void;
   onToggleRight: () => void;
+  onToggleRosettaEditMode?: () => void;
   onChangeStatus: (status: ProblemStatus) => void;
   onOpenImport: () => void;
   onExportMarkdown: () => void;
@@ -28,9 +32,11 @@ export function Header({
   status,
   leftOpen,
   rightOpen,
+  rosettaEditMode = false,
   onGoHome,
   onToggleLeft,
   onToggleRight,
+  onToggleRosettaEditMode,
   onChangeStatus,
   onOpenImport,
   onExportMarkdown,
@@ -95,6 +101,31 @@ export function Header({
               </option>
             ))}
           </select>
+        )}
+
+        {view === 'workbench' && activeProblem?.type === 'rosetta' && onToggleRosettaEditMode && (
+          <button
+            type="button"
+            className={`btn ${rosettaEditMode ? 'btn-primary' : ''}`}
+            onClick={onToggleRosettaEditMode}
+            title={
+              rosettaEditMode
+                ? 'Finish editing Rosetta Stone sentences'
+                : 'Edit Rosetta Stone sentences to fix PDF extraction issues'
+            }
+          >
+            {rosettaEditMode ? (
+              <>
+                <Check size={14} strokeWidth={1.5} />
+                Done Editing
+              </>
+            ) : (
+              <>
+                <Pencil size={14} strokeWidth={1.5} />
+                Edit Mode
+              </>
+            )}
+          </button>
         )}
 
         <button

@@ -1,15 +1,22 @@
 import { useMemo, useState } from 'react';
 import {
+  AlignLeft,
   ArrowDownAZ,
+  ArrowDownToLine,
+  ArrowLeftRight,
   ArrowUpAZ,
+  Check,
   Eraser,
   ListOrdered,
+  Plus,
+  RotateCcw,
   Scissors,
   Search,
   Tag,
+  Trash2,
   X,
 } from 'lucide-react';
-import type { RosettaProblem } from '../../types/problem';
+import type { RosettaEntry, RosettaProblem } from '../../types/problem';
 import type {
   MorphemeCategory,
   MorphemeTagRecord,
@@ -28,14 +35,66 @@ type SortMode = 'original' | 'alpha' | 'reverse';
 interface RosettaWorkspaceProps {
   problem: RosettaProblem;
   state: ProblemWorkspaceState;
+  editMode: boolean;
+  onSetEditMode: (next: boolean) => void;
   onUpdateState: (
     updater: (prev: ProblemWorkspaceState) => ProblemWorkspaceState
   ) => void;
 }
 
+function clearCutsForEntries(
+  cuts: Record<string, number[]>,
+  entryIds: string[]
+): Record<string, number[]> {
+  if (entryIds.length === 0) return cuts;
+  const prefixes = entryIds.map((id) => `${id}:`);
+  const next: Record<string, number[]> = {};
+  for (const [k, v] of Object.entries(cuts)) {
+    if (!prefixes.some((p) => k.startsWith(p))) {
+      next[k] = v;
+    }
+  }
+  return next;
+}
+
+function entriesToBulkText(entries: RosettaEntry[]): string {
+  return entries
+    .map((e) =>
+      e.note ? `${e.source} | ${e.target} | ${e.note}` : `${e.source} | ${e.target}`
+    )
+    .join('\n');
+}
+
+function parseBulkTextToEntries(text: string): RosettaEntry[] {
+  const lines = text.split(/\r?\n/);
+  const result: RosettaEntry[] = [];
+  lines.forEach((raw, idx) => {
+    const line = raw.trim();
+    if (!line) return;
+    let parts: string[];
+    if (line.includes('|')) {
+      parts = line.split('|').map((s) => s.trim());
+    } else if (line.includes('\t')) {
+      parts = line.split('\t').map((s) => s.trim());
+    } else {
+      parts = [line, ''];
+    }
+    const entry: RosettaEntry = {
+      id: `ed-${Date.now()}-${idx}`,
+      source: parts[0] || '',
+      target: parts[1] || '',
+    };
+    if (parts[2]) entry.note = parts[2];
+    result.push(entry);
+  });
+  return result;
+}
+
 export function RosettaWorkspace({
   problem,
   state,
+  editMode,
+  onSetEditMode,
   onUpdateState,
 }: RosettaWorkspaceProps) {
   const [sortMode, setSortMode] = useState<SortMode>('original');
@@ -45,6 +104,133 @@ export function RosettaWorkspace({
   );
   const [selectedMorpheme, setSelectedMorpheme] = useState<string | null>(null);
   const [customLabelInput, setCustomLabelInput] = useState('');
+  const [bulkOpen, setBulkOpen] = useState(false);
+  const [bulkText, setBulkText] = useState('');
+
+  const effectiveEntries = state.rosettaEntriesOverride ?? problem.corpus.entries;
+  const hasOverrides = Boolean(state.rosettaEntriesOverride);
+
+  const commitEntries = (
+    nextEntries: RosettaEntry[],
+    invalidateCutIds: string[] = []
+  ) => {
+    onUpdateState((prev) => ({
+      ...prev,
+      rosettaEntriesOverride: nextEntries,
+      cuts: clearCutsForEntries(prev.cuts, invalidateCutIds),
+    }));
+  };
+
+  const handleUpdateEntryField = (
+    entryId: string,
+    field: 'source' | 'target' | 'note',
+    value: string
+  ) => {
+    const next = effectiveEntries.map((entry) => {
+      if (entry.id !== entryId) return entry;
+      if (field === 'note') {
+        return { ...entry, note: value || undefined };
+      }
+      return { ...entry, [field]: value };
+    });
+    commitEntries(next, field === 'source' ? [entryId] : []);
+  };
+
+  const handleSwapEntry = (entryId: string) => {
+    const next = effectiveEntries.map((entry) =>
+      entry.id === entryId
+        ? { ...entry, source: entry.target, target: entry.source }
+        : entry
+    );
+    commitEntries(next, [entryId]);
+  };
+
+  const handleSwapAll = () => {
+    const next = effectiveEntries.map((entry) => ({
+      ...entry,
+      source: entry.target,
+      target: entry.source,
+    }));
+    commitEntries(
+      next,
+      effectiveEntries.map((e) => e.id)
+    );
+  };
+
+  const handleMergeDown = (entryIdx: number) => {
+    if (entryIdx < 0 || entryIdx >= effectiveEntries.length - 1) return;
+    const cur = effectiveEntries[entryIdx];
+    const nxt = effectiveEntries[entryIdx + 1];
+    const mergedSource = [cur.source.trim(), nxt.source.trim()]
+      .filter(Boolean)
+      .join(' ');
+    const mergedTarget = [cur.target.trim(), nxt.target.trim()]
+      .filter(Boolean)
+      .join(' ');
+    const mergedNote = [cur.note?.trim(), nxt.note?.trim()]
+      .filter(Boolean)
+      .join(' · ');
+    const merged: RosettaEntry = {
+      ...cur,
+      source: mergedSource,
+      target: mergedTarget,
+      ...(mergedNote ? { note: mergedNote } : { note: undefined }),
+    };
+    const next = [
+      ...effectiveEntries.slice(0, entryIdx),
+      merged,
+      ...effectiveEntries.slice(entryIdx + 2),
+    ];
+    commitEntries(next, [cur.id, nxt.id]);
+  };
+
+  const handleDeleteEntry = (entryId: string) => {
+    const next = effectiveEntries.filter((e) => e.id !== entryId);
+    commitEntries(next, [entryId]);
+  };
+
+  const handleAddRow = () => {
+    const next: RosettaEntry[] = [
+      ...effectiveEntries,
+      {
+        id: `ed-${Date.now()}-${effectiveEntries.length}`,
+        source: '',
+        target: '',
+      },
+    ];
+    commitEntries(next);
+  };
+
+  const handleOpenBulk = () => {
+    if (!bulkOpen) {
+      setBulkText(entriesToBulkText(effectiveEntries));
+    }
+    setBulkOpen((v) => !v);
+  };
+
+  const handleApplyBulk = () => {
+    const parsed = parseBulkTextToEntries(bulkText);
+    commitEntries(
+      parsed,
+      effectiveEntries.map((e) => e.id)
+    );
+    setBulkOpen(false);
+  };
+
+  const handleResetOriginal = () => {
+    onUpdateState((prev) => {
+      const next: ProblemWorkspaceState = {
+        ...prev,
+        cuts: clearCutsForEntries(
+          prev.cuts,
+          (prev.rosettaEntriesOverride ?? []).map((e) => e.id)
+        ),
+      };
+      delete next.rosettaEntriesOverride;
+      return next;
+    });
+    setBulkOpen(false);
+  };
 
   const handleToggleCut = (wordKey: string, charIndex: number) => {
     onUpdateState((prev) => ({
@@ -109,9 +295,10 @@ export function RosettaWorkspace({
 
   const displayedEntries = useMemo(() => {
     const q = searchQuery.trim().toLowerCase();
-    const indexed = problem.corpus.entries.map((entry, idx) => ({
+    const indexed = effectiveEntries.map((entry, idx) => ({
       entry,
       originalIndex: idx + 1,
+      arrayIndex: idx,
     }));
 
     const filtered = indexed.filter(({ entry }) => {
@@ -121,7 +308,7 @@ export function RosettaWorkspace({
           entry.target.toLowerCase().includes(q);
         if (!matchText) return false;
       }
-      if (categoryFilter !== 'all') {
+      if (!editMode && categoryFilter !== 'all') {
         const lowerSrc = entry.source.toLowerCase();
         const matchingKeys = Object.entries(state.morphemeTags)
           .filter(([, rec]) => rec.category === categoryFilter)
@@ -132,6 +319,10 @@ export function RosettaWorkspace({
       }
       return true;
     });
+
+    if (editMode) {
+      return filtered;
+    }
 
     if (sortMode === 'alpha') {
       return [...filtered].sort((a, b) =>
@@ -144,7 +335,14 @@ export function RosettaWorkspace({
       );
     }
     return filtered;
-  }, [problem.corpus.entries, searchQuery, categoryFilter, sortMode, state.morphemeTags]);
+  }, [
+    effectiveEntries,
+    editMode,
+    searchQuery,
+    categoryFilter,
+    sortMode,
+    state.morphemeTags,
+  ]);
 
   const selectedKey = selectedMorpheme?.toLowerCase() || null;
   const selectedTag = selectedKey ? state.morphemeTags[selectedKey] : undefined;
@@ -158,7 +356,8 @@ export function RosettaWorkspace({
           <span className="toolbar-label">Sort</span>
           <button
             type="button"
-            className={`btn btn-sm ${sortMode === 'original' ? 'btn-active' : ''}`}
+            className={`btn btn-sm ${editMode || sortMode === 'original' ? 'btn-active' : ''}`}
+            disabled={editMode}
             onClick={() => setSortMode('original')}
             title="Restore original corpus order"
           >
@@ -167,18 +366,20 @@ export function RosettaWorkspace({
           </button>
           <button
             type="button"
-            className={`btn btn-sm ${sortMode === 'alpha' ? 'btn-active' : ''}`}
+            className={`btn btn-sm ${!editMode && sortMode === 'alpha' ? 'btn-active' : ''}`}
+            disabled={editMode}
             onClick={() => setSortMode('alpha')}
-            title="Sort alphabetically by target language"
+            title={editMode ? 'Exit Edit Mode to sort corpus' : 'Sort alphabetically by target language'}
           >
             <ArrowDownAZ size={14} strokeWidth={1.5} />
             A–Z
           </button>
           <button
             type="button"
-            className={`btn btn-sm ${sortMode === 'reverse' ? 'btn-active' : ''}`}
+            className={`btn btn-sm ${!editMode && sortMode === 'reverse' ? 'btn-active' : ''}`}
+            disabled={editMode}
             onClick={() => setSortMode('reverse')}
-            title="Reverse alphabetical sort (by suffix / word ending)"
+            title={editMode ? 'Exit Edit Mode to sort corpus' : 'Reverse alphabetical sort (by suffix / word ending)'}
           >
             <ArrowUpAZ size={14} strokeWidth={1.5} />
             Reverse (Suffix)
@@ -208,7 +409,15 @@ export function RosettaWorkspace({
               onChange={(e) => setSearchQuery(e.target.value)}
             />
           </div>
-          {totalCuts > 0 && (
+          {hasOverrides && !editMode && (
+            <span
+              className="tag tag-terracotta"
+              title="This corpus has local corrections saved in your browser"
+            >
+              Edited
+            </span>
+          )}
+          {totalCuts > 0 && !editMode && (
             <button
               type="button"
               className="btn btn-sm btn-ghost"
@@ -222,7 +431,114 @@ export function RosettaWorkspace({
         </div>
       </div>
 
+      {/* Edit Mode Action Bar */}
+      {editMode && (
+        <div className="rosetta-edit-bar">
+          <div className="rosetta-edit-bar-top">
+            <div className="toolbar-group">
+              <span className="tag tag-terracotta">Edit Mode</span>
+              <span style={{ fontSize: 12.5, color: 'var(--ink-secondary)' }}>
+                Fix broken PDF sentences inline. Changes auto-save locally.
+              </span>
+            </div>
+            <div className="toolbar-group">
+              <button
+                type="button"
+                className="btn btn-sm"
+                onClick={handleAddRow}
+                title="Add a blank row to the corpus"
+              >
+                <Plus size={13} strokeWidth={1.5} />
+                Add Row
+              </button>
+              <button
+                type="button"
+                className="btn btn-sm"
+                onClick={handleSwapAll}
+                title="Swap source and translation columns for every row"
+              >
+                <ArrowLeftRight size={13} strokeWidth={1.5} />
+                Swap All
+              </button>
+              <button
+                type="button"
+                className={`btn btn-sm ${bulkOpen ? 'btn-active' : ''}`}
+                onClick={handleOpenBulk}
+                title="Edit or paste all lines at once (source | target | note)"
+              >
+                <AlignLeft size={13} strokeWidth={1.5} />
+                Bulk Edit
+              </button>
+              {hasOverrides && (
+                <button
+                  type="button"
+                  className="btn btn-sm btn-ghost"
+                  onClick={handleResetOriginal}
+                  title="Discard local edits and restore the original corpus"
+                >
+                  <RotateCcw size={13} strokeWidth={1.5} />
+                  Reset to Original
+                </button>
+              )}
+              <button
+                type="button"
+                className="btn btn-sm btn-primary"
+                onClick={() => {
+                  setBulkOpen(false);
+                  onSetEditMode(false);
+                }}
+              >
+                <Check size={13} strokeWidth={1.5} />
+                Done Editing
+              </button>
+            </div>
+          </div>
+
+          {bulkOpen && (
+            <div className="rosetta-bulk-panel">
+              <div style={{ fontSize: 12, color: 'var(--ink-secondary)', marginBottom: 6 }}>
+                One entry per line using <code className="mono">source | target | note</code> (or Tab).
+                Note is optional.
+              </div>
+              <textarea
+                className="field-textarea mono"
+                rows={10}
+                style={{ fontSize: 12.5, lineHeight: 1.5 }}
+                value={bulkText}
+                onChange={(e) => setBulkText(e.target.value)}
+                placeholder="ninakuona | I see you (sg.)"
+              />
+              <div
+                style={{
+                  display: 'flex',
+                  justifyContent: 'flex-end',
+                  gap: 8,
+                  marginTop: 8,
+                }}
+              >
+                <button
+                  type="button"
+                  className="btn btn-sm"
+                  onClick={() => setBulkOpen(false)}
+                >
+                  Cancel
+                </button>
+                <button
+                  type="button"
+                  className="btn btn-sm btn-primary"
+                  onClick={handleApplyBulk}
+                >
+                  <Check size={13} strokeWidth={1.5} />
+                  Apply Bulk Changes
+                </button>
+              </div>
+            </div>
+          )}
+        </div>
+      )}
+
       {/* Category Filter Strip & Usage Hint */}
+      {!editMode && (
       <div className="palette-bar">
         <span className="toolbar-label" style={{ display: 'inline-flex', alignItems: 'center', gap: 4 }}>
           <Scissors size={12} strokeWidth={1.5} />
@@ -270,9 +586,10 @@ export function RosettaWorkspace({
           Hover between letters to cut; click a morpheme to tag &amp; propagate.
         </span>
       </div>
+      )}
 
       {/* Active Morpheme Tagging Bar */}
-      {selectedMorpheme && selectedKey && (
+      {!editMode && selectedMorpheme && selectedKey && (
         <div className="selection-popover-bar">
           <div className="toolbar-group">
             <Tag size={14} strokeWidth={1.5} color="var(--accent-terracotta)" />
@@ -364,19 +681,108 @@ export function RosettaWorkspace({
         <thead>
           <tr>
             <th style={{ width: 46 }}>#</th>
-            <th style={{ width: '52%' }}>{problem.corpus.sourceLabel}</th>
+            <th style={{ width: editMode ? '42%' : '52%' }}>
+              {problem.corpus.sourceLabel}
+            </th>
             <th>{problem.corpus.targetLabel}</th>
+            {editMode && <th style={{ width: 112 }}>Actions</th>}
           </tr>
         </thead>
         <tbody>
           {displayedEntries.length === 0 ? (
             <tr>
-              <td colSpan={3}>
+              <td colSpan={editMode ? 4 : 3}>
                 <div className="empty-state">
-                  No corpus items match the active filter.
+                  {editMode
+                    ? 'No rows yet. Click "Add Row" above to insert a sentence.'
+                    : 'No corpus items match the active filter.'}
                 </div>
               </td>
             </tr>
+          ) : editMode ? (
+            displayedEntries.map(({ entry, originalIndex, arrayIndex }) => {
+              const isLast = arrayIndex >= effectiveEntries.length - 1;
+              const isFiltered = searchQuery.trim().length > 0;
+              return (
+                <tr key={entry.id} className="rosetta-edit-row">
+                  <td className="corpus-index">{originalIndex}</td>
+                  <td>
+                    <input
+                      type="text"
+                      className="field-input mono"
+                      style={{ fontSize: 13.5 }}
+                      value={entry.source}
+                      placeholder="Source phrase..."
+                      onChange={(e) =>
+                        handleUpdateEntryField(entry.id, 'source', e.target.value)
+                      }
+                    />
+                  </td>
+                  <td>
+                    <div style={{ display: 'flex', flexDirection: 'column', gap: 5 }}>
+                      <input
+                        type="text"
+                        className="field-input serif"
+                        style={{ fontSize: 14.5 }}
+                        value={entry.target}
+                        placeholder="Translation..."
+                        onChange={(e) =>
+                          handleUpdateEntryField(entry.id, 'target', e.target.value)
+                        }
+                      />
+                      <input
+                        type="text"
+                        className="field-input"
+                        style={{ fontSize: 11.5, padding: '3px 7px', color: 'var(--ink-secondary)' }}
+                        value={entry.note || ''}
+                        placeholder="Optional note..."
+                        onChange={(e) =>
+                          handleUpdateEntryField(entry.id, 'note', e.target.value)
+                        }
+                      />
+                    </div>
+                  </td>
+                  <td>
+                    <div style={{ display: 'flex', alignItems: 'center', gap: 4 }}>
+                      <button
+                        type="button"
+                        className="btn btn-sm btn-icon btn-ghost"
+                        onClick={() => handleSwapEntry(entry.id)}
+                        title="Swap source and translation for this row"
+                        aria-label="Swap row columns"
+                      >
+                        <ArrowLeftRight size={13} strokeWidth={1.5} />
+                      </button>
+                      <button
+                        type="button"
+                        className="btn btn-sm btn-icon btn-ghost"
+                        disabled={isLast || isFiltered}
+                        onClick={() => handleMergeDown(arrayIndex)}
+                        title={
+                          isFiltered
+                            ? 'Clear filter to merge adjacent rows'
+                            : isLast
+                              ? 'Last row'
+                              : 'Merge with the row below'
+                        }
+                        aria-label="Merge row with row below"
+                      >
+                        <ArrowDownToLine size={13} strokeWidth={1.5} />
+                      </button>
+                      <button
+                        type="button"
+                        className="btn btn-sm btn-icon btn-ghost"
+                        onClick={() => handleDeleteEntry(entry.id)}
+                        title="Delete this row"
+                        aria-label="Delete row"
+                      >
+                        <Trash2 size={13} strokeWidth={1.5} />
+                      </button>
+                    </div>
+                  </td>
+                </tr>
+              );
+            })
           ) : (
             displayedEntries.map(({ entry, originalIndex }) => {
               const words = entry.source.split(/\s+/).filter(Boolean);

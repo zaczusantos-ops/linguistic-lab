@@ -737,6 +737,33 @@ textarea:focus-visible {
   border-radius: var(--radius-sm);
 }
 
+.rosetta-edit-bar {
+  margin-bottom: 14px;
+  padding: 10px 12px;
+  background: var(--bg-white);
+  border: 1px solid var(--ink-primary);
+  border-left: 3px solid var(--accent-terracotta);
+  border-radius: var(--radius-sm);
+}
+
+.rosetta-edit-bar-top {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+}
+
+.rosetta-bulk-panel {
+  margin-top: 10px;
+  padding-top: 10px;
+  border-top: 1px solid var(--border-hairline);
+}
+
+.rosetta-edit-row td {
+  vertical-align: top;
+}
+
 /* ==================== Kibuzi Mode ==================== */
 
 .kibuzi-board {

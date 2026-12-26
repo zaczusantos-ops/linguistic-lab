@@ -48,8 +48,14 @@ export function RightPanel({ problem, state, onUpdateState }: RightPanelProps) {
   >('formula');
 
   const glossaryRows = useMemo(
-    () => buildGlossaryRows(problem, state.cuts, state.morphemeTags),
-    [problem, state.cuts, state.morphemeTags]
+    () =>
+      buildGlossaryRows(
+        problem,
+        state.cuts,
+        state.morphemeTags,
+        state.rosettaEntriesOverride
+      ),
+    [problem, state.cuts, state.morphemeTags, state.rosettaEntriesOverride]
   );
 
   const handleInsertIpa = (symbol: string) => {

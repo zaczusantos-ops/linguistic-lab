@@ -21,11 +21,12 @@ export function exportWorkspaceToMarkdown(
 
   // Segmented corpus (for Rosetta)
   if (problem.type === 'rosetta') {
+    const rosettaEntries = state.rosettaEntriesOverride ?? problem.corpus.entries;
     lines.push('## Segmented Corpus');
     lines.push('');
     lines.push(`| # | ${problem.corpus.sourceLabel} | ${problem.corpus.targetLabel} |`);
     lines.push('| --- | --- | --- |');
-    problem.corpus.entries.forEach((entry, idx) => {
+    rosettaEntries.forEach((entry, idx) => {
       const words = entry.source.split(/\s+/).filter(Boolean);
       const segmented = words
         .map((w, wi) =>
@@ -97,7 +98,12 @@ export function exportWorkspaceToMarkdown(
   }
 
   // Glossary
-  const glossary = buildGlossaryRows(problem, state.cuts, state.morphemeTags);
+  const glossary = buildGlossaryRows(
+    problem,
+    state.cuts,
+    state.morphemeTags,
+    state.rosettaEntriesOverride
+  );
   if (glossary.length > 0) {
     lines.push('## Glossary');
     lines.push('');

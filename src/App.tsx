@@ -37,6 +37,7 @@ export function App() {
   const [leftOpen, setLeftOpen] = useState(true);
   const [rightOpen, setRightOpen] = useState(true);
   const [importOpen, setImportOpen] = useState(false);
+  const [rosettaEditMode, setRosettaEditMode] = useState(false);
 
   const lastProblemEntry = useMemo(
     () => allCatalogEntries.find((e) => e.id === activeProblemId) || null,
@@ -45,11 +46,13 @@ export function App() {
 
   const handleSelectProblem = (id: string) => {
     setActiveProblemId(id);
+    setRosettaEditMode(false);
     setView('workbench');
   };
 
   const handleImportProblem = (problem: Problem) => {
     addCustomProblem(problem);
+    setRosettaEditMode(false);
     setView('workbench');
   };
 
@@ -67,9 +70,14 @@ export function App() {
         status={activeState.status}
         leftOpen={leftOpen}
         rightOpen={rightOpen}
-        onGoHome={() => setView('home')}
+        rosettaEditMode={rosettaEditMode}
+        onGoHome={() => {
+          setRosettaEditMode(false);
+          setView('home');
+        }}
         onToggleLeft={() => setLeftOpen((v) => !v)}
         onToggleRight={() => setRightOpen((v) => !v)}
+        onToggleRosettaEditMode={() => setRosettaEditMode((v) => !v)}
         onChangeStatus={setProblemStatus}
         onOpenImport={() => setImportOpen(true)}
         onExportMarkdown={handleExportMarkdown}
@@ -157,6 +165,8 @@ export function App() {
                     <RosettaWorkspace
                       problem={activeProblem}
                       state={activeState}
+                      editMode={rosettaEditMode}
+                      onSetEditMode={setRosettaEditMode}
                       onUpdateState={updateActiveState}
                     />
                   )}

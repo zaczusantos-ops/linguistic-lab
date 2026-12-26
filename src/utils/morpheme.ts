@@ -1,4 +1,4 @@
-import type { Problem } from '../types/problem';
+import type { Problem, RosettaEntry } from '../types/problem';
 import type { MorphemeCategory, MorphemeTagRecord } from '../types/workspace';
 
 export interface MorphemeSegment {
@@ -133,7 +133,8 @@ export interface GlossaryRow {
 export function buildGlossaryRows(
   problem: Problem,
   cuts: Record<string, number[]>,
-  morphemeTags: Record<string, MorphemeTagRecord>
+  morphemeTags: Record<string, MorphemeTagRecord>,
+  rosettaEntriesOverride?: RosettaEntry[]
 ): GlossaryRow[] {
   const counts: Record<string, number> = {};
   for (const key of Object.keys(morphemeTags)) {
@@ -142,7 +143,8 @@ export function buildGlossaryRows(
 
   const textsToScan: Array<{ key: string; text: string }> = [];
   if (problem.type === 'rosetta') {
-    for (const entry of problem.corpus.entries) {
+    const entries = rosettaEntriesOverride ?? problem.corpus.entries;
+    for (const entry of entries) {
       const words = entry.source.split(/\s+/).filter(Boolean);
       words.forEach((w, wi) => {
         textsToScan.push({ key: `${entry.id}:${wi}`, text: w });
