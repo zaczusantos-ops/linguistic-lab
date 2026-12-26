@@ -1,0 +1,303 @@
+{
+  "id": "naclo-2018-round-202-17-better-left-unsaid",
+  "title": "Better Left Unsaid",
+  "olympiad": "NACLO",
+  "year": 2018,
+  "language": "Better Left Unsaid",
+  "type": "rosetta",
+  "difficulty": "Intermediate",
+  "source_url": "https://olimpicos.net/naclo/#2018",
+  "round": "Problems",
+  "problem_number": "17",
+  "intro": "The following mini puzzles deal with five different languages from four different continents. They also deal with various sounds from world languages. In linguistics, sounds are grouped together based on some of their properties. For example, the following chart shows some linguistic sounds: Alveolar                          n                       d                        t                      s So, for example, n, d, t, and s are all alveolar sounds, while b, d, and g are all voiced stops. (The meanings of these linguistic terms are not relevant for this problem). For this problem, there are five types of sounds that are especially relevant. These are listed in the chart be- low, along with the sounds used in this problem that fall into each category: Voiceless Consonants p, t, k, f, s, š, h, q, č Q1. Indonesian, spoken by roughly 200 million people, is the official language of Indonesia. Below are some Indonesian words with their English translations. Fill in the blanks from the chart. Indonesian           English                     Indonesian                  English              Indonesian              English",
+  "corpus": {
+    "sourceLabel": "Better Left Unsaid",
+    "targetLabel": "English / Gloss",
+    "entries": [
+      {
+        "id": "r-1",
+        "source": "Nasal",
+        "target": "Voiced stop"
+      },
+      {
+        "id": "r-2",
+        "source": "Voiceless stop",
+        "target": "Voiceless fricative"
+      },
+      {
+        "id": "r-3",
+        "source": "Bilabial",
+        "target": "m"
+      },
+      {
+        "id": "r-4",
+        "source": "b",
+        "target": "p"
+      },
+      {
+        "id": "r-5",
+        "source": "Labiodental",
+        "target": "f"
+      },
+      {
+        "id": "r-6",
+        "source": "Postalveolar",
+        "target": "š"
+      },
+      {
+        "id": "r-7",
+        "source": "Velar",
+        "target": "ŋ"
+      },
+      {
+        "id": "r-8",
+        "source": "g",
+        "target": "k"
+      },
+      {
+        "id": "r-9",
+        "source": "Category",
+        "target": "Sounds in the Category"
+      },
+      {
+        "id": "r-10",
+        "source": "Vowels",
+        "target": "a, e, i, o, u"
+      },
+      {
+        "id": "r-11",
+        "source": "Consonants",
+        "target": "m, n, ŋ, b, d, g, j, r, l, ǰ, w, y, p, t, k, f, s, ʃ, h, q, č"
+      },
+      {
+        "id": "r-12",
+        "source": "Nasals",
+        "target": "m, n, ŋ"
+      },
+      {
+        "id": "r-13",
+        "source": "Voiced Consonants",
+        "target": "b, d, g, j, r, l, ǰ, w, y, m, n, ŋ"
+      },
+      {
+        "id": "r-14",
+        "source": "a.",
+        "target": "b."
+      },
+      {
+        "id": "r-15",
+        "source": "Mandar",
+        "target": "English"
+      },
+      {
+        "id": "r-16",
+        "source": "Mandar",
+        "target": "English"
+      },
+      {
+        "id": "r-17",
+        "source": "mambatta",
+        "target": "to split"
+      },
+      {
+        "id": "r-18",
+        "source": "mattunu",
+        "target": "to burn"
+      },
+      {
+        "id": "r-19",
+        "source": "dibatta",
+        "target": "to be split"
+      },
+      {
+        "id": "r-20",
+        "source": "ditunu",
+        "target": "to be burnt"
+      },
+      {
+        "id": "r-21",
+        "source": "mandeŋŋeq",
+        "target": "to carry on the back"
+      },
+      {
+        "id": "r-22",
+        "source": "massiraq",
+        "target": "to tie"
+      },
+      {
+        "id": "r-23",
+        "source": "dideŋŋeq",
+        "target": "to be carried on the back"
+      },
+      {
+        "id": "r-24",
+        "source": "disiraq",
+        "target": "to be tied"
+      },
+      {
+        "id": "r-25",
+        "source": "maŋidaŋ",
+        "target": "to crave"
+      },
+      {
+        "id": "r-26",
+        "source": "(c)",
+        "target": "to throw"
+      },
+      {
+        "id": "r-27",
+        "source": "diidaŋ",
+        "target": "to be craved"
+      },
+      {
+        "id": "r-28",
+        "source": "ditimbe",
+        "target": "to be thrown"
+      },
+      {
+        "id": "r-29",
+        "source": "mappasuŋ",
+        "target": "to send out"
+      },
+      {
+        "id": "r-30",
+        "source": "(d)",
+        "target": "to feed"
+      },
+      {
+        "id": "r-31",
+        "source": "dipasuŋ",
+        "target": "to be sent out"
+      },
+      {
+        "id": "r-32",
+        "source": "dipande",
+        "target": "to be fed"
+      },
+      {
+        "id": "r-33",
+        "source": "c.",
+        "target": "d."
+      },
+      {
+        "id": "r-34",
+        "source": "Quechua",
+        "target": "English"
+      },
+      {
+        "id": "r-35",
+        "source": "Quechua",
+        "target": "English"
+      },
+      {
+        "id": "r-36",
+        "source": "kam",
+        "target": "you"
+      },
+      {
+        "id": "r-37",
+        "source": "sinik",
+        "target": "porcupine"
+      },
+      {
+        "id": "r-38",
+        "source": "kamba",
+        "target": "yours"
+      },
+      {
+        "id": "r-39",
+        "source": "sinikpa",
+        "target": "porcupine’s"
+      },
+      {
+        "id": "r-40",
+        "source": "atam",
+        "target": "frog"
+      },
+      {
+        "id": "r-41",
+        "source": "čilispa",
+        "target": "streamless region’s"
+      },
+      {
+        "id": "r-42",
+        "source": "atambi",
+        "target": "in the frog"
+      },
+      {
+        "id": "r-43",
+        "source": "čilis",
+        "target": "streamless region"
+      },
+      {
+        "id": "r-44",
+        "source": "hatum",
+        "target": "the big one"
+      },
+      {
+        "id": "r-45",
+        "source": "sača",
+        "target": "jungle"
+      },
+      {
+        "id": "r-46",
+        "source": "(e)",
+        "target": "the big one’s"
+      },
+      {
+        "id": "r-47",
+        "source": "sačapi",
+        "target": "in the jungle"
+      },
+      {
+        "id": "r-48",
+        "source": "(f)",
+        "target": "in the big one"
+      },
+      {
+        "id": "r-49",
+        "source": "punǰa",
+        "target": "day"
+      },
+      {
+        "id": "r-50",
+        "source": "punǰapi",
+        "target": "in the daytime"
+      },
+      {
+        "id": "r-51",
+        "source": "e.",
+        "target": "f."
+      },
+      {
+        "id": "r-52",
+        "source": "Zoque",
+        "target": "English"
+      },
+      {
+        "id": "r-53",
+        "source": "Zoque",
+        "target": "English"
+      },
+      {
+        "id": "r-54",
+        "source": "burru",
+        "target": "burro"
+      },
+      {
+        "id": "r-55",
+        "source": "flawta",
+        "target": "harmonica"
+      }
+    ]
+  },
+  "tasks": [
+    {
+      "id": "t1",
+      "label": "1",
+      "prompt": "Solve the tasks in the Official Problem PDF and record your rules and translations here."
+    }
+  ],
+  "pdf_url": "https://olimpicos.net/files/naclo/NACLO_2018_2_Q17.pdf",
+  "solution_pdf_url": "https://olimpicos.net/files/naclo/NACLO_2018_2_S17.pdf"
+}

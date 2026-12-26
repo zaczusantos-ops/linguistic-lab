@@ -1,0 +1,80 @@
+{
+  "id": "naclo-2014-round-201-2-maori-loanwords",
+  "title": "Māori Loanwords",
+  "olympiad": "NACLO",
+  "year": 2014,
+  "language": "Māori Loanwords",
+  "type": "kibuzi",
+  "difficulty": "Intermediate",
+  "source_url": "https://olimpicos.net/naclo/#2014",
+  "round": "Problems",
+  "problem_number": "2",
+  "intro": "The Māori language, or “te reo Māori”, is the language of the Māori, the indigenous people of New Zealand. It is one of the official languages of New Zealand, along with English and New Zealand Sign Language, and over several centuries it has borrowed many English words. These words are often adapted to better fit the sounds of the Māori language. B1. Below are 20 Māori words that have been adapted from English words. Note that Māori uses a line over vowels to mark them as long. Can you match each word below to the picture that illustrates it? B2. Many English loanwords in Māori deal with introduced Western professions and titles. To what English words do the following Māori words correspond? hekeretari pirinihehe pirihimana tiati",
+  "corpus": {
+    "sourceLabel": "Māori Loanwords",
+    "targetLabel": "Translations (Scrambled)",
+    "sourceItems": [
+      {
+        "id": "s-1",
+        "text": "hāma             6.   māti                11.     raina              16.     tīhi"
+      },
+      {
+        "id": "s-2",
+        "text": "hāpa             7.   paipa               12.    taraka              17.    tūru"
+      },
+      {
+        "id": "s-3",
+        "text": "hū              8.   piriti              13.   terewhono            18.    wāna"
+      },
+      {
+        "id": "s-4",
+        "text": "hūtu             9.   pūnu                14.      tiā               19.   whurutu"
+      },
+      {
+        "id": "s-5",
+        "text": "iniki           10.   pūtu                15.     tiaka              20.    wūru"
+      }
+    ],
+    "targetItems": [
+      {
+        "id": "t-1",
+        "label": "B",
+        "text": "Māori Loanwords (1/2) [15 points]"
+      },
+      {
+        "id": "t-2",
+        "label": "A",
+        "text": "B.                  C.                     D.                      E."
+      },
+      {
+        "id": "t-3",
+        "label": "F",
+        "text": "G.                  H.                     I.                      J."
+      },
+      {
+        "id": "t-4",
+        "label": "K",
+        "text": "L.                  M.                     N.                      O."
+      },
+      {
+        "id": "t-5",
+        "label": "P",
+        "text": "Q.                  R.                     S.                      T."
+      },
+      {
+        "id": "t-6",
+        "label": "B",
+        "text": "Māori Loanwords (2/2)"
+      }
+    ]
+  },
+  "tasks": [
+    {
+      "id": "t1",
+      "label": "1",
+      "prompt": "Solve the tasks in the Official Problem PDF and record your rules and translations here."
+    }
+  ],
+  "pdf_url": "https://olimpicos.net/files/naclo/NACLO_2014_1_Q2.pdf",
+  "solution_pdf_url": "https://olimpicos.net/files/naclo/NACLO_2014_1_S2.pdf"
+}

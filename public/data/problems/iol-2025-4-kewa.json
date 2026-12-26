@@ -1,0 +1,158 @@
+{
+  "id": "iol-2025-4-kewa",
+  "title": "Kewa",
+  "olympiad": "IOL",
+  "year": 2025,
+  "language": "Kewa",
+  "type": "rosetta",
+  "difficulty": "Olympiad",
+  "source_url": "https://olimpicos.net/iol/#2025",
+  "round": "Individual Contest",
+  "problem_number": "4",
+  "intro": "Problem 4 (20 points). Here are some phrases in Kewa and their English translations:",
+  "corpus": {
+    "sourceLabel": "Kewa",
+    "targetLabel": "Notes",
+    "entries": [
+      {
+        "id": "r-1",
+        "source": "repena-ini           coals of a fire               8.   ki-komaa      whole arm",
+        "target": ""
+      },
+      {
+        "id": "r-2",
+        "source": "mena-iri             tough grass                   9.   repena-agaa   headlights",
+        "target": ""
+      },
+      {
+        "id": "r-3",
+        "source": "ora adaa poripu      tempest                      10.   orada dia     it is not true",
+        "target": ""
+      },
+      {
+        "id": "r-4",
+        "source": "mena-irikai          animals                      11.   yagaa-iri     beard, whiskers (of an animal)",
+        "target": ""
+      },
+      {
+        "id": "r-5",
+        "source": "naakina ini-agaa     boy’s face                   12.   repena ene    swelling on a tree",
+        "target": ""
+      },
+      {
+        "id": "r-6",
+        "source": "adaa ki              middle finger                13.   adaa-agaa     mother tongue, Kewa language",
+        "target": ""
+      },
+      {
+        "id": "r-7",
+        "source": "yaa-apaa             bird’s egg                   14.   balina aga    maize",
+        "target": ""
+      }
+    ]
+  },
+  "tasks": [
+    {
+      "id": "t1",
+      "label": "a",
+      "prompt": "Match the Kewa words and phrases below (15–39) with their translations (A–Y)."
+    },
+    {
+      "id": "t2",
+      "label": "15",
+      "prompt": "ada-mena       20.   ini apaa          25.   mena-ki        30.   ora-agaa         35.   repena-uni"
+    },
+    {
+      "id": "t3",
+      "label": "16",
+      "prompt": "adaa naaki     21.   ki-ene            26.   mena-yagaa     31.   poripu-agaa      36.   suku"
+    },
+    {
+      "id": "t4",
+      "label": "17",
+      "prompt": "aga-ini        22.   komaa             27.   nina irikai    32.   poripu           37.   uni nala"
+    },
+    {
+      "id": "t5",
+      "label": "18",
+      "prompt": "agaa nala      23.   mena uni          28.   nogona ki      33.   repena suku      38.   yaa-ada"
+    },
+    {
+      "id": "t6",
+      "label": "19",
+      "prompt": "balina agaa    24.   mena-ada          29.   ora pamoagae   34.   repena-boke      39.   yaa-agaa"
+    },
+    {
+      "id": "t7",
+      "label": "A",
+      "prompt": "pig thigh                H. upper arm                O. eyeball                 V. girl’s hand"
+    },
+    {
+      "id": "t8",
+      "label": "B",
+      "prompt": "bird’s beak               I. pig bone                P. very old woman          W. English language"
+    },
+    {
+      "id": "t9",
+      "label": "C",
+      "prompt": "my dog                    J. sticks                  Q. pig’s jawbone           X. shiny thing"
+    },
+    {
+      "id": "t10",
+      "label": "D",
+      "prompt": "domesticated pig         K. truth                    R. bird’s nest             Y. joint of the arm"
+    },
+    {
+      "id": "t11",
+      "label": "E",
+      "prompt": "hole in a tree           L. toothache                S. bone ache"
+    },
+    {
+      "id": "t12",
+      "label": "F",
+      "prompt": "wind                     M. bright flames            T. pandanus nut"
+    },
+    {
+      "id": "t13",
+      "label": "G",
+      "prompt": "pig sty                  N. big boy                  U. gossip"
+    },
+    {
+      "id": "t14",
+      "label": "b",
+      "prompt": "Translate to English, giving multiple trans-        (c) Translate to Kewa: lations only where necessary:                            47. white man"
+    },
+    {
+      "id": "t15",
+      "label": "40",
+      "prompt": "repena                                             48. bone"
+    },
+    {
+      "id": "t16",
+      "label": "41",
+      "prompt": "agaa                                               49. seed of a tree"
+    },
+    {
+      "id": "t17",
+      "label": "42",
+      "prompt": "iri                                                50. hole"
+    },
+    {
+      "id": "t18",
+      "label": "43",
+      "prompt": "yagaa                                              51. very big"
+    },
+    {
+      "id": "t19",
+      "label": "44",
+      "prompt": "nida dia                                           52. pandanus"
+    },
+    {
+      "id": "t20",
+      "label": "45",
+      "prompt": "yaa-iri                                            53. old woman’s eye"
+    }
+  ],
+  "pdf_url": "https://olimpicos.net/files/iol/IOL_2025_Q1-5.pdf",
+  "solution_pdf_url": "https://olimpicos.net/files/iol/IOL_2025_S1-5.pdf"
+}

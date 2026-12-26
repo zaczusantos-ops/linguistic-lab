@@ -1,0 +1,68 @@
+{
+  "id": "iol-2022-4-arabana",
+  "title": "Arabana",
+  "olympiad": "IOL",
+  "year": 2022,
+  "language": "Arabana",
+  "type": "rosetta",
+  "difficulty": "Olympiad",
+  "source_url": "https://olimpicos.net/iol/#2022",
+  "round": "Individual Contest",
+  "problem_number": "4",
+  "intro": "Problem 4 (20 points). Here are the family trees of two families of Arabana speakers. In these trees, siblings are arranged from oldest to youngest going from left to right:\n\n△ ⃝ △ ⃝ △ ⃝ △ ⃝ △ ⃝ △ ⃝",
+  "corpus": {
+    "sourceLabel": "Arabana",
+    "targetLabel": "English / Gloss",
+    "entries": [
+      {
+        "id": "r-1",
+        "source": "21",
+        "target": "△ = man"
+      },
+      {
+        "id": "r-2",
+        "source": "24",
+        "target": "\u0013\u0010"
+      },
+      {
+        "id": "r-3",
+        "source": "17",
+        "target": "= son/daughter"
+      },
+      {
+        "id": "r-4",
+        "source": "G anthunha lhuka.”",
+        "target": "P: “H anthunha nhupa."
+      },
+      {
+        "id": "r-5",
+        "source": "F: “A anthunha nhupa.”",
+        "target": "I anthunha . . . . . . . . . (vii)."
+      },
+      {
+        "id": "r-6",
+        "source": "G: “C anthunha wardu.",
+        "target": "V anthunha lhuka.”"
+      },
+      {
+        "id": "r-7",
+        "source": "E anthunha wardu.”",
+        "target": "R: “H anthunha thanti.”"
+      }
+    ]
+  },
+  "tasks": [
+    {
+      "id": "t1",
+      "label": "a",
+      "prompt": "Match the family members A–X with their positions (1–24) on the family trees."
+    },
+    {
+      "id": "t2",
+      "label": "b",
+      "prompt": "Fill in the blanks (i–ix). △ !    Arabana belongs to the Pama–Nyungan family. It is spoken by approx. 15 people in the state of South Australia. In this problem, each person is referred to with a single letter for convenience, but examples of Arabana names include Wanga-mirri ‘many mornings’, Palku-nguyu-thangkayiwanha ‘one bank of cloud sitting down temporarily’ and Kutha-kiRanangkarda ‘water ever flowing’. dnh, lh, ng, nh, ny, R, rd, rr, th, ty, w and y are consonants.                 —Tom McC"
+    }
+  ],
+  "pdf_url": "https://olimpicos.net/files/iol/IOL_2022_Q1-5.pdf",
+  "solution_pdf_url": "https://olimpicos.net/files/iol/IOL_2022_S1-5.pdf"
+}

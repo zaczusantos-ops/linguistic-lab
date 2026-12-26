@@ -1,0 +1,143 @@
+{
+  "id": "naclo-2020-round-202-17-cut-to-the-chase",
+  "title": "Cut to the Chase",
+  "olympiad": "NACLO",
+  "year": 2020,
+  "language": "Cut to the Chase",
+  "type": "kibuzi",
+  "difficulty": "Intermediate",
+  "source_url": "https://olimpicos.net/naclo/#2020",
+  "round": "Problems",
+  "problem_number": "17",
+  "intro": "One way for computers to understand language is to form structures that show how words in a sentence relate to each other. Unification Grammar is one way to build such structures. The structures of words are combined to make the structures of sentences. Here are the structures for the words she, her, I, me, chases, and chase in Unification Grammar: You can do this problem without knowing words like CASE, NUM(ber), PERS(on), SUBJECT, and OBJECT. In fact, if you know what these words mean, be careful because linguists define them in a special way. Howev- er, the words actor and undergoer are important to this problem; the actor does something, and something happens to the undergoer. How to make a sentence with Unification Grammar Unify (combine) the structures for nouns with the SUBJECT and OBJECT structures of verbs. Visually, this works by placing the structures for the words being unified on top of each other. Unification only works when all of the information is compatible. For example, on the left at the top of the next page, you can see",
+  "corpus": {
+    "sourceLabel": "Cut to the Chase",
+    "targetLabel": "Translations (Scrambled)",
+    "sourceItems": [
+      {
+        "id": "s-1",
+        "text": "áa-"
+      },
+      {
+        "id": "s-2",
+        "text": "á-"
+      },
+      {
+        "id": "s-3",
+        "text": "é-"
+      },
+      {
+        "id": "s-4",
+        "text": "*none*"
+      },
+      {
+        "id": "s-5",
+        "text": "-okí"
+      },
+      {
+        "id": "s-6",
+        "text": "ɔlmʊraní"
+      },
+      {
+        "id": "s-7",
+        "text": "ɔlmʊráni"
+      }
+    ],
+    "targetItems": [
+      {
+        "id": "t-1",
+        "label": "Q",
+        "text": "Cut to the Chase (1/6) [10 Points]"
+      },
+      {
+        "id": "t-2",
+        "label": "Q",
+        "text": "Cut to the Chase (2/6)"
+      },
+      {
+        "id": "t-3",
+        "label": "Q",
+        "text": "Cut to the Chase (3/6)"
+      },
+      {
+        "id": "t-4",
+        "label": "Q",
+        "text": "Cut to the Chase (4/6)"
+      },
+      {
+        "id": "t-5",
+        "label": "Q",
+        "text": "Cut to the Chase (5/6)"
+      },
+      {
+        "id": "t-6",
+        "label": "A",
+        "text": "ádúŋ ɔlmʊraní ɔlcɛtá"
+      },
+      {
+        "id": "t-7",
+        "label": "B",
+        "text": "ádúŋokí ɔlmʊráni ɔlcɛtá"
+      },
+      {
+        "id": "t-8",
+        "label": "C",
+        "text": "ádúŋ ɔlmʊráni"
+      },
+      {
+        "id": "t-9",
+        "label": "D",
+        "text": "áaduŋokí ɔlmʊráni"
+      },
+      {
+        "id": "t-10",
+        "label": "E",
+        "text": "áaduŋokí ɔlcɛtá"
+      },
+      {
+        "id": "t-11",
+        "label": "F",
+        "text": "áadúŋ ɔlmʊráni"
+      },
+      {
+        "id": "t-12",
+        "label": "G",
+        "text": "áadúŋ ɔlmʊraní"
+      },
+      {
+        "id": "t-13",
+        "label": "H",
+        "text": "édúŋ ɔlmʊraní ɔlcɛtá"
+      },
+      {
+        "id": "t-14",
+        "label": "I",
+        "text": "édúŋokí ɔlmʊráni ɔlcɛtá"
+      },
+      {
+        "id": "t-15",
+        "label": "J",
+        "text": "édúŋokí ɔlmʊraní"
+      },
+      {
+        "id": "t-16",
+        "label": "K",
+        "text": "édúŋ ɔlmʊráni"
+      },
+      {
+        "id": "t-17",
+        "label": "Q",
+        "text": "Cut to the Chase (6/6)"
+      }
+    ]
+  },
+  "tasks": [
+    {
+      "id": "t1",
+      "label": "1",
+      "prompt": "Solve the tasks in the Official Problem PDF and record your rules and translations here."
+    }
+  ],
+  "pdf_url": "https://olimpicos.net/files/naclo/NACLO_2020_2_Q17.pdf",
+  "solution_pdf_url": "https://olimpicos.net/files/naclo/NACLO_2020_2_S17.pdf"
+}

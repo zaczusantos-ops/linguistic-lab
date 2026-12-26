@@ -1,0 +1,183 @@
+{
+  "id": "naclo-2021-round-202-18-glove-compartment",
+  "title": "GloVe Compartment",
+  "olympiad": "NACLO",
+  "year": 2021,
+  "language": "GloVe Compartment",
+  "type": "rosetta",
+  "difficulty": "Intermediate",
+  "source_url": "https://olimpicos.net/naclo/#2021",
+  "round": "Problems",
+  "problem_number": "18",
+  "intro": "How can we represent the meaning of a word in a way that computers can understand? A popular solution is to represent each word as a vector (a list of numbers). For instance, the word dog might be represented as [0.7, 1.9, -4.3, 5.6, 0.0, -0.5]. Computers are great at processing numbers, so vectors are a very computer- friendly way to represent information. How do we decide which numbers should go in the vector for a given word? One popular approach was described by the linguist John Firth in 1957: “You shall know a word by the company it keeps.” That is, the vector for a given word is meant to encode which other words tend to occur near this word. One successful recent approach that builds on this idea is GloVe (Global Vectors for word representation), in which the vectors encode differences between words in terms of the other words that occur near them. For example, suppose we were trying to understand what the words cake and cakes mean. The word birthday appears near both of these words, so it is not helpful in distinguishing them. However, if we look at the words is and are, we would see that is appears more often near cake than near cakes, while are appears",
+  "corpus": {
+    "sourceLabel": "GloVe Compartment",
+    "targetLabel": "English / Gloss",
+    "entries": [
+      {
+        "id": "r-1",
+        "source": "1. [0.5, 0.9, 0.2, 0.4]",
+        "target": "A. girl"
+      },
+      {
+        "id": "r-2",
+        "source": "2. [0.5, 0.7, 0.4, 0.1]",
+        "target": "B. queen"
+      },
+      {
+        "id": "r-3",
+        "source": "3. [0.5, 0.9, 0.3, -0.5]",
+        "target": "C. prince"
+      },
+      {
+        "id": "r-4",
+        "source": "4. [0.5, 0.7, 0.2, 1.1]",
+        "target": "D. boy"
+      },
+      {
+        "id": "r-5",
+        "source": "5. [0.5, 0.8, 0.9, 1.3]",
+        "target": "E. father"
+      },
+      {
+        "id": "r-6",
+        "source": "6. [0.5, 0.8, 0.9, 0.5]",
+        "target": "F. mother"
+      },
+      {
+        "id": "r-7",
+        "source": "7. [0.5, 0.8, 0.7, 1.5]",
+        "target": "G. person"
+      },
+      {
+        "id": "r-8",
+        "source": "8. [0.5, 0.8, 0.8, 1.4]",
+        "target": "H. king"
+      },
+      {
+        "id": "r-9",
+        "source": "9. [0.5, 0.9, 0.1, -0.3]",
+        "target": "I. ruler"
+      },
+      {
+        "id": "r-10",
+        "source": "10. [0.5, 0.8, 0.7, 0.7]",
+        "target": "J. princess"
+      },
+      {
+        "id": "r-11",
+        "source": "11. [0.5, 0.7, 0.4, 0.9]",
+        "target": "K. son"
+      },
+      {
+        "id": "r-12",
+        "source": "8)",
+        "target": "9)"
+      },
+      {
+        "id": "r-13",
+        "source": "10)",
+        "target": "11)"
+      },
+      {
+        "id": "r-14",
+        "source": "12. [0.3, 0, -0.6, -0.1]",
+        "target": "L. clock"
+      },
+      {
+        "id": "r-15",
+        "source": "13. [0.2, -0.2, -0.3, -0.2]",
+        "target": "M. first"
+      },
+      {
+        "id": "r-16",
+        "source": "14. [0.4, 0, -0.4, -0.4]",
+        "target": "N. second"
+      },
+      {
+        "id": "r-17",
+        "source": "15. [-0.6, 0.6, 0.2, -0.8]",
+        "target": "O. one"
+      },
+      {
+        "id": "r-18",
+        "source": "16. [-0.6, -0.2, -0.4, -0.4]",
+        "target": "P. three"
+      },
+      {
+        "id": "r-19",
+        "source": "17. [0.4, 0.8, -0.4, -0.4]",
+        "target": "Q. third"
+      },
+      {
+        "id": "r-20",
+        "source": "18. [1.6, 0, 1.8, 0.6]",
+        "target": "R. two"
+      },
+      {
+        "id": "r-21",
+        "source": "19. [0, 0, 0, -0.4]",
+        "target": "S. barometer"
+      },
+      {
+        "id": "r-22",
+        "source": "20. [-0.6, -0.4, -0.2, -0.4]",
+        "target": "T. half"
+      },
+      {
+        "id": "r-23",
+        "source": "21. [1.8, 0, 1.6, 0.4]",
+        "target": "U. millibar"
+      },
+      {
+        "id": "r-24",
+        "source": "13)",
+        "target": "14)"
+      },
+      {
+        "id": "r-25",
+        "source": "15)",
+        "target": "16)"
+      },
+      {
+        "id": "r-26",
+        "source": "18)",
+        "target": "19)"
+      },
+      {
+        "id": "r-27",
+        "source": "20)",
+        "target": "21)"
+      },
+      {
+        "id": "r-28",
+        "source": "Vector:",
+        "target": "Definition:"
+      },
+      {
+        "id": "r-29",
+        "source": "Vector:",
+        "target": "Definition:"
+      },
+      {
+        "id": "r-30",
+        "source": "a)",
+        "target": "[0.5, 1.3, 0.3, 1.7]"
+      },
+      {
+        "id": "r-31",
+        "source": "b)",
+        "target": "[0.5, 1.3, 0.5, 1.5]"
+      }
+    ]
+  },
+  "tasks": [
+    {
+      "id": "t1",
+      "label": "1",
+      "prompt": "Solve the tasks in the Official Problem PDF and record your rules and translations here."
+    }
+  ],
+  "pdf_url": "https://olimpicos.net/files/naclo/NACLO_2021_2_Q18.pdf",
+  "solution_pdf_url": "https://olimpicos.net/files/naclo/NACLO_2021_2_S18.pdf"
+}

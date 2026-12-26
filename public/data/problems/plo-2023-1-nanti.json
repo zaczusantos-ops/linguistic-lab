@@ -1,0 +1,157 @@
+{
+  "id": "plo-2023-1-nanti",
+  "title": "Nanti",
+  "olympiad": "PLO",
+  "year": 2023,
+  "language": "Nanti",
+  "type": "rosetta",
+  "difficulty": "Advanced",
+  "source_url": "https://olimpicos.net/plo/#2023",
+  "round": "Junior and Senior",
+  "problem_number": "1",
+  "intro": "Here are some constructions in Nanti.1",
+  "corpus": {
+    "sourceLabel": "Nanti",
+    "targetLabel": "English / Gloss",
+    "entries": [
+      {
+        "id": "r-1",
+        "source": "Problem 1: Nanti",
+        "target": "(20 marks)"
+      },
+      {
+        "id": "r-2",
+        "source": "igemarite",
+        "target": "his tapir"
+      },
+      {
+        "id": "r-3",
+        "source": "nobonkiti",
+        "target": "my foot"
+      },
+      {
+        "id": "r-4",
+        "source": "iserine",
+        "target": "his tobacco"
+      },
+      {
+        "id": "r-5",
+        "source": "oshiropitonkite",
+        "target": "her needle"
+      },
+      {
+        "id": "r-6",
+        "source": "nogusine",
+        "target": "my piping guan"
+      },
+      {
+        "id": "r-7",
+        "source": "pirirana",
+        "target": "your blood"
+      },
+      {
+        "id": "r-8",
+        "source": "nobarotote",
+        "target": "my raft"
+      },
+      {
+        "id": "r-9",
+        "source": "pibirane",
+        "target": "your flashlight"
+      },
+      {
+        "id": "r-10",
+        "source": "pigotsirote",
+        "target": "your knife"
+      },
+      {
+        "id": "r-11",
+        "source": "igabeharite",
+        "target": "his bird-trap"
+      },
+      {
+        "id": "r-12",
+        "source": "ogito",
+        "target": "her head"
+      },
+      {
+        "id": "r-13",
+        "source": "ibanko",
+        "target": "his house"
+      },
+      {
+        "id": "r-14",
+        "source": "ogobitite",
+        "target": "her pot"
+      },
+      {
+        "id": "r-15",
+        "source": "nogomaginarote",
+        "target": "my woolly monkey"
+      },
+      {
+        "id": "r-16",
+        "source": "ogetane",
+        "target": "her walnut"
+      },
+      {
+        "id": "r-17",
+        "source": "pitsitsihenkate",
+        "target": "your soot"
+      }
+    ]
+  },
+  "tasks": [
+    {
+      "id": "t1",
+      "label": "1",
+      "prompt": "Assignment 1: (6 marks) Translate from Nanti:"
+    },
+    {
+      "id": "t2",
+      "label": "a",
+      "prompt": "kemari                                            (d) pibanko"
+    },
+    {
+      "id": "t3",
+      "label": "b",
+      "prompt": "irirana                                           (e) ogotsirote"
+    },
+    {
+      "id": "t4",
+      "label": "c",
+      "prompt": "ponkiti                                            (f) noserine Given below are some additional Nanti nouns.2 kuri            peach palm pori            leg saburi          machete The Nanti language is spoken by ∼250 people in Peru. The tapir is a large, pig-like animal. The piping guan is a South American bird species. The peach palm is a species of palm tree native to Central and South America. Assignment 2: (6 marks)"
+    },
+    {
+      "id": "t5",
+      "label": "a",
+      "prompt": "your leg                                           (d) raft"
+    },
+    {
+      "id": "t6",
+      "label": "b",
+      "prompt": "my peach-palm                                      (e) woolly monkey"
+    },
+    {
+      "id": "t7",
+      "label": "c",
+      "prompt": "his machete                                        (f) her piping guan Assignment 3: (8 marks) Explain your solution. – Antara Raaghavi Bhattacharya Problem 2: Romanian                                                                        (25 marks) Here are some phrases in Romanian3 and their English translations:45 copilul micuţ al cetăţeanului viteaz                   the small childM of the brave citizenM aptul cetăţean al nepoatei moarte                      the skilled citizenM of the dea"
+    },
+    {
+      "id": "t8",
+      "label": "a",
+      "prompt": "hoţul flămând al copilelor viteze"
+    },
+    {
+      "id": "t9",
+      "label": "b",
+      "prompt": "micuţa cetăţeană a mânjilor frumoşi"
+    },
+    {
+      "id": "t10",
+      "label": "c",
+      "prompt": "studentele viclene ale înaltului nepot Romanian belongs to the Romance branch of the Indo-European family. It is spoken by approx. 24 million people primarily in Romania and Moldova. ş = sh in shop; ţ = ts in cats; j = s in vision; ă = a in about; â and î are vowels. M = masculine;    F = feminine. A foal is a baby horse."
+    }
+  ],
+  "pdf_url": "https://olimpicos.net/files/plo/PLO_2023_Q1.pdf"
+}

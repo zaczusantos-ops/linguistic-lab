@@ -1,0 +1,148 @@
+{
+  "id": "iol-2024-5-yanyuwa",
+  "title": "Yanyuwa",
+  "olympiad": "IOL",
+  "year": 2024,
+  "language": "Yanyuwa",
+  "type": "rosetta",
+  "difficulty": "Olympiad",
+  "source_url": "https://olimpicos.net/iol/#2024",
+  "round": "Individual Contest",
+  "problem_number": "5",
+  "intro": "Problem 5 (20 points). In Yanyuwa, men and women have some differences in how they speak. Here are some sentences in the women’s dialect of Yanyuwa and their English translations:\n\nThe boy returned. The old woman will bake the bread. The doctor is healing the pregnant woman. The dog is running. The women will feed the man. The emu chased the white man. The boy is looking at the dingo. For contrast, below are some sentences in the men’s dialect and their English translations: The pregnant women emerged.",
+  "corpus": {
+    "sourceLabel": "Yanyuwa",
+    "targetLabel": "Notes",
+    "entries": [
+      {
+        "id": "r-1",
+        "source": "nya-ardu kiwa-wani",
+        "target": ""
+      },
+      {
+        "id": "r-2",
+        "source": "rru-bardibardilu kanda-wubala ma-burlurlu",
+        "target": ""
+      },
+      {
+        "id": "r-3",
+        "source": "nyu-marralngujilu jarrilu-yabimanji rra-walkuru",
+        "target": ""
+      },
+      {
+        "id": "r-4",
+        "source": "wakuku ji-wulumanji",
+        "target": ""
+      },
+      {
+        "id": "r-5",
+        "source": "linji-nhanawalu kanyalu-wudurrumala nya-mirningiya",
+        "target": ""
+      },
+      {
+        "id": "r-6",
+        "source": "ji-jakudukudulu kanyinju-athama nya-munanga",
+        "target": ""
+      },
+      {
+        "id": "r-7",
+        "source": "nyu-ardulu jilu-nganji warrbima",
+        "target": ""
+      },
+      {
+        "id": "r-8",
+        "source": "li-walkuru kalu-walanyma",
+        "target": ""
+      },
+      {
+        "id": "r-9",
+        "source": "ki-warrbimalu kilu-tha wunala",
+        "target": ""
+      },
+      {
+        "id": "r-10",
+        "source": "rra-bardibardi janda-waninji",
+        "target": ""
+      },
+      {
+        "id": "r-11",
+        "source": "ki-bulijimanjilu karrilu-yngkarri rra-ardu",
+        "target": ""
+      },
+      {
+        "id": "r-12",
+        "source": "ki-mirningiyalu jilu-wubanji ma-ngarra",
+        "target": ""
+      },
+      {
+        "id": "r-13",
+        "source": "rru-yanyuwalu kanda-ngala munanga",
+        "target": ""
+      },
+      {
+        "id": "r-14",
+        "source": "linji-marralngujilu kalalu-yabimala li-malbu",
+        "target": ""
+      }
+    ]
+  },
+  "tasks": [
+    {
+      "id": "t1",
+      "label": "a",
+      "prompt": "Translate into English:"
+    },
+    {
+      "id": "t2",
+      "label": "15",
+      "prompt": "mirningiya ka-wulumala"
+    },
+    {
+      "id": "t3",
+      "label": "16",
+      "prompt": "nyu-munangalu kalilu-wudurruma li-wakuku"
+    },
+    {
+      "id": "t4",
+      "label": "17",
+      "prompt": "linji-ardulu jalu-wubanji ma-burlurlu"
+    },
+    {
+      "id": "t5",
+      "label": "18",
+      "prompt": "rru-nhanawalu janda-athamanji ardu"
+    },
+    {
+      "id": "t6",
+      "label": "b",
+      "prompt": "For each of the Yanyuwa sentences in (a), indicate whether it is in the women’s dialect (♀), the men’s dialect (♂), or whether it is unclear (⃝). ?"
+    },
+    {
+      "id": "t7",
+      "label": "c",
+      "prompt": "Translate into Yanyuwa, giving both men’s and women’s options if these differ:"
+    },
+    {
+      "id": "t8",
+      "label": "19",
+      "prompt": "The dog chased the girl."
+    },
+    {
+      "id": "t9",
+      "label": "20",
+      "prompt": "The pregnant woman is feeding the old women."
+    },
+    {
+      "id": "t10",
+      "label": "21",
+      "prompt": "The old man healed the Yanyuwa man."
+    },
+    {
+      "id": "t11",
+      "label": "22",
+      "prompt": "The kangaroo will return. △ !    The Yanyuwa language belongs to the Ngarna branch of the Pama–Nyungan family. It is currently spoken fluently by three women living in the Northern Territory, Australia. k ≈ g in lag. nh = n in month. rr = rr in Spanish perro. th = th in leather. r, rd, rl and rn are pronounced like rr, d, l and n but with the tip of the tongue curled backwards. n before j and d indicates some air flows through the nose before the consonant."
+    }
+  ],
+  "pdf_url": "https://olimpicos.net/files/iol/IOL_2024_Q1-5.pdf",
+  "solution_pdf_url": "https://olimpicos.net/files/iol/IOL_2024_S1-5.pdf"
+}

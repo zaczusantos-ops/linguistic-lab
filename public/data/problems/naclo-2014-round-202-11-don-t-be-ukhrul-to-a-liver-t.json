@@ -1,0 +1,300 @@
+{
+  "id": "naclo-2014-round-202-11-don-t-be-ukhrul-to-a-liver-t",
+  "title": "Don't be Ukhrul to a Liver that's True",
+  "olympiad": "NACLO",
+  "year": 2014,
+  "language": "Linguistics Problem",
+  "type": "kibuzi",
+  "difficulty": "Intermediate",
+  "source_url": "https://olimpicos.net/naclo/#2014",
+  "round": "Problems",
+  "problem_number": "11",
+  "intro": "As you may know, languages form “families” in which languages descended from a common ancestor (ancient language) show systematic similarities and differences. For example English, Dutch and Danish are all from the same language family, and the systematic difference can be seen in the words for brother, mother, father in Dutch (broeder, moeder, vader) and Danish (bror, mor, far). The French words frère, mère and père are also (more distantly) related, and show slightly more complex differences. Kachai, Tusom, and Ukhrul are three languages from the Tangkhulic subfamily of the Tibeto-Burman family of languages. They are spoken in Manipur state, India. The words from these languages that are given here form sets of three that are descended from the same word in the shared ancestor of the three languages. The Ukhrul words are given in the table on the next page, with their English translations. Kachai and Tusom words are given in no particular order. Write the letters corresponding to the Kachai and Tusom words in proper order in the table on the following page. Pronunciation notes:",
+  "corpus": {
+    "sourceLabel": "Linguistics Problem",
+    "targetLabel": "Translations (Scrambled)",
+    "sourceItems": [
+      {
+        "id": "s-1",
+        "text": "YOUR NAME:"
+      },
+      {
+        "id": "s-2",
+        "text": "Kachai"
+      },
+      {
+        "id": "s-3",
+        "text": "(A) kʰəŋətʰi"
+      },
+      {
+        "id": "s-4",
+        "text": "(a) kətʰue"
+      },
+      {
+        "id": "s-5",
+        "text": "(C) məkʰu"
+      },
+      {
+        "id": "s-6",
+        "text": "(c) mɯ"
+      },
+      {
+        "id": "s-7",
+        "text": "(D) ʔamətʰɐn"
+      },
+      {
+        "id": "s-8",
+        "text": "(d) kəkie"
+      },
+      {
+        "id": "s-9",
+        "text": "(E) ʔale"
+      },
+      {
+        "id": "s-10",
+        "text": "(e) kʰəŋie"
+      },
+      {
+        "id": "s-11",
+        "text": "(G) ʔatʰi"
+      },
+      {
+        "id": "s-12",
+        "text": "(g) kʰanny"
+      },
+      {
+        "id": "s-13",
+        "text": "YOUR NAME:"
+      },
+      {
+        "id": "s-14",
+        "text": "Kachai"
+      },
+      {
+        "id": "s-15",
+        "text": "Ukhrul"
+      },
+      {
+        "id": "s-16",
+        "text": "kətʰuj"
+      },
+      {
+        "id": "s-17",
+        "text": "kəkʰa"
+      },
+      {
+        "id": "s-18",
+        "text": "kəkaj"
+      },
+      {
+        "id": "s-19",
+        "text": "kəcuj"
+      },
+      {
+        "id": "s-20",
+        "text": "kʰəŋaj"
+      },
+      {
+        "id": "s-21",
+        "text": "kʰəŋətʰu"
+      },
+      {
+        "id": "s-22",
+        "text": "luj"
+      },
+      {
+        "id": "s-23",
+        "text": "mej"
+      },
+      {
+        "id": "s-24",
+        "text": "sa"
+      },
+      {
+        "id": "s-25",
+        "text": "ʔatʰej"
+      },
+      {
+        "id": "s-26",
+        "text": "mi"
+      },
+      {
+        "id": "s-27",
+        "text": "məkʰa"
+      },
+      {
+        "id": "s-28",
+        "text": "kʰaj"
+      },
+      {
+        "id": "s-29",
+        "text": "kʰəmənu"
+      },
+      {
+        "id": "s-30",
+        "text": "ʔamətʰin"
+      }
+    ],
+    "targetItems": [
+      {
+        "id": "t-1",
+        "label": "A",
+        "text": "REGISTRATION #"
+      },
+      {
+        "id": "t-2",
+        "label": "B",
+        "text": "Tusom"
+      },
+      {
+        "id": "t-3",
+        "label": "C",
+        "text": "(K) kəkwe"
+      },
+      {
+        "id": "t-4",
+        "label": "D",
+        "text": "(k) ʃi"
+      },
+      {
+        "id": "t-5",
+        "label": "E",
+        "text": "(M) ʔamɐ"
+      },
+      {
+        "id": "t-6",
+        "label": "F",
+        "text": "(m) mokʃi"
+      },
+      {
+        "id": "t-7",
+        "label": "G",
+        "text": "(N) kəce"
+      },
+      {
+        "id": "t-8",
+        "label": "H",
+        "text": "(n) luə"
+      },
+      {
+        "id": "t-9",
+        "label": "I",
+        "text": "(O) ʔacu"
+      },
+      {
+        "id": "t-10",
+        "label": "J",
+        "text": "(o) ʔətχa"
+      },
+      {
+        "id": "t-11",
+        "label": "K",
+        "text": "(Q) kʰəmɐn"
+      },
+      {
+        "id": "t-12",
+        "label": "L",
+        "text": "(q) ci"
+      },
+      {
+        "id": "t-13",
+        "label": "M",
+        "text": "REGISTRATION #"
+      },
+      {
+        "id": "t-14",
+        "label": "N",
+        "text": "Tusom"
+      },
+      {
+        "id": "t-15",
+        "label": "O",
+        "text": "English"
+      },
+      {
+        "id": "t-16",
+        "label": "P",
+        "text": "awaken"
+      },
+      {
+        "id": "t-17",
+        "label": "Q",
+        "text": "bitter"
+      },
+      {
+        "id": "t-18",
+        "label": "R",
+        "text": "break"
+      },
+      {
+        "id": "t-19",
+        "label": "S",
+        "text": "burn"
+      },
+      {
+        "id": "t-20",
+        "label": "T",
+        "text": "desire"
+      },
+      {
+        "id": "t-21",
+        "label": "U",
+        "text": "exchange"
+      },
+      {
+        "id": "t-22",
+        "label": "V",
+        "text": "field"
+      },
+      {
+        "id": "t-23",
+        "label": "W",
+        "text": "fire"
+      },
+      {
+        "id": "t-24",
+        "label": "X",
+        "text": "flesh/animal"
+      },
+      {
+        "id": "t-25",
+        "label": "Y",
+        "text": "fruit"
+      },
+      {
+        "id": "t-26",
+        "label": "Z",
+        "text": "human"
+      },
+      {
+        "id": "t-27",
+        "label": "A",
+        "text": "jaw"
+      },
+      {
+        "id": "t-28",
+        "label": "B",
+        "text": "knife"
+      },
+      {
+        "id": "t-29",
+        "label": "C",
+        "text": "laugh"
+      },
+      {
+        "id": "t-30",
+        "label": "D",
+        "text": "liver"
+      }
+    ]
+  },
+  "tasks": [
+    {
+      "id": "t1",
+      "label": "1",
+      "prompt": "Solve the tasks in the Official Problem PDF and record your rules and translations here."
+    }
+  ],
+  "pdf_url": "https://olimpicos.net/files/naclo/NACLO_2014_2_Q11.pdf",
+  "solution_pdf_url": "https://olimpicos.net/files/naclo/NACLO_2014_2_S11.pdf"
+}

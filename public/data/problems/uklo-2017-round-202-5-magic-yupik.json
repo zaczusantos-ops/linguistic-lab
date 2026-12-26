@@ -1,0 +1,73 @@
+{
+  "id": "uklo-2017-round-202-5-magic-yupik",
+  "title": "Magic Yup’ik",
+  "olympiad": "UKLO",
+  "year": 2017,
+  "language": "Magic Yup’ik",
+  "type": "rosetta",
+  "difficulty": "Intermediate",
+  "source_url": "https://olimpicos.net/uklo/#2017",
+  "round": "Problems",
+  "problem_number": "5",
+  "intro": "The UK Linguistics Olympiad 2017 Round 2 Problem 5. Magic Yup’ik Central Alaskan Yup’ik belongs to the Eskimo-Aleut language family. It is spoken in western and southwestern Alaska by around 20,000 speakers. Yup’ik people have an interesting approach to counting: the words for the numbers can be broken down into meaningful parts which may be related to their body parts. For example, the word for five, talliman, means one arm and the word for six, arvinlegen, means cross over, as you need to change hand to go on counting. Another interesting fact about the Yup’ik people is that their parkas often include geometrical patterns such as the 3x3 square shown below.\n\na b",
+  "corpus": {
+    "sourceLabel": "Magic Yup’ik",
+    "targetLabel": "English / Gloss",
+    "entries": [
+      {
+        "id": "r-1",
+        "source": "2",
+        "target": "3"
+      },
+      {
+        "id": "r-2",
+        "source": "Across",
+        "target": "Down"
+      },
+      {
+        "id": "r-3",
+        "source": "a",
+        "target": "Yuinaat yuinaq cetaman qula malruk"
+      },
+      {
+        "id": "r-4",
+        "source": "1",
+        "target": "Yuinaat yuinaq atauciq akimiaq"
+      },
+      {
+        "id": "r-5",
+        "source": "b",
+        "target": "Yuinaat akimiaq malruk akimiaq"
+      },
+      {
+        "id": "r-6",
+        "source": "2",
+        "target": "Yuinaat yuinaak malruk yuinaat"
+      },
+      {
+        "id": "r-7",
+        "source": "malruk",
+        "target": "malrunglegen qula atauciq"
+      },
+      {
+        "id": "r-8",
+        "source": "c",
+        "target": "Yuinaat yuinaak malruk akimiaq"
+      },
+      {
+        "id": "r-9",
+        "source": "3",
+        "target": "Yuinaat qula pingayun akimiaq atauciq"
+      }
+    ]
+  },
+  "tasks": [
+    {
+      "id": "t1",
+      "label": "1",
+      "prompt": "Problem 2.5 Magic Yup’ik (answer blank) Q.5.1 1      2     3 a           9 b c Q.5.2 1a + 2b + 3c = Q.5.3 Explanation (if you need more paper, ask for it – don’t write on the back of this sheet!)"
+    }
+  ],
+  "pdf_url": "https://olimpicos.net/files/uklo/UKLO_2017_2_Q5.pdf",
+  "solution_pdf_url": "https://olimpicos.net/files/uklo/UKLO_2017_2_S5.pdf"
+}

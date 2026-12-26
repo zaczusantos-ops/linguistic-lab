@@ -1,0 +1,73 @@
+{
+  "id": "naclo-2021-round-201-9-non-sequitur",
+  "title": "Non Sequitur",
+  "olympiad": "NACLO",
+  "year": 2021,
+  "language": "Non Sequitur",
+  "type": "rosetta",
+  "difficulty": "Intermediate",
+  "source_url": "https://olimpicos.net/naclo/#2021",
+  "round": "Problems",
+  "problem_number": "9",
+  "intro": "At this very moment, scientists at NACLO Labs are hard at work on Def21, a definition-generating machine for English words. If they can just fix a few small problems, Def21 is sure to be a huge popular success. Def21 has access to a word list, L1, that includes some common English words and abbreviations, along with their definitions: L1 real: truly existing The NACLO Labs team also compiled a second list, L2, for Def21 to use, by scanning many English words with their compressor machine.1 The compressor identified patterns of letters that showed up frequently in the words it scanned, and it turned out that many of these word pieces had meanings of their own! For instance, when the compressor scanned the words “redo” (meaning “do again”), “regrow” (meaning “grow again”), and “replay” (meaning “play again”), it picked out “re” as a frequent repetition. Even better, with a little clever programming, the scientists were able to find out the meaning of “re” automatically (that is, based",
+  "corpus": {
+    "sourceLabel": "Non Sequitur",
+    "targetLabel": "English / Gloss",
+    "entries": [
+      {
+        "id": "r-1",
+        "source": "al: American League",
+        "target": "rest: stay still"
+      },
+      {
+        "id": "r-2",
+        "source": "cent: a penny",
+        "target": "st: a street"
+      },
+      {
+        "id": "r-3",
+        "source": "grate: a grid of metal bars",
+        "target": "stat: a quantitative fact"
+      },
+      {
+        "id": "r-4",
+        "source": "in: contained by",
+        "target": "sting: sharply injure"
+      },
+      {
+        "id": "r-5",
+        "source": "ion: a charged particle",
+        "target": "sure: certain"
+      },
+      {
+        "id": "r-6",
+        "source": "rate: give a score",
+        "target": "union: a worker’s organization"
+      },
+      {
+        "id": "r-7",
+        "source": "(a) reunion",
+        "target": "1:"
+      },
+      {
+        "id": "r-8",
+        "source": "(b) unrest",
+        "target": "1:"
+      },
+      {
+        "id": "r-9",
+        "source": "(c) presto",
+        "target": "1:"
+      }
+    ]
+  },
+  "tasks": [
+    {
+      "id": "t1",
+      "label": "1",
+      "prompt": "Solve the tasks in the Official Problem PDF and record your rules and translations here."
+    }
+  ],
+  "pdf_url": "https://olimpicos.net/files/naclo/NACLO_2021_1_Q9.pdf",
+  "solution_pdf_url": "https://olimpicos.net/files/naclo/NACLO_2021_1_S9.pdf"
+}

@@ -1,0 +1,48 @@
+{
+  "id": "naclo-2016-round-201-6-take-one-tablet-and-call-me",
+  "title": "Take one Tablet and Call me in the Morning",
+  "olympiad": "NACLO",
+  "year": 2016,
+  "language": "Hittite",
+  "type": "rosetta",
+  "difficulty": "Intermediate",
+  "source_url": "https://olimpicos.net/naclo/#2016",
+  "round": "Problems",
+  "problem_number": "6",
+  "intro": "Hittite is an extinct language that belongs to the Anatolian branch of the Indo-European language family. It was spoken in the ancient Hittite Empire in second millennium BCE. Hittite was written using a script, called cuneiform, composed of many wedge shapes; an example of cuneiform unrelated to this problem is below. The excerpt below is a (simplified) phonetic rendering of a cuneiform passage found on a tablet. You do not need to know how the text is pronounced to solve this problem. našta illuyankan h̬ attešnaz šarā kallišta kāšawa ezenan iyami nuwa adanna akuwanna eh̬ u našta illuyankaš qadu dumumeššu šarā úēr nuza eter ekuer našta palh̬ an h̬ ūmandan ekuer",
+  "corpus": {
+    "sourceLabel": "Hittite",
+    "targetLabel": "English / Gloss",
+    "entries": [
+      {
+        "id": "r-1",
+        "source": "c. úit",
+        "target": "e."
+      },
+      {
+        "id": "r-2",
+        "source": "f.",
+        "target": "g."
+      },
+      {
+        "id": "r-3",
+        "source": "c. –meš",
+        "target": "e."
+      },
+      {
+        "id": "r-4",
+        "source": "f.",
+        "target": "g."
+      }
+    ]
+  },
+  "tasks": [
+    {
+      "id": "t1",
+      "label": "1",
+      "prompt": "Solve the tasks in the Official Problem PDF and record your rules and translations here."
+    }
+  ],
+  "pdf_url": "https://olimpicos.net/files/naclo/NACLO_2016_1_Q6.pdf",
+  "solution_pdf_url": "https://olimpicos.net/files/naclo/NACLO_2016_1_S6.pdf"
+}

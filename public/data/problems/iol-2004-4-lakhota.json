@@ -1,0 +1,88 @@
+{
+  "id": "iol-2004-4-lakhota",
+  "title": "Lakhota",
+  "olympiad": "IOL",
+  "year": 2004,
+  "language": "Lakhota",
+  "type": "rosetta",
+  "difficulty": "Olympiad",
+  "source_url": "https://olimpicos.net/iol/#2004",
+  "round": "Individual Contest",
+  "problem_number": "4",
+  "intro": "Note. Latin x is pronounced like English x as in ox; the dash over vowels indicates that they are long. Problem No.4 (10 points) Consider some words of Lakhota2 language (in Latin transliteration): i \" \"",
+  "corpus": {
+    "sourceLabel": "Lakhota",
+    "targetLabel": "English / Gloss",
+    "entries": [
+      {
+        "id": "r-1",
+        "source": "k(z)",
+        "target": "a single high-pitched tone sounds"
+      },
+      {
+        "id": "r-2",
+        "source": "žata",
+        "target": "it (e.g. a road) forks into two parts"
+      },
+      {
+        "id": "r-3",
+        "source": "šuža",
+        "target": "it is badly bruised"
+      },
+      {
+        "id": "r-4",
+        "source": "*i",
+        "target": "it is brown"
+      },
+      {
+        "id": "r-5",
+        "source": "m niža",
+        "target": "it is curled but can be smoothed again"
+      },
+      {
+        "id": "r-6",
+        "source": "g l\"za",
+        "target": "it is ruled: | | |"
+      },
+      {
+        "id": "r-7",
+        "source": "nu*a",
+        "target": "it is hard and immovable (e.g. a gnarl on a tree)"
+      },
+      {
+        "id": "r-8",
+        "source": "mini*a",
+        "target": "it is shrunk permanently"
+      },
+      {
+        "id": "r-9",
+        "source": "zi",
+        "target": "it is yellow"
+      },
+      {
+        "id": "r-10",
+        "source": "šli",
+        "target": "thick liquid is being squeezed out"
+      },
+      {
+        "id": "r-11",
+        "source": "k(ž)",
+        "target": "a blending high-pitched tone sounds (e.g. a trill)"
+      },
+      {
+        "id": "r-12",
+        "source": "g l\"*)",
+        "target": "it is striped: + + +"
+      }
+    ]
+  },
+  "tasks": [
+    {
+      "id": "t1",
+      "label": "1",
+      "prompt": "Assignment 1. Match the following words with their translations given in misarranged h order: k'e*), k'ez), p ešniža, suza, xu*a; it sparks, it is fractured, the surface is in a scratched condition, it has a slight bruise, the surface is in a scraped condition Assignment 2. Translate into Lakota: a thin liquid is being squeezed out it is soft and movable (e.g. an enlarged gland under the skin) it is red hot it is semi-hard and movable (e.g. a cartilage)"
+    }
+  ],
+  "pdf_url": "https://olimpicos.net/files/iol/IOL_2004_Q1-5.pdf",
+  "solution_pdf_url": "https://olimpicos.net/files/iol/IOL_2004_S1-5.pdf"
+}

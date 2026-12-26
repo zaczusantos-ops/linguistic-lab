@@ -1,0 +1,58 @@
+{
+  "id": "naclo-2013-round-201-7-phoenician-fun",
+  "title": "Phoenician Fun",
+  "olympiad": "NACLO",
+  "year": 2013,
+  "language": "Phoenician Fun",
+  "type": "phonology",
+  "difficulty": "Intermediate",
+  "source_url": "https://olimpicos.net/naclo/#2013",
+  "round": "Problems",
+  "problem_number": "7",
+  "intro": "Do not scan this page\n\nThe Phoenician script can be dated at around 1050 BCE, and from it the Arabic, Hebrew and by extension Greek, Roman, and Cyrillic scripts evolved. The Phoenician civilization was centered along the Mediterranean coast in an area known as Cana’an. The map below shows a number of Phoenician cities and nearby cities that were important trading partners. The spellings reflect their pronunciation in Phoenician. However, two of the cities on the map are shown with their modern names which are very different from what they were called in Phoenician times. This map is copyright © mapsof.net and is reproduced under the Creative Commons Attribution-ShareAlike 1.0 Licence On some black and white printers, the colors of the sea and the Phoenician territory are hard to tell apart. The Phoenician territory is the area that includes the following cities: Aynuk, Tripoli, Beritos, and Tsarephath. G1. Match up the Phoenician names in the list below with the names on the map. Remember, two of the",
+  "corpus": {
+    "formALabel": "Form A",
+    "formBLabel": "Form B",
+    "entries": [
+      {
+        "id": "p-1",
+        "formA": "{prj",
+        "formB": "6",
+        "gloss": "knIa"
+      },
+      {
+        "id": "p-2",
+        "formA": "blH",
+        "formB": "7",
+        "gloss": "lbO"
+      },
+      {
+        "id": "p-3",
+        "formA": "Elbr",
+        "formB": "8",
+        "gloss": "R{a"
+      },
+      {
+        "id": "p-4",
+        "formA": "Fdgm",
+        "formB": "9",
+        "gloss": "SdQ"
+      },
+      {
+        "id": "p-5",
+        "formA": "Rmd{",
+        "formB": "10",
+        "gloss": "Xtrb"
+      }
+    ]
+  },
+  "tasks": [
+    {
+      "id": "t1",
+      "label": "1",
+      "prompt": "Solve the tasks in the Official Problem PDF and record your rules and translations here."
+    }
+  ],
+  "pdf_url": "https://olimpicos.net/files/naclo/NACLO_2013_1_Q7.pdf",
+  "solution_pdf_url": "https://olimpicos.net/files/naclo/NACLO_2013_1_S7.pdf"
+}

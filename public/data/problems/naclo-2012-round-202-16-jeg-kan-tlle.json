@@ -1,0 +1,83 @@
+{
+  "id": "naclo-2012-round-202-16-jeg-kan-tlle",
+  "title": "Jeg kan tælle",
+  "olympiad": "NACLO",
+  "year": 2012,
+  "language": "Danish",
+  "type": "rosetta",
+  "difficulty": "Intermediate",
+  "source_url": "https://olimpicos.net/naclo/#2012",
+  "round": "Problems",
+  "problem_number": "16",
+  "intro": "(5 points) Here are some numbers in Danish: P-1 Express the following Danish numbers using numerals. a. seks b. nioghalvtreds c. treogtyve d. femoghalvfems e. toogtres f. halvfjerds (5 points) P-2 Write out the following in Danish. a. 7",
+  "corpus": {
+    "sourceLabel": "Danish",
+    "targetLabel": "English / Gloss",
+    "entries": [
+      {
+        "id": "r-1",
+        "source": "YOUR NAME:",
+        "target": "REGISTRATION #"
+      },
+      {
+        "id": "r-2",
+        "source": "fire",
+        "target": "4"
+      },
+      {
+        "id": "r-3",
+        "source": "toogtyve",
+        "target": "22"
+      },
+      {
+        "id": "r-4",
+        "source": "ni",
+        "target": "9"
+      },
+      {
+        "id": "r-5",
+        "source": "enogfirs",
+        "target": "81"
+      },
+      {
+        "id": "r-6",
+        "source": "fem",
+        "target": "5"
+      },
+      {
+        "id": "r-7",
+        "source": "nioghalvfjerds",
+        "target": "79"
+      },
+      {
+        "id": "r-8",
+        "source": "seksogtres",
+        "target": "66"
+      },
+      {
+        "id": "r-9",
+        "source": "syvoghalvtreds",
+        "target": "57"
+      },
+      {
+        "id": "r-10",
+        "source": "tre",
+        "target": "3"
+      },
+      {
+        "id": "r-11",
+        "source": "YOUR NAME:",
+        "target": "REGISTRATION #"
+      }
+    ]
+  },
+  "tasks": [
+    {
+      "id": "t1",
+      "label": "1",
+      "prompt": "Solve the tasks in the Official Problem PDF and record your rules and translations here."
+    }
+  ],
+  "pdf_url": "https://olimpicos.net/files/naclo/NACLO_2012_2_Q16.pdf",
+  "solution_pdf_url": "https://olimpicos.net/files/naclo/NACLO_2012_2_S16.pdf"
+}

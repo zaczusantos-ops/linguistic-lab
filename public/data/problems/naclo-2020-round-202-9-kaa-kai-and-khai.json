@@ -1,0 +1,111 @@
+{
+  "id": "naclo-2020-round-202-9-kaa-kai-and-khai",
+  "title": "Kãa, Kai, and Khai",
+  "olympiad": "NACLO",
+  "year": 2020,
+  "language": "Thai",
+  "type": "kibuzi",
+  "difficulty": "Intermediate",
+  "source_url": "https://olimpicos.net/naclo/#2020",
+  "round": "Problems",
+  "problem_number": "9",
+  "intro": "Thai is a Kra-Dai language spoken by over 36 million people in Thailand and Cambodia. Below are some phrases in Thai, with their English translations in a different order. Usually, Thai is written in the Thai script: for example, the word ngãam, which means ‘beautiful,’ is written งาม. However, here, all of the words have been written in Roman script for you. Note that diacritic marks (˜, `, ´, ˆ) over vowels represent tones. Chiang Mai (literally “New City”) is a city in Northern Thailand. Hainan chicken rice is a popular Southeast Asian dish, made of rice with chicken fat. Plywood is a composite material made by stacking together thin slices of wood. I1. Determine the correct correspondences. I2. Translate the following into English: khàao; kãa; chiãng. khàao kãa chiãng",
+  "corpus": {
+    "sourceLabel": "Thai",
+    "targetLabel": "Translations (Scrambled)",
+    "sourceItems": [
+      {
+        "id": "s-1",
+        "text": "13. mãn"
+      },
+      {
+        "id": "s-2",
+        "text": "2."
+      },
+      {
+        "id": "s-3",
+        "text": "4."
+      },
+      {
+        "id": "s-4",
+        "text": "7."
+      },
+      {
+        "id": "s-5",
+        "text": "9."
+      },
+      {
+        "id": "s-6",
+        "text": "12."
+      },
+      {
+        "id": "s-7",
+        "text": "14."
+      },
+      {
+        "id": "s-8",
+        "text": "17."
+      },
+      {
+        "id": "s-9",
+        "text": "19."
+      }
+    ],
+    "targetItems": [
+      {
+        "id": "t-1",
+        "label": "A",
+        "text": "M. new"
+      },
+      {
+        "id": "t-2",
+        "label": "B",
+        "text": "3."
+      },
+      {
+        "id": "t-3",
+        "label": "C",
+        "text": "5."
+      },
+      {
+        "id": "t-4",
+        "label": "D",
+        "text": "8."
+      },
+      {
+        "id": "t-5",
+        "label": "E",
+        "text": "10."
+      },
+      {
+        "id": "t-6",
+        "label": "F",
+        "text": "13."
+      },
+      {
+        "id": "t-7",
+        "label": "G",
+        "text": "15."
+      },
+      {
+        "id": "t-8",
+        "label": "H",
+        "text": "18."
+      },
+      {
+        "id": "t-9",
+        "label": "I",
+        "text": "20."
+      }
+    ]
+  },
+  "tasks": [
+    {
+      "id": "t1",
+      "label": "1",
+      "prompt": "Solve the tasks in the Official Problem PDF and record your rules and translations here."
+    }
+  ],
+  "pdf_url": "https://olimpicos.net/files/naclo/NACLO_2020_2_Q9.pdf",
+  "solution_pdf_url": "https://olimpicos.net/files/naclo/NACLO_2020_2_S9.pdf"
+}

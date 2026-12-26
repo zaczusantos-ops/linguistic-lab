@@ -1,0 +1,138 @@
+{
+  "id": "naclo-2018-round-202-16-i-know-what-i-saw",
+  "title": "I Know What I Saw",
+  "olympiad": "NACLO",
+  "year": 2018,
+  "language": "Beja",
+  "type": "kibuzi",
+  "difficulty": "Intermediate",
+  "source_url": "https://olimpicos.net/naclo/#2018",
+  "round": "Problems",
+  "problem_number": "16",
+  "intro": "This problem considers data from Beja (Bidhaawyeet), an Afroasiatic language of the Cushitic branch spoken on the western coast of the Red Sea by the Beja people. Its speakers number around 2 million, and inhabit parts of Egypt, Sudan and Eritrea. Here are some Beja sentences and their translations, but in a random order: P1. Match up the Beja sentences with their translations. You will use one translation (letter) twice. Here are some more words from the Beja language with their translations: P2. Translate the following sentences into Beja. If there are different ways to translate the sentence, show all the alternatives. a. I saw a donkey. b. I saw a happy man. c. I saw a friend that is happy. d. I know a strong donkey.",
+  "corpus": {
+    "sourceLabel": "Beja",
+    "targetLabel": "Translations (Scrambled)",
+    "sourceItems": [
+      {
+        "id": "s-1",
+        "text": "1. Tak rihan"
+      },
+      {
+        "id": "s-2",
+        "text": "2. Yaas rihan"
+      },
+      {
+        "id": "s-3",
+        "text": "3. Akra tak rihan"
+      },
+      {
+        "id": "s-4",
+        "text": "4. Dabalo yaas rihan"
+      },
+      {
+        "id": "s-5",
+        "text": "5. Tak akraab rihan"
+      },
+      {
+        "id": "s-6",
+        "text": "6. Tak dabaloob rihan"
+      },
+      {
+        "id": "s-7",
+        "text": "7. Tak akteen"
+      },
+      {
+        "id": "s-8",
+        "text": "8. Rihane tak akteen"
+      },
+      {
+        "id": "s-9",
+        "text": "8."
+      },
+      {
+        "id": "s-10",
+        "text": "araw"
+      },
+      {
+        "id": "s-11",
+        "text": "mek"
+      },
+      {
+        "id": "s-12",
+        "text": "kwati"
+      }
+    ],
+    "targetItems": [
+      {
+        "id": "t-1",
+        "label": "A",
+        "text": "A. I saw a man that is strong"
+      },
+      {
+        "id": "t-2",
+        "label": "B",
+        "text": "B. I know a man that I saw"
+      },
+      {
+        "id": "t-3",
+        "label": "C",
+        "text": "C. I saw a man that is small"
+      },
+      {
+        "id": "t-4",
+        "label": "D",
+        "text": "D. I saw a small dog"
+      },
+      {
+        "id": "t-5",
+        "label": "E",
+        "text": "E. I saw a strong man"
+      },
+      {
+        "id": "t-6",
+        "label": "F",
+        "text": "F. I saw a dog"
+      },
+      {
+        "id": "t-7",
+        "label": "G",
+        "text": "G. I saw a man"
+      },
+      {
+        "id": "t-8",
+        "label": "H",
+        "text": "H. I know a man"
+      },
+      {
+        "id": "t-9",
+        "label": "I",
+        "text": "9."
+      },
+      {
+        "id": "t-10",
+        "label": "J",
+        "text": "friend"
+      },
+      {
+        "id": "t-11",
+        "label": "K",
+        "text": "donkey"
+      },
+      {
+        "id": "t-12",
+        "label": "L",
+        "text": "happy"
+      }
+    ]
+  },
+  "tasks": [
+    {
+      "id": "t1",
+      "label": "1",
+      "prompt": "Solve the tasks in the Official Problem PDF and record your rules and translations here."
+    }
+  ],
+  "pdf_url": "https://olimpicos.net/files/naclo/NACLO_2018_2_Q16.pdf",
+  "solution_pdf_url": "https://olimpicos.net/files/naclo/NACLO_2018_2_S16.pdf"
+}

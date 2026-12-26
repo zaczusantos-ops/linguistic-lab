@@ -1,0 +1,26 @@
+{
+  "id": "plo-2012-2-bronckhorst-numbers",
+  "title": "Bronckhorst Numbers",
+  "olympiad": "PLO",
+  "year": 2012,
+  "language": "Bronckhorst Numbers",
+  "type": "rosetta",
+  "difficulty": "Intermediate",
+  "source_url": "https://olimpicos.net/plo/#2012",
+  "round": "Problems",
+  "problem_number": "2",
+  "intro": "Problem No. 2 (20 Points): Numbers Consider the following four-digit numbers written out in the code proposed by a Dutch scholar Jan van Bronckhorst (1494–1570) in 1539:\n\nConsider the same numbers in another order written out in\n\nfigures: 1368, 1410, 4173, 5750",
+  "corpus": {
+    "sourceLabel": "Bronckhorst Numbers",
+    "targetLabel": "English / Notes",
+    "entries": []
+  },
+  "tasks": [
+    {
+      "id": "t1",
+      "label": "1",
+      "prompt": "Assignment 1. Match the corresponding numbers. Explain your solution. Assignment 2. Write down the following number in figures: Assignment 3. Write down the following number using the code of Jan van Bronckhorst: 7942 -S. Burlak"
+    }
+  ],
+  "pdf_url": "https://olimpicos.net/files/plo/PLO_2012_Q2.pdf"
+}

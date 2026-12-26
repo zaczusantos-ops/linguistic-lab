@@ -1,0 +1,138 @@
+{
+  "id": "uklo-2016-round-202-5-get-edumacated",
+  "title": "Get edumacated!",
+  "olympiad": "UKLO",
+  "year": 2016,
+  "language": "Get edumacated!",
+  "type": "rosetta",
+  "difficulty": "Intermediate",
+  "source_url": "https://olimpicos.net/uklo/#2016",
+  "round": "Problems",
+  "problem_number": "5",
+  "intro": "UKLO Round 2 March 2016\n\nGet edumacated! “Homeric infixation is a morphological construction that has recently gained currency in Vernacular American English. People who are familiar with this construction invariably credit the TV animation series, The Simpsons, particularly the speech of the main character Homer Simpson, for popularizing this construction.” (Yu, A. C. L. 2004. Reduplication in English Homeric infixation. NELS 34)\n\nMany speakers of American English, particularly younger speakers, can insert the syllable “ma” into a word to produce a humorous variant like “edumacation” or “saxomaphone”. For many words, everyone agrees on how the “edumacated” variant should be formed, but there’s some disagreement, too.\n\nBelow, three people give what they feel are the correct “edumacated” versions of twelve words. We’ve underlined the stressed vowels of all the words; you should likewise indicate stress with underlining in your answers.",
+  "corpus": {
+    "sourceLabel": "Get edumacated!",
+    "targetLabel": "English / Gloss",
+    "entries": [
+      {
+        "id": "r-1",
+        "source": "Alabama",
+        "target": "Alamabama"
+      },
+      {
+        "id": "r-2",
+        "source": "Alamabama",
+        "target": "Alamabama"
+      },
+      {
+        "id": "r-3",
+        "source": "capital",
+        "target": "capimatal"
+      },
+      {
+        "id": "r-4",
+        "source": "capimatal",
+        "target": "capimatal"
+      },
+      {
+        "id": "r-5",
+        "source": "captain",
+        "target": "capamatain"
+      },
+      {
+        "id": "r-6",
+        "source": "captamatain",
+        "target": "uh... i’m not sure"
+      },
+      {
+        "id": "r-7",
+        "source": "congratulations",
+        "target": "congratumalations"
+      },
+      {
+        "id": "r-8",
+        "source": "congratumalations",
+        "target": "congratumalations"
+      },
+      {
+        "id": "r-9",
+        "source": "hypothermia",
+        "target": "hypomathermia"
+      },
+      {
+        "id": "r-10",
+        "source": "hypomathermia",
+        "target": "hypomathermia"
+      },
+      {
+        "id": "r-11",
+        "source": "oboe",
+        "target": "obamaboe"
+      },
+      {
+        "id": "r-12",
+        "source": "oboemaboe",
+        "target": "ooomaboe"
+      },
+      {
+        "id": "r-13",
+        "source": "octagon",
+        "target": "octamagon"
+      },
+      {
+        "id": "r-14",
+        "source": "octamagon",
+        "target": "octamagon"
+      },
+      {
+        "id": "r-15",
+        "source": "octet",
+        "target": "i dunno..."
+      },
+      {
+        "id": "r-16",
+        "source": "tuba",
+        "target": "tubamaba"
+      },
+      {
+        "id": "r-17",
+        "source": "wonder",
+        "target": "wondamader"
+      },
+      {
+        "id": "r-18",
+        "source": "wondermader",
+        "target": "wonnnmader?"
+      },
+      {
+        "id": "r-19",
+        "source": "wonderful",
+        "target": "wondermaful"
+      },
+      {
+        "id": "r-20",
+        "source": "wondermaful",
+        "target": "wondermaful"
+      },
+      {
+        "id": "r-21",
+        "source": "purpamaple",
+        "target": "octematet"
+      },
+      {
+        "id": "r-22",
+        "source": "tubamaba",
+        "target": "tuuumaba"
+      }
+    ]
+  },
+  "tasks": [
+    {
+      "id": "t1",
+      "label": "1",
+      "prompt": "Solve the tasks in the Official Problem PDF and record your rules and translations here."
+    }
+  ],
+  "pdf_url": "https://olimpicos.net/files/uklo/UKLO_2016_2_Q5.pdf",
+  "solution_pdf_url": "https://olimpicos.net/files/uklo/UKLO_2016_2_S5.pdf"
+}

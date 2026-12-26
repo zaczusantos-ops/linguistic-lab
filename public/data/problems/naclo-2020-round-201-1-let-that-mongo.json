@@ -1,0 +1,57 @@
+{
+  "id": "naclo-2020-round-201-1-let-that-mongo",
+  "title": "Let That Mongo!",
+  "olympiad": "NACLO",
+  "year": 2020,
+  "language": "Let That Mongo!",
+  "type": "kibuzi",
+  "difficulty": "Intermediate",
+  "source_url": "https://olimpicos.net/naclo/#2020",
+  "round": "Problems",
+  "problem_number": "1",
+  "intro": "Mongo (also known as Nkundo or Lomongo) is a Bantu language spoken by the Mongo Peoples of the central Democratic Republic of the Congo. Presently, there are around 400,000 native speakers spread out over a large area around the Congo River. Below is a table showing a few verb conjugations in Lomongo. [d͡ʒ] is a consonant pronounced like the [j] in the English word jump. [ŋ] is a consonant pronounced like the [ng] at the end of the English word sing. Imperative            2nd singular          3rd singular           3rd plural            English bota                  oota                  aota                   baota                 ‘beget’ (to give rise to; to bring about) kamba                 okamba                akamba                 bakamba               ‘work’ imed͡ʒa               wimed͡ʒa              imed͡ʒa                bimedʒ͡ a             ‘consent’ usa                   wusa                  usa                    busa                  ‘throw’",
+  "corpus": {
+    "sourceLabel": "Let That Mongo!",
+    "targetLabel": "Translations (Scrambled)",
+    "sourceItems": [
+      {
+        "id": "s-1",
+        "text": "If there are two ___(5)___, in a row, delete ___(6)___."
+      },
+      {
+        "id": "s-2",
+        "text": "Delete ___(7)___ when it appears between two ___(8)___."
+      },
+      {
+        "id": "s-3",
+        "text": "Change ___(9)___ to ___(10)___ when it appears before a ___(11)___."
+      }
+    ],
+    "targetItems": [
+      {
+        "id": "t-1",
+        "label": "A",
+        "text": "Let That Mongo! (1/3) [5 Points]"
+      },
+      {
+        "id": "t-2",
+        "label": "A",
+        "text": "Let That Mongo! (2/3)"
+      },
+      {
+        "id": "t-3",
+        "label": "A",
+        "text": "Let That Mongo! (3/3)"
+      }
+    ]
+  },
+  "tasks": [
+    {
+      "id": "t1",
+      "label": "1",
+      "prompt": "Solve the tasks in the Official Problem PDF and record your rules and translations here."
+    }
+  ],
+  "pdf_url": "https://olimpicos.net/files/naclo/NACLO_2020_1_Q1.pdf",
+  "solution_pdf_url": "https://olimpicos.net/files/naclo/NACLO_2020_1_S1.pdf"
+}

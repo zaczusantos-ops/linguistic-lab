@@ -1,0 +1,93 @@
+{
+  "id": "naclo-2011-round-202-10-axolotl-in-the-water",
+  "title": "Axolotl in the Water",
+  "olympiad": "NACLO",
+  "year": 2011,
+  "language": "Axolotl in the Water",
+  "type": "rosetta",
+  "difficulty": "Intermediate",
+  "source_url": "https://olimpicos.net/naclo/#2011",
+  "round": "Problems",
+  "problem_number": "10",
+  "intro": "(15 points) Nahuatl was the language of the Aztec empire, which dominated central Mexico in the fifteenth century. Some Nahuatl sentences have been translated into English below (translations are given in order): J1.        Describe Nahuatl word and sentence formation as much and as clearly as possible. Someone with no background knowledge should be able to translate the above sentences given your description. (You may continue your answer on the next two pages.) ______________ The axolotl is a freshwater salamander native to Lakes Xochimilco and Chalco in the vicinity of Mexico City. a. Axolotl tlacualli ipan nocal. b. Itzcuintli nopan. c. My father’s father sees the axolotl.",
+  "corpus": {
+    "sourceLabel": "Axolotl in the Water",
+    "targetLabel": "English / Gloss",
+    "entries": [
+      {
+        "id": "r-1",
+        "source": "YOUR NAME:",
+        "target": "REGISTRATION #:"
+      },
+      {
+        "id": "r-2",
+        "source": "Nacatl itlacual in itzcuintli.",
+        "target": "The dog eats the meat."
+      },
+      {
+        "id": "r-3",
+        "source": "Xocolatl notlacual.",
+        "target": "I eat the chocolate."
+      },
+      {
+        "id": "r-4",
+        "source": "Niquitta in itzcuintli.",
+        "target": "I see the dog."
+      },
+      {
+        "id": "r-5",
+        "source": "Quitta in itzcuintli in calli.",
+        "target": "The dog sees the house."
+      },
+      {
+        "id": "r-6",
+        "source": "Nechixcuepa in axolotl1 ipan in atl.",
+        "target": "The axolotl in the water confuses me."
+      },
+      {
+        "id": "r-7",
+        "source": "Ical in oquichtli ipan in tepetl.",
+        "target": "The man’s house is on top of the hill."
+      },
+      {
+        "id": "r-8",
+        "source": "Quixcuepa in itzcuintli in cihuatl.",
+        "target": "The dog confuses the woman."
+      },
+      {
+        "id": "r-9",
+        "source": "Nipantlalia ipan in milli.",
+        "target": "I ride (horseback) on the field."
+      },
+      {
+        "id": "r-10",
+        "source": "Nechitta notah.",
+        "target": "My father sees me."
+      },
+      {
+        "id": "r-11",
+        "source": "YOUR NAME:",
+        "target": "REGISTRATION #:"
+      },
+      {
+        "id": "r-12",
+        "source": "YOUR NAME:",
+        "target": "REGISTRATION #:"
+      },
+      {
+        "id": "r-13",
+        "source": "J2.",
+        "target": "Translate the following:"
+      }
+    ]
+  },
+  "tasks": [
+    {
+      "id": "t1",
+      "label": "1",
+      "prompt": "Solve the tasks in the Official Problem PDF and record your rules and translations here."
+    }
+  ],
+  "pdf_url": "https://olimpicos.net/files/naclo/NACLO_2011_2_Q10.pdf",
+  "solution_pdf_url": "https://olimpicos.net/files/naclo/NACLO_2011_2_S10.pdf"
+}

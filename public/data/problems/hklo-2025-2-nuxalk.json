@@ -1,0 +1,158 @@
+{
+  "id": "hklo-2025-2-nuxalk",
+  "title": "Nuxalk",
+  "olympiad": "HKLO",
+  "year": 2025,
+  "language": "Nuxalk",
+  "type": "rosetta",
+  "difficulty": "Intermediate",
+  "source_url": "https://olimpicos.net/hklo/#2025",
+  "round": "Problems",
+  "problem_number": "2",
+  "intro": "HKLO 2025 (Problems) — Problem 2: Nuxalk.\n\nOpen the Official Problem PDF above to inspect any diagrams, scripts, or full formatting.",
+  "corpus": {
+    "sourceLabel": "Nuxalk",
+    "targetLabel": "English / Gloss",
+    "entries": [
+      {
+        "id": "r-1",
+        "source": "Problem 2 (25 points).",
+        "target": "Here are some verb forms in Nuxalk and their English translations:"
+      },
+      {
+        "id": "r-2",
+        "source": "mulmap",
+        "target": "youpl dive"
+      },
+      {
+        "id": "r-3",
+        "source": "ʔipwtit",
+        "target": "they hide them"
+      },
+      {
+        "id": "r-4",
+        "source": "cpanu",
+        "target": "yousg wipe"
+      },
+      {
+        "id": "r-5",
+        "source": "cptiap",
+        "target": "they wipe youpl"
+      },
+      {
+        "id": "r-6",
+        "source": "ʔayaɬc",
+        "target": "I walk"
+      },
+      {
+        "id": "r-7",
+        "source": "ʔaɬnapic",
+        "target": "I know him"
+      },
+      {
+        "id": "r-8",
+        "source": "kxac",
+        "target": "I see"
+      },
+      {
+        "id": "r-9",
+        "source": "slqtuɬx",
+        "target": "yousg find us"
+      },
+      {
+        "id": "r-10",
+        "source": "ʔaɬnapcx",
+        "target": "yousg know me"
+      },
+      {
+        "id": "r-11",
+        "source": "kxis",
+        "target": "he sees him"
+      },
+      {
+        "id": "r-12",
+        "source": "ʔipwtuɬnu",
+        "target": "we hide yousg"
+      },
+      {
+        "id": "r-13",
+        "source": "mustix",
+        "target": "yousg feel them"
+      },
+      {
+        "id": "r-14",
+        "source": "musiɬ",
+        "target": "we feel him"
+      },
+      {
+        "id": "r-15",
+        "source": "slqct",
+        "target": "they find me"
+      }
+    ]
+  },
+  "tasks": [
+    {
+      "id": "t1",
+      "label": "a",
+      "prompt": "Match the following Nuxalk verb forms to their English translations:"
+    },
+    {
+      "id": "t2",
+      "label": "1",
+      "prompt": "ʔawlatup                                         A.     we make him come"
+    },
+    {
+      "id": "t3",
+      "label": "2",
+      "prompt": "musatums                                         B.     youpl make us walk"
+    },
+    {
+      "id": "t4",
+      "label": "3",
+      "prompt": "ckttuɬ                                           C.     youpl make him follow"
+    },
+    {
+      "id": "t5",
+      "label": "4",
+      "prompt": "ʔayaɬtumuɬp                                      D.     we make yousg go"
+    },
+    {
+      "id": "t6",
+      "label": "5",
+      "prompt": "λaptumuɬnu                                       E.     he makes me feel"
+    },
+    {
+      "id": "t7",
+      "label": "b",
+      "prompt": "The verb form ʔawlsap contains an error. Briefly explain why and translate the corrected verb form into English."
+    },
+    {
+      "id": "t8",
+      "label": "c",
+      "prompt": "Translate into English:"
+    },
+    {
+      "id": "t9",
+      "label": "6",
+      "prompt": "λaptumx              7. slqatumuɬap            8. cpip                     9. kxtis"
+    },
+    {
+      "id": "t10",
+      "label": "d",
+      "prompt": "Translate into Nuxalk:"
+    },
+    {
+      "id": "t11",
+      "label": "10",
+      "prompt": "youpl hide                  12. I follow them                    14. they feel him"
+    },
+    {
+      "id": "t12",
+      "label": "11",
+      "prompt": "I make yousg hide           13. yousg know him                   15. they make me dive △ !     Nuxalk is an endangered language of the Salish family spoken in the Bella Coola region of Canada. ʔ, ɬ, and λ are consonants. —Faraz Ahmed"
+    }
+  ],
+  "pdf_url": "https://olimpicos.net/files/hklo/HKLO_2025_Q2.pdf",
+  "solution_pdf_url": "https://olimpicos.net/files/hklo/HKLO_2025_S2.pdf"
+}

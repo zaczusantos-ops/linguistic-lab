@@ -1,0 +1,68 @@
+{
+  "id": "naclo-2017-round-202-9-basque-tasque",
+  "title": "Basque Tasque",
+  "olympiad": "NACLO",
+  "year": 2017,
+  "language": "Basque",
+  "type": "rosetta",
+  "difficulty": "Intermediate",
+  "source_url": "https://olimpicos.net/naclo/#2017",
+  "round": "Problems",
+  "problem_number": "9",
+  "intro": "Basque is the language spoken by approximately 700,000 Basques inhabiting a region along the Pyrenees on the border of northern Spain and southwestern France. Below are some sentences in Basque along with their unmatched translations into well-formed English. Answer the following questions in the Answer Sheets. I1. Match the correct English translation to the sentences in Basque. a.              b.             c.               d.     e.              f.             g.         h. i.             j.             k.               l.     m. I2. Translate the following Basque sentences into English. a. Neskak problema daki. b. Emakumearen etxea Europan da. c. Nire aitaren liburu berria irrakuri dut. d. Aitarekin hotelera joango naiz.",
+  "corpus": {
+    "sourceLabel": "Basque",
+    "targetLabel": "English / Gloss",
+    "entries": [
+      {
+        "id": "r-1",
+        "source": "Basque",
+        "target": "English"
+      },
+      {
+        "id": "r-2",
+        "source": "i.",
+        "target": "Nire semeak kotxe berria erosi du."
+      },
+      {
+        "id": "r-3",
+        "source": "(I)",
+        "target": "The Atlantic is not a forest."
+      },
+      {
+        "id": "r-4",
+        "source": "j.",
+        "target": "Ez dakit."
+      },
+      {
+        "id": "r-5",
+        "source": "(J)",
+        "target": "I want the girl’s car."
+      },
+      {
+        "id": "r-6",
+        "source": "m. Ardoarekin pasta jaten dut.",
+        "target": "(M) The child has fallen in the street."
+      },
+      {
+        "id": "r-7",
+        "source": "Basque",
+        "target": "English"
+      },
+      {
+        "id": "r-8",
+        "source": "familia",
+        "target": "family"
+      }
+    ]
+  },
+  "tasks": [
+    {
+      "id": "t1",
+      "label": "1",
+      "prompt": "Solve the tasks in the Official Problem PDF and record your rules and translations here."
+    }
+  ],
+  "pdf_url": "https://olimpicos.net/files/naclo/NACLO_2017_2_Q9.pdf",
+  "solution_pdf_url": "https://olimpicos.net/files/naclo/NACLO_2017_2_S9.pdf"
+}

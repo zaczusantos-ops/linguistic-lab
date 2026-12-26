@@ -1,0 +1,73 @@
+{
+  "id": "uklo-2017-round-202-4-muddled-hieroglyphs",
+  "title": "Muddled hieroglyphs",
+  "olympiad": "UKLO",
+  "year": 2017,
+  "language": "Muddled hieroglyphs",
+  "type": "rosetta",
+  "difficulty": "Intermediate",
+  "source_url": "https://olimpicos.net/uklo/#2017",
+  "round": "Problems",
+  "problem_number": "4",
+  "intro": "Your name:\n\nThe UK Linguistics Olympiad 2017 Round 2 Problem 4. Muddled hieroglyphs Why was it so hard to work out how Egyptian hieroglyphs worked? Here's a taste of the complexities in the system, which explain why it was such a leap forward not only when Champollion deciphered the hieroglyphs in 1822, but even more impressively when the Phoenicians developed their alphabet out of the hieroglyphic system. The Egyptian system was extremely complicated because there were eventually 5,000 different 'glyphs' (shapes) which were combined in complicated and inconsistent ways to represent words. Each hieroglyph-pattern might combine glyphs relating to its meaning, to its grammar, and/or to its pronunciation.\n\nThe first table illustrate all the main possibilities for relating a hieroglyph-pattern (in the first column) to a word (defined by pronunciation and meaning in the second and third columns).",
+  "corpus": {
+    "sourceLabel": "Muddled hieroglyphs",
+    "targetLabel": "English / Gloss",
+    "entries": [
+      {
+        "id": "r-1",
+        "source": "/yw/",
+        "target": "is"
+      },
+      {
+        "id": "r-2",
+        "source": "/nfr/",
+        "target": "happily"
+      },
+      {
+        "id": "r-3",
+        "source": "/nfr/",
+        "target": "good, beautiful"
+      },
+      {
+        "id": "r-4",
+        "source": "/nfrt/",
+        "target": "cows"
+      },
+      {
+        "id": "r-5",
+        "source": "2",
+        "target": "3"
+      },
+      {
+        "id": "r-6",
+        "source": "5",
+        "target": "6"
+      },
+      {
+        "id": "r-7",
+        "source": "8",
+        "target": "9"
+      },
+      {
+        "id": "r-8",
+        "source": "11",
+        "target": "12"
+      },
+      {
+        "id": "r-9",
+        "source": "14",
+        "target": "15"
+      }
+    ]
+  },
+  "tasks": [
+    {
+      "id": "t1",
+      "label": "1",
+      "prompt": "Problem 2.4 Muddled hieroglyphs (answer blank) 1     2     3    4    5    6    7    8 9     10    11   12   13   14   15   16"
+    }
+  ],
+  "pdf_url": "https://olimpicos.net/files/uklo/UKLO_2017_2_Q4.pdf",
+  "solution_pdf_url": "https://olimpicos.net/files/uklo/UKLO_2017_2_S4.pdf"
+}

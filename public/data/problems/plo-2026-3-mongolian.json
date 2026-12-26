@@ -1,0 +1,140 @@
+{
+  "id": "plo-2026-3-mongolian",
+  "title": "Mongolian",
+  "olympiad": "PLO",
+  "year": 2026,
+  "language": "Mongolian",
+  "type": "phonology",
+  "difficulty": "Advanced",
+  "source_url": "https://olimpicos.net/plo/#2026",
+  "round": "Junior and Senior",
+  "problem_number": "3",
+  "intro": "Below are some phone numbers, and their Khalkha Mongolian3 equivalents when read out loud in arbitrary order:",
+  "corpus": {
+    "formALabel": "Form A",
+    "formBLabel": "Form B",
+    "entries": [
+      {
+        "id": "p-1",
+        "formA": "naya dal tavin gurav döčin tav",
+        "formB": "A.",
+        "gloss": "99203916"
+      },
+      {
+        "id": "p-2",
+        "formA": "nayan gurav tavin naim yeren tav arav",
+        "formB": "B.",
+        "gloss": "94618324"
+      },
+      {
+        "id": "p-3",
+        "formA": "nayan tav arvan yes döčin zurgaa dalan gurav",
+        "formB": "C.",
+        "gloss": "91282187"
+      },
+      {
+        "id": "p-4",
+        "formA": "nayan zurgaa teg yes xorin döröv guč",
+        "formB": "D.",
+        "gloss": "90774062"
+      },
+      {
+        "id": "p-5",
+        "formA": "yer dalan doloo döč žaran xoyor",
+        "formB": "E.",
+        "gloss": "86092430"
+      },
+      {
+        "id": "p-6",
+        "formA": "yeren döröv žaran neg nayan gurav xorin döröv",
+        "formB": "F.",
+        "gloss": "85194673"
+      },
+      {
+        "id": "p-7",
+        "formA": "yeren neg xorin naim xorin neg nayan doloo",
+        "formB": "G.",
+        "gloss": "83589510"
+      },
+      {
+        "id": "p-8",
+        "formA": "yeren yes xor’ gučin yes arvan zurgaa",
+        "formB": "H.",
+        "gloss": "80705345"
+      }
+    ]
+  },
+  "tasks": [
+    {
+      "id": "t1",
+      "label": "1",
+      "prompt": "(4 marks) Determine the correct correspondences."
+    },
+    {
+      "id": "t2",
+      "label": "2",
+      "prompt": "(7 marks) When saying the numbers out loud there are three pauses. For example, (a) would be read like “naya PAUSE dal PAUSE tavin gurav PAUSE döčin neg”. For the following numbers below in your answer sheet, put “|” where the pauses should go."
+    },
+    {
+      "id": "t3",
+      "label": "b",
+      "prompt": "nayan gurav tavin naim yeren tav arav"
+    },
+    {
+      "id": "t4",
+      "label": "c",
+      "prompt": "nayan tav arvan yes döčin zurgaa dalan gurav"
+    },
+    {
+      "id": "t5",
+      "label": "d",
+      "prompt": "nayan zurgaa teg yes xorin döröv guč"
+    },
+    {
+      "id": "t6",
+      "label": "e",
+      "prompt": "yer dalan doloo döč žaran xoyor"
+    },
+    {
+      "id": "t7",
+      "label": "f",
+      "prompt": "yeren döröv žaran neg nayan gurav xorin döröv"
+    },
+    {
+      "id": "t8",
+      "label": "g",
+      "prompt": "yeren neg xorin naim xorin neg nayan doloo"
+    },
+    {
+      "id": "t9",
+      "label": "h",
+      "prompt": "yeren yes xor’ gučin yes arvan zurgaa"
+    },
+    {
+      "id": "t10",
+      "label": "3",
+      "prompt": "(5 marks) Write the following phone numbers in digits:"
+    },
+    {
+      "id": "t11",
+      "label": "a",
+      "prompt": "yeren tav teg xoyor nayan doloo arvan doloo"
+    },
+    {
+      "id": "t12",
+      "label": "b",
+      "prompt": "naya tavin zurgaa yeren doloo teg teg ö is a vowel. č and ž are pronounced like ch and j respectively. ’ after a consonant indicates that it is pronounced close to the palate. Khalkha Mongolian is spoken by around 3 million people."
+    },
+    {
+      "id": "t13",
+      "label": "c",
+      "prompt": "žaran zurgaa tav’ gučin naim dalan yes"
+    },
+    {
+      "id": "t14",
+      "label": "4",
+      "prompt": "(4 marks) Explain how to read phone numbers aloud in Mongolian, including when to pause. – Deeraj Pothapragada"
+    }
+  ],
+  "pdf_url": "https://olimpicos.net/files/plo/PLO_2026_Q3.pdf"
+}

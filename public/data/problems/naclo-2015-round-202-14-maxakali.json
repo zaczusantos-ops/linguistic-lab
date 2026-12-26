@@ -1,0 +1,94 @@
+{
+  "id": "naclo-2015-round-202-14-maxakali",
+  "title": "Maxakali",
+  "olympiad": "NACLO",
+  "year": 2015,
+  "language": "Maxakalí",
+  "type": "phonology",
+  "difficulty": "Intermediate",
+  "source_url": "https://olimpicos.net/naclo/#2015",
+  "round": "Problems",
+  "problem_number": "14",
+  "intro": "Maxakalí is an Amazonian language in the Macro-Jê language family. It is spoken in the eastern Brazilian re- gion of Minas Gerais by about only about 1200 indigenous inhabitants of small villages. In this problem you will have to match words and phrases to their meanings in English; write your answers in the Answer Sheets. Words and phrases in Maxakalí and English have been alphabetized in the table below. Pronunciation Notes: A tilde (~) above a vowel means that it is pronounced nasally. The letter <x> repre- sents a sound like English ‘sh,’ and the letter <’> represents a glottal stop, or a catch in the throat like that represented by the hyphen in ‘uh-oh.’ Other letters are reasonably similar to their equivalents in Spanish, Jap- anese, or Latin.",
+  "corpus": {
+    "formALabel": "Form A",
+    "formBLabel": "Form B",
+    "entries": [
+      {
+        "id": "p-1",
+        "formA": "ka’õgãhã",
+        "formB": "A.",
+        "gloss": "cover"
+      },
+      {
+        "id": "p-2",
+        "formA": "ka’ok",
+        "formB": "B.",
+        "gloss": "eye"
+      },
+      {
+        "id": "p-3",
+        "formA": "kuxa",
+        "formB": "C.",
+        "gloss": "eyelid"
+      },
+      {
+        "id": "p-4",
+        "formA": "mĩkax",
+        "formB": "E.",
+        "gloss": "to go"
+      },
+      {
+        "id": "p-5",
+        "formA": "mĩkaxxax",
+        "formB": "F.",
+        "gloss": "hard"
+      },
+      {
+        "id": "p-6",
+        "formA": "mĩptut mõg kuxa",
+        "formB": "I.",
+        "gloss": "house"
+      },
+      {
+        "id": "p-7",
+        "formA": "10. mĩptut mõg pata",
+        "formB": "J.",
+        "gloss": "knife"
+      },
+      {
+        "id": "p-8",
+        "formA": "11. mõg",
+        "formB": "K.",
+        "gloss": "knife sheath"
+      },
+      {
+        "id": "p-9",
+        "formA": "12. mõgãhã",
+        "formB": "L.",
+        "gloss": "to lead"
+      },
+      {
+        "id": "p-10",
+        "formA": "16. pataxax",
+        "formB": "P.",
+        "gloss": "to be stubborn"
+      },
+      {
+        "id": "p-11",
+        "formA": "18. xax",
+        "formB": "R.",
+        "gloss": "wide awake"
+      }
+    ]
+  },
+  "tasks": [
+    {
+      "id": "t1",
+      "label": "1",
+      "prompt": "Solve the tasks in the Official Problem PDF and record your rules and translations here."
+    }
+  ],
+  "pdf_url": "https://olimpicos.net/files/naclo/NACLO_2015_2_Q14.pdf",
+  "solution_pdf_url": "https://olimpicos.net/files/naclo/NACLO_2015_2_S14.pdf"
+}

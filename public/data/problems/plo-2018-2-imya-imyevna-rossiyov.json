@@ -1,0 +1,43 @@
+{
+  "id": "plo-2018-2-imya-imyevna-rossiyov",
+  "title": "Imya Imyevna Rossiyov",
+  "olympiad": "PLO",
+  "year": 2018,
+  "language": "Imya Imyevna Rossiyov",
+  "type": "rosetta",
+  "difficulty": "Advanced",
+  "source_url": "https://olimpicos.net/plo/#2018",
+  "round": "Junior and Senior",
+  "problem_number": "2",
+  "intro": "Problem designed by Saujas Vaduguru You are studying a Russian language and culture course in college, and as part of an assignment, you have to figure out how the Russian family naming system works. You are given the scheme of a family tree, and the statements by people where they name some people to whom they are related. These relatives may be their parent, child, or sibling. The statements include names of some people who do not fit in the given scheme for the family tree. In the figure, an arrow goes from a parent to a child. Rounded nodes are for female names and rectangular ones are for male names. (naming relatives) are from members represented in the family tree — A through L. But, the statements themselves may",
+  "corpus": {
+    "sourceLabel": "Imya Imyevna Rossiyov",
+    "targetLabel": "English / Gloss",
+    "entries": [
+      {
+        "id": "r-1",
+        "source": "names",
+        "target": "are"
+      },
+      {
+        "id": "r-2",
+        "source": "followed",
+        "target": "by"
+      }
+    ]
+  },
+  "tasks": [
+    {
+      "id": "t1",
+      "label": "1",
+      "prompt": "[Answer Booklet]: Fill in the full, three-part names of the family members A-L in the family tree. If there are multiple possible solutions, write only one. Assignment 2: Explain how the Russian naming system works."
+    },
+    {
+      "id": "t2",
+      "label": "3",
+      "prompt": "[Answer Booklet]: There is a grammatical error in the title of the problem. What is it? Notes: Russian is an East Slavic language and an official language in Russia, Belarus, Kazakhstan, Kyrgyzstan and many minor or unrecognized territories. It is the most geographically widespread language of Eurasia. It is also the largest native language in Europe, with 144 million native speakers in Russia, Ukraine and Belarus."
+    }
+  ],
+  "pdf_url": "https://olimpicos.net/files/plo/PLO_2018_Q2.pdf",
+  "solution_pdf_url": "https://olimpicos.net/files/plo/PLO_2018_S2.pdf"
+}

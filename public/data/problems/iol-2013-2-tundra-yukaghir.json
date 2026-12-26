@@ -1,0 +1,37 @@
+{
+  "id": "iol-2013-2-tundra-yukaghir",
+  "title": "Tundra Yukaghir",
+  "olympiad": "IOL",
+  "year": 2013,
+  "language": "Tundra Yukaghir",
+  "type": "rosetta",
+  "difficulty": "Olympiad",
+  "source_url": "https://olimpicos.net/iol/#2013",
+  "round": "Individual Contest",
+  "problem_number": "2",
+  "intro": "Individual Contest Problems\n\nProblem #2 (20 points). Here are some words in Tundra Yukaghir and their English translations in arbitrary order:\n\nilennime, joqonnime, saancohoje, johudawur, ilenlegul, cireme, johul, aariinmøŋer, joqodile, møŋer, ciremennime, joqoncohoje, saadoŋoj, uoduo, oŋoj, aariinjohul, uodawur, joqol gunshot, wooden box, nose, bird, Yakut knife, deer feed, bag, riﬂe’s muzzle, horse, nose case, wooden house, grandchild, thunder, Yakut person, cradle, herd of deer, wooden knife, nest",
+  "corpus": {
+    "sourceLabel": "Tundra Yukaghir",
+    "targetLabel": "English / Notes",
+    "entries": []
+  },
+  "tasks": [
+    {
+      "id": "t1",
+      "label": "a",
+      "prompt": "Determine the correct correspondences."
+    },
+    {
+      "id": "t2",
+      "label": "b",
+      "prompt": "The word ewce means ‘tip, point’. Translate into English: aarii, aariidoŋoj, ciremedawur, ile, johudewce, legul, saal, saannime, uo. Two of these words have the same meanings as two of the words in the data."
+    },
+    {
+      "id": "t3",
+      "label": "c",
+      "prompt": "The word cuo means ‘iron’. Translate into Yukaghir: iron bird, snoring, tip of knife’s blade, sack for provisions. If you aren’t sure how to translate some word, explain why. △ !    Tundra Yukaghir is the language of a small population in Northeast Siberia. It is only spoken by several dozen mostly aged people, as many Yukaghirs have abandoned it in favour of Russian or one of the languages of their more numerous neighbours, who are often bearers"
+    }
+  ],
+  "pdf_url": "https://olimpicos.net/files/iol/IOL_2013_Q1-5.pdf",
+  "solution_pdf_url": "https://olimpicos.net/files/iol/IOL_2013_S1-5.pdf"
+}

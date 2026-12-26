@@ -1,0 +1,73 @@
+{
+  "id": "naclo-2015-round-202-9-old-english",
+  "title": "Old English",
+  "olympiad": "NACLO",
+  "year": 2015,
+  "language": "Old English",
+  "type": "rosetta",
+  "difficulty": "Intermediate",
+  "source_url": "https://olimpicos.net/naclo/#2015",
+  "round": "Problems",
+  "problem_number": "9",
+  "intro": "English has changed a lot since the period in which Germanic languages were brought to the British Isles over 1500 years ago. In this puzzle, you will look at some ways in which Old English (the name we give to the vari- eties of English that existed from the 5th century to the 12th century) differs from Modern English. Note: The letter þ is pronounced like the ‘th’ in thin; the letter æ is pronounced like the ‘a’ in cat. I1. Translate the following from Old English into Modern English. a. se cyning eow lufode b. ge lufodon þæt mægden c. wit inc lufodon I2. Translate the following from Modern English into Old English. a. The prince loved the child. b. The child loved the prince. c. We all loved the child.",
+  "corpus": {
+    "sourceLabel": "Old English",
+    "targetLabel": "English / Gloss",
+    "entries": [
+      {
+        "id": "r-1",
+        "source": "Old English",
+        "target": "Modern English"
+      },
+      {
+        "id": "r-2",
+        "source": "wit lufodon þæt mægden",
+        "target": "we two loved the girl"
+      },
+      {
+        "id": "r-3",
+        "source": "þæt cild unc lufode",
+        "target": "the child loved us two"
+      },
+      {
+        "id": "r-4",
+        "source": "ge lufodon þone cyning",
+        "target": "you all loved the king"
+      },
+      {
+        "id": "r-5",
+        "source": "se cyning inc lufode",
+        "target": "the king loved you two"
+      },
+      {
+        "id": "r-6",
+        "source": "þæt mægden we lufodon",
+        "target": "we all loved the girl"
+      },
+      {
+        "id": "r-7",
+        "source": "we inc lufodon",
+        "target": "we all loved you two"
+      },
+      {
+        "id": "r-8",
+        "source": "wit eow lufodon",
+        "target": "we two loved you all"
+      },
+      {
+        "id": "r-9",
+        "source": "se æþeling unc lufode",
+        "target": "the prince loved us two"
+      }
+    ]
+  },
+  "tasks": [
+    {
+      "id": "t1",
+      "label": "1",
+      "prompt": "Solve the tasks in the Official Problem PDF and record your rules and translations here."
+    }
+  ],
+  "pdf_url": "https://olimpicos.net/files/naclo/NACLO_2015_2_Q9.pdf",
+  "solution_pdf_url": "https://olimpicos.net/files/naclo/NACLO_2015_2_S9.pdf"
+}

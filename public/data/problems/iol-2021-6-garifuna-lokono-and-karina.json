@@ -1,0 +1,383 @@
+{
+  "id": "iol-2021-6-garifuna-lokono-and-karina",
+  "title": "Garífuna, Lokono and Kari’ña",
+  "olympiad": "IOL",
+  "year": 2021,
+  "language": "Garífuna, Lokono and Kari’ña",
+  "type": "kibuzi",
+  "difficulty": "Olympiad",
+  "source_url": "https://olimpicos.net/iol/#2021",
+  "round": "Team Contest",
+  "problem_number": "6",
+  "intro": "Ventspils (Latvia), 19–23 July 2021 Team Contest Problem\n\nHere are some sentences in Garífuna. Most of them were taken from two texts (Garinagu and Áfaruwati méisturu luagu mua).\n\nhani, abanti hadeiruni. houdin waguburigu óuchaha. runiwa kei haidamuni. ñeingiñe tidan IDES, Elmer. giñe, anurarügütiwa ñein giñe tidan ǘrüwa guríara. [Sp. casco ‘helmet’].",
+  "corpus": {
+    "sourceLabel": "Garífuna, Lokono and Kari’ña",
+    "targetLabel": "Translations (Scrambled)",
+    "sourceItems": [
+      {
+        "id": "s-1",
+        "text": "I’ll tell youpl how we arrived at this place called Honduras."
+      },
+      {
+        "id": "s-2",
+        "text": "When the time came for us to be sent away from St Vincent, we fled from there in three"
+      },
+      {
+        "id": "s-3",
+        "text": "Then we came in order to be able to come [/get] away from the Whites, because they"
+      },
+      {
+        "id": "s-4",
+        "text": "As we didn’t want to be slaves – because ever since we arrived to that place we were"
+      },
+      {
+        "id": "s-5",
+        "text": "On one [of the ships], then, they threw quicklime in the flour so that they would die."
+      },
+      {
+        "id": "s-6",
+        "text": "Those from one ship died when they started to knead the flour in order to make tortillas."
+      },
+      {
+        "id": "s-7",
+        "text": "They ate the tortillas and then died on their way."
+      },
+      {
+        "id": "s-8",
+        "text": "Few of us arrived here."
+      },
+      {
+        "id": "s-9",
+        "text": "Only two ships arrived in Roatán."
+      },
+      {
+        "id": "s-10",
+        "text": "When we arrived in Roatán, it was 12 April."
+      },
+      {
+        "id": "s-11",
+        "text": "From here we went to Belize, others to Nicaragua, others to Guatemala."
+      },
+      {
+        "id": "s-12",
+        "text": "Then all of us settled next to the beach, because we found our means of subsistence there,"
+      },
+      {
+        "id": "s-13",
+        "text": "So we engage ourselves with agriculture everywhere so that we can bake the cassava"
+      },
+      {
+        "id": "s-14",
+        "text": "Ever since we’ve arrived at this place called Honduras, we have been putting up with"
+      },
+      {
+        "id": "s-15",
+        "text": "The teacher Marlon came from Belize when he was four years old."
+      },
+      {
+        "id": "s-16",
+        "text": "Here in Trujillo, he entered the first grade [and stayed] until he finished the sixth grade."
+      },
+      {
+        "id": "s-17",
+        "text": "After he finished [primary school], his granny came and talked to my father so that he"
+      },
+      {
+        "id": "s-18",
+        "text": "When he started working, he sold chairs and tables."
+      },
+      {
+        "id": "s-19",
+        "text": "So he registered and entered secondary school."
+      },
+      {
+        "id": "s-20",
+        "text": "After he finished, he did his basic plan and got an accountancy diploma; he did his"
+      },
+      {
+        "id": "s-21",
+        "text": "After he did his internship at the IDES, they gave him work there at the wood repair"
+      },
+      {
+        "id": "s-22",
+        "text": "But he liked the work and he set [up] his [own] repair shop at their place."
+      },
+      {
+        "id": "s-23",
+        "text": "So he liked sowing; he had land in Tres Conchas, as they call it."
+      },
+      {
+        "id": "s-24",
+        "text": "He sowed there; every time he went out of the secondary school in the afternoon he went"
+      },
+      {
+        "id": "s-25",
+        "text": "But there was a mestizo who kept arguing with him about that land, until he [ended] up"
+      },
+      {
+        "id": "s-26",
+        "text": "That day ended, it was ten o’clock and he didn’t arrive [/hadn’t arrived], [so] his wife"
+      },
+      {
+        "id": "s-27",
+        "text": "Then they told her that he wasn’t [with them]."
+      },
+      {
+        "id": "s-28",
+        "text": "So she called his aunt in order to ask her [why it was] that it was past midnight and he"
+      },
+      {
+        "id": "s-29",
+        "text": "They again called a friend of his called Fernando, who left to search together with another"
+      },
+      {
+        "id": "s-30",
+        "text": "When they arrived in that place, they found only his motorcycle and his helmet."
+      },
+      {
+        "id": "s-31",
+        "text": "Then they looked for him and didn’t find him."
+      },
+      {
+        "id": "s-32",
+        "text": "Then they came to the police so that they would go with them to look for him, [but] they"
+      }
+    ],
+    "targetItems": [
+      {
+        "id": "t-1",
+        "label": "A",
+        "text": "Aban háluahani, madein hamuti."
+      },
+      {
+        "id": "t-2",
+        "label": "B",
+        "text": "Aban hariñagun tun uwala."
+      },
+      {
+        "id": "t-3",
+        "label": "C",
+        "text": "Aban hayabuin súdara lun houdin aríahai hama, mahantiñu dari laruga, binafi ligía hálua-"
+      },
+      {
+        "id": "t-4",
+        "label": "D",
+        "text": "Aban sunti wagía laru beya waganowa lugundun le ñeingiñela wadeirai wawiwandun lun"
+      },
+      {
+        "id": "t-5",
+        "label": "E",
+        "text": "Aban wayabuin lun gabarabaila wayabuin hauéi harutiñu lugundun le habuserun hayusu-"
+      },
+      {
+        "id": "t-6",
+        "label": "F",
+        "text": "Abanya hawarun lun aban lumada, Fernando liña, aban lidin áluahai lumaya aban méisturu"
+      },
+      {
+        "id": "t-7",
+        "label": "G",
+        "text": "Aluguruwatu muna to luagu buiti tebegi."
+      },
+      {
+        "id": "t-8",
+        "label": "H",
+        "text": "Anhein ayawaha irahü, bíchigame duna lun."
+      },
+      {
+        "id": "t-9",
+        "label": "I",
+        "text": "Ariengatina bun lun bichugunu lun."
+      },
+      {
+        "id": "t-10",
+        "label": "J",
+        "text": "Ariengatiñu hayabuibala."
+      },
+      {
+        "id": "t-11",
+        "label": "K",
+        "text": "¿Átiri bafayeha tuagu dúnigu?"
+      },
+      {
+        "id": "t-12",
+        "label": "L",
+        "text": "Biamarugaru guríara achülüra yaroun Rubadan."
+      },
+      {
+        "id": "t-13",
+        "label": "M",
+        "text": "Dan layánuhan numa sunwandan náunabuni."
+      },
+      {
+        "id": "t-14",
+        "label": "N",
+        "text": "Dan le achülürubai ora [Sp. hora ‘time, hour’] lun wounahouniwa wayabuibai Yurumein"
+      },
+      {
+        "id": "t-15",
+        "label": "O",
+        "text": "Dan le hachülürun lidan fulasu le, hadeirunrügü limoto [Sp. moto ‘motorcycle’] labu likasku"
+      },
+      {
+        "id": "t-16",
+        "label": "P",
+        "text": "Dan le tatihali nadagimei aban laluguraha halaü, dábula."
+      },
+      {
+        "id": "t-17",
+        "label": "Q",
+        "text": "Dan me liabin búguchi, aban towen búguchu."
+      },
+      {
+        "id": "t-18",
+        "label": "R",
+        "text": "Darí numuti irahü le meiginbai uwi."
+      },
+      {
+        "id": "t-19",
+        "label": "S",
+        "text": "Daríti tachülürun lúguchu aban tariñagun lunla madourunla chumagü le áfarubani."
+      },
+      {
+        "id": "t-20",
+        "label": "T",
+        "text": "Gürüla ounli núhabu."
+      },
+      {
+        "id": "t-21",
+        "label": "U",
+        "text": "¿Halía barumuga?"
+      },
+      {
+        "id": "t-22",
+        "label": "V",
+        "text": "Hiláguatiñu tidan giñe aban guríara lugunduti le ban hañondogunu flúaru [Eng. flour ‘flour’]"
+      },
+      {
+        "id": "t-23",
+        "label": "W",
+        "text": "Hou hamutu durudia tuguya aban houwegun hañibibaña ñi."
+      },
+      {
+        "id": "t-24",
+        "label": "X",
+        "text": "Ibidieti ni woun kaba lan waluguraha."
+      },
+      {
+        "id": "t-25",
+        "label": "Y",
+        "text": "Ibidieti tiri núguchu lun."
+      },
+      {
+        "id": "t-26",
+        "label": "Z",
+        "text": "¿Ka badügubai?"
+      }
+    ]
+  },
+  "tasks": [
+    {
+      "id": "t1",
+      "label": "a",
+      "prompt": "Find the correct translations of the remaining sentences:"
+    },
+    {
+      "id": "t2",
+      "label": "39",
+      "prompt": "I’ll give you a boat so that you catch many fish."
+    },
+    {
+      "id": "t3",
+      "label": "40",
+      "prompt": "They said that they would come."
+    },
+    {
+      "id": "t4",
+      "label": "41",
+      "prompt": "I told you to give her to him."
+    },
+    {
+      "id": "t5",
+      "label": "42",
+      "prompt": "Let’s not lose our language."
+    },
+    {
+      "id": "t6",
+      "label": "43",
+      "prompt": "When your father comes, your mother will die."
+    },
+    {
+      "id": "t7",
+      "label": "44",
+      "prompt": "The dog bit my hand."
+    },
+    {
+      "id": "t8",
+      "label": "45",
+      "prompt": "If the boy cries, you give him water."
+    },
+    {
+      "id": "t9",
+      "label": "46",
+      "prompt": "Houses are for sale for a good price."
+    },
+    {
+      "id": "t10",
+      "label": "47",
+      "prompt": "This man is tall."
+    },
+    {
+      "id": "t11",
+      "label": "48",
+      "prompt": "This woman is tall."
+    },
+    {
+      "id": "t12",
+      "label": "49",
+      "prompt": "I met the boy who doesn’t eat meat."
+    },
+    {
+      "id": "t13",
+      "label": "50",
+      "prompt": "He doesn’t know my mother’s name."
+    },
+    {
+      "id": "t14",
+      "label": "51",
+      "prompt": "He is rubbing his arm with this broom."
+    },
+    {
+      "id": "t15",
+      "label": "52",
+      "prompt": "I don’t see you."
+    },
+    {
+      "id": "t16",
+      "label": "53",
+      "prompt": "I would come if I could."
+    },
+    {
+      "id": "t17",
+      "label": "54",
+      "prompt": "We don’t know what to sell anymore."
+    },
+    {
+      "id": "t18",
+      "label": "55",
+      "prompt": "When he talks to me, I always answer him."
+    },
+    {
+      "id": "t19",
+      "label": "56",
+      "prompt": "Who gave you this dress?"
+    },
+    {
+      "id": "t20",
+      "label": "57",
+      "prompt": "Where do you sleep?"
+    }
+  ],
+  "pdf_url": "https://olimpicos.net/files/iol/IOL_2021_Q6.pdf",
+  "solution_pdf_url": "https://olimpicos.net/files/iol/IOL_2021_S6.pdf"
+}

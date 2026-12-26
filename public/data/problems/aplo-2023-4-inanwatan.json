@@ -1,0 +1,133 @@
+{
+  "id": "aplo-2023-4-inanwatan",
+  "title": "Inanwatan",
+  "olympiad": "APLO",
+  "year": 2023,
+  "language": "Inanwatan",
+  "type": "rosetta",
+  "difficulty": "Advanced",
+  "source_url": "https://olimpicos.net/aplo/#2023",
+  "round": "Problems",
+  "problem_number": "4",
+  "intro": "Problem 4 (20 points). Here are some sentences in Inanwatan and their English translations: My mother’s snake will fall. This hawk belongs to the writer (f)’s son. His mother will hit him in my son’s house. The cockatoo’s son hits us for his mother’s snake. This lake belongs to that woman’s boar’s mother.",
+  "corpus": {
+    "sourceLabel": "Inanwatan",
+    "targetLabel": "English / Gloss",
+    "entries": [
+      {
+        "id": "r-1",
+        "source": "The hawk speaks.",
+        "target": "This mouse belongs to the writer (f)."
+      },
+      {
+        "id": "r-2",
+        "source": "He will cry in the river.",
+        "target": "The tortoise’s mother bites us."
+      },
+      {
+        "id": "r-3",
+        "source": "His son will sleep.",
+        "target": "That cockatoo bites the taro."
+      },
+      {
+        "id": "r-4",
+        "source": "She will hit the taro.",
+        "target": "This snake’s father cuts him."
+      },
+      {
+        "id": "r-5",
+        "source": "He bites me for the sow.",
+        "target": "He will bite me for the fish’s father."
+      },
+      {
+        "id": "r-6",
+        "source": "His sister becomes ill.",
+        "target": "The devil’s sister cries."
+      },
+      {
+        "id": "r-7",
+        "source": "13.",
+        "target": "Naqido aga medo noosabe."
+      },
+      {
+        "id": "r-8",
+        "source": "14.",
+        "target": "Idabe esai buqaritawo aga qotoqowaredaso."
+      },
+      {
+        "id": "r-9",
+        "source": "15.",
+        "target": "Qido naqotoqoware aga meqarowo obosabe."
+      },
+      {
+        "id": "r-10",
+        "source": "16.",
+        "target": "Qeqake aga qotoqoware qido aga medora meriobobi."
+      },
+      {
+        "id": "r-11",
+        "source": "17.",
+        "target": "Taragaro ewai owoidaga mesidao aga bide aga qidodawo."
+      }
+    ]
+  },
+  "tasks": [
+    {
+      "id": "t1",
+      "label": "a",
+      "prompt": "Translate into English:"
+    },
+    {
+      "id": "t2",
+      "label": "18",
+      "prompt": "Meqaro ewai naqidedawo."
+    },
+    {
+      "id": "t3",
+      "label": "19",
+      "prompt": "Ato ewaidaga utora qesabe."
+    },
+    {
+      "id": "t4",
+      "label": "20",
+      "prompt": "Niqido aga bide moobobi."
+    },
+    {
+      "id": "t5",
+      "label": "21",
+      "prompt": "Idabe osoidaga peraqote aga meqarowo meroobi. One of the sentences has two possible translations. Provide them both."
+    },
+    {
+      "id": "t6",
+      "label": "b",
+      "prompt": "Translate into Inanwatan:"
+    },
+    {
+      "id": "t7",
+      "label": "22",
+      "prompt": "The sow sleeps."
+    },
+    {
+      "id": "t8",
+      "label": "23",
+      "prompt": "That devil will hit us for our daughter."
+    },
+    {
+      "id": "t9",
+      "label": "24",
+      "prompt": "That taro belongs to his brother."
+    },
+    {
+      "id": "t10",
+      "label": "25",
+      "prompt": "This man’s father hits him in that river."
+    },
+    {
+      "id": "t11",
+      "label": "26",
+      "prompt": "The writer (m)’s tortoise cuts me in the lake. △ !    Inanwatan belongs to the South Bird’s Head group of the Trans-New Guinea family. It is spoken by approx. 800 people in the Southwest Papua province, Indonesia. The subscripts (M) and (F) refer to masculine and feminine gender, respectively. A boar and a sow represent a male and a female pig, respectively. A cockatoo is a kind of bird. A taro is a plant.                                                      — Kazune Sato"
+    }
+  ],
+  "pdf_url": "https://olimpicos.net/files/aplo/APLO_2023_Q4.pdf",
+  "solution_pdf_url": "https://olimpicos.net/files/aplo/APLO_2023_S4.pdf"
+}

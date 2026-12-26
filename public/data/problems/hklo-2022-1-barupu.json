@@ -1,0 +1,158 @@
+{
+  "id": "hklo-2022-1-barupu",
+  "title": "Barupu",
+  "olympiad": "HKLO",
+  "year": 2022,
+  "language": "Barupu",
+  "type": "rosetta",
+  "difficulty": "Intermediate",
+  "source_url": "https://olimpicos.net/hklo/#2022",
+  "round": "Problems",
+  "problem_number": "1",
+  "intro": "kwau          to vomit           ropoe    to deceive            ura     to swim kinakina      to think           pako     to be big             yara    to see Now you are given some sentences in Barupu together with their English translation:",
+  "corpus": {
+    "sourceLabel": "Barupu",
+    "targetLabel": "English / Gloss",
+    "entries": [
+      {
+        "id": "r-1",
+        "source": "Problem 1 (25 points).",
+        "target": "Here are some verb roots in Barupu and their English translations:"
+      },
+      {
+        "id": "r-2",
+        "source": "risii",
+        "target": "to smell"
+      },
+      {
+        "id": "r-3",
+        "source": "kempupu",
+        "target": "I (F) flew."
+      },
+      {
+        "id": "r-4",
+        "source": "koaichori",
+        "target": "She sneezed."
+      },
+      {
+        "id": "r-5",
+        "source": "kenute",
+        "target": "I (F) walked."
+      },
+      {
+        "id": "r-6",
+        "source": "nengkwanu",
+        "target": "I (F) will vomit."
+      },
+      {
+        "id": "r-7",
+        "source": "nawte",
+        "target": "He will walk."
+      },
+      {
+        "id": "r-8",
+        "source": "kemitimere",
+        "target": "We opened them(F)."
+      },
+      {
+        "id": "r-9",
+        "source": "kanayaraw",
+        "target": "I (M) saw her."
+      },
+      {
+        "id": "r-10",
+        "source": "kereytiromi",
+        "target": "They (F) threw us."
+      },
+      {
+        "id": "r-11",
+        "source": "kemirinu",
+        "target": "We pulled her."
+      },
+      {
+        "id": "r-12",
+        "source": "kenitinow",
+        "target": "I (F) threw her."
+      },
+      {
+        "id": "r-13",
+        "source": "kakwaru",
+        "target": "He vomited."
+      },
+      {
+        "id": "r-14",
+        "source": "nakompu",
+        "target": "He will fight you(PL, M)."
+      },
+      {
+        "id": "r-15",
+        "source": "noyaraka",
+        "target": "She will see him."
+      },
+      {
+        "id": "r-16",
+        "source": "kerekwaru",
+        "target": "They (F) vomited."
+      },
+      {
+        "id": "r-17",
+        "source": "nekinakina",
+        "target": "They (M) will think."
+      },
+      {
+        "id": "r-18",
+        "source": "nemiropomepu",
+        "target": "We will deceive you(PL, M)."
+      },
+      {
+        "id": "r-19",
+        "source": "kemyaichomi",
+        "target": "We sneezed."
+      },
+      {
+        "id": "r-20",
+        "source": "natirere",
+        "target": "He will open them(F)."
+      },
+      {
+        "id": "r-21",
+        "source": "konrini",
+        "target": "You(SG, F) pulled them(M)."
+      }
+    ]
+  },
+  "tasks": [
+    {
+      "id": "t1",
+      "label": "a",
+      "prompt": "Translate into English:                   (b) Translate into Barupu:"
+    },
+    {
+      "id": "t2",
+      "label": "1",
+      "prompt": "kekonu                                   5.   She will throw them(M)."
+    },
+    {
+      "id": "t3",
+      "label": "2",
+      "prompt": "nentinew                                 6.   We smelled her."
+    },
+    {
+      "id": "t4",
+      "label": "3",
+      "prompt": "karoporere                               7.   You(SG, F) will fight them(M)."
+    },
+    {
+      "id": "t5",
+      "label": "4",
+      "prompt": "nompako                                  8.   She swam."
+    },
+    {
+      "id": "t6",
+      "label": "c",
+      "prompt": "You are reading an old grammar book of Barupu, trying to find the root of the verb to fold . On that page, you encounter the sentence nemipori written on the side of a page (which contains the verb to fold ). Nevertheless, both the verb root and the translation of this phrase are missing. What could the root of the verb to fold be and what is the meaning of the sentence you found? Write all posibilities. △ !    Barupu is the name of speakers use to refer to the language Bauni. It belongs to the"
+    }
+  ],
+  "pdf_url": "https://olimpicos.net/files/hklo/HKLO_2022_Q1.pdf",
+  "solution_pdf_url": "https://olimpicos.net/files/hklo/HKLO_2022_S1.pdf"
+}

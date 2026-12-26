@@ -1,0 +1,77 @@
+{
+  "id": "iol-2025-1-dzongkha",
+  "title": "Dzongkha",
+  "olympiad": "IOL",
+  "year": 2025,
+  "language": "Dzongkha",
+  "type": "numerals",
+  "difficulty": "Olympiad",
+  "source_url": "https://olimpicos.net/iol/#2025",
+  "round": "Individual Contest",
+  "problem_number": "1",
+  "intro": "Problem 1 (20 points). Here are some numbers in Dzongkha and their numerical values: 1 — ci       3 — sum        8 — ge        12 — cuɲi        17 — cupdyn          19 — cygu For higher numbers, Dzongkha uses two different systems (referred to here as A and B). Below are some numbers written in both systems, as well as their numerical values: System A        System B    Value          System A           System B     Value ke ci da ɲi     tsaɲi          22          ke ko-da sum       ŋaŋa            55 ke ci da ŋa     tsaŋa          25          ke sum da cuɖu     dønɖu           76 ke pɟe-da ɲi    sumcu          30          ke ʑi              gepcu           80 ke ci da cyʑi   soʑi           34          ke ʑi da gu        ɟagu            89 ke ɲi da dyn    ʑedyn          47          ke ceŋa            sumɟa          300 Finally, some equalities are given with left-hand side written in system A and right-hand side writ- ten in system B. Some numbers are missing.",
+  "corpus": {
+    "kind": "equations",
+    "entries": [
+      {
+        "id": "n-1",
+        "expression": "(1)                      cusum + ke pɟe-da ʑi = ɟasum"
+      },
+      {
+        "id": "n-2",
+        "expression": "(2)                                     ɲiɕu ɲi = ɲiɕu × ʑipcu"
+      },
+      {
+        "id": "n-3",
+        "expression": "(3)                   ɲiɕu ci da ke sum da gu = (ŋapcu × gu) + cygu"
+      },
+      {
+        "id": "n-4",
+        "expression": "(4)             ɲiɕu pɟe-da ɲi + ke pɟe-da ɖu = ŋapɟa + ɲiɟa cutãm"
+      },
+      {
+        "id": "n-5",
+        "expression": "(5)                            (ɲi × ko) + pɟe = ɲi"
+      },
+      {
+        "id": "n-6",
+        "expression": "(6) (ɲiɕu ko-da sum × pɟe) + ke pɟe-da sum = ɖukɟa"
+      },
+      {
+        "id": "n-7",
+        "expression": "(7)                ɲiɕu ci da ke cuɖu da cuɖu = (ɟaʑi × ʑi) + ʑipɟa"
+      },
+      {
+        "id": "n-8",
+        "expression": "(8)            ɲi × ɲiɕu ci da ke cutãm da gu = (            X × ɲiɕu) + copge"
+      },
+      {
+        "id": "n-9",
+        "expression": "(9)                             Y + ke ci da ʑi =      ɟaɖu"
+      },
+      {
+        "id": "n-10",
+        "expression": "(10)                            Z + ke ko-da ɖu =        dynɟa + sumɟa"
+      }
+    ]
+  },
+  "tasks": [
+    {
+      "id": "t1",
+      "label": "a",
+      "prompt": "Fill in the blanks X–Z with Dzongkha num- △! The Dzongkha language belongs to the Sino- bers.                                     Tibetan family. It is spoken by approx. 171,000 people in Bhutan."
+    },
+    {
+      "id": "t2",
+      "label": "b",
+      "prompt": "Write with digits the equalities (1–10). The words are given in a simplified transcrip-"
+    },
+    {
+      "id": "t3",
+      "label": "c",
+      "prompt": "Write in Dzongkha in both systems: tion. ɖ, ɟ, ɲ, ŋ, ɕ and ʑ are consonants. ã, ø 75; 570.                                  and y are vowels.              —Vlad A. Neacșu Individual Contest Problems"
+    }
+  ],
+  "pdf_url": "https://olimpicos.net/files/iol/IOL_2025_Q1-5.pdf",
+  "solution_pdf_url": "https://olimpicos.net/files/iol/IOL_2025_S1-5.pdf"
+}

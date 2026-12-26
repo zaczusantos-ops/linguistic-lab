@@ -1,0 +1,85 @@
+{
+  "id": "plo-2026-1-miks-salat",
+  "title": "miks salat",
+  "olympiad": "PLO",
+  "year": 2026,
+  "language": "Naijá",
+  "type": "kibuzi",
+  "difficulty": "Advanced",
+  "source_url": "https://olimpicos.net/plo/#2026",
+  "round": "Junior and Senior",
+  "problem_number": "1",
+  "intro": "Below is a salad of words and short phrases in Naijá1 (Nigerian Pidgin English) and their counterparts in Tok Pisin2 (Papua New Guinea Pidgin English). However, the salad bowl fell off the table, and now everything is somehow even more mixed up. Naijá/Tok Pisin 1            kis             10      small pikin        19   pikinini man 2        man pikin           11       bad belle         20   tingting paul 3       skata brain          12       eye glass         21    liklik kaikai 4         gat bel            13      carry belle        22      hau bodi 5       yu stap gut          14     liklik pikinini     23     chop maut lusim tingting 7        kul tempa           16       hau moch          25      bel nogut",
+  "corpus": {
+    "sourceLabel": "Naijá",
+    "targetLabel": "Translations (Scrambled)",
+    "sourceItems": [
+      {
+        "id": "s-1",
+        "text": "Problem 1: miks salat"
+      },
+      {
+        "id": "s-2",
+        "text": "hamas"
+      },
+      {
+        "id": "s-3",
+        "text": "24"
+      },
+      {
+        "id": "s-4",
+        "text": "how are you?"
+      }
+    ],
+    "targetItems": [
+      {
+        "id": "t-1",
+        "label": "A",
+        "text": "(20 marks)"
+      },
+      {
+        "id": "t-2",
+        "label": "B",
+        "text": "15"
+      },
+      {
+        "id": "t-3",
+        "label": "C",
+        "text": "kolim bel"
+      },
+      {
+        "id": "t-4",
+        "label": "D",
+        "text": "36"
+      }
+    ]
+  },
+  "tasks": [
+    {
+      "id": "t1",
+      "label": "1",
+      "prompt": "(14 marks) Your first task is to determine which ones belong together and then match each pair to its corre- sponding English meaning (answer in index triples, arranged in the order Naijá-Tok Pisin-English, e.g. if you think “101. miks” is a Naijá word that corresponds to “213. salat” that is a Tok Pisin word and both mean “72. mess” in English, then your answer would be 101-213-72). Hint: Both Naijá and Tok Pisin evolved from English contact in multilingual communities; they often resem-"
+    },
+    {
+      "id": "t2",
+      "label": "2",
+      "prompt": "(6 marks) Translate the following:"
+    },
+    {
+      "id": "t3",
+      "label": "a",
+      "prompt": "get (English → Tok Pisin)"
+    },
+    {
+      "id": "t4",
+      "label": "b",
+      "prompt": "chop knuckle (Naijá → English)"
+    },
+    {
+      "id": "t5",
+      "label": "c",
+      "prompt": "gras bilong ai (Tok Pisin → English) – Mukund Choudhary"
+    }
+  ],
+  "pdf_url": "https://olimpicos.net/files/plo/PLO_2026_Q1.pdf"
+}

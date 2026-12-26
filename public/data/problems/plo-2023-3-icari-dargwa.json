@@ -1,0 +1,116 @@
+{
+  "id": "plo-2023-3-icari-dargwa",
+  "title": "Icari Dargwa",
+  "olympiad": "PLO",
+  "year": 2023,
+  "language": "Icari Dargwa",
+  "type": "rosetta",
+  "difficulty": "Advanced",
+  "source_url": "https://olimpicos.net/plo/#2023",
+  "round": "Junior and Senior",
+  "problem_number": "3",
+  "intro": "Assignment 2: (6 marks) Translate to Romanian. If multiple translations are possible, write only one: (a) the brave cousinsM of the dead foalsM\n\n(b) the satiated thiefF of the underdressed nomadsM\n\n(c) the curious cousinF of the skilled childF",
+  "corpus": {
+    "sourceLabel": "Icari Dargwa",
+    "targetLabel": "English / Notes",
+    "entries": []
+  },
+  "tasks": [
+    {
+      "id": "t1",
+      "label": "1",
+      "prompt": "Assignment 3: (4 marks) Translate into Romanian in all possible ways:"
+    },
+    {
+      "id": "t2",
+      "label": "a",
+      "prompt": "the small citizensM of the underdressed nomadM Assignment 4: (9 marks) Explain how these phrases are structured in Romanian. – Vlad A. Neasçu Problem 3: Icari Dargwa                                                              (15 marks) Here are some sentences in Icari Dargwa6 and their English translations in random order:7"
+    },
+    {
+      "id": "t3",
+      "label": "A",
+      "prompt": "dul mazi ucibda               i. I caught the cat."
+    },
+    {
+      "id": "t4",
+      "label": "B",
+      "prompt": "nusal tati ucibda             ii. The chief caught me."
+    },
+    {
+      "id": "t5",
+      "label": "C",
+      "prompt": "nusal tati ucibdi           iii. The chief caught the cat."
+    },
+    {
+      "id": "t6",
+      "label": "D",
+      "prompt": "tatil mazi čidažib           iv. The father saw the cat."
+    },
+    {
+      "id": "t7",
+      "label": "E",
+      "prompt": "ul kurta čidažibdi           v. The girl saw the horse."
+    },
+    {
+      "id": "t8",
+      "label": "F",
+      "prompt": "ustal du ucibda             vi. We caught the father."
+    },
+    {
+      "id": "t9",
+      "label": "G",
+      "prompt": "ustal mazi ucib             vii. Youpl caught the father."
+    },
+    {
+      "id": "t10",
+      "label": "H",
+      "prompt": "rirsil jabu čidažib         viii. Yousg saw the fox. Assignment 1: (4 marks) Determine the correct correspondences. Assignment 2: (2 marks) Translate into English:"
+    },
+    {
+      "id": "t11",
+      "label": "a",
+      "prompt": "rirsil nusa ucibdi"
+    },
+    {
+      "id": "t12",
+      "label": "b",
+      "prompt": "mazil du čidažibda Icari Dargwa is a variant of the Dargwa language, which belongs to the Northeast Caucasian (Nakh- Dagestani) family. It is spoken by approx. 497 thousand people in the Republic of Dagestan, Russia. c = ts in tsar, č = ch in chop, ž = s in vision. Assignment 3: (6 marks) Translate into Icari Dargwa:"
+    },
+    {
+      "id": "t13",
+      "label": "a",
+      "prompt": "The father caught the girl."
+    },
+    {
+      "id": "t14",
+      "label": "b",
+      "prompt": "The horse caught me."
+    },
+    {
+      "id": "t15",
+      "label": "c",
+      "prompt": "The fox saw us. Assignment 4: (3 marks) Explain your solution. – Kazune Sato Problem 4: Epun                                                                         (22 marks) Here are some sentences in Epun8 and their English translations:9 Fa midebiniz kakolus fa vakvepiz.                   The kings see the walrusesM . Chavetius fa koviniz gub afa midep.                 The childrenM won’t love the queen. Asa hasmingus afa chegodiniz.                       The dogsF haven’t kissed them."
+    },
+    {
+      "id": "t16",
+      "label": "a",
+      "prompt": "Uza hapanibu."
+    },
+    {
+      "id": "t17",
+      "label": "b",
+      "prompt": "Uza havetigu guza."
+    },
+    {
+      "id": "t18",
+      "label": "c",
+      "prompt": "Fa pelikop nisa hakakolnis. Assignment 2: (8 marks) Translate into Epun:"
+    },
+    {
+      "id": "t19",
+      "label": "a",
+      "prompt": "The walrusF will see us. Epun is an invented language, deliberately devised to contain constructions which violated universal grammatical principles. ch = ch in chop. The subscripts M and F refer to masculine and feminine, respectively."
+    }
+  ],
+  "pdf_url": "https://olimpicos.net/files/plo/PLO_2023_Q3.pdf"
+}

@@ -1,0 +1,53 @@
+{
+  "id": "iol-2018-3-terena",
+  "title": "Terêna",
+  "olympiad": "IOL",
+  "year": 2018,
+  "language": "Terêna",
+  "type": "rosetta",
+  "difficulty": "Olympiad",
+  "source_url": "https://olimpicos.net/iol/#2018",
+  "round": "Individual Contest",
+  "problem_number": "3",
+  "intro": "Problem 3 (20 points). Here are some words in Terêna in two grammatical forms (1st person sg, my … or I … ; 2nd person sg, yoursg … or yousg …) and their English translations. Some forms are missing. îmam                        îme                           husband                enjóvi                       yexóvi                        elder sibling mbîho                        . . . . . . . . . . . . .1   to go                  noínjoa                       . . . . . . . . . . . . .8   to see it yónom                       yéno                          to walk                vanénjo                       . . . . . . . . . . . . .9   to buy mbôro                       peôro                         pants                  mbepékena                    pipíkina                      drum ndûti                       tiûti                         head                   ongóvo                       yokóvo                        stomach, soul âyom                        yâyo                          brother of a woman     rembéno                      ripíno                        shirt . . . . . . . . . . . .2   pîyo                          animal                 nje’éxa                      xi’íxa                        son/daughter yênom                        . . . . . . . . . . . . .3   wife                   ivándako                     ivétako                       to sit mbûyu                       piûyu                         knee                   mbirítauna                   piríteuna                     knife",
+  "corpus": {
+    "sourceLabel": "Terêna",
+    "targetLabel": "English / Gloss",
+    "entries": [
+      {
+        "id": "r-1",
+        "source": "1st person sg",
+        "target": "2nd person sg"
+      },
+      {
+        "id": "r-2",
+        "source": "1st person sg",
+        "target": "2nd person sg"
+      }
+    ]
+  },
+  "tasks": [
+    {
+      "id": "t1",
+      "label": "a",
+      "prompt": "Fill in the gaps."
+    },
+    {
+      "id": "t2",
+      "label": "b",
+      "prompt": "Some Terena words are borrowed from Portuguese, the national language of Brazil. One example is the word ‘shoe’ above (← Portuguese sapato). Sometimes Portuguese borrowings behave in an unusual way in Terena. 1st person sg           2nd person sg lámbina                 leápina           pencil (← Portuguese lápis) leátana           tin can (← Portuguese lata) keápana           cloak (← Portuguese capa)"
+    },
+    {
+      "id": "t3",
+      "label": "1",
+      "prompt": "In what way are these words diﬀerent from native Terena words?"
+    },
+    {
+      "id": "t4",
+      "label": "2",
+      "prompt": "Translate into Terêna: my tin can, my cloak. ! △     Terêna belongs to the Bolivia-Paraná branch of the Arawakan family. It is spoken by approx. 15,000 people in Brazil. ’ is a consonant (known as the glottal stop). x = sh in sheesh. y = y in yum. nj = n + si in vision. Word-ﬁnal m indicates the nasal pronunciation of the whole word. The mark ˆ indicates that the vowel is lengthened and pronounced with a falling pitch. The mark ́"
+    }
+  ],
+  "pdf_url": "https://olimpicos.net/files/iol/IOL_2018_Q1-5.pdf",
+  "solution_pdf_url": "https://olimpicos.net/files/iol/IOL_2018_S1-5.pdf"
+}

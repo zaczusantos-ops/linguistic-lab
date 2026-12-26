@@ -1,0 +1,173 @@
+{
+  "id": "iol-2009-5-nahuatl",
+  "title": "Nahuatl",
+  "olympiad": "IOL",
+  "year": 2009,
+  "language": "Nahuatl",
+  "type": "rosetta",
+  "difficulty": "Olympiad",
+  "source_url": "https://olimpicos.net/iol/#2009",
+  "round": "Individual Contest",
+  "problem_number": "5",
+  "intro": "Individual Contest Problems\n\nProblem #5 (20 points). The following are sentences in Nahuatl and their English transla- tions: the carpenter makes the merchant drink he beats somebody for you",
+  "corpus": {
+    "sourceLabel": "Nahuatl",
+    "targetLabel": "English / Gloss",
+    "entries": [
+      {
+        "id": "r-1",
+        "source": "nimitztlazohtla",
+        "target": "I love you"
+      },
+      {
+        "id": "r-2",
+        "source": "tikmaka in āmoxtli",
+        "target": "you give the book to him"
+      },
+      {
+        "id": "r-3",
+        "source": "nitlahtoa",
+        "target": "I say something"
+      },
+      {
+        "id": "r-4",
+        "source": "kātlı̄tia in kuauhxı̄nki in pochtekatl",
+        "target": "the merchant makes the carpenter drink;"
+      },
+      {
+        "id": "r-5",
+        "source": "titzāhtzi",
+        "target": "you shout"
+      },
+      {
+        "id": "r-6",
+        "source": "niki in ātōlli",
+        "target": "I drink the atole"
+      },
+      {
+        "id": "r-7",
+        "source": "tikuı̄ka",
+        "target": "you sing"
+      },
+      {
+        "id": "r-8",
+        "source": "tinēchtlakāhuilia",
+        "target": "you leave something for me"
+      },
+      {
+        "id": "r-9",
+        "source": "kochi in tı̄zı̄tl",
+        "target": "the healer sleeps"
+      },
+      {
+        "id": "r-10",
+        "source": "niknekiltia in kuauhxı̄nki in āmoxtli",
+        "target": "I make the carpenter want the book"
+      },
+      {
+        "id": "r-11",
+        "source": "mitztēhuı̄tekilia",
+        "target": "he beats you for somebody;"
+      },
+      {
+        "id": "r-12",
+        "source": "kēhua in kikatl",
+        "target": "sings the song"
+      },
+      {
+        "id": "r-13",
+        "source": "niktlalhuia in zihuātl",
+        "target": "I say something to the woman"
+      },
+      {
+        "id": "r-14",
+        "source": "tiktēkāhualtia in oktli",
+        "target": "you make somebody leave the wine"
+      },
+      {
+        "id": "r-15",
+        "source": "ātli",
+        "target": "he drinks"
+      },
+      {
+        "id": "r-16",
+        "source": "tlachı̄hua in pochtekatl",
+        "target": "the merchant prepares something"
+      },
+      {
+        "id": "r-17",
+        "source": "tēhuetzı̄tia in zihuātl",
+        "target": "the woman makes somebody fall"
+      }
+    ]
+  },
+  "tasks": [
+    {
+      "id": "t1",
+      "label": "a",
+      "prompt": "Translate into English in all possible ways:"
+    },
+    {
+      "id": "t2",
+      "label": "18",
+      "prompt": "tiktlazohtlaltia in zihuātl in kuauhxı̄nki"
+    },
+    {
+      "id": "t3",
+      "label": "19",
+      "prompt": "nēchtzāhtzı̄tia"
+    },
+    {
+      "id": "t4",
+      "label": "20",
+      "prompt": "tikhuı̄teki"
+    },
+    {
+      "id": "t5",
+      "label": "21",
+      "prompt": "nikēhuilia in kikatl in tı̄zı̄tl"
+    },
+    {
+      "id": "t6",
+      "label": "22",
+      "prompt": "nikneki in ātōlli"
+    },
+    {
+      "id": "t7",
+      "label": "23",
+      "prompt": "mitztlakāhualtia"
+    },
+    {
+      "id": "t8",
+      "label": "b",
+      "prompt": "Translate into Nahuatl:"
+    },
+    {
+      "id": "t9",
+      "label": "24",
+      "prompt": "he makes me prepare the atole"
+    },
+    {
+      "id": "t10",
+      "label": "25",
+      "prompt": "you prepare the wine for somebody"
+    },
+    {
+      "id": "t11",
+      "label": "26",
+      "prompt": "the healer makes you sleep"
+    },
+    {
+      "id": "t12",
+      "label": "27",
+      "prompt": "I sing something"
+    },
+    {
+      "id": "t13",
+      "label": "28",
+      "prompt": "I fall ! ! Classical Nahuatl was the language of the Aztec Empire in Mexico. The Nahuatl sentences are given in a simplified orthography. ch, hu, ku, tl , tz , uh are consonants. The mark ¯ ␣ denotes vowel length. Atole is a cornstarch-based hot drink.          —Bozhidar Bozhanov, Todor Tchervenkov Editors: Alexander Berdichevsky, Bozhidar Bozhanov, Ivan Derzhanski, Ludmilla Fedorova, Dmitry Gerasimov, Ksenia Gilyarova, Stanislav Gurevich, Adam Hesterberg, Renate Pajusalu,"
+    }
+  ],
+  "pdf_url": "https://olimpicos.net/files/iol/IOL_2009_Q1-5.pdf",
+  "solution_pdf_url": "https://olimpicos.net/files/iol/IOL_2009_S1-5.pdf"
+}

@@ -1,0 +1,38 @@
+{
+  "id": "uklo-2021-round-202-1-kakawin",
+  "title": "Kakawin",
+  "olympiad": "UKLO",
+  "year": 2021,
+  "language": "Kakawin",
+  "type": "rosetta",
+  "difficulty": "Intermediate",
+  "source_url": "https://olimpicos.net/uklo/#2021",
+  "round": "Problems",
+  "problem_number": "1",
+  "intro": "Your name:\n\nThe UK Linguistics Olympiad 2021 Round 2\n\nProblem 1. Kakawin (15 marks) The Kakawin poems of Old Javanese were long narrative tales made up of four-line stanzas. In the tradition of earlier Sanskrit poetry, each line was made up of a precise pattern of heavy and light syllables.\n\nThe first section of the 11th-century CE Kakawin poem Arjunawiwāha (The Marriage of Arjuna) consisted of lines which followed the śārdūlawikrīdita metre. In this metre, all lines have the same pattern: each consists of 19 syllables in an exact pattern of heavy and light syllables, except for the last syllable which can be either heavy or light. The first three syllables of a śārdūlawikrīdita line are all heavy.\n\nBelow are two stanzas from the opening section of the Arjunawiwāha. NOTE: The letters ā, â, ê, ĕ, ī, ū are vowels, while ŋ, ñ, ś, ṣ, y are consonants. You should assume that the long vowels ā, ī, ū (and possibly others) occur only in heavy syllables.",
+  "corpus": {
+    "sourceLabel": "Kakawin",
+    "targetLabel": "Notes",
+    "entries": [
+      {
+        "id": "r-1",
+        "source": "lakṣmī niŋ suraloka sampun ayaśâŋrĕñcĕm tapa mwaŋ brata",
+        "target": ""
+      },
+      {
+        "id": "r-2",
+        "source": "tambenyân liniŋir kĕtêkin inamĕr deniŋ watĕk dewata",
+        "target": ""
+      }
+    ]
+  },
+  "tasks": [
+    {
+      "id": "t1",
+      "label": "1",
+      "prompt": "Solve the tasks in the Official Problem PDF and record your rules and translations here."
+    }
+  ],
+  "pdf_url": "https://olimpicos.net/files/uklo/UKLO_2021_2_Q1.pdf",
+  "solution_pdf_url": "https://olimpicos.net/files/uklo/UKLO_2021_2_S1.pdf"
+}

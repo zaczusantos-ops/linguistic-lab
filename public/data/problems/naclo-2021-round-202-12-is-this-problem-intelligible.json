@@ -1,0 +1,93 @@
+{
+  "id": "naclo-2021-round-202-12-is-this-problem-intelligible",
+  "title": "Is This Problem Intelligible?",
+  "olympiad": "NACLO",
+  "year": 2021,
+  "language": "Hawu",
+  "type": "kibuzi",
+  "difficulty": "Intermediate",
+  "source_url": "https://olimpicos.net/naclo/#2021",
+  "round": "Problems",
+  "problem_number": "12",
+  "intro": "Hawu1 (with around 110,000 speakers in 5 dialects) and Dhao2 (with around 5000 speakers) are spoken on three islands in the southernmost province of Indonesia. Similarities between the vocabularies of Hawu and Dhao have led some writers to conclude that Dhao should be classified as another dialect of Hawu. For ex- ample, here are some related words in Hawu and Dhao (with one cell intentionally left blank): Below on the left are twelve sentences, six in Hawu and six in Dhao. The Hawu and Dhao sentences are mixed together. On the right are their English translations in an arbitrary order. Each English translation cor- responds to one sentence in Hawu and one sentence in Dhao. _____________ Until conversions in the 1970s, most Hawu people maintained their traditional religion and ways of life. The Hawu people re- member genealogies spanning hundreds of years that preserve Hawu history and structure Hawu society. The Dhao people recount that their island was first settled by people from the island of Hawu. The Hawu also tell a version of this history. Traditionally, Dhao women are weavers, while Dhao men are gold- and silver-smiths.",
+  "corpus": {
+    "sourceLabel": "Hawu",
+    "targetLabel": "Translations (Scrambled)",
+    "sourceItems": [
+      {
+        "id": "s-1",
+        "text": "Ra pasanède na."
+      },
+      {
+        "id": "s-2",
+        "text": "Na kako madhutu sebhe dhasi."
+      },
+      {
+        "id": "s-3",
+        "text": "Ki ta hewina ke ne ina noo, b’ole pekèd’i."
+      },
+      {
+        "id": "s-4",
+        "text": "Ta ngède ke ri roo ne kètu noo."
+      },
+      {
+        "id": "s-5",
+        "text": "Ta nèru ke roo teruu la Hèb’a."
+      },
+      {
+        "id": "s-6",
+        "text": "Ra ladhe kètu na."
+      },
+      {
+        "id": "s-7",
+        "text": "Hawu           Dhao                  2.      Hawu           Dhao"
+      },
+      {
+        "id": "s-8",
+        "text": "Hawu           Dhao                  4.      Hawu           Dhao"
+      },
+      {
+        "id": "s-9",
+        "text": "Hawu           Dhao                  6.      Hawu           Dhao"
+      },
+      {
+        "id": "s-10",
+        "text": "Hawu           Dhao                  8.      Hawu           Dhao"
+      },
+      {
+        "id": "s-11",
+        "text": "Hawu           Dhao                  10.     Hawu           Dhao"
+      },
+      {
+        "id": "s-12",
+        "text": "Hawu           Dhao                  12.     Hawu           Dhao"
+      }
+    ],
+    "targetItems": [
+      {
+        "id": "t-1",
+        "label": "L",
+        "text": "Is This Problem Intelligible? (1/3) [10 Points]"
+      },
+      {
+        "id": "t-2",
+        "label": "L",
+        "text": "Is This Problem Intelligible? (2/3)"
+      },
+      {
+        "id": "t-3",
+        "label": "L",
+        "text": "Is This Problem Intelligible? (3/3)"
+      }
+    ]
+  },
+  "tasks": [
+    {
+      "id": "t1",
+      "label": "1",
+      "prompt": "Solve the tasks in the Official Problem PDF and record your rules and translations here."
+    }
+  ],
+  "pdf_url": "https://olimpicos.net/files/naclo/NACLO_2021_2_Q12.pdf",
+  "solution_pdf_url": "https://olimpicos.net/files/naclo/NACLO_2021_2_S12.pdf"
+}

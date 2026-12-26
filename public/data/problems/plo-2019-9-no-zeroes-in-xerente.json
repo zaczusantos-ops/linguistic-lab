@@ -1,0 +1,67 @@
+{
+  "id": "plo-2019-9-no-zeroes-in-xerente",
+  "title": "No Zeroes in Xerénte",
+  "olympiad": "PLO",
+  "year": 2019,
+  "language": "Xerénte",
+  "type": "rosetta",
+  "difficulty": "Advanced",
+  "source_url": "https://olimpicos.net/plo/#2019",
+  "round": "Senior",
+  "problem_number": "9",
+  "intro": "Given below are some number phrases in Xerénte1 and their equivalents in Hindu- Arabic numerals, in random order. All the numbers in this problem are greater than zero and less than a hundred. VDKXUH\u0010SUD QH˅\u000f VPë VL\u000f PUH˅SU¦QH˅\u000f VLNZD UH\u000f VUXUH\u0010 VUX\u000f VDKXUH\u0010VL SW·\u000f VLSW· UH\u000f SUDQH˅ UH\u000f VLNZDë SVH\u000f VLSWD W·\u000f VDKXUH\u0010VL NZD\u000f SRQNZD QH˅ 1, 2, 3, 4, 5, 13, 14, 15, 30, 40, 50, 77 Here are some hints: • The difference between VUX UX and SRQNZD QH˅ lies between VLNZDë SVH and VLSUD QH˅.",
+  "corpus": {
+    "sourceLabel": "Xerénte",
+    "targetLabel": "English / Gloss",
+    "entries": [
+      {
+        "id": "r-1",
+        "source": "Problem 4: No Zeroes in Xerénte",
+        "target": "(14 marks)"
+      },
+      {
+        "id": "r-2",
+        "source": "• VLNXLZD PH˅ \u000e VLNZDë SVH",
+        "target": "ëVVXL END \u000e PUH˅SU¦QH˅"
+      }
+    ]
+  },
+  "tasks": [
+    {
+      "id": "t1",
+      "label": "1",
+      "prompt": "Assignment 1: (4 marks) Match the Xerénte number phrases to their equivalent numbers. Assignment 2: (2 marks) Write these numbers in Xerénte:"
+    },
+    {
+      "id": "t2",
+      "label": "a",
+      "prompt": "11                                                   (d) 89"
+    },
+    {
+      "id": "t3",
+      "label": "b",
+      "prompt": "32                                                   (e) 98"
+    },
+    {
+      "id": "t4",
+      "label": "c",
+      "prompt": "66 Assignment 3: (2 marks) Write these numbers in Hindu-Arabic numerals:"
+    },
+    {
+      "id": "t5",
+      "label": "a",
+      "prompt": "NXEXUHUH\u0010 END                                        (d) NXEXUHUH\u0010NZD QH˅"
+    },
+    {
+      "id": "t6",
+      "label": "b",
+      "prompt": "VLNZDUH\u0010NXL ZD                                       (e) SUDQH˅UH\u0010Pë VL"
+    },
+    {
+      "id": "t7",
+      "label": "c",
+      "prompt": "SUDQH˅UH\u0010VL QH˅ Assignment 4: (6 marks) How are words or parts of words put together to form numbers in Xerénte? What are the functions of these words or parts? – Mukund Choudhary The Xerénte language (also known as Sherenté) is spoken by the Xerénte people of Brazil."
+    }
+  ],
+  "pdf_url": "https://olimpicos.net/files/plo/PLO_2019_Q9.pdf"
+}

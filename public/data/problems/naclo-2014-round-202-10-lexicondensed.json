@@ -1,0 +1,68 @@
+{
+  "id": "naclo-2014-round-202-10-lexicondensed",
+  "title": "Lexicondensed",
+  "olympiad": "NACLO",
+  "year": 2014,
+  "language": "Lexicondensed",
+  "type": "rosetta",
+  "difficulty": "Intermediate",
+  "source_url": "https://olimpicos.net/naclo/#2014",
+  "round": "Problems",
+  "problem_number": "10",
+  "intro": "Compiling a lexicon (a catalog of words) can be time-consuming and difficult because each individual word has so many potential forms. Suppose that you are dealing with the following words: view, viewed, viewing, views, review, reviewed, reviewing, reviews, watch, watched, watches, watching, rewatch, rewatches, rewatching, rewatched, wave, waved, waves, waving, rewave, rewaves, rewaved, and rewaving. Writing all of these forms is tedious; even though you generate a list, you will probably feel listless. There- fore, instead of using this brute force method, you can condense the list with the format shown below: Ø This setup generates a list of all words that consist of one component of VERBPREFIX followed by one component of VERBSTEM followed by one component of VERBSUFFIX (the Ø stands for an empty spot, so a word could have no letters in the VERBPREFIX or VERBSUFFIX slot). The list generated is identical to the brute force list but is much less tedious to create.",
+  "corpus": {
+    "sourceLabel": "Lexicondensed",
+    "targetLabel": "English / Gloss",
+    "entries": [
+      {
+        "id": "r-1",
+        "source": "YOUR NAME:",
+        "target": "REGISTRATION #"
+      },
+      {
+        "id": "r-2",
+        "source": "wave",
+        "target": "ing"
+      },
+      {
+        "id": "r-3",
+        "source": "u -> w || * Vowel",
+        "target": "(u turns into w if u is followed by a vowel)"
+      },
+      {
+        "id": "r-4",
+        "source": "np -> mp",
+        "target": "(np always turns into mp)"
+      },
+      {
+        "id": "r-5",
+        "source": "t -> c || Consonant * kf",
+        "target": "(t turns into c if it is between a consonant and kf)"
+      },
+      {
+        "id": "r-6",
+        "source": "YOUR NAME:",
+        "target": "REGISTRATION #"
+      }
+    ]
+  },
+  "tasks": [
+    {
+      "id": "t1",
+      "label": "1",
+      "prompt": "Task 1. What are the new entries for PARTONE and PARTTWO? What are the five newly generated words? (Hint: Every rule is used at least once.) YOUR NAME:                                                                      REGISTRATION #"
+    },
+    {
+      "id": "t2",
+      "label": "J",
+      "prompt": "Lexicondensed (3/4) J2. The following lexicon and incomplete set of spelling change rules was designed to output a list of adjectival forms of country names, as shown in the table on the next page. It works almost exactly as intended: the output of the setup is identical to the “Desired Adjective” column (on the next page) except that it pro- duces the wildly incorrect word “ottruese” in place of “australian.” TASK: Fill in the blanks in the Spelling Change Rules (just write your answers directl"
+    },
+    {
+      "id": "t3",
+      "label": "J",
+      "prompt": "Lexicondensed (4/4) Country     Desired Adjective    Country       Desired Adjective andorra     andorran             japan         japanese australia   australian           kenya         kenyan bhutan      bhutanese            mexico        mexican bolivia     bolivian             morocco       moroccan cambodia    cambodian            nauru         nauruan chad        chadian              netherlands   dutch chile       chilean              poland        polish"
+    }
+  ],
+  "pdf_url": "https://olimpicos.net/files/naclo/NACLO_2014_2_Q10.pdf",
+  "solution_pdf_url": "https://olimpicos.net/files/naclo/NACLO_2014_2_S10.pdf"
+}

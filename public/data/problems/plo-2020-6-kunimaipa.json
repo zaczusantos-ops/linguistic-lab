@@ -1,0 +1,138 @@
+{
+  "id": "plo-2020-6-kunimaipa",
+  "title": "Kunimaipa",
+  "olympiad": "PLO",
+  "year": 2020,
+  "language": "Kunimaipa",
+  "type": "rosetta",
+  "difficulty": "Foundation",
+  "source_url": "https://olimpicos.net/plo/#2020",
+  "round": "Junior",
+  "problem_number": "6",
+  "intro": "PLO 2020 (Junior) — Problem 6: Kunimaipa.\n\nOpen the Official Problem PDF above to inspect any diagrams, scripts, or full formatting.",
+  "corpus": {
+    "sourceLabel": "Kunimaipa",
+    "targetLabel": "English / Gloss",
+    "entries": [
+      {
+        "id": "r-1",
+        "source": "Problem 4: Kunimaipa",
+        "target": "(15 marks)"
+      },
+      {
+        "id": "r-2",
+        "source": "Sohopuho noho.",
+        "target": "I went and then ate."
+      },
+      {
+        "id": "r-3",
+        "source": "Sata noho.",
+        "target": "I went and ate (same time)."
+      },
+      {
+        "id": "r-4",
+        "source": "Seŋipuho neŋi.",
+        "target": "You went and then ate."
+      },
+      {
+        "id": "r-5",
+        "source": "Sahapuho naha.",
+        "target": "He went and then ate."
+      },
+      {
+        "id": "r-6",
+        "source": "Hehopuho soho.",
+        "target": "I stayed and then went."
+      },
+      {
+        "id": "r-7",
+        "source": "Hehana soho.",
+        "target": "He stayed and then I went."
+      },
+      {
+        "id": "r-8",
+        "source": "Sahana noho.",
+        "target": "He went and then I ate."
+      },
+      {
+        "id": "r-9",
+        "source": "Sahana neŋi.",
+        "target": "He went and then you ate."
+      },
+      {
+        "id": "r-10",
+        "source": "Hemapuho soma.",
+        "target": "I will stay and then go."
+      },
+      {
+        "id": "r-11",
+        "source": "Hekepuho seke.",
+        "target": "You will stay and then go."
+      },
+      {
+        "id": "r-12",
+        "source": "Hepanepuho sapane.",
+        "target": "He will stay and then go."
+      },
+      {
+        "id": "r-13",
+        "source": "Heta naha.",
+        "target": "He will stay and eat (same time)."
+      },
+      {
+        "id": "r-14",
+        "source": "Hemana seke.",
+        "target": "I will stay and then you will go."
+      },
+      {
+        "id": "r-15",
+        "source": "Hekena soma.",
+        "target": "You will stay and then I will go."
+      },
+      {
+        "id": "r-16",
+        "source": "Hepanena seke.",
+        "target": "He will stay and then you will go."
+      }
+    ]
+  },
+  "tasks": [
+    {
+      "id": "t1",
+      "label": "1",
+      "prompt": "Assignment 1: (5 marks) Translate the following into English:"
+    },
+    {
+      "id": "t2",
+      "label": "a",
+      "prompt": "Hehapuho saha"
+    },
+    {
+      "id": "t3",
+      "label": "b",
+      "prompt": "Nata hema"
+    },
+    {
+      "id": "t4",
+      "label": "c",
+      "prompt": "Heŋina saha Assignment 2: (5 marks) Translate the following into Kunimaipa:"
+    },
+    {
+      "id": "t5",
+      "label": "a",
+      "prompt": "I will eat and then go."
+    },
+    {
+      "id": "t6",
+      "label": "b",
+      "prompt": "You will eat and go (at the same time)."
+    },
+    {
+      "id": "t7",
+      "label": "c",
+      "prompt": "I will stay and then he will eat. Assignment 3: (5 marks) How are words or parts of words put together to form a valid Kunimaipa sentence? What are their meanings and functions? – Zarana Sarda"
+    }
+  ],
+  "pdf_url": "https://olimpicos.net/files/plo/PLO_2020_Q6.pdf",
+  "solution_pdf_url": "https://olimpicos.net/files/plo/PLO_2020_S6.pdf"
+}

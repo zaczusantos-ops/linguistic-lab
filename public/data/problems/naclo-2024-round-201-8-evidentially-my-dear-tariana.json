@@ -1,0 +1,218 @@
+{
+  "id": "naclo-2024-round-201-8-evidentially-my-dear-tariana",
+  "title": "Evidentially, My Dear Tariana",
+  "olympiad": "NACLO",
+  "year": 2024,
+  "language": "Tariana",
+  "type": "rosetta",
+  "difficulty": "Intermediate",
+  "source_url": "https://olimpicos.net/naclo/#2024",
+  "round": "Problems",
+  "problem_number": "8",
+  "intro": "a. 0.1        b. 0.5       c. 0.7         d. 5    e. 10        f. 100\n\nMake sure you record your answers in your Answer Sheets!\n\nTariana is an endangered language spoken in the Vaupés River area in Brazil, close to the border with Colombia. There are about 100 speakers of Tariana today, while there are a further 1,500 Tariana people who do not speak the language. One morning, Antônia, Cândido, Margarida, João, Maria, and Emílio were playing a detective game, in which they had to discover who had just “poisoned” their sleeping friend Ismael! They very quickly decided that he had drunk some poisoned manioc-flour, a mixture of cassava (or tapioca) flour and water. When asked what happened to Ismael, their responses were as follows: First, they suspected José, so they went to his house. They investigated the house and spoke to a key witness",
+  "corpus": {
+    "sourceLabel": "Tariana",
+    "targetLabel": "English / Gloss",
+    "entries": [
+      {
+        "id": "r-1",
+        "source": "Speaker",
+        "target": "Tariana Statement"
+      },
+      {
+        "id": "r-2",
+        "source": "English Translation",
+        "target": "Evidence for Claim"
+      },
+      {
+        "id": "r-3",
+        "source": "Antônia",
+        "target": "Diha kawhi-nuku"
+      },
+      {
+        "id": "r-4",
+        "source": "He drank manioc-",
+        "target": "Antônia saw Ismael drink it before he"
+      },
+      {
+        "id": "r-5",
+        "source": "Cândido",
+        "target": "Mayẽ kawhi-nuku"
+      },
+      {
+        "id": "r-6",
+        "source": "Ismael drank",
+        "target": "Cândido saw some manioc-flour on Ismael’s"
+      },
+      {
+        "id": "r-7",
+        "source": "Margarida",
+        "target": "Diha kawhi-nuku"
+      },
+      {
+        "id": "r-8",
+        "source": "He drank manioc-",
+        "target": "Margarida had heard Ismael slurping his"
+      },
+      {
+        "id": "r-9",
+        "source": "João",
+        "target": "Mayẽ kawhi-nuku"
+      },
+      {
+        "id": "r-10",
+        "source": "Ismael drank",
+        "target": "João knew that Ismael took some of his sis-"
+      },
+      {
+        "id": "r-11",
+        "source": "Maria",
+        "target": "Diha kawhi-nuku"
+      },
+      {
+        "id": "r-12",
+        "source": "He drank manioc-",
+        "target": "Ismael told Maria (before falling asleep)"
+      },
+      {
+        "id": "r-13",
+        "source": "Emílio",
+        "target": "Mayẽ kawhi-nuku"
+      },
+      {
+        "id": "r-14",
+        "source": "Ismael drank",
+        "target": "Emílio could smell manioc-flour on Ismael’s"
+      },
+      {
+        "id": "r-15",
+        "source": "Speaker",
+        "target": "Tariana Statement"
+      },
+      {
+        "id": "r-16",
+        "source": "English Translation",
+        "target": "Evidence for Claim"
+      },
+      {
+        "id": "r-17",
+        "source": "Antônia",
+        "target": "Juse iɾida"
+      },
+      {
+        "id": "r-18",
+        "source": "José was playing",
+        "target": "Antônia saw José playing soccer on the"
+      },
+      {
+        "id": "r-19",
+        "source": "Cândido",
+        "target": "Juse iɾida"
+      },
+      {
+        "id": "r-20",
+        "source": "José was playing",
+        "target": "Cândido saw that both José and José’s"
+      },
+      {
+        "id": "r-21",
+        "source": "Margarida",
+        "target": "Juse iɾida"
+      },
+      {
+        "id": "r-22",
+        "source": "José was playing",
+        "target": "Margarida knew it was time for José’s"
+      },
+      {
+        "id": "r-23",
+        "source": "João",
+        "target": "Naha iɾida"
+      },
+      {
+        "id": "r-24",
+        "source": "They were playing",
+        "target": "João could see José playing soccer with"
+      },
+      {
+        "id": "r-25",
+        "source": "Maria",
+        "target": "Naha iɾida"
+      },
+      {
+        "id": "r-26",
+        "source": "They were playing",
+        "target": "Maria was told by José’s mum that José"
+      },
+      {
+        "id": "r-27",
+        "source": "Emílio",
+        "target": "Naha iɾida"
+      },
+      {
+        "id": "r-28",
+        "source": "They were playing",
+        "target": "Emílio saw that José’s soccer ball and"
+      },
+      {
+        "id": "r-29",
+        "source": "Speaker",
+        "target": "Tariana Statement"
+      },
+      {
+        "id": "r-30",
+        "source": "English Translation",
+        "target": "Evidence for Claim"
+      },
+      {
+        "id": "r-31",
+        "source": "Antônia",
+        "target": "Óli dukwasika"
+      },
+      {
+        "id": "r-32",
+        "source": "Olívia was sleeping",
+        "target": "Antônia believed that Olívia always"
+      },
+      {
+        "id": "r-33",
+        "source": "in the hammock",
+        "target": "sleeps all morning."
+      },
+      {
+        "id": "r-34",
+        "source": "(a)",
+        "target": "wet."
+      },
+      {
+        "id": "r-35",
+        "source": "Margarida",
+        "target": "Duha duayhamahka"
+      },
+      {
+        "id": "r-36",
+        "source": "She was swimming",
+        "target": "Margarida had heard Olívia splashing"
+      },
+      {
+        "id": "r-37",
+        "source": "João",
+        "target": "Óli kawhi-nuku"
+      },
+      {
+        "id": "r-38",
+        "source": "Olívia was making",
+        "target": "João could smell manioc-flour in the"
+      }
+    ]
+  },
+  "tasks": [
+    {
+      "id": "t1",
+      "label": "1",
+      "prompt": "Solve the tasks in the Official Problem PDF and record your rules and translations here."
+    }
+  ],
+  "pdf_url": "https://olimpicos.net/files/naclo/NACLO_2024_1_Q1-8.pdf",
+  "solution_pdf_url": "https://olimpicos.net/files/naclo/NACLO_2024_1_S1-8.pdf"
+}

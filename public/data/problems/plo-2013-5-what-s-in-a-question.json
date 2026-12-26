@@ -1,0 +1,63 @@
+{
+  "id": "plo-2013-5-what-s-in-a-question",
+  "title": "What's in a Question?",
+  "olympiad": "PLO",
+  "year": 2013,
+  "language": "What's in a Question?",
+  "type": "rosetta",
+  "difficulty": "Foundation",
+  "source_url": "https://olimpicos.net/plo/#2013",
+  "round": "Junior",
+  "problem_number": "5",
+  "intro": "Grandfather: Hi kaphaa na! (This is good!) I nali raaka (Let me come with you). I nali bazaarli raara (I will come with you to the market). I aathaiyur __________ (I want to buy fruits). ___________________ (Let me eat ice-cream).\n\ncream). Athum rria! (They are old!). Grandfather: Chi-aina, i thangthangping ______________ (Then I will buy toys). bazaarli ____________ (You cannot come with us to the market). Naaoshinaaoping aina athumwi aavu-aavaa bazaarli vaashapra (The children and their parents can go to the market. Problem no 5. [20 marks] On the basis of the data given below, explain the differences in question formation process in the languages mentioned.",
+  "corpus": {
+    "sourceLabel": "What's in a Question?",
+    "targetLabel": "English / Gloss",
+    "entries": [
+      {
+        "id": "r-1",
+        "source": "Akham:",
+        "target": "Kha kassariaping ice-cream mashashap mara (But, old people cannot eat ice-"
+      },
+      {
+        "id": "r-2",
+        "source": "Akham:",
+        "target": "Kha, kassariaping mangaryao mana (But old people do not play). Na ithumli"
+      },
+      {
+        "id": "r-3",
+        "source": "1) Suma reads ‘Crime and Punishment’.",
+        "target": "(English)"
+      },
+      {
+        "id": "r-4",
+        "source": "2) Suma ‘Crime and Punishment’ sim e.",
+        "target": "(Simte)"
+      },
+      {
+        "id": "r-5",
+        "source": "3) Suma “Crime and Punishment” waacate",
+        "target": "(Marathi)"
+      },
+      {
+        "id": "r-6",
+        "source": "4) Sumawa “Crime and Punishment” to iu hono yomi masu.",
+        "target": "(Japanese)"
+      },
+      {
+        "id": "r-7",
+        "source": "Suma",
+        "target": "what thus called book reads QM"
+      }
+    ]
+  },
+  "tasks": [
+    {
+      "id": "t1",
+      "label": "1",
+      "prompt": "Solve the tasks in the Official Problem PDF and record your rules and translations here."
+    }
+  ],
+  "pdf_url": "https://olimpicos.net/files/plo/PLO_2013_Q5.pdf",
+  "solution_pdf_url": "https://olimpicos.net/files/plo/PLO_2013_S5.pdf"
+}

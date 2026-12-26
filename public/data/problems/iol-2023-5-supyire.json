@@ -1,0 +1,58 @@
+{
+  "id": "iol-2023-5-supyire",
+  "title": "Supyire",
+  "olympiad": "IOL",
+  "year": 2023,
+  "language": "Supyire",
+  "type": "rosetta",
+  "difficulty": "Olympiad",
+  "source_url": "https://olimpicos.net/iol/#2023",
+  "round": "Individual Contest",
+  "problem_number": "5",
+  "intro": "Problem 5 (20 points). Here are some numerals in Supyire and their values:",
+  "corpus": {
+    "sourceLabel": "Supyire",
+    "targetLabel": "English / Gloss",
+    "entries": [
+      {
+        "id": "r-1",
+        "source": "baashuunni",
+        "target": "7"
+      },
+      {
+        "id": "r-2",
+        "source": "beɲjaaga na niŋkin",
+        "target": "21"
+      },
+      {
+        "id": "r-3",
+        "source": "ŋkwuu taanre na beeshuunni na kaŋkuro",
+        "target": "285"
+      },
+      {
+        "id": "r-4",
+        "source": "kampwoo na ŋkwuu shuunni na beetaanre na baani",
+        "target": "626"
+      },
+      {
+        "id": "r-5",
+        "source": "kampwɔhii sicyɛɛre na beɲjaaga na kɛ na baaricyɛɛre",
+        "target": "1639"
+      }
+    ]
+  },
+  "tasks": [
+    {
+      "id": "t1",
+      "label": "a",
+      "prompt": "Write in digits: • kampwɔhii shuunni na kɛ • ŋkuu na baataanre"
+    },
+    {
+      "id": "t2",
+      "label": "b",
+      "prompt": "Write out in the Supyire language: 15; 109; 152; 403; 1534. △ !   The Supyire language belongs to the Senufo group of the Atlantic-Congo family. It is spoken by approx. 350,000 people in Mali and Côte d’Ivoire. The words are given in a simplified transcription. ɛ and ɔ are vowels. ŋ and ɲ are consonants. —Aleksejs Peguševs Editors: Samuel Ahmed, Ivan Derzhanski (technical editor), Hugh Dobbs, Dmitry Gerasimov, Shinjini Ghosh, Ksenia Gilyarova, Stanislav Gurevich, Gabrijela Hladnik,"
+    }
+  ],
+  "pdf_url": "https://olimpicos.net/files/iol/IOL_2023_Q1-5.pdf",
+  "solution_pdf_url": "https://olimpicos.net/files/iol/IOL_2023_S1-5.pdf"
+}

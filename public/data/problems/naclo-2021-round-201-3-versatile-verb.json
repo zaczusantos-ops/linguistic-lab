@@ -1,0 +1,201 @@
+{
+  "id": "naclo-2021-round-201-3-versatile-verb",
+  "title": "Versatile Verb",
+  "olympiad": "NACLO",
+  "year": 2021,
+  "language": "Waama",
+  "type": "kibuzi",
+  "difficulty": "Intermediate",
+  "source_url": "https://olimpicos.net/naclo/#2021",
+  "round": "Problems",
+  "problem_number": "3",
+  "intro": "In the left column below appear sentences in Waama, or Yoabu, a Gur language of Benin spoken by roughly 50,000 people. These sentences appear in the writing system of the language. You do not need to know how the writing system’s letters are pronounced to solve this problem. In the right column below, the translations of these sentences in English appear in a scrambled order. C1. Match sentences 1-15 to their English translations. C2. One of the verbs you encountered in the sentences in the left column above would be used by speakers of this language in all 4 sentences below, each of which is translated into English. Which of the verbs you encountered above is that verb? The verb is C3. Translate the following English sentences into Waama: (a) The children gathered under the house. (b) I sold my car.",
+  "corpus": {
+    "sourceLabel": "Waama",
+    "targetLabel": "Translations (Scrambled)",
+    "sourceItems": [
+      {
+        "id": "s-1",
+        "text": "1. Cando dɛbite kpi, o ǹ faa o suka."
+      },
+      {
+        "id": "s-2",
+        "text": "2. Tando dori."
+      },
+      {
+        "id": "s-3",
+        "text": "3. N pe saaki ti yete."
+      },
+      {
+        "id": "s-4",
+        "text": "4. Bika kɔɔsi kɔɔka."
+      },
+      {
+        "id": "s-5",
+        "text": "5. Soosada kaate."
+      },
+      {
+        "id": "s-6",
+        "text": "6. Suka kpi."
+      },
+      {
+        "id": "s-7",
+        "text": "7. Ba kaate tiibu band."
+      },
+      {
+        "id": "s-8",
+        "text": "8. N yeentire n daaso."
+      },
+      {
+        "id": "s-9",
+        "text": "9. Bisu yɔkɔɔti."
+      },
+      {
+        "id": "s-10",
+        "text": "10. Tiibu dori puŋa mii."
+      },
+      {
+        "id": "s-11",
+        "text": "11. N taka n daaso yete."
+      },
+      {
+        "id": "s-12",
+        "text": "12. Maari dikitifa pei, o ǹ fa piisi."
+      },
+      {
+        "id": "s-13",
+        "text": "13. Suka miiki pɔmpɔmma."
+      },
+      {
+        "id": "s-14",
+        "text": "14. Bika dori."
+      },
+      {
+        "id": "s-15",
+        "text": "15. N kɔɔka taka Yooto yete."
+      },
+      {
+        "id": "s-16",
+        "text": "N tokore verb"
+      },
+      {
+        "id": "s-17",
+        "text": "Yaama verb"
+      },
+      {
+        "id": "s-18",
+        "text": "O beere verb"
+      },
+      {
+        "id": "s-19",
+        "text": "Yima verb"
+      }
+    ],
+    "targetItems": [
+      {
+        "id": "t-1",
+        "label": "A",
+        "text": "A. The tree fell in the forest."
+      },
+      {
+        "id": "t-2",
+        "label": "B",
+        "text": "B. A car passed by earlier."
+      },
+      {
+        "id": "t-3",
+        "label": "C",
+        "text": "C. I went to my friend’s house."
+      },
+      {
+        "id": "t-4",
+        "label": "D",
+        "text": "D. The child fell."
+      },
+      {
+        "id": "t-5",
+        "label": "E",
+        "text": "E. Marie lost the money, but she found it."
+      },
+      {
+        "id": "t-6",
+        "label": "F",
+        "text": "F. It rained."
+      },
+      {
+        "id": "t-7",
+        "label": "G",
+        "text": "G. My hen went to Yooto’s house."
+      },
+      {
+        "id": "t-8",
+        "label": "H",
+        "text": "H. My wife swept our house."
+      },
+      {
+        "id": "t-9",
+        "label": "I",
+        "text": "I. The children had fun."
+      },
+      {
+        "id": "t-10",
+        "label": "J",
+        "text": "J. Tchando’s neighbor died, and he inherited his car."
+      },
+      {
+        "id": "t-11",
+        "label": "K",
+        "text": "K. They gathered under the tree."
+      },
+      {
+        "id": "t-12",
+        "label": "L",
+        "text": "L. I hurt my friend."
+      },
+      {
+        "id": "t-13",
+        "label": "M",
+        "text": "M. The soldiers assembled."
+      },
+      {
+        "id": "t-14",
+        "label": "N",
+        "text": "N. The car broke down."
+      },
+      {
+        "id": "t-15",
+        "label": "O",
+        "text": "O. The child sold the hen."
+      },
+      {
+        "id": "t-16",
+        "label": "P",
+        "text": "‘My shirt is torn.’"
+      },
+      {
+        "id": "t-17",
+        "label": "Q",
+        "text": "‘The matter is settled.’"
+      },
+      {
+        "id": "t-18",
+        "label": "R",
+        "text": "‘He lost his fame.’"
+      },
+      {
+        "id": "t-19",
+        "label": "S",
+        "text": "‘The water is frozen.’"
+      }
+    ]
+  },
+  "tasks": [
+    {
+      "id": "t1",
+      "label": "1",
+      "prompt": "Solve the tasks in the Official Problem PDF and record your rules and translations here."
+    }
+  ],
+  "pdf_url": "https://olimpicos.net/files/naclo/NACLO_2021_1_Q3.pdf",
+  "solution_pdf_url": "https://olimpicos.net/files/naclo/NACLO_2021_1_S3.pdf"
+}

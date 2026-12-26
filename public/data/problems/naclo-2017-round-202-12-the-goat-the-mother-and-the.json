@@ -1,0 +1,108 @@
+{
+  "id": "naclo-2017-round-202-12-the-goat-the-mother-and-the",
+  "title": "The Goat, the Mother, and the Wardrobe",
+  "olympiad": "NACLO",
+  "year": 2017,
+  "language": "Abkhaz",
+  "type": "rosetta",
+  "difficulty": "Intermediate",
+  "source_url": "https://olimpicos.net/naclo/#2017",
+  "round": "Problems",
+  "problem_number": "12",
+  "intro": "Abkhaz is a Caucasian language predominantly spoken by around 100,000 people in the disputed territory of Abkhazia, and by a few thousand people in Turkey, Georgia, Syria, Russia, and Jordan. Among other things, it is known for having an extraordinary number of consonants (58 in the literary dialect). Here are some Abkhaz sentences in simplified transcription and their corresponding English translations. Notes: The cherkeska is an item of traditional Caucasian clothing, a single breasted collarless coat. A billy-goat is a male goat; a nanny- goat is a female goat. hʷ, ʃʷ, p’, chᵂ, kʷ, ʃ, k’ʷ, ʒʷ, k’, c’, tɕʼ, x, and ʁ are consonants. ә is a vowel. Answer these questions in the Answer Sheets. L1. Translate the following sentences into English: a. Adzʁabchᵂa ajmaakᵂa rәʃop’. b. Aba ajkʷa iʃop’. c. Ak’asәkᵂa ʃʷʃʷup’. a.",
+  "corpus": {
+    "sourceLabel": "Abkhaz",
+    "targetLabel": "English / Gloss",
+    "entries": [
+      {
+        "id": "r-1",
+        "source": "Abkhaz",
+        "target": "English"
+      },
+      {
+        "id": "r-2",
+        "source": "Anchᵂa apәrahʷa aʃʷup’.",
+        "target": "The god is wearing the apron."
+      },
+      {
+        "id": "r-3",
+        "source": "Anchᵂa ajkʷa rәʃop’.",
+        "target": "The mothers are wearing the trousers."
+      },
+      {
+        "id": "r-4",
+        "source": "Aeʃ axәlpa aʃʷup’.",
+        "target": "The squirrel is wearing the hat."
+      },
+      {
+        "id": "r-5",
+        "source": "Axәlpa bʃʷup’.",
+        "target": "You (sg) are wearing the hat."
+      },
+      {
+        "id": "r-6",
+        "source": "Ajmsәkᵂa ʃʷәʃop’.",
+        "target": "You (pl) are wearing the felt boots."
+      },
+      {
+        "id": "r-7",
+        "source": "An ak’ʷәmʒʷә lʃʷup’.",
+        "target": "The mother is wearing the cherkeska."
+      },
+      {
+        "id": "r-8",
+        "source": "Ajmaakᵂa haʃop’.",
+        "target": "We are wearing the shoes."
+      },
+      {
+        "id": "r-9",
+        "source": "Ak’asә sʃʷup’.",
+        "target": "I am wearing the shawl."
+      },
+      {
+        "id": "r-10",
+        "source": "Atahᵂmadachᵂa ac’atɕʼkᵂa rʃʷup’.",
+        "target": "The old men are wearing the coats."
+      },
+      {
+        "id": "r-11",
+        "source": "Abachᵂa ak’ʷәmʒʷәkᵂa rʃʷup’.",
+        "target": "The sons are wearing the cherkeskas."
+      },
+      {
+        "id": "r-12",
+        "source": "Adzʁab ajmsәkᵂa lәʃop’.",
+        "target": "The girl is wearing the felt boots."
+      },
+      {
+        "id": "r-13",
+        "source": "Ab ajkʷa aʃop’.",
+        "target": "The billy-goat is wearing the trousers."
+      },
+      {
+        "id": "r-14",
+        "source": "Atahᵂmada apәrahʷa iʃʷup’.",
+        "target": "The old man is wearing the apron."
+      },
+      {
+        "id": "r-15",
+        "source": "Abkᵂa ak’ʷәmʒʷәkᵂa rʃʷup’.",
+        "target": "The billy-goats are wearing the cherkeskas."
+      },
+      {
+        "id": "r-16",
+        "source": "Aeʃkᵂa ak’asәkᵂa rʃʷup’.",
+        "target": "The squirrels are wearing the shawls."
+      }
+    ]
+  },
+  "tasks": [
+    {
+      "id": "t1",
+      "label": "1",
+      "prompt": "Solve the tasks in the Official Problem PDF and record your rules and translations here."
+    }
+  ],
+  "pdf_url": "https://olimpicos.net/files/naclo/NACLO_2017_2_Q12.pdf",
+  "solution_pdf_url": "https://olimpicos.net/files/naclo/NACLO_2017_2_S12.pdf"
+}

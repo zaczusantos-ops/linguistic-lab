@@ -1,0 +1,88 @@
+{
+  "id": "naclo-2020-round-201-8-the-idalion-tablet",
+  "title": "The Idalion Tablet",
+  "olympiad": "NACLO",
+  "year": 2020,
+  "language": "Idalion Tablet",
+  "type": "rosetta",
+  "difficulty": "Intermediate",
+  "source_url": "https://olimpicos.net/naclo/#2020",
+  "round": "Problems",
+  "problem_number": "8",
+  "intro": "In 1850, a farmer from a village in Cyprus discovered a tablet dating from the 5th century BCE, which record- ed an endowment from the city of Idalion to a family of physicians. Now known as the Idalion Tablet, this document was of enormous importance for the decipherment of the Cypriot script in which it was written. The tablet is in the Cypriot dialect of ancient Greek. Here is a portion of the inscription, with a transliteration below: ote ta ptolin edalion kateworgon madoi kas ketiēwes i tōi philokuprōn wetei tō onasagorau basileus stasikupros kas ha ptolis edaliēwes anōgon onasilon tononasikuprōn toniyatēran kas tos kasignētos iyasthai tos athrōpos tos i tai ma- khai ikhimamenos aneu misthōn H1. Here are four other words from the Idalion Tablet. Write them in the Cypriot script: helei athanas",
+  "corpus": {
+    "sourceLabel": "Idalion Tablet",
+    "targetLabel": "English / Notes",
+    "entries": [
+      {
+        "id": "r-1",
+        "source": "(H) The Idalion Tablet (1/2) [10 Points]",
+        "target": ""
+      },
+      {
+        "id": "r-2",
+        "source": "katethiyan",
+        "target": ""
+      },
+      {
+        "id": "r-3",
+        "source": "dowenai",
+        "target": ""
+      },
+      {
+        "id": "r-4",
+        "source": "(H) The Idalion Tablet (2/2)",
+        "target": ""
+      },
+      {
+        "id": "r-5",
+        "source": "H2. Here is the English translation of this section of the text:",
+        "target": ""
+      },
+      {
+        "id": "r-6",
+        "source": "“When the Medes and the Kitions subdued the city of Idalion in the year of Philokypros son of",
+        "target": ""
+      },
+      {
+        "id": "r-7",
+        "source": "Onasagoras, King Stasikypros and the city of the Idalians instructed Onasion the son of Onasikypros",
+        "target": ""
+      },
+      {
+        "id": "r-8",
+        "source": "the physician, and his brothers, to heal the men wounded in the battle, without a fee.”",
+        "target": ""
+      },
+      {
+        "id": "r-9",
+        "source": "What are the Cypriot Greek for (a) and, (b) king, (c) instructed? Write them in the Cypriot script.",
+        "target": ""
+      },
+      {
+        "id": "r-10",
+        "source": "(a) and",
+        "target": ""
+      },
+      {
+        "id": "r-11",
+        "source": "(b) king",
+        "target": ""
+      },
+      {
+        "id": "r-12",
+        "source": "(c) instructed",
+        "target": ""
+      }
+    ]
+  },
+  "tasks": [
+    {
+      "id": "t1",
+      "label": "1",
+      "prompt": "Solve the tasks in the Official Problem PDF and record your rules and translations here."
+    }
+  ],
+  "pdf_url": "https://olimpicos.net/files/naclo/NACLO_2020_1_Q8.pdf",
+  "solution_pdf_url": "https://olimpicos.net/files/naclo/NACLO_2020_1_S8.pdf"
+}

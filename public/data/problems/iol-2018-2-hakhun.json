@@ -1,0 +1,133 @@
+{
+  "id": "iol-2018-2-hakhun",
+  "title": "Hakhun",
+  "olympiad": "IOL",
+  "year": 2018,
+  "language": "Hakhun",
+  "type": "rosetta",
+  "difficulty": "Olympiad",
+  "source_url": "https://olimpicos.net/iol/#2018",
+  "round": "Individual Contest",
+  "problem_number": "2",
+  "intro": "Problem 2 (20 points). Here are some sentences in Hakhun and their English translations:",
+  "corpus": {
+    "sourceLabel": "Hakhun",
+    "targetLabel": "Notes",
+    "entries": [
+      {
+        "id": "r-1",
+        "source": "ŋa ka kɤ ne — Do I go?",
+        "target": ""
+      },
+      {
+        "id": "r-2",
+        "source": "nɤ ʒip tuʔ ne — Did yousg sleep?",
+        "target": ""
+      },
+      {
+        "id": "r-3",
+        "source": "ŋabə ati lapkʰi tɤʔ ne — Did I see him?",
+        "target": ""
+      },
+      {
+        "id": "r-4",
+        "source": "nirum kəmə nuʔrum cʰam ki ne — Do we know youpl ?",
+        "target": ""
+      },
+      {
+        "id": "r-5",
+        "source": "nɤbə ŋa lapkʰi rɤ ne — Do yousg see me?",
+        "target": ""
+      },
+      {
+        "id": "r-6",
+        "source": "tarum kəmə nɤ lan tʰu ne — Did they beat yousg ?",
+        "target": ""
+      },
+      {
+        "id": "r-7",
+        "source": "nuʔrum kəmə ati lapkʰi kan ne — Do youpl see him?",
+        "target": ""
+      },
+      {
+        "id": "r-8",
+        "source": "nɤbə ati cʰam tuʔ ne — Did yousg know him?",
+        "target": ""
+      },
+      {
+        "id": "r-9",
+        "source": "tarum kəmə nirum lapkʰi ri ne — Do they see us?",
+        "target": ""
+      },
+      {
+        "id": "r-10",
+        "source": "ati kəmə ŋa lapkʰi tʰɤ ne — Did he see me?",
+        "target": ""
+      }
+    ]
+  },
+  "tasks": [
+    {
+      "id": "t1",
+      "label": "a",
+      "prompt": "Translate into English:"
+    },
+    {
+      "id": "t2",
+      "label": "1",
+      "prompt": "nɤ ʒip ku ne"
+    },
+    {
+      "id": "t3",
+      "label": "2",
+      "prompt": "ati kəmə nirum lapkʰi tʰi ne"
+    },
+    {
+      "id": "t4",
+      "label": "3",
+      "prompt": "tarum kəmə nuʔrum cʰam ran ne"
+    },
+    {
+      "id": "t5",
+      "label": "4",
+      "prompt": "nirum kəmə tarum lan ki ne"
+    },
+    {
+      "id": "t6",
+      "label": "5",
+      "prompt": "nirum kəmə nɤ cʰam tiʔ ne"
+    },
+    {
+      "id": "t7",
+      "label": "6",
+      "prompt": "nirum ka tiʔ ne"
+    },
+    {
+      "id": "t8",
+      "label": "b",
+      "prompt": "Translate into Hakhun:"
+    },
+    {
+      "id": "t9",
+      "label": "7",
+      "prompt": "Did I beat yousg ?"
+    },
+    {
+      "id": "t10",
+      "label": "8",
+      "prompt": "Did they see me?"
+    },
+    {
+      "id": "t11",
+      "label": "9",
+      "prompt": "Does he know yousg ?"
+    },
+    {
+      "id": "t12",
+      "label": "10",
+      "prompt": "Do youpl sleep? ! △    Hakhun belongs to the Sal branch of the Sino-Tibetan family. It is spoken by approx. 10,000 people in the extreme East of India and the neighbouring districts of Myanmar. ə and ɤ are vowels. cʰ, kʰ, ŋ, tʰ, ʒ and ʔ are consonants.             —Peter Arkadiev Sixteenth International Linguistics Olympiad (2018).                                                                                         3"
+    }
+  ],
+  "pdf_url": "https://olimpicos.net/files/iol/IOL_2018_Q1-5.pdf",
+  "solution_pdf_url": "https://olimpicos.net/files/iol/IOL_2018_S1-5.pdf"
+}

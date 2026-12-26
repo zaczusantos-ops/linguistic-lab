@@ -1,0 +1,108 @@
+{
+  "id": "naclo-2017-round-201-2-pho-bar",
+  "title": "Pho Bar",
+  "olympiad": "NACLO",
+  "year": 2017,
+  "language": "Pho Bar",
+  "type": "rosetta",
+  "difficulty": "Intermediate",
+  "source_url": "https://olimpicos.net/naclo/#2017",
+  "round": "Problems",
+  "problem_number": "2",
+  "intro": "Menus often use non-English names for dishes that originate from other countries, along with descriptions in English. For example, a Vietnamese take-out menu might list Gỏi Cuốn: Salad rolls. Below are the names and descriptions of twenty dishes from a Vietnamese take-out menu in arbitrary order. Identify the correct corre- spondences; write your answers in the Answer Sheets. Also note that two of the below dishes come from a section with the following description: Our Famous Vietnamese Noodle Soup. Choice of rice noodle “Phở” or yellow noodle “Mì” and your select- ed finest meat in an aromatic beef broth with scallions, onion, and cilantro. Soups are served with a plate of bean sprouts, fresh basil, sliced lime, jalapeno. B10. Bò Xào Cà Ry B11. Bún Bò Huế B12. Thịt Lụi B13. Bún Thịt Nướng",
+  "corpus": {
+    "sourceLabel": "Pho Bar",
+    "targetLabel": "English / Gloss",
+    "entries": [
+      {
+        "id": "r-1",
+        "source": "B1.",
+        "target": "Soup Hoành Thánh"
+      },
+      {
+        "id": "r-2",
+        "source": "B2.",
+        "target": "Chim Cút Rôti"
+      },
+      {
+        "id": "r-3",
+        "source": "B3.",
+        "target": "Bánh Oai Vạc Chiên Hoặc Hấp (6 pcs.)"
+      },
+      {
+        "id": "r-4",
+        "source": "B4.",
+        "target": "Bánh Bột Chiên Hành (8 pcs.)"
+      },
+      {
+        "id": "r-5",
+        "source": "B5.",
+        "target": "Bún Xào Đo Biến"
+      },
+      {
+        "id": "r-6",
+        "source": "B6.",
+        "target": "Bánh Xèo"
+      },
+      {
+        "id": "r-7",
+        "source": "B7.",
+        "target": "Gỏi Tôm Hoặc Gỏi Gà"
+      },
+      {
+        "id": "r-8",
+        "source": "B8.",
+        "target": "Gỏi Ngo Sen"
+      },
+      {
+        "id": "r-9",
+        "source": "B9.",
+        "target": "Phở Hoặc Mì Gà"
+      },
+      {
+        "id": "r-10",
+        "source": "(E)",
+        "target": "Beef stew “Huế Style”. Spicy lemon grass beef noodle soup and shrimp."
+      },
+      {
+        "id": "r-11",
+        "source": "(F)",
+        "target": "Scallions Pancake. Fried sweet flour with scallions."
+      },
+      {
+        "id": "r-12",
+        "source": "(I)",
+        "target": "Roasted Quail."
+      },
+      {
+        "id": "r-13",
+        "source": "(J)",
+        "target": "Filet of salmon or catfish steamed with ginger, scallions, and Chef’s special sauce."
+      },
+      {
+        "id": "r-14",
+        "source": "(L)",
+        "target": "Beef sautéed in curry sauce."
+      },
+      {
+        "id": "r-15",
+        "source": "(S)",
+        "target": "Vermicelli with grilled shrimp."
+      },
+      {
+        "id": "r-16",
+        "source": "(T)",
+        "target": "Sautéed crispy yellow noodle."
+      }
+    ]
+  },
+  "tasks": [
+    {
+      "id": "t1",
+      "label": "1",
+      "prompt": "Solve the tasks in the Official Problem PDF and record your rules and translations here."
+    }
+  ],
+  "pdf_url": "https://olimpicos.net/files/naclo/NACLO_2017_1_Q2.pdf",
+  "solution_pdf_url": "https://olimpicos.net/files/naclo/NACLO_2017_1_S2.pdf"
+}

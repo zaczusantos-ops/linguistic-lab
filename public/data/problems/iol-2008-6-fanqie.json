@@ -1,0 +1,253 @@
+{
+  "id": "iol-2008-6-fanqie",
+  "title": "Fanqie",
+  "olympiad": "IOL",
+  "year": 2008,
+  "language": "Fanqie",
+  "type": "rosetta",
+  "difficulty": "Olympiad",
+  "source_url": "https://olimpicos.net/iol/#2008",
+  "round": "Team Contest",
+  "problem_number": "6",
+  "intro": "and Applied Linguistics Bulgaria, Sunny Beach, 4–9 August 2008 Problem for the Team Contest\n\nAt the time when the dictionary Guangyun was compiled (1007–1011), the Chinese language was comparatively homogeneous. Since the Chinese script is not phonetic, the dictionary employed a simple system for giving the pronunciation of each character using two other characters, the pronunciation of which the reader was supposed to know (they were in common use). This system is known as fanqie. Later, when Chinese dialects split apart, it was still possible to use many of the ancient fanqie transcriptions, but in different (and more complex) ways in different dialects. Here are some such transcriptions. For each character its reading in Cantonese is given.",
+  "corpus": {
+    "sourceLabel": "Fanqie",
+    "targetLabel": "English / Gloss",
+    "entries": [
+      {
+        "id": "r-1",
+        "source": "character =",
+        "target": "transcription"
+      },
+      {
+        "id": "r-2",
+        "source": "1.",
+        "target": "d kyn2 = d kh œy21 ! d kyn3"
+      },
+      {
+        "id": "r-3",
+        "source": "2.",
+        "target": "d kh au21 = d kœy2 ! d kau53"
+      },
+      {
+        "id": "r-4",
+        "source": "4.",
+        "target": "d piN 2"
+      },
+      {
+        "id": "r-5",
+        "source": "5.",
+        "target": "d tiu 2"
+      },
+      {
+        "id": "r-6",
+        "source": "h",
+        "target": "21"
+      },
+      {
+        "id": "r-7",
+        "source": "d kau",
+        "target": "53"
+      },
+      {
+        "id": "r-8",
+        "source": "= d kœy",
+        "target": "53"
+      },
+      {
+        "id": "r-9",
+        "source": "7.",
+        "target": "d hei 53"
+      },
+      {
+        "id": "r-10",
+        "source": "= d hœy",
+        "target": "35"
+      },
+      {
+        "id": "r-11",
+        "source": "8.",
+        "target": "d loN 13"
+      },
+      {
+        "id": "r-12",
+        "source": "= d lou",
+        "target": "21"
+      },
+      {
+        "id": "r-13",
+        "source": "9.",
+        "target": "d siu 21"
+      },
+      {
+        "id": "r-14",
+        "source": "10.",
+        "target": "d cœN = d ci"
+      },
+      {
+        "id": "r-15",
+        "source": "3",
+        "target": "3"
+      },
+      {
+        "id": "r-16",
+        "source": "11.",
+        "target": "h 35"
+      },
+      {
+        "id": "r-17",
+        "source": "d c iu",
+        "target": "= d c an"
+      },
+      {
+        "id": "r-18",
+        "source": "h",
+        "target": "3"
+      },
+      {
+        "id": "r-19",
+        "source": "12.",
+        "target": "d mou = d man"
+      },
+      {
+        "id": "r-20",
+        "source": "13",
+        "target": "2"
+      },
+      {
+        "id": "r-21",
+        "source": "13.",
+        "target": "d siu 35"
+      },
+      {
+        "id": "r-22",
+        "source": "= d sin",
+        "target": "53"
+      },
+      {
+        "id": "r-23",
+        "source": "14.",
+        "target": "d k au = d k ei"
+      },
+      {
+        "id": "r-24",
+        "source": "15.",
+        "target": "dc eh 21"
+      },
+      {
+        "id": "r-25",
+        "source": "d kau",
+        "target": "3"
+      },
+      {
+        "id": "r-26",
+        "source": "= d ku",
+        "target": "35"
+      }
+    ]
+  },
+  "tasks": [
+    {
+      "id": "t1",
+      "label": "a",
+      "prompt": "Explain how ancient fanqie transcriptions could be used in modern Cantonese."
+    },
+    {
+      "id": "t2",
+      "label": "b",
+      "prompt": "How were the fanqie transcriptions designed to work at the time of the compilation of Guangyun? The old simple rule can be applied with correct results in Cantonese to only one of the transcriptions above. Which one? In most Chinese dialects today (including Cantonese and Mandarin) there are no voiced consonants other than sonorants (l, m, n, N). At the time when Guangyun was compiled the language had other voiced consonants, which later merged with the voiceless ones: voiced fricatives became"
+    },
+    {
+      "id": "t3",
+      "label": "c",
+      "prompt": "Which of the characters in the section above were pronounced with voiced initial conso- nants at the time of the compilation of Guangyun? Under what conditions did the voiced consonants become aspirated or unaspirated in Cantonese?"
+    },
+    {
+      "id": "t4",
+      "label": "d",
+      "prompt": "In Classical Chinese there were four tones, but only three of them are present in this problem. Explain how these three tones have evolved to yield the six tones of Cantonese. Problem for the Team Contest Here are some more transcriptions, but with Mandarin readings only:"
+    },
+    {
+      "id": "t5",
+      "label": "17",
+      "prompt": "d can5        = d caN5         ! d lian35 ‘ 35            ‘ 214"
+    },
+    {
+      "id": "t6",
+      "label": "18",
+      "prompt": "d liaN        = d ly           ! d caN5 ‘"
+    },
+    {
+      "id": "t7",
+      "label": "19",
+      "prompt": "d cun  5 = d ḱiaN   51 ! d lun35"
+    },
+    {
+      "id": "t8",
+      "label": "20",
+      "prompt": "d x́iao5      = d su5          ! d tiao5"
+    },
+    {
+      "id": "t9",
+      "label": "21",
+      "prompt": "d ḱ ian = d k ou h     5         h      214 ! d x́ian35"
+    },
+    {
+      "id": "t10",
+      "label": "22",
+      "prompt": "d x́ian 5 = d su  5 ! d ḱh ian35"
+    },
+    {
+      "id": "t11",
+      "label": "23",
+      "prompt": "h d c an   35 =dc u h 35 ! d ḱh ian35 ‘ 51            ‘ 35"
+    },
+    {
+      "id": "t12",
+      "label": "24",
+      "prompt": "d x́iN        = d xu           ! d tiN214"
+    },
+    {
+      "id": "t13",
+      "label": "25",
+      "prompt": "h d c an   214 =dc u h 5 ! d x́ian51 ‘h              ‘h"
+    },
+    {
+      "id": "t14",
+      "label": "26",
+      "prompt": "d c uei   214 = d ḱ ian ! d suei214 ‘"
+    },
+    {
+      "id": "t15",
+      "label": "27",
+      "prompt": "dc uh 5 = d ch u214 ! d ḱy5 ‘h              ‘"
+    },
+    {
+      "id": "t16",
+      "label": "28",
+      "prompt": "d c uan51 = d ch 214           ! d ḱyan51 ‘               ‘ 5"
+    },
+    {
+      "id": "t17",
+      "label": "29",
+      "prompt": "d ḱyan  214 = d ḱy          ! d cuan214 ‘"
+    },
+    {
+      "id": "t18",
+      "label": "30",
+      "prompt": "dc uh 51 = d c aN h     5 ! d ḱy51 ‘h 5            ‘ h 214"
+    },
+    {
+      "id": "t19",
+      "label": "31",
+      "prompt": "d p iN        =dp u            ! d tiN5"
+    },
+    {
+      "id": "t20",
+      "label": "32",
+      "prompt": "d tou  214 = d taN   5 ! d kh ou214"
+    }
+  ],
+  "pdf_url": "https://olimpicos.net/files/iol/IOL_2008_Q6.pdf",
+  "solution_pdf_url": "https://olimpicos.net/files/iol/IOL_2008_S6.pdf"
+}

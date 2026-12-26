@@ -1,0 +1,75 @@
+{
+  "id": "naclo-2010-round-202-9-dogs-and-cats-on-trees",
+  "title": "Dogs and cats on trees",
+  "olympiad": "NACLO",
+  "year": 2010,
+  "language": "Dogs and cats on trees",
+  "type": "kibuzi",
+  "difficulty": "Intermediate",
+  "source_url": "https://olimpicos.net/naclo/#2010",
+  "round": "Problems",
+  "problem_number": "9",
+  "intro": "(5 points) Linguists use diagrams called trees to represent the grouping of words within sentences. Here is a simple ex- ample from English: S These        dogs                  chased                 NP-patient                    S-mod those      cats     D          N          saw The tree diagram shows that in the sentence “These dogs chased those cats the rabbit saw”, these is most closely related to dogs, those most closely related to cats etc. The abbreviations S, NP-agent, VP, etc. stand for different types of words or groups of words. These abbre- viations and a few others we will use in this problem are spelled out here: S: sentence S-mod: sentence which functions as a modifier",
+  "corpus": {
+    "sourceLabel": "Dogs and cats on trees",
+    "targetLabel": "Translations (Scrambled)",
+    "sourceItems": [
+      {
+        "id": "s-1",
+        "text": "ആന സ഻ിംഹത്തെ ഓട഻ച്ചു"
+      },
+      {
+        "id": "s-2",
+        "text": "ആനത്തെ സ഻ിംഹിം ഓട഻ച്ചു"
+      },
+      {
+        "id": "s-3",
+        "text": "ആനത്തെ സ഻ിംഹത്തെ ഓട഻ച്ചു"
+      },
+      {
+        "id": "s-4",
+        "text": "സ഻ിംഹിം ഓട഻ച്ച ആനപ്പുറെ് ബഺലൻ"
+      },
+      {
+        "id": "s-5",
+        "text": "ബഺലൻ ഓട഻ച്ചു ആനപ്പുറെ് സ഻ിംഹിം"
+      }
+    ],
+    "targetItems": [
+      {
+        "id": "t-1",
+        "label": "I",
+        "text": "Dogs and cats on trees (1/5)"
+      },
+      {
+        "id": "t-2",
+        "label": "I",
+        "text": "Dogs and cats on trees (2/5)"
+      },
+      {
+        "id": "t-3",
+        "label": "I",
+        "text": "Dogs and cats on trees (3/5)"
+      },
+      {
+        "id": "t-4",
+        "label": "I",
+        "text": "Dogs and cats on trees (4/5)"
+      },
+      {
+        "id": "t-5",
+        "label": "I",
+        "text": "Dogs and cats on trees (5/5)"
+      }
+    ]
+  },
+  "tasks": [
+    {
+      "id": "t1",
+      "label": "1",
+      "prompt": "Solve the tasks in the Official Problem PDF and record your rules and translations here."
+    }
+  ],
+  "pdf_url": "https://olimpicos.net/files/naclo/NACLO_2010_2_Q9.pdf",
+  "solution_pdf_url": "https://olimpicos.net/files/naclo/NACLO_2010_2_S9.pdf"
+}

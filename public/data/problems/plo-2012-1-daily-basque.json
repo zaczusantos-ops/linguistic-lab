@@ -1,0 +1,26 @@
+{
+  "id": "plo-2012-1-daily-basque",
+  "title": "Daily Basque",
+  "olympiad": "PLO",
+  "year": 2012,
+  "language": "Daily Basque",
+  "type": "rosetta",
+  "difficulty": "Intermediate",
+  "source_url": "https://olimpicos.net/plo/#2012",
+  "round": "Problems",
+  "problem_number": "1",
+  "intro": "Problem No. 1 (20 Points): Basque Consider the following Basque1 words and their unordered English translations:\n\nigogailu, artzain, lantegi, lantalde, bizitegi, taldekide, erizain, garbigailu, ikastalde, bizikide, garbitegi, ikaskide, lankide, eritegi, artalde\n\nclassmate, neighbour, sheep flock, crew, elevator, clinic, factory, nurse, home, shepherd, washing house, colleague, washing machine, team member, class (students)",
+  "corpus": {
+    "sourceLabel": "Daily Basque",
+    "targetLabel": "English / Notes",
+    "entries": []
+  },
+  "tasks": [
+    {
+      "id": "t1",
+      "label": "1",
+      "prompt": "Assignment 1. Pair up the Basque words with their correct English translations. Explain your solution. Assignment 2. How is the word artalde different from the other Basque words given in the problem? Assignment 3. Translate the word sheepfold into Basque, taking into account that it has the same feature as the word artalde. -N. Zaika 1 The Basque language is spoken by more than 660.000 people in the Basque Country (an"
+    }
+  ],
+  "pdf_url": "https://olimpicos.net/files/plo/PLO_2012_Q1.pdf"
+}

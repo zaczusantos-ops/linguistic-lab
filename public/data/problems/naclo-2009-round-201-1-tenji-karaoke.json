@@ -1,0 +1,58 @@
+{
+  "id": "naclo-2009-round-201-1-tenji-karaoke",
+  "title": "Tenji karaoke",
+  "olympiad": "NACLO",
+  "year": 2009,
+  "language": "Tenji karaoke",
+  "type": "rosetta",
+  "difficulty": "Intermediate",
+  "source_url": "https://olimpicos.net/naclo/#2009",
+  "round": "Problems",
+  "problem_number": "1",
+  "intro": "(20 points) Braille is a tactile writing system, based on a series of raised dots, that is widely used by the blind. It was invented in 1821 by Louis Braille to write French, but has since been adapted to many other languages. n English, which uses the Roman alphabet just as French does, required very little adaptation, but languages that do not use the Roman alpha- bet, such as Japanese, Korean, or Chinese, are often organized in a very different manner! To the right is a Japanese word written in the tenji (“dot characters”) writing system. The large dots represent the raised bumps; the tiny dots represent empty positions.",
+  "corpus": {
+    "sourceLabel": "Tenji karaoke",
+    "targetLabel": "English / Gloss",
+    "entries": [
+      {
+        "id": "r-1",
+        "source": "YOUR NAME:",
+        "target": "REGISTRATION #:"
+      },
+      {
+        "id": "r-2",
+        "source": "ub%",
+        "target": "b. ________"
+      },
+      {
+        "id": "r-3",
+        "source": "*ok",
+        "target": "d. ________"
+      },
+      {
+        "id": "r-4",
+        "source": "[B",
+        "target": "f. ________"
+      },
+      {
+        "id": "r-5",
+        "source": "*EQ",
+        "target": "h. ________"
+      },
+      {
+        "id": "r-6",
+        "source": "i. samurai",
+        "target": "j. miso"
+      }
+    ]
+  },
+  "tasks": [
+    {
+      "id": "t1",
+      "label": "1",
+      "prompt": "Solve the tasks in the Official Problem PDF and record your rules and translations here."
+    }
+  ],
+  "pdf_url": "https://olimpicos.net/files/naclo/NACLO_2009_1_Q1.pdf",
+  "solution_pdf_url": "https://olimpicos.net/files/naclo/NACLO_2009_1_S1.pdf"
+}

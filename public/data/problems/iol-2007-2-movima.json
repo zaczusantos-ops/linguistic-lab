@@ -1,0 +1,98 @@
+{
+  "id": "iol-2007-2-movima",
+  "title": "Movima",
+  "olympiad": "IOL",
+  "year": 2007,
+  "language": "Movima",
+  "type": "rosetta",
+  "difficulty": "Olympiad",
+  "source_url": "https://olimpicos.net/iol/#2007",
+  "round": "Individual Contest",
+  "problem_number": "2",
+  "intro": "Problem !2 (20 marks) Given below are words of the Movima1 language in two forms: the base form and the negative form. Some forms have been left out: §1. Instead of standing for a sequence of two sounds, a certain combination of two letters always stands for a single specific consonant in Movima. Which combination is this? §2. Fill in the gaps. Notes: y reads as y in yahoo, \" as ch in church; #, !, ’ are specific consonants of Movima; a colon after a vowel indicates length. A tipoy is a long sleeveless chemise worn by Indian women. Dmitry Gerasimov 1 The Movima language is spoken by approx. 1500 people in the north of Bolivia.    It is not known to be related to any",
+  "corpus": {
+    "sourceLabel": "Movima",
+    "targetLabel": "English / Gloss",
+    "entries": [
+      {
+        "id": "r-1",
+        "source": "as",
+        "target": "to sit"
+      },
+      {
+        "id": "r-2",
+        "source": "enferme:ra",
+        "target": "nurse"
+      },
+      {
+        "id": "r-3",
+        "source": "ji#a:pa",
+        "target": "to grate manioc"
+      },
+      {
+        "id": "r-4",
+        "source": "de",
+        "target": "to lie"
+      },
+      {
+        "id": "r-5",
+        "source": "rulrul",
+        "target": "jaguar"
+      },
+      {
+        "id": "r-6",
+        "source": "tipoysu:da",
+        "target": "dressed in tipoy"
+      },
+      {
+        "id": "r-7",
+        "source": "to roar",
+        "target": "kas wurula:la’"
+      },
+      {
+        "id": "r-8",
+        "source": "to see",
+        "target": "kas dewaja’na"
+      },
+      {
+        "id": "r-9",
+        "source": "to see traces of somebody",
+        "target": "kas deka’wajna"
+      },
+      {
+        "id": "r-10",
+        "source": "§§.",
+        "target": "Determine the correct correspondences. If you find more than one solution possible,"
+      },
+      {
+        "id": "r-11",
+        "source": "§1.",
+        "target": "Determine which is which."
+      },
+      {
+        "id": "r-12",
+        "source": "§2.",
+        "target": "Write this equality in numerals:"
+      },
+      {
+        "id": "r-13",
+        "source": "§3.",
+        "target": "Write in numerals:"
+      },
+      {
+        "id": "r-14",
+        "source": "§4.",
+        "target": "Write out in Ndom: 58; 87."
+      }
+    ]
+  },
+  "tasks": [
+    {
+      "id": "t1",
+      "label": "1",
+      "prompt": "Solve the tasks in the Official Problem PDF and record your rules and translations here."
+    }
+  ],
+  "pdf_url": "https://olimpicos.net/files/iol/IOL_2007_Q1-5.pdf",
+  "solution_pdf_url": "https://olimpicos.net/files/iol/IOL_2007_S1-5.pdf"
+}

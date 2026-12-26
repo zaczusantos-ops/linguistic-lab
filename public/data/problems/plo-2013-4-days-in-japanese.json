@@ -1,0 +1,27 @@
+{
+  "id": "plo-2013-4-days-in-japanese",
+  "title": "Days in Japanese",
+  "olympiad": "PLO",
+  "year": 2013,
+  "language": "Days in Japanese",
+  "type": "rosetta",
+  "difficulty": "Foundation",
+  "source_url": "https://olimpicos.net/plo/#2013",
+  "round": "Junior",
+  "problem_number": "4",
+  "intro": "Problem no 2. Japanese Days of the Week\n\nThe Japanese days of week are linked to the 7 luminaries/forces of nature. The week starts from Sunday and the 1st two days are linked with the Sun and The Moon, and the remaining 5 are linked to Fire, Water, Woods, Wealth, and Earth respectively. Based on the following clues, answer the question(s) that follow:\n\nNichibotsu – Sunset Mokuhanga – Wood blockprint Kaji – Fire event Suimen – Water surface Suion – Water temperature Donabe – Earthen pot Kin – Gold Dochi – Land Mokuyoubi – Thursday Getsumen – Moon’s surface\n\nFind the Japanese words for the following days of the week:\n\nTuesday\n\nSaturday\n\nMonday\n\nFriday\n\nSunday\n\nWednesday",
+  "corpus": {
+    "sourceLabel": "Days in Japanese",
+    "targetLabel": "English / Notes",
+    "entries": []
+  },
+  "tasks": [
+    {
+      "id": "t1",
+      "label": "1",
+      "prompt": "Solve the tasks in the Official Problem PDF and record your rules and translations here."
+    }
+  ],
+  "pdf_url": "https://olimpicos.net/files/plo/PLO_2013_Q4.pdf",
+  "solution_pdf_url": "https://olimpicos.net/files/plo/PLO_2013_S4.pdf"
+}

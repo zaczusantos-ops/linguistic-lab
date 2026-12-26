@@ -1,0 +1,178 @@
+{
+  "id": "iol-2014-6-armenian",
+  "title": "Armenian",
+  "olympiad": "IOL",
+  "year": 2014,
+  "language": "Armenian",
+  "type": "rosetta",
+  "difficulty": "Olympiad",
+  "source_url": "https://olimpicos.net/iol/#2014",
+  "round": "Team Contest",
+  "problem_number": "6",
+  "intro": "Beijing (China), 21\u001525 July 2014 Team Contest Problem\n\nHere is the text of The Universal Declaration of Human Rights in English and Armenian. The Armenian sentences are given in Roman transcription, in alphabetical order. Determine the correspondences between the Armenian and the English sentences. \u0016Boris Iomdin, Ivan Derzhanski\n\n(b) They are endowed with reason and conscience and should act towards one another in a spirit of brotherhood. without distinction of any kind, such as race, colour, sex, language, religion, polit- ical or other opinion, national or social origin, property, birth or other status.",
+  "corpus": {
+    "sourceLabel": "Armenian",
+    "targetLabel": "Notes",
+    "entries": [
+      {
+        "id": "r-1",
+        "source": "(a) All human beings are born free and equal in dignity and rights.",
+        "target": ""
+      },
+      {
+        "id": "r-2",
+        "source": "(a) Everyone is entitled to all the rights and freedoms set forth in this declaration,",
+        "target": ""
+      },
+      {
+        "id": "r-3",
+        "source": "Everyone has the right to life, liberty and security of person.",
+        "target": ""
+      },
+      {
+        "id": "r-4",
+        "source": "No one shall be held in slavery or servitude; slavery and the slave trade shall be prohibited",
+        "target": ""
+      },
+      {
+        "id": "r-5",
+        "source": "No one shall be subjected to torture or to cruel, inhuman or degrading treatment or",
+        "target": ""
+      },
+      {
+        "id": "r-6",
+        "source": "Everyone has the right to recognition everywhere as a person before the law.",
+        "target": ""
+      },
+      {
+        "id": "r-7",
+        "source": "(a) All are equal before the law and are entitled without any discrimination to equal",
+        "target": ""
+      },
+      {
+        "id": "r-8",
+        "source": "Everyone has the right to an e\u001bective remedy by the competent national tribunals for",
+        "target": ""
+      },
+      {
+        "id": "r-9",
+        "source": "No one shall be subjected to arbitrary arrest, detention or exile.",
+        "target": ""
+      },
+      {
+        "id": "r-10",
+        "source": "Everyone is entitled in full equality to a fair and public hearing by an independent and",
+        "target": ""
+      },
+      {
+        "id": "r-11",
+        "source": "(a) Everyone charged with a penal o\u001bence has the right to be presumed innocent until",
+        "target": ""
+      },
+      {
+        "id": "r-12",
+        "source": "(a) No one shall be subjected to arbitrary interference with his privacy, family, home",
+        "target": ""
+      },
+      {
+        "id": "r-13",
+        "source": "(a) Everyone has the right to freedom of movement and residence within the borders",
+        "target": ""
+      },
+      {
+        "id": "r-14",
+        "source": "(a) Everyone has the right to seek and to enjoy in other countries asylum from perse-",
+        "target": ""
+      },
+      {
+        "id": "r-15",
+        "source": "(a) Everyone has the right to a nationality.",
+        "target": ""
+      },
+      {
+        "id": "r-16",
+        "source": "(a) Men and women of full age, without any limitation due to race, nationality or",
+        "target": ""
+      },
+      {
+        "id": "r-17",
+        "source": "(a) Everyone has the right to own property alone as well as in association with others.",
+        "target": ""
+      },
+      {
+        "id": "r-18",
+        "source": "Everyone has the right to freedom of thought, conscience and religion; this right includes",
+        "target": ""
+      },
+      {
+        "id": "r-19",
+        "source": "Everyone has the right to freedom of opinion and expression; this right includes freedom",
+        "target": ""
+      },
+      {
+        "id": "r-20",
+        "source": "(a) Everyone has the right to freedom of peaceful assembly and association.",
+        "target": ""
+      },
+      {
+        "id": "r-21",
+        "source": "(a) Everyone has the right to take part in the government of his country, directly or",
+        "target": ""
+      },
+      {
+        "id": "r-22",
+        "source": "Everyone, as a member of society, has the right to social security and is entitled to",
+        "target": ""
+      },
+      {
+        "id": "r-23",
+        "source": "(a) Everyone has the right to work, to free choice of employment, to just and favourable",
+        "target": ""
+      },
+      {
+        "id": "r-24",
+        "source": "Everyone has the right to rest and leisure, including reasonable limitation of working",
+        "target": ""
+      },
+      {
+        "id": "r-25",
+        "source": "(a) Everyone has the right to a standard of living adequate for the health and well-being",
+        "target": ""
+      },
+      {
+        "id": "r-26",
+        "source": "(a) Everyone has the right to education.",
+        "target": ""
+      },
+      {
+        "id": "r-27",
+        "source": "(a) Everyone has the right freely to participate in the cultural life of the community,",
+        "target": ""
+      },
+      {
+        "id": "r-28",
+        "source": "Everyone is entitled to a social and international order in which the rights and freedoms",
+        "target": ""
+      },
+      {
+        "id": "r-29",
+        "source": "(a) Everyone has duties to the community in which alone the free and full development",
+        "target": ""
+      },
+      {
+        "id": "r-30",
+        "source": "Nothing in this declaration may be interpreted as implying for any State, group or person",
+        "target": ""
+      }
+    ]
+  },
+  "tasks": [
+    {
+      "id": "t1",
+      "label": "1",
+      "prompt": "Solve the tasks in the Official Problem PDF and record your rules and translations here."
+    }
+  ],
+  "pdf_url": "https://olimpicos.net/files/iol/IOL_2014_Q6.pdf",
+  "solution_pdf_url": "https://olimpicos.net/files/iol/IOL_2014_S6.pdf"
+}

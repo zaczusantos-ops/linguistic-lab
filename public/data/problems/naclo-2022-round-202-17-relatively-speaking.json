@@ -1,0 +1,93 @@
+{
+  "id": "naclo-2022-round-202-17-relatively-speaking",
+  "title": "Relatively Speaking",
+  "olympiad": "NACLO",
+  "year": 2022,
+  "language": "Niuean",
+  "type": "rosetta",
+  "difficulty": "Intermediate",
+  "source_url": "https://olimpicos.net/naclo/#2022",
+  "round": "Problems",
+  "problem_number": "17",
+  "intro": "Niuean is a Polynesian language spoken by nearly 8,000 people around the world. It is the official language of Niue, a self-governing island in the Pacific, although most speakers of Niuean live in other countries, such as New Zealand. Below are some sentences in Niuean. For each one, we have also listed one possible translation into English; some sentences have additional possible translations that are not shown. Note that ā and ū are long vowels, and that g represents the ng sound in sing. 10    To holoholo foki he tama e vaka ne tā he kāmuta.    The child will also wash the canoe that the carpenter built. Q1. Translate the following sentences into English. For sentence (c), there are two possible translations; give them both. (a) Fai moa noa. (b) Kua holoholo foki he faiaoga ne takafaga e au a ia. (c) To muhu vaka e tama ka holoholo he moa. Q2. Translate the following sentences into Niuean.",
+  "corpus": {
+    "sourceLabel": "Niuean",
+    "targetLabel": "English / Gloss",
+    "entries": [
+      {
+        "id": "r-1",
+        "source": "Niuean",
+        "target": "English"
+      },
+      {
+        "id": "r-2",
+        "source": "Kua kai noa a au.",
+        "target": "I have only eaten."
+      },
+      {
+        "id": "r-3",
+        "source": "Kua fai fakatino foki ne tā e ia.",
+        "target": "There have also been pictures that he drew."
+      },
+      {
+        "id": "r-4",
+        "source": "Muhu moa tūmau.",
+        "target": "There are always plenty of birds."
+      },
+      {
+        "id": "r-5",
+        "source": "Ne fai faiaoga e kāmuta.",
+        "target": "The carpenter had teachers."
+      },
+      {
+        "id": "r-6",
+        "source": "Kua kitia e ia a au.",
+        "target": "He has seen me."
+      },
+      {
+        "id": "r-7",
+        "source": "To kai he moa ka holoholo e au e ika.",
+        "target": "The bird that I will wash will eat the fish."
+      },
+      {
+        "id": "r-8",
+        "source": "Ne totou a Sione.",
+        "target": "Sione read."
+      },
+      {
+        "id": "r-9",
+        "source": "Tā tūmau e Mele e fakatino.",
+        "target": "Mele is always drawing the picture."
+      },
+      {
+        "id": "r-10",
+        "source": "Ne kai e ika ne takafaga he tama",
+        "target": "The fish that the child caught ate."
+      },
+      {
+        "id": "r-11",
+        "source": "To muhu ika a Mele.",
+        "target": "Mele will have plenty of fish."
+      },
+      {
+        "id": "r-12",
+        "source": "Muhu tama foki e faiaoga ka kitia he moa.",
+        "target": "The teacher also has plenty of children that the bird will see."
+      },
+      {
+        "id": "r-13",
+        "source": "Fai vaka a Sione ne holoholo e au.",
+        "target": "Sione has canoes that I washed."
+      }
+    ]
+  },
+  "tasks": [
+    {
+      "id": "t1",
+      "label": "1",
+      "prompt": "Solve the tasks in the Official Problem PDF and record your rules and translations here."
+    }
+  ],
+  "pdf_url": "https://olimpicos.net/files/naclo/NACLO_2022_2_Q17.pdf",
+  "solution_pdf_url": "https://olimpicos.net/files/naclo/NACLO_2022_2_S17.pdf"
+}

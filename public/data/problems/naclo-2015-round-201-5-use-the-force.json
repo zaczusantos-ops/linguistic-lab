@@ -1,0 +1,43 @@
+{
+  "id": "naclo-2015-round-201-5-use-the-force",
+  "title": "Use the Force",
+  "olympiad": "NACLO",
+  "year": 2015,
+  "language": "Use the Force",
+  "type": "rosetta",
+  "difficulty": "Intermediate",
+  "source_url": "https://olimpicos.net/naclo/#2015",
+  "round": "Problems",
+  "problem_number": "5",
+  "intro": "Yoda, the lovable green Jedi from the Star Wars franchise, speaks the same language as most of the other characters in the series (a language that seems a whole lot like English). However, his sentences don't sound completely normal to our ears because he inverts (swaps the order of) pairs of phrases before speaking. For example, if Yoda were to say \"believe you I don't\" we know a non-Yoda speaker saying the same thing would say \"I don't believe you.\" We can mark Yoda's sentences to recover the original sequence with the following hierarchical annotation: < [ believe you ] [ I don't ] > The \"[ ]\" means preserve the relative order of the phrases inside the brackets (of which there must be exact- ly two) and the \"< >\" means invert the order. So in this case the annotation means \"you\" comes after \"believe\" and \"don't\" comes after \"I\", but \"I don't\" comes before \"believe you\". Here's another example: This method of forming Yoda-isms is an example of an unlabeled inversion transduction grammar, a powerful formalism used in machine translation.",
+  "corpus": {
+    "sourceLabel": "Use the Force",
+    "targetLabel": "English / Gloss",
+    "entries": [
+      {
+        "id": "r-1",
+        "source": "Permutations",
+        "target": "Yoda-isms"
+      },
+      {
+        "id": "r-2",
+        "source": "Permutations",
+        "target": "Yoda-isms"
+      },
+      {
+        "id": "r-3",
+        "source": "Permutations",
+        "target": "Yoda-isms"
+      }
+    ]
+  },
+  "tasks": [
+    {
+      "id": "t1",
+      "label": "1",
+      "prompt": "Solve the tasks in the Official Problem PDF and record your rules and translations here."
+    }
+  ],
+  "pdf_url": "https://olimpicos.net/files/naclo/NACLO_2015_1_Q5.pdf",
+  "solution_pdf_url": "https://olimpicos.net/files/naclo/NACLO_2015_1_S5.pdf"
+}

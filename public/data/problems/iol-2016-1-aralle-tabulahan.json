@@ -1,0 +1,178 @@
+{
+  "id": "iol-2016-1-aralle-tabulahan",
+  "title": "Aralle-Tabulahan",
+  "olympiad": "IOL",
+  "year": 2016,
+  "language": "Aralle-Tabulahan",
+  "type": "rosetta",
+  "difficulty": "Olympiad",
+  "source_url": "https://olimpicos.net/iol/#2016",
+  "round": "Individual Contest",
+  "problem_number": "1",
+  "intro": "Problem 1 (20 points). A linguist came to Salu Leang (Sulawesi) to study the Aralle- Tabulahan language. He visited various hamlets of Salu Leang (see the map1 ) and asked local residents: Umba laungngola? ‘Where are you going?’\n\nMap of the hamlets of Salu Leang north\n\n? Numbers represent relative height. The arrow shows the stream direction. The names of the hamlets are authentic, the map is not. Individual Contest Problems",
+  "corpus": {
+    "sourceLabel": "Aralle-Tabulahan",
+    "targetLabel": "English / Gloss",
+    "entries": [
+      {
+        "id": "r-1",
+        "source": "\u001b",
+        "target": "-"
+      },
+      {
+        "id": "r-2",
+        "source": "river",
+        "target": "bridge"
+      },
+      {
+        "id": "r-3",
+        "source": "road",
+        "target": "hamlet"
+      },
+      {
+        "id": "r-4",
+        "source": "• In Kahangang hamlet:",
+        "target": "• In Bulung hamlet:"
+      },
+      {
+        "id": "r-5",
+        "source": "– Lamaoä’ bete’ di Bulung.",
+        "target": "– Lamaoä’ pano di Pahihuang."
+      },
+      {
+        "id": "r-6",
+        "source": "– Lamaoä’ sau di Kota.",
+        "target": "– Lamaoä’ pano di Panampo."
+      },
+      {
+        "id": "r-7",
+        "source": "• In Kombeng hamlet:",
+        "target": "– Lamaoä’"
+      },
+      {
+        "id": "r-8",
+        "source": "9",
+        "target": "di Pikung."
+      },
+      {
+        "id": "r-9",
+        "source": "– Lamaoä’ pano di Pahihuang.",
+        "target": "• In Panampo hamlet:"
+      },
+      {
+        "id": "r-10",
+        "source": "– Lamaoä’ tama di Sohongang.",
+        "target": "– Lamaoä’ tama di Kahangang."
+      },
+      {
+        "id": "r-11",
+        "source": "– Lamaoä’ naung di Tamonseng.",
+        "target": "– Lamaoä’ pano di Tamonseng."
+      },
+      {
+        "id": "r-12",
+        "source": "• In Kota hamlet:",
+        "target": "• In Pikung hamlet:"
+      },
+      {
+        "id": "r-13",
+        "source": "– Lamaoä’ dai’ di Kombeng.",
+        "target": "– Lamaoä’ pano di Kota."
+      },
+      {
+        "id": "r-14",
+        "source": "– Lamaoä’ dai’ di Palempang.",
+        "target": "– Lamaoä’ dai’ di Pahihuang."
+      },
+      {
+        "id": "r-15",
+        "source": "– Lamaoä’ naung di Pikung.",
+        "target": "– Lamaoä’ sau di Sohongang."
+      },
+      {
+        "id": "r-16",
+        "source": "• In Palempang hamlet:",
+        "target": "– Lamaoä’"
+      },
+      {
+        "id": "r-17",
+        "source": "13",
+        "target": "di Panampo."
+      },
+      {
+        "id": "r-18",
+        "source": "– Lamaoä’ bete’ di Kahangang.",
+        "target": "• In Sohongang hamlet:"
+      },
+      {
+        "id": "r-19",
+        "source": "– Lamaoä’ dai’ di Kombeng.",
+        "target": "– Lamaoä’ bete’ di Bulung."
+      },
+      {
+        "id": "r-20",
+        "source": "– Lamaoä’ pano di Panampo.",
+        "target": "– Lamaoä’ tama di Kahangang."
+      },
+      {
+        "id": "r-21",
+        "source": "– Lamaoä’ sau di Sohongang.",
+        "target": "– Lamaoä’ tama di Kota."
+      },
+      {
+        "id": "r-22",
+        "source": "– Lamaoä’",
+        "target": "5"
+      },
+      {
+        "id": "r-23",
+        "source": "di Bulung.",
+        "target": "– Lamaoä’ dai’ di Pahihuang."
+      },
+      {
+        "id": "r-24",
+        "source": "– Lamaoä’",
+        "target": "6"
+      },
+      {
+        "id": "r-25",
+        "source": "di Kota.",
+        "target": "• In Tamonseng hamlet:"
+      },
+      {
+        "id": "r-26",
+        "source": "• In Pahihuang hamlet:",
+        "target": "– Lamaoä’ pano di Panampo."
+      },
+      {
+        "id": "r-27",
+        "source": "– Lamaoä’ naung di Bulung.",
+        "target": "– Lamaoä’"
+      },
+      {
+        "id": "r-28",
+        "source": "14",
+        "target": "di Kahangang."
+      },
+      {
+        "id": "r-29",
+        "source": "– Lamaoä’ naung di Pikung.",
+        "target": "– Lamaoä’"
+      },
+      {
+        "id": "r-30",
+        "source": "15",
+        "target": "di Palempang."
+      }
+    ]
+  },
+  "tasks": [
+    {
+      "id": "t1",
+      "label": "1",
+      "prompt": "Fill in the gaps. △ !   Aralle-Tabulahan belongs to the Austronesian family. It is spoken by approx. 12,000 people in Indonesia.                                                 —Ksenia Gilyarova Individual Contest Problems"
+    }
+  ],
+  "pdf_url": "https://olimpicos.net/files/iol/IOL_2016_Q1-5.pdf",
+  "solution_pdf_url": "https://olimpicos.net/files/iol/IOL_2016_S1-5.pdf"
+}

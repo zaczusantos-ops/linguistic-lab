@@ -1,0 +1,298 @@
+{
+  "id": "naclo-2014-round-201-7-cameroon-pidgin-english",
+  "title": "Cameroon Pidgin English",
+  "olympiad": "NACLO",
+  "year": 2014,
+  "language": "Cameroon Pidgin English",
+  "type": "rosetta",
+  "difficulty": "Intermediate",
+  "source_url": "https://olimpicos.net/naclo/#2014",
+  "round": "Problems",
+  "problem_number": "7",
+  "intro": "Speakers of mutually unintelligible languages with the need to communicate with each other often create pidg- in languages. Pidgins are languages developed by speakers of distinct languages which come into contact but share no common linguistic background. Pidgin languages typically consist of linguistic features of the contact languages, and their vocabulary is typically derived from the socially or economically dominant language. Cam- eroon Pidgin English (CPE for short) is a pidgin language spoken in Cameroon, West Africa. The language has borrowed heavily from English. There is no standard orthography (spelling conventions) for CPE. The data are presented in one of the ways in which CPE is represented orthographically; notice that o and o represent different vowels. For example, It is typical for speakers in a complex multilingual situation, as is the one which creates pidgin languages, to find creative ways to extend the usefulness of a small borrowed vocabulary. One way to accomplish this goal is by metaphorically extending borrowed words, as in the examples below, which are CPE compound words derived metaphorically from the English word eye.",
+  "corpus": {
+    "sourceLabel": "Cameroon Pidgin English",
+    "targetLabel": "English / Gloss",
+    "entries": [
+      {
+        "id": "r-1",
+        "source": "YOUR NAME:",
+        "target": "REGISTRATION #"
+      },
+      {
+        "id": "r-2",
+        "source": "go",
+        "target": "‘go’"
+      },
+      {
+        "id": "r-3",
+        "source": "do",
+        "target": "‘door’"
+      },
+      {
+        "id": "r-4",
+        "source": "man",
+        "target": "‘man’"
+      },
+      {
+        "id": "r-5",
+        "source": "dai",
+        "target": "‘die’ or ‘dead’"
+      },
+      {
+        "id": "r-6",
+        "source": "basiket",
+        "target": "‘basket’"
+      },
+      {
+        "id": "r-7",
+        "source": "fashon",
+        "target": "‘behavior’"
+      },
+      {
+        "id": "r-8",
+        "source": "haus",
+        "target": "‘house’"
+      },
+      {
+        "id": "r-9",
+        "source": "nes",
+        "target": "‘nurse’"
+      },
+      {
+        "id": "r-10",
+        "source": "bet",
+        "target": "‘bed’"
+      },
+      {
+        "id": "r-11",
+        "source": "sinek",
+        "target": "‘snake’"
+      },
+      {
+        "id": "r-12",
+        "source": "du",
+        "target": "‘do’"
+      },
+      {
+        "id": "r-13",
+        "source": "buk",
+        "target": "‘book’"
+      },
+      {
+        "id": "r-14",
+        "source": "kol",
+        "target": "‘cold’"
+      },
+      {
+        "id": "r-15",
+        "source": "sipun",
+        "target": "‘spoon’"
+      },
+      {
+        "id": "r-16",
+        "source": "siton",
+        "target": "‘stone’"
+      },
+      {
+        "id": "r-17",
+        "source": "kain",
+        "target": "‘kind’"
+      },
+      {
+        "id": "r-18",
+        "source": "shet",
+        "target": "‘shirt’"
+      },
+      {
+        "id": "r-19",
+        "source": "simen",
+        "target": "‘cement’"
+      },
+      {
+        "id": "r-20",
+        "source": "ai kon",
+        "target": "‘interior of corn kernel’"
+      },
+      {
+        "id": "r-21",
+        "source": "bat ai",
+        "target": "‘evil eye’"
+      },
+      {
+        "id": "r-22",
+        "source": "benben ai",
+        "target": "‘cross-eyed’"
+      },
+      {
+        "id": "r-23",
+        "source": "bik ai",
+        "target": "‘greedy’"
+      },
+      {
+        "id": "r-24",
+        "source": "long ai",
+        "target": "‘covetous’"
+      },
+      {
+        "id": "r-25",
+        "source": "trong ai",
+        "target": "‘courageous’"
+      },
+      {
+        "id": "r-26",
+        "source": "CPE compound",
+        "target": "Translation"
+      },
+      {
+        "id": "r-27",
+        "source": "open han",
+        "target": "A. one of a pair"
+      },
+      {
+        "id": "r-28",
+        "source": "tai han",
+        "target": "B. generous"
+      },
+      {
+        "id": "r-29",
+        "source": "wan han",
+        "target": "C. mean"
+      },
+      {
+        "id": "r-30",
+        "source": "YOUR NAME:",
+        "target": "REGISTRATION #"
+      },
+      {
+        "id": "r-31",
+        "source": "CPE compound",
+        "target": "Translation"
+      },
+      {
+        "id": "r-32",
+        "source": "bik het",
+        "target": "A. stubborn"
+      },
+      {
+        "id": "r-33",
+        "source": "klin het",
+        "target": "B. innocent"
+      },
+      {
+        "id": "r-34",
+        "source": "trong het",
+        "target": "C. intelligent"
+      },
+      {
+        "id": "r-35",
+        "source": "CPE compound",
+        "target": "Translation"
+      },
+      {
+        "id": "r-36",
+        "source": "bat hat",
+        "target": "A. kindness/generosity"
+      },
+      {
+        "id": "r-37",
+        "source": "blak hat",
+        "target": "B. calmness"
+      },
+      {
+        "id": "r-38",
+        "source": "gut hat",
+        "target": "C. wickedness"
+      },
+      {
+        "id": "r-39",
+        "source": "kul hat",
+        "target": "D. cleverness/craftiness"
+      },
+      {
+        "id": "r-40",
+        "source": "koni hat",
+        "target": "E. hatred"
+      },
+      {
+        "id": "r-41",
+        "source": "CPE compound",
+        "target": "Translation"
+      },
+      {
+        "id": "r-42",
+        "source": "bik maut",
+        "target": "A. ability to persuade/flattery"
+      },
+      {
+        "id": "r-43",
+        "source": "koni maut",
+        "target": "B. haughtiness/bragging"
+      },
+      {
+        "id": "r-44",
+        "source": "swit maut",
+        "target": "C. dishonesty"
+      },
+      {
+        "id": "r-45",
+        "source": "CPE compound",
+        "target": "Translation"
+      },
+      {
+        "id": "r-46",
+        "source": "blak ai",
+        "target": "A. wickedness"
+      },
+      {
+        "id": "r-47",
+        "source": "blak bush",
+        "target": "B. heart of a forest"
+      },
+      {
+        "id": "r-48",
+        "source": "blak hat",
+        "target": "C. dizziness"
+      },
+      {
+        "id": "r-49",
+        "source": "CPE compound",
+        "target": "Translation"
+      },
+      {
+        "id": "r-50",
+        "source": "drai ai",
+        "target": "A. unsubstantiated statements"
+      },
+      {
+        "id": "r-51",
+        "source": "drai han",
+        "target": "B. thirst"
+      },
+      {
+        "id": "r-52",
+        "source": "drai nek",
+        "target": "C. poverty"
+      },
+      {
+        "id": "r-53",
+        "source": "drai tok",
+        "target": "D. insomnia"
+      },
+      {
+        "id": "r-54",
+        "source": "YOUR NAME:",
+        "target": "REGISTRATION #"
+      }
+    ]
+  },
+  "tasks": [
+    {
+      "id": "t1",
+      "label": "1",
+      "prompt": "Solve the tasks in the Official Problem PDF and record your rules and translations here."
+    }
+  ],
+  "pdf_url": "https://olimpicos.net/files/naclo/NACLO_2014_1_Q7.pdf",
+  "solution_pdf_url": "https://olimpicos.net/files/naclo/NACLO_2014_1_S7.pdf"
+}

@@ -1,0 +1,263 @@
+{
+  "id": "iol-2019-6-rhythmic-gymnastics",
+  "title": "Rhythmic Gymnastics",
+  "olympiad": "IOL",
+  "year": 2019,
+  "language": "Rhythmic Gymnastics",
+  "type": "rosetta",
+  "difficulty": "Olympiad",
+  "source_url": "https://olimpicos.net/iol/#2019",
+  "round": "Team Contest",
+  "problem_number": "6",
+  "intro": "Yongin (Republic of Korea), 29 July – 2 August 2019 Team Contest Problem\n\nExercises of rhythmic gymnasts are evaluated by two Judges’ Panels: D-Panel (Diﬃculty) and E-Panel (Execution). The D-Panel is concerned with what movements a gymnast chose to perform, while the E-Panel evaluates how well she succeeded in doing them. The D-panel judges use a special notation system to write down gymnasts’ exercises. Study the entries 1–48. Work out the rules of the notation system and the principles of scoring. Some entries come with videos. You may watch the videos on the designated computer under the invigilator’s surveillance. You are not allowed to use the internet.\n\ndoes a small throw of the hoop: without the help of hands,",
+  "corpus": {
+    "sourceLabel": "Rhythmic Gymnastics",
+    "targetLabel": "English / Gloss",
+    "entries": [
+      {
+        "id": "r-1",
+        "source": "0.3",
+        "target": "rolls the hoop: outside of visual control, while on the ﬂoor"
+      },
+      {
+        "id": "r-2",
+        "source": "0.4",
+        "target": "does a large throw of the ball"
+      },
+      {
+        "id": "r-3",
+        "source": "0.3",
+        "target": "does a large throw of the hoop: during a walkover/cartwheel,"
+      },
+      {
+        "id": "r-4",
+        "source": "0.3",
+        "target": "transmits the hoop from one part of the body to another: with-"
+      },
+      {
+        "id": "r-5",
+        "source": "0.2",
+        "target": "does a small throw of the hoop"
+      },
+      {
+        "id": "r-6",
+        "source": "—",
+        "target": "rolls the ball: outside of visual control"
+      },
+      {
+        "id": "r-7",
+        "source": "0.4",
+        "target": "does a large throw of the ball"
+      },
+      {
+        "id": "r-8",
+        "source": "0.3",
+        "target": "rolls the ball: outside of visual control, during a 180° rotation"
+      },
+      {
+        "id": "r-9",
+        "source": "0.2",
+        "target": "does a medium throw of the hoop: during a turn with the"
+      },
+      {
+        "id": "r-10",
+        "source": "0.2",
+        "target": "does a medium throw of the hoop"
+      },
+      {
+        "id": "r-11",
+        "source": "0.2",
+        "target": "rotates the ball around a part of the gymnast’s body: while on"
+      },
+      {
+        "id": "r-12",
+        "source": "0.2",
+        "target": "holds the ball in an unstable balance: while on the ﬂoor, during"
+      },
+      {
+        "id": "r-13",
+        "source": "0.2",
+        "target": "rotates the hoop around its axis: while on the ﬂoor, without"
+      },
+      {
+        "id": "r-14",
+        "source": "0.2",
+        "target": "bounces the ball oﬀ the ﬂoor: while on the ﬂoor, without the"
+      },
+      {
+        "id": "r-15",
+        "source": "0.2",
+        "target": "passes through the hoop: without the help of hands, outside of"
+      },
+      {
+        "id": "r-16",
+        "source": "0.2",
+        "target": "rotates the hoop around a part of the gymnast’s body: during"
+      },
+      {
+        "id": "r-17",
+        "source": "0.3",
+        "target": "transmits the ball from one part of the body to another: without"
+      },
+      {
+        "id": "r-18",
+        "source": "0.2",
+        "target": "rolls the ball on the ﬂoor: without the help of hands, during a"
+      },
+      {
+        "id": "r-19",
+        "source": "0.5",
+        "target": "does a large throw of the hoop"
+      },
+      {
+        "id": "r-20",
+        "source": "0.7",
+        "target": "does a large throw of the hoop: during a turn with the torso"
+      },
+      {
+        "id": "r-21",
+        "source": "0.4",
+        "target": "does a large throw of the hoop: passes through the hoop"
+      },
+      {
+        "id": "r-22",
+        "source": "0.7",
+        "target": "does a large throw of the hoop"
+      },
+      {
+        "id": "r-23",
+        "source": "0.6",
+        "target": "does a large throw of the ball: outside of visual control"
+      },
+      {
+        "id": "r-24",
+        "source": "0.4",
+        "target": "does a large throw of the ball: after rebound from the ﬂoor,"
+      },
+      {
+        "id": "r-25",
+        "source": "0.5",
+        "target": "performs a split leap: bends her back backwards"
+      },
+      {
+        "id": "r-26",
+        "source": "0.4",
+        "target": "performs a split leap: leg in the ring position"
+      },
+      {
+        "id": "r-27",
+        "source": "0.4",
+        "target": "performs a stag leap: with a 360° turn, bends her back back-"
+      },
+      {
+        "id": "r-28",
+        "source": "0.1",
+        "target": "performs a stag leap"
+      },
+      {
+        "id": "r-29",
+        "source": "0.4",
+        "target": "performs a split leap: with a 360° turn"
+      },
+      {
+        "id": "r-30",
+        "source": "0.6",
+        "target": "performs a split leap: with a 360° turn, bends her back back-"
+      },
+      {
+        "id": "r-31",
+        "source": "0.3",
+        "target": "performs a stag leap: bends her back backwards"
+      },
+      {
+        "id": "r-32",
+        "source": "0.6",
+        "target": "performs a split leap: with a 180° turn, bends her back back-"
+      },
+      {
+        "id": "r-33",
+        "source": "0.5",
+        "target": "performs a stag leap: with a 360° turn, bends her back back-"
+      },
+      {
+        "id": "r-34",
+        "source": "0.3",
+        "target": "performs a stag leap: with a 180° turn, leg in the ring position"
+      },
+      {
+        "id": "r-35",
+        "source": "0.2",
+        "target": "performs a balance on her toes, free leg is in front and horizon-"
+      },
+      {
+        "id": "r-36",
+        "source": "0.4",
+        "target": "performs a balance on her toes, free leg is back and up, trunk"
+      },
+      {
+        "id": "r-37",
+        "source": "0.3",
+        "target": "performs a 360° rotation on her toes and a 540° rotation on ﬂat"
+      },
+      {
+        "id": "r-38",
+        "source": "0.4",
+        "target": "performs a balance on ﬂat foot, free leg is in front and up, trunk"
+      },
+      {
+        "id": "r-39",
+        "source": "0.3",
+        "target": "performs a balance on ﬂat foot, leg is held up and back with"
+      },
+      {
+        "id": "r-40",
+        "source": "0.5",
+        "target": "performs a balance on her toes, free leg is in front and up, trunk"
+      },
+      {
+        "id": "r-41",
+        "source": "0.2",
+        "target": "performs a 360° rotation on her toes, free leg is to the side and"
+      },
+      {
+        "id": "r-42",
+        "source": "0.3",
+        "target": "performs a balance on her toes, free leg is in front and horizon-"
+      },
+      {
+        "id": "r-43",
+        "source": "0.3",
+        "target": "performs a 540° rotation on her toes, free leg is back and hori-"
+      },
+      {
+        "id": "r-44",
+        "source": "0.3",
+        "target": "performs a balance on her toes, leg is held up and to the side"
+      },
+      {
+        "id": "r-45",
+        "source": "0.5",
+        "target": "performs a 860° rotation on her toes, leg is held up and front"
+      },
+      {
+        "id": "r-46",
+        "source": "0.9",
+        "target": "performs a 1350° rotation on her toes, free leg is back and up,"
+      },
+      {
+        "id": "r-47",
+        "source": "0.5",
+        "target": "performs a 180° rotation on her toes, free leg is to the side and"
+      }
+    ]
+  },
+  "tasks": [
+    {
+      "id": "t1",
+      "label": "1",
+      "prompt": "Fill in the gaps: 55                           0.2 57                                 does a large throw of the hoop bounces the hoop: while on the ﬂoor, under the leg 58                                 rotates the ball around its axis: while on the ﬂoor, without the help of hands, during a rotation 59                                 holds the hoop in an unstable balance: without the help of hands bounces the hoop oﬀ the ﬂoor: without the help of hands"
+    }
+  ],
+  "pdf_url": "https://olimpicos.net/files/iol/IOL_2019_Q6.pdf",
+  "solution_pdf_url": "https://olimpicos.net/files/iol/IOL_2019_S6.pdf"
+}

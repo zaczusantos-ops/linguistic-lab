@@ -1,0 +1,63 @@
+{
+  "id": "aplo-2025-3-tangsa",
+  "title": "Tangsa",
+  "olympiad": "APLO",
+  "year": 2025,
+  "language": "Tangsa",
+  "type": "rosetta",
+  "difficulty": "Advanced",
+  "source_url": "https://olimpicos.net/aplo/#2025",
+  "round": "Problems",
+  "problem_number": "3",
+  "intro": "Problem 3 (20 points). Here are some verb forms in Tangsa, written in the Tangsa script, with their pronunciations in the phonetic alphabet and English translations:\n\n𖪹𖩺𖪰 𖪴𖪃             t ̪ət ʃi²     we will kill         𖪲𖪏𖪃 𖪴𖪃          (2)     we will buy 𖪤𖩶 𖪴𖪏𖪬            saʔ ʃɯn²      youpl will eat        𖪥𖪄 𖪫𖪆          (3)               (4) 𖪸𖪆𖪰 𖪴𖪘            t ̪ʰut ʃɯu¹   yousg rub (imp.)     𖪵𖩺𖪧 𖪰𖪙 ʨəp tɯu²                   (5) 𖪣𖩵𖪅𖪐 𖪫𖪂            ŋauŋ³ miʔ     we didn’t sit                    su¹ mɯt     youpl didn’t squeeze 𖪱𖪄𖪐 𖪰𖪖            duŋ¹ tɤʔ      they emerged                     dok tauk    I dived 𖪲𖪄𖪮 𖪰𖪃            rul¹ ti²      we will fall                     kauk tiʔ    we bit 𖪪𖩴 𖪰𖩲          ba¹ toʔ       yousg flew                       ʃauŋ¹ tɯt             (6) 𖪤𖩴𖪄 𖪰𖪗           sau¹ tɤ²      they will cough                  duŋ¹ kɯu¹             (7) 𖪥𖪄 𖪠𖪌𖪬           ju¹ kɯn¹      youpl run (imp.)        (8)      ʨum¹ muʔ yousg didn’t cut",
+  "corpus": {
+    "sourceLabel": "Tangsa",
+    "targetLabel": "English / Gloss",
+    "entries": [
+      {
+        "id": "r-1",
+        "source": "𖪥𖩵𖪅𖪐 𖪴𖩷𖪇𖪐 jauŋ³ ʃauŋ² I will grill",
+        "target": "𖪢𖩶𖪧 𖪰𖩲"
+      },
+      {
+        "id": "r-2",
+        "source": "(1)",
+        "target": "yousg shot"
+      },
+      {
+        "id": "r-3",
+        "source": "𖪤𖩶 𖪫𖩶𖪆𖪠",
+        "target": "I didn’t eat"
+      },
+      {
+        "id": "r-4",
+        "source": "(12)",
+        "target": "youpl will cut"
+      },
+      {
+        "id": "r-5",
+        "source": "𖪴𖩴𖪄𖪐 𖪴𖪗",
+        "target": "they will sell"
+      },
+      {
+        "id": "r-6",
+        "source": "(13)",
+        "target": "I squeezed"
+      },
+      {
+        "id": "r-7",
+        "source": "!",
+        "target": "Tangsa belongs to the Sal group of the Sino-Tibetan family. It is spoken by approx."
+      }
+    ]
+  },
+  "tasks": [
+    {
+      "id": "t1",
+      "label": "1",
+      "prompt": "Solve the tasks in the Official Problem PDF and record your rules and translations here."
+    }
+  ],
+  "pdf_url": "https://olimpicos.net/files/aplo/APLO_2025_Q3.pdf",
+  "solution_pdf_url": "https://olimpicos.net/files/aplo/APLO_2025_S3.pdf"
+}

@@ -1,0 +1,103 @@
+{
+  "id": "plo-2013-7-hebrew-pronouns-sr",
+  "title": "Hebrew Pronouns Sr.",
+  "olympiad": "PLO",
+  "year": 2013,
+  "language": "Hebrew Pronouns Sr.",
+  "type": "rosetta",
+  "difficulty": "Advanced",
+  "source_url": "https://olimpicos.net/plo/#2013",
+  "round": "Senior",
+  "problem_number": "7",
+  "intro": "Problem no 1. Sudanese Arabic\n\nExamine the data from Sudanese Arabic given below and answer the questions below. Set A Identify the past form of the verb stems in Set A and isolate the 3rd sg.mas., 1st sg, 2nd fem, 2 pl and 1st pl markers in the data above. Set B Isolate the 3rd fem.sg. and 3rd pl. markers. Account for the alternations in the stem meaning ‘drank’, contrasting it with the lack of alternation in the stem meaning ‘carried’. Set C Isolate the object markers and specify the order of attachment of the subject and object markers.",
+  "corpus": {
+    "sourceLabel": "Hebrew Pronouns Sr.",
+    "targetLabel": "English / Gloss",
+    "entries": [
+      {
+        "id": "r-1",
+        "source": "i a. sirib",
+        "target": "‘he drank’"
+      },
+      {
+        "id": "r-2",
+        "source": "i b. hamal",
+        "target": "‘he carried’"
+      },
+      {
+        "id": "r-3",
+        "source": "ii a. siribta",
+        "target": "‘I drank’"
+      },
+      {
+        "id": "r-4",
+        "source": "ii b. hamalta",
+        "target": "‘I carried’"
+      },
+      {
+        "id": "r-5",
+        "source": "iii a. siribti",
+        "target": "‘you fem. drank’"
+      },
+      {
+        "id": "r-6",
+        "source": "iii b. hamalti",
+        "target": "‘you fem. carried’"
+      },
+      {
+        "id": "r-7",
+        "source": "iv a. siribtu",
+        "target": "‘you pl. drank’"
+      },
+      {
+        "id": "r-8",
+        "source": "iv b. hamaltu",
+        "target": "‘you pl. carried’"
+      },
+      {
+        "id": "r-9",
+        "source": "v a. siribna",
+        "target": "‘we drank’"
+      },
+      {
+        "id": "r-10",
+        "source": "v b. hamalna",
+        "target": "‘we carried’"
+      },
+      {
+        "id": "r-11",
+        "source": "i a. sirbat",
+        "target": "‘she drank’"
+      },
+      {
+        "id": "r-12",
+        "source": "ii b. hamalat",
+        "target": "‘she carried’"
+      },
+      {
+        "id": "r-13",
+        "source": "ii a. sirbu",
+        "target": "‘they drank’"
+      },
+      {
+        "id": "r-14",
+        "source": "ii b. hamalu",
+        "target": "‘they carried’"
+      },
+      {
+        "id": "r-15",
+        "source": "i e. hamaltiihum",
+        "target": "‘you fem.carried them’"
+      }
+    ]
+  },
+  "tasks": [
+    {
+      "id": "t1",
+      "label": "1",
+      "prompt": "Solve the tasks in the Official Problem PDF and record your rules and translations here."
+    }
+  ],
+  "pdf_url": "https://olimpicos.net/files/plo/PLO_2013_Q7.pdf",
+  "solution_pdf_url": "https://olimpicos.net/files/plo/PLO_2013_S7.pdf"
+}

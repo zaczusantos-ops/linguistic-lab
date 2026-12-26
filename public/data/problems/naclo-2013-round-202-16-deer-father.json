@@ -1,0 +1,300 @@
+{
+  "id": "naclo-2013-round-202-16-deer-father",
+  "title": "Deer Father",
+  "olympiad": "NACLO",
+  "year": 2013,
+  "language": "Deer Father",
+  "type": "kibuzi",
+  "difficulty": "Intermediate",
+  "source_url": "https://olimpicos.net/naclo/#2013",
+  "round": "Problems",
+  "problem_number": "16",
+  "intro": "The following is a poem from the Peruvian poet Sisku Apu Rimac (“Sisco who talks to the spirits”). Apu Rimac wrote in both Spanish and in his native language, Quechua. Varieties of Quechua are spoken by roughly 10 million people in the Andes mountains of Peru, Ecuador, and Bolivia. Like the traditional poems and song lyrics that served as Apu Rimac’s inspiration, his poetry is frequently melancholy and mournful, and common themes include yearning for a lost love and the nostalgia of urban Quechua for their mountain homelands. P1. We have taken the eight couplets from the Quechua version of the poem, on the right, and scrambled them into a random order. Can you match them up to their English translations on the left? (Note: vicunya, kule, and puku are kinds of animal.) P2. How would you say the following in Quechua? P3. What element in a Quechua sentence marks the sentence as uncertain or merely a possibility? _________________________________________________________________",
+  "corpus": {
+    "sourceLabel": "Deer Father",
+    "targetLabel": "Translations (Scrambled)",
+    "sourceItems": [
+      {
+        "id": "s-1",
+        "text": "YOUR NAME:"
+      },
+      {
+        "id": "s-2",
+        "text": "For what, God,"
+      },
+      {
+        "id": "s-3",
+        "text": "___ 1."
+      },
+      {
+        "id": "s-4",
+        "text": "Did you create my suffering?"
+      },
+      {
+        "id": "s-5",
+        "text": "Did you never know"
+      },
+      {
+        "id": "s-6",
+        "text": "___ 2."
+      },
+      {
+        "id": "s-7",
+        "text": "What happiness is?"
+      },
+      {
+        "id": "s-8",
+        "text": "Maybe in the nest of the pukus"
+      },
+      {
+        "id": "s-9",
+        "text": "___ 3."
+      },
+      {
+        "id": "s-10",
+        "text": "My dear mother gave birth to me."
+      },
+      {
+        "id": "s-11",
+        "text": "Maybe in the cradle of the kules"
+      },
+      {
+        "id": "s-12",
+        "text": "___ 4."
+      },
+      {
+        "id": "s-13",
+        "text": "My dear father engendered me"
+      },
+      {
+        "id": "s-14",
+        "text": "Like the poor puku"
+      },
+      {
+        "id": "s-15",
+        "text": "___ 5."
+      },
+      {
+        "id": "s-16",
+        "text": "I endure the cold winds."
+      },
+      {
+        "id": "s-17",
+        "text": "Or the poor kule"
+      },
+      {
+        "id": "s-18",
+        "text": "___ 6."
+      },
+      {
+        "id": "s-19",
+        "text": "I cry as I suffer."
+      },
+      {
+        "id": "s-20",
+        "text": "Perhaps my mother was a vicunya;"
+      },
+      {
+        "id": "s-21",
+        "text": "___ 7."
+      },
+      {
+        "id": "s-22",
+        "text": "Perhaps my father was a deer;"
+      },
+      {
+        "id": "s-23",
+        "text": "And for these reasons I cry"
+      },
+      {
+        "id": "s-24",
+        "text": "___ 8."
+      },
+      {
+        "id": "s-25",
+        "text": "wandering through the highlands."
+      },
+      {
+        "id": "s-26",
+        "text": "poor"
+      },
+      {
+        "id": "s-27",
+        "text": "suffer"
+      },
+      {
+        "id": "s-28",
+        "text": "mother"
+      },
+      {
+        "id": "s-29",
+        "text": "deer"
+      },
+      {
+        "id": "s-30",
+        "text": "YOUR NAME:"
+      }
+    ],
+    "targetItems": [
+      {
+        "id": "t-1",
+        "label": "A",
+        "text": "REGISTRATION #"
+      },
+      {
+        "id": "t-2",
+        "label": "B",
+        "text": "Kule kuleq thapanpichus"
+      },
+      {
+        "id": "t-3",
+        "label": "C",
+        "text": "A."
+      },
+      {
+        "id": "t-4",
+        "label": "D",
+        "text": "Taytallayri churyawarqa"
+      },
+      {
+        "id": "t-5",
+        "label": "E",
+        "text": "Kunan kuna waqanaypaq"
+      },
+      {
+        "id": "t-6",
+        "label": "F",
+        "text": "B."
+      },
+      {
+        "id": "t-7",
+        "label": "G",
+        "text": "Urqun qasan purinaypaq"
+      },
+      {
+        "id": "t-8",
+        "label": "H",
+        "text": "Wikunyachus mamay karqa"
+      },
+      {
+        "id": "t-9",
+        "label": "I",
+        "text": "C."
+      },
+      {
+        "id": "t-10",
+        "label": "J",
+        "text": "Tarukachus taytay karqa"
+      },
+      {
+        "id": "t-11",
+        "label": "K",
+        "text": "Manataqchu yacharqanki"
+      },
+      {
+        "id": "t-12",
+        "label": "L",
+        "text": "D."
+      },
+      {
+        "id": "t-13",
+        "label": "M",
+        "text": "Imaynas kawka kayta"
+      },
+      {
+        "id": "t-14",
+        "label": "N",
+        "text": "Imapaqmi Apu Tayta"
+      },
+      {
+        "id": "t-15",
+        "label": "O",
+        "text": "E."
+      },
+      {
+        "id": "t-16",
+        "label": "P",
+        "text": "Nyak'ariyta kamarqanki"
+      },
+      {
+        "id": "t-17",
+        "label": "Q",
+        "text": "Puku unya hina"
+      },
+      {
+        "id": "t-18",
+        "label": "R",
+        "text": "F."
+      },
+      {
+        "id": "t-19",
+        "label": "S",
+        "text": "Chiri wayra muchunaypaq"
+      },
+      {
+        "id": "t-20",
+        "label": "T",
+        "text": "Puku pukuq qesanpichus"
+      },
+      {
+        "id": "t-21",
+        "label": "U",
+        "text": "G."
+      },
+      {
+        "id": "t-22",
+        "label": "V",
+        "text": "Mamallayri wachawarqa"
+      },
+      {
+        "id": "t-23",
+        "label": "W",
+        "text": "Kule unya kaqlla"
+      },
+      {
+        "id": "t-24",
+        "label": "X",
+        "text": "H."
+      },
+      {
+        "id": "t-25",
+        "label": "Y",
+        "text": "Nyak'arispa waqanaypaq"
+      },
+      {
+        "id": "t-26",
+        "label": "Z",
+        "text": "_____________________"
+      },
+      {
+        "id": "t-27",
+        "label": "A",
+        "text": "_____________________"
+      },
+      {
+        "id": "t-28",
+        "label": "B",
+        "text": "_____________________"
+      },
+      {
+        "id": "t-29",
+        "label": "C",
+        "text": "_____________________"
+      },
+      {
+        "id": "t-30",
+        "label": "D",
+        "text": "REGISTRATION #"
+      }
+    ]
+  },
+  "tasks": [
+    {
+      "id": "t1",
+      "label": "1",
+      "prompt": "Solve the tasks in the Official Problem PDF and record your rules and translations here."
+    }
+  ],
+  "pdf_url": "https://olimpicos.net/files/naclo/NACLO_2013_2_Q16.pdf",
+  "solution_pdf_url": "https://olimpicos.net/files/naclo/NACLO_2013_2_S16.pdf"
+}

@@ -1,0 +1,53 @@
+{
+  "id": "naclo-2010-round-201-6-turks-delt",
+  "title": "Türkış Delıt",
+  "olympiad": "NACLO",
+  "year": 2010,
+  "language": "Türkış Delıt",
+  "type": "rosetta",
+  "difficulty": "Intermediate",
+  "source_url": "https://olimpicos.net/naclo/#2010",
+  "round": "Problems",
+  "problem_number": "6",
+  "intro": "(15 points) Given are Turkish words and their English translations: F1. Two of the above words are formed in a slightly different way from the others because their stems are loans from another language. Identify those two words. (e.g., D L) F2. Translate into Turkish (write one letter in each box, starting from the left; it is ok to leave blank boxes after your answer). Use lowercase letters only. Remember that i and ı are distinct letters. (2 points each). milkman: blind: F3. Given are the following Turkish words (not loans from another language):",
+  "corpus": {
+    "sourceLabel": "Türkış Delıt",
+    "targetLabel": "English / Gloss",
+    "entries": [
+      {
+        "id": "r-1",
+        "source": "YOUR NAME:",
+        "target": "REGISTRATION #:"
+      },
+      {
+        "id": "r-2",
+        "source": "Put their letters here:",
+        "target": "(1.5 points each)"
+      },
+      {
+        "id": "r-3",
+        "source": "YOUR NAME:",
+        "target": "REGISTRATION #:"
+      },
+      {
+        "id": "r-4",
+        "source": "dil",
+        "target": "language"
+      },
+      {
+        "id": "r-5",
+        "source": "kalıp",
+        "target": "form"
+      }
+    ]
+  },
+  "tasks": [
+    {
+      "id": "t1",
+      "label": "1",
+      "prompt": "Translate into Turkish: (write one letter in each box, starting from the left). Use lowercase letters only (2 points each) linguist: mute: mold maker: shapeless: Note: ç sounds like ch in church, c like j in job, ş like sh in shoe. e, i, o, and u are pronounced approxi- mately like in red, reed, rod, and rude, respectively. ö and ü are respectively e and i, pronounced with the lips rounded. ı (written like an “i” but without a dot on top) is like u, pronounced with the lips spread"
+    }
+  ],
+  "pdf_url": "https://olimpicos.net/files/naclo/NACLO_2010_1_Q6.pdf",
+  "solution_pdf_url": "https://olimpicos.net/files/naclo/NACLO_2010_1_S6.pdf"
+}

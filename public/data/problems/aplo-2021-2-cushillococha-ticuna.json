@@ -1,0 +1,70 @@
+{
+  "id": "aplo-2021-2-cushillococha-ticuna",
+  "title": "Cushillococha Ticuna",
+  "olympiad": "APLO",
+  "year": 2021,
+  "language": "Cushillococha Ticuna",
+  "type": "phonology",
+  "difficulty": "Advanced",
+  "source_url": "https://olimpicos.net/aplo/#2021",
+  "round": "Problems",
+  "problem_number": "2",
+  "intro": "translations: (a) What is the literal translation of ˈŋo3 ʔo1 ̰ a1 ne1 ? ̰ ʔo4 ne1 △ is spoken by approx. 7,000 people in Peru. tʃ, ɟ, ŋ and ʔ are consonants. ɨ is a vowel. au is a diphthong; consider it as one vowel. The mark ˈ indicates that the following syllable is stressed. 1 , 2 , 3 , 4 , 5 and 43 denote tones of the preceding syllable. Pitch of the tones: low = 1 < 2 < 3 < 4 < 5 = high; 43 = 4 ↘ 3. A tilde below a vowel (e.g. a̰) denotes a creaky voice (a type of phonation that is often perceived as low-pitched and ‘rough’). A tilde over a vowel (e.g. ã) denotes nasal sound.",
+  "corpus": {
+    "formALabel": "Form A",
+    "formBLabel": "Form B",
+    "entries": [
+      {
+        "id": "p-1",
+        "formA": "ˈku43 ʔa̰1",
+        "formB": "your mouth",
+        "gloss": "ˈto1 ʔo1"
+      },
+      {
+        "id": "p-2",
+        "formA": "na4 ˈme43 ʔe5 tʃi1 it is really good",
+        "formB": "ˈtʃau1 ʔtʃi5 ru1",
+        "gloss": "my clothes"
+      },
+      {
+        "id": "p-3",
+        "formA": "ˈto5 ne1",
+        "formB": "owl monkey’s tree trunk",
+        "gloss": "ˈtʃo1 me4 na2 ʔã2 my stick"
+      },
+      {
+        "id": "p-4",
+        "formA": "ˈka5 ne1",
+        "formB": "7.",
+        "gloss": "it is sort of delicious"
+      },
+      {
+        "id": "p-5",
+        "formA": "na4 ˈtʃo̰1 o5 tɨ3",
+        "formB": "8.",
+        "gloss": "its clothes are really white"
+      },
+      {
+        "id": "p-6",
+        "formA": "̰ ʔɨ5 tʃi1",
+        "formB": "9.",
+        "gloss": "my husband’s entire body"
+      },
+      {
+        "id": "p-7",
+        "formA": "ˈto1 o1 ne1",
+        "formB": "10.",
+        "gloss": "my high-starch food"
+      }
+    ]
+  },
+  "tasks": [
+    {
+      "id": "t1",
+      "label": "1",
+      "prompt": "Solve the tasks in the Official Problem PDF and record your rules and translations here."
+    }
+  ],
+  "pdf_url": "https://olimpicos.net/files/aplo/APLO_2021_Q2.pdf",
+  "solution_pdf_url": "https://olimpicos.net/files/aplo/APLO_2021_S2.pdf"
+}

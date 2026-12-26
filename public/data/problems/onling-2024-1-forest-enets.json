@@ -1,0 +1,26 @@
+{
+  "id": "onling-2024-1-forest-enets",
+  "title": "Forest Enets",
+  "olympiad": "OnLing",
+  "year": 2024,
+  "language": "Forest Enets",
+  "type": "rosetta",
+  "difficulty": "Intermediate",
+  "source_url": "https://olimpicos.net/onling/#2024",
+  "round": "Problems",
+  "problem_number": "1",
+  "intro": "OnLing 2024 (Problems) — Problem 1: Forest Enets.\n\nOpen the Official Problem PDF above to inspect any diagrams, scripts, or full formatting.",
+  "corpus": {
+    "sourceLabel": "Forest Enets",
+    "targetLabel": "English / Notes",
+    "entries": []
+  },
+  "tasks": [
+    {
+      "id": "t1",
+      "label": "1",
+      "prompt": "Solve the tasks in the Official Problem PDF and record your rules and translations here."
+    }
+  ],
+  "solution_pdf_url": "https://olimpicos.net/files/onling/OnLing_2024_S1-4.pdf"
+}

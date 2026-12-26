@@ -1,0 +1,70 @@
+{
+  "id": "naclo-2010-round-202-14-tale-of-kieu",
+  "title": "Tale of Kieu",
+  "olympiad": "NACLO",
+  "year": 2010,
+  "language": "Tale of Kieu",
+  "type": "phonology",
+  "difficulty": "Intermediate",
+  "source_url": "https://olimpicos.net/naclo/#2010",
+  "round": "Problems",
+  "problem_number": "14",
+  "intro": "(15 points) Vietnamese is now written using a writing system consisting of Roman letters—just like English, but with lots of special markers or “diacritics” to show many distinctions between the sounds of many different vowels and six different tones. That writing system, called Quốc Ngữ, was developed by European missionaries, which is why Vietnamese is written with the same letters as European languages. However, writing first came to Vietnam from China. At first, Vietnamese scholars actually wrote in Chinese, and because of the status of Chinese—as a language of government, literature, and culture—many Chinese words were borrowed into Vietnamese. When Vietnamese scholars started writing their own language, it was easy to see how to write these borrowed words: just use the same character that was used when writing Chinese. The following table gives a number of such characters used to write borrowings from Chinese into Vietnamese, their pronunciations in Vietnamese, and their approximate translation in English: 人 nhân man; human; mankind",
+  "corpus": {
+    "formALabel": "Form A",
+    "formBLabel": "Form B",
+    "entries": [
+      {
+        "id": "p-1",
+        "formA": "English",
+        "formB": "Chữ Nôm",
+        "gloss": "Quốc Ngữ"
+      },
+      {
+        "id": "p-2",
+        "formA": "1. A hundred years—in this life span on earth",
+        "formB": "_____",
+        "gloss": "_____"
+      },
+      {
+        "id": "p-3",
+        "formA": "talent and destiny are apt to feud.",
+        "formB": "_____",
+        "gloss": "_____"
+      },
+      {
+        "id": "p-4",
+        "formA": "3. You must go through a play of ebb and flow",
+        "formB": "_____",
+        "gloss": "_____"
+      },
+      {
+        "id": "p-5",
+        "formA": "5. Is it so strange that losses balance gains?",
+        "formB": "_____",
+        "gloss": "VI"
+      },
+      {
+        "id": "p-6",
+        "formA": "a.",
+        "formB": "才",
+        "gloss": "命窖羅恄饒"
+      },
+      {
+        "id": "p-7",
+        "formA": "d.",
+        "formB": "仍調",
+        "gloss": "罵忉疸"
+      }
+    ]
+  },
+  "tasks": [
+    {
+      "id": "t1",
+      "label": "1",
+      "prompt": "Solve the tasks in the Official Problem PDF and record your rules and translations here."
+    }
+  ],
+  "pdf_url": "https://olimpicos.net/files/naclo/NACLO_2010_2_Q14.pdf",
+  "solution_pdf_url": "https://olimpicos.net/files/naclo/NACLO_2010_2_S14.pdf"
+}

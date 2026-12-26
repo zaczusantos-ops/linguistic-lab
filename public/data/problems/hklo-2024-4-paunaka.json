@@ -1,0 +1,138 @@
+{
+  "id": "hklo-2024-4-paunaka",
+  "title": "Paunaka",
+  "olympiad": "HKLO",
+  "year": 2024,
+  "language": "Paunaka",
+  "type": "rosetta",
+  "difficulty": "Intermediate",
+  "source_url": "https://olimpicos.net/hklo/#2024",
+  "round": "Problems",
+  "problem_number": "4",
+  "intro": "Problem 4 (25 points). Here are some verb forms in Paunaka written in the International Phonetic Alphabet and their possible English translations:",
+  "corpus": {
+    "sourceLabel": "Paunaka",
+    "targetLabel": "English / Gloss",
+    "entries": [
+      {
+        "id": "r-1",
+        "source": "ˈakat͡ʃu",
+        "target": "Youpl lifted her."
+      },
+      {
+        "id": "r-2",
+        "source": "nɨmuaˈɛhi",
+        "target": "It is said that I will see youpl ."
+      },
+      {
+        "id": "r-3",
+        "source": "piˈmunuβɛ",
+        "target": "Yousg saw them."
+      },
+      {
+        "id": "r-4",
+        "source": "tumuˈnɨnuβɛ",
+        "target": "They took me."
+      },
+      {
+        "id": "r-5",
+        "source": "t͡ʃumaˈnuβɛ",
+        "target": "She will take them."
+      },
+      {
+        "id": "r-6",
+        "source": "tijujuikuˈnuβɛ",
+        "target": "They were crying."
+      },
+      {
+        "id": "r-7",
+        "source": "nɨtiβuβuiˈkutu",
+        "target": "I was already sitting."
+      },
+      {
+        "id": "r-8",
+        "source": "piˈsamaβi",
+        "target": "Yousg will hear us."
+      },
+      {
+        "id": "r-9",
+        "source": "tiˈtiβua",
+        "target": "She will sit."
+      },
+      {
+        "id": "r-10",
+        "source": "t͡ʃisamumuiˈkutu",
+        "target": "She was already hearing her."
+      },
+      {
+        "id": "r-11",
+        "source": "takaˈt͡ʃaβihi",
+        "target": "It is said that she will lift us."
+      },
+      {
+        "id": "r-12",
+        "source": "nɨˈjutu",
+        "target": "I already cried."
+      },
+      {
+        "id": "r-13",
+        "source": "t͡ʃakat͡ʃut͡ʃuikuˈnuβɛ",
+        "target": "They were lifting them."
+      },
+      {
+        "id": "r-14",
+        "source": "nɨˈsamaɛ",
+        "target": "I will hear youpl ."
+      }
+    ]
+  },
+  "tasks": [
+    {
+      "id": "t1",
+      "label": "a",
+      "prompt": "Translate into English:"
+    },
+    {
+      "id": "t2",
+      "label": "15",
+      "prompt": "numuˈnuβɛ                                       17. tiˈmuanɨ"
+    },
+    {
+      "id": "t3",
+      "label": "16",
+      "prompt": "ɛˈjua                                           18. βakat͡ʃut͡ʃuikunuβɛˈtuhi"
+    },
+    {
+      "id": "t4",
+      "label": "b",
+      "prompt": "Translate into English in all possible ways:"
+    },
+    {
+      "id": "t5",
+      "label": "19",
+      "prompt": "t͡ʃisamaˈnuβɛ"
+    },
+    {
+      "id": "t6",
+      "label": "c",
+      "prompt": "Translate into Paunaka and mark the stress:"
+    },
+    {
+      "id": "t7",
+      "label": "20",
+      "prompt": "It is said that youpl were hearing me.          23. It is said that we will sit."
+    },
+    {
+      "id": "t8",
+      "label": "21",
+      "prompt": "She was taking yousg .                          24. I lifted them."
+    },
+    {
+      "id": "t9",
+      "label": "22",
+      "prompt": "They will lift her.                             25. It is said that she already saw us. △ !     Paunaka is a critically endangered Southern Arawakan language. In 2022 there were only eight speakers remaining, with different proficiencies in the language. ɛ and ɨ are vowels; β, j, and t͡ʃ are consonants. The mark ˈ before a syllable marks the stress. —Kazune Sato, Vlad A. Neacșu Editors: Simi Hellsten, Farhan Ishraq, Vlad A. Neacșu, Tung-Le Pan, Tam Lok Hang"
+    }
+  ],
+  "pdf_url": "https://olimpicos.net/files/hklo/HKLO_2024_Q4.pdf",
+  "solution_pdf_url": "https://olimpicos.net/files/hklo/HKLO_2024_S4.pdf"
+}

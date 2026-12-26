@@ -1,0 +1,168 @@
+{
+  "id": "iol-2016-5-jaqaru",
+  "title": "Jaqaru",
+  "olympiad": "IOL",
+  "year": 2016,
+  "language": "Jaqaru",
+  "type": "rosetta",
+  "difficulty": "Olympiad",
+  "source_url": "https://olimpicos.net/iol/#2016",
+  "round": "Individual Contest",
+  "problem_number": "5",
+  "intro": "Problem 5 (20 points). Here are some words in Jaqaru and their English translations:",
+  "corpus": {
+    "sourceLabel": "Jaqaru",
+    "targetLabel": "English / Gloss",
+    "entries": [
+      {
+        "id": "r-1",
+        "source": "aq”ipsa",
+        "target": "the cave too"
+      },
+      {
+        "id": "r-2",
+        "source": "qucxap”a",
+        "target": "through the lake"
+      },
+      {
+        "id": "r-3",
+        "source": "aq”na",
+        "target": "in the cave"
+      },
+      {
+        "id": "r-4",
+        "source": "qucxst”psa",
+        "target": "from our1+2 lake too"
+      },
+      {
+        "id": "r-5",
+        "source": "chushp”a",
+        "target": "his corner"
+      },
+      {
+        "id": "r-6",
+        "source": "marka",
+        "target": "the town"
+      },
+      {
+        "id": "r-7",
+        "source": "chushuntxi",
+        "target": "is it in the corner?"
+      },
+      {
+        "id": "r-8",
+        "source": "markp”t”a",
+        "target": "from his town"
+      },
+      {
+        "id": "r-9",
+        "source": "ishinhna",
+        "target": "in my bed"
+      },
+      {
+        "id": "r-10",
+        "source": "markstxi",
+        "target": "is it our1+2 town?"
+      },
+      {
+        "id": "r-11",
+        "source": "ishma",
+        "target": "your bed"
+      },
+      {
+        "id": "r-12",
+        "source": "utamt”a",
+        "target": "from your house"
+      },
+      {
+        "id": "r-13",
+        "source": "p”ak”u",
+        "target": "the pot"
+      },
+      {
+        "id": "r-14",
+        "source": "utnha",
+        "target": "my house"
+      },
+      {
+        "id": "r-15",
+        "source": "p”ak”unhpsa",
+        "target": "my pot too"
+      },
+      {
+        "id": "r-16",
+        "source": "yaputxi",
+        "target": "is it the ﬁeld?"
+      },
+      {
+        "id": "r-17",
+        "source": "qaqat”a",
+        "target": "from the cliﬀ"
+      },
+      {
+        "id": "r-18",
+        "source": "yapsanpsa",
+        "target": "in our1+2 ﬁeld too"
+      }
+    ]
+  },
+  "tasks": [
+    {
+      "id": "t1",
+      "label": "a",
+      "prompt": "Translate into English:"
+    },
+    {
+      "id": "t2",
+      "label": "1",
+      "prompt": "utnhantxi"
+    },
+    {
+      "id": "t3",
+      "label": "2",
+      "prompt": "yapp”psa"
+    },
+    {
+      "id": "t4",
+      "label": "3",
+      "prompt": "yapup”psa"
+    },
+    {
+      "id": "t5",
+      "label": "b",
+      "prompt": "Translate into Jaqaru:"
+    },
+    {
+      "id": "t6",
+      "label": "4",
+      "prompt": "our1+2 cliﬀ"
+    },
+    {
+      "id": "t7",
+      "label": "5",
+      "prompt": "in your corner"
+    },
+    {
+      "id": "t8",
+      "label": "6",
+      "prompt": "in your corner too"
+    },
+    {
+      "id": "t9",
+      "label": "7",
+      "prompt": "from your corner too"
+    },
+    {
+      "id": "t10",
+      "label": "8",
+      "prompt": "is it from the cave?"
+    },
+    {
+      "id": "t11",
+      "label": "9",
+      "prompt": "is it the house? △ !    Jaqaru belongs to the Aymaran family. It is spoken by approx. 730 people in Peru. nh = ng in hang. ch, cx, q, sh, tx are consonants. The mark ” indicates aspiration. our 1+2 = ‘mine and yours’.                                         —Ivan Derzhanski Editors: Bozhidar Bozhanov, Qitong Cao, Jeong Yeon Choi, Ivan Derzhanski (technical editor), Hugh Dobbs, Dmitry Gerasimov, Ksenia Gilyarova, Stanislav Gurevich, Gabrijela Hladnik, Boris Iomdin (editor-in-chief), Bruno L’Astor"
+    }
+  ],
+  "pdf_url": "https://olimpicos.net/files/iol/IOL_2016_Q1-5.pdf",
+  "solution_pdf_url": "https://olimpicos.net/files/iol/IOL_2016_S1-5.pdf"
+}

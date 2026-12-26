@@ -1,0 +1,168 @@
+{
+  "id": "iol-2022-2-alabama",
+  "title": "Alabama",
+  "olympiad": "IOL",
+  "year": 2022,
+  "language": "Alabama",
+  "type": "rosetta",
+  "difficulty": "Olympiad",
+  "source_url": "https://olimpicos.net/iol/#2022",
+  "round": "Individual Contest",
+  "problem_number": "2",
+  "intro": "Problem 2 (20 points). Here are some words in Alabama and their English translations in arbitrary order:",
+  "corpus": {
+    "sourceLabel": "Alabama",
+    "targetLabel": "English / Gloss",
+    "entries": [
+      {
+        "id": "r-1",
+        "source": "1. achánnàaka",
+        "target": "8. atanayli"
+      },
+      {
+        "id": "r-2",
+        "source": "15. kawaɬɬi",
+        "target": "22. ɬómbafka"
+      },
+      {
+        "id": "r-3",
+        "source": "2. achanni",
+        "target": "9. atánnayka"
+      },
+      {
+        "id": "r-4",
+        "source": "16. ɬìilka",
+        "target": "23. ɬombi"
+      },
+      {
+        "id": "r-5",
+        "source": "3. ahamatli",
+        "target": "10. atanni"
+      },
+      {
+        "id": "r-6",
+        "source": "17. ɬìipka",
+        "target": "24. ɬòomka"
+      },
+      {
+        "id": "r-7",
+        "source": "4. ahámmatka",
+        "target": "11. bàalka"
+      },
+      {
+        "id": "r-8",
+        "source": "18. ɬilaffi",
+        "target": "25. sibapli"
+      },
+      {
+        "id": "r-9",
+        "source": "5. apòotka",
+        "target": "12. balàali"
+      },
+      {
+        "id": "r-10",
+        "source": "19. ɬipli",
+        "target": "26. simbi"
+      },
+      {
+        "id": "r-11",
+        "source": "A. he breaks it in two",
+        "target": "N. he leans them against something"
+      },
+      {
+        "id": "r-12",
+        "source": "B. he lays them down",
+        "target": "O. he makes holes"
+      },
+      {
+        "id": "r-13",
+        "source": "C. he wraps them",
+        "target": "P. he makes a hole"
+      },
+      {
+        "id": "r-14",
+        "source": "D. he puts it next to something",
+        "target": "Q. it is turned upside down"
+      },
+      {
+        "id": "r-15",
+        "source": "E. he turns them upside down",
+        "target": "R. he scatters it, he scatters them"
+      },
+      {
+        "id": "r-16",
+        "source": "F. it is torn in several places, they are torn",
+        "target": "S. they are next to something"
+      },
+      {
+        "id": "r-17",
+        "source": "G. it leans against something",
+        "target": "T. he tears it in two"
+      },
+      {
+        "id": "r-18",
+        "source": "H. they are turned upside down",
+        "target": "U. he has one"
+      },
+      {
+        "id": "r-19",
+        "source": "I. it is next to something",
+        "target": "V. he lays it down"
+      },
+      {
+        "id": "r-20",
+        "source": "J. it has holes, they have holes",
+        "target": "W. it has a hole"
+      },
+      {
+        "id": "r-21",
+        "source": "K. it is wrapped",
+        "target": "X. he peels the bark off"
+      },
+      {
+        "id": "r-22",
+        "source": "L. they lie, are lying down",
+        "target": "Y. he peels a strip off"
+      },
+      {
+        "id": "r-23",
+        "source": "M. it is scattered, they are scattered",
+        "target": "Z. he wraps it"
+      }
+    ]
+  },
+  "tasks": [
+    {
+      "id": "t1",
+      "label": "a",
+      "prompt": "Determine the correct correspondences."
+    },
+    {
+      "id": "t2",
+      "label": "b",
+      "prompt": "Translate into English:                        (c) Translate into Alabama:"
+    },
+    {
+      "id": "t3",
+      "label": "27",
+      "prompt": "bállàaka                                       30. he tears it in several places"
+    },
+    {
+      "id": "t4",
+      "label": "28",
+      "prompt": "inchafàali                                     31. it is torn in two"
+    },
+    {
+      "id": "t5",
+      "label": "29",
+      "prompt": "kawwi                                          32. he turns it upside down One of these has two possible translations.         33. he leans it against something Give them both."
+    },
+    {
+      "id": "t6",
+      "label": "d",
+      "prompt": "One of the Alabama words from the answer to (c) can be translated into English in other ways as well. Which one, and how? △ !    Alabama belongs to the Muskogean family. It is spoken by approx. 360 people on the Alabama–Coushatta Reservation, Texas, USA. ch = ch in church. ɬ is an unvoiced l. A doubled letter denotes length. The mark ́ indicates high tone. The mark ̀ indicates falling tone.                               —Ivan Derzhanski"
+    }
+  ],
+  "pdf_url": "https://olimpicos.net/files/iol/IOL_2022_Q1-5.pdf",
+  "solution_pdf_url": "https://olimpicos.net/files/iol/IOL_2022_S1-5.pdf"
+}

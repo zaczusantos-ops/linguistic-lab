@@ -1,0 +1,133 @@
+{
+  "id": "iol-2016-3-kunuz-nubian",
+  "title": "Kunuz Nubian",
+  "olympiad": "IOL",
+  "year": 2016,
+  "language": "Kunuz Nubian",
+  "type": "rosetta",
+  "difficulty": "Olympiad",
+  "source_url": "https://olimpicos.net/iol/#2016",
+  "round": "Individual Contest",
+  "problem_number": "3",
+  "intro": "Problem 3 (20 points). Here are some sentences in Kunuz Nubian and their English translations: We bought the camels for the neighbours. The owner repaired the dress. The young men will give the chicken to the dogs. He stole the dresses for the young man. I am buying the necklaces. The dog found the doors for me. The thief gave you (pl.) the dogs. The men gave the camels to the thief. I will strike the donkey. The cowards are giving me the necklaces.",
+  "corpus": {
+    "sourceLabel": "Kunuz Nubian",
+    "targetLabel": "Notes",
+    "entries": [
+      {
+        "id": "r-1",
+        "source": "ar kanarriːcciːg kamiːg jaːnticcirsu.",
+        "target": ""
+      },
+      {
+        "id": "r-2",
+        "source": "tirt kadeːg allesu.",
+        "target": ""
+      },
+      {
+        "id": "r-3",
+        "source": "jahali waliːg darbadki biticcirra.",
+        "target": ""
+      },
+      {
+        "id": "r-4",
+        "source": "man jahalgi kadeːcciːg maːgtirsu.",
+        "target": ""
+      },
+      {
+        "id": "r-5",
+        "source": "ay beyyeːcciːg ajaːnirri.",
+        "target": ""
+      },
+      {
+        "id": "r-6",
+        "source": "wal aygi baːbiːg eldeːnsu.",
+        "target": ""
+      },
+      {
+        "id": "r-7",
+        "source": "magas ikki waliːg ticcirsu.",
+        "target": ""
+      },
+      {
+        "id": "r-8",
+        "source": "iːdi magaski kamiːg tirsa.",
+        "target": ""
+      },
+      {
+        "id": "r-9",
+        "source": "ay hanuːg bijomri.",
+        "target": ""
+      },
+      {
+        "id": "r-10",
+        "source": "sarkaːyi aygi beyyeːcciːg adeːnda.",
+        "target": ""
+      }
+    ]
+  },
+  "tasks": [
+    {
+      "id": "t1",
+      "label": "a",
+      "prompt": "Translate into English:"
+    },
+    {
+      "id": "t2",
+      "label": "11",
+      "prompt": "magasi argi ajomirra."
+    },
+    {
+      "id": "t3",
+      "label": "12",
+      "prompt": "ay kanarriːg baːbki alletirsi."
+    },
+    {
+      "id": "t4",
+      "label": "13",
+      "prompt": "hanu tirtiːg elirsu."
+    },
+    {
+      "id": "t5",
+      "label": "14",
+      "prompt": "tirti argi kamgi deːccirsa."
+    },
+    {
+      "id": "t6",
+      "label": "15",
+      "prompt": "ay darbadki bijaːndi."
+    },
+    {
+      "id": "t7",
+      "label": "b",
+      "prompt": "Translate into Kunuz Nubian:"
+    },
+    {
+      "id": "t8",
+      "label": "16",
+      "prompt": "The neighbours are giving the necklace to the owner."
+    },
+    {
+      "id": "t9",
+      "label": "17",
+      "prompt": "The young man bought the dog for us."
+    },
+    {
+      "id": "t10",
+      "label": "18",
+      "prompt": "We will steal him."
+    },
+    {
+      "id": "t11",
+      "label": "19",
+      "prompt": "The owners struck the thieves."
+    },
+    {
+      "id": "t12",
+      "label": "20",
+      "prompt": "The dogs found the chickens for the coward. △ !   Kunuz Nubian belongs to the Eastern Sudanic family. It is spoken by approx. 50,000 people in Egypt. y = y in yum. The mark ː indicates that the preceding vowel is long. —Aleksejs Peguševs Individual Contest Problems"
+    }
+  ],
+  "pdf_url": "https://olimpicos.net/files/iol/IOL_2016_Q1-5.pdf",
+  "solution_pdf_url": "https://olimpicos.net/files/iol/IOL_2016_S1-5.pdf"
+}

@@ -1,0 +1,88 @@
+{
+  "id": "naclo-2010-round-201-7-tangkhul-tangle",
+  "title": "Tangkhul Tangle",
+  "olympiad": "NACLO",
+  "year": 2010,
+  "language": "Tangkhul",
+  "type": "rosetta",
+  "difficulty": "Intermediate",
+  "source_url": "https://olimpicos.net/naclo/#2010",
+  "round": "Problems",
+  "problem_number": "7",
+  "intro": "(20 points) Tangkhul is a language spoken in the northernmost district of the Indian state of Manipur. Like Manipuri (or Meithei) and many other languages of Northeast India, Tangkhul is related to Tibetan and Burmese rather than to Hindi, Bengali, Marathi, Gujurati, or other well-known languages of India. Tangkhul words can be very long and quite complicated in their structure. Sometimes single words may have to be translated with whole sentences in English. Also, pronouns (words like he, she, it, and they) can be left out if their meanings can still be filled in from context. Following are a list of sentences from Tangkhul and their English translations (in alphabetical order). In the English translations, pronouns are enclosed in paren- thesis when they are left out of the Tangkhul sentences. Tangkhul, unlike Modern English (but like Old Eng- lish), distinguishes three different grammatical numbers: singular (referring to one person or thing), dual (referring to two persons or things), and plural (referring to three or more persons or things). The abbrevia- tions sg., dl., and pl. indicate “singular,” “dual” and “plural,” respectively.",
+  "corpus": {
+    "sourceLabel": "Tangkhul",
+    "targetLabel": "English / Gloss",
+    "entries": [
+      {
+        "id": "r-1",
+        "source": "YOUR NAME:",
+        "target": "REGISTRATION #:"
+      },
+      {
+        "id": "r-2",
+        "source": "Tangkhul sentences",
+        "target": "English translations"
+      },
+      {
+        "id": "r-3",
+        "source": "a) a masikserra",
+        "target": "1) Do they (pl.) want to pinch one another?"
+      },
+      {
+        "id": "r-4",
+        "source": "b) āni masikngarokei",
+        "target": "2) Do you (sg.) see it?"
+      },
+      {
+        "id": "r-5",
+        "source": "c) āthum masikngarokngāilā",
+        "target": "3) Have you (pl.) all come?"
+      },
+      {
+        "id": "r-6",
+        "source": "d) ini thāingarokei",
+        "target": "4) He/she will pinch all (of them)."
+      },
+      {
+        "id": "r-7",
+        "source": "e) na thāilā",
+        "target": "5) (They) all have come."
+      },
+      {
+        "id": "r-8",
+        "source": "f) ithum thāingāihāirara",
+        "target": "6) They (dl.) pinched one another."
+      },
+      {
+        "id": "r-9",
+        "source": "g) rāserhāira",
+        "target": "7) They (dl.) will come."
+      },
+      {
+        "id": "r-10",
+        "source": "h) āni rāra",
+        "target": "8) We (pl.) will have wanted to see (it)."
+      },
+      {
+        "id": "r-11",
+        "source": "i) nathum rāserhāiralā",
+        "target": "9) We (dl.) saw one another."
+      },
+      {
+        "id": "r-12",
+        "source": "YOUR NAME:",
+        "target": "REGISTRATION #:"
+      }
+    ]
+  },
+  "tasks": [
+    {
+      "id": "t1",
+      "label": "1",
+      "prompt": "Solve the tasks in the Official Problem PDF and record your rules and translations here."
+    }
+  ],
+  "pdf_url": "https://olimpicos.net/files/naclo/NACLO_2010_1_Q7.pdf",
+  "solution_pdf_url": "https://olimpicos.net/files/naclo/NACLO_2010_1_S7.pdf"
+}

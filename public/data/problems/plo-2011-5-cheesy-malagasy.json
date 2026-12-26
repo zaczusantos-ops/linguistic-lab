@@ -1,0 +1,78 @@
+{
+  "id": "plo-2011-5-cheesy-malagasy",
+  "title": "Cheesy Malagasy",
+  "olympiad": "PLO",
+  "year": 2011,
+  "language": "Cheesy Malagasy",
+  "type": "rosetta",
+  "difficulty": "Intermediate",
+  "source_url": "https://olimpicos.net/plo/#2011",
+  "round": "Problems",
+  "problem_number": "5",
+  "intro": "Problem No. 6 (25 Points): Malagasy\n\nConsider the following Malagasy words and their unordered English translations:",
+  "corpus": {
+    "sourceLabel": "Cheesy Malagasy",
+    "targetLabel": "English / Gloss",
+    "entries": [
+      {
+        "id": "r-1",
+        "source": "mahandohalika",
+        "target": "grandson"
+      },
+      {
+        "id": "r-2",
+        "source": "lohalika",
+        "target": "ankle"
+      },
+      {
+        "id": "r-3",
+        "source": "zafin-kitrokely",
+        "target": "shoot of rice (departing from the stem)"
+      },
+      {
+        "id": "r-4",
+        "source": "hafaladia",
+        "target": "up to the sole"
+      },
+      {
+        "id": "r-5",
+        "source": "zafim-bary",
+        "target": "rice field"
+      },
+      {
+        "id": "r-6",
+        "source": "kitrokely",
+        "target": "grand grand grand grandson"
+      },
+      {
+        "id": "r-7",
+        "source": "zafim-paladia",
+        "target": "one who can get on his knees"
+      },
+      {
+        "id": "r-8",
+        "source": "zafy",
+        "target": "grand grand grand grand grandson"
+      },
+      {
+        "id": "r-9",
+        "source": "tanim-bary",
+        "target": "knee"
+      },
+      {
+        "id": "r-10",
+        "source": "mahambozona",
+        "target": "one who can carry something on his neck"
+      }
+    ]
+  },
+  "tasks": [
+    {
+      "id": "t1",
+      "label": "1",
+      "prompt": "Assignment 1. Pair up the Malagasy words with their correct English translations. Explain your solution. Assignment 2. Translate into English: tany, vozona, halohalika Assignment 3. Translate into Malagasy: grand grand grandson, sole, up to the ankle Note. y is pronounced as i. 1 The Malagasy language belongs to the Austronesian language family and is the national language of Madagascar. It is spoken by more than 10 mln people."
+    }
+  ],
+  "pdf_url": "https://olimpicos.net/files/plo/PLO_2011_Q5.pdf",
+  "solution_pdf_url": "https://olimpicos.net/files/plo/PLO_2011_S5.pdf"
+}

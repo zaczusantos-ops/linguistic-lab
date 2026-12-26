@@ -1,0 +1,192 @@
+{
+  "id": "naclo-2018-round-202-10-it-s-true-the-truth-about-ch",
+  "title": "It's True: The Truth About Chalcatongo Mixtec",
+  "olympiad": "NACLO",
+  "year": 2018,
+  "language": "Chalcatongo Mixtec",
+  "type": "kibuzi",
+  "difficulty": "Intermediate",
+  "source_url": "https://olimpicos.net/naclo/#2018",
+  "round": "Problems",
+  "problem_number": "10",
+  "intro": "[10 points] Chalcatongo Mixtec is a language spoken by just under 6,000 people in Oaxaca State of South-Central Mexi- co. It is famous among linguists for its many unusual characteristics, but it is an endangered language, at risk of extinction. J1. Here are some sentences in Chalcatongo Mixtec. Their English translations have been given in scrambled order on the right. Match the Chalcatongo Mixtec sentences to their English translations. Note: Chalcatongo Mixtec (when written in the Roman alphabet) has some letter symbols and accents that we do not use in English—these are not relevant for solving this problem. Whenever a word or phrase is bold and underlined (like this), it means that the word or phrase is emphatic, but otherwise it is not emphatic. Fi- nally, here is a hint to help you get started: Chalcatongo sentence (1) corresponds to English choice (a). Here are some words in Chalcatongo Mixtec. The English translation for each word is given on the right. J2. Translate the following into Chalcatongo Mixtec:",
+  "corpus": {
+    "sourceLabel": "Chalcatongo Mixtec",
+    "targetLabel": "Translations (Scrambled)",
+    "sourceItems": [
+      {
+        "id": "s-1",
+        "text": "Chalcatongo sentences"
+      },
+      {
+        "id": "s-2",
+        "text": "Nduča kaa ñíɁní."
+      },
+      {
+        "id": "s-3",
+        "text": "Maria kúu ɨɨ xasúčí."
+      },
+      {
+        "id": "s-4",
+        "text": "Ndežu kaa žaɁu."
+      },
+      {
+        "id": "s-5",
+        "text": "8."
+      },
+      {
+        "id": "s-6",
+        "text": "Súčí Maria."
+      },
+      {
+        "id": "s-7",
+        "text": "Juan kúu xažiirí."
+      },
+      {
+        "id": "s-8",
+        "text": "Pedro kúu xalúlírí."
+      },
+      {
+        "id": "s-9",
+        "text": "Chalcatongo"
+      },
+      {
+        "id": "s-10",
+        "text": "ndáa"
+      },
+      {
+        "id": "s-11",
+        "text": "bíší"
+      },
+      {
+        "id": "s-12",
+        "text": "bèè"
+      },
+      {
+        "id": "s-13",
+        "text": "tûû"
+      },
+      {
+        "id": "s-14",
+        "text": "ndeɁé"
+      },
+      {
+        "id": "s-15",
+        "text": "kǔnú"
+      },
+      {
+        "id": "s-16",
+        "text": "ñíɁní"
+      },
+      {
+        "id": "s-17",
+        "text": "kwaɁá"
+      },
+      {
+        "id": "s-18",
+        "text": "súkú"
+      }
+    ],
+    "targetItems": [
+      {
+        "id": "t-1",
+        "label": "A",
+        "text": "English translations"
+      },
+      {
+        "id": "t-2",
+        "label": "B",
+        "text": "a. The water is hot."
+      },
+      {
+        "id": "t-3",
+        "label": "C",
+        "text": "b. Pedro is my child."
+      },
+      {
+        "id": "t-4",
+        "label": "D",
+        "text": "e. Maria is a young person."
+      },
+      {
+        "id": "t-5",
+        "label": "E",
+        "text": "9."
+      },
+      {
+        "id": "t-6",
+        "label": "F",
+        "text": "f. The water is hot."
+      },
+      {
+        "id": "t-7",
+        "label": "G",
+        "text": "g. Maria is young."
+      },
+      {
+        "id": "t-8",
+        "label": "H",
+        "text": "h. The food is expensive."
+      },
+      {
+        "id": "t-9",
+        "label": "I",
+        "text": "English translation"
+      },
+      {
+        "id": "t-10",
+        "label": "J",
+        "text": "true"
+      },
+      {
+        "id": "t-11",
+        "label": "K",
+        "text": "sweet"
+      },
+      {
+        "id": "t-12",
+        "label": "L",
+        "text": "heavy"
+      },
+      {
+        "id": "t-13",
+        "label": "M",
+        "text": "black"
+      },
+      {
+        "id": "t-14",
+        "label": "N",
+        "text": "brave"
+      },
+      {
+        "id": "t-15",
+        "label": "O",
+        "text": "deep"
+      },
+      {
+        "id": "t-16",
+        "label": "P",
+        "text": "hot"
+      },
+      {
+        "id": "t-17",
+        "label": "Q",
+        "text": "red"
+      },
+      {
+        "id": "t-18",
+        "label": "R",
+        "text": "tall"
+      }
+    ]
+  },
+  "tasks": [
+    {
+      "id": "t1",
+      "label": "1",
+      "prompt": "Solve the tasks in the Official Problem PDF and record your rules and translations here."
+    }
+  ],
+  "pdf_url": "https://olimpicos.net/files/naclo/NACLO_2018_2_Q10.pdf",
+  "solution_pdf_url": "https://olimpicos.net/files/naclo/NACLO_2018_2_S10.pdf"
+}

@@ -1,0 +1,143 @@
+{
+  "id": "hklo-2023-1-romanian",
+  "title": "Romanian",
+  "olympiad": "HKLO",
+  "year": 2023,
+  "language": "Romanian",
+  "type": "rosetta",
+  "difficulty": "Intermediate",
+  "source_url": "https://olimpicos.net/hklo/#2023",
+  "round": "Problems",
+  "problem_number": "1",
+  "intro": "HKLO 2023 (Problems) — Problem 1: Romanian.\n\nOpen the Official Problem PDF above to inspect any diagrams, scripts, or full formatting.",
+  "corpus": {
+    "sourceLabel": "Romanian",
+    "targetLabel": "English / Gloss",
+    "entries": [
+      {
+        "id": "r-1",
+        "source": "Problem 1 (25 points).",
+        "target": "Here are some phrases in Romanian and their English translations:"
+      },
+      {
+        "id": "r-2",
+        "source": "copilul micuț al cetățeanului viteaz",
+        "target": "the small childM of the brave citizenM"
+      },
+      {
+        "id": "r-3",
+        "source": "aptul cetățean al nepoatei moarte",
+        "target": "the skilled citizenM of the dead niece"
+      },
+      {
+        "id": "r-4",
+        "source": "camarazii curioși ai sătulelor cetățene",
+        "target": "the curious comradesM of the satiated citizensF"
+      },
+      {
+        "id": "r-5",
+        "source": "viclenii nepoți ai înalților copii",
+        "target": "the cunning nephews of the tall childrenM"
+      },
+      {
+        "id": "r-6",
+        "source": "camarada smeadă a mireselor flămânde",
+        "target": "the pale comradeF of the hungry brides"
+      },
+      {
+        "id": "r-7",
+        "source": "nepoata vicleană a curiosului urs",
+        "target": "the cunning niece of the curious bearM"
+      },
+      {
+        "id": "r-8",
+        "source": "frumosul mânz al urșilor apți",
+        "target": "the beautiful foalM of the skilled bearsM"
+      },
+      {
+        "id": "r-9",
+        "source": "goalele nomade ale micuței camarade",
+        "target": "the underdressed nomadsF of the small comradeF"
+      },
+      {
+        "id": "r-10",
+        "source": "profesorul viteaz al hoților smezi",
+        "target": "the brave teacherM of the pale thievesM"
+      },
+      {
+        "id": "r-11",
+        "source": "sătuii studenți ai hoaței înalte",
+        "target": "the satiated studentsM of the tall thiefF"
+      },
+      {
+        "id": "r-12",
+        "source": "mireasa înaltă a flămânzilor profesori",
+        "target": "the tall bride of the hungry teachersM"
+      },
+      {
+        "id": "r-13",
+        "source": "moartele verișoare ale frumoaselor profesoare",
+        "target": "the dead cousinsF of the beautiful teachersF"
+      }
+    ]
+  },
+  "tasks": [
+    {
+      "id": "t1",
+      "label": "a",
+      "prompt": "Translate into English:"
+    },
+    {
+      "id": "t2",
+      "label": "1",
+      "prompt": "hoțul flămând al copilelor viteze"
+    },
+    {
+      "id": "t3",
+      "label": "2",
+      "prompt": "micuța cetățeană a mânjilor frumoși"
+    },
+    {
+      "id": "t4",
+      "label": "3",
+      "prompt": "studentele viclene ale înaltului nepot"
+    },
+    {
+      "id": "t5",
+      "label": "b",
+      "prompt": "Translate into Romanian:"
+    },
+    {
+      "id": "t6",
+      "label": "4",
+      "prompt": "the brave cousinsM of the dead foalsM"
+    },
+    {
+      "id": "t7",
+      "label": "5",
+      "prompt": "the satiated thiefF of the underdressed nomadsM"
+    },
+    {
+      "id": "t8",
+      "label": "6",
+      "prompt": "the curious cousinF of the skilled childF If more translations are possible, write only one."
+    },
+    {
+      "id": "t9",
+      "label": "c",
+      "prompt": "Translate into Romanian in all possible ways:"
+    },
+    {
+      "id": "t10",
+      "label": "7",
+      "prompt": "the small citizensM of the underdressed nomadM"
+    },
+    {
+      "id": "t11",
+      "label": "d",
+      "prompt": "In the last centuries, one consonant (that used to exist in Romanian) disappeared by merging with another consonant. Which sound was that and how is it pronounced nowa- days? △ !    Romanian belongs to the Romance branch of the Indo-European family. It is spoken by approx. 24 million people primarily in Romania and the Republic of Moldova. A foal is a baby horse. j = s in vision; ș = sh in shop; ț = ts in cats; z = z in zap; ă = a in about ; â and î are vowels."
+    }
+  ],
+  "pdf_url": "https://olimpicos.net/files/hklo/HKLO_2023_Q1.pdf",
+  "solution_pdf_url": "https://olimpicos.net/files/hklo/HKLO_2023_S1.pdf"
+}

@@ -1,0 +1,143 @@
+{
+  "id": "plo-2013-8-tangkhul-adjectives",
+  "title": "Tangkhul Adjectives",
+  "olympiad": "PLO",
+  "year": 2013,
+  "language": "Tangkhul-Naga",
+  "type": "rosetta",
+  "difficulty": "Advanced",
+  "source_url": "https://olimpicos.net/plo/#2013",
+  "round": "Senior",
+  "problem_number": "8",
+  "intro": "Problem no 4. Tangkhul Adjectives\n\nStudy the following sentences or phrases from Tangkhul-Naga language, spoken in Manipur, India. A] Translate the following in Tangkhul: B] Can you find any pattern in the forms that the adjectives and verbs of Tangkhul- Naga language take according to where they occur in a sentence? Explain the pattern, if there is any. What can you say about the categories of verbs and adjectives in this language?",
+  "corpus": {
+    "sourceLabel": "Tangkhul-Naga",
+    "targetLabel": "English / Gloss",
+    "entries": [
+      {
+        "id": "r-1",
+        "source": "1. Kachuia shinaao",
+        "target": "Tall woman"
+      },
+      {
+        "id": "r-2",
+        "source": "2. Katyeoa shim",
+        "target": "Small house"
+      },
+      {
+        "id": "r-3",
+        "source": "3. Kaphaa lairik",
+        "target": "Good book"
+      },
+      {
+        "id": "r-4",
+        "source": "4. Kathi thingrong",
+        "target": "Dead tree"
+      },
+      {
+        "id": "r-5",
+        "source": "5. Kathum",
+        "target": "Three"
+      },
+      {
+        "id": "r-6",
+        "source": "6. Phangaa",
+        "target": "Five"
+      },
+      {
+        "id": "r-7",
+        "source": "7. Shinaao-hi chuia",
+        "target": "This woman is tall."
+      },
+      {
+        "id": "r-8",
+        "source": "8. Hi shim-phangaa na",
+        "target": "There are five houses."
+      },
+      {
+        "id": "r-9",
+        "source": "9. Hi kachuia shinaao na",
+        "target": "This is a tall woman."
+      },
+      {
+        "id": "r-10",
+        "source": "10. Kachui",
+        "target": "Tall"
+      },
+      {
+        "id": "r-11",
+        "source": "11. Kaphaa",
+        "target": "Good"
+      },
+      {
+        "id": "r-12",
+        "source": "12. Katyeo",
+        "target": "Small"
+      },
+      {
+        "id": "r-13",
+        "source": "13. Kathi",
+        "target": "To die/ Dead"
+      },
+      {
+        "id": "r-14",
+        "source": "14. Thingrongping thi dalai",
+        "target": "Trees are dying."
+      },
+      {
+        "id": "r-15",
+        "source": "15. Thingrong-chi thira",
+        "target": "That tree will die."
+      },
+      {
+        "id": "r-16",
+        "source": "16. Thingrong-chi chuira",
+        "target": "The tree will be tall."
+      },
+      {
+        "id": "r-17",
+        "source": "17. Kashung khamong",
+        "target": "The closed door"
+      },
+      {
+        "id": "r-18",
+        "source": "18. Aa-na khamong shunga.",
+        "target": "He closed the door."
+      },
+      {
+        "id": "r-19",
+        "source": "19. I-na khamong-chi shungra.",
+        "target": "I will close the door."
+      },
+      {
+        "id": "r-20",
+        "source": "20. Hi kaphangaa lairik na.",
+        "target": "This is the fifth book."
+      },
+      {
+        "id": "r-21",
+        "source": "21. Chi kakathuma shim na.",
+        "target": "That is the third house."
+      },
+      {
+        "id": "r-22",
+        "source": "22. I-na lairik pama",
+        "target": "I wrote a book."
+      },
+      {
+        "id": "r-23",
+        "source": "23. Aa-na lairik pam delai",
+        "target": "I am writing a book."
+      }
+    ]
+  },
+  "tasks": [
+    {
+      "id": "t1",
+      "label": "1",
+      "prompt": "Solve the tasks in the Official Problem PDF and record your rules and translations here."
+    }
+  ],
+  "pdf_url": "https://olimpicos.net/files/plo/PLO_2013_Q8.pdf",
+  "solution_pdf_url": "https://olimpicos.net/files/plo/PLO_2013_S8.pdf"
+}

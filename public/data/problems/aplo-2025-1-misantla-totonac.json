@@ -1,0 +1,168 @@
+{
+  "id": "aplo-2025-1-misantla-totonac",
+  "title": "Misantla Totonac",
+  "olympiad": "APLO",
+  "year": 2025,
+  "language": "Misantla Totonac",
+  "type": "rosetta",
+  "difficulty": "Advanced",
+  "source_url": "https://olimpicos.net/aplo/#2025",
+  "round": "Problems",
+  "problem_number": "1",
+  "intro": "Problem 1 (20 points). Here are some words in Misantla Totonac and their English trans- lations. The stressed syllable is indicated with an acute accent ( ́ ), e.g. a → á, i → í.\n\nka̰ːkčıːn puːlaqsɔ̰χ",
+  "corpus": {
+    "sourceLabel": "Misantla Totonac",
+    "targetLabel": "English / Gloss",
+    "entries": [
+      {
+        "id": "r-1",
+        "source": "číwiš",
+        "target": "stone"
+      },
+      {
+        "id": "r-2",
+        "source": "qɔɬayá̰ːt",
+        "target": "weeded (as in weeded field)"
+      },
+      {
+        "id": "r-3",
+        "source": "̰́",
+        "target": "gentleman"
+      },
+      {
+        "id": "r-4",
+        "source": "səpá̰p",
+        "target": "warm"
+      },
+      {
+        "id": "r-5",
+        "source": "kúčiɬ",
+        "target": "knife"
+      },
+      {
+        "id": "r-6",
+        "source": "šnɛ́χlah",
+        "target": "he lost weight"
+      },
+      {
+        "id": "r-7",
+        "source": "liːwá̰ta̰t",
+        "target": "food"
+      },
+      {
+        "id": "r-8",
+        "source": "stáχnɛ̰",
+        "target": "green"
+      },
+      {
+        "id": "r-9",
+        "source": "ɬtɔqɔ́ʔ",
+        "target": "you stir (it)"
+      },
+      {
+        "id": "r-10",
+        "source": "štiniːtáː",
+        "target": "ugly"
+      },
+      {
+        "id": "r-11",
+        "source": "ɬukúk",
+        "target": "hole, gap"
+      },
+      {
+        "id": "r-12",
+        "source": "štɔ́qɔ",
+        "target": "you sewed (it)"
+      },
+      {
+        "id": "r-13",
+        "source": "múkskut",
+        "target": "fire"
+      },
+      {
+        "id": "r-14",
+        "source": "tá̰ku",
+        "target": "woman"
+      },
+      {
+        "id": "r-15",
+        "source": "páːkiš",
+        "target": "beef"
+      },
+      {
+        "id": "r-16",
+        "source": "tapahánṵːt",
+        "target": "you passed by"
+      },
+      {
+        "id": "r-17",
+        "source": "páːɬka̰",
+        "target": "comal"
+      },
+      {
+        "id": "r-18",
+        "source": "waní",
+        "target": "he tells (it) to (him)"
+      },
+      {
+        "id": "r-19",
+        "source": "paːpɔhɔȼún",
+        "target": "wide"
+      },
+      {
+        "id": "r-20",
+        "source": "wḭstá̰ː",
+        "target": "you sell (it)"
+      },
+      {
+        "id": "r-21",
+        "source": "́",
+        "target": "salt tamal"
+      },
+      {
+        "id": "r-22",
+        "source": "ʔḭktačoqɔ́",
+        "target": "I stay"
+      }
+    ]
+  },
+  "tasks": [
+    {
+      "id": "t1",
+      "label": "1",
+      "prompt": "Mark stress in the following Misantla Totonac words:"
+    },
+    {
+      "id": "t2",
+      "label": "1",
+      "prompt": "čḭːňǰu      very                      7.   maqɬtiːɬ           he took (it) from (him)"
+    },
+    {
+      "id": "t3",
+      "label": "2",
+      "prompt": "čuču        he toasts (it)            8.   paqaȼa̰ɴqa̰ː you lose (it)"
+    },
+    {
+      "id": "t4",
+      "label": "3",
+      "prompt": "ȼama̰χ      scar                      9.   siksi              sweet (adjective)"
+    },
+    {
+      "id": "t5",
+      "label": "4",
+      "prompt": "ȼḭ ya̰      you laughed          10.       skitiniːt          salsahuate"
+    },
+    {
+      "id": "t6",
+      "label": "5",
+      "prompt": "ɬkukɔhɔɬ    it all burned        11.       špaːpiːnan         he sprays"
+    },
+    {
+      "id": "t7",
+      "label": "6",
+      "prompt": "maːkiȼis    five                 12.       šya̰ːhkuš          hair of an ear of maize △ !     Misantla Totonac belongs to the Totonacan family. It is spoken by several hundred people in central Mexico. č ≈ ch in which, ǰ ≈ j in judge, ȼ = ts in cats, š ≈ sh in ship, ň = ny in canyon, y = y in yet, χ = ch in German Bach or j in Spanish jalapeño. ɬ is hissing sound produced without vocal cord vibration, similar to the English s (in sing) or sh (in ship), but with the tongue positioned"
+    }
+  ],
+  "pdf_url": "https://olimpicos.net/files/aplo/APLO_2025_Q1.pdf",
+  "solution_pdf_url": "https://olimpicos.net/files/aplo/APLO_2025_S1.pdf"
+}

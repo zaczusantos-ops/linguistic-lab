@@ -1,0 +1,178 @@
+{
+  "id": "naclo-2007-8-this-problem-is-pretty-easy",
+  "title": "This problem is pretty // easy",
+  "olympiad": "NACLO",
+  "year": 2007,
+  "language": "This problem is pretty // easy",
+  "type": "rosetta",
+  "difficulty": "Intermediate",
+  "source_url": "https://olimpicos.net/naclo/#2007",
+  "round": "Problems",
+  "problem_number": "8",
+  "intro": "( 15 points )\n\n&&        %                %                                             )        $       % P $ P % $ +                                        )       )                 \"            %$ &+ +                 %   )                         %            %$ \"$1 )\" )                   )           \"                                     )                & '$             )     ) /            %                                             4            %           % &\"      %          $               %        )                         ) C2& \" %=          %               4 \"0 =%   =2     0",
+  "corpus": {
+    "sourceLabel": "This problem is pretty // easy",
+    "targetLabel": "English / Gloss",
+    "entries": [
+      {
+        "id": "r-1",
+        "source": "'+",
+        "target": "\" ."
+      },
+      {
+        "id": "r-2",
+        "source": "\"",
+        "target": "3"
+      },
+      {
+        "id": "r-3",
+        "source": ")",
+        "target": "/"
+      },
+      {
+        "id": "r-4",
+        "source": "%)",
+        "target": "$"
+      },
+      {
+        "id": "r-5",
+        "source": ")",
+        "target": "%"
+      },
+      {
+        "id": "r-6",
+        "source": ")",
+        "target": "&%"
+      },
+      {
+        "id": "r-7",
+        "source": "I",
+        "target": "$"
+      },
+      {
+        "id": "r-8",
+        "source": "$- )",
+        "target": "& P"
+      },
+      {
+        "id": "r-9",
+        "source": "P",
+        "target": ")"
+      },
+      {
+        "id": "r-10",
+        "source": "%",
+        "target": "$"
+      },
+      {
+        "id": "r-11",
+        "source": ">2* Q&",
+        "target": "P"
+      },
+      {
+        "id": "r-12",
+        "source": "\" %",
+        "target": "="
+      },
+      {
+        "id": "r-13",
+        "source": "=$",
+        "target": "&% )"
+      },
+      {
+        "id": "r-14",
+        "source": "%",
+        "target": "/$-"
+      },
+      {
+        "id": "r-15",
+        "source": "&",
+        "target": "%"
+      },
+      {
+        "id": "r-16",
+        "source": "!",
+        "target": "% /"
+      },
+      {
+        "id": "r-17",
+        "source": "&\"",
+        "target": "%"
+      },
+      {
+        "id": "r-18",
+        "source": "&",
+        "target": "$"
+      },
+      {
+        "id": "r-19",
+        "source": "B2'",
+        "target": "PP& $"
+      },
+      {
+        "id": "r-20",
+        "source": "C29",
+        "target": "P"
+      },
+      {
+        "id": "r-21",
+        "source": "9 %",
+        "target": "&"
+      },
+      {
+        "id": "r-22",
+        "source": "%",
+        "target": "%"
+      },
+      {
+        "id": "r-23",
+        "source": "% )",
+        "target": "="
+      },
+      {
+        "id": "r-24",
+        "source": "M N",
+        "target": "$$$="
+      },
+      {
+        "id": "r-25",
+        "source": "= Q",
+        "target": "$"
+      },
+      {
+        "id": "r-26",
+        "source": "'$ 7 +",
+        "target": "0"
+      },
+      {
+        "id": "r-27",
+        "source": "C2 )",
+        "target": ")"
+      },
+      {
+        "id": "r-28",
+        "source": "%",
+        "target": "1> & \""
+      },
+      {
+        "id": "r-29",
+        "source": "&",
+        "target": ")"
+      },
+      {
+        "id": "r-30",
+        "source": "%",
+        "target": "$-"
+      }
+    ]
+  },
+  "tasks": [
+    {
+      "id": "t1",
+      "label": "1",
+      "prompt": "Solve the tasks in the Official Problem PDF and record your rules and translations here."
+    }
+  ],
+  "pdf_url": "https://olimpicos.net/files/naclo/NACLO_2007_Q8.pdf",
+  "solution_pdf_url": "https://olimpicos.net/files/naclo/NACLO_2007_S8.pdf"
+}

@@ -1,0 +1,188 @@
+{
+  "id": "iol-2017-5-madak",
+  "title": "Madak",
+  "olympiad": "IOL",
+  "year": 2017,
+  "language": "Madak",
+  "type": "rosetta",
+  "difficulty": "Olympiad",
+  "source_url": "https://olimpicos.net/iol/#2017",
+  "round": "Individual Contest",
+  "problem_number": "5",
+  "intro": "Problem 5 (20 points). Here are some words in Madak and their English translations:",
+  "corpus": {
+    "sourceLabel": "Madak",
+    "targetLabel": "English / Gloss",
+    "entries": [
+      {
+        "id": "r-1",
+        "source": "lavatbungmenemen",
+        "target": "the whole world"
+      },
+      {
+        "id": "r-2",
+        "source": "loxongkao",
+        "target": "hot coal (ember)"
+      },
+      {
+        "id": "r-3",
+        "source": "laxangkatli",
+        "target": "many eyes"
+      },
+      {
+        "id": "r-4",
+        "source": "loxontaamang",
+        "target": "part of a garden"
+      },
+      {
+        "id": "r-5",
+        "source": "laxanoos",
+        "target": "many vines"
+      },
+      {
+        "id": "r-6",
+        "source": "lualeng",
+        "target": "two days"
+      },
+      {
+        "id": "r-7",
+        "source": "laxao",
+        "target": "ﬁre"
+      },
+      {
+        "id": "r-8",
+        "source": "lubungtadi",
+        "target": "group of men"
+      },
+      {
+        "id": "r-9",
+        "source": "lemparoos",
+        "target": "big vines"
+      },
+      {
+        "id": "r-10",
+        "source": "luneton",
+        "target": "two brothers; two sisters"
+      },
+      {
+        "id": "r-11",
+        "source": "lengkompixan",
+        "target": "songs"
+      },
+      {
+        "id": "r-12",
+        "source": "lurubuno",
+        "target": "grandchild"
+      },
+      {
+        "id": "r-13",
+        "source": "levempeve",
+        "target": "hearts"
+      },
+      {
+        "id": "r-14",
+        "source": "luuna",
+        "target": "tree"
+      },
+      {
+        "id": "r-15",
+        "source": "levenaleng",
+        "target": "days"
+      },
+      {
+        "id": "r-16",
+        "source": "luvanga",
+        "target": "two things"
+      },
+      {
+        "id": "r-17",
+        "source": "levengkot",
+        "target": "places"
+      },
+      {
+        "id": "r-18",
+        "source": "luvatpeve",
+        "target": "two big hearts"
+      },
+      {
+        "id": "r-19",
+        "source": "levenmenemen",
+        "target": "villages"
+      },
+      {
+        "id": "r-20",
+        "source": "luvutneton",
+        "target": "brothers; sisters"
+      },
+      {
+        "id": "r-21",
+        "source": "livixan",
+        "target": "singing (noun)"
+      },
+      {
+        "id": "r-22",
+        "source": "luvuttadi",
+        "target": "men"
+      },
+      {
+        "id": "r-23",
+        "source": "loroonan",
+        "target": "spirit"
+      },
+      {
+        "id": "r-24",
+        "source": "luxavus",
+        "target": "two white men"
+      }
+    ]
+  },
+  "tasks": [
+    {
+      "id": "t1",
+      "label": "a",
+      "prompt": "Give a literal translation of the word lavatbungmenemen."
+    },
+    {
+      "id": "t2",
+      "label": "b",
+      "prompt": "Translate into English:                       (c) Translate into Madak:"
+    },
+    {
+      "id": "t3",
+      "label": "1",
+      "prompt": "laradi                                          8. heart"
+    },
+    {
+      "id": "t4",
+      "label": "2",
+      "prompt": "lavatkonuna                                     9. gardens"
+    },
+    {
+      "id": "t5",
+      "label": "3",
+      "prompt": "laxantoonan                                    10. many things"
+    },
+    {
+      "id": "t6",
+      "label": "4",
+      "prompt": "levengkatli                                    11. grandchildren"
+    },
+    {
+      "id": "t7",
+      "label": "5",
+      "prompt": "loxot                                          12. two parts of day (two moments)"
+    },
+    {
+      "id": "t8",
+      "label": "6",
+      "prompt": "lubungkavus                                    13. branches"
+    },
+    {
+      "id": "t9",
+      "label": "7",
+      "prompt": "luvaroos                                       14. big branches △ !    Madak belongs to the Meso-Melanesian group of the Malayo-Polynesian branch of the Austronesian family. It is spoken by approx. 3,000 people in Papua New Guinea (New Ire- land). ng = ng in hang. x is the voiced counterpart of ch in Scottish loch or German Bach. —Ivan Derzhanski Editors: Bozhidar Bozhanov, Qitong Cao, Jeong Yeon Choi, Ivan Derzhanski (technical editor), Hugh Dobbs (editor-in-chief), Dmitry Gerasimov,"
+    }
+  ],
+  "pdf_url": "https://olimpicos.net/files/iol/IOL_2017_Q1-5.pdf",
+  "solution_pdf_url": "https://olimpicos.net/files/iol/IOL_2017_S1-5.pdf"
+}

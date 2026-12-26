@@ -1,0 +1,148 @@
+{
+  "id": "iol-2011-1-menominee",
+  "title": "Menominee",
+  "olympiad": "IOL",
+  "year": 2011,
+  "language": "Menominee",
+  "type": "rosetta",
+  "difficulty": "Olympiad",
+  "source_url": "https://olimpicos.net/iol/#2011",
+  "round": "Individual Contest",
+  "problem_number": "1",
+  "intro": "Pittsburgh (United States of America), 24–31 July 2011 Individual Contest Problems\n\nProblem #1 (20 points). Given are verb forms of the Menominee language as well as their English translations:",
+  "corpus": {
+    "sourceLabel": "Menominee",
+    "targetLabel": "English / Gloss",
+    "entries": [
+      {
+        "id": "r-1",
+        "source": "kewǣpeqtaq",
+        "target": "we1+2 begin"
+      },
+      {
+        "id": "r-2",
+        "source": "kawāham",
+        "target": "he fells it by tool"
+      },
+      {
+        "id": "r-3",
+        "source": "nepı̄tohnæm",
+        "target": "I walk here (to this place)"
+      },
+      {
+        "id": "r-4",
+        "source": "kēskenam",
+        "target": "he breaks it through by hand"
+      },
+      {
+        "id": "r-5",
+        "source": "pahkǣsam",
+        "target": "he cuts it off"
+      },
+      {
+        "id": "r-6",
+        "source": "kekǣtohnæq",
+        "target": "we1+2 walk out"
+      },
+      {
+        "id": "r-7",
+        "source": "pı̄tenam",
+        "target": "he passes it here"
+      },
+      {
+        "id": "r-8",
+        "source": "kewǣpānæhkæq",
+        "target": "we1+2 begin to dig"
+      },
+      {
+        "id": "r-9",
+        "source": "tawǣsam",
+        "target": "he cuts a hole in it"
+      },
+      {
+        "id": "r-10",
+        "source": "nekǣtahan",
+        "target": "I pry it out by tool"
+      },
+      {
+        "id": "r-11",
+        "source": "pāhkaham",
+        "target": "he opens it by tool (by raising a lid or opening a door)"
+      },
+      {
+        "id": "r-12",
+        "source": "kekēskahtæq",
+        "target": "we1+2 bite it through"
+      },
+      {
+        "id": "r-13",
+        "source": "wackōhnæw",
+        "target": "he walks roundabout, by a detour"
+      },
+      {
+        "id": "r-14",
+        "source": "newāckesan",
+        "target": "I cut around it"
+      },
+      {
+        "id": "r-15",
+        "source": "ketǣnam",
+        "target": "he takes it out by hand"
+      },
+      {
+        "id": "r-16",
+        "source": "ketāwahtæq",
+        "target": "we1+2 bite, gnaw a hole in it"
+      },
+      {
+        "id": "r-17",
+        "source": "wǣpohnæw",
+        "target": "he begins walking"
+      },
+      {
+        "id": "r-18",
+        "source": "nekāweqtam",
+        "target": "I lie down"
+      },
+      {
+        "id": "r-19",
+        "source": "pāhkeqtaw",
+        "target": "he opens up"
+      },
+      {
+        "id": "r-20",
+        "source": "kepı̄tahtæq",
+        "target": "we1+2 come eating it; we1+2 bring it in our mouths"
+      },
+      {
+        "id": "r-21",
+        "source": "nekāwāhpem",
+        "target": "I fall over laughing"
+      }
+    ]
+  },
+  "tasks": [
+    {
+      "id": "t1",
+      "label": "a",
+      "prompt": "Translate into English: kekēskahæq, nepāhkenan, wǣpāhpew. If in some cases you believe that more than one translation is possible, give them all."
+    },
+    {
+      "id": "t2",
+      "label": "b",
+      "prompt": "Translate into Menominee: • I begin to eat it • we1+2 lay it flat by hand • he digs a hole • he walks out ! !    The Menominee Indians live in Wisconsin, USA. They number 5 000–10 000 people, but the eponymous language of the Algonquian family is only spoken by a few dozen of the oldest among them, although effort has been put lately into expanding its teaching and use. “we1+2 ” = ‘we and you’. æ ≈ a in crack , c = ch in church, q is a consonant (the so-called glottal"
+    },
+    {
+      "id": "t3",
+      "label": "a",
+      "prompt": "Fill in the gaps."
+    },
+    {
+      "id": "t4",
+      "label": "b",
+      "prompt": "Describe the rules you used. ! !    Faroese belongs to the Northern subgroup of the Germanic languages. It is spoken by approx. 48 000 people in the Faroe Islands and elsewhere. In the transcription [j] = y in yum, [w] = w in win; [E], [O], [ø], [0] are vowels. The mark “:” denotes vowel length.                                                                           —Alexander Piperski Individual Contest Problems Problem #3 (20 points). Given are p"
+    }
+  ],
+  "pdf_url": "https://olimpicos.net/files/iol/IOL_2011_Q1-5.pdf",
+  "solution_pdf_url": "https://olimpicos.net/files/iol/IOL_2011_S1-5.pdf"
+}

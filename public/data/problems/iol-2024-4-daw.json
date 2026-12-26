@@ -1,0 +1,148 @@
+{
+  "id": "iol-2024-4-daw",
+  "title": "Dâw",
+  "olympiad": "IOL",
+  "year": 2024,
+  "language": "Dâw",
+  "type": "rosetta",
+  "difficulty": "Olympiad",
+  "source_url": "https://olimpicos.net/iol/#2024",
+  "round": "Individual Contest",
+  "problem_number": "4",
+  "intro": "Problem 4 (20 points). Here are some word combinations in Dâw and their English translations in arbitrary order: Here are some more word combinations in Dâw and their English translations, again in arbitrary order:",
+  "corpus": {
+    "sourceLabel": "Dâw",
+    "targetLabel": "English / Gloss",
+    "entries": [
+      {
+        "id": "r-1",
+        "source": "1. çʉm ’aa’",
+        "target": "A. ring"
+      },
+      {
+        "id": "r-2",
+        "source": "2. dâw çʉʉm",
+        "target": "B. mouth"
+      },
+      {
+        "id": "r-3",
+        "source": "3. dâw nõr",
+        "target": "C. flip-flops"
+      },
+      {
+        "id": "r-4",
+        "source": "4. dâw nõr keet",
+        "target": "D. little finger"
+      },
+      {
+        "id": "r-5",
+        "source": "5. dâw tôog",
+        "target": "E. to decrease (something)"
+      },
+      {
+        "id": "r-6",
+        "source": "6. dâw sôb pis piis",
+        "target": "F. daughter"
+      },
+      {
+        "id": "r-7",
+        "source": "7. dâw tôoj",
+        "target": "G. can of flour"
+      },
+      {
+        "id": "r-8",
+        "source": "8. dôo’ piis",
+        "target": "H. tongue"
+      },
+      {
+        "id": "r-9",
+        "source": "9. sôb dak",
+        "target": "I. foot"
+      },
+      {
+        "id": "r-10",
+        "source": "10. suk ’aa’",
+        "target": "J. nose"
+      },
+      {
+        "id": "r-11",
+        "source": "11. be keet",
+        "target": "K. domesticated tapir"
+      },
+      {
+        "id": "r-12",
+        "source": "12. be tʉm",
+        "target": "L. capybara"
+      },
+      {
+        "id": "r-13",
+        "source": "13. yak yaa’",
+        "target": "M. leaf"
+      },
+      {
+        "id": "r-14",
+        "source": "14. yak nâax",
+        "target": "N. glasses (spectacles)"
+      },
+      {
+        "id": "r-15",
+        "source": "15. nâx pôog",
+        "target": "O. revolver . . . . . . . . . . . . . . . . . ."
+      },
+      {
+        "id": "r-16",
+        "source": "16. nâx taax",
+        "target": "P. main river"
+      },
+      {
+        "id": "r-17",
+        "source": "17. taax ’uuy",
+        "target": "Q. seed"
+      },
+      {
+        "id": "r-18",
+        "source": "18. tʉm tâag",
+        "target": "R. domesticated anteater"
+      },
+      {
+        "id": "r-19",
+        "source": "19. yon ’uuy",
+        "target": "S. tucupi"
+      },
+      {
+        "id": "r-20",
+        "source": "20. yon tôoj",
+        "target": "T. macaxeira"
+      }
+    ]
+  },
+  "tasks": [
+    {
+      "id": "t1",
+      "label": "a",
+      "prompt": "Determine the correct correspondences."
+    },
+    {
+      "id": "t2",
+      "label": "b",
+      "prompt": "Translate into English:"
+    },
+    {
+      "id": "t3",
+      "label": "21",
+      "prompt": "dâw sôb piis                  22. dâw sôob pis                            23. dâw çʉm piis"
+    },
+    {
+      "id": "t4",
+      "label": "c",
+      "prompt": "Translate into Dâw:"
+    },
+    {
+      "id": "t5",
+      "label": "24",
+      "prompt": "brook, stream       25. little tapir       26. eye           27. granddaughter (daughter’s daughter) △ !     The Dâw language belongs to the Naduhup family. It is spoken by approx. 140 people in the Brazilian state of Amazonas. ç ≈ k in king, but pronounced further forward in the mouth using the hard palate. j ≈ g in gift, but pronounced further forward in the mouth using the hard palate. r = h in hope. s = sh in shine. x ="
+    }
+  ],
+  "pdf_url": "https://olimpicos.net/files/iol/IOL_2024_Q1-5.pdf",
+  "solution_pdf_url": "https://olimpicos.net/files/iol/IOL_2024_S1-5.pdf"
+}

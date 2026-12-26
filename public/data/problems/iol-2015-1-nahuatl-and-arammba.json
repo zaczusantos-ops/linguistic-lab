@@ -1,0 +1,85 @@
+{
+  "id": "iol-2015-1-nahuatl-and-arammba",
+  "title": "Nahuatl and Arammba",
+  "olympiad": "IOL",
+  "year": 2015,
+  "language": "Nahuatl and Arammba",
+  "type": "numerals",
+  "difficulty": "Olympiad",
+  "source_url": "https://olimpicos.net/iol/#2015",
+  "round": "Individual Contest",
+  "problem_number": "1",
+  "intro": "Arammba: cen-xiquipilli = weremeke tarumba nimbo yànparo (16)",
+  "corpus": {
+    "kind": "equations",
+    "entries": [
+      {
+        "id": "n-1",
+        "expression": "mahtlactli-on-cë × mahtlactli = mäcuïl-pöhualli-om-mahtlactli       (1)"
+      },
+      {
+        "id": "n-2",
+        "expression": "cem-pöhualli × öme = öm-pöhualli                           (2)"
+      },
+      {
+        "id": "n-3",
+        "expression": "yë-pöhualli-on-chicöme + mahtlactli-on-nähui = näuh-pöhualli-on-cë                  (3)"
+      },
+      {
+        "id": "n-4",
+        "expression": "mäcuïlli + öme = chicöme                               (4)"
+      },
+      {
+        "id": "n-5",
+        "expression": "mahtlactli-om-ëyi × ëyi = cem-pöhualli-on-caxtölli-on-nähui (5)"
+      },
+      {
+        "id": "n-6",
+        "expression": "mäcuïlli × ëyi = caxtölli                             (6)"
+      },
+      {
+        "id": "n-7",
+        "expression": "ngámbi + ngámbi = ngámbi × yànparo                      (7)"
+      },
+      {
+        "id": "n-8",
+        "expression": "ngámbi + asàr = tambaroy                          (8)"
+      },
+      {
+        "id": "n-9",
+        "expression": "yànparo tàxwo + fete asàr tàxwo = yànparo fete                        (9)"
+      },
+      {
+        "id": "n-10",
+        "expression": "yenówe × yenówe tàxwo = fete yenówe tàxwo                    (10)"
+      },
+      {
+        "id": "n-11",
+        "expression": "nimbo × fete = tarumba                          (11)"
+      },
+      {
+        "id": "n-12",
+        "expression": "nimbo + yànparo tàxwo = yenówe tàxwo                        (12)"
+      }
+    ]
+  },
+  "tasks": [
+    {
+      "id": "t1",
+      "label": "a",
+      "prompt": "Write the equalities (1–12) and the numbers (13–16) in numerals."
+    },
+    {
+      "id": "t2",
+      "label": "b",
+      "prompt": "Write out in Nahuatl: 42; 494."
+    },
+    {
+      "id": "t3",
+      "label": "c",
+      "prompt": "Write out in Arammba: 43; 569. △ !    Classical Nahuatl, of the Uto–Aztecan family, was the language of the Aztec Empire in Mexico. The Arammba language (also called Serki, Serkisetavi, or Upper Morehead) belongs to the South-Central Papuan family. It is spoken by approx. 970 people in Papua New Guinea. —Milena Veneva Individual Contest Problems"
+    }
+  ],
+  "pdf_url": "https://olimpicos.net/files/iol/IOL_2015_Q1-5.pdf",
+  "solution_pdf_url": "https://olimpicos.net/files/iol/IOL_2015_S1-5.pdf"
+}

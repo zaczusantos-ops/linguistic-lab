@@ -1,0 +1,300 @@
+{
+  "id": "naclo-2025-round-202-14-something-that-is-solved",
+  "title": "Something That Is Solved",
+  "olympiad": "NACLO",
+  "year": 2025,
+  "language": "Nancowry",
+  "type": "kibuzi",
+  "difficulty": "Intermediate",
+  "source_url": "https://olimpicos.net/naclo/#2025",
+  "round": "Problems",
+  "problem_number": "14",
+  "intro": "Nancowry (also known as Mūöt) is an Austroasiatic language spoken by around 950 people in the Nicobar Islands, India, specifically on the islands of Nancowry, Katchal and Kamorta. Below are some words in Nancowry with possible English translations, given in a phonetic transcription. Note that ɯ, ə, ɛ, ia, ua, ɯa, uã, ã, and ɛ̃ are vowels; ŋ, y, and ʔ are consonants. ̃ ̃ N1. Fill in the gaps (a) - (q) in the table on the previous page. In exactly one answer, you should be unable to deduce a particular letter. In this case, replace it with an X, e.g. “anXwer”. N2. Below are four more Nancowry words, and their English translations in a random order. Determine the correct correspondences. Write one letter (A-D) in each box below. N3. Explain your observations about how words are formed in Nancowry. You do not need to justify your explanation (that is, you don’t need to say why you think your explanation is correct).",
+  "corpus": {
+    "sourceLabel": "Nancowry",
+    "targetLabel": "Translations (Scrambled)",
+    "sourceItems": [
+      {
+        "id": "s-1",
+        "text": "calɯak"
+      },
+      {
+        "id": "s-2",
+        "text": "ta"
+      },
+      {
+        "id": "s-3",
+        "text": "fanue"
+      },
+      {
+        "id": "s-4",
+        "text": "teh"
+      },
+      {
+        "id": "s-5",
+        "text": "hakuãt"
+      },
+      {
+        "id": "s-6",
+        "text": "tikoʔa"
+      },
+      {
+        "id": "s-7",
+        "text": "haneh"
+      },
+      {
+        "id": "s-8",
+        "text": "tinkoʔ"
+      },
+      {
+        "id": "s-9",
+        "text": "harac"
+      },
+      {
+        "id": "s-10",
+        "text": "tiyəh"
+      },
+      {
+        "id": "s-11",
+        "text": "hata"
+      },
+      {
+        "id": "s-12",
+        "text": "top"
+      },
+      {
+        "id": "s-13",
+        "text": "hateha"
+      },
+      {
+        "id": "s-14",
+        "text": "tumyəh"
+      },
+      {
+        "id": "s-15",
+        "text": "haʔɛh"
+      },
+      {
+        "id": "s-16",
+        "text": "ʔinttət"
+      },
+      {
+        "id": "s-17",
+        "text": "hinkuãt"
+      },
+      {
+        "id": "s-18",
+        "text": "ʔittət"
+      },
+      {
+        "id": "s-19",
+        "text": "humʔɛh"
+      },
+      {
+        "id": "s-20",
+        "text": "fue"
+      },
+      {
+        "id": "s-21",
+        "text": "kanap"
+      },
+      {
+        "id": "s-22",
+        "text": "fuea"
+      },
+      {
+        "id": "s-23",
+        "text": "kapa"
+      },
+      {
+        "id": "s-24",
+        "text": "hapin"
+      },
+      {
+        "id": "s-25",
+        "text": "kasɯ"
+      },
+      {
+        "id": "s-26",
+        "text": "kuãt"
+      },
+      {
+        "id": "s-27",
+        "text": "kintal"
+      },
+      {
+        "id": "s-28",
+        "text": "harɯk"
+      },
+      {
+        "id": "s-29",
+        "text": "kuah"
+      },
+      {
+        "id": "s-30",
+        "text": "(f)"
+      }
+    ],
+    "targetItems": [
+      {
+        "id": "t-1",
+        "label": "A",
+        "text": "to swallow"
+      },
+      {
+        "id": "t-2",
+        "label": "B",
+        "text": "level, flat"
+      },
+      {
+        "id": "t-3",
+        "label": "C",
+        "text": "string"
+      },
+      {
+        "id": "t-4",
+        "label": "D",
+        "text": "to float"
+      },
+      {
+        "id": "t-5",
+        "label": "E",
+        "text": "to hang (something) up"
+      },
+      {
+        "id": "t-6",
+        "label": "F",
+        "text": "something that is prodded"
+      },
+      {
+        "id": "t-7",
+        "label": "G",
+        "text": "an airplane"
+      },
+      {
+        "id": "t-8",
+        "label": "H",
+        "text": "a prodding stick"
+      },
+      {
+        "id": "t-9",
+        "label": "I",
+        "text": "to heat (something)"
+      },
+      {
+        "id": "t-10",
+        "label": "J",
+        "text": "new"
+      },
+      {
+        "id": "t-11",
+        "label": "K",
+        "text": "to level (something) out"
+      },
+      {
+        "id": "t-12",
+        "label": "L",
+        "text": "to drink (something)"
+      },
+      {
+        "id": "t-13",
+        "label": "M",
+        "text": "something that is floated"
+      },
+      {
+        "id": "t-14",
+        "label": "N",
+        "text": "to renew (something)"
+      },
+      {
+        "id": "t-15",
+        "label": "O",
+        "text": "to approach (something)"
+      },
+      {
+        "id": "t-16",
+        "label": "P",
+        "text": "a wipe"
+      },
+      {
+        "id": "t-17",
+        "label": "Q",
+        "text": "a hook (e.g. on a wall)"
+      },
+      {
+        "id": "t-18",
+        "label": "R",
+        "text": "to wipe (something)"
+      },
+      {
+        "id": "t-19",
+        "label": "S",
+        "text": "to cause (something) to approach"
+      },
+      {
+        "id": "t-20",
+        "label": "T",
+        "text": "(a)"
+      },
+      {
+        "id": "t-21",
+        "label": "U",
+        "text": "a tooth"
+      },
+      {
+        "id": "t-22",
+        "label": "V",
+        "text": "(b)"
+      },
+      {
+        "id": "t-23",
+        "label": "W",
+        "text": "something that is bitten"
+      },
+      {
+        "id": "t-24",
+        "label": "X",
+        "text": "(c)"
+      },
+      {
+        "id": "t-25",
+        "label": "Y",
+        "text": "to trap (something)"
+      },
+      {
+        "id": "t-26",
+        "label": "Z",
+        "text": "(d)"
+      },
+      {
+        "id": "t-27",
+        "label": "A",
+        "text": "a saw"
+      },
+      {
+        "id": "t-28",
+        "label": "B",
+        "text": "(e)"
+      },
+      {
+        "id": "t-29",
+        "label": "C",
+        "text": "to shave"
+      },
+      {
+        "id": "t-30",
+        "label": "D",
+        "text": "a beverage"
+      }
+    ]
+  },
+  "tasks": [
+    {
+      "id": "t1",
+      "label": "1",
+      "prompt": "Solve the tasks in the Official Problem PDF and record your rules and translations here."
+    }
+  ],
+  "pdf_url": "https://olimpicos.net/files/naclo/NACLO_2025_2_Q14.pdf",
+  "solution_pdf_url": "https://olimpicos.net/files/naclo/NACLO_2025_2_S14.pdf"
+}

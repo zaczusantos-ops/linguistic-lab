@@ -1,0 +1,183 @@
+{
+  "id": "naclo-2007-7-rewrite-me-badd",
+  "title": "Rewrite me badd",
+  "olympiad": "NACLO",
+  "year": 2007,
+  "language": "Rewrite me badd",
+  "type": "rosetta",
+  "difficulty": "Intermediate",
+  "source_url": "https://olimpicos.net/naclo/#2007",
+  "round": "Problems",
+  "problem_number": "7",
+  "intro": "( 5 points )\n\n<$ \"                     %                      &            4   )                  ) +$ ! % \"                \"            9               !       ; 3\"                                                \"          \"                            )   + %% %                &       \"  $  )                                     L <0 L& <2 L    <2     )                         L  < $ 0 = ) /01           -              %  MN                        %)                     M",
+  "corpus": {
+    "sourceLabel": "Rewrite me badd",
+    "targetLabel": "English / Gloss",
+    "entries": [
+      {
+        "id": "r-1",
+        "source": ", -",
+        "target": ". ##"
+      },
+      {
+        "id": "r-2",
+        "source": "+",
+        "target": "%"
+      },
+      {
+        "id": "r-3",
+        "source": "%",
+        "target": "$"
+      },
+      {
+        "id": "r-4",
+        "source": "&&",
+        "target": "+ L&"
+      },
+      {
+        "id": "r-5",
+        "source": ")",
+        "target": "%"
+      },
+      {
+        "id": "r-6",
+        "source": "%",
+        "target": "+ L & 8 <"
+      },
+      {
+        "id": "r-7",
+        "source": "+",
+        "target": "%"
+      },
+      {
+        "id": "r-8",
+        "source": "+",
+        "target": "%! $"
+      },
+      {
+        "id": "r-9",
+        "source": ")",
+        "target": "L <"
+      },
+      {
+        "id": "r-10",
+        "source": ")",
+        "target": "L +<0"
+      },
+      {
+        "id": "r-11",
+        "source": "&",
+        "target": "%L"
+      },
+      {
+        "id": "r-12",
+        "source": "\"",
+        "target": "%"
+      },
+      {
+        "id": "r-13",
+        "source": ")",
+        "target": "$2"
+      },
+      {
+        "id": "r-14",
+        "source": "%",
+        "target": "="
+      },
+      {
+        "id": "r-15",
+        "source": ")",
+        "target": "+%"
+      },
+      {
+        "id": "r-16",
+        "source": ")",
+        "target": "$:"
+      },
+      {
+        "id": "r-17",
+        "source": "1",
+        "target": "% )"
+      },
+      {
+        "id": "r-18",
+        "source": "& \";O",
+        "target": ")"
+      },
+      {
+        "id": "r-19",
+        "source": ")",
+        "target": "&"
+      },
+      {
+        "id": "r-20",
+        "source": ") )",
+        "target": "\" %%"
+      },
+      {
+        "id": "r-21",
+        "source": ")",
+        "target": "$"
+      },
+      {
+        "id": "r-22",
+        "source": ")",
+        "target": "&\""
+      },
+      {
+        "id": "r-23",
+        "source": "\"",
+        "target": ",-"
+      },
+      {
+        "id": "r-24",
+        "source": "Proto-Tangkhulic form:",
+        "target": "-ru (“bone”)"
+      },
+      {
+        "id": "r-25",
+        "source": "-khuk (“knee”)",
+        "target": "-ko (“nine”)"
+      },
+      {
+        "id": "r-26",
+        "source": "Intermediate form 1:",
+        "target": "_________"
+      },
+      {
+        "id": "r-27",
+        "source": "_________",
+        "target": "_________"
+      },
+      {
+        "id": "r-28",
+        "source": "Intermediate form 2:",
+        "target": "_________"
+      },
+      {
+        "id": "r-29",
+        "source": "_________",
+        "target": "_________"
+      },
+      {
+        "id": "r-30",
+        "source": "Huishu form:",
+        "target": "-ruk"
+      },
+      {
+        "id": "r-31",
+        "source": "-khu",
+        "target": "-ku"
+      }
+    ]
+  },
+  "tasks": [
+    {
+      "id": "t1",
+      "label": "1",
+      "prompt": "Solve the tasks in the Official Problem PDF and record your rules and translations here."
+    }
+  ],
+  "pdf_url": "https://olimpicos.net/files/naclo/NACLO_2007_Q7.pdf",
+  "solution_pdf_url": "https://olimpicos.net/files/naclo/NACLO_2007_S7.pdf"
+}

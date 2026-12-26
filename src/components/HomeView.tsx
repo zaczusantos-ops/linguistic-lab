@@ -73,7 +73,14 @@ export function HomeView({
   const [olympiadFilter, setOlympiadFilter] = useState<'All' | OlympiadCode>('All');
   const [typeFilter, setTypeFilter] = useState<'all' | ProblemType>('all');
   const [statusFilter, setStatusFilter] = useState<'all' | ProblemStatus>('all');
+  const [yearFilter, setYearFilter] = useState<'all' | number>('all');
   const [search, setSearch] = useState('');
+  const [visibleLimit, setVisibleLimit] = useState(48);
+
+  const availableYears = useMemo(
+    () => Array.from(new Set(entries.map((e) => e.year))).sort((a, b) => b - a),
+    [entries]
+  );
 
   const stats = useMemo(() => {
     let inProgress = 0;
@@ -98,13 +105,21 @@ export function HomeView({
       if (statusFilter !== 'all' && getStatus(entry.id) !== statusFilter) {
         return false;
       }
+      if (yearFilter !== 'all' && entry.year !== yearFilter) {
+        return false;
+      }
       if (q) {
-        const hay = `${entry.title} ${entry.language} ${entry.olympiad} ${entry.year}`.toLowerCase();
+        const hay = `${entry.title} ${entry.language} ${entry.olympiad} ${entry.year} ${entry.round || ''}`.toLowerCase();
         if (!hay.includes(q)) return false;
       }
       return true;
     });
-  }, [entries, olympiadFilter, typeFilter, statusFilter, search, getStatus]);
+  }, [entries, olympiadFilter, typeFilter, statusFilter, yearFilter, search, getStatus]);
+
+  const visibleEntries = useMemo(
+    () => filtered.slice(0, visibleLimit),
+    [filtered, visibleLimit]
+  );
 
   const primaryEntry = lastProblemEntry || entries[0] || null;
   const hasResumeProgress =
@@ -115,7 +130,7 @@ export function HomeView({
       {/* Masthead */}
       <section className="home-masthead">
         <div className="home-overline mono">
-          LINGUISTICS OLYMPIAD FIELD WORKBENCH · IOL · APLO · NACLO · UKLO · ONLING · HKLO · OBL
+          LINGUISTICS OLYMPIAD FIELD WORKBENCH · IOL · APLO · NACLO · UKLO · ONLING · HKLO · PLO · OBL
         </div>
         <h1 className="home-title">Linguistic Lab</h1>
         <p className="home-lead">
@@ -193,7 +208,10 @@ export function HomeView({
                 key={code}
                 type="button"
                 className={`filter-pill ${olympiadFilter === code ? 'active' : ''}`}
-                onClick={() => setOlympiadFilter(code)}
+                onClick={() => {
+                  setOlympiadFilter(code);
+                  setVisibleLimit(48);
+                }}
               >
                 {code}
               </button>
@@ -203,8 +221,28 @@ export function HomeView({
           <div className="home-filter-controls">
             <select
               className="field-select field-select-compact"
+              value={yearFilter}
+              onChange={(e) => {
+                setYearFilter(e.target.value === 'all' ? 'all' : Number(e.target.value));
+                setVisibleLimit(48);
+              }}
+              aria-label="Filter archive by year"
+            >
+              <option value="all">All Years</option>
+              {availableYears.map((yr) => (
+                <option key={yr} value={yr}>
+                  {yr}
+                </option>
+              ))}
+            </select>
+
+            <select
+              className="field-select field-select-compact"
               value={typeFilter}
-              onChange={(e) => setTypeFilter(e.target.value as 'all' | ProblemType)}
+              onChange={(e) => {
+                setTypeFilter(e.target.value as 'all' | ProblemType);
+                setVisibleLimit(48);
+              }}
               aria-label="Filter archive by format"
             >
               <option value="all">All Formats</option>
@@ -263,7 +301,7 @@ export function HomeView({
           </div>
         ) : (
           <div className="home-problem-grid">
-            {filtered.map((entry) => {
+            {visibleEntries.map((entry) => {
               const st = getStatus(entry.id);
               return (
                 <article
@@ -280,9 +318,10 @@ export function HomeView({
                   }}
                 >
                   <div className="home-problem-card-top">
-                    <div style={{ display: 'flex', alignItems: 'center', gap: 6 }}>
+                    <div style={{ display: 'flex', alignItems: 'center', gap: 6, flexWrap: 'wrap' }}>
                       <span className="tag tag-terracotta">
                         {entry.olympiad} {entry.year}
+                        {entry.problem_number ? ` #${entry.problem_number}` : ''}
                       </span>
                       <span className="tag">
                         {PROBLEM_TYPE_META[entry.type].label}
@@ -308,7 +347,8 @@ export function HomeView({
 
                   <div className="home-problem-card-footer">
                     <span className="home-problem-lang">
-                      {entry.language} · {entry.difficulty}
+                      {entry.language}
+                      {entry.round ? ` · ${entry.round}` : ` · ${entry.difficulty}`}
                     </span>
                     <div style={{ display: 'flex', alignItems: 'center', gap: 6 }}>
                       {entry.isCustom && (
@@ -334,6 +374,18 @@ export function HomeView({
                 </article>
               );
             })}
+          </div>
+        )}
+
+        {filtered.length > visibleLimit && (
+          <div style={{ display: 'flex', justifyContent: 'center', marginTop: 16 }}>
+            <button
+              type="button"
+              className="btn"
+              onClick={() => setVisibleLimit((n) => n + 48)}
+            >
+              Load more ({filtered.length - visibleLimit} remaining)
+            </button>
           </div>
         )}
       </section>

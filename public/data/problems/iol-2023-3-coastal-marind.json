@@ -1,0 +1,133 @@
+{
+  "id": "iol-2023-3-coastal-marind",
+  "title": "Coastal Marind",
+  "olympiad": "IOL",
+  "year": 2023,
+  "language": "Coastal Marind",
+  "type": "rosetta",
+  "difficulty": "Olympiad",
+  "source_url": "https://olimpicos.net/iol/#2023",
+  "round": "Individual Contest",
+  "problem_number": "3",
+  "intro": "Problem 3 (20 points). Here are some sentences in Coastal Marind and their English trans- lations:\n\nThe following verbs have a grammatical difference from the verbs above:",
+  "corpus": {
+    "sourceLabel": "Coastal Marind",
+    "targetLabel": "English / Gloss",
+    "entries": [
+      {
+        "id": "r-1",
+        "source": "1. ob-dahetok",
+        "target": "— Yousg really returned."
+      },
+      {
+        "id": "r-2",
+        "source": "2. nake-dahetok",
+        "target": "— We returned."
+      },
+      {
+        "id": "r-3",
+        "source": "3. nambat-ihwin",
+        "target": "— Aw, I cried."
+      },
+      {
+        "id": "r-4",
+        "source": "4. nambe-otab",
+        "target": "— We really chased youpl away."
+      },
+      {
+        "id": "r-5",
+        "source": "5. um-kulaɣawn",
+        "target": "— He laughed at yousg in vain."
+      },
+      {
+        "id": "r-6",
+        "source": "6. e-keseh",
+        "target": "— Youpl spat on him."
+      },
+      {
+        "id": "r-7",
+        "source": "7. ubate-huɣanab",
+        "target": "— Aw, yousg silenced us."
+      },
+      {
+        "id": "r-8",
+        "source": "8. nakum-hoɣab",
+        "target": "— I silenced youpl in vain."
+      },
+      {
+        "id": "r-9",
+        "source": "10. ebe-ɣadanawn",
+        "target": "— Youpl really left us behind."
+      },
+      {
+        "id": "r-10",
+        "source": "11. ibatum-ɣadewn",
+        "target": "— Aw, youpl left him behind in vain."
+      },
+      {
+        "id": "r-11",
+        "source": "12. a-isanab",
+        "target": "— He cut me in half."
+      },
+      {
+        "id": "r-12",
+        "source": "13. obam-eseb",
+        "target": "— Oh, yousg cut him in half !"
+      },
+      {
+        "id": "r-13",
+        "source": "14. bate-tamanab",
+        "target": "— Aw, we floated to the surface."
+      },
+      {
+        "id": "r-14",
+        "source": "15. ba-tamab",
+        "target": "— Youpl really floated to the surface."
+      },
+      {
+        "id": "r-15",
+        "source": "16. a-ɣuyaɣah",
+        "target": "— Yousg shuddered."
+      },
+      {
+        "id": "r-16",
+        "source": "17. bam-ɣuyanah",
+        "target": "— Oh, I shuddered!"
+      }
+    ]
+  },
+  "tasks": [
+    {
+      "id": "t1",
+      "label": "a",
+      "prompt": "Translate into English:                 (b) Translate into Coastal Marind:"
+    },
+    {
+      "id": "t2",
+      "label": "18",
+      "prompt": "e-ɣuyanah                              23. He floated to the surface."
+    },
+    {
+      "id": "t3",
+      "label": "19",
+      "prompt": "ba-ihwin                               24. Aw, yousg returned."
+    },
+    {
+      "id": "t4",
+      "label": "20",
+      "prompt": "nambum-kisaɣah                         25. Oh, I silenced him!"
+    },
+    {
+      "id": "t5",
+      "label": "21",
+      "prompt": "bat-ɣadawn                             26. He really chased us away."
+    },
+    {
+      "id": "t6",
+      "label": "22",
+      "prompt": "ubamum-kolewn                          27. Youpl really spat on us in vain. △ !    The Coastal Marind language belongs to the Anim family. It is spoken by approx. 8,000 people in the South Papua province of Indonesia. ɣ and y are consonants. In the Coastal Marind verb forms, a hyphen (-) is used to separate two halves of a verb that are pronounced as if they were separate words. —David Hultman (Consultant: Bruno Olsson)"
+    }
+  ],
+  "pdf_url": "https://olimpicos.net/files/iol/IOL_2023_Q1-5.pdf",
+  "solution_pdf_url": "https://olimpicos.net/files/iol/IOL_2023_S1-5.pdf"
+}

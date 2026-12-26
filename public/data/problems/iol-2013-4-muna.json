@@ -1,0 +1,118 @@
+{
+  "id": "iol-2013-4-muna",
+  "title": "Muna",
+  "olympiad": "IOL",
+  "year": 2013,
+  "language": "Muna",
+  "type": "rosetta",
+  "difficulty": "Olympiad",
+  "source_url": "https://olimpicos.net/iol/#2013",
+  "round": "Individual Contest",
+  "problem_number": "4",
+  "intro": "Individual Contest Problems\n\nProblem #4 (20 points). Here are some sentences in Muna and their English translations: The Monkey’s pupils are climbing the mountain. My house will be far. The ants’ houses are warm. His ants will eat the woman’s banana. The demon is eating my monkeys. His woman will buy the Demon’s house. The stones will be warm. The women will go to the Monkey. The pupils are returning to the houses.",
+  "corpus": {
+    "sourceLabel": "Muna",
+    "targetLabel": "Notes",
+    "entries": [
+      {
+        "id": "r-1",
+        "source": "murihino andoandoke dofoni we molo.",
+        "target": ""
+      },
+      {
+        "id": "r-2",
+        "source": "lambuku nakumodoho.",
+        "target": ""
+      },
+      {
+        "id": "r-3",
+        "source": "lambuhindo lagahi nofanaka.",
+        "target": ""
+      },
+      {
+        "id": "r-4",
+        "source": "lagahino damumaa kaleino robhine.",
+        "target": ""
+      },
+      {
+        "id": "r-5",
+        "source": "a dhini nofumaa ndokehiku.",
+        "target": ""
+      },
+      {
+        "id": "r-6",
+        "source": "robhineno naghumoli lambuno adhiadhini.",
+        "target": ""
+      },
+      {
+        "id": "r-7",
+        "source": "a kontuhi namanaka.",
+        "target": ""
+      },
+      {
+        "id": "r-8",
+        "source": "a robhinehi dakumala we andoandoke.",
+        "target": ""
+      },
+      {
+        "id": "r-9",
+        "source": "a murihi dosuli we lambuhi.",
+        "target": ""
+      },
+      {
+        "id": "r-10",
+        "source": "lagahino muriku dokodoho.",
+        "target": ""
+      },
+      {
+        "id": "r-11",
+        "source": "adhiadhini nododo molondo.",
+        "target": ""
+      }
+    ]
+  },
+  "tasks": [
+    {
+      "id": "t1",
+      "label": "a",
+      "prompt": "Translate into English:"
+    },
+    {
+      "id": "t2",
+      "label": "12",
+      "prompt": "andoandoke nogholi lagahiku."
+    },
+    {
+      "id": "t3",
+      "label": "13",
+      "prompt": "a dhinihi dasumuli we murindo robhinehi."
+    },
+    {
+      "id": "t4",
+      "label": "b",
+      "prompt": "Translate into Muna:"
+    },
+    {
+      "id": "t5",
+      "label": "14",
+      "prompt": "The Ant will climb the pupil’s stone."
+    },
+    {
+      "id": "t6",
+      "label": "15",
+      "prompt": "The ants are going to the Demon."
+    },
+    {
+      "id": "t7",
+      "label": "16",
+      "prompt": "My women’s monkeys will cut my bananas."
+    },
+    {
+      "id": "t8",
+      "label": "17",
+      "prompt": "The monkey’s mountains are far. △! The Muna language belongs to the Austronesian family. It is spoken by approx. 300 000 people in Indonesia. The underlined names belong to characters in stories.             —Ksenia Gilyarova Individual Contest Problems Problem #5 (20 points). In a series of experiments run in Carnegie Mellon University (Pittsburgh, USA) in 2010, volunteers were ﬁrst shown some English words, while activity was"
+    }
+  ],
+  "pdf_url": "https://olimpicos.net/files/iol/IOL_2013_Q1-5.pdf",
+  "solution_pdf_url": "https://olimpicos.net/files/iol/IOL_2013_S1-5.pdf"
+}

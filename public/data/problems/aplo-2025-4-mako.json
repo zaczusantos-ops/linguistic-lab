@@ -1,0 +1,138 @@
+{
+  "id": "aplo-2025-4-mako",
+  "title": "Mako",
+  "olympiad": "APLO",
+  "year": 2025,
+  "language": "Mako",
+  "type": "rosetta",
+  "difficulty": "Advanced",
+  "source_url": "https://olimpicos.net/aplo/#2025",
+  "round": "Problems",
+  "problem_number": "4",
+  "intro": "APLO 2025 (Problems) — Problem 4: Mako.\n\nOpen the Official Problem PDF above to inspect any diagrams, scripts, or full formatting.",
+  "corpus": {
+    "sourceLabel": "Mako",
+    "targetLabel": "English / Gloss",
+    "entries": [
+      {
+        "id": "r-1",
+        "source": "Problem 4 (20 points).",
+        "target": "Here are some phrases in Mako and their English translations:"
+      },
+      {
+        "id": "r-2",
+        "source": "wãpɨˀʤekʷa kʷiʤaluˀʤe — three notebooks",
+        "target": "dũhũtaha itʰihu — two daughters"
+      },
+      {
+        "id": "r-3",
+        "source": "bakʷaˀbo luwaˀbo — one guama fruit",
+        "target": "bakʷale ɨbahale — one eye"
+      },
+      {
+        "id": "r-4",
+        "source": "dobulatahi nesti ʦobu — two Nestea drinks",
+        "target": "doʔolatahi iweʔo — two bones"
+      },
+      {
+        "id": "r-5",
+        "source": "wãmedukʷa luwõ — three male chiefs",
+        "target": "bakʷɨ ̃pɨ ̃ iʦɨ ̃pɨ ̃ — one bucket handle"
+      },
+      {
+        "id": "r-6",
+        "source": "bakʷãpa dehãpa — one plate",
+        "target": "dɨdelatahi õmude — two corn kernels"
+      },
+      {
+        "id": "r-7",
+        "source": "wãpuˀdokʷa oˀdo — three buckets",
+        "target": "doˀdolatahi uku ʦaˀdo — two matchboxes"
+      },
+      {
+        "id": "r-8",
+        "source": "bakʷaˀbo ɨwariˀbo — one tail",
+        "target": "bakʷõ otidõ — one male worker"
+      },
+      {
+        "id": "r-9",
+        "source": "dowilatahi iʦowi — two canoes",
+        "target": "dopʰalatahi iʦopʰa — two ropes"
+      },
+      {
+        "id": "r-10",
+        "source": "bakʷane inene — one tongue",
+        "target": "bakʷuhu luwuhu — one female chief"
+      },
+      {
+        "id": "r-11",
+        "source": "dũhũtaha iwo ʦuhu — two female sloths",
+        "target": "wãpobukʷa gasolina ʦobu"
+      },
+      {
+        "id": "r-12",
+        "source": "bakʷowi towi — one tree",
+        "target": "— three (tanks of) petrol"
+      }
+    ]
+  },
+  "tasks": [
+    {
+      "id": "t1",
+      "label": "a",
+      "prompt": "Determine the correct correspondences:"
+    },
+    {
+      "id": "t2",
+      "label": "1",
+      "prompt": "wãmedukʷa iwo                                       A.    three lakes"
+    },
+    {
+      "id": "t3",
+      "label": "2",
+      "prompt": "wãmedukʷa bolodo ʦuhu                               B.    three washbasins"
+    },
+    {
+      "id": "t4",
+      "label": "3",
+      "prompt": "wãpɨdekʷa buberide                                  C.    three arch bridges"
+    },
+    {
+      "id": "t5",
+      "label": "4",
+      "prompt": "wãpuˀbokʷa baleˀbo                                  D.    three male sloths"
+    },
+    {
+      "id": "t6",
+      "label": "5",
+      "prompt": "wãpuˀdokʷa pãlãkaˀdo                                E.    three plantains"
+    },
+    {
+      "id": "t7",
+      "label": "6",
+      "prompt": "wãpɨ ̃pɨ ̃kʷa mɨ ̃pɨ ̃                              F.    three seje fruits"
+    },
+    {
+      "id": "t8",
+      "label": "7",
+      "prompt": "wãpobukʷa iʦobu                                     G.    three female monkeys"
+    },
+    {
+      "id": "t9",
+      "label": "b",
+      "prompt": "Translate into Mako:"
+    },
+    {
+      "id": "t10",
+      "label": "8",
+      "prompt": "one male monkey                   10.   two eyes            12.    three ropes"
+    },
+    {
+      "id": "t11",
+      "label": "9",
+      "prompt": "one bucket                        11.   two tails           13.    one female worker △ !    Mako belongs to the Sáliban family. It is spoken by approx. 2,500 people in the Venezuelan state of Amazonas. ʦ, ʤ, ˀb, ˀd, ˀʤ, pʰ, tʰ, kʷ, and ʔ are consonants. ɨ is a vowel. The mark ˜ over a vowel indicates that it is nasalised. Nestea is a brand of iced tea. A plantain is a kind of starchy banana. guama fruits                    seje fruits                   — Arul Kolla"
+    }
+  ],
+  "pdf_url": "https://olimpicos.net/files/aplo/APLO_2025_Q4.pdf",
+  "solution_pdf_url": "https://olimpicos.net/files/aplo/APLO_2025_S4.pdf"
+}

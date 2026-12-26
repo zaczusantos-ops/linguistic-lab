@@ -1,0 +1,113 @@
+{
+  "id": "uklo-2015-round-202-2-malagasy-crossnumber",
+  "title": "Malagasy Crossnumber",
+  "olympiad": "UKLO",
+  "year": 2015,
+  "language": "Malagasy Crossnumber",
+  "type": "rosetta",
+  "difficulty": "Intermediate",
+  "source_url": "https://olimpicos.net/uklo/#2015",
+  "round": "Problems",
+  "problem_number": "2",
+  "intro": "UKLO Round 2 March 2015\n\nMalagasy Crossnumber The main task is to solve a crossnumber puzzle in Malagasy, an Austronesian language and one of the official languages of Madagascar, but we must first explain what a crossnumber puzzle is, using an example from English. This type of puzzle is much like a crossword, except that each square in the grid is meant to hold a single digit rather than a single letter, and the clues are trivially easy provided you know the language. For example, if the clue for ‘one across’ is ‘Seventy-four’, you just write ‘7’ in cell 1 and ‘4’ in the next square to the right; and if ‘one down’ is ‘seventy-three’, you add ‘3’ in the cell below. But what if you don’t know the language? Here is a crossnumber puzzle with the clues written in Malagasy. You need to know that: • the clues are not given in the same order as the answers in the grid. • no answer has zero as its first digit.\n\nClues: ACROSS",
+  "corpus": {
+    "sourceLabel": "Malagasy Crossnumber",
+    "targetLabel": "English / Gloss",
+    "entries": [
+      {
+        "id": "r-1",
+        "source": "ANSWER #",
+        "target": "ANSWER"
+      },
+      {
+        "id": "r-2",
+        "source": "Dimy",
+        "target": "Efatra amby enimpolo sy telonjato sy sivy alina"
+      },
+      {
+        "id": "r-3",
+        "source": "Fito",
+        "target": "Dimy ambin’ny folo sy roanjato sy arivo sy fito alina"
+      },
+      {
+        "id": "r-4",
+        "source": "Folo",
+        "target": "Iraika amby fitopolo"
+      },
+      {
+        "id": "r-5",
+        "source": "Iray",
+        "target": "Fito amby fitopolo"
+      },
+      {
+        "id": "r-6",
+        "source": "Sivy",
+        "target": "Folo"
+      },
+      {
+        "id": "r-7",
+        "source": "Telo",
+        "target": "Fito ambin’ny folo"
+      },
+      {
+        "id": "r-8",
+        "source": "Valo",
+        "target": "Valo amby enimpolo sy sivinjato sy dimy arivo sy alina"
+      },
+      {
+        "id": "r-9",
+        "source": "ANSWER #",
+        "target": "ANSWER"
+      },
+      {
+        "id": "r-10",
+        "source": "Efatra",
+        "target": "Iraika amby valopolo sy dimanjato sy efatra arivo sy fito alina"
+      },
+      {
+        "id": "r-11",
+        "source": "Enina",
+        "target": "Sivy amby roapolo sy telonjato"
+      },
+      {
+        "id": "r-12",
+        "source": "Iray",
+        "target": "Iraika ambin’ny folo sy fitonjato sy sivy arivo sy fito alina"
+      },
+      {
+        "id": "r-13",
+        "source": "Roa",
+        "target": "Dimampolo sy zato sy fito alina"
+      },
+      {
+        "id": "r-14",
+        "source": "Telo",
+        "target": "Fito amby enimpolo sy zato sy enina arivo sy alina"
+      },
+      {
+        "id": "r-15",
+        "source": "5",
+        "target": "6"
+      },
+      {
+        "id": "r-16",
+        "source": "9",
+        "target": "10"
+      },
+      {
+        "id": "r-17",
+        "source": "digits",
+        "target": "Malagasy words"
+      }
+    ]
+  },
+  "tasks": [
+    {
+      "id": "t1",
+      "label": "1",
+      "prompt": "Solve the tasks in the Official Problem PDF and record your rules and translations here."
+    }
+  ],
+  "pdf_url": "https://olimpicos.net/files/uklo/UKLO_2015_2_Q2.pdf",
+  "solution_pdf_url": "https://olimpicos.net/files/uklo/UKLO_2015_2_S2.pdf"
+}

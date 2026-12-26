@@ -1,0 +1,162 @@
+{
+  "id": "plo-2024-3-singing-it-in-tlingit",
+  "title": "Singing it in Tlingit",
+  "olympiad": "PLO",
+  "year": 2024,
+  "language": "Tlingit",
+  "type": "rosetta",
+  "difficulty": "Advanced",
+  "source_url": "https://olimpicos.net/plo/#2024",
+  "round": "Senior",
+  "problem_number": "3",
+  "intro": "Given below are 21 phrases in Tlingit3 and their corresponding English translations in arbitrary order. Note that capitalized words in both languages are proper nouns, but not all proper nouns in Tlingit may be capitalized.4",
+  "corpus": {
+    "sourceLabel": "Tlingit",
+    "targetLabel": "English / Gloss",
+    "entries": [
+      {
+        "id": "r-1",
+        "source": "Problem 3: Singing it in Tlingit",
+        "target": "(25 marks)"
+      },
+      {
+        "id": "r-2",
+        "source": "A. lingitʼaaní",
+        "target": "i. around the outside of a house"
+      },
+      {
+        "id": "r-3",
+        "source": "B. daaká.hít",
+        "target": "ii. someone’s footprint"
+      },
+      {
+        "id": "r-4",
+        "source": "C. dáanaa sʼaatí",
+        "target": "iii. spring"
+      },
+      {
+        "id": "r-5",
+        "source": "D. dáanaa yéilaa",
+        "target": "iv. roofing paper"
+      },
+      {
+        "id": "r-6",
+        "source": "E. Gagaan Hít",
+        "target": "v. rich person"
+      },
+      {
+        "id": "r-7",
+        "source": "F. gagaan wakdáana",
+        "target": "vi. descendants of Raven"
+      },
+      {
+        "id": "r-8",
+        "source": "G. gagaan xʼus.eetí",
+        "target": "vii. sunglasses"
+      },
+      {
+        "id": "r-9",
+        "source": "H. hít sʼaatí",
+        "target": "viii. sunlight"
+      },
+      {
+        "id": "r-10",
+        "source": "I. héen xʼaká",
+        "target": "ix. clan leader"
+      },
+      {
+        "id": "r-11",
+        "source": "J. kaa sʼaatí",
+        "target": "x. Raven House"
+      },
+      {
+        "id": "r-12",
+        "source": "K. kaa xʼus.eetí",
+        "target": "xi. Milky Way"
+      },
+      {
+        "id": "r-13",
+        "source": "L. Lqlayaʼkʼ xʼus.eetí",
+        "target": "xii. Sun House"
+      },
+      {
+        "id": "r-14",
+        "source": "M. Lqlayaʼkʼ.xʼahéeni",
+        "target": "xiii. Winter Village"
+      },
+      {
+        "id": "r-15",
+        "source": "N. tàakw.àani",
+        "target": "xiv. the world"
+      },
+      {
+        "id": "r-16",
+        "source": "O. tàakw.eeti",
+        "target": "xv. envelope"
+      },
+      {
+        "id": "r-17",
+        "source": "P. hít kaxʼúxʼu",
+        "target": "xvi. Lkʼayáakʼw’s saliva"
+      },
+      {
+        "id": "r-18",
+        "source": "Q. xʼa",
+        "target": "xvii. on the mouth of the water"
+      },
+      {
+        "id": "r-19",
+        "source": "R. xʼúxʼ daakáxʼúxʼ",
+        "target": "xviii. Halloween mask"
+      },
+      {
+        "id": "r-20",
+        "source": "S. Yéil Hít",
+        "target": "xix. counterfeit money"
+      },
+      {
+        "id": "r-21",
+        "source": "T. yéil.eetí káa",
+        "target": "xx. someone’s boss"
+      },
+      {
+        "id": "r-22",
+        "source": "U. yéilaa",
+        "target": "xxi. mouth"
+      }
+    ]
+  },
+  "tasks": [
+    {
+      "id": "t1",
+      "label": "1",
+      "prompt": "Assignment 1: (15 marks) Determine the correct correspondences. Assignment 2: (2 marks) What does Lqlayaʼk! xʼus.eetí literally mean? The Tlingit language is a branch of the Na-Dene language family and is spoken by approximately 500 peo- ple in southeastern Alaska and western Canada. é, ú, í, and á are vowels; . is a glottal stop (like the sound in “uh-oh”); ! is a click consonant; x, k, and g are other consonants; and ʼ after a consonant indicates it is ejective, i.e. produced with a burst of a"
+    },
+    {
+      "id": "t2",
+      "label": "a",
+      "prompt": "waxʼahéeni, “tears”"
+    },
+    {
+      "id": "t3",
+      "label": "b",
+      "prompt": "kaa xʼa.eetí, “leftover food” Assignment 4: (4 marks) Translate into Tlingit: (a) mayor; (b) On The Water House. – Pratyush Vempati Problem 4: Wiradjuri                                                                      (20 marks) Here are some sentences in Wiradjuri5 and their corresponding English translations. inarru burai bume                    a woman beat a child bumalali nal                         strike me again"
+    },
+    {
+      "id": "t4",
+      "label": "a",
+      "prompt": "karia mirri dharalmambia"
+    },
+    {
+      "id": "t5",
+      "label": "b",
+      "prompt": "willedu inar bumalgiri"
+    },
+    {
+      "id": "t6",
+      "label": "c",
+      "prompt": "karia nal buma Wiradjuri is a language in the Pama-Nyungan family spoken by approximately 1500 people in Australia. An opossum is a nocturnal marsupial roughly the size of a house cat."
+    }
+  ],
+  "pdf_url": "https://olimpicos.net/files/plo/PLO_2024_Q3.pdf"
+}

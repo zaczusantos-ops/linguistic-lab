@@ -1,0 +1,38 @@
+{
+  "id": "naclo-2016-round-201-8-fan-fiction",
+  "title": "Fan Fiction",
+  "olympiad": "NACLO",
+  "year": 2016,
+  "language": "Fan Fiction",
+  "type": "rosetta",
+  "difficulty": "Intermediate",
+  "source_url": "https://olimpicos.net/naclo/#2016",
+  "round": "Problems",
+  "problem_number": "8",
+  "intro": "MARY SU.0 is a fan-fiction writing robot. Fan fiction is a fiction written by people using another author’s char- acters. Unfortunately, she’s not very good at what she does. MARY writes fan-fiction by reading the text of a book (or series of books) and randomly generating new sentences based on the text. Her latest effort is fan- fiction based on the Harry Potter book series. MARY SU.0 has a few different methods that she’s able to use for generating sentences. The first class of methods are called n-gram methods. The simplest of these methods is the unigram method. In the unigram method, MARY chooses each token of the sentence completely randomly from the entire vocabulary of the book she read. (A token can also be a punctuation mark.) An example of a sentence generated using this method might look like this: gave spiral the truly poisoned, Neville the shoulder Invisibility A second method is the bigram method. In this method, MARY first finds all the tokens that were used to start a sentence in the text and randomly chooses one of these to start the sentence. Then she builds the rest",
+  "corpus": {
+    "sourceLabel": "Fan Fiction",
+    "targetLabel": "English / Gloss",
+    "entries": [
+      {
+        "id": "r-1",
+        "source": "i.",
+        "target": "j."
+      },
+      {
+        "id": "r-2",
+        "source": "k.",
+        "target": "l."
+      }
+    ]
+  },
+  "tasks": [
+    {
+      "id": "t1",
+      "label": "1",
+      "prompt": "Solve the tasks in the Official Problem PDF and record your rules and translations here."
+    }
+  ],
+  "pdf_url": "https://olimpicos.net/files/naclo/NACLO_2016_1_Q8.pdf",
+  "solution_pdf_url": "https://olimpicos.net/files/naclo/NACLO_2016_1_S8.pdf"
+}

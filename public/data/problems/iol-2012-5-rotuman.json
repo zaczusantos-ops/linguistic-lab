@@ -1,0 +1,300 @@
+{
+  "id": "iol-2012-5-rotuman",
+  "title": "Rotuman",
+  "olympiad": "IOL",
+  "year": 2012,
+  "language": "Rotuman",
+  "type": "kibuzi",
+  "difficulty": "Olympiad",
+  "source_url": "https://olimpicos.net/iol/#2012",
+  "round": "Individual Contest",
+  "problem_number": "5",
+  "intro": "Individual Contest Problems\n\nProblem #5 (20 points). Here are some words and word combinations in Rotuman as well as their English translations: hül ha  . fu    to blow (of a hurricane)        poagpoga = palpala       covered with holes huli            to turn over                    puhra  . ki              to boil, to bubble up (a) Here are the Rotuman names of seven body parts as well as their English translations in arbitrary order. Determine the correct correspondences: ‘u‘u, isu, kia, leva, mafa, susu, huga breast, eye, arm/hand, hair, heart, neck, nose (b) Translate into English: tiro, poga (noun), huag lala, ha",
+  "corpus": {
+    "sourceLabel": "Rotuman",
+    "targetLabel": "Translations (Scrambled)",
+    "sourceItems": [
+      {
+        "id": "s-1",
+        "text": "‘el‘ele"
+      },
+      {
+        "id": "s-2",
+        "text": "mamasa"
+      },
+      {
+        "id": "s-3",
+        "text": "‘ele"
+      },
+      {
+        "id": "s-4",
+        "text": "ma . titi"
+      },
+      {
+        "id": "s-5",
+        "text": "‘olo"
+      },
+      {
+        "id": "s-6",
+        "text": "ma . tit mamasa"
+      },
+      {
+        "id": "s-7",
+        "text": "a‘öf fau"
+      },
+      {
+        "id": "s-8",
+        "text": "moafmofa"
+      },
+      {
+        "id": "s-9",
+        "text": "fäeag ‘u‘u"
+      },
+      {
+        "id": "s-10",
+        "text": "niu"
+      },
+      {
+        "id": "s-11",
+        "text": "fau"
+      },
+      {
+        "id": "s-12",
+        "text": "nu‘suar tiro"
+      },
+      {
+        "id": "s-13",
+        "text": "ha. fha. fu"
+      },
+      {
+        "id": "s-14",
+        "text": "nu‘sura"
+      },
+      {
+        "id": "s-15",
+        "text": "huag ‘el‘ele"
+      },
+      {
+        "id": "s-16",
+        "text": "pala"
+      },
+      {
+        "id": "s-17",
+        "text": "huag to‘a"
+      },
+      {
+        "id": "s-18",
+        "text": "piri"
+      },
+      {
+        "id": "s-19",
+        "text": "hün kia"
+      },
+      {
+        "id": "s-20",
+        "text": "pogi"
+      },
+      {
+        "id": "s-21",
+        "text": "huni"
+      },
+      {
+        "id": "s-22",
+        "text": "pulu"
+      },
+      {
+        "id": "s-23",
+        "text": ". lu"
+      },
+      {
+        "id": "s-24",
+        "text": "is susu"
+      },
+      {
+        "id": "s-25",
+        "text": "riamrima"
+      },
+      {
+        "id": "s-26",
+        "text": "lala"
+      },
+      {
+        "id": "s-27",
+        "text": "rū huga"
+      },
+      {
+        "id": "s-28",
+        "text": "maf tiro"
+      },
+      {
+        "id": "s-29",
+        "text": "to‘a"
+      },
+      {
+        "id": "s-30",
+        "text": "!"
+      }
+    ],
+    "targetItems": [
+      {
+        "id": "t-1",
+        "label": "A",
+        "text": "shallow"
+      },
+      {
+        "id": "t-2",
+        "label": "B",
+        "text": "solid"
+      },
+      {
+        "id": "t-3",
+        "label": "C",
+        "text": "to be near"
+      },
+      {
+        "id": "t-4",
+        "label": "D",
+        "text": "coldness"
+      },
+      {
+        "id": "t-5",
+        "label": "E",
+        "text": "to cut"
+      },
+      {
+        "id": "t-6",
+        "label": "F",
+        "text": "ice"
+      },
+      {
+        "id": "t-7",
+        "label": "G",
+        "text": "year’s end"
+      },
+      {
+        "id": "t-8",
+        "label": "H",
+        "text": "littered with rubbish"
+      },
+      {
+        "id": "t-9",
+        "label": "I",
+        "text": "to use sign language"
+      },
+      {
+        "id": "t-10",
+        "label": "J",
+        "text": "copra"
+      },
+      {
+        "id": "t-11",
+        "label": "K",
+        "text": "year"
+      },
+      {
+        "id": "t-12",
+        "label": "L",
+        "text": "window"
+      },
+      {
+        "id": "t-13",
+        "label": "M",
+        "text": "rocky"
+      },
+      {
+        "id": "t-14",
+        "label": "N",
+        "text": "door"
+      },
+      {
+        "id": "t-15",
+        "label": "O",
+        "text": "impatient"
+      },
+      {
+        "id": "t-16",
+        "label": "P",
+        "text": "pierce"
+      },
+      {
+        "id": "t-17",
+        "label": "Q",
+        "text": "courageous"
+      },
+      {
+        "id": "t-18",
+        "label": "R",
+        "text": "to curl"
+      },
+      {
+        "id": "t-19",
+        "label": "S",
+        "text": "base of the neck"
+      },
+      {
+        "id": "t-20",
+        "label": "T",
+        "text": "night"
+      },
+      {
+        "id": "t-21",
+        "label": "U",
+        "text": "lower end"
+      },
+      {
+        "id": "t-22",
+        "label": "V",
+        "text": "glue"
+      },
+      {
+        "id": "t-23",
+        "label": "W",
+        "text": "bracelet; to encircle"
+      },
+      {
+        "id": "t-24",
+        "label": "X",
+        "text": "nipple"
+      },
+      {
+        "id": "t-25",
+        "label": "Y",
+        "text": "shiny"
+      },
+      {
+        "id": "t-26",
+        "label": "Z",
+        "text": "deep"
+      },
+      {
+        "id": "t-27",
+        "label": "A",
+        "text": "stomach-ache"
+      },
+      {
+        "id": "t-28",
+        "label": "B",
+        "text": "spectacles"
+      },
+      {
+        "id": "t-29",
+        "label": "C",
+        "text": "hero"
+      },
+      {
+        "id": "t-30",
+        "label": "D",
+        "text": "Rotuman belongs to the Austronesian family. It is spoken by approx. 9000 people in Fiji."
+      }
+    ]
+  },
+  "tasks": [
+    {
+      "id": "t1",
+      "label": "1",
+      "prompt": "Solve the tasks in the Official Problem PDF and record your rules and translations here."
+    }
+  ],
+  "pdf_url": "https://olimpicos.net/files/iol/IOL_2012_Q1-5.pdf",
+  "solution_pdf_url": "https://olimpicos.net/files/iol/IOL_2012_S1-5.pdf"
+}

@@ -1,0 +1,36 @@
+{
+  "id": "plo-2021-3-cistercian-numerals",
+  "title": "Cistercian Numerals",
+  "olympiad": "PLO",
+  "year": 2021,
+  "language": "Cistercian Numerals",
+  "type": "numerals",
+  "difficulty": "Intermediate",
+  "source_url": "https://olimpicos.net/plo/#2021",
+  "round": "Problems",
+  "problem_number": "3",
+  "intro": "Cistercian Numerals\n\nA long time ago, hundreds of monks lived in exile, and needed to communicate with their friends on the outside. They had secret channels passing through trade routes, but there was always the risk of interception. To protect their information, they encoded their messages using a cipher. You are a friend of the community, and new to the practice of trade, so you do not properly know the cipher. You are carrying a message that needs to go across a trade route. Unfortunately, you believe there will be guards at the next crossroads, and you don’t want to be caught carrying secrets. Before crossing, you must decipher the message and memorize it in your head, destroying all evidence of such communication. Luckily, you have mostly figured out the cipher, except for the numbers. Below are some numbers that appear in the message written using the z Cistercian numerals z notation1 . (The numbers are written in no particular order.)\n\n(a)             (b)               (c)               (d)              (e)                (f)\n\n(g)             (h)               (i)               (j)              (k)                (l)\n\nYou are confident that their counterparts are the following numbers (written in ascending order):\n\n7, 13, 61, 114, 234, 250, 341, 705, 4091, 5689, 6070, 7608",
+  "corpus": {
+    "kind": "list",
+    "entries": []
+  },
+  "tasks": [
+    {
+      "id": "t1",
+      "label": "1",
+      "prompt": "Assignment 1: Your task is to match the z Cistercian numerals z with their counterparts. The medieval Cistercian numerals, or “ciphers” in nineteenth-century parlance, were developed by the Cistercian monastic order in the early thirteenth century at about the time that Arabic numerals were introduced to northwestern Europe. Assignment 2: Now back from your journey, you must relay a message from the outside to the community in exile. How would you write down today’s date (249/12/1298)"
+    },
+    {
+      "id": "t2",
+      "label": "a",
+      "prompt": "b.             c.              d.              e.              f."
+    },
+    {
+      "id": "t3",
+      "label": "g",
+      "prompt": "h.             i.            j.             k.            l.             m. – Aalok Sathe Note: Since PLO 2021 Round 1 was held as an online contest, this problem was presented in an obfuscated form, with the real facts about the language modified/omitted."
+    }
+  ],
+  "pdf_url": "https://olimpicos.net/files/plo/PLO_2021_Q3.pdf",
+  "solution_pdf_url": "https://olimpicos.net/files/plo/PLO_2021_S3.pdf"
+}

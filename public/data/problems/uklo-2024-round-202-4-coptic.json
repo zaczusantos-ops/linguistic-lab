@@ -1,0 +1,133 @@
+{
+  "id": "uklo-2024-round-202-4-coptic",
+  "title": "Coptic",
+  "olympiad": "UKLO",
+  "year": 2024,
+  "language": "Coptic",
+  "type": "rosetta",
+  "difficulty": "Intermediate",
+  "source_url": "https://olimpicos.net/uklo/#2024",
+  "round": "Problems",
+  "problem_number": "4",
+  "intro": "Problem 4. Coptic (20 marks) Coptic is the ancestral language of the Copts and the last descendant of Ancient Egyptian. It was used as a spoken language until the 18th century, but now is only used as the liturgical (religious) language of the Coptic Orthodox Church. However, the earliest Coptic writings date to before Christianisation. Below are some phrases in Coptic along with their English translations. Note that ē and ō are vowels. š = sh in ship, c = ch in chip.\n\nQ 4.3 Explain your solution.",
+  "corpus": {
+    "sourceLabel": "Coptic",
+    "targetLabel": "English / Gloss",
+    "entries": [
+      {
+        "id": "r-1",
+        "source": "hentbnooue nte petneiōt",
+        "target": "some beasts of your father"
+      },
+      {
+        "id": "r-2",
+        "source": "pmētoua nanaš",
+        "target": "the eleven oaths"
+      },
+      {
+        "id": "r-3",
+        "source": "pma nneuhiome",
+        "target": "the place of their women"
+      },
+      {
+        "id": "r-4",
+        "source": "tape noutbnē",
+        "target": "the head of a beast"
+      },
+      {
+        "id": "r-5",
+        "source": "hentme nte oueiōt",
+        "target": "some villages of a father"
+      },
+      {
+        "id": "r-6",
+        "source": "paftoou nson",
+        "target": "my four brothers"
+      },
+      {
+        "id": "r-7",
+        "source": "nesanauš",
+        "target": "her oaths"
+      },
+      {
+        "id": "r-8",
+        "source": "petnoeik snau",
+        "target": "your two loaves of bread"
+      },
+      {
+        "id": "r-9",
+        "source": "tmaau mpeftbnē snau",
+        "target": "the mother of his two beasts"
+      },
+      {
+        "id": "r-10",
+        "source": "ouhome nte teshime nnentme",
+        "target": "a cup of the woman of our villages"
+      },
+      {
+        "id": "r-11",
+        "source": "napēue ntasōne",
+        "target": "the heads of my sister"
+      },
+      {
+        "id": "r-12",
+        "source": "thafleele mpefson snau",
+        "target": "the lizard of his two brothers"
+      },
+      {
+        "id": "r-13",
+        "source": "ouhōb nte tesmaau",
+        "target": "a thing of her mother"
+      },
+      {
+        "id": "r-14",
+        "source": "ouoeik nte premao",
+        "target": "a loaf of bread of the rich man"
+      },
+      {
+        "id": "r-15",
+        "source": "netbnooue nttie nshime",
+        "target": "the beasts of the five women"
+      },
+      {
+        "id": "r-16",
+        "source": "nehbēue nouhafleele nte praše",
+        "target": "the things of a joyful lizard"
+      },
+      {
+        "id": "r-17",
+        "source": "Q 4.1 Translate into English:",
+        "target": "Q 4.2 Translate into Coptic:"
+      },
+      {
+        "id": "r-18",
+        "source": "1. peftoou mma",
+        "target": "5. the oath of some things of your thing"
+      },
+      {
+        "id": "r-19",
+        "source": "2. praše mpeutbnē",
+        "target": "6. the villages of his five mothers"
+      },
+      {
+        "id": "r-20",
+        "source": "3. phōb nteshome",
+        "target": "7. the cup of a sister of my two lizards"
+      },
+      {
+        "id": "r-21",
+        "source": "4. henanauš nte tamētoua nsōne",
+        "target": "8. some women of their joyful place"
+      }
+    ]
+  },
+  "tasks": [
+    {
+      "id": "t1",
+      "label": "1",
+      "prompt": "Solve the tasks in the Official Problem PDF and record your rules and translations here."
+    }
+  ],
+  "pdf_url": "https://olimpicos.net/files/uklo/UKLO_2024_2_Q4.pdf",
+  "solution_pdf_url": "https://olimpicos.net/files/uklo/UKLO_2024_2_S4.pdf"
+}

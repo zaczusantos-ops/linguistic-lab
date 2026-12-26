@@ -1,0 +1,138 @@
+{
+  "id": "iol-2022-3-nuuki-nng",
+  "title": "Nǀuuki (Nǁng)",
+  "olympiad": "IOL",
+  "year": 2022,
+  "language": "Nǀuuki (Nǁng)",
+  "type": "rosetta",
+  "difficulty": "Olympiad",
+  "source_url": "https://olimpicos.net/iol/#2022",
+  "round": "Individual Contest",
+  "problem_number": "3",
+  "intro": "Problem 3 (20 points). Here are some sentences in Nǀuuki and their English translations:",
+  "corpus": {
+    "sourceLabel": "Nǀuuki (Nǁng)",
+    "targetLabel": "English / Gloss",
+    "entries": [
+      {
+        "id": "r-1",
+        "source": "1. ǂoo ŋǀii ŋ",
+        "target": "— Does the man see me?"
+      },
+      {
+        "id": "r-2",
+        "source": "2. ɡǀa ǃaukea ŋ ŋǀŋ",
+        "target": "— Are yousg afraid of me?"
+      },
+      {
+        "id": "r-3",
+        "source": "3. cuu xae a ǂʔii ŋǁa",
+        "target": "— Whom do yousg think about?"
+      },
+      {
+        "id": "r-4",
+        "source": "4. u ǁãu ke ǁu ǀqhõʕo",
+        "target": "— Yourpl brother does not dance."
+      },
+      {
+        "id": "r-5",
+        "source": "5. ɟanasa xae ǂqheeke",
+        "target": "— Is it the thief who sings?"
+      },
+      {
+        "id": "r-6",
+        "source": "6. ŋǀŋ si sĩisen ŋ ǃhaeke",
+        "target": "— Will I work tomorrow?"
+      },
+      {
+        "id": "r-7",
+        "source": "7. ǂhun ke ǃaukea ŋ ɡǀi",
+        "target": "— The dog is afraid of us."
+      },
+      {
+        "id": "r-8",
+        "source": "8. na ǁu ǂʔii ŋ ɡǀa xaŋki",
+        "target": "— I do not think about yoursg mother."
+      },
+      {
+        "id": "r-9",
+        "source": "9. ɡǀi aŋki si ǀqhõʕo ŋ ɡǃari",
+        "target": "— Will our father dance in Upington?"
+      },
+      {
+        "id": "r-10",
+        "source": "10. kiɟa xae ǂoo sĩisen ŋǁa",
+        "target": "— Where does the man work?"
+      },
+      {
+        "id": "r-11",
+        "source": "11. ɡǀa ŋǀii a ŋǁŋ",
+        "target": "— Do yousg see yoursg house?"
+      },
+      {
+        "id": "r-12",
+        "source": "12. ŋǀŋ xae a ǃʔai",
+        "target": "— Is it me whom yousg call?"
+      },
+      {
+        "id": "r-13",
+        "source": "13. u kee ǀeeki ǂʔii ŋǁa",
+        "target": "— It is youpl whom the woman thinks about."
+      },
+      {
+        "id": "r-14",
+        "source": "14. a xaŋki ke kacuuʔi ŋ ɡǀa ts’aaʔa ŋ",
+        "target": "— Yoursg mother asks if yousg like me."
+      },
+      {
+        "id": "r-15",
+        "source": "15. kama ɟa xae ŋ si ŋǀii u ŋǁa",
+        "target": "— When will I see youpl ?"
+      }
+    ]
+  },
+  "tasks": [
+    {
+      "id": "t1",
+      "label": "a",
+      "prompt": "Translate into English:                (b) Translate into Nǀuuki:"
+    },
+    {
+      "id": "t2",
+      "label": "17",
+      "prompt": "na kacuuʔi ŋ ɡǀu xae ŋ ǃuu ǃʔai        23. Our mother will not call yoursg brother."
+    },
+    {
+      "id": "t3",
+      "label": "18",
+      "prompt": "na ǁu si sĩisen ŋ ɡǃari                24. It is yousg whom my dog is afraid of."
+    },
+    {
+      "id": "t4",
+      "label": "19",
+      "prompt": "ǀeeki ke ǃaukea ŋ ŋǀŋ ǂhun             25. Where will youpl sing?"
+    },
+    {
+      "id": "t5",
+      "label": "20",
+      "prompt": "ŋ kee si ǃʔai a                        26. I ask if it is our grandfather whom yousg think"
+    },
+    {
+      "id": "t6",
+      "label": "21",
+      "prompt": "cuu xae u ŋǀii                                about."
+    },
+    {
+      "id": "t7",
+      "label": "22",
+      "prompt": "cuu xae ts’aaʔa ŋ                      27. Who will dance tomorrow?"
+    },
+    {
+      "id": "t8",
+      "label": "28",
+      "prompt": "Do youpl see us? △ !     Nǀuuki (or Nǁng) belongs to the Tuu family. It is spoken in and around Upington (ɡǃari) in the Northern Cape province of South Africa. As of 2021, it has only one remaining native speaker. ã, ĩi and õʕo are vowels. ɟ, ŋ, ts’ and ʔ are consonants. ǀ, ǃ, ǁ, ǂ and the combinations ɡǀ, ɡǃ, ŋǀ, ŋǁ, ǃh, ǁh, ǂh, ǀqh, ǂqh, ǃʔ and ǂʔ denote click consonants (in particular, ŋǀ and ŋǁ are nasal clicks).                                                     —Eimear McKnight, Samuel Ah"
+    }
+  ],
+  "pdf_url": "https://olimpicos.net/files/iol/IOL_2022_Q1-5.pdf",
+  "solution_pdf_url": "https://olimpicos.net/files/iol/IOL_2022_S1-5.pdf"
+}

@@ -1,0 +1,120 @@
+{
+  "id": "naclo-2014-round-201-6-lontara",
+  "title": "Lontara",
+  "olympiad": "NACLO",
+  "year": 2014,
+  "language": "Buginese",
+  "type": "kibuzi",
+  "difficulty": "Intermediate",
+  "source_url": "https://olimpicos.net/naclo/#2014",
+  "round": "Problems",
+  "problem_number": "6",
+  "intro": "Buginese is a language of the southern region of Sulawesi, the third largest island of Indonesia. It is written using a script called Lontara. The script's name comes from the Malay word for palm, lontar. The long, thin leaves of the palm were once used to create scroll-like manuscripts. This is a passage from the epic Indonesian creation myth Sureq Galigo, written in Buginese using the Lontara script: Here is the same passage, translated into English: There is no one to call the gods Lord, or to offer praise to the underworld. Why Lord don't you have one of your children descend, and incarnate him on the earth; do not leave the world empty and the earth uninhabited. You are not a god, Lord, if there are no humans under the heavens, above the underworld, to call the gods Lord. F1. The Buginese text of the passage has been chopped up into several pieces and scrambled up. These lines are pieces of the same passage in Buginese, but written in the Latin alphabet (i.e. the alphabet used to write English) instead of the Lontara script. Your task is to unscramble them.",
+  "corpus": {
+    "sourceLabel": "Buginese",
+    "targetLabel": "Translations (Scrambled)",
+    "sourceItems": [
+      {
+        "id": "s-1",
+        "text": "YOUR NAME:"
+      },
+      {
+        "id": "s-2",
+        "text": "YOUR NAME:"
+      },
+      {
+        "id": "s-3",
+        "text": "A. ajaq naonro lobbang linoé"
+      },
+      {
+        "id": "s-4",
+        "text": "B. lé namasuaq mua na sia"
+      },
+      {
+        "id": "s-5",
+        "text": "C. makkatajangeng ri atawareng."
+      },
+      {
+        "id": "s-6",
+        "text": "D. mappaleq wali ri pérétiwi."
+      },
+      {
+        "id": "s-7",
+        "text": "E. mattampa puang lé ri batara,"
+      },
+      {
+        "id": "s-8",
+        "text": "F. mattampa puang lé ri batara."
+      },
+      {
+        "id": "s-9",
+        "text": "H. tabareq-bareq ri atawareng,"
+      },
+      {
+        "id": "s-10",
+        "text": "YOUR NAME:"
+      }
+    ],
+    "targetItems": [
+      {
+        "id": "t-1",
+        "label": "A",
+        "text": "REGISTRATION #"
+      },
+      {
+        "id": "t-2",
+        "label": "B",
+        "text": "REGISTRATION #"
+      },
+      {
+        "id": "t-3",
+        "label": "C",
+        "text": "1."
+      },
+      {
+        "id": "t-4",
+        "label": "D",
+        "text": "2."
+      },
+      {
+        "id": "t-5",
+        "label": "E",
+        "text": "3."
+      },
+      {
+        "id": "t-6",
+        "label": "F",
+        "text": "4."
+      },
+      {
+        "id": "t-7",
+        "label": "G",
+        "text": "5."
+      },
+      {
+        "id": "t-8",
+        "label": "H",
+        "text": "6."
+      },
+      {
+        "id": "t-9",
+        "label": "I",
+        "text": "8."
+      },
+      {
+        "id": "t-10",
+        "label": "J",
+        "text": "REGISTRATION #"
+      }
+    ]
+  },
+  "tasks": [
+    {
+      "id": "t1",
+      "label": "1",
+      "prompt": "Solve the tasks in the Official Problem PDF and record your rules and translations here."
+    }
+  ],
+  "pdf_url": "https://olimpicos.net/files/naclo/NACLO_2014_1_Q6.pdf",
+  "solution_pdf_url": "https://olimpicos.net/files/naclo/NACLO_2014_1_S6.pdf"
+}

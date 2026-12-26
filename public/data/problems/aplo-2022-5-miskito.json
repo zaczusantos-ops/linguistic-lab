@@ -1,0 +1,128 @@
+{
+  "id": "aplo-2022-5-miskito",
+  "title": "Miskito",
+  "olympiad": "APLO",
+  "year": 2022,
+  "language": "Miskito",
+  "type": "rosetta",
+  "difficulty": "Advanced",
+  "source_url": "https://olimpicos.net/aplo/#2022",
+  "round": "Problems",
+  "problem_number": "5",
+  "intro": "are given: → You (PL) won’t see us (1+3). → We (1+3) play. → Your (PL) horse hits the post. In 6–8, some or all possible English translations for each Miskito sentence are given: → You (PL) won’t cook the grease. → We (1+3) will look for their cow. In 9–11, some or all possible Miskito translations for each English sentence are given: → aipyutka piaki banghwisma → witin aipyutka piakisma → witin nani ini banghwras sa → inras sa",
+  "corpus": {
+    "sourceLabel": "Miskito",
+    "targetLabel": "English / Gloss",
+    "entries": [
+      {
+        "id": "r-1",
+        "source": "Problem 5 (20 points).",
+        "target": "In 1–5, all possible English translations for each Miskito sentence"
+      },
+      {
+        "id": "r-2",
+        "source": "1. ai kaiki banghwras kaisma",
+        "target": "→ You (PL) won’t see me."
+      },
+      {
+        "id": "r-3",
+        "source": "3. pulisna",
+        "target": "→ I play."
+      },
+      {
+        "id": "r-4",
+        "source": "4. yawan ini banghwaisa",
+        "target": "→ We (1+2) will cry."
+      },
+      {
+        "id": "r-5",
+        "source": "5. araskam playa prukisa",
+        "target": "→ Your (SG) horse hits the post."
+      },
+      {
+        "id": "r-6",
+        "source": "6. batana piakras",
+        "target": "→ I don’t cook the grease."
+      },
+      {
+        "id": "r-7",
+        "source": "7. yang araski wan prukisa",
+        "target": "→ My horse hits us (1+2)."
+      },
+      {
+        "id": "r-8",
+        "source": "8. aibipka pliki banghwaisna",
+        "target": "→ We (1+3) will look for his cow."
+      },
+      {
+        "id": "r-9",
+        "source": "9. You (PL) cook his snake.",
+        "target": "→ man nani aipyutka piaki banghwisma"
+      },
+      {
+        "id": "r-10",
+        "source": "10. They don’t cry.",
+        "target": "→ witin nani ini banghwras"
+      },
+      {
+        "id": "r-11",
+        "source": "12. He detests you (PL).",
+        "target": "→ mai kulkisa"
+      },
+      {
+        "id": "r-12",
+        "source": "13. We (1+3) will hit him.",
+        "target": "→ prukaisna"
+      }
+    ]
+  },
+  "tasks": [
+    {
+      "id": "t1",
+      "label": "a",
+      "prompt": "Translate into English in all possible ways:"
+    },
+    {
+      "id": "t2",
+      "label": "14",
+      "prompt": "man wanaraska piakras sma"
+    },
+    {
+      "id": "t3",
+      "label": "15",
+      "prompt": "witin aiaraska kaikaisa"
+    },
+    {
+      "id": "t4",
+      "label": "16",
+      "prompt": "pyuta kulki banghwras kaisa"
+    },
+    {
+      "id": "t5",
+      "label": "b",
+      "prompt": "For each of the sentences below write out all Miskito translations that contain the word given in brackets:"
+    },
+    {
+      "id": "t6",
+      "label": "17",
+      "prompt": "I don’t look for you (SG).                       (yang)"
+    },
+    {
+      "id": "t7",
+      "label": "18",
+      "prompt": "We (1+3) will not see them.                      (nani)"
+    },
+    {
+      "id": "t8",
+      "label": "19",
+      "prompt": "We (1+2) will detest your (PL) snake.            (man)"
+    },
+    {
+      "id": "t9",
+      "label": "20",
+      "prompt": "You (PL) hit [present tense] our (1+2) grease.   (yawan) △ !    Miskito belongs to the Misumalpan family. It is spoken by approx. 700,000 people along the eastern coasts of Honduras and Nicaragua. We (1+2) = you (PL) and I; We (1+3) = they and I; SG = singular; PL = plural. — Chih-Chun Wang, Vlad A. Neacșu (consultant: Elmor Wood) Editor-in-Chief:                                     English text: • Vlad A. Neacșu                                     • Hoju Cha"
+    }
+  ],
+  "pdf_url": "https://olimpicos.net/files/aplo/APLO_2022_Q5.pdf",
+  "solution_pdf_url": "https://olimpicos.net/files/aplo/APLO_2022_S5.pdf"
+}

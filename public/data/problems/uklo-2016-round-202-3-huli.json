@@ -1,0 +1,156 @@
+{
+  "id": "uklo-2016-round-202-3-huli",
+  "title": "Huli",
+  "olympiad": "UKLO",
+  "year": 2016,
+  "language": "Huli",
+  "type": "kibuzi",
+  "difficulty": "Intermediate",
+  "source_url": "https://olimpicos.net/uklo/#2016",
+  "round": "Problems",
+  "problem_number": "3",
+  "intro": "UKLO Round 2 March 2016\n\nHuli The Huli language is a Trans-New Guinea language spoken in Papua New Guinea. Whereas our ‘arabic’ numbers assume 10 as their base, Huli’s numerical system uses a different base from any other known language. The table shows, in random order, how Huli expresses the perfect squares (i.e. the squares of whole numbers: 12 = 1, 22 = 4, and so on) from 1-100.\n\nQ.3.1 Assign each of these Huli numbers its arabic equivalent in the answer sheet. The next table shows four consecutive numbers written in increasing order; so b = a + 1, c = b + 1, and d = c + 1.",
+  "corpus": {
+    "sourceLabel": "Huli",
+    "targetLabel": "Translations (Scrambled)",
+    "sourceItems": [
+      {
+        "id": "s-1",
+        "text": "A"
+      },
+      {
+        "id": "s-2",
+        "text": "B"
+      },
+      {
+        "id": "s-3",
+        "text": "C"
+      },
+      {
+        "id": "s-4",
+        "text": "D"
+      },
+      {
+        "id": "s-5",
+        "text": "E"
+      },
+      {
+        "id": "s-6",
+        "text": "F"
+      },
+      {
+        "id": "s-7",
+        "text": "G"
+      },
+      {
+        "id": "s-8",
+        "text": "H"
+      },
+      {
+        "id": "s-9",
+        "text": "I"
+      },
+      {
+        "id": "s-10",
+        "text": "J"
+      },
+      {
+        "id": "s-11",
+        "text": "a"
+      },
+      {
+        "id": "s-12",
+        "text": "b"
+      },
+      {
+        "id": "s-13",
+        "text": "c"
+      },
+      {
+        "id": "s-14",
+        "text": "d"
+      }
+    ],
+    "targetItems": [
+      {
+        "id": "t-1",
+        "label": "A",
+        "text": "ngui ki, ngui tebone-gonaga waragaria"
+      },
+      {
+        "id": "t-2",
+        "label": "B",
+        "text": "mbira"
+      },
+      {
+        "id": "t-3",
+        "label": "C",
+        "text": "ngui dau, ngui waragane-gonaga waragaria"
+      },
+      {
+        "id": "t-4",
+        "label": "D",
+        "text": "nguira-ni pira"
+      },
+      {
+        "id": "t-5",
+        "label": "E",
+        "text": "nguira-ni mbira"
+      },
+      {
+        "id": "t-6",
+        "label": "F",
+        "text": "dira"
+      },
+      {
+        "id": "t-7",
+        "label": "G",
+        "text": "maria"
+      },
+      {
+        "id": "t-8",
+        "label": "H",
+        "text": "ngui tebo, ngui mane-gonaga maria"
+      },
+      {
+        "id": "t-9",
+        "label": "I",
+        "text": "ngui ma, ngui dauni-gonaga maria"
+      },
+      {
+        "id": "t-10",
+        "label": "J",
+        "text": "ngui waraga, ngui kane-gonaga pira"
+      },
+      {
+        "id": "t-11",
+        "label": "K",
+        "text": "ngui ka, ngui haline-gonaga bearia"
+      },
+      {
+        "id": "t-12",
+        "label": "L",
+        "text": "ngui ka, ngui haline-gonaga hombearia"
+      },
+      {
+        "id": "t-13",
+        "label": "M",
+        "text": "ngui ka, ngui haline-gonaga haleria"
+      },
+      {
+        "id": "t-14",
+        "label": "N",
+        "text": "ngui ka, ngui haline-gonaga deria"
+      }
+    ]
+  },
+  "tasks": [
+    {
+      "id": "t1",
+      "label": "1",
+      "prompt": "Solve the tasks in the Official Problem PDF and record your rules and translations here."
+    }
+  ],
+  "pdf_url": "https://olimpicos.net/files/uklo/UKLO_2016_2_Q3.pdf",
+  "solution_pdf_url": "https://olimpicos.net/files/uklo/UKLO_2016_2_S3.pdf"
+}

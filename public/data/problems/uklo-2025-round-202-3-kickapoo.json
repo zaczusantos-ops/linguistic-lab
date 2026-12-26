@@ -1,0 +1,38 @@
+{
+  "id": "uklo-2025-round-202-3-kickapoo",
+  "title": "Kickapoo",
+  "olympiad": "UKLO",
+  "year": 2025,
+  "language": "Kickapoo",
+  "type": "rosetta",
+  "difficulty": "Intermediate",
+  "source_url": "https://olimpicos.net/uklo/#2025",
+  "round": "Problems",
+  "problem_number": "3",
+  "intro": "Problem 3. Kickapoo (20 marks) Kickapoo is an Algonquian language spoken by approx. 1,000 people in Oklahoma, USA and Coahuila, Mexico. Kickapoo whistle speech is a substitute for spoken Kickapoo using whistles. It was once used for communication during courtship in Coahuila. Below are some numbers and other words, given both in spoken and whistled Kickapoo. The English meaning is also given for interest, but is not relevant to the solution of the problem. Note: in spoken Kickapoo, mark ́ over a vowel indicates an accented syllable; θ = th in bath; two adjacent vowels are part of the same syllable. In whistled Kickapoo, o represents a mora (a “beat”) of a whistled note; the marks ́ and ` on a mora indicate high and low pitch, respectively; q indicates a silence with glottal closure between notes; h indicates a transition between notes that can be a silence without glottal closure, a volume change, articulation with friction, or a pitch glide.\n\nSpoken          Whistled        English    Spoken                Whistled              English nékoti          óqòqóò          one        nenohtáweewa          óhòqóhòòhóò           he heard him níiswi          óòhóò           two        kíaskweepieníani         (e)                he is drunk néθwihi         óhòhóò          three      áikaaθoníani          óòqòòhóhóòhóò         he is pictured níewi           óòhóò           four       nesíanaateθikwéeni       (f)                he must be awful níananwi        óóhòhóò         five       oθáaskwaanéhkweya òhóòqóóhóqòhóò            his shoes",
+  "corpus": {
+    "sourceLabel": "Kickapoo",
+    "targetLabel": "English / Gloss",
+    "entries": [
+      {
+        "id": "r-1",
+        "source": "nekotwáasika óqóqóóhòqóò six",
+        "target": "nemiináaki"
+      },
+      {
+        "id": "r-2",
+        "source": "óhóóhóòqóò",
+        "target": "I gave it to them"
+      }
+    ]
+  },
+  "tasks": [
+    {
+      "id": "t1",
+      "label": "1",
+      "prompt": "Solve the tasks in the Official Problem PDF and record your rules and translations here."
+    }
+  ],
+  "pdf_url": "https://olimpicos.net/files/uklo/UKLO_2025_2_Q3.pdf",
+  "solution_pdf_url": "https://olimpicos.net/files/uklo/UKLO_2025_2_S3.pdf"
+}

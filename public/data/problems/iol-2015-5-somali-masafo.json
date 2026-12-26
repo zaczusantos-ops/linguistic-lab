@@ -1,0 +1,153 @@
+{
+  "id": "iol-2015-5-somali-masafo",
+  "title": "Somali Masafo",
+  "olympiad": "IOL",
+  "year": 2015,
+  "language": "Somali Masafo",
+  "type": "rosetta",
+  "difficulty": "Olympiad",
+  "source_url": "https://olimpicos.net/iol/#2015",
+  "round": "Individual Contest",
+  "problem_number": "5",
+  "intro": "Problem 5 (20 points). Here are 25 half-lines of Somali poetry written in a metre known as masafo: To help you understand the structure of masafo, here are 10 half-lines which were construc- ted from genuine masafo half-lines by random rearrangement of words within the half-line. Some of them might conform to the rules of the versiﬁcation, but the majority do not: (a) Describe the structure of a masafo half-line. (b) Here are 10 more masafo half-lines. Five of them are genuine, and ﬁve are obtained by random rearrangement. Which is which? —Alexander Piperski Editors: Bozhidar Bozhanov (editor-in-chief), Qitong Cao, Ivan Derzhanski (technical editor), Hugh Dobbs, Dmitry Gerasimov, Ksenia Gilyarova, Stanislav Gurevich, Gabrijela Hladnik, Boris Iomdin, Bruno L’Astorina, Jae Kyu Lee,",
+  "corpus": {
+    "sourceLabel": "Somali Masafo",
+    "targetLabel": "English / Gloss",
+    "entries": [
+      {
+        "id": "r-1",
+        "source": "1.",
+        "target": "ogaadeen ha ii dirin"
+      },
+      {
+        "id": "r-2",
+        "source": "14.",
+        "target": "daliilkii ku siiyaye"
+      },
+      {
+        "id": "r-3",
+        "source": "2.",
+        "target": "duul haad amxaaraa"
+      },
+      {
+        "id": "r-4",
+        "source": "15.",
+        "target": "miyaad iigu duurxuli"
+      },
+      {
+        "id": "r-5",
+        "source": "3.",
+        "target": "kaa dooni maayee"
+      },
+      {
+        "id": "r-6",
+        "source": "16.",
+        "target": "dorraad adigu kama dhigin"
+      },
+      {
+        "id": "r-7",
+        "source": "4.",
+        "target": "amba waa ku daba geli"
+      },
+      {
+        "id": "r-8",
+        "source": "17.",
+        "target": "ma deldelin raggoodii"
+      },
+      {
+        "id": "r-9",
+        "source": "5.",
+        "target": "dakanka iyo qaankee"
+      },
+      {
+        "id": "r-10",
+        "source": "18.",
+        "target": "deelqaadkan aad tiri"
+      },
+      {
+        "id": "r-11",
+        "source": "6.",
+        "target": "anaa been dabaadee"
+      },
+      {
+        "id": "r-12",
+        "source": "19.",
+        "target": "diigaanyo ciidana"
+      },
+      {
+        "id": "r-13",
+        "source": "7.",
+        "target": "galbeed uga dareershaan"
+      },
+      {
+        "id": "r-14",
+        "source": "20.",
+        "target": "wax ma kala dillaallaa"
+      },
+      {
+        "id": "r-15",
+        "source": "8.",
+        "target": "dalkaad adigu joogtiyo"
+      },
+      {
+        "id": "r-16",
+        "source": "21.",
+        "target": "duunyada ka qaadoo"
+      },
+      {
+        "id": "r-17",
+        "source": "9.",
+        "target": "dar alliyo heshiis iyo"
+      },
+      {
+        "id": "r-18",
+        "source": "22.",
+        "target": "diinkiyo dugaaggiyo"
+      },
+      {
+        "id": "r-19",
+        "source": "10.",
+        "target": "mase waa dayoobeen"
+      },
+      {
+        "id": "r-20",
+        "source": "23.",
+        "target": "dildillaaca waaberi"
+      },
+      {
+        "id": "r-21",
+        "source": "11.",
+        "target": "dacalkaaga kuma shuban"
+      },
+      {
+        "id": "r-22",
+        "source": "24.",
+        "target": "dibnahaaga kama qiran"
+      },
+      {
+        "id": "r-23",
+        "source": "12.",
+        "target": "miyaan duudsiyaayaa"
+      },
+      {
+        "id": "r-24",
+        "source": "25.",
+        "target": "hobyo wixii ka soo degey"
+      },
+      {
+        "id": "r-25",
+        "source": "13.",
+        "target": "doodaye maxaad oran"
+      }
+    ]
+  },
+  "tasks": [
+    {
+      "id": "t1",
+      "label": "1",
+      "prompt": "Solve the tasks in the Official Problem PDF and record your rules and translations here."
+    }
+  ],
+  "pdf_url": "https://olimpicos.net/files/iol/IOL_2015_Q1-5.pdf",
+  "solution_pdf_url": "https://olimpicos.net/files/iol/IOL_2015_S1-5.pdf"
+}

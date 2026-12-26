@@ -1,0 +1,27 @@
+{
+  "id": "iol-2012-6-lao",
+  "title": "Lao",
+  "olympiad": "IOL",
+  "year": 2012,
+  "language": "Lao",
+  "type": "rosetta",
+  "difficulty": "Olympiad",
+  "source_url": "https://olimpicos.net/iol/#2012",
+  "round": "Team Contest",
+  "problem_number": "6",
+  "intro": "Ljubljana (Slovenia), 30 July – 3 August 2012 Team Contest Problem\n\nHere are the names of 57 countries in Lao:\n\n(a) Identify the countries.\n\n(b) Make a guess as to the pronunciation of the Lao names of the countries. —Boris Iomdin",
+  "corpus": {
+    "sourceLabel": "Lao",
+    "targetLabel": "English / Notes",
+    "entries": []
+  },
+  "tasks": [
+    {
+      "id": "t1",
+      "label": "1",
+      "prompt": "Solve the tasks in the Official Problem PDF and record your rules and translations here."
+    }
+  ],
+  "pdf_url": "https://olimpicos.net/files/iol/IOL_2012_Q6.pdf",
+  "solution_pdf_url": "https://olimpicos.net/files/iol/IOL_2012_S6.pdf"
+}

@@ -1,0 +1,118 @@
+{
+  "id": "hklo-2022-3-arabic-dialects",
+  "title": "Arabic Dialects",
+  "olympiad": "HKLO",
+  "year": 2022,
+  "language": "Arabic Dialects",
+  "type": "rosetta",
+  "difficulty": "Intermediate",
+  "source_url": "https://olimpicos.net/hklo/#2022",
+  "round": "Problems",
+  "problem_number": "3",
+  "intro": "Problem 3 (25 points). Here are some words written in Arabic and transcribed in different Arabic dialects in the Arabizi system, together with their English translation: Arabic script   N. Levantine    Sudanese     Tunisian    Moroccan     Translation ‫ضباب‬            9’abaab      9’abaab                    9’bab          fog ‫ريشة‬            reeche                     reecha       richa        feather ‫خاف‬                 7’aaf      7’aaf        7’aaf        7’af        to fear ‫شم‬                 cham       $am         cham                      to smell ‫ثﻼثة‬            talaate       talaata     thlaatha       tlata        three ‫قديم‬            2adeem        gadeem       8deem        8dim           old ‫قليل‬                2aleel     galeel                    8lil          few ‫قمر‬            2amar         gamar                      8mr          moon ‫بصق‬                 ba9a2      basag        b9a8         b98         to spit",
+  "corpus": {
+    "sourceLabel": "Arabic Dialects",
+    "targetLabel": "English / Gloss",
+    "entries": [
+      {
+        "id": "r-1",
+        "source": "‫صغير‬",
+        "target": "93’eer"
+      },
+      {
+        "id": "r-2",
+        "source": "93’ir",
+        "target": "small"
+      },
+      {
+        "id": "r-3",
+        "source": "‫جناح‬",
+        "target": "ganaa7"
+      },
+      {
+        "id": "r-4",
+        "source": "jnaa7",
+        "target": "wing"
+      },
+      {
+        "id": "r-5",
+        "source": "‫قتل‬",
+        "target": "2atal"
+      },
+      {
+        "id": "r-6",
+        "source": "8tal",
+        "target": "to kill"
+      },
+      {
+        "id": "r-7",
+        "source": "‫هذا‬",
+        "target": "hatha"
+      },
+      {
+        "id": "r-8",
+        "source": "hda",
+        "target": "this"
+      },
+      {
+        "id": "r-9",
+        "source": "‫خيط‬",
+        "target": "7’aya6"
+      },
+      {
+        "id": "r-10",
+        "source": "7’y6",
+        "target": "to sew"
+      },
+      {
+        "id": "r-11",
+        "source": "‫دودة‬",
+        "target": "(2)"
+      },
+      {
+        "id": "r-12",
+        "source": "(3)",
+        "target": "worm"
+      },
+      {
+        "id": "r-13",
+        "source": "‫نفخ‬",
+        "target": "nafa7’"
+      },
+      {
+        "id": "r-14",
+        "source": "(6)",
+        "target": "to blow"
+      },
+      {
+        "id": "r-15",
+        "source": "‫طريق‬",
+        "target": "(7)"
+      },
+      {
+        "id": "r-16",
+        "source": "(8)",
+        "target": "road"
+      },
+      {
+        "id": "r-17",
+        "source": "‫قصير‬",
+        "target": "(13)"
+      },
+      {
+        "id": "r-18",
+        "source": "(14)",
+        "target": "short"
+      }
+    ]
+  },
+  "tasks": [
+    {
+      "id": "t1",
+      "label": "a",
+      "prompt": "Fill in the blanks. △ !    The Arabic chat alphabet (Arabizi) is an informal Romanization method commonly used on social media for various colloquial varieties of Arabic. Arabic is a Semitic language spoken by approx. 520 million speakers, with various varieties such as Northern Levantine (spoken in Syria and Lebanon), Sudanese (Sudan), Tunisian (Tunisia), and Moroccan (Morocco). —Tung-Le Pan"
+    }
+  ],
+  "pdf_url": "https://olimpicos.net/files/hklo/HKLO_2022_Q3.pdf",
+  "solution_pdf_url": "https://olimpicos.net/files/hklo/HKLO_2022_S3.pdf"
+}

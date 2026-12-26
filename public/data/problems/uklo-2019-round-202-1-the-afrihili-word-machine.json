@@ -1,0 +1,248 @@
+{
+  "id": "uklo-2019-round-202-1-the-afrihili-word-machine",
+  "title": "The Afrihili word machine",
+  "olympiad": "UKLO",
+  "year": 2019,
+  "language": "Afrihili",
+  "type": "rosetta",
+  "difficulty": "Intermediate",
+  "source_url": "https://olimpicos.net/uklo/#2019",
+  "round": "Problems",
+  "problem_number": "1",
+  "intro": "The UK Linguistics Olympiad 2019 Round 2\n\nProblem 1. The Afrihili word machine (10 marks) In 1967, a Ghanaian engineer named Kumi Attobrah decided to create a Pan-African language with regular grammatical rules; he called his language Afrihili. As with the earlier Esperanto language, Attobrah decided to solve the problem of a large vocabulary by developing a series of suffixes and other alterations to change the meaning of a limited number of “basic” words. Below are some words in Afrihili with their English translations:\n\nQ.1.1. Supply the missing items (a. to j.) in your answer sheet. Q.1.2. Below are three more Afrihili words and three possible translations for each. In your answer",
+  "corpus": {
+    "sourceLabel": "Afrihili",
+    "targetLabel": "English / Gloss",
+    "entries": [
+      {
+        "id": "r-1",
+        "source": "aturesine",
+        "target": "bouquet"
+      },
+      {
+        "id": "r-2",
+        "source": "ilengi",
+        "target": "horses"
+      },
+      {
+        "id": "r-3",
+        "source": "amkate",
+        "target": "bread"
+      },
+      {
+        "id": "r-4",
+        "source": "amukamo",
+        "target": "kingdom"
+      },
+      {
+        "id": "r-5",
+        "source": "omola",
+        "target": "child"
+      },
+      {
+        "id": "r-6",
+        "source": "afidi",
+        "target": "machine"
+      },
+      {
+        "id": "r-7",
+        "source": "amola",
+        "target": "children"
+      },
+      {
+        "id": "r-8",
+        "source": "omuntu",
+        "target": "man"
+      },
+      {
+        "id": "r-9",
+        "source": "isabamatu",
+        "target": "cobbler/shoemaker"
+      },
+      {
+        "id": "r-10",
+        "source": "akalini",
+        "target": "pen"
+      },
+      {
+        "id": "r-11",
+        "source": "enti",
+        "target": "date tree"
+      },
+      {
+        "id": "r-12",
+        "source": "ikalini",
+        "target": "pens"
+      },
+      {
+        "id": "r-13",
+        "source": "amadu",
+        "target": "dentist"
+      },
+      {
+        "id": "r-14",
+        "source": "ijamura",
+        "target": "president"
+      },
+      {
+        "id": "r-15",
+        "source": "oluganda",
+        "target": "dialect"
+      },
+      {
+        "id": "r-16",
+        "source": "eshuli",
+        "target": "head teacher"
+      },
+      {
+        "id": "r-17",
+        "source": "omuntundu",
+        "target": "dwarf"
+      },
+      {
+        "id": "r-18",
+        "source": "ajamuri",
+        "target": "republic"
+      },
+      {
+        "id": "r-19",
+        "source": "emelisini",
+        "target": "fleet"
+      },
+      {
+        "id": "r-20",
+        "source": "uruzi",
+        "target": "river"
+      },
+      {
+        "id": "r-21",
+        "source": "eture",
+        "target": "flowers"
+      },
+      {
+        "id": "r-22",
+        "source": "ishule",
+        "target": "school"
+      },
+      {
+        "id": "r-23",
+        "source": "omukazi",
+        "target": "girl"
+      },
+      {
+        "id": "r-24",
+        "source": "emeli",
+        "target": "ship"
+      },
+      {
+        "id": "r-25",
+        "source": "imukazi",
+        "target": "girls"
+      },
+      {
+        "id": "r-26",
+        "source": "uruzindi",
+        "target": "stream"
+      },
+      {
+        "id": "r-27",
+        "source": "olengi",
+        "target": "horse"
+      },
+      {
+        "id": "r-28",
+        "source": "adu",
+        "target": "tooth"
+      },
+      {
+        "id": "r-29",
+        "source": "a.",
+        "target": "machinist"
+      },
+      {
+        "id": "r-30",
+        "source": "ajamura",
+        "target": "b."
+      },
+      {
+        "id": "r-31",
+        "source": "c.",
+        "target": "ships"
+      },
+      {
+        "id": "r-32",
+        "source": "d.",
+        "target": "flower"
+      },
+      {
+        "id": "r-33",
+        "source": "amkamate",
+        "target": "e."
+      },
+      {
+        "id": "r-34",
+        "source": "f.",
+        "target": "group of girls"
+      },
+      {
+        "id": "r-35",
+        "source": "g.",
+        "target": "pony"
+      },
+      {
+        "id": "r-36",
+        "source": "oluga",
+        "target": "h."
+      },
+      {
+        "id": "r-37",
+        "source": "I.",
+        "target": "shoe"
+      },
+      {
+        "id": "r-38",
+        "source": "j.",
+        "target": "king"
+      },
+      {
+        "id": "r-39",
+        "source": "1. imulenzi",
+        "target": "(a) fruit"
+      },
+      {
+        "id": "r-40",
+        "source": "(b) boys",
+        "target": "(c) bridge"
+      },
+      {
+        "id": "r-41",
+        "source": "2. aposino",
+        "target": "(a) baggage"
+      },
+      {
+        "id": "r-42",
+        "source": "(b) classroom",
+        "target": "(c) parent"
+      },
+      {
+        "id": "r-43",
+        "source": "3. iwelemase",
+        "target": "(a) book"
+      },
+      {
+        "id": "r-44",
+        "source": "(b) library",
+        "target": "(c) librarian"
+      }
+    ]
+  },
+  "tasks": [
+    {
+      "id": "t1",
+      "label": "1",
+      "prompt": "Solve the tasks in the Official Problem PDF and record your rules and translations here."
+    }
+  ],
+  "pdf_url": "https://olimpicos.net/files/uklo/UKLO_2019_2_Q1.pdf",
+  "solution_pdf_url": "https://olimpicos.net/files/uklo/UKLO_2019_2_S1.pdf"
+}

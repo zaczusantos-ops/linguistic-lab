@@ -1,0 +1,35 @@
+{
+  "id": "hklo-2022-4-lutos",
+  "title": "Lutos",
+  "olympiad": "HKLO",
+  "year": 2022,
+  "language": "Lutos",
+  "type": "numerals",
+  "difficulty": "Intermediate",
+  "source_url": "https://olimpicos.net/hklo/#2022",
+  "round": "Problems",
+  "problem_number": "4",
+  "intro": "Problem 4 (25 points). Here are all the positive multiples of 9 smaller than 100 written out in Lutos, in random order:\n\n(a) Make the correct correspondences. (b) Write the following equations with numbers: (c) Write in Lutos: 16, 20, 39, 46, 100, 363, 477, 800. △ It is spoken by approx. 19,000 people in the Central African Republic and Chad. b’, d’, and ᵐb are consonants; ɛ is a vowel. The language has two tones, but they were not considered in this problem for the sake of simplicity. —Vlad A. Neacșu",
+  "corpus": {
+    "kind": "equations",
+    "entries": [
+      {
+        "id": "n-1",
+        "expression": "(1)                        ᵐbakad’ɛ × unda d’oi zo mi = ᵐbambo zio"
+      },
+      {
+        "id": "n-2",
+        "expression": "(2) unda so zo d’oi + unda muta zo b’u zo kal b’u = ᵐbambo d’oi zo unda muta"
+      }
+    ]
+  },
+  "tasks": [
+    {
+      "id": "t1",
+      "label": "1",
+      "prompt": "Solve the tasks in the Official Problem PDF and record your rules and translations here."
+    }
+  ],
+  "pdf_url": "https://olimpicos.net/files/hklo/HKLO_2022_Q4.pdf",
+  "solution_pdf_url": "https://olimpicos.net/files/hklo/HKLO_2022_S4.pdf"
+}

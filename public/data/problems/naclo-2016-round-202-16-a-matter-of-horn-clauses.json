@@ -1,0 +1,63 @@
+{
+  "id": "naclo-2016-round-202-16-a-matter-of-horn-clauses",
+  "title": "A matter of Horn clauses",
+  "olympiad": "NACLO",
+  "year": 2016,
+  "language": "A matter of Horn clauses",
+  "type": "rosetta",
+  "difficulty": "Intermediate",
+  "source_url": "https://olimpicos.net/naclo/#2016",
+  "round": "Problems",
+  "problem_number": "16",
+  "intro": "A Horn clause, named for logician Alfred Horn, is a notation used in mathematics and in logic programs such as Prolog. Horn clauses offer a flexible way to write the rules of grammar for a language. This problem will introduce you to Horn clause notation and ask you to use the notation to describe English and Swiss German. Let's start with English, since you already know it. To capture a simple fragment of English, we might say that a sentence consists of a noun followed by a verb. If we write S to mean sentence, N to mean noun, and V to mean verb, the following Horn clause captures this intuition: S(xy) :- N(x), V(y). This rule says that if we have a noun x and a verb y, we can make a sentence by putting x and y together in that order. Horn clauses with the ‘:-’ symbol are called rules, and they tell us how to derive the thing on the left side of the ‘:-’ from the things on the right side of the ‘:-’. Note that the labels S, N, and V don't affect how the rule behaves; they are simply chosen to help us remember what we're representing. However, so far we haven't given ourselves any nouns or verbs, so we can't make a sentence. The following",
+  "corpus": {
+    "sourceLabel": "A matter of Horn clauses",
+    "targetLabel": "English / Gloss",
+    "entries": [
+      {
+        "id": "r-1",
+        "source": "N(Mary).",
+        "target": "N(John)."
+      },
+      {
+        "id": "r-2",
+        "source": "V(eats).",
+        "target": "V(sleeps)."
+      },
+      {
+        "id": "r-3",
+        "source": "S(Mary eats).",
+        "target": "S(Mary sleeps)."
+      },
+      {
+        "id": "r-4",
+        "source": "S(John sleeps).",
+        "target": "S(John eats)."
+      },
+      {
+        "id": "r-5",
+        "source": "S(xy) :- Nsg(x), Vsg(Y).",
+        "target": "S(xy) :- Npl(x), Vpl(Y)."
+      },
+      {
+        "id": "r-6",
+        "source": "Nsg(Mary).",
+        "target": "Npl(dogs)."
+      },
+      {
+        "id": "r-7",
+        "source": "Vsg(sleeps).",
+        "target": "Vpl(sleep)."
+      }
+    ]
+  },
+  "tasks": [
+    {
+      "id": "t1",
+      "label": "1",
+      "prompt": "Solve the tasks in the Official Problem PDF and record your rules and translations here."
+    }
+  ],
+  "pdf_url": "https://olimpicos.net/files/naclo/NACLO_2016_2_Q16.pdf",
+  "solution_pdf_url": "https://olimpicos.net/files/naclo/NACLO_2016_2_S16.pdf"
+}

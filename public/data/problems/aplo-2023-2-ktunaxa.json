@@ -1,0 +1,165 @@
+{
+  "id": "aplo-2023-2-ktunaxa",
+  "title": "Ktunaxa",
+  "olympiad": "APLO",
+  "year": 2023,
+  "language": "Ktunaxa",
+  "type": "phonology",
+  "difficulty": "Advanced",
+  "source_url": "https://olimpicos.net/aplo/#2023",
+  "round": "Problems",
+  "problem_number": "2",
+  "intro": "Problem 2 (20 points). Here are some words and phrases in Ktunaxa and their English translations in random order:\n\nYou may ignore the prefix ʔa·k and its variants ʔa· and ʔa·q in this problem. Its exact function is not yet understood, but it is known that it does not contribute to the word meaning. You will not be graded on whether you include or omit the ʔa·, ʔa·k, or ʔa·q prefix. (!) No additional explanation besides the answers is required, nor will be marked.",
+  "corpus": {
+    "formALabel": "Form A",
+    "formBLabel": "Form B",
+    "entries": [
+      {
+        "id": "p-1",
+        "formA": "ʔa·kǂu",
+        "formB": "a.",
+        "gloss": "young white-tailed deer"
+      },
+      {
+        "id": "p-2",
+        "formA": "ʔa·kǂaḿnam",
+        "formB": "b.",
+        "gloss": "bone"
+      },
+      {
+        "id": "p-3",
+        "formA": "ʔa·kiǂmiyit",
+        "formB": "c.",
+        "gloss": "bad weather"
+      },
+      {
+        "id": "p-4",
+        "formA": "ʔa·kiǂwi·nam",
+        "formB": "d.",
+        "gloss": "snow"
+      },
+      {
+        "id": "p-5",
+        "formA": "ʔa·knuqǂuǂaḿ",
+        "formB": "e.",
+        "gloss": "it is angry again"
+      },
+      {
+        "id": "p-6",
+        "formA": "ʔa·kwum",
+        "formB": "f.",
+        "gloss": "Little Strong Belly"
+      },
+      {
+        "id": "p-7",
+        "formA": "ʔa·qǂa",
+        "formB": "g.",
+        "gloss": "someone's heart"
+      },
+      {
+        "id": "p-8",
+        "formA": "ʔa·qatnananam",
+        "formB": "h.",
+        "gloss": "stomach"
+      },
+      {
+        "id": "p-9",
+        "formA": "¢maḱwumnana",
+        "formB": "i.",
+        "gloss": "inside (noun)"
+      },
+      {
+        "id": "p-10",
+        "formA": "ǂa sukiǂmiyitni",
+        "formB": "j.",
+        "gloss": "it is blind"
+      },
+      {
+        "id": "p-11",
+        "formA": "ǂa saniǂwi·ni",
+        "formB": "k.",
+        "gloss": "Piegans"
+      },
+      {
+        "id": "p-12",
+        "formA": "ǂitǂiǂni",
+        "formB": "l.",
+        "gloss": "American eagle"
+      },
+      {
+        "id": "p-13",
+        "formA": "kamnuqǂuqatnana",
+        "formB": "m.",
+        "gloss": "someone's short tail"
+      },
+      {
+        "id": "p-14",
+        "formA": "maḱ",
+        "formB": "n.",
+        "gloss": "it is sunny again"
+      },
+      {
+        "id": "p-15",
+        "formA": "maḱnana",
+        "formB": "o.",
+        "gloss": "someone's head"
+      },
+      {
+        "id": "p-16",
+        "formA": "sanǂa",
+        "formB": "p.",
+        "gloss": "token (for a game)"
+      },
+      {
+        "id": "p-17",
+        "formA": "saniǂmiyit",
+        "formB": "q.",
+        "gloss": "sky"
+      }
+    ]
+  },
+  "tasks": [
+    {
+      "id": "t1",
+      "label": "a",
+      "prompt": "Determine the correct correspondences, given that ǂit¢maḱqa·ni means it is weak."
+    },
+    {
+      "id": "t2",
+      "label": "b",
+      "prompt": "What are the two meanings of ǂa?"
+    },
+    {
+      "id": "t3",
+      "label": "c",
+      "prompt": "Translate literally into English:"
+    },
+    {
+      "id": "t4",
+      "label": "18",
+      "prompt": "ʔa·qatwumǂa       dress (noun)         19.   ǂaǂitǂu spring season"
+    },
+    {
+      "id": "t5",
+      "label": "d",
+      "prompt": "Translate into English:"
+    },
+    {
+      "id": "t6",
+      "label": "20",
+      "prompt": "ǂitqatni                               21.   ʔa·kiǂwi·nana (continued on next page)"
+    },
+    {
+      "id": "t7",
+      "label": "e",
+      "prompt": "Translate into Ktunaxa:"
+    },
+    {
+      "id": "t8",
+      "label": "22",
+      "prompt": "someone’s good stomach                 23.   eye △ !    Ktunaxa is a Native American language isolate spoken by fewer than 100 people in Idaho and Montana, USA, and British Columbia, Canada. ʔ, ǂ, ¢, ḱ and ḿ are consonants. The mark · prolongs the preceding vowel. The American eagle is a large native bird of prey with white feathers on its head and brown feathers on its body. Little Strong Belly is a person’s name. The Piegans are an enemy tribe that"
+    }
+  ],
+  "pdf_url": "https://olimpicos.net/files/aplo/APLO_2023_Q2.pdf",
+  "solution_pdf_url": "https://olimpicos.net/files/aplo/APLO_2023_S2.pdf"
+}

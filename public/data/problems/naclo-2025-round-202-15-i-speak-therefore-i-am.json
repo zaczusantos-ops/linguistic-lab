@@ -1,0 +1,173 @@
+{
+  "id": "naclo-2025-round-202-15-i-speak-therefore-i-am",
+  "title": "I Speak, Therefore I Am",
+  "olympiad": "NACLO",
+  "year": 2025,
+  "language": "I Speak, Therefore I Am",
+  "type": "rosetta",
+  "difficulty": "Intermediate",
+  "source_url": "https://olimpicos.net/naclo/#2025",
+  "round": "Problems",
+  "problem_number": "15",
+  "intro": "Along the Vaupés River in Brazil and Colombia today are 17 indigenous groups whose languages belong to the Eastern Tukanoan language family, including Kotiria, Tukano, and Tuyuka. The exception is Tariana, which is part of the Arawakan language family. There are around 30,000 people belonging to these groups, but less than half still speak their ethnic language. In this problem, all speakers will only speak their ethnic language. The Vaupés groups are patrilineal, so a child’s native language is their father’s native language, which thereby becomes known as their patrilect. Their mother’s native language becomes their matrilect. Furthermore, the majority of the Vaupés groups practice a marriage system known as exogamy, whereby marriages occur between individuals who speak different patrilects. You are given a family tree showing the patrilect and matrilect of some family members and their relationship to each other. Triangles represent males, and circles represent females. A horizontal line between two people represents marriage, and a vertical line represents offspring. For example, Mateus and",
+  "corpus": {
+    "sourceLabel": "I Speak, Therefore I Am",
+    "targetLabel": "English / Gloss",
+    "entries": [
+      {
+        "id": "r-1",
+        "source": "Speaker",
+        "target": "Language"
+      },
+      {
+        "id": "r-2",
+        "source": "Statement",
+        "target": "English Translation"
+      },
+      {
+        "id": "r-3",
+        "source": "Patricia",
+        "target": "Tuyuka"
+      },
+      {
+        "id": "r-4",
+        "source": "Yʉʉ Docapúaraye wedea",
+        "target": "I speak Tuyuka"
+      },
+      {
+        "id": "r-5",
+        "source": "Aldine",
+        "target": "Tukano"
+      },
+      {
+        "id": "r-6",
+        "source": "Yɨ’î pako Akotí yee uumí",
+        "target": "My mom speaks Kotiria"
+      },
+      {
+        "id": "r-7",
+        "source": "Agostinho",
+        "target": "Kotiria"
+      },
+      {
+        "id": "r-8",
+        "source": "Yʉ Phaana thʉ’oeraha",
+        "target": "I do not understand Tariana"
+      },
+      {
+        "id": "r-9",
+        "source": "Emilia",
+        "target": "Kotiria"
+      },
+      {
+        "id": "r-10",
+        "source": "Yʉ phukoro Dahsea thʉ’oerara",
+        "target": "My dad does not understand Tukano"
+      },
+      {
+        "id": "r-11",
+        "source": "(1)",
+        "target": "(2)"
+      },
+      {
+        "id": "r-12",
+        "source": "(3)",
+        "target": "(4)"
+      },
+      {
+        "id": "r-13",
+        "source": "Kotiria, Tariana, Tukano, or Tuyuka",
+        "target": "English"
+      },
+      {
+        "id": "r-14",
+        "source": "A.",
+        "target": "Yʉ phʉkoro Dahseakoro hira"
+      },
+      {
+        "id": "r-15",
+        "source": "i.",
+        "target": "I speak Kotiria"
+      },
+      {
+        "id": "r-16",
+        "source": "B.",
+        "target": "Nohá Taliá yarupe nu-tsaápeni-noka"
+      },
+      {
+        "id": "r-17",
+        "source": "ii.",
+        "target": "I speak Tariana"
+      },
+      {
+        "id": "r-18",
+        "source": "C.",
+        "target": "Yɨ’î pako Di’î yee uumí"
+      },
+      {
+        "id": "r-19",
+        "source": "iii.",
+        "target": "I speak Tukano"
+      },
+      {
+        "id": "r-20",
+        "source": "D.",
+        "target": "Yʉ Kotiriakoro hiha"
+      },
+      {
+        "id": "r-21",
+        "source": "iv.",
+        "target": "I understand Tuyuka"
+      },
+      {
+        "id": "r-22",
+        "source": "E.",
+        "target": "Yʉ Tuyuka thʉ’oha"
+      },
+      {
+        "id": "r-23",
+        "source": "v.",
+        "target": "My mom speaks Kotiria"
+      },
+      {
+        "id": "r-24",
+        "source": "F.",
+        "target": "Yɨ’î Ye’pâ-masa yee uúku͂"
+      },
+      {
+        "id": "r-25",
+        "source": "vi.",
+        "target": "My mom speaks Tukano"
+      },
+      {
+        "id": "r-26",
+        "source": "G.",
+        "target": "Nohádoa Panumápe yarupe du-tsaápeni-noka"
+      },
+      {
+        "id": "r-27",
+        "source": "vii.",
+        "target": "My mom speaks Tuyuka"
+      },
+      {
+        "id": "r-28",
+        "source": "Cagüü̃cü",
+        "target": "Mayẽ"
+      },
+      {
+        "id": "r-29",
+        "source": "Elizabete",
+        "target": "Fausto"
+      }
+    ]
+  },
+  "tasks": [
+    {
+      "id": "t1",
+      "label": "1",
+      "prompt": "Solve the tasks in the Official Problem PDF and record your rules and translations here."
+    }
+  ],
+  "pdf_url": "https://olimpicos.net/files/naclo/NACLO_2025_2_Q15.pdf",
+  "solution_pdf_url": "https://olimpicos.net/files/naclo/NACLO_2025_2_S15.pdf"
+}

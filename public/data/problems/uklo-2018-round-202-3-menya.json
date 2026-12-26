@@ -1,0 +1,53 @@
+{
+  "id": "uklo-2018-round-202-3-menya",
+  "title": "Menya",
+  "olympiad": "UKLO",
+  "year": 2018,
+  "language": "Menya",
+  "type": "rosetta",
+  "difficulty": "Intermediate",
+  "source_url": "https://olimpicos.net/uklo/#2018",
+  "round": "Problems",
+  "problem_number": "3",
+  "intro": "The UK Linguistics Olympiad 2018 Round 2 Problem 3 Menya is a Papuan language spoken in the Morobe Province of Papua New Guinea. It is the second most populous of at least twelve languages that constitute the Angan language family. The data in this problem are presented in the orthography of the language.\n\nHere are some Menya sentences and phrases together with their English translations in a different order.\n\nThe UK Linguistics Olympiad 2018 Q.3.1. Match up the Menya words and phrases to their well-formed English translations. Q.3.2. Translate into Menya.",
+  "corpus": {
+    "sourceLabel": "Menya",
+    "targetLabel": "English / Gloss",
+    "entries": [
+      {
+        "id": "r-1",
+        "source": "Menya",
+        "target": "English"
+      },
+      {
+        "id": "r-2",
+        "source": "a.",
+        "target": "‘large’"
+      },
+      {
+        "id": "r-3",
+        "source": "b.",
+        "target": "‘small stick’ or ‘small piece of wood’"
+      },
+      {
+        "id": "r-4",
+        "source": "c.",
+        "target": "‘the boat’"
+      },
+      {
+        "id": "r-5",
+        "source": "d.",
+        "target": "‘a very small bird’"
+      }
+    ]
+  },
+  "tasks": [
+    {
+      "id": "t1",
+      "label": "1",
+      "prompt": "Solve the tasks in the Official Problem PDF and record your rules and translations here."
+    }
+  ],
+  "pdf_url": "https://olimpicos.net/files/uklo/UKLO_2018_2_Q3.pdf",
+  "solution_pdf_url": "https://olimpicos.net/files/uklo/UKLO_2018_2_S3.pdf"
+}

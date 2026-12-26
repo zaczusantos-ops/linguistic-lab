@@ -1,0 +1,51 @@
+{
+  "id": "naclo-2024-round-202-18-follow-the-rules",
+  "title": "Follow the Rules",
+  "olympiad": "NACLO",
+  "year": 2024,
+  "language": "Follow the Rules",
+  "type": "phonology",
+  "difficulty": "Intermediate",
+  "source_url": "https://olimpicos.net/naclo/#2024",
+  "round": "Problems",
+  "problem_number": "18",
+  "intro": "Q4. Explain the structure of the Jakaltek numbering system.\n\nMake sure you record your answers in your Answer Sheets!\n\nLanguages change over time in systematic ways. For example, Old English had many words beginning with the letter f followed by n, which in Modern English has become s. Thus, Old English fnesen became Modern English sneeze. Luckily, the computational linguists at NACLO, IncTM have discovered a machine in their basement which can model these changes. To do so, the machine takes phonological rules as input, which follow the pattern shown below: f → s / #_n This rule means: f becomes s in the following context: after the beginning of the word (#) and before the letter n. Here’s another example of a rule, this time about the plural suffix -s. In earlier forms of English, this",
+  "corpus": {
+    "formALabel": "Form A",
+    "formBLabel": "Form B",
+    "entries": [
+      {
+        "id": "p-1",
+        "formA": "[+Stop, +Voiced] → [+Stop, -Voiced] / _#",
+        "formB": "a.",
+        "gloss": "\"I am relly soked after my jorney to the"
+      },
+      {
+        "id": "p-2",
+        "formA": "[+Const]{2} → [+Const]{1} / _",
+        "formB": "b.",
+        "gloss": "\"Aggplant fual has truly axcallant anargy"
+      },
+      {
+        "id": "p-3",
+        "formA": "s → z / #_",
+        "formB": "c.",
+        "gloss": "\"Can you realy believe things were so"
+      },
+      {
+        "id": "p-4",
+        "formA": "deleted.”",
+        "formB": "d.",
+        "gloss": "“I neet to get a new robotic arm! Mine is"
+      }
+    ]
+  },
+  "tasks": [
+    {
+      "id": "t1",
+      "label": "1",
+      "prompt": "Solve the tasks in the Official Problem PDF and record your rules and translations here."
+    }
+  ],
+  "pdf_url": "https://olimpicos.net/files/naclo/NACLO_2024_2_Q9-18.pdf"
+}

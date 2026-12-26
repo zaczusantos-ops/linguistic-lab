@@ -1,0 +1,88 @@
+{
+  "id": "naclo-2011-round-201-5-brokenglish",
+  "title": "BrokEnglish!",
+  "olympiad": "NACLO",
+  "year": 2011,
+  "language": "BrokEnglish!",
+  "type": "rosetta",
+  "difficulty": "Intermediate",
+  "source_url": "https://olimpicos.net/naclo/#2011",
+  "round": "Problems",
+  "problem_number": "5",
+  "intro": "(15 points) Spencer, a computational linguist trying to lessen the amount of time he spends on email, writes a simple find-and-replace script that he hopes will mean he spends a little less time typing out language names. The script goes through his emails before they’re sent and automatically replaces certain two letter ISO 639- 1 language codes (like fr) with the full names of the languages (like French): ISO 639-1 Language name code Things seem to be going great… until he starts getting some very confused replies, like the following: From: christine@ioling.org Sent: Monday, 23 August 2010 11:38 To: spencer@ioling.org",
+  "corpus": {
+    "sourceLabel": "BrokEnglish!",
+    "targetLabel": "English / Gloss",
+    "entries": [
+      {
+        "id": "r-1",
+        "source": "YOUR NAME:",
+        "target": "REGISTRATION #:"
+      },
+      {
+        "id": "r-2",
+        "source": "ce",
+        "target": "Chechen"
+      },
+      {
+        "id": "r-3",
+        "source": "ch",
+        "target": "Chamorro"
+      },
+      {
+        "id": "r-4",
+        "source": "en",
+        "target": "English"
+      },
+      {
+        "id": "r-5",
+        "source": "fr",
+        "target": "French"
+      },
+      {
+        "id": "r-6",
+        "source": "he",
+        "target": "Hebrew"
+      },
+      {
+        "id": "r-7",
+        "source": "is",
+        "target": "Icelandic"
+      },
+      {
+        "id": "r-8",
+        "source": "ro",
+        "target": "Romanian"
+      },
+      {
+        "id": "r-9",
+        "source": "YOUR NAME:",
+        "target": "REGISTRATION #:"
+      },
+      {
+        "id": "r-10",
+        "source": "E1.",
+        "target": "What message did Spencer intend to send?"
+      },
+      {
+        "id": "r-11",
+        "source": "f",
+        "target": "r then __ __ then __ __ then __ __ then __ __ then __ __ then __ __."
+      },
+      {
+        "id": "r-12",
+        "source": "E3.",
+        "target": "What would Spencer’s script do to the following input?"
+      }
+    ]
+  },
+  "tasks": [
+    {
+      "id": "t1",
+      "label": "1",
+      "prompt": "Solve the tasks in the Official Problem PDF and record your rules and translations here."
+    }
+  ],
+  "pdf_url": "https://olimpicos.net/files/naclo/NACLO_2011_1_Q5.pdf",
+  "solution_pdf_url": "https://olimpicos.net/files/naclo/NACLO_2011_1_S5.pdf"
+}

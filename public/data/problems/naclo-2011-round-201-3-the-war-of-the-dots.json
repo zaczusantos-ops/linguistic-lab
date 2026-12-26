@@ -1,0 +1,128 @@
+{
+  "id": "naclo-2011-round-201-3-the-war-of-the-dots",
+  "title": "The War of the Dots",
+  "olympiad": "NACLO",
+  "year": 2011,
+  "language": "The War of the Dots",
+  "type": "rosetta",
+  "difficulty": "Intermediate",
+  "source_url": "https://olimpicos.net/naclo/#2011",
+  "round": "Problems",
+  "problem_number": "3",
+  "intro": "(15 points) Before the Braille tactile writing system was well-established in the U.S., the New York Point system was widely used in American blind education. New York Point was developed in the 1860s by William Bell Walt for the New York Institute for the Blind, and was intended to fix the shortcomings he perceived in the French and English Braille standards. The next six decades in blind education became known as the War of the Dots, as bitter feuds developed be- tween proponents of this homegrown system and more international Braille-based systems. New York Point finally met its end after a series of public hearings convinced educational authorities that there should be a single standard for the entire English-speaking world. Experts from both sides weighed in on the systems’ merits. The proponents of New York Point argued that allowing letters to vary in size (from a 2x1 grid to a 2x4 grid, rather than a fixed 3x2 grid) allowed the most frequent letters to use fewer columns, resulting in space (and cost!) savings when publishing texts for the",
+  "corpus": {
+    "sourceLabel": "The War of the Dots",
+    "targetLabel": "English / Gloss",
+    "entries": [
+      {
+        "id": "r-1",
+        "source": "YOUR NAME:",
+        "target": "REGISTRATION #:"
+      },
+      {
+        "id": "r-2",
+        "source": "YOUR NAME:",
+        "target": "REGISTRATION #:"
+      },
+      {
+        "id": "r-3",
+        "source": "a.",
+        "target": "Ka 1 y"
+      },
+      {
+        "id": "r-4",
+        "source": "b.",
+        "target": "El e n a"
+      },
+      {
+        "id": "r-5",
+        "source": "c.",
+        "target": "Iv a n"
+      },
+      {
+        "id": "r-6",
+        "source": "d.",
+        "target": "Ca r l"
+      },
+      {
+        "id": "r-7",
+        "source": "e.",
+        "target": "Ja c k"
+      },
+      {
+        "id": "r-8",
+        "source": "f.",
+        "target": "Ge r a l d"
+      },
+      {
+        "id": "r-9",
+        "source": "g.",
+        "target": "Li s a"
+      },
+      {
+        "id": "r-10",
+        "source": "h.",
+        "target": "Fr e d"
+      },
+      {
+        "id": "r-11",
+        "source": "i.",
+        "target": "He a 1 e r"
+      },
+      {
+        "id": "r-12",
+        "source": "j.",
+        "target": "Ba r b"
+      },
+      {
+        "id": "r-13",
+        "source": "k.",
+        "target": "A$ l e y"
+      },
+      {
+        "id": "r-14",
+        "source": "l.",
+        "target": "Da v e"
+      },
+      {
+        "id": "r-15",
+        "source": "a.",
+        "target": "Billy"
+      },
+      {
+        "id": "r-16",
+        "source": "b.",
+        "target": "Ethan"
+      },
+      {
+        "id": "r-17",
+        "source": "c.",
+        "target": "Iggie"
+      },
+      {
+        "id": "r-18",
+        "source": "d.",
+        "target": "Orson"
+      },
+      {
+        "id": "r-19",
+        "source": "e.",
+        "target": "Sasha"
+      },
+      {
+        "id": "r-20",
+        "source": "f.",
+        "target": "Tim"
+      }
+    ]
+  },
+  "tasks": [
+    {
+      "id": "t1",
+      "label": "1",
+      "prompt": "Solve the tasks in the Official Problem PDF and record your rules and translations here."
+    }
+  ],
+  "pdf_url": "https://olimpicos.net/files/naclo/NACLO_2011_1_Q3.pdf",
+  "solution_pdf_url": "https://olimpicos.net/files/naclo/NACLO_2011_1_S3.pdf"
+}

@@ -1,0 +1,84 @@
+{
+  "id": "uklo-2024-round-202-5-maonan",
+  "title": "Maonan",
+  "olympiad": "UKLO",
+  "year": 2024,
+  "language": "Maonan",
+  "type": "kibuzi",
+  "difficulty": "Intermediate",
+  "source_url": "https://olimpicos.net/uklo/#2024",
+  "round": "Problems",
+  "problem_number": "5",
+  "intro": "Problem 5. Maonan (25 marks) Maonan is a Kra-Dai language spoken by around 75,000 people in the border area of Guangxi and Guizhou provinces of China. They refer to themselves as kjɔŋ⁵na:n⁶ Maonan people. Below are some words and phrases in Maonan, written in a simplified phonetic transcription, with their English translations given in a random order. Note that pheasants and mallards are species of wild birds, pictured be- low. Male/female chickens, pigs, and buffalo are referred to as roosters/hens, boars/sows, and bulls/cows respectively. Molars are the largest teeth, found at the back of the mouth. Tears here refer to the clear liquid released when crying. Water sprayers are tools for spraying water, for example onto plants. a:i, a:, i:u, ɛ, and ɔ are vowels; ɲ, ŋ and ʔ are consonants. Raised numbers such as ¹ indicate the tone of the preceding syllable.",
+  "corpus": {
+    "sourceLabel": "Maonan",
+    "targetLabel": "Translations (Scrambled)",
+    "sourceItems": [
+      {
+        "id": "s-1",
+        "text": "pheasant"
+      },
+      {
+        "id": "s-2",
+        "text": "Q 5.2 Translate into English:"
+      },
+      {
+        "id": "s-3",
+        "text": "21. kjɔŋ⁵mu⁵dak⁸"
+      },
+      {
+        "id": "s-4",
+        "text": "22. nda¹da:i²"
+      },
+      {
+        "id": "s-5",
+        "text": "23. tan³tɔk⁸"
+      },
+      {
+        "id": "s-6",
+        "text": "24. ɲa:m¹tan³"
+      }
+    ],
+    "targetItems": [
+      {
+        "id": "t-1",
+        "label": "A",
+        "text": "mallard"
+      },
+      {
+        "id": "t-2",
+        "label": "B",
+        "text": "Q 5.3 Translate into Maonan:"
+      },
+      {
+        "id": "t-3",
+        "label": "C",
+        "text": "25. eyes"
+      },
+      {
+        "id": "t-4",
+        "label": "D",
+        "text": "26. to spray"
+      },
+      {
+        "id": "t-5",
+        "label": "E",
+        "text": "27. buffalo cows"
+      },
+      {
+        "id": "t-6",
+        "label": "F",
+        "text": "28. domestic/farmyard duck"
+      }
+    ]
+  },
+  "tasks": [
+    {
+      "id": "t1",
+      "label": "1",
+      "prompt": "Solve the tasks in the Official Problem PDF and record your rules and translations here."
+    }
+  ],
+  "pdf_url": "https://olimpicos.net/files/uklo/UKLO_2024_2_Q5.pdf",
+  "solution_pdf_url": "https://olimpicos.net/files/uklo/UKLO_2024_2_S5.pdf"
+}

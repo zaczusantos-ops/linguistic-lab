@@ -1,0 +1,198 @@
+{
+  "id": "naclo-2022-round-201-9-a-cornish-conundrum",
+  "title": "A Cornish Conundrum",
+  "olympiad": "NACLO",
+  "year": 2022,
+  "language": "A Cornish Conundrum",
+  "type": "rosetta",
+  "difficulty": "Intermediate",
+  "source_url": "https://olimpicos.net/naclo/#2022",
+  "round": "Problems",
+  "problem_number": "9",
+  "intro": "Cornish (known in Cornish as Kernewek) is the Celtic language of the county of Cornwall (Kernow) in South West England. It stopped being actively spoken in the late 1700s, but knowledge of the language survived, and since the early 1900s, attempts have been made to revive it. Currently, there is a growing number of second language speakers, as well as some children who are being brought up speaking Cornish. Singular          Definite Singular           Plural           Definite Plural              Meaning benyn               an venyn                benenes             an benenes                 ‘woman’ gwarier              an gwarier             gwarioryon          an warioryon              ‘male actor’ kares                an gares               karesow             an karesow                ‘girlfriend’ pennsevik           an pennsevik            pennsevigyon        an bennsevigyon               ‘prince’ kwilkyn              an kwilkyn             kwilkynyow         an kwilkynyow                  ‘frog’ davas               an dhavas                deves               an deves                   ‘sheep’ tiek                 an tiek                tiogow             an diogow               ‘male farmer’",
+  "corpus": {
+    "sourceLabel": "A Cornish Conundrum",
+    "targetLabel": "English / Gloss",
+    "entries": [
+      {
+        "id": "r-1",
+        "source": "Cornish",
+        "target": "English"
+      },
+      {
+        "id": "r-2",
+        "source": "war bons glas",
+        "target": "‘on a blue bridge’"
+      },
+      {
+        "id": "r-3",
+        "source": "war bons perfydh",
+        "target": "‘on a perfect bridge’"
+      },
+      {
+        "id": "r-4",
+        "source": "war desennow perfydh",
+        "target": "‘on perfect cakes‘"
+      },
+      {
+        "id": "r-5",
+        "source": "pal drosek",
+        "target": "‘noisy spade’ (a spade is a small shovel)"
+      },
+      {
+        "id": "r-6",
+        "source": "men teg",
+        "target": "‘beautiful stone’"
+      },
+      {
+        "id": "r-7",
+        "source": "pel",
+        "target": "‘ball’"
+      },
+      {
+        "id": "r-8",
+        "source": "war vyghternedh berfydh",
+        "target": "‘on perfect kings’"
+      },
+      {
+        "id": "r-9",
+        "source": "an bal byhan",
+        "target": "‘the small mine’"
+      },
+      {
+        "id": "r-10",
+        "source": "bys bras",
+        "target": "‘thumb’"
+      },
+      {
+        "id": "r-11",
+        "source": "penn daras",
+        "target": "‘lintel’ (a horizontal beam over the top of a door)"
+      },
+      {
+        "id": "r-12",
+        "source": "daras melyn",
+        "target": "‘yellow door’"
+      },
+      {
+        "id": "r-13",
+        "source": "bys troos",
+        "target": "‘toe’"
+      },
+      {
+        "id": "r-14",
+        "source": "war grogen benn",
+        "target": "‘on a skull’"
+      },
+      {
+        "id": "r-15",
+        "source": "war dhas deg",
+        "target": "‘on a beautiful stack’"
+      },
+      {
+        "id": "r-16",
+        "source": "bys byhan",
+        "target": "‘pinky finger’"
+      },
+      {
+        "id": "r-17",
+        "source": "bran bollek",
+        "target": "‘intelligent crow’"
+      },
+      {
+        "id": "r-18",
+        "source": "an badhes tronek",
+        "target": "‘the curious boars’"
+      },
+      {
+        "id": "r-19",
+        "source": "war dhavas",
+        "target": "‘on a sheep’"
+      },
+      {
+        "id": "r-20",
+        "source": "rudhvelyn",
+        "target": "‘orange’ (adjective)"
+      },
+      {
+        "id": "r-21",
+        "source": "war bluven berfydh",
+        "target": "‘on a perfect pen’"
+      },
+      {
+        "id": "r-22",
+        "source": "pel droos",
+        "target": "‘football’"
+      },
+      {
+        "id": "r-23",
+        "source": "krogen wynnrudh",
+        "target": "‘pink shell’"
+      },
+      {
+        "id": "r-24",
+        "source": "duwes bollek",
+        "target": "‘intelligent goddess’"
+      },
+      {
+        "id": "r-25",
+        "source": "gwariores dronek",
+        "target": "‘curious actress’"
+      },
+      {
+        "id": "r-26",
+        "source": "bran drosek",
+        "target": "‘noisy crow’"
+      },
+      {
+        "id": "r-27",
+        "source": "war weliow glasrudh",
+        "target": "‘on purple beds’"
+      },
+      {
+        "id": "r-28",
+        "source": "Cornish",
+        "target": "English"
+      },
+      {
+        "id": "r-29",
+        "source": "u.",
+        "target": "‘the finger’"
+      },
+      {
+        "id": "r-30",
+        "source": "v.",
+        "target": "‘on a beautiful cake’"
+      },
+      {
+        "id": "r-31",
+        "source": "w.",
+        "target": "‘on a door’"
+      },
+      {
+        "id": "r-32",
+        "source": "an bal berfydh",
+        "target": "x."
+      },
+      {
+        "id": "r-33",
+        "source": "das",
+        "target": "y."
+      },
+      {
+        "id": "r-34",
+        "source": "war das",
+        "target": "z."
+      }
+    ]
+  },
+  "tasks": [
+    {
+      "id": "t1",
+      "label": "1",
+      "prompt": "Solve the tasks in the Official Problem PDF and record your rules and translations here."
+    }
+  ],
+  "pdf_url": "https://olimpicos.net/files/naclo/NACLO_2022_1_Q9.pdf",
+  "solution_pdf_url": "https://olimpicos.net/files/naclo/NACLO_2022_1_S9.pdf"
+}

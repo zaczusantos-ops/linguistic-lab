@@ -1,0 +1,27 @@
+{
+  "id": "plo-2011-3-bariai-squares",
+  "title": "Bariai Squares",
+  "olympiad": "PLO",
+  "year": 2011,
+  "language": "Bariai",
+  "type": "rosetta",
+  "difficulty": "Intermediate",
+  "source_url": "https://olimpicos.net/plo/#2011",
+  "round": "Problems",
+  "problem_number": "3",
+  "intro": "Problem No. 3 (20 Points): Bariai\n\nConsider the unordered squares of the numbers from 1 to 10 written out in the Bariai language1:\n\nsangaul pange igegea lima ga pange sangaul igegea lima ga ede buno sangalima sangaul ede igegea pange pange sangaul rua igegea lima sangaul tol igegea lima ga ede ede lima ga pange sangalima sangaul tol igegea ede",
+  "corpus": {
+    "sourceLabel": "Bariai",
+    "targetLabel": "English / Notes",
+    "entries": []
+  },
+  "tasks": [
+    {
+      "id": "t1",
+      "label": "1",
+      "prompt": "Assignment 1. Determine the values of all the squares given above. Assignment 2. Write the following equality in figures: sangaul pange igegea tol + sangaul igegea pange = sangalima igegea lima ga rua Assignment 3. Spell out the following numerals in Bariai: 62; 88. The Bariai language belongs to the Oceanic branch of the Austronesian language family. It is spoken by more than 1300 people living in the western part of New Britain (Papua New Guinea)."
+    }
+  ],
+  "pdf_url": "https://olimpicos.net/files/plo/PLO_2011_Q3.pdf",
+  "solution_pdf_url": "https://olimpicos.net/files/plo/PLO_2011_S3.pdf"
+}

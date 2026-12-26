@@ -1,0 +1,168 @@
+{
+  "id": "iol-2018-1-creek",
+  "title": "Creek",
+  "olympiad": "IOL",
+  "year": 2018,
+  "language": "Creek",
+  "type": "rosetta",
+  "difficulty": "Olympiad",
+  "source_url": "https://olimpicos.net/iol/#2018",
+  "round": "Individual Contest",
+  "problem_number": "1",
+  "intro": "Problem 1 (20 points). Here are some words in Creek and their English translations. The mark [ˊ] indicates stress: [pokkoɬakkoakkopankacóko] basketball gym Mark the stress: ! in the state of Oklahoma, USA. [ɬ] is a consonant. The mark [ˆ] indicates falling tone. The mark [ː] indicates that the Individual Contest Problems",
+  "corpus": {
+    "sourceLabel": "Creek",
+    "targetLabel": "English / Gloss",
+    "entries": [
+      {
+        "id": "r-1",
+        "source": "[cokó]",
+        "target": "house"
+      },
+      {
+        "id": "r-2",
+        "source": "[imahicíta]",
+        "target": "to look out for"
+      },
+      {
+        "id": "r-3",
+        "source": "[cáːlo]",
+        "target": "trout"
+      },
+      {
+        "id": "r-4",
+        "source": "[inkosapitá]",
+        "target": "to implore"
+      },
+      {
+        "id": "r-5",
+        "source": "[sókca]",
+        "target": "sack"
+      },
+      {
+        "id": "r-6",
+        "source": "[tapassóːla]",
+        "target": "daddy longlegs"
+      },
+      {
+        "id": "r-7",
+        "source": "[waːkocí]",
+        "target": "calf"
+      },
+      {
+        "id": "r-8",
+        "source": "[akkopánka]",
+        "target": "playing"
+      },
+      {
+        "id": "r-9",
+        "source": "[pocóswa]",
+        "target": "axe"
+      },
+      {
+        "id": "r-10",
+        "source": "[cokpilâːpilá]",
+        "target": "whippoorwill"
+      },
+      {
+        "id": "r-11",
+        "source": "[famíːca]",
+        "target": "muskmelon"
+      },
+      {
+        "id": "r-12",
+        "source": "[toknaːphotí]",
+        "target": "wallet"
+      },
+      {
+        "id": "r-13",
+        "source": "[iyanawá]",
+        "target": "his/her cheek"
+      },
+      {
+        "id": "r-14",
+        "source": "[ɬafotaháya]",
+        "target": "pumpkin // winter squash"
+      },
+      {
+        "id": "r-15",
+        "source": "[ifa]",
+        "target": "dog"
+      },
+      {
+        "id": "r-16",
+        "source": "[ifoci]",
+        "target": "puppy"
+      },
+      {
+        "id": "r-17",
+        "source": "[nâːnaki]",
+        "target": "things"
+      },
+      {
+        "id": "r-18",
+        "source": "[sâːsakwa]",
+        "target": "goose"
+      },
+      {
+        "id": "r-19",
+        "source": "[aktopa]",
+        "target": "bridge"
+      },
+      {
+        "id": "r-20",
+        "source": "[hoktaki]",
+        "target": "women"
+      },
+      {
+        "id": "r-21",
+        "source": "[wanayita]",
+        "target": "to tie"
+      },
+      {
+        "id": "r-22",
+        "source": "[awanayita]",
+        "target": "to tie to"
+      },
+      {
+        "id": "r-23",
+        "source": "[isiskitoci]",
+        "target": "little drinking vessel"
+      },
+      {
+        "id": "r-24",
+        "source": "[aːtamihoma]",
+        "target": "bonnet (car hood)"
+      },
+      {
+        "id": "r-25",
+        "source": "[honantaːki]",
+        "target": "men"
+      },
+      {
+        "id": "r-26",
+        "source": "[ilitohtaɬita]",
+        "target": "to cross legs"
+      },
+      {
+        "id": "r-27",
+        "source": "△",
+        "target": "Creek (Muskogee) belongs to the Muskogean family. It is spoken by approx. 4,500 people"
+      },
+      {
+        "id": "r-28",
+        "source": "preceding vowel is long.",
+        "target": "—Aleksejs Peguševs"
+      }
+    ]
+  },
+  "tasks": [
+    {
+      "id": "t1",
+      "label": "1",
+      "prompt": "Solve the tasks in the Official Problem PDF and record your rules and translations here."
+    }
+  ],
+  "pdf_url": "https://olimpicos.net/files/iol/IOL_2018_Q1-5.pdf",
+  "solution_pdf_url": "https://olimpicos.net/files/iol/IOL_2018_S1-5.pdf"
+}

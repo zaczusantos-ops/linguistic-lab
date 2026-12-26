@@ -1,0 +1,123 @@
+{
+  "id": "iol-2016-4-iatmul",
+  "title": "Iatmül",
+  "olympiad": "IOL",
+  "year": 2016,
+  "language": "Iatmül",
+  "type": "rosetta",
+  "difficulty": "Olympiad",
+  "source_url": "https://olimpicos.net/iol/#2016",
+  "round": "Individual Contest",
+  "problem_number": "4",
+  "intro": "Problem 4 (20 points). Recent contact with Western civilization has brought some changes into the Iatmül language. New words and expressions have emerged and some existing ones have developed new meanings. Here are some words and word combinations in Iatmül and their English translations in arbitrary order:\n\n(!) No additional explanation besides the answers is required, nor will be marked.",
+  "corpus": {
+    "sourceLabel": "Iatmül",
+    "targetLabel": "English / Gloss",
+    "entries": [
+      {
+        "id": "r-1",
+        "source": "1. guna vaala",
+        "target": "a. banana"
+      },
+      {
+        "id": "r-2",
+        "source": "2. ka’ik",
+        "target": "b. cow"
+      },
+      {
+        "id": "r-3",
+        "source": "3. ka’ikgu",
+        "target": "c. canoe"
+      },
+      {
+        "id": "r-4",
+        "source": "4. klawun",
+        "target": "d. book"
+      },
+      {
+        "id": "r-5",
+        "source": "5. laavu",
+        "target": "e. carbonated beverage, alcohol"
+      },
+      {
+        "id": "r-6",
+        "source": "6. laavuga vi’",
+        "target": "f. riﬂe"
+      },
+      {
+        "id": "r-7",
+        "source": "7. laavuga",
+        "target": "g. picture, shadow"
+      },
+      {
+        "id": "r-8",
+        "source": "8. ni’bu",
+        "target": "h. car"
+      },
+      {
+        "id": "r-9",
+        "source": "9. ni’buna vaala",
+        "target": "i. I got"
+      },
+      {
+        "id": "r-10",
+        "source": "10. nyaka’ik",
+        "target": "j. mirror"
+      },
+      {
+        "id": "r-11",
+        "source": "11. vi",
+        "target": "k. I saw"
+      },
+      {
+        "id": "r-12",
+        "source": "12. vi’wun",
+        "target": "l. watch (timepiece)"
+      },
+      {
+        "id": "r-13",
+        "source": "13. walini’bana bâk",
+        "target": "m. spear"
+      },
+      {
+        "id": "r-14",
+        "source": "14. walini’bana gu",
+        "target": "n. to read"
+      },
+      {
+        "id": "r-15",
+        "source": "15. walini’bana vi",
+        "target": "o. ground, land"
+      }
+    ]
+  },
+  "tasks": [
+    {
+      "id": "t1",
+      "label": "a",
+      "prompt": "Determine the correct correspondences."
+    },
+    {
+      "id": "t2",
+      "label": "b",
+      "prompt": "Translate into English:"
+    },
+    {
+      "id": "t3",
+      "label": "1",
+      "prompt": "vaala;     2. gu;      3. vi’ One of these three words has a more recent synonym among the words and word com- binations (1–15). Identify that synonym. Why did it come into use?"
+    },
+    {
+      "id": "t4",
+      "label": "c",
+      "prompt": "Translate into Iatmül:"
+    },
+    {
+      "id": "t5",
+      "label": "1",
+      "prompt": "pig;     2. banana leaves;      3. sun;       4. white people One of the answers should coincide with one of the words and word combinations (1–15). △ !    Iatmül belongs to the Sepik family. It is spoken by approx. 46,000 people in Papua New Guinea. ’ and ny are consonants. â is a vowel.                                —Artūrs Semeņ uks Individual Contest Problems"
+    }
+  ],
+  "pdf_url": "https://olimpicos.net/files/iol/IOL_2016_Q1-5.pdf",
+  "solution_pdf_url": "https://olimpicos.net/files/iol/IOL_2016_S1-5.pdf"
+}

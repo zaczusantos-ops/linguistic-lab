@@ -1,0 +1,38 @@
+{
+  "id": "naclo-2013-round-202-14-a-tree-by-any-other-name",
+  "title": "A Tree by Any Other Name",
+  "olympiad": "NACLO",
+  "year": 2013,
+  "language": "A Tree by Any Other Name",
+  "type": "rosetta",
+  "difficulty": "Intermediate",
+  "source_url": "https://olimpicos.net/naclo/#2013",
+  "round": "Problems",
+  "problem_number": "14",
+  "intro": "A decision tree consists of a pivot word, a positive branch, and a negative branch. Each branch has either a decision tree or a final word. A decision tree is applied to a set of words called a context. If a context con- tains the pivot word (anywhere), then the positive branch is followed. If the context does not, the negative branch is followed. When a final word is reached, the tree has classified the context. Decision trees are used to predict words based on their contexts, and they're useful in automatic text processing applications. For instance, to classify which main verb is used in each phrasal verbs below, based on its context of parti- cles, we could use the following decision tree. take back take up with take to go back on go up to",
+  "corpus": {
+    "sourceLabel": "A Tree by Any Other Name",
+    "targetLabel": "English / Gloss",
+    "entries": [
+      {
+        "id": "r-1",
+        "source": "YOUR NAME:",
+        "target": "REGISTRATION #"
+      },
+      {
+        "id": "r-2",
+        "source": "YOUR NAME:",
+        "target": "REGISTRATION #"
+      }
+    ]
+  },
+  "tasks": [
+    {
+      "id": "t1",
+      "label": "1",
+      "prompt": "Solve the tasks in the Official Problem PDF and record your rules and translations here."
+    }
+  ],
+  "pdf_url": "https://olimpicos.net/files/naclo/NACLO_2013_2_Q14.pdf",
+  "solution_pdf_url": "https://olimpicos.net/files/naclo/NACLO_2013_2_S14.pdf"
+}

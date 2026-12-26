@@ -1,0 +1,38 @@
+{
+  "id": "naclo-2013-round-201-4-kwak-wala-word-search",
+  "title": "Kwak'wala Word Search",
+  "olympiad": "NACLO",
+  "year": 2013,
+  "language": "Kwak'wala Word Search",
+  "type": "rosetta",
+  "difficulty": "Intermediate",
+  "source_url": "https://olimpicos.net/naclo/#2013",
+  "round": "Problems",
+  "problem_number": "4",
+  "intro": "Do not scan this page\n\nKwak’wala is the language of the Kwakwaka’wakw people, one of Canada’s many aboriginal nations. It is spoken on and around Vancouver Island, but only a few hundred fluent speakers remain. We’ve hidden 30 Kwak’wala words in the puzzle on the following page, horizontally, vertically, or diagonally, but we’ve only given you 10 of them. Your challenge is to find the remaining 20 words and match them to their meanings. K’W      A     KW       N       I      U      A     KW       A      ’M      K’    XW G      X       T      A      Y       A      Y        A     G       A      Y      U Y      I      DL      A      X       P’     U        G     D      TL      A       Y ’L    GW      D       U      K’      I     KW        A    DL       I      K’     A B      A      K       A      Y       U     GW        Y    T’S     DZ       I      B K’     T’S     ’M      A     KW       A      L        A     S      K’      N       I",
+  "corpus": {
+    "sourceLabel": "Kwak'wala Word Search",
+    "targetLabel": "English / Gloss",
+    "entries": [
+      {
+        "id": "r-1",
+        "source": "YOUR NAME:",
+        "target": "REGISTRATION #"
+      },
+      {
+        "id": "r-2",
+        "source": "YOUR NAME:",
+        "target": "REGISTRATION #"
+      }
+    ]
+  },
+  "tasks": [
+    {
+      "id": "t1",
+      "label": "1",
+      "prompt": "Solve the tasks in the Official Problem PDF and record your rules and translations here."
+    }
+  ],
+  "pdf_url": "https://olimpicos.net/files/naclo/NACLO_2013_1_Q4.pdf",
+  "solution_pdf_url": "https://olimpicos.net/files/naclo/NACLO_2013_1_S4.pdf"
+}

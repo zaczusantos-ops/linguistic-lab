@@ -1,0 +1,148 @@
+{
+  "id": "naclo-2021-round-202-13-the-speech-has-no-end",
+  "title": "The Speech Has No End",
+  "olympiad": "NACLO",
+  "year": 2021,
+  "language": "Tawala",
+  "type": "rosetta",
+  "difficulty": "Intermediate",
+  "source_url": "https://olimpicos.net/naclo/#2021",
+  "round": "Problems",
+  "problem_number": "13",
+  "intro": "Tawala is an Oceanic language spoken in Papua New Guinea by 20,000 people who live in small villages on the East Cape peninsula. Below and on the next page are some Tawala sentences and their translations. Note that you(sg) means “you (referring to one person),” and you(pl) means “you (referring to more than one person).” Also note that some of the Tawala words feature reduplication, which is a linguistic process in which all or a part of a word is repeated. For this problem, you will not need to figure out how a reduplicated form is produced from a non- reduplicated form, but you should pay attention to when a reduplicated form is used and when a non- reduplicated form is used. Your(sg) long legs are never difficult. You(pl) see him but he does not see you(pl) because he is standing. You(pl) will go because you(pl) are crawling. You(pl) will be good because you(sg) are being difficult.",
+  "corpus": {
+    "sourceLabel": "Tawala",
+    "targetLabel": "English / Gloss",
+    "entries": [
+      {
+        "id": "r-1",
+        "source": "1)",
+        "target": "Aem daodaohi ega witewiteihi."
+      },
+      {
+        "id": "r-2",
+        "source": "2)",
+        "target": "Ogaleya ma ega igalemi babana itowotowolo."
+      },
+      {
+        "id": "r-3",
+        "source": "3)",
+        "target": "Apo onanae babana odaladala."
+      },
+      {
+        "id": "r-4",
+        "source": "4)",
+        "target": "Apo onadewadewa babana uwitai."
+      },
+      {
+        "id": "r-5",
+        "source": "5)",
+        "target": "Baha anona ma lawa memehi."
+      },
+      {
+        "id": "r-6",
+        "source": "6)",
+        "target": "Ega Limi natuna babana Limi ega natuna."
+      },
+      {
+        "id": "r-7",
+        "source": "7)",
+        "target": "Gala gobugobuhi babana tahaya bigabigana."
+      },
+      {
+        "id": "r-8",
+        "source": "8)",
+        "target": "Hiduhuduhuna babana baha ega sigasigana."
+      },
+      {
+        "id": "r-9",
+        "source": "9)",
+        "target": "Hinam ginouli idanedanenehi ma ega dewadewana."
+      },
+      {
+        "id": "r-10",
+        "source": "10)",
+        "target": "Inapa ega unanenae nu tahaya apo hinapanim."
+      },
+      {
+        "id": "r-11",
+        "source": "11)",
+        "target": "Inapa unapeu apo unagobu."
+      },
+      {
+        "id": "r-12",
+        "source": "12)",
+        "target": "Lawa pipeuna imae."
+      },
+      {
+        "id": "r-13",
+        "source": "13)",
+        "target": "Natuhi ega lawa memena natuna."
+      },
+      {
+        "id": "r-14",
+        "source": "14)",
+        "target": "Tahaya ibigabiga ma apo mawa inadao."
+      },
+      {
+        "id": "r-15",
+        "source": "15)",
+        "target": "Tewela daladalana ogaleya ma gala higobu."
+      },
+      {
+        "id": "r-16",
+        "source": "16)",
+        "target": "Tewela towotowolohi hipeu."
+      },
+      {
+        "id": "r-17",
+        "source": "a.",
+        "target": "Apo onaduhuna babana aemi higobu."
+      },
+      {
+        "id": "r-18",
+        "source": "b.",
+        "target": "Inapa unatowolo apo unamae."
+      },
+      {
+        "id": "r-19",
+        "source": "c.",
+        "target": "Tewela hidewadewa ma natum dewadewana."
+      },
+      {
+        "id": "r-20",
+        "source": "d.",
+        "target": "Unenae nu tahaya daodaona."
+      },
+      {
+        "id": "r-21",
+        "source": "a.",
+        "target": "You(pl) steal a swampy thing."
+      },
+      {
+        "id": "r-22",
+        "source": "b.",
+        "target": "If the path is long, you(sg) will be dirty."
+      },
+      {
+        "id": "r-23",
+        "source": "c.",
+        "target": "Limi’s difficult child is staying but is not settled."
+      },
+      {
+        "id": "r-24",
+        "source": "d.",
+        "target": "The children have substance."
+      }
+    ]
+  },
+  "tasks": [
+    {
+      "id": "t1",
+      "label": "1",
+      "prompt": "Solve the tasks in the Official Problem PDF and record your rules and translations here."
+    }
+  ],
+  "pdf_url": "https://olimpicos.net/files/naclo/NACLO_2021_2_Q13.pdf",
+  "solution_pdf_url": "https://olimpicos.net/files/naclo/NACLO_2021_2_S13.pdf"
+}

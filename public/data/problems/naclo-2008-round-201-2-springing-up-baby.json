@@ -1,0 +1,43 @@
+{
+  "id": "naclo-2008-round-201-2-springing-up-baby",
+  "title": "Springing up baby",
+  "olympiad": "NACLO",
+  "year": 2008,
+  "language": "Springing up baby",
+  "type": "rosetta",
+  "difficulty": "Intermediate",
+  "source_url": "https://olimpicos.net/naclo/#2008",
+  "round": "Problems",
+  "problem_number": "2",
+  "intro": "( 20 points ) The following sentence pairs are translation equivalents in English and Hindi. There is not enough information in this data set to fully decode the Hindi from the English, but there is enough information to pinpoint the translations of certain words. In particular, we are interested in the words spring and kl , each of which is ambiguous, and translate differently in different cases. The flowers bloom in the spring. kilya\\ vsNt me' i%ltI h®' \u0013 Sita came yesterday. sIta kl AayI qI \u0013 The gymnast makes springing up to the bar look easy. ksrtbaj @'@e ke ¤pr se kUdne ke kayR ko Aasan bna deta hW \u0013",
+  "corpus": {
+    "sourceLabel": "Springing up baby",
+    "targetLabel": "English / Gloss",
+    "entries": [
+      {
+        "id": "r-1",
+        "source": "YOUR NAME:",
+        "target": "REGISTRATION #:"
+      },
+      {
+        "id": "r-2",
+        "source": "YOUR NAME:",
+        "target": "REGISTRATION #:"
+      },
+      {
+        "id": "r-3",
+        "source": "YOUR NAME:",
+        "target": "REGISTRATION #:"
+      }
+    ]
+  },
+  "tasks": [
+    {
+      "id": "t1",
+      "label": "1",
+      "prompt": "Solve the tasks in the Official Problem PDF and record your rules and translations here."
+    }
+  ],
+  "pdf_url": "https://olimpicos.net/files/naclo/NACLO_2008_1_Q2.pdf",
+  "solution_pdf_url": "https://olimpicos.net/files/naclo/NACLO_2008_1_S2.pdf"
+}

@@ -1,0 +1,243 @@
+{
+  "id": "naclo-2022-round-202-18-i-stop-being-afraid-of-this",
+  "title": "I Stop Being Afraid of This Problem",
+  "olympiad": "NACLO",
+  "year": 2022,
+  "language": "Carib",
+  "type": "phonology",
+  "difficulty": "Intermediate",
+  "source_url": "https://olimpicos.net/naclo/#2022",
+  "round": "Problems",
+  "problem_number": "18",
+  "intro": "One common task in developing technologies for human languages is grapheme-to-phoneme conversion (or G2P).1 In G2P, you convert words written in orthography (the practical writing systems that people use day- to-day) to a standardized phonetic transcription that can be used for recognizing and synthesizing speech, among other things. In this problem, you will help develop G2P for Carib (Karìnja), a Cariban language spoken by about 7,400 Carib people in Venezuela, Guyana, Suriname, French Guiana, and Brazil. Below are some words in Carib with their pronunciations and meanings (a guide to the phonetic symbols is provided on the next page). Here are some words to get you started: (Table is continued on the next page.) 1. G2P also showed up in problem (L), Stopping for a Spell. However, solving problem (L) will give you no advantage in solving this problem, and vice versa. (Table continued from the previous page.) As you can see, some consonants in the phonetic transcription of Carib are different from those of",
+  "corpus": {
+    "formALabel": "Form A",
+    "formBLabel": "Form B",
+    "entries": [
+      {
+        "id": "p-1",
+        "formA": "Word (orthography)",
+        "formB": "Phonetic transcription",
+        "gloss": "Meaning"
+      },
+      {
+        "id": "p-2",
+        "formA": "aikuma",
+        "formB": "/ˈaih.kʲu.ma/",
+        "gloss": "to make something juicy"
+      },
+      {
+        "id": "p-3",
+        "formA": "yrama",
+        "formB": "/ˈɽa.ma/",
+        "gloss": "I am turned"
+      },
+      {
+        "id": "p-4",
+        "formA": "asaperary",
+        "formB": "/a.ˈsaʔ.pe.ˈɾa.ɽa/",
+        "gloss": "your cup"
+      },
+      {
+        "id": "p-5",
+        "formA": "õkaikõ",
+        "formB": "/ˈoŋ.gai.gʲõ/",
+        "gloss": "combs"
+      },
+      {
+        "id": "p-6",
+        "formA": "taweipore",
+        "formB": "/ta.ˈweih.pʲo.ɽe/",
+        "gloss": "well-lit"
+      },
+      {
+        "id": "p-7",
+        "formA": "saraisarai",
+        "formB": "/sa.ˈɽai.ʃʲa.ɽai/",
+        "gloss": "the sound of raking"
+      },
+      {
+        "id": "p-8",
+        "formA": "kynapojaton",
+        "formB": "/kɨ.ˈnaʔ.po.ˈjaʔ.ton/",
+        "gloss": "they feel it"
+      },
+      {
+        "id": "p-9",
+        "formA": "anipynary",
+        "formB": "/a.ˈniʔ.pʲɨ.ˈna.ɽa/",
+        "gloss": "your love (i.e., the object of your love)"
+      },
+      {
+        "id": "p-10",
+        "formA": "tainawerùke",
+        "formB": "/ˈtai.nʲa.ˈwe.ɾuh.ke/",
+        "gloss": "having a skin fungus on the hand"
+      },
+      {
+        "id": "p-11",
+        "formA": "asewenàpota",
+        "formB": "/a.ˈse.we.ˈnah.po.da/",
+        "gloss": "one after another"
+      },
+      {
+        "id": "p-12",
+        "formA": "sapera",
+        "formB": "/sa.ˈbe.ɾa/",
+        "gloss": "cup"
+      },
+      {
+        "id": "p-13",
+        "formA": "apo",
+        "formB": "/ˈaʔ.po/",
+        "gloss": "feel"
+      },
+      {
+        "id": "p-14",
+        "formA": "erèny",
+        "formB": "/e.ˈɾeʔ.nɨ/",
+        "gloss": "nervous motion"
+      },
+      {
+        "id": "p-15",
+        "formA": "ytonoroipory",
+        "formB": "/ˈto.no.ˈɽoih.pʲo.ɽo/",
+        "gloss": "my Matayba tree"
+      },
+      {
+        "id": "p-16",
+        "formA": "sampura",
+        "formB": "/ˈsam.bu.ɽa/",
+        "gloss": "drum"
+      },
+      {
+        "id": "p-17",
+        "formA": "sukurusaniry",
+        "formB": "/su.ˈgu.ɽu.ˈsa.ni.ɾi/",
+        "gloss": "of the candy"
+      },
+      {
+        "id": "p-18",
+        "formA": "Sipanijorory",
+        "formB": "/ʃi.ˈbʲa.ni.ˈjʲo.ɽo.ɽo/",
+        "gloss": "of the Spaniard"
+      },
+      {
+        "id": "p-19",
+        "formA": "yjenarĩkepy",
+        "formB": "/ˈje.na.ˈɽiŋ.gʲe.bɨ/",
+        "gloss": "I stop being afraid"
+      },
+      {
+        "id": "p-20",
+        "formA": "sikirìma",
+        "formB": "/ʃi.ˈgʲi.ɾiʔ.mʲa/",
+        "gloss": "to divide into pieces"
+      },
+      {
+        "id": "p-21",
+        "formA": "pẽputu",
+        "formB": "/ˈpem.bu.du/",
+        "gloss": "dung beetle"
+      },
+      {
+        "id": "p-22",
+        "formA": "aperẽperẽka",
+        "formB": "/a.ˈbe.ɾem.ˈbe.ɾeŋ.ga/",
+        "gloss": "you are made to flap"
+      },
+      {
+        "id": "p-23",
+        "formA": "enaro",
+        "formB": "/e.ˈna.ɽo/",
+        "gloss": "governor"
+      },
+      {
+        "id": "p-24",
+        "formA": "ytuwarõ",
+        "formB": "/ˈtu.wa.ɽõ/",
+        "gloss": "I am forgotten"
+      },
+      {
+        "id": "p-25",
+        "formA": "pirai",
+        "formB": "/ˈpi.ɾai/",
+        "gloss": "piranha"
+      },
+      {
+        "id": "p-26",
+        "formA": "uwẽposapariky",
+        "formB": "/u.ˈwem.bo.ˈsaʔ.pa.ˈɽiʔ.kʲɨ/",
+        "gloss": "puffiness of the belly"
+      },
+      {
+        "id": "p-27",
+        "formA": "mòwusa",
+        "formB": "/ˈmoʔ.wu.sa/",
+        "gloss": "to sharpen"
+      },
+      {
+        "id": "p-28",
+        "formA": "jarã",
+        "formB": "/ˈja.ɽã/",
+        "gloss": "fence"
+      },
+      {
+        "id": "p-29",
+        "formA": "Coronal",
+        "formB": "Palatal",
+        "gloss": "Velar"
+      },
+      {
+        "id": "p-30",
+        "formA": "mouth)",
+        "formB": "hard palate)",
+        "gloss": "palate)"
+      },
+      {
+        "id": "p-31",
+        "formA": "Grapheme",
+        "formB": "Environment",
+        "gloss": "Phoneme"
+      },
+      {
+        "id": "p-32",
+        "formA": "if y (a)",
+        "formB": "it is silent",
+        "gloss": "—"
+      },
+      {
+        "id": "p-33",
+        "formA": "but if y (b)",
+        "formB": "it is pronounced as",
+        "gloss": "(c)"
+      },
+      {
+        "id": "p-34",
+        "formA": "but if y (d)",
+        "formB": "it is pronounced as",
+        "gloss": "(e)"
+      },
+      {
+        "id": "p-35",
+        "formA": "but if y (f)",
+        "formB": "it is pronounced as",
+        "gloss": "(g)"
+      }
+    ]
+  },
+  "tasks": [
+    {
+      "id": "t1",
+      "label": "1",
+      "prompt": "question, you should ignore palatalization (none of your answers in the “Phonemes” column should include the j symbol). Note that for each entry you fill in the “Phonemes” column (i.e., (c), (e), and (f)), you should provide three answers of one or more phonemes each, and you should order your answers respectively, separated by commas (i.e., with the pronunciation of p first, then t, then k). Multiple correct answers are"
+    },
+    {
+      "id": "t2",
+      "label": "R",
+      "prompt": "I Stop Being Afraid of This Problem (4/4) R3. Fill in the blanks in the following table, using the G2P rules you developed based on the data (including, but not limited to, the rules from R1 and R2). Word (orthography)          Phonetic transcription                                          Meaning makopamy                    (a)                                                             to grow dark aitopòma                    (b)                                                             hom"
+    }
+  ],
+  "pdf_url": "https://olimpicos.net/files/naclo/NACLO_2022_2_Q18.pdf",
+  "solution_pdf_url": "https://olimpicos.net/files/naclo/NACLO_2022_2_S18.pdf"
+}

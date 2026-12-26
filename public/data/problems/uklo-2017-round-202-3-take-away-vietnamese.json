@@ -1,0 +1,178 @@
+{
+  "id": "uklo-2017-round-202-3-take-away-vietnamese",
+  "title": "Take-away Vietnamese",
+  "olympiad": "UKLO",
+  "year": 2017,
+  "language": "Take-away Vietnamese",
+  "type": "rosetta",
+  "difficulty": "Intermediate",
+  "source_url": "https://olimpicos.net/uklo/#2017",
+  "round": "Problems",
+  "problem_number": "3",
+  "intro": "The UK Linguistics Olympiad 2017 Round 2 Problem 3. Take-away Vietnamese Menus often use non-English names for dishes that originate from other countries, along with descriptions in English. For example, a Vietnamese take-away menu might list Gỏi Cuốn: Salad rolls. On the next page are the names and descriptions of twenty dishes from a Vietnamese take-away menu in arbitrary order. Also note that two of the dishes below come from a section with the following description:\n\nOur Famous Vietnamese Noodle Soup. Choice of rice noodle “Phở” or yellow noodle “Mì” and your selected finest meat in an aromatic beef broth with scallions, onion, and cilantro. Soups are served with a plate of bean sprouts, fresh basil, sliced lime, jalapeno.\n\nQ.3. Using the table in your answer sheet, identify the correct correspondences between the names 1-20 and the descriptions A-T.\n\nThe UK Linguistics Olympiad 2017",
+  "corpus": {
+    "sourceLabel": "Take-away Vietnamese",
+    "targetLabel": "English / Gloss",
+    "entries": [
+      {
+        "id": "r-1",
+        "source": "Soup Hoành Thánh",
+        "target": "11. Bún Bò Huế"
+      },
+      {
+        "id": "r-2",
+        "source": "Chim Cút Rôti",
+        "target": "12. Thịt Lụi"
+      },
+      {
+        "id": "r-3",
+        "source": "3.",
+        "target": "Bánh Oai Vạc Chiên Hoặc Hấp (6 pcs.) 13. Bún Thịt Nướng"
+      },
+      {
+        "id": "r-4",
+        "source": "Bánh Bột Chiên Hành (8 pcs.)",
+        "target": "14. Bún Chả Giò"
+      },
+      {
+        "id": "r-5",
+        "source": "Bún Xào Đo Biến",
+        "target": "15. Chả Giò (2 pcs.)"
+      },
+      {
+        "id": "r-6",
+        "source": "Bánh Xèo",
+        "target": "16. Bún Thịt Nướng Chả Giò"
+      },
+      {
+        "id": "r-7",
+        "source": "Gỏi Tôm Hoặc Gỏi Gà",
+        "target": "17. Bún Tôm"
+      },
+      {
+        "id": "r-8",
+        "source": "Gỏi Ngo Sen",
+        "target": "18. Bún Tôm Thịt Nướng Chả Giò"
+      },
+      {
+        "id": "r-9",
+        "source": "Phở Hoặc Mì Gà",
+        "target": "19. Cá Salmon Hoặc Cá Bông Lau Hấp"
+      },
+      {
+        "id": "r-10",
+        "source": "Bò Xào Cà Ry",
+        "target": "20. Mì Xào"
+      },
+      {
+        "id": "r-11",
+        "source": "A",
+        "target": "Lotus Stem Salad."
+      },
+      {
+        "id": "r-12",
+        "source": "B",
+        "target": "Vietnamese Crepe. A traditional mixture of shrimp and pork, bean sprouts and a"
+      },
+      {
+        "id": "r-13",
+        "source": "C",
+        "target": "Noodle Soup with shredded chicken."
+      },
+      {
+        "id": "r-14",
+        "source": "D",
+        "target": "Wonton Soup. Shrimp, pork dumplings, lettuce, onion and scallions in chicken"
+      },
+      {
+        "id": "r-15",
+        "source": "E",
+        "target": "Beef stew “Huế Style”. Spicy lemon grass beef noodle soup and shrimp."
+      },
+      {
+        "id": "r-16",
+        "source": "F",
+        "target": "Scallions Pancake. Fried sweet flour with scallions."
+      },
+      {
+        "id": "r-17",
+        "source": "G",
+        "target": "Vermicelli1 with seafood sautéed with lemon grass sauce."
+      },
+      {
+        "id": "r-18",
+        "source": "H",
+        "target": "Vermicelli with crispy spring rolls."
+      },
+      {
+        "id": "r-19",
+        "source": "I",
+        "target": "Roasted Quail."
+      },
+      {
+        "id": "r-20",
+        "source": "J",
+        "target": "Filet of salmon or catfish steamed with ginger, scallions, and Chef’s special sauce."
+      },
+      {
+        "id": "r-21",
+        "source": "K",
+        "target": "Vermicelli with choice of grilled meat."
+      },
+      {
+        "id": "r-22",
+        "source": "L",
+        "target": "Beef sautéed in curry sauce."
+      },
+      {
+        "id": "r-23",
+        "source": "M",
+        "target": "Vermicelli with a choice of grilled meat with crispy spring rolls."
+      },
+      {
+        "id": "r-24",
+        "source": "N",
+        "target": "Vermicelli with shrimp, choice of grilled meat, and crispy spring rolls."
+      },
+      {
+        "id": "r-25",
+        "source": "O",
+        "target": "Saigon Ravioli Fried or Steamed. Homemade dumplings filled with a mixture of"
+      },
+      {
+        "id": "r-26",
+        "source": "P",
+        "target": "Teriyaki with choice of meat."
+      },
+      {
+        "id": "r-27",
+        "source": "Q",
+        "target": "Vietnamese salad. Choice of poached shrimp, chicken, or combination, with"
+      },
+      {
+        "id": "r-28",
+        "source": "R",
+        "target": "Crispy Spring Rolls. A savory mixture of ground pork, taro, carrots, onion, rice"
+      },
+      {
+        "id": "r-29",
+        "source": "S",
+        "target": "Vermicelli with grilled shrimp."
+      },
+      {
+        "id": "r-30",
+        "source": "T",
+        "target": "Sautéed crispy yellow noodle."
+      }
+    ]
+  },
+  "tasks": [
+    {
+      "id": "t1",
+      "label": "1",
+      "prompt": "Problem 2.3 Take-away Vietnamese (answer blank) name          1    2      3      4     5      6    7    8    9    10 description name          11   12    13     14     15     16   17   18   19   20 description"
+    }
+  ],
+  "pdf_url": "https://olimpicos.net/files/uklo/UKLO_2017_2_Q3.pdf",
+  "solution_pdf_url": "https://olimpicos.net/files/uklo/UKLO_2017_2_S3.pdf"
+}

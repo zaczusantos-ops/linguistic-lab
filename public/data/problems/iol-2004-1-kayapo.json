@@ -1,0 +1,123 @@
+{
+  "id": "iol-2004-1-kayapo",
+  "title": "Kayapo",
+  "olympiad": "IOL",
+  "year": 2004,
+  "language": "Kayapo",
+  "type": "rosetta",
+  "difficulty": "Olympiad",
+  "source_url": "https://olimpicos.net/iol/#2004",
+  "round": "Individual Contest",
+  "problem_number": "1",
+  "intro": "Translated into English by Boris L. Iomdin. Problem No.1 (10 points) Consider the following sentences in Kayapo1 language (printed in Latin transliteration) and their English translations:",
+  "corpus": {
+    "sourceLabel": "Kayapo",
+    "targetLabel": "English / Gloss",
+    "entries": [
+      {
+        "id": "r-1",
+        "source": "Atoro kêt",
+        "target": "You are not dancing"
+      },
+      {
+        "id": "r-2",
+        "source": "Ba m! m! anhê",
+        "target": "We are decorating you guys"
+      },
+      {
+        "id": "r-3",
+        "source": "Ba rê",
+        "target": "I am swimming"
+      },
+      {
+        "id": "r-4",
+        "source": "Ga iku",
+        "target": "You are devouring me"
+      },
+      {
+        "id": "r-5",
+        "source": "Ga m! to",
+        "target": "You guys are dancing"
+      },
+      {
+        "id": "r-6",
+        "source": "Ij\" m! akuru kêt",
+        "target": "I am not devouring you guys"
+      },
+      {
+        "id": "r-7",
+        "source": "M! aj\" inhêrê kêt",
+        "target": "You guys are not decorating me"
+      },
+      {
+        "id": "r-8",
+        "source": "M! irêrê kêt",
+        "target": "We are not swimming"
+      }
+    ]
+  },
+  "tasks": [
+    {
+      "id": "t1",
+      "label": "1",
+      "prompt": "Assignment 1. Translate into English; if you believe that some sentences have several translations, give all of them: Aje ikuru kêt Ba m! aku Irêrê kêt Assignment 2. Translate into Kayapo: You guys are not devouring us We are not decorating you guys We are dancing I am devouring you Note. ! and ê are specific vowels of Kayapo. Problem No.2 (10 points) A translator at the Swift News agency, which regularly receives lots of material in English,"
+    },
+    {
+      "id": "t2",
+      "label": "1",
+      "prompt": "Budget Cut Threatens Railway Modernization Project Funding."
+    },
+    {
+      "id": "t3",
+      "label": "2",
+      "prompt": "Cold Winter Threatens Start of Shipping Season in Small Lakes."
+    },
+    {
+      "id": "t4",
+      "label": "3",
+      "prompt": "Insanitariness in Brobdingnag Threatens Cholera Outbreak."
+    },
+    {
+      "id": "t5",
+      "label": "4",
+      "prompt": "New Crisis in Blefuscu Threatens Collapse of Peace Talks."
+    },
+    {
+      "id": "t6",
+      "label": "5",
+      "prompt": "Password Leak From Megasoft Threatens Mass Piracy."
+    },
+    {
+      "id": "t7",
+      "label": "6",
+      "prompt": "Population Crisis in Lilliput Threatens Tax Reform."
+    },
+    {
+      "id": "t8",
+      "label": "7",
+      "prompt": "Sudden Weather Change Threatens Arrival of Reinforcements to Besieged City."
+    },
+    {
+      "id": "t9",
+      "label": "8",
+      "prompt": "Suspension of Talks Threatens Peace Process in Lilliput and Blefus#u."
+    },
+    {
+      "id": "t10",
+      "label": "9",
+      "prompt": "Unexpected Event in Country of Houyhnhnms Threatens Early Elections."
+    },
+    {
+      "id": "t11",
+      "label": "10",
+      "prompt": "Terrorists Activity Threatens Public Security."
+    },
+    {
+      "id": "t12",
+      "label": "11",
+      "prompt": "Global Cooling Threatens Food Shortages. Assignment. Indicate which titles did not correspond to the contents of the articles after translations. Give the appropriate translations. Explain your solution. Note. Knowledge of English is NOT NECESSARY for the solution of the problem. Lilliput, Blefus!u, Brobdingnag and Country of Houyhnhnms are imaginary countries, featured in the writings by Jonathan Swift, an English writer (1667–1745)."
+    }
+  ],
+  "pdf_url": "https://olimpicos.net/files/iol/IOL_2004_Q1-5.pdf",
+  "solution_pdf_url": "https://olimpicos.net/files/iol/IOL_2004_S1-5.pdf"
+}

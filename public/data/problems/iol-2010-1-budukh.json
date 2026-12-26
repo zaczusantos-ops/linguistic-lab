@@ -1,0 +1,113 @@
+{
+  "id": "iol-2010-1-budukh",
+  "title": "Budukh",
+  "olympiad": "IOL",
+  "year": 2010,
+  "language": "Budukh",
+  "type": "rosetta",
+  "difficulty": "Olympiad",
+  "source_url": "https://olimpicos.net/iol/#2010",
+  "round": "Individual Contest",
+  "problem_number": "1",
+  "intro": "low score unless accompanied by an explanation. Problem #1 (20 points). Given are verbs of the Budukh language in three forms: Fill in the vacant cells (you don’t have to fill in the shaded ones). !! The Budukh language belongs to the Nakh-Daghestanian language family. It is spo- ken by approx. 5 000 people in Azerbaijan. ö and ü = French eu and u (German ö and ü); ï ≈ u in but. č, č. , o1, h˛, j , k., q̇ , š , .t, w , x are consonants. —Ivan Derzhanski Individual Contest Problems Problem #2 (20 points). Given are Drehu numerals in alphabetical order and their values in ascending order: caatr nge caako, caatr nge caangömen, caatr nge caaqaihano,",
+  "corpus": {
+    "sourceLabel": "Budukh",
+    "targetLabel": "English / Gloss",
+    "entries": [
+      {
+        "id": "r-1",
+        "source": "amarxar",
+        "target": "arxara"
+      },
+      {
+        "id": "r-2",
+        "source": "arxara",
+        "target": "sleep"
+      },
+      {
+        "id": "r-3",
+        "source": "h˛ümoč. onxu",
+        "target": "h˛üč. onxuna"
+      },
+      {
+        "id": "r-4",
+        "source": "h˛ürč. onxuna",
+        "target": "overtake"
+      },
+      {
+        "id": "r-5",
+        "source": "?",
+        "target": "jölküla"
+      },
+      {
+        "id": "r-6",
+        "source": "jölküla",
+        "target": "make to roll"
+      },
+      {
+        "id": "r-7",
+        "source": "?",
+        "target": "quroo1ura"
+      },
+      {
+        "id": "r-8",
+        "source": "quroo1ura",
+        "target": "bring to a halt"
+      },
+      {
+        "id": "r-9",
+        "source": "?",
+        "target": "sonk.ona"
+      },
+      {
+        "id": "r-10",
+        "source": "sonk.ona",
+        "target": "be startled"
+      },
+      {
+        "id": "r-11",
+        "source": "amolq̇ol",
+        "target": "?"
+      },
+      {
+        "id": "r-12",
+        "source": "alq̇ola",
+        "target": "sit down"
+      }
+    ]
+  },
+  "tasks": [
+    {
+      "id": "t1",
+      "label": "a",
+      "prompt": "Determine the correct correspondences."
+    },
+    {
+      "id": "t2",
+      "label": "b",
+      "prompt": "Write in numerals: köniatr nge eke + caatr nge luepi = ekaatr nge ekako luengömen + luako = ekeqaihano"
+    },
+    {
+      "id": "t3",
+      "label": "c",
+      "prompt": "Write out in Drehu: 21, 48, 83. ! !    The Drehu language belongs to the Austronesian language family. It is spoken by approx. 10 000 people on Lifu Island to the east of New Caledonia. c = ch in church; ng = ng in hang; ö = French eu or German ö; q is a voiceless w (as wh in Scottish or Southern American which); tr ≈ English t in art, uttered with the tip of the tongue turned back. —Ksenia Gilyarova Problem #3 (20 points). Blissymbolics is a universal system of symbols devised by"
+    },
+    {
+      "id": "t4",
+      "label": "a",
+      "prompt": "Determine the correct correspondences."
+    },
+    {
+      "id": "t5",
+      "label": "b",
+      "prompt": "Indicate what the following symbols mean, knowing that two of them have the same meaning:"
+    },
+    {
+      "id": "t6",
+      "label": "c",
+      "prompt": "Write in Blissymbolics: air; body (torso); to rise; east; sad. —Alexander Piperski Individual Contest Problems Problem #4 (20 points). One of the major achievements in genetics was the decipherment of the genetic code—the creation of an mRNA–polypeptide dictionary. Polypeptides (proteins) are building blocks of all living organisms. Polypeptide molecules are chains that consist of amino acids (denoted as Arg, Leu, Phe etc.), and it is the sequence of amino acids in the"
+    }
+  ],
+  "pdf_url": "https://olimpicos.net/files/iol/IOL_2010_Q1-5.pdf",
+  "solution_pdf_url": "https://olimpicos.net/files/iol/IOL_2010_S1-5.pdf"
+}

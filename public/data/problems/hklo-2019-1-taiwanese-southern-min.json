@@ -1,0 +1,78 @@
+{
+  "id": "hklo-2019-1-taiwanese-southern-min",
+  "title": "Taiwanese Southern-Min",
+  "olympiad": "HKLO",
+  "year": 2019,
+  "language": "Taiwanese Southern-Min",
+  "type": "rosetta",
+  "difficulty": "Intermediate",
+  "source_url": "https://olimpicos.net/hklo/#2019",
+  "round": "Problems",
+  "problem_number": "1",
+  "intro": "Individual Contest Problems\n\n24 March 2019 Individual Contest Problems\n\nRules for writing out the solutions Do not copy the statements of the problems. Write down your solution to each problem on the answer booklet. Your answers must be well-supported by argument. Even a perfectly correct answer will be given a low score unless accompanied by an explanation.\n\nProblem 1 (15 points). Taiwanese Southern-Min\n\nTaiwanese Southern-Min is a Sinitic tonal language with 7 tones. Historically, due to the 50 years of Japanese occupation that ended with World War II, many loan words are borrowed through Japanese, but originally from (mostly) English. This means that many of Japanese language’s constraints on loan words are also adopted by Taiwanese. The following is a selected list of Taiwanese loan words and their English (French in one example) origin, without showing their Japanese pivot Note that the numerical subscripts are tone makers, with 1 being the highest and 5 being the lowest. Hence 51 means high falling, 33 means mid-level, while a single 3 means that the duration is short; etc.",
+  "corpus": {
+    "sourceLabel": "Taiwanese Southern-Min",
+    "targetLabel": "English / Gloss",
+    "entries": [
+      {
+        "id": "r-1",
+        "source": "Taiwanese Southern-Min",
+        "target": "English/French"
+      },
+      {
+        "id": "r-2",
+        "source": "ba55 tah3",
+        "target": "butter"
+      },
+      {
+        "id": "r-3",
+        "source": "bat3 te55 lih3",
+        "target": "battery"
+      },
+      {
+        "id": "r-4",
+        "source": "bi51 lu11",
+        "target": "beer"
+      },
+      {
+        "id": "r-5",
+        "source": "ha55 muh3",
+        "target": "ham"
+      },
+      {
+        "id": "r-6",
+        "source": "khe33 tsiap5 puh3",
+        "target": "ketchup"
+      },
+      {
+        "id": "r-7",
+        "source": "sap5-bûn35",
+        "target": "savon"
+      },
+      {
+        "id": "r-8",
+        "source": "se33 bi55 looh3",
+        "target": "Savile Row"
+      },
+      {
+        "id": "r-9",
+        "source": "oo33 too55 bai51",
+        "target": "auto-bike"
+      },
+      {
+        "id": "r-10",
+        "source": "uai35 siat5 tsuh3",
+        "target": "white shirt"
+      }
+    ]
+  },
+  "tasks": [
+    {
+      "id": "t1",
+      "label": "1",
+      "prompt": "Solve the tasks in the Official Problem PDF and record your rules and translations here."
+    }
+  ],
+  "pdf_url": "https://olimpicos.net/files/hklo/HKLO_2019_Q1.pdf",
+  "solution_pdf_url": "https://olimpicos.net/files/hklo/HKLO_2019_S1.pdf"
+}

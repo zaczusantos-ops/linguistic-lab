@@ -1,0 +1,83 @@
+{
+  "id": "hklo-2021-2-hungarian",
+  "title": "Hungarian",
+  "olympiad": "HKLO",
+  "year": 2021,
+  "language": "Hungarian",
+  "type": "rosetta",
+  "difficulty": "Intermediate",
+  "source_url": "https://olimpicos.net/hklo/#2021",
+  "round": "Problems",
+  "problem_number": "2",
+  "intro": "Individual Contest Problems\n\nProblem 2 (30 points). Hungarian\n\nGiven below are some sentences in Hungarian, together with their translations into English. The gnome brought the jug into the carriage. Don’t throw (you sg.) the gnome into the jug! Bring (you pl.) the potato into the house! You (pl.) didn’t fish the jug from the river. Write (you sg.) that he didn’t throw the jug! You (pl.) knew that they stole the potato from the house. The gnome told the boy not to put the potato into the carriages.",
+  "corpus": {
+    "sourceLabel": "Hungarian",
+    "targetLabel": "English / Gloss",
+    "entries": [
+      {
+        "id": "r-1",
+        "source": "(b)",
+        "target": "Translate into English:"
+      },
+      {
+        "id": "r-2",
+        "source": "15.",
+        "target": "A fiúk kihozták a korsót a házból."
+      },
+      {
+        "id": "r-3",
+        "source": "16.",
+        "target": "Berakta a krumplit a kocsiba."
+      },
+      {
+        "id": "r-4",
+        "source": "17.",
+        "target": "A fiú a manóknak írta, hogy mossák a disznót."
+      },
+      {
+        "id": "r-5",
+        "source": "18.",
+        "target": "A disznó nem mondta, hogy a fiúnak írtad, hogy ne lopja ki a krumplit a hamuból."
+      },
+      {
+        "id": "r-6",
+        "source": "(c)",
+        "target": "Translate into Hungarian:"
+      },
+      {
+        "id": "r-7",
+        "source": "19.",
+        "target": "The boys didn’t want the gnomes to bring the carriage."
+      },
+      {
+        "id": "r-8",
+        "source": "20.",
+        "target": "Let him fish the ash from the jugs!"
+      },
+      {
+        "id": "r-9",
+        "source": "21.",
+        "target": "Don’t bury (you pl.) the pig into the ash!"
+      },
+      {
+        "id": "r-10",
+        "source": "22.",
+        "target": "You (pl.) said that they brought the potato from the river."
+      },
+      {
+        "id": "r-11",
+        "source": "23.",
+        "target": "You (sg.) didn’t write that the boys told the pig that the gnome mustn’t bring the ash."
+      }
+    ]
+  },
+  "tasks": [
+    {
+      "id": "t1",
+      "label": "1",
+      "prompt": "Solve the tasks in the Official Problem PDF and record your rules and translations here."
+    }
+  ],
+  "pdf_url": "https://olimpicos.net/files/hklo/HKLO_2021_Q2.pdf",
+  "solution_pdf_url": "https://olimpicos.net/files/hklo/HKLO_2021_S2.pdf"
+}

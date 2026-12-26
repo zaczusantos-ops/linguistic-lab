@@ -1,0 +1,88 @@
+{
+  "id": "naclo-2021-round-202-19-peace-only",
+  "title": "Peace Only",
+  "olympiad": "NACLO",
+  "year": 2021,
+  "language": "Jamsay",
+  "type": "rosetta",
+  "difficulty": "Intermediate",
+  "source_url": "https://olimpicos.net/naclo/#2021",
+  "round": "Problems",
+  "problem_number": "19",
+  "intro": "Jamsay is a Dogon language spoken in Mali and Burkina Faso by around 130,000 people. Its name derives from a common greeting, jâm sǎy, meaning “peace only.” Here are some sentences in Jamsay, along with their English translations. Only thin blacksmiths see all the houses. I locked the door because thieves hide on the road. The blacksmith has already criticized all weavers because I stepped on his melon. The old European eats all crooked melons. You have already unlocked his new house, haven’t you? I took my foot off the road because I saw a fast dog. A cat remembers an old house. You follow only dogs and small cats in the village. ́ w sábù ànsá:rám∴ sùrgɔ̂m∴ ìjú bé kùn sáŋátìba là:",
+  "corpus": {
+    "sourceLabel": "Jamsay",
+    "targetLabel": "English / Gloss",
+    "entries": [
+      {
+        "id": "r-1",
+        "source": "1.",
+        "target": "jɛ̀mɛ̀m dɔ̀ŋúm sǎy úró bé kùn∴ fú: ɛ:́ tɔ́ɣɔ̀ba"
+      },
+      {
+        "id": "r-2",
+        "source": "2.",
+        "target": "mɔ̀:ká: kùn sɔ́ɣɔ́tìm sábù gùgùyním ójù bàŋátɔ́ɣɔ̀ba"
+      },
+      {
+        "id": "r-3",
+        "source": "3.",
+        "target": "jɛḿ ɛ̀n kùn sùrgɔ̂m∴ fú: jɛ̀:rɛj́ ɛ̀ sábù wó gùgûn námátìm"
+      },
+      {
+        "id": "r-4",
+        "source": "4.",
+        "target": "ànsà:ràn pɛ̀ynín kùn gùgùn gɔ̂n bé∴ fú: ñɛ:́ tɔ́ɣɔ̀"
+      },
+      {
+        "id": "r-5",
+        "source": "5.",
+        "target": "wó ùrò kàná sɔ́ɣɔ́rɔ́jɛ̀w là:"
+      },
+      {
+        "id": "r-6",
+        "source": "6.",
+        "target": "ójú kùn námárnátìm sábù ìjù téré ɛ:́ tìm"
+      },
+      {
+        "id": "r-7",
+        "source": "7.",
+        "target": "nìnìwné ùrò pɛy̌ n náŋárnátɔ́ɣɔ̀"
+      },
+      {
+        "id": "r-8",
+        "source": "8.",
+        "target": "ìjú bé∴ nìnìwnè těyn bé∴ sǎy ànà dìgɛt́ ɔ́ɣɔ̀w"
+      },
+      {
+        "id": "r-9",
+        "source": "9.",
+        "target": "àná kùn jɛ̀:rɛtì"
+      },
+      {
+        "id": "r-10",
+        "source": "10.",
+        "target": "gùgùynìn gɔ́nìn kùn úró kùn sáŋárnájɛ̀ là:"
+      },
+      {
+        "id": "r-11",
+        "source": "11.",
+        "target": "sùrgɔ̀n térén ɛ̀mɛ́ úrò páɣátɔ́ɣɔ̀"
+      },
+      {
+        "id": "r-12",
+        "source": "12.",
+        "target": "mǎŋgòlò bé kùn ñɛ:́ jɛ̀m"
+      }
+    ]
+  },
+  "tasks": [
+    {
+      "id": "t1",
+      "label": "1",
+      "prompt": "Solve the tasks in the Official Problem PDF and record your rules and translations here."
+    }
+  ],
+  "pdf_url": "https://olimpicos.net/files/naclo/NACLO_2021_2_Q19.pdf",
+  "solution_pdf_url": "https://olimpicos.net/files/naclo/NACLO_2021_2_S19.pdf"
+}

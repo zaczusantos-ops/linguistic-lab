@@ -1,0 +1,143 @@
+{
+  "id": "aplo-2024-4-mairasi",
+  "title": "Mairasi",
+  "olympiad": "APLO",
+  "year": 2024,
+  "language": "Mairasi",
+  "type": "rosetta",
+  "difficulty": "Advanced",
+  "source_url": "https://olimpicos.net/aplo/#2024",
+  "round": "Problems",
+  "problem_number": "4",
+  "intro": "Problem 4 (20 points). Here are some sentences in Mairasi and their English translations: bumbuemnyai basket. [literally: hit his face]. the bow] using his hand (in preparation to shoot). Sentences 9 and 10 can be translated into English in two different ways, but only one translation for each is provided here.",
+  "corpus": {
+    "sourceLabel": "Mairasi",
+    "targetLabel": "English / Gloss",
+    "entries": [
+      {
+        "id": "r-1",
+        "source": "omo obae avu nayomnai",
+        "target": "I chased my grandfather."
+      },
+      {
+        "id": "r-2",
+        "source": "eeme domba teosnyai",
+        "target": "We sacrificed the sheep (sg)."
+      },
+      {
+        "id": "r-3",
+        "source": "sika nasai uratu imbiemnyai",
+        "target": "The black cat dropped the fish (sg)."
+      },
+      {
+        "id": "r-4",
+        "source": "neme uratu neii navairjonnev",
+        "target": "You (sg) caught the small fish (pl)."
+      },
+      {
+        "id": "r-5",
+        "source": "tat naii nabae nani navaseen",
+        "target": "The small child kept hitting his tired father."
+      },
+      {
+        "id": "r-6",
+        "source": "eme tat javiit mesionyev",
+        "target": "You (pl) hid the children using the basket."
+      },
+      {
+        "id": "r-7",
+        "source": "aasi nevwer domba nayemnyev",
+        "target": "The big dogs chased the sheep (pl)."
+      },
+      {
+        "id": "r-8",
+        "source": "eme onggwasa teoiei",
+        "target": "You (pl) cut (past) my hair."
+      },
+      {
+        "id": "r-9",
+        "source": "eme nebae fuati avwer uvuoiei",
+        "target": "You (pl) dipped their big net in the water."
+      },
+      {
+        "id": "r-10",
+        "source": "nebae avu javii asai maimaitavemai",
+        "target": "Your (sg) grandfather kept carrying the black"
+      },
+      {
+        "id": "r-11",
+        "source": "ebae bembe newas namor buenggei",
+        "target": "Your (pl) angry pigs hit (past) him in the face"
+      },
+      {
+        "id": "r-12",
+        "source": "obae nani jerung narovot navairjemai",
+        "target": "My father drew the bow [literally: pulled back"
+      }
+    ]
+  },
+  "tasks": [
+    {
+      "id": "t1",
+      "label": "a",
+      "prompt": "Translate into English:"
+    },
+    {
+      "id": "t2",
+      "label": "13",
+      "prompt": "omo domba nesai maitavomnev"
+    },
+    {
+      "id": "t3",
+      "label": "14",
+      "prompt": "neme eebae jerung imbionai"
+    },
+    {
+      "id": "t4",
+      "label": "15",
+      "prompt": "eeme eenggwasa eerovot uvuosei"
+    },
+    {
+      "id": "t5",
+      "label": "16",
+      "prompt": "omo fuati aii teonggai"
+    },
+    {
+      "id": "t6",
+      "label": "b",
+      "prompt": "The following sentence is grammatically incorrect:"
+    },
+    {
+      "id": "t7",
+      "label": "17",
+      "prompt": "tat neii javii avwer imbiemai Explain why."
+    },
+    {
+      "id": "t8",
+      "label": "c",
+      "prompt": "Translate into Mairasi:"
+    },
+    {
+      "id": "t9",
+      "label": "18",
+      "prompt": "We sacrificed the big fish (pl)."
+    },
+    {
+      "id": "t10",
+      "label": "19",
+      "prompt": "I made your (sg) black dog swim."
+    },
+    {
+      "id": "t11",
+      "label": "20",
+      "prompt": "You (pl) hid his grandfather using the net."
+    },
+    {
+      "id": "t12",
+      "label": "21",
+      "prompt": "You (sg) kept hitting their small basket using your (sg) hand. △ !    Mairasi belongs to the Mairasi family. It is spoken by approx. 2,500 people in the Indonesian province of West Papua. ng = ng in king; y = y in yet. sg = singular; pl = plural; past = past tense.                  — Kazune Sato, Minkyu Kim"
+    }
+  ],
+  "pdf_url": "https://olimpicos.net/files/aplo/APLO_2024_Q4.pdf",
+  "solution_pdf_url": "https://olimpicos.net/files/aplo/APLO_2024_S4.pdf"
+}

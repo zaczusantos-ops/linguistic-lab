@@ -1,0 +1,89 @@
+{
+  "id": "naclo-2025-round-201-2-swidden-in-plain-sight",
+  "title": "Swidden in Plain Sight",
+  "olympiad": "NACLO",
+  "year": 2025,
+  "language": "Kri",
+  "type": "kibuzi",
+  "difficulty": "Intermediate",
+  "source_url": "https://olimpicos.net/naclo/#2025",
+  "round": "Problems",
+  "problem_number": "2",
+  "intro": "Kri is a Vietic language spoken in Laos, with about 250 speakers as of 2009. Below are some words in Kri, alongside their English translations. Kri vowels come in two registers, heavy and light, but for simplicity this distinction is not marked in this problem. B1. Give the Kri word for each of the following: As an example, this verb can be used to describe the point a few weeks into a puppy’s life, when its eyes open for the first time. An arm span is the length of a person’s outstretched arms, from fingertips to fingertips. Purse-hand means to put the thumb and other four fingers together in a pinching motion. A swidden is an agricultural field that has been cleared by cutting and burning vegetation. A hand span is the length of a person’s hand. Here are six more Kri words. Their English meanings are given below, in a random order. B2. Match each Kri word to its English translation by writing one letter (A-F) per box:",
+  "corpus": {
+    "sourceLabel": "Kri",
+    "targetLabel": "Translations (Scrambled)",
+    "sourceItems": [
+      {
+        "id": "s-1",
+        "text": "to scoop out strips of a vegetable for food preparation"
+      },
+      {
+        "id": "s-2",
+        "text": "to fall off (as a fruit does)"
+      },
+      {
+        "id": "s-3",
+        "text": "an instrument to scoop out strips of a vegetable"
+      },
+      {
+        "id": "s-4",
+        "text": "to take someone across (e.g., across a river)"
+      },
+      {
+        "id": "s-5",
+        "text": "tongs, pincers"
+      },
+      {
+        "id": "s-6",
+        "text": "to pick something off (e.g., to pick a berry off of a bush)"
+      },
+      {
+        "id": "s-7",
+        "text": "2.                   3.              4.               5.                6."
+      },
+      {
+        "id": "s-8",
+        "text": "a river"
+      },
+      {
+        "id": "s-9",
+        "text": "to put someone into a river"
+      },
+      {
+        "id": "s-10",
+        "text": "to cross over"
+      },
+      {
+        "id": "s-11",
+        "text": "a cross"
+      }
+    ],
+    "targetItems": [
+      {
+        "id": "t-1",
+        "label": "B",
+        "text": "Swidden in Plain Sight (1/2) [10 Points]"
+      },
+      {
+        "id": "t-2",
+        "label": "B",
+        "text": "Swidden in Plain Sight (2/2)"
+      },
+      {
+        "id": "t-3",
+        "label": "A",
+        "text": "kaleer           B. kleer            C. koorq        D. krneep        E. krnoorq        F. paraang"
+      }
+    ]
+  },
+  "tasks": [
+    {
+      "id": "t1",
+      "label": "1",
+      "prompt": "Solve the tasks in the Official Problem PDF and record your rules and translations here."
+    }
+  ],
+  "pdf_url": "https://olimpicos.net/files/naclo/NACLO_2025_1_Q2.pdf",
+  "solution_pdf_url": "https://olimpicos.net/files/naclo/NACLO_2025_1_S2.pdf"
+}

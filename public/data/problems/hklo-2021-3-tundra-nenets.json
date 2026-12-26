@@ -1,0 +1,106 @@
+{
+  "id": "hklo-2021-3-tundra-nenets",
+  "title": "Tundra Nenets",
+  "olympiad": "HKLO",
+  "year": 2021,
+  "language": "Tundra Nenets",
+  "type": "phonology",
+  "difficulty": "Intermediate",
+  "source_url": "https://olimpicos.net/hklo/#2021",
+  "round": "Problems",
+  "problem_number": "3",
+  "intro": "Individual Contest Problems\n\nProblem 3 (30 points). Tundra Nenets\n\nGiven below are some structures in Tundra Nenets together with their translations in English in random order.\n\n(a) Make the correct correspondences. (b) Translate into English: səwkocya, sar’o. (c) Knowing that pii’ means night, translate into Tundra Nenets: dusk, leaf, stormy night, sunny day. (!) No additional explanation besides the answer is required, nor will be marked —Vlad A. Neacșu, adapted from Romanian Linguistics Olympiad 2016",
+  "corpus": {
+    "formALabel": "Form A",
+    "formBLabel": "Form B",
+    "entries": [
+      {
+        "id": "p-1",
+        "formA": "yal’a",
+        "formB": "A)",
+        "gloss": "autumn"
+      },
+      {
+        "id": "p-2",
+        "formA": "xayer",
+        "formB": "B)",
+        "gloss": "dawn"
+      },
+      {
+        "id": "p-3",
+        "formA": "xa’masi",
+        "formB": "C)",
+        "gloss": "day"
+      },
+      {
+        "id": "p-4",
+        "formA": "yal’a tarp",
+        "formB": "D)",
+        "gloss": "fire"
+      },
+      {
+        "id": "p-5",
+        "formA": "xə’",
+        "formB": "E)",
+        "gloss": "lightning"
+      },
+      {
+        "id": "p-6",
+        "formA": "sar’olank yal’a",
+        "formB": "F)",
+        "gloss": "raindrop"
+      },
+      {
+        "id": "p-7",
+        "formA": "sar’o səwkocya",
+        "formB": "G)",
+        "gloss": "rainy day"
+      },
+      {
+        "id": "p-8",
+        "formA": "wəba’ xa’m",
+        "formB": "H)",
+        "gloss": "storm"
+      },
+      {
+        "id": "p-9",
+        "formA": "xəxə’ sar’o",
+        "formB": "I)",
+        "gloss": "sun"
+      },
+      {
+        "id": "p-10",
+        "formA": "xəxə’ ty’",
+        "formB": "J)",
+        "gloss": "thunder"
+      },
+      {
+        "id": "p-11",
+        "formA": "tarpa’si",
+        "formB": "K)",
+        "gloss": "to appear"
+      },
+      {
+        "id": "p-12",
+        "formA": "ty’",
+        "formB": "L)",
+        "gloss": "to fall"
+      },
+      {
+        "id": "p-13",
+        "formA": "sar’omsi",
+        "formB": "M)",
+        "gloss": "to rain"
+      }
+    ]
+  },
+  "tasks": [
+    {
+      "id": "t1",
+      "label": "1",
+      "prompt": "Solve the tasks in the Official Problem PDF and record your rules and translations here."
+    }
+  ],
+  "pdf_url": "https://olimpicos.net/files/hklo/HKLO_2021_Q3.pdf",
+  "solution_pdf_url": "https://olimpicos.net/files/hklo/HKLO_2021_S3.pdf"
+}

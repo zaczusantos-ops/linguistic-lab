@@ -1,0 +1,43 @@
+{
+  "id": "naclo-2010-round-202-16-khipu",
+  "title": "Khipu",
+  "olympiad": "NACLO",
+  "year": 2010,
+  "language": "Khipu",
+  "type": "rosetta",
+  "difficulty": "Intermediate",
+  "source_url": "https://olimpicos.net/naclo/#2010",
+  "round": "Problems",
+  "problem_number": "16",
+  "intro": "(10 points) Of all the major Bronze Age civilizations, there is only one for which we cannot (yet) find evidence of writing: the Inca Empire. Instead, a scribe-like class called the khipukamayuq kept records on collections of intricate knotted strings called khipu. These knots are not random: there is a meaningful pattern that you can discover if you examine them closely. Each of these three groups of strings (two on this page, one on the next) is independent, but the same pat- tern is used in each. Patterns similar to this are frequent on real khipu, but only about 2/3 of the \"khipu code\" has been deciphered. The rest remains mysterious, and linguists, mathematicians, and computer scientists are still trying to uncover their secrets. P1 (6 points). This khipu has lost one of its strings. Can you figure out what was on it? Draw the missing string where the dotted line is. P2 (4 points). Explain your answer.",
+  "corpus": {
+    "sourceLabel": "Khipu",
+    "targetLabel": "English / Gloss",
+    "entries": [
+      {
+        "id": "r-1",
+        "source": "YOUR NAME:",
+        "target": "REGISTRATION #:"
+      },
+      {
+        "id": "r-2",
+        "source": "YOUR NAME:",
+        "target": "REGISTRATION #:"
+      },
+      {
+        "id": "r-3",
+        "source": "YOUR NAME:",
+        "target": "REGISTRATION #:"
+      }
+    ]
+  },
+  "tasks": [
+    {
+      "id": "t1",
+      "label": "1",
+      "prompt": "Solve the tasks in the Official Problem PDF and record your rules and translations here."
+    }
+  ],
+  "pdf_url": "https://olimpicos.net/files/naclo/NACLO_2010_2_Q16.pdf",
+  "solution_pdf_url": "https://olimpicos.net/files/naclo/NACLO_2010_2_S16.pdf"
+}

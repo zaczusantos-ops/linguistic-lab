@@ -1,0 +1,143 @@
+{
+  "id": "plo-2020-5-altai-ed-up",
+  "title": "Altai-ed Up",
+  "olympiad": "PLO",
+  "year": 2020,
+  "language": "Bahinemo",
+  "type": "rosetta",
+  "difficulty": "Advanced",
+  "source_url": "https://olimpicos.net/plo/#2020",
+  "round": "Junior and Senior",
+  "problem_number": "5",
+  "intro": "Assignment 3: (8 marks) Translate the following Hindu-Arabic numerals to Bahinemo. When possible, give both the shorthand and the long form of the numbers in Bahinemo.\n\n(c) 81 – Aparna Gupte Here are some sentences in English and their corresponding Altaian5 translations6 : Altai is a Turkic language, spoken officially in the Altai Republic, Russia. a, o, y, ы are back/hard vowels and ӧ, ӱ, e, и are front/soft vowels. All other characters are consonants. Data has been simplified.",
+  "corpus": {
+    "sourceLabel": "Bahinemo",
+    "targetLabel": "English / Gloss",
+    "entries": [
+      {
+        "id": "r-1",
+        "source": "(a) 17",
+        "target": "(d) 180"
+      },
+      {
+        "id": "r-2",
+        "source": "(b) 29",
+        "target": "(e) 23"
+      },
+      {
+        "id": "r-3",
+        "source": "Problem 6: Altai-ed up",
+        "target": "(20 marks)"
+      },
+      {
+        "id": "r-4",
+        "source": "мен кече oл aтды сарайдa тапгaнм.",
+        "target": "I found that horse in the barn yesterday."
+      },
+      {
+        "id": "r-5",
+        "source": "мен сенди айылдa сакдым.",
+        "target": "I waited for you at home."
+      },
+      {
+        "id": "r-6",
+        "source": "бис ӧлӧҥдe ойнодыыс.",
+        "target": "We played on the lawn."
+      },
+      {
+        "id": "r-7",
+        "source": "oл кече бy самарады алгaн.",
+        "target": "He/she received this letter yesterday."
+      },
+      {
+        "id": "r-8",
+        "source": "oлор кече кыр баргaн.",
+        "target": "They went to a mountain yesterday."
+      },
+      {
+        "id": "r-9",
+        "source": "бис кече ӱредичи школыпдa сакгaныс.",
+        "target": "We waited for a teacher in school yesterday."
+      },
+      {
+        "id": "r-10",
+        "source": "cен кече јÿсгeнҥ.",
+        "target": "You swam yesterday."
+      },
+      {
+        "id": "r-11",
+        "source": "ÿредичи самара бичди.",
+        "target": "The teacher wrote a letter."
+      },
+      {
+        "id": "r-12",
+        "source": "зне кече бy бичикди кычыргaн.",
+        "target": "The mother read this book yesterday."
+      },
+      {
+        "id": "r-13",
+        "source": "yул кӧлди барды.",
+        "target": "The boy went to the lake."
+      },
+      {
+        "id": "r-14",
+        "source": "cен малды азырадыҥ.",
+        "target": "You fed the cattle."
+      },
+      {
+        "id": "r-15",
+        "source": "бала самара турадa тапды.",
+        "target": "The child found a letter in the house."
+      }
+    ]
+  },
+  "tasks": [
+    {
+      "id": "t1",
+      "label": "1",
+      "prompt": "Assignment 1: (8 marks) Translate the following English sentences to Altai:"
+    },
+    {
+      "id": "t2",
+      "label": "a",
+      "prompt": "The mother found this book in the school."
+    },
+    {
+      "id": "t3",
+      "label": "b",
+      "prompt": "We played on the mountain yesterday."
+    },
+    {
+      "id": "t4",
+      "label": "c",
+      "prompt": "The boy fed a horse on the lawn."
+    },
+    {
+      "id": "t5",
+      "label": "d",
+      "prompt": "You wrote a letter yesterday. Assignment 2: (8 marks) Translate the following Altaian sentences to English:"
+    },
+    {
+      "id": "t6",
+      "label": "a",
+      "prompt": "oл oл самарады кычырды."
+    },
+    {
+      "id": "t7",
+      "label": "b",
+      "prompt": "бала менди сакды."
+    },
+    {
+      "id": "t8",
+      "label": "c",
+      "prompt": "oлор кече кӧлдe јӱсгeн."
+    },
+    {
+      "id": "t9",
+      "label": "d",
+      "prompt": "мен кече школыпды баргaнм. Assignment 3: (4 marks) How are words or parts of words put together to form a valid Altaian sentence? What are their meanings and functions? – Aparna Gupte This is the end. We would like to hear your feedback about this exam! After the exam is over, please visit ?iiT,ffiBMvX++fTHQkykyDmMBQ`@722/# +F."
+    }
+  ],
+  "pdf_url": "https://olimpicos.net/files/plo/PLO_2020_Q5.pdf",
+  "solution_pdf_url": "https://olimpicos.net/files/plo/PLO_2020_S5.pdf"
+}

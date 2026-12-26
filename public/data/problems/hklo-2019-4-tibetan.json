@@ -1,0 +1,58 @@
+{
+  "id": "hklo-2019-4-tibetan",
+  "title": "Tibetan",
+  "olympiad": "HKLO",
+  "year": 2019,
+  "language": "Tibetan",
+  "type": "phonology",
+  "difficulty": "Intermediate",
+  "source_url": "https://olimpicos.net/hklo/#2019",
+  "round": "Problems",
+  "problem_number": "4",
+  "intro": "Individual Contest Problems\n\nProblem 4 (20 points). Tibetan\n\nThe Tibetic languages, consisting of a number of modern dialects such as Central Tibetan, Khams Tibetan and Amdo Tibetan, are typically written in the Tibetan alphabet. The writing system of Tibetan is relatively conservative, reflecting the phonology of the prestigious Classical Tibetan. The modern Tibetan dialects (New Tibetan, NT) have undergone tremendous changes in their phonological systems compared with Classical Tibetan (CT).\n\n(1) The Wylie scheme is a method for transliterating the Tibetan script into Latin letters. Some examples of the Wylie transliteration are illustrated in the following table.\n\nགི           ཁྲ          ཏ     འཕུར      མོ     སྤལ       དེ      བརོད        ང       ན           ལྡ gi       khra           ta     ‘phur    mo     sbal       de     brjod       nga      na         lda\n\nསོགས བསམ                 ཀུན     གཡུ     ཐབ      རྒྱུ   བཟོས        སེ        དཔིད    སོད         བྲག sogs      bsam          kun     g.yu     thab   rgyu    bzlos      skye       dpyid spyod       brag\n\nRead the examples given above and transliterate the following Tibetan texts.\n\n1       2        3       4         5       6           7",
+  "corpus": {
+    "formALabel": "Form A",
+    "formBLabel": "Form B",
+    "entries": [
+      {
+        "id": "p-1",
+        "formA": "དབང",
+        "formB": "གོལ འཐམས ཕྲུག",
+        "gloss": "བསེབ བསིགས བརྐྱང"
+      },
+      {
+        "id": "p-2",
+        "formA": "CT",
+        "formB": ">",
+        "gloss": "NT"
+      },
+      {
+        "id": "p-3",
+        "formA": "Central: Lhasa",
+        "formB": "Khams: Dege",
+        "gloss": "Amdo: Bla-brang"
+      },
+      {
+        "id": "p-4",
+        "formA": "CT",
+        "formB": ">",
+        "gloss": "NT"
+      },
+      {
+        "id": "p-5",
+        "formA": "Central: Lhasa",
+        "formB": "Khams: Dege",
+        "gloss": "Amdo: Bla-brang"
+      }
+    ]
+  },
+  "tasks": [
+    {
+      "id": "t1",
+      "label": "1",
+      "prompt": "Solve the tasks in the Official Problem PDF and record your rules and translations here."
+    }
+  ],
+  "pdf_url": "https://olimpicos.net/files/hklo/HKLO_2019_Q4.pdf",
+  "solution_pdf_url": "https://olimpicos.net/files/hklo/HKLO_2019_S4.pdf"
+}

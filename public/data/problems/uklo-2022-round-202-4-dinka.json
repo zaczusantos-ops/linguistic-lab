@@ -1,0 +1,168 @@
+{
+  "id": "uklo-2022-round-202-4-dinka",
+  "title": "Dinka",
+  "olympiad": "UKLO",
+  "year": 2022,
+  "language": "Dinka",
+  "type": "rosetta",
+  "difficulty": "Intermediate",
+  "source_url": "https://olimpicos.net/uklo/#2022",
+  "round": "Problems",
+  "problem_number": "4",
+  "intro": "Your name:\n\nThe UK Linguistics Olympiad 2022 - Round 2\n\nProblem 4. Dinka (25 marks) Dinka is a Nilotic dialect cluster with about 1.3 million native speakers, mostly ethnic Dinka people in South Sudan. There are several main varieties, but this problem focuses on the Agar dialect. When linguists first studied the language, they believed that the singular and plural forms of Dinka nouns were completely unpredictable. More recently, however, studying the way that verbs conjugate in Dinka allowed linguists to find patterns in the singular and plural forms of nouns. This has allowed many nouns to be grouped according to declension patterns, although many remain unexplained. Below are 22 Dinka nouns, in both singular and plural forms, each of which follow a one of the common patterns. The translations have been provided only for interest: they have no bearing on the solution to the problem. Note: t̪, d̪ , ɲ, ɟ and ŋ are consonants; ɛ is the vowel in bed, and ɔ is the vowel in not. Dinka has three vowel lengths: a short, aa medium, and aaa long; as well as three tones, á high, à low, and â falling.\n\nSingular    Plural     Translation           Singular    Plural     Translation         Singular   Plural     Translation\n\nláj        làaj      animal                màac       mɛɛ̂ c     fire                d̪ él     d̪ ɛ̀ɛl    path\n\ngâaar      gɛɛ́ r     ankle bell            rúp        rwòop forest                  wáal      wál       plant\n\nŋàaar      ŋɔ́ɔr      bean                  àdjɛɛ́ l   àdíl     gazelle             ɲêeel     ɲéel      python\n\ndít        djɛ̀ɛt     bird                  bôook      bóok      hide                dèeŋ      dêeŋ      rain\n\nàɟwɔ̀ɔɔŋ   àɟóoŋ    blacksmith            ròok       rôok      kidney              àmàaal   àmɛɛ́ l   sheep\n\nd̪ àaŋ     d̪ ɛɛ̂ ŋ   bow, gun              ɲɔ̀ɔk       ɲɔ̂ɔk      louse               àtwòoor àtúur     slime\n\ngɔ́l        gàal      cowdung fire          àgâaaɲ    àgɛɛ́ ɲ   monitor lizard\n\ntwɔ́ɔŋ      tóŋ       egg                   àgɔ̂ɔɔk    àgɔ́ɔk    monkey\n\nHere are some forms of 4 regular Dinka verbs.",
+  "corpus": {
+    "sourceLabel": "Dinka",
+    "targetLabel": "English / Gloss",
+    "entries": [
+      {
+        "id": "r-1",
+        "source": "Root",
+        "target": "1st person"
+      },
+      {
+        "id": "r-2",
+        "source": "3rd person",
+        "target": "Translation"
+      },
+      {
+        "id": "r-3",
+        "source": "nɔ̀ŋ",
+        "target": "nàaŋ"
+      },
+      {
+        "id": "r-4",
+        "source": "nɔ̀ɔŋ",
+        "target": "to have"
+      },
+      {
+        "id": "r-5",
+        "source": "kùc",
+        "target": "kwòoc"
+      },
+      {
+        "id": "r-6",
+        "source": "kùuc",
+        "target": "to not know"
+      },
+      {
+        "id": "r-7",
+        "source": "màat",
+        "target": "màaat"
+      },
+      {
+        "id": "r-8",
+        "source": "mɛ̀ɛɛt",
+        "target": "to smoke"
+      },
+      {
+        "id": "r-9",
+        "source": "lɔ̀ɔk",
+        "target": "làaak"
+      },
+      {
+        "id": "r-10",
+        "source": "lɔ̀ɔɔk",
+        "target": "to wash"
+      },
+      {
+        "id": "r-11",
+        "source": "àdɛɛ̀ n",
+        "target": "beautiful one"
+      },
+      {
+        "id": "r-12",
+        "source": "mìiit",
+        "target": "firefly"
+      },
+      {
+        "id": "r-13",
+        "source": "wèeet",
+        "target": "metal"
+      },
+      {
+        "id": "r-14",
+        "source": "tôoɲ",
+        "target": "pot"
+      },
+      {
+        "id": "r-15",
+        "source": "ɟâak",
+        "target": "evil spirit"
+      },
+      {
+        "id": "r-16",
+        "source": "tûuŋ",
+        "target": "horn"
+      },
+      {
+        "id": "r-17",
+        "source": "Root",
+        "target": "1st person"
+      },
+      {
+        "id": "r-18",
+        "source": "3rd person",
+        "target": "Translation"
+      },
+      {
+        "id": "r-19",
+        "source": "a)",
+        "target": "lwɔ̀ɔɔj"
+      },
+      {
+        "id": "r-20",
+        "source": "b)",
+        "target": "to be different"
+      },
+      {
+        "id": "r-21",
+        "source": "c)",
+        "target": "d)"
+      },
+      {
+        "id": "r-22",
+        "source": "cɛ̀ɛm",
+        "target": "to eat"
+      },
+      {
+        "id": "r-23",
+        "source": "e)",
+        "target": "pɛ̀ɛɛc"
+      },
+      {
+        "id": "r-24",
+        "source": "f)",
+        "target": "to loot"
+      },
+      {
+        "id": "r-25",
+        "source": "wìc",
+        "target": "g)"
+      },
+      {
+        "id": "r-26",
+        "source": "wìic",
+        "target": "to need"
+      },
+      {
+        "id": "r-27",
+        "source": "h)",
+        "target": "i)"
+      },
+      {
+        "id": "r-28",
+        "source": "bòok",
+        "target": "to throw at"
+      }
+    ]
+  },
+  "tasks": [
+    {
+      "id": "t1",
+      "label": "1",
+      "prompt": "Solve the tasks in the Official Problem PDF and record your rules and translations here."
+    }
+  ],
+  "pdf_url": "https://olimpicos.net/files/uklo/UKLO_2022_2_Q4.pdf",
+  "solution_pdf_url": "https://olimpicos.net/files/uklo/UKLO_2022_2_S4.pdf"
+}

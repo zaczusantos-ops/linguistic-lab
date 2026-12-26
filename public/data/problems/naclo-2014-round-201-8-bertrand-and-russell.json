@@ -1,0 +1,183 @@
+{
+  "id": "naclo-2014-round-201-8-bertrand-and-russell",
+  "title": "Bertrand and Russell",
+  "olympiad": "NACLO",
+  "year": 2014,
+  "language": "Bertrand and Russell",
+  "type": "rosetta",
+  "difficulty": "Intermediate",
+  "source_url": "https://olimpicos.net/naclo/#2014",
+  "round": "Problems",
+  "problem_number": "8",
+  "intro": "Teachers can be hard to understand sometimes. Case in point, the math teacher, Mr. Whitehead. Just this morning, he told the class, “It's not the case that if at least one student studied for the test, then every stu- dent failed the test.” What does that even mean? Well, the two new kids in the class, Bertrand and Russell, have come up with a plan to make sense of Mr. Whitehead's statements. They call it first-order logic (FOL), a way to map these confusing statements into an unambiguous representation. Bertrand says the whole system is built the idea of propositions, a statement that is either true or false. Propositions can be statements about people or things like studied_for(John, test) or is_hard(test). Propositions can also be combined to make more complex statements with the following symbols: This is true if the statement on the right side of the arrow is always true whenever the statement on the left side of the arrow",
+  "corpus": {
+    "sourceLabel": "Bertrand and Russell",
+    "targetLabel": "English / Gloss",
+    "entries": [
+      {
+        "id": "r-1",
+        "source": "YOUR NAME:",
+        "target": "REGISTRATION #"
+      },
+      {
+        "id": "r-2",
+        "source": "Symbol",
+        "target": "Example statement"
+      },
+      {
+        "id": "r-3",
+        "source": "Interpretation",
+        "target": "Explanation"
+      },
+      {
+        "id": "r-4",
+        "source": "John did not study for",
+        "target": "The statement is true if and only if John did"
+      },
+      {
+        "id": "r-5",
+        "source": "¬",
+        "target": "¬ studied_for(John, test)"
+      },
+      {
+        "id": "r-6",
+        "source": "the test.",
+        "target": "not study for the test."
+      },
+      {
+        "id": "r-7",
+        "source": "The test is long and",
+        "target": "This statement is true whenever the test is"
+      },
+      {
+        "id": "r-8",
+        "source": "∧",
+        "target": "is_hard(test) ∧ is_long(test)"
+      },
+      {
+        "id": "r-9",
+        "source": "hard.",
+        "target": "long and the test is hard."
+      },
+      {
+        "id": "r-10",
+        "source": "The test is long or",
+        "target": "This statement is true if the test is long, or if"
+      },
+      {
+        "id": "r-11",
+        "source": "∨",
+        "target": "is_hard(test) ∨ is_long(test)"
+      },
+      {
+        "id": "r-12",
+        "source": "hard.",
+        "target": "the test is hard, or both."
+      },
+      {
+        "id": "r-13",
+        "source": "studied_for(John, test) ⟹",
+        "target": "If John studied for the"
+      },
+      {
+        "id": "r-14",
+        "source": "⟹",
+        "target": "is true. If the statement on the left is false,"
+      },
+      {
+        "id": "r-15",
+        "source": "aced(John, test)",
+        "target": "test, then he aced it."
+      },
+      {
+        "id": "r-16",
+        "source": "Symbol",
+        "target": "Example statement"
+      },
+      {
+        "id": "r-17",
+        "source": "Interpretation",
+        "target": "Explanation"
+      },
+      {
+        "id": "r-18",
+        "source": "[∀x : student(x) ⟹",
+        "target": "Every student studied not). It temporarily gives it the name x to"
+      },
+      {
+        "id": "r-19",
+        "source": "[∃x : student(x) ∧",
+        "target": "is at least one (possibly more) object in"
+      },
+      {
+        "id": "r-20",
+        "source": "∃",
+        "target": "one student who aced"
+      },
+      {
+        "id": "r-21",
+        "source": "aced(x, test)]",
+        "target": "the universe, temporarily called x, that"
+      },
+      {
+        "id": "r-22",
+        "source": "YOUR NAME:",
+        "target": "REGISTRATION #"
+      },
+      {
+        "id": "r-23",
+        "source": "B.",
+        "target": "[∃x : student(x) ∧ passed(x, test) ∧ [∀y : (student(y) ∧ passed(y, test)) ⟹ x = y]]"
+      },
+      {
+        "id": "r-24",
+        "source": "E.",
+        "target": "¬ ([∃x : student(x) ∧ studied_for(x, test)] ⟹ [∀x : student(x) ⟹ failed(x, test)])"
+      },
+      {
+        "id": "r-25",
+        "source": "F.",
+        "target": "[∃x : passed(x, test) ∧ failed(x, test)]"
+      },
+      {
+        "id": "r-26",
+        "source": "I.",
+        "target": "¬ [∃x : student(x) ∧ ¬ passed(x, test)]"
+      },
+      {
+        "id": "r-27",
+        "source": "J.",
+        "target": "[∀x : student(x) ⟹ ¬ passed(x, test)]"
+      },
+      {
+        "id": "r-28",
+        "source": "YOUR NAME:",
+        "target": "REGISTRATION #"
+      },
+      {
+        "id": "r-29",
+        "source": "B.",
+        "target": "If a test is not long and not hard, then every student did not fail it."
+      },
+      {
+        "id": "r-30",
+        "source": "E.",
+        "target": "Every student studied for the test or every student passed the test."
+      },
+      {
+        "id": "r-31",
+        "source": "F.",
+        "target": "If there is a test that is hard or not long, then at least one student failed it."
+      }
+    ]
+  },
+  "tasks": [
+    {
+      "id": "t1",
+      "label": "1",
+      "prompt": "Solve the tasks in the Official Problem PDF and record your rules and translations here."
+    }
+  ],
+  "pdf_url": "https://olimpicos.net/files/naclo/NACLO_2014_1_Q8.pdf",
+  "solution_pdf_url": "https://olimpicos.net/files/naclo/NACLO_2014_1_S8.pdf"
+}

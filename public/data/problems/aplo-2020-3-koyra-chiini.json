@@ -1,0 +1,93 @@
+{
+  "id": "aplo-2020-3-koyra-chiini",
+  "title": "Koyra Chiini",
+  "olympiad": "APLO",
+  "year": 2020,
+  "language": "Koyra Chiini",
+  "type": "kibuzi",
+  "difficulty": "Advanced",
+  "source_url": "https://olimpicos.net/aplo/#2020",
+  "round": "Problems",
+  "problem_number": "3",
+  "intro": "in arbitrary order: acacia pods (a) The word moo means eye. Determine the correct correspondences. (b) The word toŋgotoŋgo means bow (n.). Translate into English: baaniɲa, koyra, toŋgotoŋgojje, waŋgiije, yeeno (c) The word baasu means well (n.). Translate into Koyra Chiini: baobab fruit, calmness, heat, rope, water recipient (!) No additional explanation besides the answers is required, nor will be marked. △ Mali. j = j in ‘jam’. y = y in ‘yam’. ŋ and ɲ are consonants. Doubled letters denote length. A water recipient is a rubber bag that is dropped into a well to fill with water and then is",
+  "corpus": {
+    "sourceLabel": "Koyra Chiini",
+    "targetLabel": "Translations (Scrambled)",
+    "sourceItems": [
+      {
+        "id": "s-1",
+        "text": "Problem 3 (20 points)."
+      },
+      {
+        "id": "s-2",
+        "text": "kooɲa"
+      },
+      {
+        "id": "s-3",
+        "text": "old age"
+      },
+      {
+        "id": "s-4",
+        "text": "yeeney"
+      },
+      {
+        "id": "s-5",
+        "text": "army"
+      },
+      {
+        "id": "s-6",
+        "text": "!"
+      },
+      {
+        "id": "s-7",
+        "text": "pulled up."
+      }
+    ],
+    "targetItems": [
+      {
+        "id": "t-1",
+        "label": "A",
+        "text": "Here are some words in Koyra Chiini and their English translations"
+      },
+      {
+        "id": "t-2",
+        "label": "B",
+        "text": "H."
+      },
+      {
+        "id": "t-3",
+        "label": "C",
+        "text": "seeds"
+      },
+      {
+        "id": "t-4",
+        "label": "D",
+        "text": "O."
+      },
+      {
+        "id": "t-5",
+        "label": "E",
+        "text": "baobab fruits"
+      },
+      {
+        "id": "t-6",
+        "label": "F",
+        "text": "Koyra Chiini belongs to the Songhay family. It is spoken by approx. 200,000 people in"
+      },
+      {
+        "id": "t-7",
+        "label": "G",
+        "text": "—Jaeyeong Yang"
+      }
+    ]
+  },
+  "tasks": [
+    {
+      "id": "t1",
+      "label": "1",
+      "prompt": "Solve the tasks in the Official Problem PDF and record your rules and translations here."
+    }
+  ],
+  "pdf_url": "https://olimpicos.net/files/aplo/APLO_2020_Q3.pdf",
+  "solution_pdf_url": "https://olimpicos.net/files/aplo/APLO_2020_S3.pdf"
+}

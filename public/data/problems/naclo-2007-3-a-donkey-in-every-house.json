@@ -1,0 +1,93 @@
+{
+  "id": "naclo-2007-3-a-donkey-in-every-house",
+  "title": "A donkey in every house",
+  "olympiad": "NACLO",
+  "year": 2007,
+  "language": "A donkey in every house",
+  "type": "rosetta",
+  "difficulty": "Intermediate",
+  "source_url": "https://olimpicos.net/naclo/#2007",
+  "round": "Problems",
+  "problem_number": "3",
+  "intro": "( 15 points )\n\n:                +0    7          &              2 $             &      %                                             % )       +",
+  "corpus": {
+    "sourceLabel": "A donkey in every house",
+    "targetLabel": "English / Gloss",
+    "entries": [
+      {
+        "id": "r-1",
+        "source": "(B) hoi t n dul n cyrioi",
+        "target": "0"
+      },
+      {
+        "id": "r-2",
+        "source": "(D) hoi t n on n emporoi",
+        "target": "0"
+      },
+      {
+        "id": "r-3",
+        "source": "A2",
+        "target": "%"
+      },
+      {
+        "id": "r-4",
+        "source": "(E) ho tu cyriu onos",
+        "target": "0"
+      },
+      {
+        "id": "r-5",
+        "source": "B2",
+        "target": "\" %"
+      },
+      {
+        "id": "r-6",
+        "source": "(F) ho tu oicu cyrios",
+        "target": "0"
+      },
+      {
+        "id": "r-7",
+        "source": "D2",
+        "target": "% &"
+      },
+      {
+        "id": "r-8",
+        "source": "(G) ho t n adelph n oicos",
+        "target": "0"
+      },
+      {
+        "id": "r-9",
+        "source": "E2",
+        "target": "%"
+      },
+      {
+        "id": "r-10",
+        "source": "$ /",
+        "target": ") ;"
+      },
+      {
+        "id": "r-11",
+        "source": "%",
+        "target": "6"
+      },
+      {
+        "id": "r-12",
+        "source": "/",
+        "target": ") ;"
+      },
+      {
+        "id": "r-13",
+        "source": "%",
+        "target": "$"
+      }
+    ]
+  },
+  "tasks": [
+    {
+      "id": "t1",
+      "label": "1",
+      "prompt": "Solve the tasks in the Official Problem PDF and record your rules and translations here."
+    }
+  ],
+  "pdf_url": "https://olimpicos.net/files/naclo/NACLO_2007_Q3.pdf",
+  "solution_pdf_url": "https://olimpicos.net/files/naclo/NACLO_2007_S3.pdf"
+}

@@ -1,0 +1,111 @@
+{
+  "id": "naclo-2017-round-202-15-common-sense",
+  "title": "Common Sense",
+  "olympiad": "NACLO",
+  "year": 2017,
+  "language": "Common Sense",
+  "type": "kibuzi",
+  "difficulty": "Intermediate",
+  "source_url": "https://olimpicos.net/naclo/#2017",
+  "round": "Problems",
+  "problem_number": "15",
+  "intro": "In English, we may find pairs of sentences that are minimally different, but in which the pronouns (words like “he”, “she”, or “it”) refer back to completely different antecedents (where a pronoun’s antecedent is the word or phrase that the pronoun refers to). For example, consider the following sentences: In these two sentences, the pronoun “he” refers to two different antecedents: “James” and “Caleb”. Figuring out whether the pronoun refers to James or Caleb relies on common sense and world knowledge – those who steal diamonds should be scolded, and those doing the scolding are usually angry. This knowledge is something that humans have, but computers don’t, making pronoun disambiguation difficult. In the alternate universe of Terra, where people speak a language similar to English but with variants of many words, 6 rather clumsy sisters (named Barnard, Holyoke, Radcliffe, Smith, Vassar, and Wellesley) are all going to a party.* They each own exactly one of the following types of items: a lapsine, a ricktick, a plumbus, or a riplin. The following ensued (these sentences are in no particular order):",
+  "corpus": {
+    "sourceLabel": "Common Sense",
+    "targetLabel": "Translations (Scrambled)",
+    "sourceItems": [
+      {
+        "id": "s-1",
+        "text": "James scolded Caleb because he stole the diamonds."
+      },
+      {
+        "id": "s-2",
+        "text": "(1)"
+      },
+      {
+        "id": "s-3",
+        "text": "(3)"
+      },
+      {
+        "id": "s-4",
+        "text": "(4)"
+      },
+      {
+        "id": "s-5",
+        "text": "(5)"
+      },
+      {
+        "id": "s-6",
+        "text": "(6)"
+      },
+      {
+        "id": "s-7",
+        "text": "(1) she"
+      },
+      {
+        "id": "s-8",
+        "text": "(4) her"
+      },
+      {
+        "id": "s-9",
+        "text": "(11) it (first)"
+      }
+    ],
+    "targetItems": [
+      {
+        "id": "t-1",
+        "label": "A",
+        "text": "James scolded Caleb because he was angry."
+      },
+      {
+        "id": "t-2",
+        "label": "B",
+        "text": "Smith catabulled Vassar because she elamped her plumbus."
+      },
+      {
+        "id": "t-3",
+        "label": "C",
+        "text": "Holyoke did not stipe because Vassar’s riplin elamped and Holyoke could not mirt there."
+      },
+      {
+        "id": "t-4",
+        "label": "D",
+        "text": "Smith stiped ravint Wellesley even though her plumbus elamped."
+      },
+      {
+        "id": "t-5",
+        "label": "E",
+        "text": "Barnard’s ricktick did not schleem Radcliffe’s lapsine because it was too efrimious."
+      },
+      {
+        "id": "t-6",
+        "label": "F",
+        "text": "Radcliffe un-elamped her lapsine and stiped bevint everyone else who stiped."
+      },
+      {
+        "id": "t-7",
+        "label": "G",
+        "text": "(1) her"
+      },
+      {
+        "id": "t-8",
+        "label": "H",
+        "text": "(5) it"
+      },
+      {
+        "id": "t-9",
+        "label": "I",
+        "text": "(11) it (second)"
+      }
+    ]
+  },
+  "tasks": [
+    {
+      "id": "t1",
+      "label": "1",
+      "prompt": "Solve the tasks in the Official Problem PDF and record your rules and translations here."
+    }
+  ],
+  "pdf_url": "https://olimpicos.net/files/naclo/NACLO_2017_2_Q15.pdf",
+  "solution_pdf_url": "https://olimpicos.net/files/naclo/NACLO_2017_2_S15.pdf"
+}

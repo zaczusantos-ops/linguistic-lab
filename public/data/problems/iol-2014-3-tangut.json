@@ -1,0 +1,163 @@
+{
+  "id": "iol-2014-3-tangut",
+  "title": "Tangut",
+  "olympiad": "IOL",
+  "year": 2014,
+  "language": "Tangut",
+  "type": "rosetta",
+  "difficulty": "Olympiad",
+  "source_url": "https://olimpicos.net/iol/#2014",
+  "round": "Individual Contest",
+  "problem_number": "3",
+  "intro": "Individual Contest Problems\n\nProblem #3 (20 points). Once upon a time in the Tangut Empire (\u0010the Great State of the White and the Lofty\u0011) there lived two brothers and two sisters. They each had a son and a daughter.\n\n\bh ( ( (((((( \b HhHhhhhh hh @",
+  "corpus": {
+    "sourceLabel": "Tangut",
+    "targetLabel": "English / Gloss",
+    "entries": [
+      {
+        "id": "r-1",
+        "source": "△",
+        "target": "△"
+      },
+      {
+        "id": "r-2",
+        "source": "⃝",
+        "target": "⃝"
+      },
+      {
+        "id": "r-3",
+        "source": "@",
+        "target": "@"
+      },
+      {
+        "id": "r-4",
+        "source": "@",
+        "target": "@"
+      },
+      {
+        "id": "r-5",
+        "source": "@",
+        "target": "@"
+      },
+      {
+        "id": "r-6",
+        "source": "1 Nie2 tse1 'yn1 kâj1 ngu2 .",
+        "target": "19. Lhie nyn"
+      },
+      {
+        "id": "r-7",
+        "source": "2",
+        "target": "2 Wa2 nie1 'yn1 wia1 ngu2 ."
+      },
+      {
+        "id": "r-8",
+        "source": ".",
+        "target": "."
+      },
+      {
+        "id": "r-9",
+        "source": "2 Ngwi1 mbyn2 'yn1 lio2 ngu2 .",
+        "target": "20. Ldiu ±e"
+      },
+      {
+        "id": "r-10",
+        "source": "2",
+        "target": "1 Sei1 na1 'yn1 ¹wej1 ngu2 ."
+      },
+      {
+        "id": "r-11",
+        "source": ".",
+        "target": "."
+      },
+      {
+        "id": "r-12",
+        "source": "1 Syn1 mei1 'yn1 ¹wej1 ngu2 .",
+        "target": "23. Ngon ngwe"
+      },
+      {
+        "id": "r-13",
+        "source": "2",
+        "target": "1 Ldiu2 ±e1 'yn1 la2 ngu2 ."
+      },
+      {
+        "id": "r-14",
+        "source": "1 Syn1 mei1 'yn1 ¹wej1 ngu2 .",
+        "target": "24. Lhie nyn"
+      },
+      {
+        "id": "r-15",
+        "source": "2",
+        "target": "2 Mbe2 phon1 'yn1 mu1 ngu2 ."
+      },
+      {
+        "id": "r-16",
+        "source": "1 Wa2 nie1 'yn1 ¹wej1 ngu2 .",
+        "target": "25. Mbe phon"
+      },
+      {
+        "id": "r-17",
+        "source": "2",
+        "target": "1 Ldiu2 ±e1 'yn1 ma1 ngu2 ."
+      },
+      {
+        "id": "r-18",
+        "source": ". i ¹ey",
+        "target": "."
+      },
+      {
+        "id": "r-19",
+        "source": "26. Lhie nyn",
+        "target": "."
+      },
+      {
+        "id": "r-20",
+        "source": "1 Kei1 ¹ey2 'yn1 ¹wej1 ngu2 .",
+        "target": "27. Lhie nyn"
+      },
+      {
+        "id": "r-21",
+        "source": "2",
+        "target": "2 Ngon2 ngwe1 'yn1 mu1 ngu2 ."
+      },
+      {
+        "id": "r-22",
+        "source": ".",
+        "target": "."
+      },
+      {
+        "id": "r-23",
+        "source": "2 Sie1 tsie1 'yn1 'i@1 ngu2 .",
+        "target": "29. Lhie nyn"
+      },
+      {
+        "id": "r-24",
+        "source": "2",
+        "target": "2 Ldiu2 ±e1 'yn1 'i@1 ngu2 ."
+      },
+      {
+        "id": "r-25",
+        "source": ". i ¹ey",
+        "target": "30. Lhie nyn"
+      },
+      {
+        "id": "r-26",
+        "source": ". i ¹ey",
+        "target": "."
+      },
+      {
+        "id": "r-27",
+        "source": "31. an nia",
+        "target": "."
+      }
+    ]
+  },
+  "tasks": [
+    {
+      "id": "t1",
+      "label": "1",
+      "prompt": "Solve the tasks in the Official Problem PDF and record your rules and translations here."
+    }
+  ],
+  "pdf_url": "https://olimpicos.net/files/iol/IOL_2014_Q1-5.pdf",
+  "solution_pdf_url": "https://olimpicos.net/files/iol/IOL_2014_S1-5.pdf"
+}

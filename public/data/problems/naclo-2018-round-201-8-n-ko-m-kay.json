@@ -1,0 +1,255 @@
+{
+  "id": "naclo-2018-round-201-8-n-ko-m-kay",
+  "title": "N'ko, M'kay",
+  "olympiad": "NACLO",
+  "year": 2018,
+  "language": "N'ko, M'kay",
+  "type": "kibuzi",
+  "difficulty": "Intermediate",
+  "source_url": "https://olimpicos.net/naclo/#2018",
+  "round": "Problems",
+  "problem_number": "8",
+  "intro": "The N’ko script was invented (or rediscovered, depending on sources) by Guinean Soulemayne Kanté in 1949. Today, N’ko is still used to write Maninka, as well as Dyula and Bambaré, which are all languages from the Mande language family spoken across a range of West African nations: Burkina Faso, Gambia, Ghana, Guinea, Ivory Coast, Liberia, Mali, Senegal, and Sierra Leone. These are all tone languages (ie, using pitch to deter- mine the meaning of words), but the tones (which are usually indicated by diacritics) have been omitted in this problem, to make it simpler. ‘ɔ’ is a vowel pronounced like the ‘o’ in ‘hot’. The name of the script in N’ko, which means ‘I speak’, is        , and its inventor’s name is      . Below are 12 regional names given in transcription on the left and on the right are the corresponding names in N’ko but in a jumbled-up order. The information given under “Description” is just for your interest: it does not relate to the solution. Name in N’ko C.",
+  "corpus": {
+    "sourceLabel": "N'ko, M'kay",
+    "targetLabel": "Translations (Scrambled)",
+    "sourceItems": [
+      {
+        "id": "s-1",
+        "text": "Kindia"
+      },
+      {
+        "id": "s-2",
+        "text": "N’sérégbédé"
+      },
+      {
+        "id": "s-3",
+        "text": "Soromaya"
+      },
+      {
+        "id": "s-4",
+        "text": "Djigoué"
+      },
+      {
+        "id": "s-5",
+        "text": "Tomboutou"
+      },
+      {
+        "id": "s-6",
+        "text": "Bisawo"
+      },
+      {
+        "id": "s-7",
+        "text": "M’praeso"
+      },
+      {
+        "id": "s-8",
+        "text": "Gbésoba"
+      },
+      {
+        "id": "s-9",
+        "text": "Guekedou"
+      },
+      {
+        "id": "s-10",
+        "text": "a. Kodo Wari"
+      },
+      {
+        "id": "s-11",
+        "text": "b. Liberia"
+      },
+      {
+        "id": "s-12",
+        "text": "d. Firitɔn"
+      },
+      {
+        "id": "s-13",
+        "text": "e. Netaro"
+      },
+      {
+        "id": "s-14",
+        "text": "g. N’djala"
+      },
+      {
+        "id": "s-15",
+        "text": "h. Gberia Fotombou"
+      },
+      {
+        "id": "s-16",
+        "text": "a."
+      },
+      {
+        "id": "s-17",
+        "text": "b."
+      },
+      {
+        "id": "s-18",
+        "text": "c."
+      },
+      {
+        "id": "s-19",
+        "text": "d."
+      },
+      {
+        "id": "s-20",
+        "text": "e."
+      },
+      {
+        "id": "s-21",
+        "text": "f."
+      },
+      {
+        "id": "s-22",
+        "text": "g."
+      },
+      {
+        "id": "s-23",
+        "text": "h."
+      },
+      {
+        "id": "s-24",
+        "text": "i."
+      },
+      {
+        "id": "s-25",
+        "text": "j."
+      }
+    ],
+    "targetItems": [
+      {
+        "id": "t-1",
+        "label": "A",
+        "text": "town in Guinea"
+      },
+      {
+        "id": "t-2",
+        "label": "B",
+        "text": "city in Guinea"
+      },
+      {
+        "id": "t-3",
+        "label": "C",
+        "text": "town in Guinea"
+      },
+      {
+        "id": "t-4",
+        "label": "D",
+        "text": "town in Burkina Faso"
+      },
+      {
+        "id": "t-5",
+        "label": "E",
+        "text": "Timbuktu – city in Mali"
+      },
+      {
+        "id": "t-6",
+        "label": "F",
+        "text": "Bissau – capital of Guinea-Bissau1"
+      },
+      {
+        "id": "t-7",
+        "label": "G",
+        "text": "town in Ghana"
+      },
+      {
+        "id": "t-8",
+        "label": "H",
+        "text": "town in Guinea"
+      },
+      {
+        "id": "t-9",
+        "label": "I",
+        "text": "city in Guinea"
+      },
+      {
+        "id": "t-10",
+        "label": "J",
+        "text": "the country Côte d’Ivoire"
+      },
+      {
+        "id": "t-11",
+        "label": "K",
+        "text": "the country Liberia"
+      },
+      {
+        "id": "t-12",
+        "label": "L",
+        "text": "Freetown, capital of Sierra Leone"
+      },
+      {
+        "id": "t-13",
+        "label": "M",
+        "text": "town in Guinea"
+      },
+      {
+        "id": "t-14",
+        "label": "N",
+        "text": "town in Sierra Leone"
+      },
+      {
+        "id": "t-15",
+        "label": "O",
+        "text": "town in Sierra Leone"
+      },
+      {
+        "id": "t-16",
+        "label": "P",
+        "text": "name of a language"
+      },
+      {
+        "id": "t-17",
+        "label": "Q",
+        "text": "name of a country"
+      },
+      {
+        "id": "t-18",
+        "label": "R",
+        "text": "name of a country"
+      },
+      {
+        "id": "t-19",
+        "label": "S",
+        "text": "name of a town in Congo"
+      },
+      {
+        "id": "t-20",
+        "label": "T",
+        "text": "name of a language"
+      },
+      {
+        "id": "t-21",
+        "label": "U",
+        "text": "name of a country"
+      },
+      {
+        "id": "t-22",
+        "label": "V",
+        "text": "name of a language"
+      },
+      {
+        "id": "t-23",
+        "label": "W",
+        "text": "name of a river and a country"
+      },
+      {
+        "id": "t-24",
+        "label": "X",
+        "text": "name of a country"
+      },
+      {
+        "id": "t-25",
+        "label": "Y",
+        "text": "name of a country"
+      }
+    ]
+  },
+  "tasks": [
+    {
+      "id": "t1",
+      "label": "1",
+      "prompt": "Solve the tasks in the Official Problem PDF and record your rules and translations here."
+    }
+  ],
+  "pdf_url": "https://olimpicos.net/files/naclo/NACLO_2018_1_Q8.pdf",
+  "solution_pdf_url": "https://olimpicos.net/files/naclo/NACLO_2018_1_S8.pdf"
+}

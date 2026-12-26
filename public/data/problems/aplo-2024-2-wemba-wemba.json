@@ -1,0 +1,173 @@
+{
+  "id": "aplo-2024-2-wemba-wemba",
+  "title": "Wemba Wemba",
+  "olympiad": "APLO",
+  "year": 2024,
+  "language": "Wemba Wemba",
+  "type": "phonology",
+  "difficulty": "Advanced",
+  "source_url": "https://olimpicos.net/aplo/#2024",
+  "round": "Problems",
+  "problem_number": "2",
+  "intro": "Problem 2 (20 points). Here are some words and phrases in Wemba Wemba and their English translations in random order:",
+  "corpus": {
+    "formALabel": "Form A",
+    "formBLabel": "Form B",
+    "entries": [
+      {
+        "id": "p-1",
+        "formA": "kali lar",
+        "formB": "A.",
+        "gloss": "bad/evil spirit"
+      },
+      {
+        "id": "p-2",
+        "formA": "kali mir",
+        "formB": "B.",
+        "gloss": "big nose"
+      },
+      {
+        "id": "p-3",
+        "formA": "katjin mir",
+        "formB": "C.",
+        "gloss": "red eyes"
+      },
+      {
+        "id": "p-4",
+        "formA": "kurrki mir",
+        "formB": "D.",
+        "gloss": "brain"
+      },
+      {
+        "id": "p-5",
+        "formA": "marti karr",
+        "formB": "E.",
+        "gloss": "door"
+      },
+      {
+        "id": "p-6",
+        "formA": "marti katjin",
+        "formB": "F.",
+        "gloss": "eyelid"
+      },
+      {
+        "id": "p-7",
+        "formA": "miRk-purrp",
+        "formB": "G.",
+        "gloss": "flood"
+      },
+      {
+        "id": "p-8",
+        "formA": "purrp",
+        "formB": "H.",
+        "gloss": "head"
+      },
+      {
+        "id": "p-9",
+        "formA": "purrpi lar",
+        "formB": "I.",
+        "gloss": "roof"
+      },
+      {
+        "id": "p-10",
+        "formA": "puRt kurrk",
+        "formB": "J.",
+        "gloss": "tears"
+      }
+    ]
+  },
+  "tasks": [
+    {
+      "id": "t1",
+      "label": "a",
+      "prompt": "Determine the correct correspondences, given that puRt means smoke. * *   * Below are some more words and phrases in Wemba Wemba and their English translations in random order:"
+    },
+    {
+      "id": "t2",
+      "label": "11",
+      "prompt": "kalki tjina              K.      bones of the foot"
+    },
+    {
+      "id": "t3",
+      "label": "12",
+      "prompt": "kalki werp               L.      kangaroo"
+    },
+    {
+      "id": "t4",
+      "label": "13",
+      "prompt": "kurri                    M.      nostril"
+    },
+    {
+      "id": "t5",
+      "label": "14",
+      "prompt": "murti kalk               N.      octopus"
+    },
+    {
+      "id": "t6",
+      "label": "15",
+      "prompt": "murti paR                O.      river"
+    },
+    {
+      "id": "t7",
+      "label": "16",
+      "prompt": "paR                      P.      short river"
+    },
+    {
+      "id": "t8",
+      "label": "17",
+      "prompt": "paR manya                Q.      short tree"
+    },
+    {
+      "id": "t9",
+      "label": "18",
+      "prompt": "putj                     R.      sole (of the foot)"
+    },
+    {
+      "id": "t10",
+      "label": "19",
+      "prompt": "putji karr               S.      spine, backbone"
+    },
+    {
+      "id": "t11",
+      "label": "20",
+      "prompt": "putji tjina              T.      stick"
+    },
+    {
+      "id": "t12",
+      "label": "21",
+      "prompt": "wartipi kalk             U.      stomach"
+    },
+    {
+      "id": "t13",
+      "label": "22",
+      "prompt": "wartipi kurri            V.      toe"
+    },
+    {
+      "id": "t14",
+      "label": "23",
+      "prompt": "wartipi liti             W.      unmarried woman"
+    },
+    {
+      "id": "t15",
+      "label": "24",
+      "prompt": "wartipi tjina            X.      young kangaroo"
+    },
+    {
+      "id": "t16",
+      "label": "b",
+      "prompt": "Determine the correct correspondences."
+    },
+    {
+      "id": "t17",
+      "label": "c",
+      "prompt": "Translate into English:            25.   kalk              26.   katjin            27.   liti One of the words has two possible translations. Provide them both."
+    },
+    {
+      "id": "t18",
+      "label": "d",
+      "prompt": "Translate into Wemba Wemba:              28.   old kangaroo        29.    finger     30.   skull (!) No additional explanation besides the answers is required, nor will be marked. (continued on next page) △ !    Wemba Wemba belongs to the Kulinic branch of the Pama-Nyungan family. It is extinct now. It was once spoken along the Murray River and its tributaries in northwestern Victoria and south-central New South Wales, Australia."
+    }
+  ],
+  "pdf_url": "https://olimpicos.net/files/aplo/APLO_2024_Q2.pdf",
+  "solution_pdf_url": "https://olimpicos.net/files/aplo/APLO_2024_S2.pdf"
+}

@@ -1,0 +1,123 @@
+{
+  "id": "naclo-2020-round-202-18-the-obviative-solution",
+  "title": "The Obviative Solution",
+  "olympiad": "NACLO",
+  "year": 2020,
+  "language": "Arapaho",
+  "type": "rosetta",
+  "difficulty": "Intermediate",
+  "source_url": "https://olimpicos.net/naclo/#2020",
+  "round": "Problems",
+  "problem_number": "18",
+  "intro": "Arapaho is an Algonquian language spoken by about 1,000 people in Wyoming and Oklahoma. Here are some Arapaho nouns in several forms and their English translations. Note that the shaded cells indicate that the form does not exist. Singular                Plural          Obviative Singular     Locative Singular           Meaning hisei               hiseinoʔ                 hisein             hiseineweʔ               ‘woman’ hotii               hotiiwoʔ                hotiiw              hotiiwoweʔ                 ‘car’ nebi                 nebihoʔ                 hibio              nebiheweʔ           ‘one’s older sister’ nooku               nookuhoʔ                 nookuo             nookuhoweʔ                ‘beaver’ hiseeθ               hiseetoʔ                hiseet                   a.                 ‘pine tree’ coox                    c.                     d.                    e.                  ‘enemy’ hinen                hineninoʔ                  f.                    g.                    ‘man’ wotoo                    h.                     i.                wotooheʔ             ‘pair of pants’",
+  "corpus": {
+    "sourceLabel": "Arapaho",
+    "targetLabel": "English / Gloss",
+    "entries": [
+      {
+        "id": "r-1",
+        "source": "neicet",
+        "target": "neicetino"
+      },
+      {
+        "id": "r-2",
+        "source": "neicetineʔ",
+        "target": "‘one’s hand’"
+      },
+      {
+        "id": "r-3",
+        "source": "b.",
+        "target": "ooto"
+      },
+      {
+        "id": "r-4",
+        "source": "ooteʔ",
+        "target": "‘leg’"
+      },
+      {
+        "id": "r-5",
+        "source": "beiciθ",
+        "target": "beicito"
+      },
+      {
+        "id": "r-6",
+        "source": "beiciteʔ",
+        "target": "‘tooth’"
+      },
+      {
+        "id": "r-7",
+        "source": "ceʔeinox",
+        "target": "ceʔeinoθo"
+      },
+      {
+        "id": "r-8",
+        "source": "ceʔeinoθeʔ",
+        "target": "‘bag’"
+      },
+      {
+        "id": "r-9",
+        "source": "a.",
+        "target": "l."
+      },
+      {
+        "id": "r-10",
+        "source": "b.",
+        "target": "m."
+      },
+      {
+        "id": "r-11",
+        "source": "c.",
+        "target": "n."
+      },
+      {
+        "id": "r-12",
+        "source": "d.",
+        "target": "o."
+      },
+      {
+        "id": "r-13",
+        "source": "e.",
+        "target": "p."
+      },
+      {
+        "id": "r-14",
+        "source": "f.",
+        "target": "q."
+      },
+      {
+        "id": "r-15",
+        "source": "g.",
+        "target": "r."
+      },
+      {
+        "id": "r-16",
+        "source": "h.",
+        "target": "s."
+      },
+      {
+        "id": "r-17",
+        "source": "i.",
+        "target": "t."
+      },
+      {
+        "id": "r-18",
+        "source": "j.",
+        "target": "u."
+      },
+      {
+        "id": "r-19",
+        "source": "k.",
+        "target": "v."
+      }
+    ]
+  },
+  "tasks": [
+    {
+      "id": "t1",
+      "label": "1",
+      "prompt": "Solve the tasks in the Official Problem PDF and record your rules and translations here."
+    }
+  ],
+  "pdf_url": "https://olimpicos.net/files/naclo/NACLO_2020_2_Q18.pdf",
+  "solution_pdf_url": "https://olimpicos.net/files/naclo/NACLO_2020_2_S18.pdf"
+}

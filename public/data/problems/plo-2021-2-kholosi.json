@@ -1,0 +1,123 @@
+{
+  "id": "plo-2021-2-kholosi",
+  "title": "Kholosi",
+  "olympiad": "PLO",
+  "year": 2021,
+  "language": "Kholosi",
+  "type": "rosetta",
+  "difficulty": "Intermediate",
+  "source_url": "https://olimpicos.net/plo/#2021",
+  "round": "Problems",
+  "problem_number": "2",
+  "intro": "Kholosi\n\nThe following is a scrambled list of Kholosi1 sentences and their English translations.\n\n(a) Nilufar is able to see apples. (b) I am looking at one car. (c) My horse is black. (d) The three young boys gave Ali two books. (e) The girl saw cars. (f) one white rope (g) The boy cut the ropes with his finger. (h) Nilufar’s horse is white.",
+  "corpus": {
+    "sourceLabel": "Kholosi",
+    "targetLabel": "Notes",
+    "entries": [
+      {
+        "id": "r-1",
+        "source": "ɔngulɔn",
+        "target": ""
+      },
+      {
+        "id": "r-2",
+        "source": "hiki sokoli gazzi",
+        "target": ""
+      },
+      {
+        "id": "r-3",
+        "source": "mɔy hiki motor ke pendemay",
+        "target": ""
+      },
+      {
+        "id": "r-4",
+        "source": "ho tɔffen ke cʰenemay",
+        "target": ""
+      },
+      {
+        "id": "r-5",
+        "source": "vyɔw ɔngulos te gazzien ke cʰenai",
+        "target": ""
+      },
+      {
+        "id": "r-6",
+        "source": "tiriṛi śurkiu tiriṛi motor ke pendavɔn",
+        "target": ""
+      },
+      {
+        "id": "r-7",
+        "source": "Nilufar segaw tɔffen ke pesaiya",
+        "target": ""
+      },
+      {
+        "id": "r-8",
+        "source": "tereḷɔ javɔn vyɔwkɔ Ali ke barɔ ketɔb genavɔn",
+        "target": ""
+      },
+      {
+        "id": "r-9",
+        "source": "mɔy gohroy kɔro e",
+        "target": ""
+      },
+      {
+        "id": "r-10",
+        "source": "śurki motoren ke pendai",
+        "target": ""
+      },
+      {
+        "id": "r-11",
+        "source": "Nilufar gohros sokolo e",
+        "target": ""
+      }
+    ]
+  },
+  "tasks": [
+    {
+      "id": "t1",
+      "label": "1",
+      "prompt": "Assignment 1: Match the Kholosi sentences with their correct English translations. Kholosi is an Indo-Aryan language spoken in two villages (Kholus and Gotav) in Hormozgan, Iran. Assignment 2: Translate into Kholosi."
+    },
+    {
+      "id": "t2",
+      "label": "a",
+      "prompt": "their horse"
+    },
+    {
+      "id": "t3",
+      "label": "b",
+      "prompt": "Three girls cut the ropes."
+    },
+    {
+      "id": "t4",
+      "label": "c",
+      "prompt": "Three boys cut the ropes."
+    },
+    {
+      "id": "t5",
+      "label": "d",
+      "prompt": "Ali’s apple is white."
+    },
+    {
+      "id": "t6",
+      "label": "e",
+      "prompt": "He cut the apples."
+    },
+    {
+      "id": "t7",
+      "label": "f",
+      "prompt": "The girl saw the rope."
+    },
+    {
+      "id": "t8",
+      "label": "g",
+      "prompt": "The girls saw the apples."
+    },
+    {
+      "id": "t9",
+      "label": "h",
+      "prompt": "The girls gave the rope to Nilufar. – Aryaman Arora Note: Since PLO 2021 Round 1 was held as an online contest, this problem was presented in an obfuscated form, with the real facts about the language modified/omitted."
+    }
+  ],
+  "pdf_url": "https://olimpicos.net/files/plo/PLO_2021_Q2.pdf",
+  "solution_pdf_url": "https://olimpicos.net/files/plo/PLO_2021_S2.pdf"
+}

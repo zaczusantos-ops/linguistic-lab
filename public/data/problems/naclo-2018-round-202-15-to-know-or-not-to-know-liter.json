@@ -1,0 +1,103 @@
+{
+  "id": "naclo-2018-round-202-15-to-know-or-not-to-know-liter",
+  "title": "To Know or Not to Know Literary Tamil",
+  "olympiad": "NACLO",
+  "year": 2018,
+  "language": "Linguistics Problem",
+  "type": "rosetta",
+  "difficulty": "Intermediate",
+  "source_url": "https://olimpicos.net/naclo/#2018",
+  "round": "Problems",
+  "problem_number": "15",
+  "intro": "[5 points] Tamil is spoken in Southern India and Sri Lanka. It has a long history and a large literature dating back over two thousand years. This puzzle uses the literary form of Tamil, which is slightly different from the modern spoken language. This problem uses the Roman alphabet with some modifications to write Tamil, but this is not relevant for solving the problem. Study the following Tamil verb forms: O1. Translate into Tamil (continued on the next page): a. He doesn’t begin b. We will do c. They didn’t know d. She won’t begin",
+  "corpus": {
+    "sourceLabel": "Linguistics Problem",
+    "targetLabel": "English / Gloss",
+    "entries": [
+      {
+        "id": "r-1",
+        "source": "Tamil",
+        "target": "English"
+      },
+      {
+        "id": "r-2",
+        "source": "pațittēn",
+        "target": "I learnt"
+      },
+      {
+        "id": "r-3",
+        "source": "pațippīr",
+        "target": "You (plural) will learn"
+      },
+      {
+        "id": "r-4",
+        "source": "ceyyān",
+        "target": "He doesn’t do"
+      },
+      {
+        "id": "r-5",
+        "source": "pațiyēn",
+        "target": "I don’t learn"
+      },
+      {
+        "id": "r-6",
+        "source": "arippāy",
+        "target": "You (singular) will know"
+      },
+      {
+        "id": "r-7",
+        "source": "pațittāy",
+        "target": "You (singular) learnt"
+      },
+      {
+        "id": "r-8",
+        "source": "arittān",
+        "target": "He knew"
+      },
+      {
+        "id": "r-9",
+        "source": "aarambippāy",
+        "target": "You (singular) will begin"
+      },
+      {
+        "id": "r-10",
+        "source": "aarambippōm",
+        "target": "We will begin"
+      },
+      {
+        "id": "r-11",
+        "source": "aarambiyēn",
+        "target": "I won’t begin"
+      },
+      {
+        "id": "r-12",
+        "source": "pațittāl",
+        "target": "She learnt"
+      },
+      {
+        "id": "r-13",
+        "source": "ceyppēn",
+        "target": "I will do"
+      },
+      {
+        "id": "r-14",
+        "source": "ceyyēn",
+        "target": "I won’t do"
+      },
+      {
+        "id": "r-15",
+        "source": "ceyppār",
+        "target": "They will do"
+      }
+    ]
+  },
+  "tasks": [
+    {
+      "id": "t1",
+      "label": "1",
+      "prompt": "Solve the tasks in the Official Problem PDF and record your rules and translations here."
+    }
+  ],
+  "pdf_url": "https://olimpicos.net/files/naclo/NACLO_2018_2_Q15.pdf",
+  "solution_pdf_url": "https://olimpicos.net/files/naclo/NACLO_2018_2_S15.pdf"
+}

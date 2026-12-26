@@ -1,0 +1,83 @@
+{
+  "id": "naclo-2025-round-201-3-color-me-confused",
+  "title": "Color Me Confused",
+  "olympiad": "NACLO",
+  "year": 2025,
+  "language": "Color Me Confused",
+  "type": "rosetta",
+  "difficulty": "Intermediate",
+  "source_url": "https://olimpicos.net/naclo/#2025",
+  "round": "Problems",
+  "problem_number": "3",
+  "intro": "Languages and their speakers have many ways of describing colors — sometimes by comparing to well- known materials (copper hair, mustard wallpaper); sometimes using very specific terms (crimson ribbon); and sometimes using very broad terms (gray-blue sky). English has 11 “basic color terms”: white, gray, black, red, orange, yellow, green, blue, purple, pink, and brown. However, other languages can have as few as two or as many as 12. Below is a table showing eight objects and the basic color word that native speakers of 15 different languages might use to describe them. ripe         ripe       ripe          fresh        clear       deep         adult          fresh plum         strawberry banana        grass        sky         ocean        crow           snow Bassa        hui          ziza         ziza        hui          hui         hui          hui            ziza Bété       kp           zeli         zeli        kp           kp          kp           kp             fee Ejagham      ebi          ebi          ebi         enyaga       enyaga      enyaga       enyaga         ebare",
+  "corpus": {
+    "sourceLabel": "Color Me Confused",
+    "targetLabel": "English / Gloss",
+    "entries": [
+      {
+        "id": "r-1",
+        "source": "1.",
+        "target": "Every language has at least two basic color terms, which distinguish"
+      },
+      {
+        "id": "r-2",
+        "source": "2.",
+        "target": "If it has at least three, it uses different words for each of (A), (B)"
+      },
+      {
+        "id": "r-3",
+        "source": "3.",
+        "target": "If it has at least five, it distinguishes between (B) and (D), and also"
+      },
+      {
+        "id": "r-4",
+        "source": "4.",
+        "target": "If it has at least six, it distinguishes (D) from (F)."
+      },
+      {
+        "id": "r-5",
+        "source": "5.",
+        "target": "A language only has a unique word for (G) if it also has one for (H)."
+      },
+      {
+        "id": "r-6",
+        "source": "ripe plum:",
+        "target": "ripe strawberry:"
+      },
+      {
+        "id": "r-7",
+        "source": "ripe banana:",
+        "target": "fresh grass:"
+      },
+      {
+        "id": "r-8",
+        "source": "clear sky:",
+        "target": "deep ocean:"
+      },
+      {
+        "id": "r-9",
+        "source": "adult crow:",
+        "target": "fresh snow:"
+      },
+      {
+        "id": "r-10",
+        "source": "a.",
+        "target": "nye"
+      },
+      {
+        "id": "r-11",
+        "source": "wɔ",
+        "target": "finge"
+      }
+    ]
+  },
+  "tasks": [
+    {
+      "id": "t1",
+      "label": "1",
+      "prompt": "Solve the tasks in the Official Problem PDF and record your rules and translations here."
+    }
+  ],
+  "pdf_url": "https://olimpicos.net/files/naclo/NACLO_2025_1_Q3.pdf",
+  "solution_pdf_url": "https://olimpicos.net/files/naclo/NACLO_2025_1_S3.pdf"
+}

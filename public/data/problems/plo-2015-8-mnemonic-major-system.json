@@ -1,0 +1,48 @@
+{
+  "id": "plo-2015-8-mnemonic-major-system",
+  "title": "Mnemonic Major System",
+  "olympiad": "PLO",
+  "year": 2015,
+  "language": "Mnemonic Major System",
+  "type": "rosetta",
+  "difficulty": "Advanced",
+  "source_url": "https://olimpicos.net/plo/#2015",
+  "round": "Senior",
+  "problem_number": "8",
+  "intro": "Problem #3: Mnemonic Major System (15 marks) The Mnemonic Major System is a technique used by mental athletes who take part in memory championships. This technique is used to convert numbers to meaningful words that are easy to visualize, and hence easy to memorize. Listed below are a few examples.\n\n314,159,265,358: meteor tail banshee lime loaf 75,141,195: cluttered table 701,894: ghost vapour 99,501,247: pebble stone rock 7,512,026: golden snitch 8: hive Major System was designed by Pierre",
+  "corpus": {
+    "sourceLabel": "Mnemonic Major System",
+    "targetLabel": "English / Gloss",
+    "entries": [
+      {
+        "id": "r-1",
+        "source": "854: flower",
+        "target": "The earliest version of the Mnemonic"
+      },
+      {
+        "id": "r-2",
+        "source": "6,096: cheese bush",
+        "target": "mathematician and astronomer. The"
+      },
+      {
+        "id": "r-3",
+        "source": "Note: The commas are not related to the encoding. They",
+        "target": "Beniowski, who published a version"
+      },
+      {
+        "id": "r-4",
+        "source": "just make the numbers easy to read.",
+        "target": "of the system in his book, “The Anti-"
+      }
+    ]
+  },
+  "tasks": [
+    {
+      "id": "t1",
+      "label": "1",
+      "prompt": "Solve the tasks in the Official Problem PDF and record your rules and translations here."
+    }
+  ],
+  "pdf_url": "https://olimpicos.net/files/plo/PLO_2015_Q8.pdf",
+  "solution_pdf_url": "https://olimpicos.net/files/plo/PLO_2015_S8.pdf"
+}

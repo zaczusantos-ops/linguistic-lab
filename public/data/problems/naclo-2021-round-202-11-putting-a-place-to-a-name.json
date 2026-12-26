@@ -1,0 +1,132 @@
+{
+  "id": "naclo-2021-round-202-11-putting-a-place-to-a-name",
+  "title": "Putting a Place to a Name",
+  "olympiad": "NACLO",
+  "year": 2021,
+  "language": "Putting a Place to a Name",
+  "type": "kibuzi",
+  "difficulty": "Intermediate",
+  "source_url": "https://olimpicos.net/naclo/#2021",
+  "round": "Problems",
+  "problem_number": "11",
+  "intro": "Tamazight is a family of closely related languages spoken by tens of millions of people across North Africa. Tamazight languages are official languages in Morocco (which is also called Imeghrib in Tamazight) and Alge- ria (in Tamazight, Dzhayr or Lezzayer). Tamazight can be written using the Latin alphabet, but it also uses the Tifinagh script, which dates back more than 2000 years, although it has been adapted for modern use. Tifinagh can be written left-to-right, right-to- left, or bottom-to-top, with the orientation of some of the symbols altered accordingly. In this problem, all words are written left-to-right. On the next page is a list of place names in Tamazight, written in the Tifinagh script, on the left, and the same places named in English on the right, in a scrambled order. Note that the Tamazight names and the English names are not always exactly the same as each other (even after converting from one alphabet to the other). For two of the places, the names are really quite different. K1. Match up the Tamazight names with their English equivalents.",
+  "corpus": {
+    "sourceLabel": "Putting a Place to a Name",
+    "targetLabel": "Translations (Scrambled)",
+    "sourceItems": [
+      {
+        "id": "s-1",
+        "text": "2.           3.          4.          5.           6.          7.           8.          9."
+      },
+      {
+        "id": "s-2",
+        "text": "11.         12.          13.         14.          15.         16.         17.          18."
+      },
+      {
+        "id": "s-3",
+        "text": "20.         21.          22.         23.          24.         25.         26."
+      }
+    ],
+    "targetItems": [
+      {
+        "id": "t-1",
+        "label": "K",
+        "text": "Putting a Place to a Name (1/2) [5 points]"
+      },
+      {
+        "id": "t-2",
+        "label": "K",
+        "text": "Putting a Place to a Name (2/2)"
+      },
+      {
+        "id": "t-3",
+        "label": "K",
+        "text": "Tamanraset"
+      },
+      {
+        "id": "t-4",
+        "label": "L",
+        "text": "Annaba"
+      },
+      {
+        "id": "t-5",
+        "label": "M",
+        "text": "Tindouf"
+      },
+      {
+        "id": "t-6",
+        "label": "N",
+        "text": "Meknès"
+      },
+      {
+        "id": "t-7",
+        "label": "O",
+        "text": "Laayoune"
+      },
+      {
+        "id": "t-8",
+        "label": "P",
+        "text": "Canaries"
+      },
+      {
+        "id": "t-9",
+        "label": "Q",
+        "text": "Agadir"
+      },
+      {
+        "id": "t-10",
+        "label": "R",
+        "text": "Tripoli"
+      },
+      {
+        "id": "t-11",
+        "label": "S",
+        "text": "Marrakesh"
+      },
+      {
+        "id": "t-12",
+        "label": "T",
+        "text": "Sousse"
+      },
+      {
+        "id": "t-13",
+        "label": "U",
+        "text": "Rabat"
+      },
+      {
+        "id": "t-14",
+        "label": "V",
+        "text": "Constantine"
+      },
+      {
+        "id": "t-15",
+        "label": "W",
+        "text": "Gao"
+      },
+      {
+        "id": "t-16",
+        "label": "X",
+        "text": "Siwa"
+      },
+      {
+        "id": "t-17",
+        "label": "Y",
+        "text": "Algiers"
+      },
+      {
+        "id": "t-18",
+        "label": "Z",
+        "text": "Casablanca"
+      }
+    ]
+  },
+  "tasks": [
+    {
+      "id": "t1",
+      "label": "1",
+      "prompt": "Solve the tasks in the Official Problem PDF and record your rules and translations here."
+    }
+  ],
+  "pdf_url": "https://olimpicos.net/files/naclo/NACLO_2021_2_Q11.pdf",
+  "solution_pdf_url": "https://olimpicos.net/files/naclo/NACLO_2021_2_S11.pdf"
+}

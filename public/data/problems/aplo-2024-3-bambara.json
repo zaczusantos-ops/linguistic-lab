@@ -1,0 +1,158 @@
+{
+  "id": "aplo-2024-3-bambara",
+  "title": "Bambara",
+  "olympiad": "APLO",
+  "year": 2024,
+  "language": "Bambara",
+  "type": "rosetta",
+  "difficulty": "Advanced",
+  "source_url": "https://olimpicos.net/aplo/#2024",
+  "round": "Problems",
+  "problem_number": "3",
+  "intro": "Problem 3 (20 points). Some words in the Bambara language are derived from French. Below are some such words along with their origins in French and their meanings: French        Bambara         meaning        French      Bambara       meaning bɑ ̃k           bãki            bank           bʀɔs        bɔrɔsi        brush tʀɛ spɔʀ          sipɔri          sport          enɛʀʒi      enɛrizi       energy mɛʀsənɛʀ      mɛrisenɛri      mercenary      ɛskʀo       ɛsikoro       crook maʀto         marito          hammer         aʀikovɛʀ    arikowɛri     green bean vɛʀ           wɛrɛ            glass          tɔʀʃ            (1)       torch mɛʀkyʀ        mɛrikiri        mercury        ɡitaʀ           (2)       guitar tʀɑ",
+  "corpus": {
+    "sourceLabel": "Bambara",
+    "targetLabel": "English / Gloss",
+    "entries": [
+      {
+        "id": "r-1",
+        "source": "̃",
+        "target": "tɛrɛ"
+      },
+      {
+        "id": "r-2",
+        "source": "obɛʀʒin",
+        "target": "obɛrizini"
+      },
+      {
+        "id": "r-3",
+        "source": "aubergine",
+        "target": "̃"
+      },
+      {
+        "id": "r-4",
+        "source": "ɛtɛʀnɛt",
+        "target": "̃"
+      },
+      {
+        "id": "r-5",
+        "source": "ɛtɛrinɛti",
+        "target": "internet"
+      },
+      {
+        "id": "r-6",
+        "source": "fuʀno",
+        "target": "furuno"
+      },
+      {
+        "id": "r-7",
+        "source": "furnace",
+        "target": "ʃaʀbɔ"
+      },
+      {
+        "id": "r-8",
+        "source": "̃",
+        "target": "sarabɔ"
+      },
+      {
+        "id": "r-9",
+        "source": "̃",
+        "target": "coal"
+      },
+      {
+        "id": "r-10",
+        "source": "dezɛʀ",
+        "target": "dezɛri"
+      },
+      {
+        "id": "r-11",
+        "source": "desert",
+        "target": "sɛ"
+      },
+      {
+        "id": "r-12",
+        "source": "̃ɡapuʀ",
+        "target": "sɛ"
+      },
+      {
+        "id": "r-13",
+        "source": "̃ɡapuru",
+        "target": "Singapore"
+      },
+      {
+        "id": "r-14",
+        "source": "militɛʀ",
+        "target": "militɛrɛ"
+      },
+      {
+        "id": "r-15",
+        "source": "military",
+        "target": "lyksɑ"
+      },
+      {
+        "id": "r-16",
+        "source": "nɔʀvɛʒ",
+        "target": "nɔriwɛzi"
+      },
+      {
+        "id": "r-17",
+        "source": "Norway",
+        "target": "pʀezidɑ"
+      },
+      {
+        "id": "r-18",
+        "source": "̃ spɔʀ",
+        "target": "tarãsipɔri"
+      },
+      {
+        "id": "r-19",
+        "source": "transport",
+        "target": "fʀɑ"
+      },
+      {
+        "id": "r-20",
+        "source": "tʀaktœʀ",
+        "target": "tarakitɛri"
+      },
+      {
+        "id": "r-21",
+        "source": "tractor",
+        "target": "̃"
+      },
+      {
+        "id": "r-22",
+        "source": "skanœʀ",
+        "target": "sikanɛri"
+      },
+      {
+        "id": "r-23",
+        "source": "scanner",
+        "target": "ʒaʀdɛ"
+      },
+      {
+        "id": "r-24",
+        "source": "ɡʀɛs",
+        "target": "ɡɛrɛsi"
+      },
+      {
+        "id": "r-25",
+        "source": "Greece",
+        "target": "̃"
+      },
+      {
+        "id": "r-26",
+        "source": "!",
+        "target": "Bambara belongs to the Mande family. It is spoken by approx. 4.1 million people in Mali."
+      }
+    ]
+  },
+  "tasks": [
+    {
+      "id": "t1",
+      "label": "1",
+      "prompt": "Solve the tasks in the Official Problem PDF and record your rules and translations here."
+    }
+  ],
+  "pdf_url": "https://olimpicos.net/files/aplo/APLO_2024_Q3.pdf",
+  "solution_pdf_url": "https://olimpicos.net/files/aplo/APLO_2024_S3.pdf"
+}

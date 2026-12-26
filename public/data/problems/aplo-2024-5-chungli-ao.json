@@ -1,0 +1,68 @@
+{
+  "id": "aplo-2024-5-chungli-ao",
+  "title": "Chungli Ao",
+  "olympiad": "APLO",
+  "year": 2024,
+  "language": "Chungli Ao",
+  "type": "numerals",
+  "difficulty": "Advanced",
+  "source_url": "https://olimpicos.net/aplo/#2024",
+  "round": "Problems",
+  "problem_number": "5",
+  "intro": "Problem 5 (20 points). Here are some equalities written in the Chungli dialect of the Ao language:",
+  "corpus": {
+    "kind": "equations",
+    "entries": [
+      {
+        "id": "n-1",
+        "expression": "(1)               tenemri ka + metsv̥ ri asv̥ m = tenem ser metsv̥ ri pezv̥"
+      },
+      {
+        "id": "n-2",
+        "expression": "(2)          liri pezv̥ + semv̥ r maben pungu = tenem ser metsv̥ maben tv̥ ko"
+      },
+      {
+        "id": "n-3",
+        "expression": "(3)                                    tenet + ti = metsv̥ maben pungu"
+      },
+      {
+        "id": "n-4",
+        "expression": "(4)               metsv̥ maben trok × pungu = lir anasv̥"
+      },
+      {
+        "id": "n-5",
+        "expression": "(5)              teri ana × ana + rokv̥ ri asv̥ m = telang tv̥ ko maben tenet"
+      },
+      {
+        "id": "n-6",
+        "expression": "(6)                 semv̥ r maben ti + liri ana = tenem ser metsv̥"
+      },
+      {
+        "id": "n-7",
+        "expression": "(7)                                 tv̥ ko × trok = tenemri pezv̥"
+      },
+      {
+        "id": "n-8",
+        "expression": "(8)      lir anasv̥ ri pezv̥ − lir maben pungu = tenem maben tv̥ ko"
+      },
+      {
+        "id": "n-9",
+        "expression": "(9)                           teri asv̥ m × trok = lir anasv̥ maben ti"
+      }
+    ]
+  },
+  "tasks": [
+    {
+      "id": "t1",
+      "label": "a",
+      "prompt": "Write the equalities (1–9) in digits, given that metsv̥ maben ti is 18."
+    },
+    {
+      "id": "t2",
+      "label": "b",
+      "prompt": "Write in Chungli Ao: 10, 31, 36, 58, 93. If an exact expression cannot be determined from the given data, write out all possibilities. △ !     Chungli is one of five dialects of the Ao language, which belongs to the Sino-Tibetan family. It is spoken by approx. 130,000 people in Nagaland, India. v̥ is a vowel.                                                              — Vlad A. Neacșu Editor-in-Chief: •    Hoju Cha Editors:"
+    }
+  ],
+  "pdf_url": "https://olimpicos.net/files/aplo/APLO_2024_Q5.pdf",
+  "solution_pdf_url": "https://olimpicos.net/files/aplo/APLO_2024_S5.pdf"
+}

@@ -1,0 +1,84 @@
+{
+  "id": "aplo-2021-3-somali",
+  "title": "Somali",
+  "olympiad": "APLO",
+  "year": 2021,
+  "language": "Somali",
+  "type": "numerals",
+  "difficulty": "Advanced",
+  "source_url": "https://olimpicos.net/aplo/#2021",
+  "round": "Problems",
+  "problem_number": "3",
+  "intro": "Below are ten arithmetic equalities written using the four types of systems shown above with some parts left blank. All the numbers that appear in the equalities are integers.",
+  "corpus": {
+    "kind": "equations",
+    "entries": [
+      {
+        "id": "n-1",
+        "expression": "[ 1 ]     𐒈𐒖𐒆𐒆𐒗𐒄 + 𐒧 = 𐒡𐒠"
+      },
+      {
+        "id": "n-2",
+        "expression": "[ 2 ]     𐒨 × siddeed boqol = 𐒦𐒤𐒠𐒠"
+      },
+      {
+        "id": "n-3",
+        "expression": "[ 3 ]     𐒡𐒡 × 𐒏𐒝𐒁 𐒘𐒕𐒙 𐒂𐒙𐒁𐒖𐒒 = 𐒡𐒢𐒡"
+      },
+      {
+        "id": "n-4",
+        "expression": "[ 4 ]     𐒏𐒝𐒓 + sagaal iyo sagaashan = boqol"
+      },
+      {
+        "id": "n-5",
+        "expression": "[ 5 ]     𐒢𐒥 × 𐒖𐒍𐒖𐒇𐒂𐒖𐒒 = 𐒨 ×       A"
+      },
+      {
+        "id": "n-6",
+        "expression": "[ 7 ]     𐒖𐒍𐒖𐒇 𐒁𐒙𐒎𐒙𐒐 𐒘𐒕𐒙 𐒉𐒖𐒒 𐒘𐒕𐒙 𐒈𐒘𐒆𐒆𐒜𐒂𐒖𐒒 × 𐒇𐒚𐒌 = rug"
+      },
+      {
+        "id": "n-7",
+        "expression": "[ 8 ]     𐒈𐒖𐒌𐒛𐒐 ×       C       = 𐒁𐒙𐒎𐒙𐒐 + koob iyo toddobaatan"
+      },
+      {
+        "id": "n-8",
+        "expression": "[ 9 ]     𐒈𐒘𐒆𐒆𐒜𐒆 𐒁𐒙𐒎𐒙𐒐 𐒘𐒕𐒙 𐒐𐒘𐒄𐒆𐒖𐒒 = 𐒢𐒥𐒩 + lix boqol iyo koow"
+      }
+    ]
+  },
+  "tasks": [
+    {
+      "id": "t1",
+      "label": "a",
+      "prompt": "Fill the blanks (A–D) in Osmanya numerals."
+    },
+    {
+      "id": "t2",
+      "label": "b",
+      "prompt": "Write the equalities [ 1–9 ] in Arabic numerals."
+    },
+    {
+      "id": "t3",
+      "label": "c",
+      "prompt": "Write in Somali (Latin script):"
+    },
+    {
+      "id": "t4",
+      "label": "E",
+      "prompt": "401         F.    𐒨𐒠𐒤𐒣             G.   𐒏𐒚𐒒 𐒘𐒕𐒙 𐒁𐒙𐒎𐒙𐒐 𐒘𐒕𐒙 𐒈𐒙𐒆𐒆𐒙𐒒"
+    },
+    {
+      "id": "t5",
+      "label": "d",
+      "prompt": "Write in Somali (Osmanya script):"
+    },
+    {
+      "id": "t6",
+      "label": "H",
+      "prompt": "71          I.    𐒩𐒥𐒠𐒦             J.   saddex iyo afartan (!) No additional explanation besides the answers is required, nor will be marked. △ !    Somali belongs to the Cushitic branch of the Afro-Asiatic family. It is spoken by ap- prox. 1,600,000 people in East Africa, mainly in Somalia and Djibouti. The Osmanya script is a writing system that was created between 1920 and 1922 to tran- scribe the Somali language. In 1961, it was recognized as one of the official scripts by the Somali"
+    }
+  ],
+  "pdf_url": "https://olimpicos.net/files/aplo/APLO_2021_Q3.pdf",
+  "solution_pdf_url": "https://olimpicos.net/files/aplo/APLO_2021_S3.pdf"
+}

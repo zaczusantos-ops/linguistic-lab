@@ -1,0 +1,48 @@
+{
+  "id": "naclo-2012-round-202-17-100-surnames",
+  "title": "100 Surnames",
+  "olympiad": "NACLO",
+  "year": 2012,
+  "language": "100 Surnames",
+  "type": "rosetta",
+  "difficulty": "Intermediate",
+  "source_url": "https://olimpicos.net/naclo/#2012",
+  "round": "Problems",
+  "problem_number": "17",
+  "intro": "(20 points) When the Mongol Emperor Kublai Khan initiated the Yuan dynasty (1271–1368) in China, he commissioned Lama ´Gro-mgon Chos-rgyal ´Phags-paa to create a unified script to write all the major languages under his rule. Although the resulting system (now called ´Phags-pa) never caught on beyond official use, some classic Chinese texts survive in a ´Phags-pa version. The Băijiāxìng (Hundred Surnames) is a Song Dynasty (960–1279) poem listing over 400 classical Chinese family names. Although originally written in Chinese characters, during the Yuan dynasty this poem was written in ´Phags-pa characters as well. Pictured above are two consecutive pages of the Băijiāxìng Mĕnggŭwén (The Hundred Surnames in Mongol Script), from a 1340 manuscript. Below are twenty lines (9-28) from the Yuan-era Băijiāxìng, with some names missing. The two pages given on the previous page correspond to a portion of the poem below. Your task is to figure out which portion of",
+  "corpus": {
+    "sourceLabel": "100 Surnames",
+    "targetLabel": "English / Gloss",
+    "entries": [
+      {
+        "id": "r-1",
+        "source": "YOUR NAME:",
+        "target": "REGISTRATION #"
+      },
+      {
+        "id": "r-2",
+        "source": "YOUR NAME:",
+        "target": "REGISTRATION #"
+      },
+      {
+        "id": "r-3",
+        "source": "YOUR NAME:",
+        "target": "REGISTRATION #"
+      },
+      {
+        "id": "r-4",
+        "source": "YOUR NAME:",
+        "target": "REGISTRATION #"
+      }
+    ]
+  },
+  "tasks": [
+    {
+      "id": "t1",
+      "label": "1",
+      "prompt": "Solve the tasks in the Official Problem PDF and record your rules and translations here."
+    }
+  ],
+  "pdf_url": "https://olimpicos.net/files/naclo/NACLO_2012_2_Q17.pdf",
+  "solution_pdf_url": "https://olimpicos.net/files/naclo/NACLO_2012_2_S17.pdf"
+}

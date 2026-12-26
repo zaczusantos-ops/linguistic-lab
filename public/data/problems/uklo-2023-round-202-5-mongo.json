@@ -1,0 +1,123 @@
+{
+  "id": "uklo-2023-round-202-5-mongo",
+  "title": "Mongo",
+  "olympiad": "UKLO",
+  "year": 2023,
+  "language": "Mongo",
+  "type": "rosetta",
+  "difficulty": "Intermediate",
+  "source_url": "https://olimpicos.net/uklo/#2023",
+  "round": "Problems",
+  "problem_number": "5",
+  "intro": "Problem 5. Mongo (25 marks) Mongo, also called Nkundo, is a Bantu language spoken by several hundred thousand Mongo people in the Democratic Republic of the Congo. Below are some verb forms in Mongo and their English translations. Note that an acute accent over a vowel (as in á) marks a high tone; the Q 5.1 Translate the following into English. Note that one of the verb forms has two possible translations, give both. Q 5.2 Translate the following into Mongo. Q 5.3 Explain your solution.",
+  "corpus": {
+    "sourceLabel": "Mongo",
+    "targetLabel": "English / Gloss",
+    "entries": [
+      {
+        "id": "r-1",
+        "source": "Name:",
+        "target": "2023-Round 2"
+      },
+      {
+        "id": "r-2",
+        "source": "lack of it denotes a low tone.",
+        "target": "Around Congo River, DRC"
+      },
+      {
+        "id": "r-3",
+        "source": "ntáfíngá",
+        "target": "I didn’t insult."
+      },
+      {
+        "id": "r-4",
+        "source": "báólímisaka",
+        "target": "They forgave."
+      },
+      {
+        "id": "r-5",
+        "source": "lotájengenga",
+        "target": "You (pl) didn’t fly today."
+      },
+      {
+        "id": "r-6",
+        "source": "áolalakaka",
+        "target": "He taught them today."
+      },
+      {
+        "id": "r-7",
+        "source": "óótobenganaka",
+        "target": "You (sg) ousted us."
+      },
+      {
+        "id": "r-8",
+        "source": "tóokogángelaka",
+        "target": "We scolded you (sg) today."
+      },
+      {
+        "id": "r-9",
+        "source": "totáabengáná",
+        "target": "We didn’t oust them."
+      },
+      {
+        "id": "r-10",
+        "source": "atálotúta",
+        "target": "He didn’t treat you (pl) today."
+      },
+      {
+        "id": "r-11",
+        "source": "lotáolímísá",
+        "target": "You (pl) didn’t forgive him."
+      },
+      {
+        "id": "r-12",
+        "source": "(a)",
+        "target": "atákolaká"
+      },
+      {
+        "id": "r-13",
+        "source": "(b)",
+        "target": "óototútaka"
+      },
+      {
+        "id": "r-14",
+        "source": "(c)",
+        "target": "tóólofíngaka"
+      },
+      {
+        "id": "r-15",
+        "source": "(d)",
+        "target": "ntájengéngá"
+      },
+      {
+        "id": "r-16",
+        "source": "(a)",
+        "target": "You (pl) flew."
+      },
+      {
+        "id": "r-17",
+        "source": "(b)",
+        "target": "I didn’t scold you (pl)."
+      },
+      {
+        "id": "r-18",
+        "source": "(c)",
+        "target": "You (sg) forgave him today."
+      },
+      {
+        "id": "r-19",
+        "source": "(d)",
+        "target": "They didn't insult us today."
+      }
+    ]
+  },
+  "tasks": [
+    {
+      "id": "t1",
+      "label": "1",
+      "prompt": "Question 5 Page 1 of 1"
+    }
+  ],
+  "pdf_url": "https://olimpicos.net/files/uklo/UKLO_2023_2_Q5.pdf",
+  "solution_pdf_url": "https://olimpicos.net/files/uklo/UKLO_2023_2_S5.pdf"
+}

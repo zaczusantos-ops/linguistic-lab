@@ -1,0 +1,58 @@
+{
+  "id": "naclo-2016-round-201-3-the-curious-case-of-estonian",
+  "title": "The Curious Case of Estonian",
+  "olympiad": "NACLO",
+  "year": 2016,
+  "language": "Estonian",
+  "type": "phonology",
+  "difficulty": "Intermediate",
+  "source_url": "https://olimpicos.net/naclo/#2016",
+  "round": "Problems",
+  "problem_number": "3",
+  "intro": "Estonian is a Uralic language closely related to Finnish; it is spoken by over a million people in Estonia. In Es- tonian, as in many languages around the world, nouns (and adjectives) take different forms (called \"cases\") according to their role in the sentence. For example, in the sentence below, there are three forms of the word horse. This is similar to the difference between he, him, and his in English. 'A horse saw a horse with a horse.' Estonian nouns have a lot of different forms depending on their case and their number (singular or plu- ral). The table below illustrates various forms for different nouns and adjectives; the exact meaning of these different cases is not relevant to this problem. Be careful, however: exactly four of the forms in the table be- low are mistakes! Note that õ, ä, ö, and ü are vowels. English         Genitive       Partitive      Adessive        Nominative      Genitive       Adessive translation     Singular       Singular       Singular        Plural          Plural         Plural ‘house’         maja           maja           majal           majad           majade         majadel",
+  "corpus": {
+    "formALabel": "Form A",
+    "formBLabel": "Form B",
+    "entries": [
+      {
+        "id": "p-1",
+        "formA": "Hobune",
+        "formB": "nägi hobust",
+        "gloss": "hobusega."
+      },
+      {
+        "id": "p-2",
+        "formA": "horse.nominative",
+        "formB": "saw horse.partitive",
+        "gloss": "horse.comitative"
+      },
+      {
+        "id": "p-3",
+        "formA": "‘moon’",
+        "formB": "kuud",
+        "gloss": "kuul"
+      },
+      {
+        "id": "p-4",
+        "formA": "‘human’",
+        "formB": "inimese",
+        "gloss": "inimeste"
+      },
+      {
+        "id": "p-5",
+        "formA": "‘fish’",
+        "formB": "kala",
+        "gloss": "kalad"
+      }
+    ]
+  },
+  "tasks": [
+    {
+      "id": "t1",
+      "label": "1",
+      "prompt": "Solve the tasks in the Official Problem PDF and record your rules and translations here."
+    }
+  ],
+  "pdf_url": "https://olimpicos.net/files/naclo/NACLO_2016_1_Q3.pdf",
+  "solution_pdf_url": "https://olimpicos.net/files/naclo/NACLO_2016_1_S3.pdf"
+}

@@ -1,0 +1,83 @@
+{
+  "id": "iol-2021-1-ekari",
+  "title": "Ekari",
+  "olympiad": "IOL",
+  "year": 2021,
+  "language": "Ekari",
+  "type": "rosetta",
+  "difficulty": "Olympiad",
+  "source_url": "https://olimpicos.net/iol/#2021",
+  "round": "Individual Contest",
+  "problem_number": "1",
+  "intro": "Problem 1 (20 points). Here are some numerals in Ekari and their values:",
+  "corpus": {
+    "sourceLabel": "Ekari",
+    "targetLabel": "English / Gloss",
+    "entries": [
+      {
+        "id": "r-1",
+        "source": "wija",
+        "target": "2"
+      },
+      {
+        "id": "r-2",
+        "source": "benomima rati",
+        "target": "16"
+      },
+      {
+        "id": "r-3",
+        "source": "waroewoma joka rati",
+        "target": "38"
+      },
+      {
+        "id": "r-4",
+        "source": "ije mepija",
+        "target": "39"
+      },
+      {
+        "id": "r-5",
+        "source": "idibima rati beo",
+        "target": "55"
+      },
+      {
+        "id": "r-6",
+        "source": "mepina daemita moeto",
+        "target": "80"
+      },
+      {
+        "id": "r-7",
+        "source": "enama rati beo daemita moeto",
+        "target": "111"
+      },
+      {
+        "id": "r-8",
+        "source": "moeto wija ma ije ka wido",
+        "target": "129"
+      },
+      {
+        "id": "r-9",
+        "source": "moeto wija ma ije joka rati ka wido",
+        "target": "149"
+      },
+      {
+        "id": "r-10",
+        "source": "moeto idibi ma widoma mepija ka benomi",
+        "target": "343"
+      }
+    ]
+  },
+  "tasks": [
+    {
+      "id": "t1",
+      "label": "a",
+      "prompt": "Write in digits: • moeto waroewo • ijema joka rati • moeto wido ma benomi ka wi One of these numerals has the same value as one of the numerals above."
+    },
+    {
+      "id": "t2",
+      "label": "b",
+      "prompt": "Write out in Ekari: 1, 19, 26, 104, 292. One of these numbers can be expressed in two ways. Give them both. △ !    Ekari belongs to the Paniai Lakes group of the Trans-New Guinea family. It is spoken by approx. 100,000 people in the Indonesian province of Papua.       —Aleksejs Peguševs Individual Contest Problems"
+    }
+  ],
+  "pdf_url": "https://olimpicos.net/files/iol/IOL_2021_Q1-5.pdf",
+  "solution_pdf_url": "https://olimpicos.net/files/iol/IOL_2021_S1-5.pdf"
+}

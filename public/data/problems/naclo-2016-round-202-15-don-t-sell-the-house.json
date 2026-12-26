@@ -1,0 +1,93 @@
+{
+  "id": "naclo-2016-round-202-15-don-t-sell-the-house",
+  "title": "Don't Sell the House",
+  "olympiad": "NACLO",
+  "year": 2016,
+  "language": "Nung",
+  "type": "rosetta",
+  "difficulty": "Intermediate",
+  "source_url": "https://olimpicos.net/naclo/#2016",
+  "round": "Problems",
+  "problem_number": "15",
+  "intro": "This problem involves the Nung language of northeastern Vietnam, spoken by about a million people and re- lated to the Thai, Lao, Isan, Shan, and Zhuang languages of Southeast Asia in the Tai-Kadai family. It is not related to Chinese, Vietnamese, Khmer, Hmong, Malay, or Burmese, so far as we know. In this problem, the Nùng Phạn Slinh variety of Nung will be used. In Nùng Phạn Slinh as seen here, word order is fixed: that is, for every sentence containing certain words, there is only one way to properly order those words. Here is a list of sentences in Nung and their English translations. Find the sentences without English or Nung equivalents and write down the missing translation on the next page. Note: The marks above vowels indicate tone and the length of the vowel. đ and sl are consonants. You do not need to know how to pronounce Nung in order to solve the problem. O1. Cáu cháhn đày non. O2. Da páy non! O3. Mưhn bô sạhm mi slờng hẻht hơn mi?",
+  "corpus": {
+    "sourceLabel": "Nung",
+    "targetLabel": "English / Gloss",
+    "entries": [
+      {
+        "id": "r-1",
+        "source": "Nung",
+        "target": "English"
+      },
+      {
+        "id": "r-2",
+        "source": "Cáu ca vửhn nhahng kíhn.",
+        "target": "I was about to continue to eat it."
+      },
+      {
+        "id": "r-3",
+        "source": "Cáu cháhn slờng páy mi?",
+        "target": "Do I truly want to go?"
+      },
+      {
+        "id": "r-4",
+        "source": "Cáu mi slày kíhn.",
+        "target": "I don’t have to eat it."
+      },
+      {
+        "id": "r-5",
+        "source": "Cáu ngám hẻht pehn tế.",
+        "target": "I did it like that just now."
+      },
+      {
+        "id": "r-6",
+        "source": "Cáu tan đohc hảhn mưhng.",
+        "target": "I only saw you."
+      },
+      {
+        "id": "r-7",
+        "source": "Cáu vửhn nhahng bô sạhm tảhng hẻht hơn.",
+        "target": "I also continue to build the house alone."
+      },
+      {
+        "id": "r-8",
+        "source": "Da kíhn!",
+        "target": "Don’t eat it!"
+      },
+      {
+        "id": "r-9",
+        "source": "Da khải hơn!",
+        "target": "Don’t sell the house!"
+      },
+      {
+        "id": "r-10",
+        "source": "Mưhn chớng ca cháhn fải khải.",
+        "target": "Then she truly was about to have to sell it."
+      },
+      {
+        "id": "r-11",
+        "source": "Mưhn mi cháhn đày non.",
+        "target": "She truly can’t sleep."
+      },
+      {
+        "id": "r-12",
+        "source": "Mưhn náhc-thày chớng bô sạhm kíhn.",
+        "target": "Then she also just previously ate it."
+      },
+      {
+        "id": "r-13",
+        "source": "Mưhng náhc-thày slờng tảhng páy.",
+        "target": "You wanted to go alone just previously."
+      }
+    ]
+  },
+  "tasks": [
+    {
+      "id": "t1",
+      "label": "1",
+      "prompt": "Solve the tasks in the Official Problem PDF and record your rules and translations here."
+    }
+  ],
+  "pdf_url": "https://olimpicos.net/files/naclo/NACLO_2016_2_Q15.pdf",
+  "solution_pdf_url": "https://olimpicos.net/files/naclo/NACLO_2016_2_S15.pdf"
+}

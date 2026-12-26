@@ -1,0 +1,64 @@
+{
+  "id": "uklo-2020-round-202-3-a-toads-miao",
+  "title": "A toad’s miao",
+  "olympiad": "UKLO",
+  "year": 2020,
+  "language": "A toad’s miao",
+  "type": "phonology",
+  "difficulty": "Intermediate",
+  "source_url": "https://olimpicos.net/uklo/#2020",
+  "round": "Problems",
+  "problem_number": "3",
+  "intro": "Your name:\n\nThe UK Linguistics Olympiad 2020 Round 2\n\nProblem 3. A toad’s miao (20 marks) Below is a famous Miao folk tale, “The Pimpled Toad who was Wise,” written in the Large Flowery Miao language, which is spoken by about 300,000 people in Weining Autonomous County, Guizhou, China. Large Flowery Miao is generally written in two different scripts: either in the Pollard script, created in 1904 by the English missionary Samuel Pollard, or in Miao Pinyin, which uses Roman script. The version below is in the Pollard script.\n\nThe next version is an English translation of the “The Pimpled Toad.” Of course, not every word in the English translation has an equivalent word in Miao; on the other hand, some English words may be translated by more than one Miao word. Also, note that constructions of the\n\nYour name:\n\nThe UK Linguistics Olympiad 2020 Round 2\n\nform “I want to eat you / you want to eat me” are written in Miao as “I want to eat your flesh / you want to eat my flesh.”\n\nThe Pimpled Toad that was Wise. They say that a crow went to meet a pimpled toad. The crow said, “Toad, I want to eat you.” The toad said, “You want to eat me, but my flesh is very bitter. If you want to eat me, you want to carry me over there, to the stream, to the bank of the pool of water. Wash me in water, then eat to get my flesh.” The crow replied, “Toad, I want to eat you, so there!” The crow stretched his head upwards, laughing ha-ha. The toad jumped, hopped down to the pool water, and was gone. The crow waded in the water to seek the toad, sought him, but did not get him. The crow simply stretched his head, cawed, and said, “Ah-ah, all for nothing! Ah-ah, all for nothing!”\n\nFinally, here is the Miao Pinyin transcription. However, there are some changes: • The sentences, including the title, are in random order. • Five of the sentences have been divided into two parts. • Punctuation has been removed. • The numbered blanks (e.g. 18 ) mark places where one or more words are missing.",
+  "corpus": {
+    "formALabel": "Form A",
+    "formBLabel": "Form B",
+    "entries": [
+      {
+        "id": "p-1",
+        "formA": "A. tái 1",
+        "formB": "jỳ áo ⁿtrīeh tái jìeu ⁿtrīeh hì táo",
+        "gloss": "J. 10 bí-xá dlò hà-hà"
+      },
+      {
+        "id": "p-2",
+        "formA": "C. tú 3 jĩ-tá jìeu",
+        "formB": "L. tái lí-á lí-mù 12",
+        "gloss": "lí-fáo ghá hì"
+      },
+      {
+        "id": "p-3",
+        "formA": "D. gū yā não jỳ ⁿghãi 4",
+        "formB": "M. á á 13",
+        "gloss": "bè-lá-lá"
+      },
+      {
+        "id": "p-4",
+        "formA": "E. tú lí-á 5 jìeu",
+        "formB": "N. tái lí-á 14",
+        "gloss": "lái lí-fáo"
+      },
+      {
+        "id": "p-5",
+        "formA": "F. gū yā não jỳ ⁿghãi",
+        "formB": "O. tái á-jìeu hì jỳ 15",
+        "gloss": "não gú 16"
+      },
+      {
+        "id": "p-6",
+        "formA": "H. ⁿzā 7 drài 8 táo gū ⁿghãi",
+        "formB": "Q. lái 17",
+        "gloss": "lái á-ⁿtú bào áo"
+      }
+    ]
+  },
+  "tasks": [
+    {
+      "id": "t1",
+      "label": "1",
+      "prompt": "Solve the tasks in the Official Problem PDF and record your rules and translations here."
+    }
+  ],
+  "pdf_url": "https://olimpicos.net/files/uklo/UKLO_2020_2_Q3.pdf",
+  "solution_pdf_url": "https://olimpicos.net/files/uklo/UKLO_2020_2_S3.pdf"
+}

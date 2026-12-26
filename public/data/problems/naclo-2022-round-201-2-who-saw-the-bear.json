@@ -1,0 +1,123 @@
+{
+  "id": "naclo-2022-round-201-2-who-saw-the-bear",
+  "title": "Who Saw the Bear?",
+  "olympiad": "NACLO",
+  "year": 2022,
+  "language": "Turkish",
+  "type": "rosetta",
+  "difficulty": "Intermediate",
+  "source_url": "https://olimpicos.net/naclo/#2022",
+  "round": "Problems",
+  "problem_number": "2",
+  "intro": "Turkish is the national language of Turkey, spoken by approximately 80 million people in Turkey and elsewhere. B1. Below are some sentences in Turkish, along with their English translations. Fill in the entries that are missing from the table. B2. Here are some more Turkish sentences with English translations. Fill in the entries that are missing from the table. relevant for solving the problem.)",
+  "corpus": {
+    "sourceLabel": "Turkish",
+    "targetLabel": "English / Gloss",
+    "entries": [
+      {
+        "id": "r-1",
+        "source": "Turkish",
+        "target": "English"
+      },
+      {
+        "id": "r-2",
+        "source": "Balık yüzdü.",
+        "target": "The fish swam."
+      },
+      {
+        "id": "r-3",
+        "source": "Zürafa atladı.",
+        "target": "The giraffe jumped."
+      },
+      {
+        "id": "r-4",
+        "source": "Fil koştu.",
+        "target": "The elephant ran."
+      },
+      {
+        "id": "r-5",
+        "source": "Kaplan kaplumbağa için atladı.",
+        "target": "The tiger jumped for the turtle.1"
+      },
+      {
+        "id": "r-6",
+        "source": "Balık kaplan gibi yüzdü.",
+        "target": "The fish swam like the tiger."
+      },
+      {
+        "id": "r-7",
+        "source": "Fil ayı gibi yüzdü.",
+        "target": "The elephant swam like the bear."
+      },
+      {
+        "id": "r-8",
+        "source": "Fil atladı.",
+        "target": "a."
+      },
+      {
+        "id": "r-9",
+        "source": "b.",
+        "target": "The turtle ran for the fish."
+      },
+      {
+        "id": "r-10",
+        "source": "Kurbağa zürafayı gördü.",
+        "target": "The frog saw the giraffe."
+      },
+      {
+        "id": "r-11",
+        "source": "Zürafa martıyı gördü.",
+        "target": "The giraffe saw the seagull."
+      },
+      {
+        "id": "r-12",
+        "source": "Arı kurbağayı gördü.",
+        "target": "The bee saw the frog."
+      },
+      {
+        "id": "r-13",
+        "source": "Kim martıyı gördü?",
+        "target": "Who saw the seagull?"
+      },
+      {
+        "id": "r-14",
+        "source": "Kim arıyı gördü?",
+        "target": "Who saw the bee?"
+      },
+      {
+        "id": "r-15",
+        "source": "Arı kimi gördü?",
+        "target": "Whom did the bee see?"
+      },
+      {
+        "id": "r-16",
+        "source": "Balina kimi gördü?",
+        "target": "Whom did the whale see?"
+      },
+      {
+        "id": "r-17",
+        "source": "Martı kaplumbağayı gördü.",
+        "target": "a."
+      },
+      {
+        "id": "r-18",
+        "source": "b.",
+        "target": "Who saw the bear?"
+      },
+      {
+        "id": "r-19",
+        "source": "c.",
+        "target": "Whom did the bear see?"
+      }
+    ]
+  },
+  "tasks": [
+    {
+      "id": "t1",
+      "label": "1",
+      "prompt": "Solve the tasks in the Official Problem PDF and record your rules and translations here."
+    }
+  ],
+  "pdf_url": "https://olimpicos.net/files/naclo/NACLO_2022_1_Q2.pdf",
+  "solution_pdf_url": "https://olimpicos.net/files/naclo/NACLO_2022_1_S2.pdf"
+}

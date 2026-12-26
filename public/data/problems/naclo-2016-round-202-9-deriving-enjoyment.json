@@ -1,0 +1,124 @@
+{
+  "id": "naclo-2016-round-202-9-deriving-enjoyment",
+  "title": "Deriving Enjoyment",
+  "olympiad": "NACLO",
+  "year": 2016,
+  "language": "Slovenian",
+  "type": "phonology",
+  "difficulty": "Intermediate",
+  "source_url": "https://olimpicos.net/naclo/#2016",
+  "round": "Problems",
+  "problem_number": "9",
+  "intro": "Slovenian is a South Slavic language spoken by approximately 2.5 million speakers worldwide, the majority of whom live in Slovenia. Approximate pronunciation guide: this is for your information only and does not contribute to the solution. č, š, ž are pronounced like ch in ‘check’, sh in ‘sheet’, and the s in ‘measure’, j is pronounced like y in ‘yes’, c is pronounced like zz in ‘pizza’, h is pronounced like ch in ‘loch’, v is pronounced somewhat like a w. I1. Study the following data which shows some word derivations. Fill in the gaps. eaglet jenny (i.e. she-donkey) I2. If rožič means ‘small horn’, give the two possible words for ‘horn’ from which it might be derived. I3. If čolnič means ‘small boat’, give the two possible words for ‘boat’ from which it might be derived.",
+  "corpus": {
+    "formALabel": "Form A",
+    "formBLabel": "Form B",
+    "entries": [
+      {
+        "id": "p-1",
+        "formA": "buffalo",
+        "formB": "bivolica",
+        "gloss": "female buffalo"
+      },
+      {
+        "id": "p-2",
+        "formA": "bog",
+        "formB": "god",
+        "gloss": "small god"
+      },
+      {
+        "id": "p-3",
+        "formA": "grm",
+        "formB": "bush",
+        "gloss": "small bush"
+      },
+      {
+        "id": "p-4",
+        "formA": "knjiga",
+        "formB": "book",
+        "gloss": "booklet"
+      },
+      {
+        "id": "p-5",
+        "formA": "muha",
+        "formB": "fly",
+        "gloss": "midge (small fly)"
+      },
+      {
+        "id": "p-6",
+        "formA": "otrok",
+        "formB": "child",
+        "gloss": "baby"
+      },
+      {
+        "id": "p-7",
+        "formA": "oven",
+        "formB": "sheep",
+        "gloss": "lamb"
+      },
+      {
+        "id": "p-8",
+        "formA": "Pavel",
+        "formB": "Paul",
+        "gloss": "Paulson"
+      },
+      {
+        "id": "p-9",
+        "formA": "crab",
+        "formB": "račič",
+        "gloss": "baby crab"
+      },
+      {
+        "id": "p-10",
+        "formA": "Stephen",
+        "formB": "Štefanič",
+        "gloss": "Stephenson"
+      },
+      {
+        "id": "p-11",
+        "formA": "Tomaž",
+        "formB": "Thomas",
+        "gloss": "Thomson"
+      },
+      {
+        "id": "p-12",
+        "formA": "thorn",
+        "formB": "trnič",
+        "gloss": "small thorn"
+      },
+      {
+        "id": "p-13",
+        "formA": "veter",
+        "formB": "wind",
+        "gloss": "draft (current of air)"
+      },
+      {
+        "id": "p-14",
+        "formA": "vrh",
+        "formB": "peak",
+        "gloss": "small peak"
+      },
+      {
+        "id": "p-15",
+        "formA": "zid",
+        "formB": "wall",
+        "gloss": "small wall"
+      },
+      {
+        "id": "p-16",
+        "formA": "žep",
+        "formB": "pocket",
+        "gloss": "small pocket"
+      }
+    ]
+  },
+  "tasks": [
+    {
+      "id": "t1",
+      "label": "1",
+      "prompt": "Solve the tasks in the Official Problem PDF and record your rules and translations here."
+    }
+  ],
+  "pdf_url": "https://olimpicos.net/files/naclo/NACLO_2016_2_Q9.pdf",
+  "solution_pdf_url": "https://olimpicos.net/files/naclo/NACLO_2016_2_S9.pdf"
+}

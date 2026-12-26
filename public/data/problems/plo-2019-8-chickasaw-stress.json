@@ -1,0 +1,107 @@
+{
+  "id": "plo-2019-8-chickasaw-stress",
+  "title": "Chickasaw Stress",
+  "olympiad": "PLO",
+  "year": 2019,
+  "language": "Chickasaw",
+  "type": "rosetta",
+  "difficulty": "Advanced",
+  "source_url": "https://olimpicos.net/plo/#2019",
+  "round": "Senior",
+  "problem_number": "8",
+  "intro": "PLO 2019 (Senior) — Problem 8: Chickasaw Stress.\n\nOpen the Official Problem PDF above to inspect any diagrams, scripts, or full formatting.",
+  "corpus": {
+    "sourceLabel": "Chickasaw",
+    "targetLabel": "English / Notes",
+    "entries": [
+      {
+        "id": "r-1",
+        "source": "(A) Sh S_S q.S_1oh\u001b: o6 it",
+        "target": ""
+      },
+      {
+        "id": "r-2",
+        "source": "(B) SS (11) (12) .h since",
+        "target": ""
+      },
+      {
+        "id": "r-3",
+        "source": "(C) SS Sh q.S_1oh\u001b: o6 q.L1shh\u001b: SS",
+        "target": ""
+      },
+      {
+        "id": "r-4",
+        "source": "(D) LLa o6 (13) LLS",
+        "target": ""
+      },
+      {
+        "id": "r-5",
+        "source": "(E) o6 LL q.S_1oh\u001b: (14)",
+        "target": ""
+      },
+      {
+        "id": "r-6",
+        "source": "(F) LLa (15) q.L1shh\u001b: Sh",
+        "target": ""
+      }
+    ]
+  },
+  "tasks": [
+    {
+      "id": "t1",
+      "label": "1",
+      "prompt": "Assignment 1: (12 marks) Fill in the omitted entries numbered (1)–(15). It may be helpful to know that rule (C) affects only one word and rule (E) does not affect sentence (c). Assignment 2: (3 marks) What will Brill’s Tagger output for this sentence in both steps? “He books it for another show.” – Monojit Choudhury Problem 2: Chickasaw Stress                                                       (17 marks) Here are some words in Chickasaw and their meanings. The words are in a phonetic"
+    },
+    {
+      "id": "t2",
+      "label": "a",
+      "prompt": "taʔossa:pontaʔ       finance company"
+    },
+    {
+      "id": "t3",
+      "label": "b",
+      "prompt": "ʃimmano:liʔ          (name of a tribe)"
+    },
+    {
+      "id": "t4",
+      "label": "c",
+      "prompt": "kanannak             (type of lizard)"
+    },
+    {
+      "id": "t5",
+      "label": "d",
+      "prompt": "intikba:t            sibling"
+    },
+    {
+      "id": "t6",
+      "label": "e",
+      "prompt": "okta:k               prairie – Saujas Vaduguru Problem 3: Ire-lined                                                        (11 marks) Ogham is an Early Medieval writing system used for the Ancient (Early) Irish language and later the Old Irish language. There are roughly four hundred surviving inscriptions using Ogham (the so-called “orthodox inscriptions”) on stone monuments throughout Ireland and western Britain. Assignment 1: (4 marks)"
+    },
+    {
+      "id": "t7",
+      "label": "A",
+      "prompt": "F."
+    },
+    {
+      "id": "t8",
+      "label": "B",
+      "prompt": "G."
+    },
+    {
+      "id": "t9",
+      "label": "C",
+      "prompt": "H."
+    },
+    {
+      "id": "t10",
+      "label": "D",
+      "prompt": "I."
+    },
+    {
+      "id": "t11",
+      "label": "E",
+      "prompt": "J."
+    }
+  ],
+  "pdf_url": "https://olimpicos.net/files/plo/PLO_2019_Q8.pdf"
+}

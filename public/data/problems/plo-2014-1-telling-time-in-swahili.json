@@ -1,0 +1,68 @@
+{
+  "id": "plo-2014-1-telling-time-in-swahili",
+  "title": "Telling Time in Swahili",
+  "olympiad": "PLO",
+  "year": 2014,
+  "language": "Telling Time in Swahili",
+  "type": "rosetta",
+  "difficulty": "Advanced",
+  "source_url": "https://olimpicos.net/plo/#2014",
+  "round": "Junior and Senior",
+  "problem_number": "1",
+  "intro": "Problem #4: Telling Time in Swahili (15 marks) Here are eight time expressions in English and their unordered Swahili translations.",
+  "corpus": {
+    "sourceLabel": "Telling Time in Swahili",
+    "targetLabel": "English / Gloss",
+    "entries": [
+      {
+        "id": "r-1",
+        "source": "Sunday, 1:00 am",
+        "target": "jumamosi, saa moja usiku"
+      },
+      {
+        "id": "r-2",
+        "source": "Sunday, 7:30 am",
+        "target": "jumapili, saa tatu na robu asubuhi"
+      },
+      {
+        "id": "r-3",
+        "source": "Sunday, 9:15 am",
+        "target": "jumamosi, saa saba usiku"
+      },
+      {
+        "id": "r-4",
+        "source": "Tuesday, 12:15 pm",
+        "target": "jumamosi, saa mbili na robu usiku"
+      },
+      {
+        "id": "r-5",
+        "source": "Tuesday, 11:30 pm",
+        "target": "jumanne, saa tano na nusu usiku"
+      },
+      {
+        "id": "r-6",
+        "source": "Saturday, 10:30 am",
+        "target": "jumanne, saa sita na robu asubuhi"
+      },
+      {
+        "id": "r-7",
+        "source": "Saturday, 7:00 pm",
+        "target": "jumamosi, saa nne na nusu asubuhi"
+      },
+      {
+        "id": "r-8",
+        "source": "Saturday, 8:15 pm",
+        "target": "jumapili, saa moja na nusu asubuhi"
+      }
+    ]
+  },
+  "tasks": [
+    {
+      "id": "t1",
+      "label": "1",
+      "prompt": "Assignment 1: Match the translations. Justify your solution. Assignment 2: Translate the following Swahili times into English. jumatano, saa moja na robu asubuhi;               jumapili, saa nne na nusu asubuhi Assignment 3: Translate the following English times into Swahili Monday, 12:15 am;        Monday, 10:00 pm The Swahili language, or Kiswahili, is a Bantu language spoken by various communities inhabiting Tanzania, Kenya, Uganda, Rwanda, Burundi, Mozambique and the Democratic Republic of C"
+    }
+  ],
+  "pdf_url": "https://olimpicos.net/files/plo/PLO_2014_Q1.pdf",
+  "solution_pdf_url": "https://olimpicos.net/files/plo/PLO_2014_S1.pdf"
+}

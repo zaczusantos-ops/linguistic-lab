@@ -1,0 +1,142 @@
+{
+  "id": "naclo-2026-round-201-9-up-in-flames",
+  "title": "Up In Flames",
+  "olympiad": "NACLO",
+  "year": 2026,
+  "language": "Up In Flames",
+  "type": "phonology",
+  "difficulty": "Intermediate",
+  "source_url": "https://olimpicos.net/naclo/#2026",
+  "round": "Problems",
+  "problem_number": "9",
+  "intro": "(Ɪ) Up in Flames (1/1) [5 Points] Ik is a language spoken by around 14,000 people in Uganda. Below are some nouns in Ik in their singular and plural forms, along with their English translations. It may be helpful to know that ɛ, ɨ, ɔ, and ʉ are vowels pronounced similarly to e, i, o, and u, respectively, but with the base of the tongue positioned farther back1 . All of ɓ, ɗ, ʝ, ƙ, ŋ, ɲ, and tsʼ are consonants.\n\nꞮ1. Fill in the gaps (1)–(8). Ik is usually written with tones, but they have been ignored for the purposes of this problem.",
+  "corpus": {
+    "formALabel": "Form A",
+    "formBLabel": "Form B",
+    "entries": [
+      {
+        "id": "p-1",
+        "formA": "Singular",
+        "formB": "Plural",
+        "gloss": "Translation"
+      },
+      {
+        "id": "p-2",
+        "formA": "agɨta",
+        "formB": "agɨtɨka",
+        "gloss": "metal ring"
+      },
+      {
+        "id": "p-3",
+        "formA": "arira",
+        "formB": "(1)",
+        "gloss": "flame"
+      },
+      {
+        "id": "p-4",
+        "formA": "babaa",
+        "formB": "babaika",
+        "gloss": "armpit"
+      },
+      {
+        "id": "p-5",
+        "formA": "bɛfa",
+        "formB": "(2)",
+        "gloss": "viper"
+      },
+      {
+        "id": "p-6",
+        "formA": "ɓoo",
+        "formB": "(3)",
+        "gloss": "cliff"
+      },
+      {
+        "id": "p-7",
+        "formA": "atsʼa",
+        "formB": "(4)",
+        "gloss": "fig tree"
+      },
+      {
+        "id": "p-8",
+        "formA": "isuɗama",
+        "formB": "isuɗamika",
+        "gloss": "lie"
+      },
+      {
+        "id": "p-9",
+        "formA": "ʝakama",
+        "formB": "(5)",
+        "gloss": "elder, ancestor"
+      },
+      {
+        "id": "p-10",
+        "formA": "ʝulama",
+        "formB": "(6)",
+        "gloss": "chunk, piece"
+      },
+      {
+        "id": "p-11",
+        "formA": "kale",
+        "formB": "kalitini",
+        "gloss": "debt"
+      },
+      {
+        "id": "p-12",
+        "formA": "keama",
+        "formB": "kea",
+        "gloss": "soldier"
+      },
+      {
+        "id": "p-13",
+        "formA": "kɨnama",
+        "formB": "kɨnamɨka",
+        "gloss": "mushroom"
+      },
+      {
+        "id": "p-14",
+        "formA": "lɔŋɔtɔma",
+        "formB": "lɔŋɔta",
+        "gloss": "enemy"
+      },
+      {
+        "id": "p-15",
+        "formA": "ɲanɨnɔɔ",
+        "formB": "(7)",
+        "gloss": "leather whip"
+      },
+      {
+        "id": "p-16",
+        "formA": "ɲeƙurumoti",
+        "formB": "ɲeƙurumotika",
+        "gloss": "trench"
+      },
+      {
+        "id": "p-17",
+        "formA": "(8)",
+        "formB": "ŋɨmɔkɔkaa",
+        "gloss": "young man"
+      },
+      {
+        "id": "p-18",
+        "formA": "ɔʝa",
+        "formB": "ɔʝɨtɨnɨ",
+        "gloss": "sore, wound"
+      },
+      {
+        "id": "p-19",
+        "formA": "tsʼɛa",
+        "formB": "tsʼɛɨtɨnɨ",
+        "gloss": "skin, hide"
+      }
+    ]
+  },
+  "tasks": [
+    {
+      "id": "t1",
+      "label": "1",
+      "prompt": "Solve the tasks in the Official Problem PDF and record your rules and translations here."
+    }
+  ],
+  "pdf_url": "https://olimpicos.net/files/naclo/NACLO_2026_1_Q9.pdf",
+  "solution_pdf_url": "https://olimpicos.net/files/naclo/NACLO_2026_1_S9.pdf"
+}

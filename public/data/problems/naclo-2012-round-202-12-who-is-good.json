@@ -1,0 +1,77 @@
+{
+  "id": "naclo-2012-round-202-12-who-is-good",
+  "title": "Who is good?",
+  "olympiad": "NACLO",
+  "year": 2012,
+  "language": "Who is good?",
+  "type": "kibuzi",
+  "difficulty": "Intermediate",
+  "source_url": "https://olimpicos.net/naclo/#2012",
+  "round": "Problems",
+  "problem_number": "12",
+  "intro": "(5 points) Luiseño is a Uto-Aztecan language1 spoken in southern California. Although it has only about 30 or 40 first- language speakers now, there is an active campaign to teach it to children. It has no standard written form, and is not widely used in writing except in schools. One way to represent it is to use the International Pho- netic Alphabet, as in the following examples. The pronunciations don’t matter for the problem, but you may like to know that: [ʔʔ] is a glottal stop, the sound in the middle of “uh-oh”. [q] is like a k but made further back in the mouth. [ʃʃ] is a ‘sh’ sound as in ‘shout’ [j] is a ‘y’ sound as in ‘yellow’. [ʂʂ] is like an ‘s’, but made with the tongue-tip curled back. [x] is a ‘ch’ sound as in Scottish ‘loch’ or German ‘Bach’.",
+  "corpus": {
+    "sourceLabel": "Who is good?",
+    "targetLabel": "Translations (Scrambled)",
+    "sourceItems": [
+      {
+        "id": "s-1",
+        "text": "[jaʔaʃwukalaqpoki:k]"
+      },
+      {
+        "id": "s-2",
+        "text": "[xetʃiqʂuʂuŋa:linona:ji]"
+      },
+      {
+        "id": "s-3",
+        "text": "[haxʂuqajtʃipomkat]"
+      },
+      {
+        "id": "s-4",
+        "text": "[ʂuŋa:liʂuto:wqhu:ʔunikat]"
+      },
+      {
+        "id": "s-5",
+        "text": "‘Is the teacher a liar?’"
+      },
+      {
+        "id": "s-6",
+        "text": "‘The teacher sees the woman.’"
+      },
+      {
+        "id": "s-7",
+        "text": "‘This girl does not see my father.’"
+      },
+      {
+        "id": "s-8",
+        "text": "‘Who is good?’"
+      }
+    ],
+    "targetItems": [
+      {
+        "id": "t-1",
+        "label": "L",
+        "text": "Who is good? (1/3)"
+      },
+      {
+        "id": "t-2",
+        "label": "L",
+        "text": "Who is good? (2/3)"
+      },
+      {
+        "id": "t-3",
+        "label": "L",
+        "text": "Who is good? (3/3)"
+      }
+    ]
+  },
+  "tasks": [
+    {
+      "id": "t1",
+      "label": "1",
+      "prompt": "Solve the tasks in the Official Problem PDF and record your rules and translations here."
+    }
+  ],
+  "pdf_url": "https://olimpicos.net/files/naclo/NACLO_2012_2_Q12.pdf",
+  "solution_pdf_url": "https://olimpicos.net/files/naclo/NACLO_2012_2_S12.pdf"
+}

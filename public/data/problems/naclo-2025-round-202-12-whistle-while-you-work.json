@@ -1,0 +1,48 @@
+{
+  "id": "naclo-2025-round-202-12-whistle-while-you-work",
+  "title": "Whistle While You Work",
+  "olympiad": "NACLO",
+  "year": 2025,
+  "language": "Kickapoo",
+  "type": "rosetta",
+  "difficulty": "Intermediate",
+  "source_url": "https://olimpicos.net/naclo/#2025",
+  "round": "Problems",
+  "problem_number": "12",
+  "intro": "Kickapoo is an Algonquian language spoken by approximately 1,000 people in Oklahoma, USA and Coahuila, Mexico. Kickapoo whistle speech is a substitute for spoken Kickapoo using whistles. It was once used for communication between teenagers in Coahuila. Below are some numbers and other words, given both in spoken and whistled Kickapoo. The English meaning is also given for interest, but is not relevant to the solution of the problem. Notes: In spoken Kickapoo, the mark ´ over a vowel (e.g. é) indicates an accented syllable; θ = th as in bath; two adjacent vowels are part of the same syllable. In whistled Kickapoo, o represents a mora (a “beat” or unit of time) of a whistled note; the marks ´ and ` on a mora (e.g. ó and ò) indicate high and low pitch, respectively; q indicates a silence between notes; h indicates a transition between notes that can be an incomplete silence, a volume change, use of friction, or a pitch glide. Spoken          Whistled       English        Spoken                 Whistled              English nékoti          óqòqóò         one            nenohtáweewa           óhòqóhòòhóò           he heard him",
+  "corpus": {
+    "sourceLabel": "Kickapoo",
+    "targetLabel": "English / Gloss",
+    "entries": [
+      {
+        "id": "r-1",
+        "source": "nekotwáasika óqóqóóhòqóò six",
+        "target": "asikáθoona"
+      },
+      {
+        "id": "r-2",
+        "source": "òhóqóhòòhóò",
+        "target": "sock"
+      },
+      {
+        "id": "r-3",
+        "source": "eehkatáinaahkwéeki",
+        "target": "òòqóqóòhòòqóòqóò"
+      },
+      {
+        "id": "r-4",
+        "source": "(j)",
+        "target": "(k)"
+      }
+    ]
+  },
+  "tasks": [
+    {
+      "id": "t1",
+      "label": "1",
+      "prompt": "Solve the tasks in the Official Problem PDF and record your rules and translations here."
+    }
+  ],
+  "pdf_url": "https://olimpicos.net/files/naclo/NACLO_2025_2_Q12.pdf",
+  "solution_pdf_url": "https://olimpicos.net/files/naclo/NACLO_2025_2_S12.pdf"
+}

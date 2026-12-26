@@ -1,0 +1,68 @@
+{
+  "id": "naclo-2012-round-201-2-learn-yolmo-with-pleasure",
+  "title": "Learn Yolmo with pleasure",
+  "olympiad": "NACLO",
+  "year": 2012,
+  "language": "Lamjung Yolmo",
+  "type": "rosetta",
+  "difficulty": "Intermediate",
+  "source_url": "https://olimpicos.net/naclo/#2012",
+  "round": "Problems",
+  "problem_number": "2",
+  "intro": "[5 points] Yolmo is a Tibeto-Burman language spoken in Nepal by around 10,000 people. The sentences below come from a small dialect spoken by around 500 people in the district of Lamjung. Below is a list of sentences in Lamjung Yolmo with their English translations. The ʈ and ɖ symbols represent retroflex consonants, pro- nounced (roughly) as “tr” and “dr”, respectively, by curling the tip of the tongue backwards in the mouth. B-1 Two of the English sentences below would be translated into Yolmo by a sentence using the word nyímu. Mark these two sentences with X. B-2 How would you translate the phrase “with money” in sentence D above? B-3 How would you translate the sentence, “I eat rice with my sister”?",
+  "corpus": {
+    "sourceLabel": "Lamjung Yolmo",
+    "targetLabel": "English / Gloss",
+    "entries": [
+      {
+        "id": "r-1",
+        "source": "YOUR NAME:",
+        "target": "REGISTRATION #"
+      },
+      {
+        "id": "r-2",
+        "source": "ngà ngàki làkpaki tó sàke",
+        "target": "I eat rice with my hand"
+      },
+      {
+        "id": "r-3",
+        "source": "ngà ʈángaki kwèla nyòke",
+        "target": "I buy clothes with money"
+      },
+      {
+        "id": "r-4",
+        "source": "ngà ngàki khí nyímu ɖòke",
+        "target": "I walk with my dog"
+      },
+      {
+        "id": "r-5",
+        "source": "ngà ngàki kéeki lú lènke",
+        "target": "I sing a song with my voice"
+      },
+      {
+        "id": "r-6",
+        "source": "ngà ngàki áma nyímu kwèla nyòke",
+        "target": "I buy clothes with my mother"
+      },
+      {
+        "id": "r-7",
+        "source": "ngà ngàki ádzi nyímu lú lènke",
+        "target": "I sing a song with my sister"
+      },
+      {
+        "id": "r-8",
+        "source": "ngà ngàki kángbaki ɖòke",
+        "target": "I walk with my legs"
+      }
+    ]
+  },
+  "tasks": [
+    {
+      "id": "t1",
+      "label": "1",
+      "prompt": "Solve the tasks in the Official Problem PDF and record your rules and translations here."
+    }
+  ],
+  "pdf_url": "https://olimpicos.net/files/naclo/NACLO_2012_1_Q2.pdf",
+  "solution_pdf_url": "https://olimpicos.net/files/naclo/NACLO_2012_1_S2.pdf"
+}

@@ -1,0 +1,133 @@
+{
+  "id": "uklo-2024-round-202-1-yawalapiti",
+  "title": "Yawalapiti",
+  "olympiad": "UKLO",
+  "year": 2024,
+  "language": "Yawalapiti",
+  "type": "rosetta",
+  "difficulty": "Intermediate",
+  "source_url": "https://olimpicos.net/uklo/#2024",
+  "round": "Problems",
+  "problem_number": "1",
+  "intro": "Problem 1. Yawalapiti (15 marks) Yawalapiti is an Arawakan language spoken by the Yawalapiti people in Xingu Park in Brazil. It only has three remaining fluent speakers, although some others have partial memories of the language. Some other adults and children are also learning the language. Below are some words in Yawalapiti with their English translations. Note that ɨ is a vowel; ɲ ≈ ny in canyon; ʂ ≈ sh in ship; ts ≈ ts in cats; tʃ = ch in chip.\n\nhis house your (pl) house Q 1.1 A linguist studying Yawalapiti was surprised by one of the meanings of ipina. Which one, and",
+  "corpus": {
+    "sourceLabel": "Yawalapiti",
+    "targetLabel": "English / Gloss",
+    "entries": [
+      {
+        "id": "r-1",
+        "source": "itsapaka",
+        "target": "your (pl) cheek"
+      },
+      {
+        "id": "r-2",
+        "source": "pamikula",
+        "target": "your (sg) friend"
+      },
+      {
+        "id": "r-3",
+        "source": "ikuʂu",
+        "target": "his head"
+      },
+      {
+        "id": "r-4",
+        "source": "nupinatsi",
+        "target": "my hut"
+      },
+      {
+        "id": "r-5",
+        "source": "aputaka kuma",
+        "target": "our city"
+      },
+      {
+        "id": "r-6",
+        "source": "hitʃapulu kuma",
+        "target": "your (sg) gorilla"
+      },
+      {
+        "id": "r-7",
+        "source": "awɨujatsi",
+        "target": "our pond"
+      },
+      {
+        "id": "r-8",
+        "source": "hitsipulu",
+        "target": "your (sg) knee"
+      },
+      {
+        "id": "r-9",
+        "source": "imotola",
+        "target": "his motor"
+      },
+      {
+        "id": "r-10",
+        "source": "itapaka",
+        "target": "his cheek"
+      },
+      {
+        "id": "r-11",
+        "source": "inamikula",
+        "target": "his friend"
+      },
+      {
+        "id": "r-12",
+        "source": "hirutakatsi",
+        "target": "your (sg) village"
+      },
+      {
+        "id": "r-13",
+        "source": "itʃuʂu",
+        "target": "your (pl) head"
+      },
+      {
+        "id": "r-14",
+        "source": "akapulu",
+        "target": "our spider monkey"
+      },
+      {
+        "id": "r-15",
+        "source": "numunujati",
+        "target": "my forehead"
+      },
+      {
+        "id": "r-16",
+        "source": "hitsipatsi",
+        "target": "your (sg) pebble"
+      },
+      {
+        "id": "r-17",
+        "source": "awita",
+        "target": "our bow"
+      },
+      {
+        "id": "r-18",
+        "source": "13. your (sg) ocean",
+        "target": "15. his arrow"
+      },
+      {
+        "id": "r-19",
+        "source": "17. your (pl) town",
+        "target": "19. your (sg) fish"
+      },
+      {
+        "id": "r-20",
+        "source": "14. our dart",
+        "target": "16. my knee"
+      },
+      {
+        "id": "r-21",
+        "source": "18. his stone",
+        "target": "20. our palace"
+      }
+    ]
+  },
+  "tasks": [
+    {
+      "id": "t1",
+      "label": "1",
+      "prompt": "Solve the tasks in the Official Problem PDF and record your rules and translations here."
+    }
+  ],
+  "pdf_url": "https://olimpicos.net/files/uklo/UKLO_2024_2_Q1.pdf",
+  "solution_pdf_url": "https://olimpicos.net/files/uklo/UKLO_2024_2_S1.pdf"
+}

@@ -1,0 +1,68 @@
+{
+  "id": "naclo-2025-round-202-9-a-handheld-tablet",
+  "title": "A Handheld Tablet",
+  "olympiad": "NACLO",
+  "year": 2025,
+  "language": "A Handheld Tablet",
+  "type": "rosetta",
+  "difficulty": "Intermediate",
+  "source_url": "https://olimpicos.net/naclo/#2025",
+  "round": "Problems",
+  "problem_number": "9",
+  "intro": "Before the advent of modern printing technology, writing was a laborious process that leveraged whatever tools and materials were available. The distinctive wedge-like shapes of Cuneiform writing arose from the shape of the stylus that was pressed into clay. The stylus was made from river reeds that were split lengthwise in a way that gave them a triangular cross section. The image on the right shows what writing in Cuneiform might have looked like. Cuneiform has been used to write several languages over its approximately three-thousand-year lifespan: it was first developed by the Sumerians and was later used by the Babylonians and even later the Assyrians in the region of Mesopotamia. Below is a glyph bank containing several glyphs in Sumerian, early Babylonian, late Babylonian, and Assyrian,",
+  "corpus": {
+    "sourceLabel": "A Handheld Tablet",
+    "targetLabel": "English / Gloss",
+    "entries": [
+      {
+        "id": "r-1",
+        "source": "(do not fill in;",
+        "target": "(1)"
+      },
+      {
+        "id": "r-2",
+        "source": "(2)",
+        "target": "(3)"
+      },
+      {
+        "id": "r-3",
+        "source": "(4)",
+        "target": "(5)"
+      },
+      {
+        "id": "r-4",
+        "source": "(6)",
+        "target": "(7)"
+      },
+      {
+        "id": "r-5",
+        "source": "(8)",
+        "target": "(9)"
+      },
+      {
+        "id": "r-6",
+        "source": "(10)",
+        "target": "(11)"
+      },
+      {
+        "id": "r-7",
+        "source": "(15)",
+        "target": "(16) (all three languages share the same glyph)"
+      },
+      {
+        "id": "r-8",
+        "source": "(a)",
+        "target": "(b)"
+      }
+    ]
+  },
+  "tasks": [
+    {
+      "id": "t1",
+      "label": "1",
+      "prompt": "Solve the tasks in the Official Problem PDF and record your rules and translations here."
+    }
+  ],
+  "pdf_url": "https://olimpicos.net/files/naclo/NACLO_2025_2_Q9.pdf",
+  "solution_pdf_url": "https://olimpicos.net/files/naclo/NACLO_2025_2_S9.pdf"
+}

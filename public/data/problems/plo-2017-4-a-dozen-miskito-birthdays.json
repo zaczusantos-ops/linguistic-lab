@@ -1,0 +1,162 @@
+{
+  "id": "plo-2017-4-a-dozen-miskito-birthdays",
+  "title": "A Dozen Miskito Birthdays",
+  "olympiad": "PLO",
+  "year": 2017,
+  "language": "A Dozen Miskito Birthdays",
+  "type": "kibuzi",
+  "difficulty": "Foundation",
+  "source_url": "https://olimpicos.net/plo/#2017",
+  "round": "Junior",
+  "problem_number": "4",
+  "intro": "Problem designed by Shinjini Ghosh Sumu has 12 friends; let’s denote them by the letters from A to L. One day Sumu’s friends decided to play a prank on her. They swapped their names, photographs and all other information on their Facebook profiles randomly among themselves. Sumu had no way to recognize who was who. However, her friends did not change one information – their birthdays. It was a clue that Sumu could use to identify her friends, if she remembered all of their birthdays. Fortunately, Sumu did remember her friends’ birthdays. But to her surprise, her friends had listed their birthdays not in English, but in an unknown language called Miskito. Sumu listed down the birthdays of her 12 friends, A to L, and the Miskito dates mentioned in her friends profiles (in random order): Can you help Sumu to find out who is who by matching the Miskito dates to the English ones?",
+  "corpus": {
+    "sourceLabel": "A Dozen Miskito Birthdays",
+    "targetLabel": "Translations (Scrambled)",
+    "sourceItems": [
+      {
+        "id": "s-1",
+        "text": "Dates in English"
+      },
+      {
+        "id": "s-2",
+        "text": "A. 10th December"
+      },
+      {
+        "id": "s-3",
+        "text": "B. 6th March"
+      },
+      {
+        "id": "s-4",
+        "text": "C. 2nd October"
+      },
+      {
+        "id": "s-5",
+        "text": "D. 11th February"
+      },
+      {
+        "id": "s-6",
+        "text": "E. 7th May"
+      },
+      {
+        "id": "s-7",
+        "text": "F. 12th September"
+      },
+      {
+        "id": "s-8",
+        "text": "G. 3rd January"
+      },
+      {
+        "id": "s-9",
+        "text": "H. 9th August"
+      },
+      {
+        "id": "s-10",
+        "text": "I. 8th November"
+      },
+      {
+        "id": "s-11",
+        "text": "J. 5th July"
+      },
+      {
+        "id": "s-12",
+        "text": "K. 4th April"
+      },
+      {
+        "id": "s-13",
+        "text": "L. 1st June"
+      }
+    ],
+    "targetItems": [
+      {
+        "id": "t-1",
+        "label": "A",
+        "text": "Miskito Dates"
+      },
+      {
+        "id": "t-2",
+        "label": "B",
+        "text": "1. Matawalsip pura kumi, Kuswa Kati"
+      },
+      {
+        "id": "t-3",
+        "label": "C",
+        "text": "2. Yumhpa, Siakwa Kati"
+      },
+      {
+        "id": "t-4",
+        "label": "D",
+        "text": "3. Matawalsip pura wal, Wis Kati"
+      },
+      {
+        "id": "t-5",
+        "label": "E",
+        "text": "4. Matlal kahbi pura wal, Yahbra Kati"
+      },
+      {
+        "id": "t-6",
+        "label": "F",
+        "text": "5. Matlal kahbi, Kakamuk Kati"
+      },
+      {
+        "id": "t-7",
+        "label": "G",
+        "text": "6. Walwal, Lih wainhka Kati"
+      },
+      {
+        "id": "t-8",
+        "label": "H",
+        "text": "7. Wal, Waupasa Kati"
+      },
+      {
+        "id": "t-9",
+        "label": "I",
+        "text": "8. Matawalsip, Trisu Kati"
+      },
+      {
+        "id": "t-10",
+        "label": "J",
+        "text": "9. Matlal kahbi pura yumhpa, Sikla Kati"
+      },
+      {
+        "id": "t-11",
+        "label": "K",
+        "text": "10. Kumi, Li Kati"
+      },
+      {
+        "id": "t-12",
+        "label": "L",
+        "text": "11. Matlal kahbi pura kumi, Lih Mairin Kati"
+      },
+      {
+        "id": "t-13",
+        "label": "M",
+        "text": "12. Matsip, Pastara Kati"
+      }
+    ]
+  },
+  "tasks": [
+    {
+      "id": "t1",
+      "label": "1",
+      "prompt": "[Answer-Booklet]: Match the Miskito dates with their English translations."
+    },
+    {
+      "id": "t2",
+      "label": "2",
+      "prompt": "[Answer-Booklet]: What do you think ‘Kati’ means literally?"
+    },
+    {
+      "id": "t3",
+      "label": "3",
+      "prompt": "[Answer Booklet]: Sumu then decides to write her teachers’ birthdays in Miskito. Help her to write the following dates in Miskito:"
+    },
+    {
+      "id": "t4",
+      "label": "a",
+      "prompt": "6th July, (b) 9th April, (c) 10th January, (d) 5th May, (e) 7th September Note: Miskito is spoken by the Miskito people who live in Northeastern Nicaragua. There are approximately 150000 Miskito speakers."
+    }
+  ],
+  "pdf_url": "https://olimpicos.net/files/plo/PLO_2017_Q4.pdf",
+  "solution_pdf_url": "https://olimpicos.net/files/plo/PLO_2017_S4.pdf"
+}

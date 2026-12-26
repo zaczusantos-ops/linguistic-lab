@@ -1,0 +1,143 @@
+{
+  "id": "iol-2025-3-kuria",
+  "title": "Kuria",
+  "olympiad": "IOL",
+  "year": 2025,
+  "language": "Kuria",
+  "type": "rosetta",
+  "difficulty": "Olympiad",
+  "source_url": "https://olimpicos.net/iol/#2025",
+  "round": "Individual Contest",
+  "problem_number": "3",
+  "intro": "Problem 3 (20 points). Here are some sentences in Kuria and their English translations: (a) In (20) is a Kuria sentence with tone marking removed, and with its translation. Mark the correct tones. △ !    The Kuria language belongs to the Eastern Bantu group of the Atlantic-Congo family. It is spoken by approx. 500,000 people in Migori County in southwest Kenya and in the Mara Region in northwest Tanzania. Signs above a vowel indicate tone: ˊ = high, ˇ = rising. All other vowels have low tone. Two consecutive vowels are treated as separate, rather than as one long vowel, for the purpose of tone assignment. ꞵ is like v in vine, but pronounced with the lips held together. ɣ is like ch in Bach, but pronounced with vibration of the vocal folds. ŋ = ng in sing. ʧ = ch in church. y = y in yacht. ɛ and ɔ are vowels.",
+  "corpus": {
+    "sourceLabel": "Kuria",
+    "targetLabel": "English / Gloss",
+    "entries": [
+      {
+        "id": "r-1",
+        "source": "1. aaha",
+        "target": "— He has given (something)."
+      },
+      {
+        "id": "r-2",
+        "source": "2. aaꞵinǎ",
+        "target": "— He has sung (something)."
+      },
+      {
+        "id": "r-3",
+        "source": "3. asáámba",
+        "target": "— He burns (something)."
+      },
+      {
+        "id": "r-4",
+        "source": "4. nnaasyá",
+        "target": "— Indeed, I have ground (something)."
+      },
+      {
+        "id": "r-5",
+        "source": "5. mbaaꞵúna",
+        "target": "— Indeed, they have broken (something)."
+      },
+      {
+        "id": "r-6",
+        "source": "6. toraroma",
+        "target": "— We are about to bite (something)."
+      },
+      {
+        "id": "r-7",
+        "source": "7. ndasukurǎ",
+        "target": "— I am about to rub (something)."
+      },
+      {
+        "id": "r-8",
+        "source": "8. toosaambá",
+        "target": "— We have burned (something)."
+      },
+      {
+        "id": "r-9",
+        "source": "9. ndasiitaáka",
+        "target": "— I am about to accuse (someone)."
+      },
+      {
+        "id": "r-10",
+        "source": "10. naaturuúŋána",
+        "target": "— I have welcomed (someone)."
+      },
+      {
+        "id": "r-11",
+        "source": "11. ꞵahóótóótéra",
+        "target": "— They reassure (someone)."
+      },
+      {
+        "id": "r-12",
+        "source": "12. tookoondókóra",
+        "target": "— We have uncovered (something)."
+      },
+      {
+        "id": "r-13",
+        "source": "13. ndaroma iʧíímbéɣo",
+        "target": "— I am about to bite the seeds."
+      },
+      {
+        "id": "r-14",
+        "source": "́ ɛ",
+        "target": "— I have eaten the banana."
+      },
+      {
+        "id": "r-15",
+        "source": "15. naaryá éɣétɔ́ɔḱ ɛ",
+        "target": "— Indeed, he has eaten the banana."
+      },
+      {
+        "id": "r-16",
+        "source": "16. toraꞵiima áꞵáánto",
+        "target": "— We are about to measure the people."
+      },
+      {
+        "id": "r-17",
+        "source": "17. ndarya iritáárákímúra",
+        "target": "— I am about to eat the secretary bird."
+      },
+      {
+        "id": "r-18",
+        "source": "(b) Translate to English:",
+        "target": "(c) Translate to Kuria:"
+      },
+      {
+        "id": "r-19",
+        "source": "21. ꞵaasukurá",
+        "target": "25. We are about to eat the seeds."
+      },
+      {
+        "id": "r-20",
+        "source": "22. toosya iʧíímbéɣo",
+        "target": "26. I sing (something)."
+      },
+      {
+        "id": "r-21",
+        "source": "23. ndóma",
+        "target": "27. Indeed, we have measured the secretary bird."
+      },
+      {
+        "id": "r-22",
+        "source": "24. naaꞵína",
+        "target": "28. We are about to burn (something)."
+      },
+      {
+        "id": "r-23",
+        "source": "A secretary bird is a bird found in sub-Saharan Africa.",
+        "target": "—Eimear McKnight"
+      }
+    ]
+  },
+  "tasks": [
+    {
+      "id": "t1",
+      "label": "1",
+      "prompt": "Solve the tasks in the Official Problem PDF and record your rules and translations here."
+    }
+  ],
+  "pdf_url": "https://olimpicos.net/files/iol/IOL_2025_Q1-5.pdf",
+  "solution_pdf_url": "https://olimpicos.net/files/iol/IOL_2025_S1-5.pdf"
+}

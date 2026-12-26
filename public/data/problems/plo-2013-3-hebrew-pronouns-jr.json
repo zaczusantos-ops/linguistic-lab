@@ -1,0 +1,38 @@
+{
+  "id": "plo-2013-3-hebrew-pronouns-jr",
+  "title": "Hebrew Pronouns Jr.",
+  "olympiad": "PLO",
+  "year": 2013,
+  "language": "Hebrew Pronouns Jr.",
+  "type": "rosetta",
+  "difficulty": "Foundation",
+  "source_url": "https://olimpicos.net/plo/#2013",
+  "round": "Junior",
+  "problem_number": "3",
+  "intro": "(February, 2nd 2013) Rules for writing out the solutions:\n\non a separate sheet or sheets. On each sheet indicate the number of the problem, your seat number and your name. Otherwise your work may be mislaid or misattributed. low score unless accompanied by an explanation. ________________________________________________________________________ Problem No. 1. [8 Marks] On the basis of the data provided, answer the question(s) that follow: Hebrew diber 'he spoke' hasav 'he thought'",
+  "corpus": {
+    "sourceLabel": "Hebrew Pronouns Jr.",
+    "targetLabel": "Notes",
+    "entries": [
+      {
+        "id": "r-1",
+        "source": "Do not copy the statements of the problems. Write down your solution to each problem",
+        "target": ""
+      },
+      {
+        "id": "r-2",
+        "source": "All answers must be well-argumented. Even a perfectly correct answer will be given a",
+        "target": ""
+      }
+    ]
+  },
+  "tasks": [
+    {
+      "id": "t1",
+      "label": "1",
+      "prompt": "Translate the following - dibra kimta milmla sagar Problem No. 2 [12 Marks] The Japanese days of week are linked to the 7 luminaries/forces of nature. The week starts from Sunday and the 1st two days are linked with the Sun and The Moon, and the remaining 5 are linked to Fire, Water, Woods, Wealth, and Earth respectively. Based on the following clues, answer the question(s) that follow: Nichibotsu – Sunset                                Suimen – Water surface"
+    }
+  ],
+  "pdf_url": "https://olimpicos.net/files/plo/PLO_2013_Q3.pdf",
+  "solution_pdf_url": "https://olimpicos.net/files/plo/PLO_2013_S3.pdf"
+}

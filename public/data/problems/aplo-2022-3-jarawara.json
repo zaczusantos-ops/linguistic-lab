@@ -1,0 +1,158 @@
+{
+  "id": "aplo-2022-3-jarawara",
+  "title": "Jarawara",
+  "olympiad": "APLO",
+  "year": 2022,
+  "language": "Jarawara",
+  "type": "rosetta",
+  "difficulty": "Advanced",
+  "source_url": "https://olimpicos.net/aplo/#2022",
+  "round": "Problems",
+  "problem_number": "3",
+  "intro": "APLO 2022 (Problems) — Problem 3: Jarawara.\n\nOpen the Official Problem PDF above to inspect any diagrams, scripts, or full formatting.",
+  "corpus": {
+    "sourceLabel": "Jarawara",
+    "targetLabel": "English / Gloss",
+    "entries": [
+      {
+        "id": "r-1",
+        "source": "Problem 3 (20 points).",
+        "target": "Here are some sentences in Jarawara and their English translations:"
+      },
+      {
+        "id": "r-2",
+        "source": "okaki jomee katomaro",
+        "target": "My grandmother fought the jaguar."
+      },
+      {
+        "id": "r-3",
+        "source": "okiti jaka nebona",
+        "target": "My grandfather intends to walk."
+      },
+      {
+        "id": "r-4",
+        "source": "okomi jaka naro",
+        "target": "My mother walked."
+      },
+      {
+        "id": "r-5",
+        "source": "maki fana siba neri",
+        "target": "The man found the woman."
+      },
+      {
+        "id": "r-6",
+        "source": "tikatao tiwa hijareri",
+        "target": "Your (SG) son spoke to you (SG)."
+      },
+      {
+        "id": "r-7",
+        "source": "maki tera kakatomehibona",
+        "target": "The man intends to look at you (PL)."
+      },
+      {
+        "id": "r-8",
+        "source": "kerewe jifari kaba",
+        "target": "The sloth eats the banana."
+      },
+      {
+        "id": "r-9",
+        "source": "sami owataro",
+        "target": "I grabbed the pineapple."
+      },
+      {
+        "id": "r-10",
+        "source": "okatao bijo karawato",
+        "target": "My son waits for the spider monkey."
+      }
+    ]
+  },
+  "tasks": [
+    {
+      "id": "t1",
+      "label": "a",
+      "prompt": "Translate into English:"
+    },
+    {
+      "id": "t2",
+      "label": "10",
+      "prompt": "maki kerewe kabe"
+    },
+    {
+      "id": "t3",
+      "label": "11",
+      "prompt": "jomee tikatao katomeri"
+    },
+    {
+      "id": "t4",
+      "label": "12",
+      "prompt": "fana okaki hijara"
+    },
+    {
+      "id": "t5",
+      "label": "13",
+      "prompt": "okatao sami kabehibona Some syllables in Jarawara words are stressed. Below are some additional sentences in Jarawara and their English translations. Here, stressed syllables are marked with an acute accent over the vowel (e.g., á)."
+    },
+    {
+      "id": "t6",
+      "label": "14",
+      "prompt": "okóbi keréwe kíjohíri                  My father chased the sloth."
+    },
+    {
+      "id": "t7",
+      "label": "15",
+      "prompt": "tikóto méra kárawátoháro               Your (SG) daughter waited for them."
+    },
+    {
+      "id": "t8",
+      "label": "16",
+      "prompt": "tíwa síba onáhabóne                    I intend to find you (SG)."
+    },
+    {
+      "id": "t9",
+      "label": "17",
+      "prompt": "méra tíhijáraháro                      You (SG) spoke to them."
+    },
+    {
+      "id": "t10",
+      "label": "18",
+      "prompt": "bíjo ówa wátehíri                      The spider monkey grabbed me."
+    },
+    {
+      "id": "t11",
+      "label": "19",
+      "prompt": "okómi ówa kakátomáhabóne               My mother intends to look at me."
+    },
+    {
+      "id": "t12",
+      "label": "20",
+      "prompt": "jifári okábabóne                       I intend to eat the banana."
+    },
+    {
+      "id": "t13",
+      "label": "b",
+      "prompt": "Translate into Jarawara and mark the stressed syllables:"
+    },
+    {
+      "id": "t14",
+      "label": "21",
+      "prompt": "You (SG) walked."
+    },
+    {
+      "id": "t15",
+      "label": "22",
+      "prompt": "I looked at you (PL)."
+    },
+    {
+      "id": "t16",
+      "label": "23",
+      "prompt": "The sloth intends to grab me."
+    },
+    {
+      "id": "t17",
+      "label": "24",
+      "prompt": "The spider monkey intends to fight them. △ !     Jarawara is a dialect of the Madí language, which belongs to the Arawan language family. It is spoken by approx. 170 people in Amazonas, Brazil. A spider monkey is a kind of monkey found in the rainforests of Central and South America. SG = singular; PL = plural.                                       — Hoju Cha, Jaeyeong Yang"
+    }
+  ],
+  "pdf_url": "https://olimpicos.net/files/aplo/APLO_2022_Q3.pdf",
+  "solution_pdf_url": "https://olimpicos.net/files/aplo/APLO_2022_S3.pdf"
+}

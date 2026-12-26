@@ -1,0 +1,40 @@
+{
+  "id": "naclo-2022-round-201-4-real-numbers",
+  "title": "Real Numbers",
+  "olympiad": "NACLO",
+  "year": 2022,
+  "language": "Real Numbers",
+  "type": "rosetta",
+  "difficulty": "Intermediate",
+  "source_url": "https://olimpicos.net/naclo/#2022",
+  "round": "Problems",
+  "problem_number": "4",
+  "intro": "In 1994, the students of a middle-school math class in Kaktovik, Alaska noticed that Arabic numerals (that is, the digits 0 to 9) were badly suited to counting in their language, Iñupiaq. 1 They decided to come up with a new numeral system, one that would reflect the Iñupiaq number system. The Kaktovik Iñupiaq numerals (as they have come to be known) made it much easier for students to do math in Iñupiaq, and are easy to use and remember, since each symbol has an intuitive relationship with the number it represents. Within a few years, schools and colleges across northern Alaska were using the numerals, and they were recommended for use in Canada. If you walk into a math classroom in northern Alaska today, you might well see a blackboard that looks like the one below, which features Kaktovik Iñupiaq numerals, Iñupiaq words, and a few places intentionally left blank: Iñupiat). There are about 3000 speakers of the language, most of them living in northern Alaska. Iñupiaq is closely related to several other Inuit languages spoken in Canada and Greenland. D1. Fill in the blanks a., b., and c. from the blackboard with Kaktovik Iñupiaq numerals:",
+  "corpus": {
+    "sourceLabel": "Real Numbers",
+    "targetLabel": "Translation",
+    "entries": [
+      {
+        "id": "r-1",
+        "source": "a.",
+        "target": "b.",
+        "note": "c."
+      },
+      {
+        "id": "r-2",
+        "source": "a. atausiq",
+        "target": "b. tallimat",
+        "note": "c. iñuiññaġutaiḷaq"
+      }
+    ]
+  },
+  "tasks": [
+    {
+      "id": "t1",
+      "label": "1",
+      "prompt": "Solve the tasks in the Official Problem PDF and record your rules and translations here."
+    }
+  ],
+  "pdf_url": "https://olimpicos.net/files/naclo/NACLO_2022_1_Q4.pdf",
+  "solution_pdf_url": "https://olimpicos.net/files/naclo/NACLO_2022_1_S4.pdf"
+}

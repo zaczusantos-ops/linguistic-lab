@@ -1,0 +1,112 @@
+{
+  "id": "plo-2019-5-evoke-kove",
+  "title": "Evoke Kove",
+  "olympiad": "PLO",
+  "year": 2019,
+  "language": "Kove",
+  "type": "rosetta",
+  "difficulty": "Advanced",
+  "source_url": "https://olimpicos.net/plo/#2019",
+  "round": "Junior and Senior",
+  "problem_number": "5",
+  "intro": "Given below are some sentences in Kove5 and their English translations.",
+  "corpus": {
+    "sourceLabel": "Kove",
+    "targetLabel": "English / Gloss",
+    "entries": [
+      {
+        "id": "r-1",
+        "source": "Problem 7: Evoke Kove",
+        "target": "(20 marks)"
+      },
+      {
+        "id": "r-2",
+        "source": "\\DX QJDROL YXOD SD WXDQJD",
+        "target": "I bought a shell necklace from the village."
+      },
+      {
+        "id": "r-3",
+        "source": "YHDR XNRQDJKDX",
+        "target": "You saw me."
+      },
+      {
+        "id": "r-4",
+        "source": "1HWL LNRQDUL YXOD QRKD",
+        "target": "Neti saw the shell necklaces yesterday."
+      },
+      {
+        "id": "r-5",
+        "source": "1HWL LSDVRODQL WXDQJD SDUL NHNHOH",
+        "target": "Neti showed the children the villages."
+      },
+      {
+        "id": "r-6",
+        "source": "\\DX QJDDQLUL QLX SD WXDQJD",
+        "target": "I ate coconuts in the village."
+      },
+      {
+        "id": "r-7",
+        "source": "WDPRQH WLSDVRODQLUL YXOD SD JKDX",
+        "target": "The men showed me the shell necklaces."
+      },
+      {
+        "id": "r-8",
+        "source": "YHDR XSDVRODQL QLX SDUL NDXD",
+        "target": "You showed the dogs the coconuts."
+      },
+      {
+        "id": "r-9",
+        "source": "1HWL LKDXJKR",
+        "target": "Neti hit you."
+      },
+      {
+        "id": "r-10",
+        "source": "JKD\\D LDQL QLX OLPD",
+        "target": "The pig ate five coconuts."
+      },
+      {
+        "id": "r-11",
+        "source": "\\DX QJDROL NDXD SDUL WDPRQH",
+        "target": "I bought the dogs from the men."
+      },
+      {
+        "id": "r-12",
+        "source": "WDPRQH WLNRQD YXOD WROX",
+        "target": "The men saw three shell necklaces."
+      },
+      {
+        "id": "r-13",
+        "source": "YHDL LNRQDUL WDPRQH SD WXDQJD",
+        "target": "He/she saw the men in the villages."
+      }
+    ]
+  },
+  "tasks": [
+    {
+      "id": "t1",
+      "label": "1",
+      "prompt": "Assignment 1: (8 marks) Translate the following sentences into Kove."
+    },
+    {
+      "id": "t2",
+      "label": "a",
+      "prompt": "Neti ate a coconut."
+    },
+    {
+      "id": "t3",
+      "label": "b",
+      "prompt": "I showed you five shell necklaces."
+    },
+    {
+      "id": "t4",
+      "label": "c",
+      "prompt": "The pig bought coconuts from the children."
+    },
+    {
+      "id": "t5",
+      "label": "d",
+      "prompt": "I saw the villages yesterday. Assignment 2: (12 marks) How are words or parts of words put together to form a valid Kove sentence? What are their meanings and functions? (Try to make your explanation fit all of the data. None of the given sentences should be an exception to your answer.) – Rujul Gandhi This is the end. We would like to hear your feedback about this exam! After the exam is over, please visit iBMvX++fTHQ722/#"
+    }
+  ],
+  "pdf_url": "https://olimpicos.net/files/plo/PLO_2019_Q5.pdf"
+}

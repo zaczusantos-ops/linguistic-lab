@@ -1,0 +1,133 @@
+{
+  "id": "uklo-2020-round-202-4-utterly-ute",
+  "title": "Utterly Ute",
+  "olympiad": "UKLO",
+  "year": 2020,
+  "language": "Utterly Ute",
+  "type": "rosetta",
+  "difficulty": "Intermediate",
+  "source_url": "https://olimpicos.net/uklo/#2020",
+  "round": "Problems",
+  "problem_number": "4",
+  "intro": "Your name:\n\nThe UK Linguistics Olympiad 2020 Round 2\n\nProblem 4. Utterly Ute (20 marks) Ute is spoken by 1640 people in an area extending from California to Colorado in the United States. It is part of the Uto-Aztecan language family, which also has speakers in Central America.\n\nHere are some Ute sentences and their translations in English. The transcription is explained on the next page.",
+  "corpus": {
+    "sourceLabel": "Utterly Ute",
+    "targetLabel": "English / Gloss",
+    "entries": [
+      {
+        "id": "r-1",
+        "source": "English",
+        "target": "Ute"
+      },
+      {
+        "id": "r-2",
+        "source": "The workers imitated the boy.",
+        "target": "wʉ́ ʉkaqhamitʉmʉ ‘umʉ ‘áapachi ‘uway navutigikyaqha"
+      },
+      {
+        "id": "r-3",
+        "source": "The boys are writing.",
+        "target": "‘áapachiu ‘umʉ pɵ’ɵqway"
+      },
+      {
+        "id": "r-4",
+        "source": "The goat kicked the dog.",
+        "target": "sivaatuchiu ‘umʉ sarichi ‘uway táaqha"
+      },
+      {
+        "id": "r-5",
+        "source": "The woman hunted the goats.",
+        "target": "mamachi ‘u sivaatuchiu ‘umʉ tʉnavɵrɵqwa"
+      },
+      {
+        "id": "r-6",
+        "source": "The farmer is singing.",
+        "target": "ʉamitʉ ‘u káay"
+      },
+      {
+        "id": "r-7",
+        "source": "The child killed the goats.",
+        "target": "tuachi ‘u sivaatuchiu ‘umʉ paqhaqhaqa"
+      },
+      {
+        "id": "r-8",
+        "source": "The writer is imitating the farmer.",
+        "target": "pɵ’ɵmitʉ ‘u ‘ʉamitʉ ‘uway navutigi"
+      },
+      {
+        "id": "r-9",
+        "source": "The worker is drinking.",
+        "target": "wʉ́ ʉkamitʉ ‘u ‘ivi"
+      },
+      {
+        "id": "r-10",
+        "source": "The women taught the worker.",
+        "target": "mamachiu ‘umʉ wʉ́ ʉkamitʉ ‘uway pɵ’ɵtikyaqha"
+      },
+      {
+        "id": "r-11",
+        "source": "The dog is kicking the children.",
+        "target": "sarichi ‘u tuachiu ‘umʉ táay"
+      },
+      {
+        "id": "r-12",
+        "source": "The farmers hunted the goat.",
+        "target": "‘ʉaqhamitʉmʉ ‘umʉ sivaatuchi ‘uway tʉnavɵrɵqwaqha"
+      },
+      {
+        "id": "r-13",
+        "source": "The writers are singing.",
+        "target": "pɵ’ɵqwamitʉmʉ ‘umʉ káaqhay"
+      },
+      {
+        "id": "r-14",
+        "source": "•",
+        "target": "ʉ is pronounced like u, but with the lips not rounded."
+      },
+      {
+        "id": "r-15",
+        "source": "•",
+        "target": "ɵ is pronounced as in French jeu, with the lips rounded."
+      },
+      {
+        "id": "r-16",
+        "source": "•",
+        "target": "q is similar to k, but further back in the mouth."
+      },
+      {
+        "id": "r-17",
+        "source": "•",
+        "target": "qh is pronounced as in German Bach, but further back in the mouth."
+      },
+      {
+        "id": "r-18",
+        "source": "•",
+        "target": "‘ denotes the glottal stop, the sound in the middle of uh-oh."
+      },
+      {
+        "id": "r-19",
+        "source": "•",
+        "target": "ch is as in church."
+      },
+      {
+        "id": "r-20",
+        "source": "•",
+        "target": "An underlined vowel (V) denotes a vowel pronounced with no voicing (vibration of the vocal"
+      },
+      {
+        "id": "r-21",
+        "source": "•",
+        "target": "An acute accent (V́ ) denotes a vowel which is stressed."
+      }
+    ]
+  },
+  "tasks": [
+    {
+      "id": "t1",
+      "label": "1",
+      "prompt": "Solve the tasks in the Official Problem PDF and record your rules and translations here."
+    }
+  ],
+  "pdf_url": "https://olimpicos.net/files/uklo/UKLO_2020_2_Q4.pdf",
+  "solution_pdf_url": "https://olimpicos.net/files/uklo/UKLO_2020_2_S4.pdf"
+}

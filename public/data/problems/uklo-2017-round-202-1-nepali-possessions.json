@@ -1,0 +1,193 @@
+{
+  "id": "uklo-2017-round-202-1-nepali-possessions",
+  "title": "Nepali possessions",
+  "olympiad": "UKLO",
+  "year": 2017,
+  "language": "Nepali possessions",
+  "type": "rosetta",
+  "difficulty": "Intermediate",
+  "source_url": "https://olimpicos.net/uklo/#2017",
+  "round": "Problems",
+  "problem_number": "1",
+  "intro": "The UK Linguistics Olympiad 2017 Round 2 Problem 1. Nepali possessions Nepali is the official language of Nepal, in the Himalayan region, and is also spoken in Northern India and Bhutan. It is an Indo-European language, so it is distantly related to European languages such as English, and is more closely related to Indian languages such as Hindi and Bengali.\n\nNepali is usually written in Devanagari script, which has been transliterated here using the English alphabet with some special marks to indicate particular pronunciations. Because Nepali has many more sounds (especially different consonant sounds such as four distinct ways of pronouncing a “d”), you will see accents on vowels (such as ī) and dots under consonants (such as ḍ) in the transliteration used here. In your answer, you need to include these special marks where necessary.\n\nHere are some Nepali sentences, phrases and words with their English translations.",
+  "corpus": {
+    "sourceLabel": "Nepali possessions",
+    "targetLabel": "English / Gloss",
+    "entries": [
+      {
+        "id": "r-1",
+        "source": "timīsãga paisā cha?",
+        "target": "Do you have money?"
+      },
+      {
+        "id": "r-2",
+        "source": "timīsita paisā chaina.",
+        "target": "You do not have money."
+      },
+      {
+        "id": "r-3",
+        "source": "Anilki āmā cha.",
+        "target": "Anil has a mother."
+      },
+      {
+        "id": "r-4",
+        "source": "masãga paisā cha.",
+        "target": "I have money."
+      },
+      {
+        "id": "r-5",
+        "source": "Anilsãga tīnvatā churoț chan.",
+        "target": "Anil has three cigarettes."
+      },
+      {
+        "id": "r-6",
+        "source": "Anilko buvā cha.",
+        "target": "Anil has a father."
+      },
+      {
+        "id": "r-7",
+        "source": "Anilsita paisā cha.",
+        "target": "Anil has money."
+      },
+      {
+        "id": "r-8",
+        "source": "Rameshsita duițā kalam chan.",
+        "target": "Ramesh has two pens."
+      },
+      {
+        "id": "r-9",
+        "source": "Binduki āmā chaina.",
+        "target": "Bindu does not have a mother."
+      },
+      {
+        "id": "r-10",
+        "source": "Bindusãga churoț cha?",
+        "target": "Does Bindu have a cigarette?"
+      },
+      {
+        "id": "r-11",
+        "source": "Rameshko moțar cha?",
+        "target": "Does Ramesh have a car?"
+      },
+      {
+        "id": "r-12",
+        "source": "Binduka duițā ghar chan.",
+        "target": "Bindu has two houses."
+      },
+      {
+        "id": "r-13",
+        "source": "Bindusita churoț cha.",
+        "target": "Bindu has a cigarette."
+      },
+      {
+        "id": "r-14",
+        "source": "Binduko moțar cha.",
+        "target": "Bindu has (a) car."
+      },
+      {
+        "id": "r-15",
+        "source": "Gitasãga sābun chaina.",
+        "target": "Gita does not have soap."
+      },
+      {
+        "id": "r-16",
+        "source": "Gitaka duițā moțar chan.",
+        "target": "Gita has two cars."
+      },
+      {
+        "id": "r-17",
+        "source": "ek bațțā churoț",
+        "target": "one packet of cigarettes"
+      },
+      {
+        "id": "r-18",
+        "source": "kāpī",
+        "target": "notebook"
+      },
+      {
+        "id": "r-19",
+        "source": "nātini",
+        "target": "granddaughter"
+      },
+      {
+        "id": "r-20",
+        "source": "mițhāī",
+        "target": "sweets, candies"
+      },
+      {
+        "id": "r-21",
+        "source": "parivār",
+        "target": "family"
+      },
+      {
+        "id": "r-22",
+        "source": "pēnsila",
+        "target": "pencil"
+      },
+      {
+        "id": "r-23",
+        "source": "koțhaharu",
+        "target": "rooms"
+      },
+      {
+        "id": "r-24",
+        "source": "a.",
+        "target": "I have a notebook."
+      },
+      {
+        "id": "r-25",
+        "source": "b.",
+        "target": "Bindu does not have one packet of cigarettes."
+      },
+      {
+        "id": "r-26",
+        "source": "c.",
+        "target": "Gita has a husband."
+      },
+      {
+        "id": "r-27",
+        "source": "d.",
+        "target": "Ramesh has a granddaughter."
+      },
+      {
+        "id": "r-28",
+        "source": "e.",
+        "target": "Do you have ten rupees?"
+      },
+      {
+        "id": "r-29",
+        "source": "f.",
+        "target": "The house has three rooms."
+      },
+      {
+        "id": "r-30",
+        "source": "g.",
+        "target": "The family does not have a granddaughter."
+      },
+      {
+        "id": "r-31",
+        "source": "h.",
+        "target": "Do you have sweets?"
+      },
+      {
+        "id": "r-32",
+        "source": "i.",
+        "target": "Anil does not have a key."
+      },
+      {
+        "id": "r-33",
+        "source": "j.",
+        "target": "I do not have a pencil."
+      }
+    ]
+  },
+  "tasks": [
+    {
+      "id": "t1",
+      "label": "1",
+      "prompt": "Problem 2.1. Nepali possessions (Answer blank) a b c d e f g h i j"
+    }
+  ],
+  "pdf_url": "https://olimpicos.net/files/uklo/UKLO_2017_2_Q1.pdf",
+  "solution_pdf_url": "https://olimpicos.net/files/uklo/UKLO_2017_2_S1.pdf"
+}

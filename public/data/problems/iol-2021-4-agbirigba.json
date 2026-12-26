@@ -1,0 +1,123 @@
+{
+  "id": "iol-2021-4-agbirigba",
+  "title": "Agbirigba",
+  "olympiad": "IOL",
+  "year": 2021,
+  "language": "Agbirigba",
+  "type": "rosetta",
+  "difficulty": "Olympiad",
+  "source_url": "https://olimpicos.net/iol/#2021",
+  "round": "Individual Contest",
+  "problem_number": "4",
+  "intro": "Problem 4 (20 points). Agbirigba is a cant, or secret language, used by around 30 speakers of the Ogbakiri dialect of the Ikwerre language. Here are some words in the Ogbakiri dialect, along with their Agbirigba forms and translations:\n\nbіś і ́             túbіt́ іś і ́   poison             mɔ̃́nɔ̃̂       tʊ̃́mɔ̃́tʊ̃́nɔ̃̀          oil ɔ̀yɔ̀                ɔ̀tɪ ̀yɔ̀        amicable gesture   іb́ èrè        іt́ ùbètіrè ḿbɔ́rɔ̂              ńtʊ́bɔ́tʊ́rɔ̀    dream              áyã̂           átɪý̃ ã̀                 eye ɔ́ʧɪ́                ɔ́tɪ́ʧɪ́         leg                ɔ́nʊ̃́         ɔ́tʊ̃́nʊ̃́                mouth ́̃ ́̃ tіmі ́̃ nі ́̃ ́̃    water              ŋ̀gàdã́        ǹtʊ̀gàtʊ̃́dã́             chair ̀ ̀",
+  "corpus": {
+    "sourceLabel": "Agbirigba",
+    "targetLabel": "English / Gloss",
+    "entries": [
+      {
+        "id": "r-1",
+        "source": "Ogbakiri",
+        "target": "Agbirigba"
+      },
+      {
+        "id": "r-2",
+        "source": "Ogbakiri",
+        "target": "Agbirigba"
+      },
+      {
+        "id": "r-3",
+        "source": "ńdá",
+        "target": "ńtʊ́dá"
+      },
+      {
+        "id": "r-4",
+        "source": "father",
+        "target": "́ ẽ́"
+      },
+      {
+        "id": "r-5",
+        "source": "̀",
+        "target": "belch"
+      },
+      {
+        "id": "r-6",
+        "source": "òtṹ",
+        "target": "òtṹtṹ"
+      },
+      {
+        "id": "r-7",
+        "source": "to look for",
+        "target": "́ ̂"
+      },
+      {
+        "id": "r-8",
+        "source": "mіnі",
+        "target": "́̃ tі"
+      },
+      {
+        "id": "r-9",
+        "source": "wẽrũ",
+        "target": "tũ̀wẽtũ"
+      },
+      {
+        "id": "r-10",
+        "source": "̀̃ mã",
+        "target": "̀ ɪtɪ"
+      },
+      {
+        "id": "r-11",
+        "source": "ɔ́tʊ̃m",
+        "target": "̀̃ rɪ"
+      },
+      {
+        "id": "r-12",
+        "source": "̀̃ m",
+        "target": "meat, flesh"
+      },
+      {
+        "id": "r-13",
+        "source": "1. rʊ́tʊ̂",
+        "target": "chewing-stick"
+      },
+      {
+        "id": "r-14",
+        "source": "2. rɛ̀wʊ̃́",
+        "target": "deity"
+      },
+      {
+        "id": "r-15",
+        "source": "3. bіḱ ó",
+        "target": "please"
+      },
+      {
+        "id": "r-16",
+        "source": "5. bɛ́kʷʊ̃́",
+        "target": "fire"
+      },
+      {
+        "id": "r-17",
+        "source": "6. rіý õ̀rõ̀",
+        "target": "charcoal"
+      },
+      {
+        "id": "r-18",
+        "source": "7. hʷɔ̀gâ",
+        "target": "go out!"
+      },
+      {
+        "id": "r-19",
+        "source": "!",
+        "target": "Ikwerre belongs to the Igboid group of the Atlantic-Congo family. It is spoken by approx."
+      }
+    ]
+  },
+  "tasks": [
+    {
+      "id": "t1",
+      "label": "1",
+      "prompt": "Solve the tasks in the Official Problem PDF and record your rules and translations here."
+    }
+  ],
+  "pdf_url": "https://olimpicos.net/files/iol/IOL_2021_Q1-5.pdf",
+  "solution_pdf_url": "https://olimpicos.net/files/iol/IOL_2021_S1-5.pdf"
+}

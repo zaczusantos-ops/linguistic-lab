@@ -1,0 +1,53 @@
+{
+  "id": "iol-2022-1-ubykh",
+  "title": "Ubykh",
+  "olympiad": "IOL",
+  "year": 2022,
+  "language": "Ubykh",
+  "type": "rosetta",
+  "difficulty": "Olympiad",
+  "source_url": "https://olimpicos.net/iol/#2022",
+  "round": "Individual Contest",
+  "problem_number": "1",
+  "intro": "Problem 1 (20 points). Here are some forms of the Ubykh verb ‘to give’ and their English translations: (a) The last of the nine forms above can actually be translated into English in two ways. What is its other translation? △ people spoke it in the area of the present-day city of Sochi, Russia. Tevfik Esenç, who was considered the last fully proficient native speaker of Ubykh, died in Turkey in 1992. Individual Contest Problems",
+  "corpus": {
+    "sourceLabel": "Ubykh",
+    "targetLabel": "English / Gloss",
+    "entries": [
+      {
+        "id": "r-1",
+        "source": "(b) Translate into English:",
+        "target": "(c) Translate into Ubykh:"
+      },
+      {
+        "id": "r-2",
+        "source": "16.",
+        "target": "we give yousg to them"
+      },
+      {
+        "id": "r-3",
+        "source": "17.",
+        "target": "he gives them to us"
+      },
+      {
+        "id": "r-4",
+        "source": "!",
+        "target": "Ubykh belongs to the Abkhaz–Adyghe family. Until 1864, several tens of thousands of"
+      },
+      {
+        "id": "r-5",
+        "source": "ə is a vowel; šʼ, ŝʷ, tʷ are consonants.",
+        "target": "—Peter Arkadiev"
+      }
+    ]
+  },
+  "tasks": [
+    {
+      "id": "t1",
+      "label": "1",
+      "prompt": "Solve the tasks in the Official Problem PDF and record your rules and translations here."
+    }
+  ],
+  "pdf_url": "https://olimpicos.net/files/iol/IOL_2022_Q1-5.pdf",
+  "solution_pdf_url": "https://olimpicos.net/files/iol/IOL_2022_S1-5.pdf"
+}

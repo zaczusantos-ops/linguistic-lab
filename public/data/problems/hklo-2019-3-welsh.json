@@ -1,0 +1,73 @@
+{
+  "id": "hklo-2019-3-welsh",
+  "title": "Welsh",
+  "olympiad": "HKLO",
+  "year": 2019,
+  "language": "Welsh",
+  "type": "rosetta",
+  "difficulty": "Intermediate",
+  "source_url": "https://olimpicos.net/hklo/#2019",
+  "round": "Problems",
+  "problem_number": "3",
+  "intro": "Individual Contest Problems\n\nProblem 3 (10 points). Welsh\n\nThe following data comes from Welsh, which is a Celtic language spoken in Wales, in the United Kingdom by around half a million people. One way that linguists like to classify the grammar of a language is in terms of the basic word order of subject, object, and verb. For instance, both English and Chinese are SVO languages (subject, verb, object) as seen in sentences such as: I (S) read (V) books (O) 我 (S) 看 (V) 書 (O)\n\nStudy the sentences from Welsh below and their English translations.",
+  "corpus": {
+    "sourceLabel": "Welsh",
+    "targetLabel": "English / Gloss",
+    "entries": [
+      {
+        "id": "r-1",
+        "source": "Welsh",
+        "target": "English"
+      },
+      {
+        "id": "r-2",
+        "source": "Gwelodd Rhiannon ddraig.",
+        "target": "‘Rhiannon saw a dragon.’"
+      },
+      {
+        "id": "r-3",
+        "source": "Mae Rhiannon wedi gweld draig.",
+        "target": "‘Rhiannon has seen a dragon.’"
+      },
+      {
+        "id": "r-4",
+        "source": "Dw i ’n credu yr hoffai Gwyn fynd adre.",
+        "target": "‘I believe Gwyn would like to go home.’"
+      },
+      {
+        "id": "r-5",
+        "source": "Dw i ’n gwybod y bydd Sioned yn canu.",
+        "target": "‘I know Sioned will be singing.’"
+      },
+      {
+        "id": "r-6",
+        "source": "y dyn a welais i.",
+        "target": "‘the man that I saw’"
+      },
+      {
+        "id": "r-7",
+        "source": "y llyfr y mae Gwyn yn ei ddarllen.",
+        "target": "‘the book that Gwyn is reading’"
+      },
+      {
+        "id": "r-8",
+        "source": "Rhiannon a welodd ddraig.",
+        "target": "‘It was Rhiannon that saw a dragon.’"
+      },
+      {
+        "id": "r-9",
+        "source": "Draig a welodd Rhiannon.",
+        "target": "‘It was a dragon that Rhiannon saw.’"
+      }
+    ]
+  },
+  "tasks": [
+    {
+      "id": "t1",
+      "label": "1",
+      "prompt": "Solve the tasks in the Official Problem PDF and record your rules and translations here."
+    }
+  ],
+  "pdf_url": "https://olimpicos.net/files/hklo/HKLO_2019_Q3.pdf",
+  "solution_pdf_url": "https://olimpicos.net/files/hklo/HKLO_2019_S3.pdf"
+}

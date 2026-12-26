@@ -1,0 +1,302 @@
+{
+  "id": "iol-2013-6-georgian",
+  "title": "Georgian",
+  "olympiad": "IOL",
+  "year": 2013,
+  "language": "Georgian",
+  "type": "rosetta",
+  "difficulty": "Olympiad",
+  "source_url": "https://olimpicos.net/iol/#2013",
+  "round": "Team Contest",
+  "problem_number": "6",
+  "intro": "en Manchester (Great Britain), 22–26 July 2013 Team Contest Problem\n\nFifteen years ago the British poet, critic, and biographer Martin Seymour-Smith compiled a certain list. The following two pages contain that list in a Georgian translation, written in the ancient Nuskhuri alphabet (9th century). Translate as much of it as you can into English. —Ivan Derzhanski\n\nტექსტი) სიკვდილიდან ტექსტი)",
+  "corpus": {
+    "sourceLabel": "Georgian",
+    "targetLabel": "English / Gloss",
+    "entries": [
+      {
+        "id": "r-1",
+        "source": "ავტორი ან წყარო",
+        "target": "სათაური"
+      },
+      {
+        "id": "r-2",
+        "source": "(ჩინური კლასიკური ტექსტი)",
+        "target": "ი ძინი"
+      },
+      {
+        "id": "r-3",
+        "source": "(ებრაული საღვთო წერილი)",
+        "target": "ებრაული ბიბლია"
+      },
+      {
+        "id": "r-4",
+        "source": "ჰომეროსი",
+        "target": "ილიადა და ოდისეა"
+      },
+      {
+        "id": "r-5",
+        "source": "(ინდუსური წერილი)",
+        "target": "უპანიშადები"
+      },
+      {
+        "id": "r-6",
+        "source": "ლაო-ძი",
+        "target": "დაო დე ძინი"
+      },
+      {
+        "id": "r-7",
+        "source": "(ზოროასტრიული წერილი)",
+        "target": "ავესტა"
+      },
+      {
+        "id": "r-8",
+        "source": "კონფუცი",
+        "target": "ანალექტები"
+      },
+      {
+        "id": "r-9",
+        "source": "თუკიდიდე",
+        "target": "პელოპონესის ომის ისტორია"
+      },
+      {
+        "id": "r-10",
+        "source": "ჰიპოკრატე",
+        "target": "ჰიპოკრატეს შრომები"
+      },
+      {
+        "id": "r-11",
+        "source": "არისტოტელე",
+        "target": "არისტოტელეს შრომები"
+      },
+      {
+        "id": "r-12",
+        "source": "ჰეროდოტე",
+        "target": "ჰეროდოტეს ისტორიები"
+      },
+      {
+        "id": "r-13",
+        "source": "პლატონი",
+        "target": "რესპუბლიკა"
+      },
+      {
+        "id": "r-14",
+        "source": "ევკლიდე",
+        "target": "საწყისები"
+      },
+      {
+        "id": "r-15",
+        "source": "(თერავადა ბუდისტური",
+        "target": "დჰარმაპედე"
+      },
+      {
+        "id": "r-16",
+        "source": "ვირგილიუსი",
+        "target": "ენეიდა"
+      },
+      {
+        "id": "r-17",
+        "source": "ლუკრეციუსი",
+        "target": "ბუნების საგნები"
+      },
+      {
+        "id": "r-18",
+        "source": "ფილონ ალექსანდრიელი",
+        "target": "წმინდა კანონების ალეგორიული გამოფენები"
+      },
+      {
+        "id": "r-19",
+        "source": "(ქრისტიანული წერილი)",
+        "target": "ახალი აღთქმა"
+      },
+      {
+        "id": "r-20",
+        "source": "პლუტარქე",
+        "target": "პარალელური ბიოგრაფიები"
+      },
+      {
+        "id": "r-21",
+        "source": "კორნელიუს ტაციტუსი",
+        "target": "ანალები, ღვთისმეტყველი ავგუსტეს"
+      },
+      {
+        "id": "r-22",
+        "source": "ვალენტინოსი",
+        "target": "სიმართლის სახარება"
+      },
+      {
+        "id": "r-23",
+        "source": "მარკუს ავრელიუსი",
+        "target": "ფიქრები"
+      },
+      {
+        "id": "r-24",
+        "source": "სექსტუს ემპირიკუსი",
+        "target": "პირონული დებულებები"
+      },
+      {
+        "id": "r-25",
+        "source": "პლოტინუსი",
+        "target": "ენეადები"
+      },
+      {
+        "id": "r-26",
+        "source": "ნეტარი ავგუსტინე",
+        "target": "აღიარებანი"
+      },
+      {
+        "id": "r-27",
+        "source": "(მუსლიმანური ტექსტები)",
+        "target": "ყურანი"
+      },
+      {
+        "id": "r-28",
+        "source": "მოსე მაიმონიდი",
+        "target": "მერყევთა გზამკვლევი"
+      },
+      {
+        "id": "r-29",
+        "source": "(იუდეველთა მისტიციზმის",
+        "target": "კაბალა"
+      },
+      {
+        "id": "r-30",
+        "source": "თომა აკვინელი",
+        "target": "თეოლოგიის ჯამი"
+      },
+      {
+        "id": "r-31",
+        "source": "დანტე ალიგიერი",
+        "target": "ღვთაებრივი კომედია"
+      },
+      {
+        "id": "r-32",
+        "source": "დესიდერიუს ერასმუსი",
+        "target": "ქება სისულელისა"
+      },
+      {
+        "id": "r-33",
+        "source": "ნიკოლო მაკიაველი",
+        "target": "მთავარი"
+      },
+      {
+        "id": "r-34",
+        "source": "მარტინ ლუთერი",
+        "target": "ბაბილონური ტვეობა ეკლესიის"
+      },
+      {
+        "id": "r-35",
+        "source": "ფრანსუა რაბლე",
+        "target": "გარგანტუა და პანტაგრუელი"
+      },
+      {
+        "id": "r-36",
+        "source": "ჟან კალვინი",
+        "target": "ქრისტიანული რელიგიის ინსტიტუტები"
+      },
+      {
+        "id": "r-37",
+        "source": "ნიკოლოზ კოპერნიკი",
+        "target": "ციური სფეროს რევოლუციებზე"
+      },
+      {
+        "id": "r-38",
+        "source": "მიშელ დე მონტენი",
+        "target": "ესეები"
+      },
+      {
+        "id": "r-39",
+        "source": "მიგელ დე სერვანტესი",
+        "target": "დონ კიხოტი"
+      },
+      {
+        "id": "r-40",
+        "source": "იოჰანეს კეპლერი",
+        "target": "სამყაროს ჰარმონია"
+      },
+      {
+        "id": "r-41",
+        "source": "ფრანსის ბეკონი",
+        "target": "ახალი ორგანონი"
+      },
+      {
+        "id": "r-42",
+        "source": "უილიამ შექსპირი",
+        "target": "პრიველი ფოლიო"
+      },
+      {
+        "id": "r-43",
+        "source": "გალილეო გალილეი",
+        "target": "დიალოგი ორ ძირითად მსოფლიო სისტემის"
+      },
+      {
+        "id": "r-44",
+        "source": "რენე დეკარტი",
+        "target": "მსჯელობა მეთოდის შესახებ"
+      },
+      {
+        "id": "r-45",
+        "source": "ტომას ჰობზი",
+        "target": "ლევიათანი"
+      },
+      {
+        "id": "r-46",
+        "source": "გოტფრიდ ლაიბნიცი",
+        "target": "შრომები"
+      },
+      {
+        "id": "r-47",
+        "source": "ბლეზ პასკალი",
+        "target": "ფიქრები"
+      },
+      {
+        "id": "r-48",
+        "source": "ბარუხ სპინოზა",
+        "target": "ეთიკა"
+      },
+      {
+        "id": "r-49",
+        "source": "ჯონ ბუნიანი",
+        "target": "პილიგრიმთა მოგზაურობა ცის ქვეყანაში"
+      },
+      {
+        "id": "r-50",
+        "source": "ისააკ ნიუტონი",
+        "target": "ნატურალური ფილოსოფიის მათემატიკური"
+      },
+      {
+        "id": "r-51",
+        "source": "50 ჯონ ლოკი",
+        "target": "გამოკვლევა ადამიანური გონების შესახებ"
+      },
+      {
+        "id": "r-52",
+        "source": "51 ჯორჯ ბერკლი",
+        "target": "ტრაქტატი ადამიანური ცოდნის პრინციპების"
+      },
+      {
+        "id": "r-53",
+        "source": "ჯამბატისტა ვიკო",
+        "target": "ახალი მეცნიერება"
+      },
+      {
+        "id": "r-54",
+        "source": "დევიდ იუმი",
+        "target": "ტრაქტატი ადამიანური ბუნებისა"
+      },
+      {
+        "id": "r-55",
+        "source": "დენი დიდრო",
+        "target": "ენციკლოპედია"
+      }
+    ]
+  },
+  "tasks": [
+    {
+      "id": "t1",
+      "label": "1",
+      "prompt": "Solve the tasks in the Official Problem PDF and record your rules and translations here."
+    }
+  ],
+  "pdf_url": "https://olimpicos.net/files/iol/IOL_2013_Q6.pdf"
+}

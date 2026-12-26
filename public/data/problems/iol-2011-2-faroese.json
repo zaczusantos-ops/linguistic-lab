@@ -1,0 +1,250 @@
+{
+  "id": "iol-2011-2-faroese",
+  "title": "Faroese",
+  "olympiad": "IOL",
+  "year": 2011,
+  "language": "Faroese",
+  "type": "phonology",
+  "difficulty": "Olympiad",
+  "source_url": "https://olimpicos.net/iol/#2011",
+  "round": "Individual Contest",
+  "problem_number": "2",
+  "intro": "Individual Contest Problems\n\nProblem #2 (20 points). The following are words of the Faroese language written in the regular orthography and in phonetic transcription as well as their English translations:",
+  "corpus": {
+    "formALabel": "Form A",
+    "formBLabel": "Form B",
+    "entries": [
+      {
+        "id": "p-1",
+        "formA": "bøga",
+        "formB": "?",
+        "gloss": "hen bird"
+      },
+      {
+        "id": "p-2",
+        "formA": "deyði",
+        "formB": "[dEiji]",
+        "gloss": "(I) kill"
+      },
+      {
+        "id": "p-3",
+        "formA": "eyður",
+        "formB": "[Eijur]",
+        "gloss": "wealth"
+      },
+      {
+        "id": "p-4",
+        "formA": "glaða",
+        "formB": "[glEava]",
+        "gloss": "whirlwind"
+      },
+      {
+        "id": "p-5",
+        "formA": "gleða",
+        "formB": "[gle:a]",
+        "gloss": "(they) make glad"
+      },
+      {
+        "id": "p-6",
+        "formA": "gløður",
+        "formB": "[glø:vur]",
+        "gloss": "embers"
+      },
+      {
+        "id": "p-7",
+        "formA": "hugi",
+        "formB": "[hu:wi]",
+        "gloss": "mind"
+      },
+      {
+        "id": "p-8",
+        "formA": "knoðar",
+        "formB": "?",
+        "gloss": "(he) kneads"
+      },
+      {
+        "id": "p-9",
+        "formA": "koyla",
+        "formB": "[kOila]",
+        "gloss": "cleft"
+      },
+      {
+        "id": "p-10",
+        "formA": "kvøða",
+        "formB": "?",
+        "gloss": "(they) sing"
+      },
+      {
+        "id": "p-11",
+        "formA": "lega",
+        "formB": "[le:va]",
+        "gloss": "bed"
+      },
+      {
+        "id": "p-12",
+        "formA": "logi",
+        "formB": "[lo:ji]",
+        "gloss": "flame"
+      },
+      {
+        "id": "p-13",
+        "formA": "løgur",
+        "formB": "?",
+        "gloss": "liquid"
+      },
+      {
+        "id": "p-14",
+        "formA": "móða",
+        "formB": "[mOuwa]",
+        "gloss": "froth or scum in pot with meat or fish"
+      },
+      {
+        "id": "p-15",
+        "formA": "mugu",
+        "formB": "[mu:wu]",
+        "gloss": "(they) must"
+      },
+      {
+        "id": "p-16",
+        "formA": "plága",
+        "formB": "?",
+        "gloss": "nuisance, affliction"
+      },
+      {
+        "id": "p-17",
+        "formA": "ráði",
+        "formB": "[rOaji]",
+        "gloss": "(I) advise"
+      },
+      {
+        "id": "p-18",
+        "formA": "rúma",
+        "formB": "[r0uma]",
+        "gloss": "(they) contain"
+      },
+      {
+        "id": "p-19",
+        "formA": "røða",
+        "formB": "[rø:a]",
+        "gloss": "(they) speak"
+      },
+      {
+        "id": "p-20",
+        "formA": "skaði",
+        "formB": "?",
+        "gloss": "damage, loss"
+      },
+      {
+        "id": "p-21",
+        "formA": "skógur",
+        "formB": "[skOuwur]",
+        "gloss": "forest"
+      },
+      {
+        "id": "p-22",
+        "formA": "spreiða",
+        "formB": "[spraija]",
+        "gloss": "(they) spread"
+      },
+      {
+        "id": "p-23",
+        "formA": "søga",
+        "formB": "[sø:va]",
+        "gloss": "story"
+      },
+      {
+        "id": "p-24",
+        "formA": "tegi",
+        "formB": "[te:ji]",
+        "gloss": "keep silent!"
+      },
+      {
+        "id": "p-25",
+        "formA": "toygur",
+        "formB": "?",
+        "gloss": "swallow, gulp, draught"
+      },
+      {
+        "id": "p-26",
+        "formA": "tregar",
+        "formB": "[tre:ar]",
+        "gloss": "(he) injures"
+      },
+      {
+        "id": "p-27",
+        "formA": "trúgi",
+        "formB": "?",
+        "gloss": "may (he) endanger"
+      },
+      {
+        "id": "p-28",
+        "formA": "vágur",
+        "formB": "[vOavur]",
+        "gloss": "gulf"
+      },
+      {
+        "id": "p-29",
+        "formA": "vegur",
+        "formB": "[ve:vur]",
+        "gloss": "(he) raises"
+      },
+      {
+        "id": "p-30",
+        "formA": "viður",
+        "formB": "[vi:jur]",
+        "gloss": "wood, timber"
+      },
+      {
+        "id": "p-31",
+        "formA": "viga",
+        "formB": "[vi:ja]",
+        "gloss": "(they) weigh"
+      },
+      {
+        "id": "p-32",
+        "formA": "øga",
+        "formB": "[ø:a]",
+        "gloss": "(they) frighten"
+      }
+    ]
+  },
+  "tasks": [
+    {
+      "id": "t1",
+      "label": "a",
+      "prompt": "Fill in the gaps."
+    },
+    {
+      "id": "t2",
+      "label": "b",
+      "prompt": "Describe the rules you used. ! !    Faroese belongs to the Northern subgroup of the Germanic languages. It is spoken by approx. 48 000 people in the Faroe Islands and elsewhere. In the transcription [j] = y in yum, [w] = w in win; [E], [O], [ø], [0] are vowels. The mark “:” denotes vowel length.                                                                           —Alexander Piperski Individual Contest Problems Problem #3 (20 points). Given are phrases in the Vai language as well as their En"
+    },
+    {
+      "id": "t3",
+      "label": "a",
+      "prompt": "Translate into English: mùsúĚ á gbòmùĚ;      léN kúndúĚ á nyı̀mı̀ı̀Ě;   gbòmù-lÈndÈ kúndúĚ."
+    },
+    {
+      "id": "t4",
+      "label": "b",
+      "prompt": "There is an error in the Vai phrase kándÒ-lÈndÉ lÒÒĚ. Correct it and translate the phrase into English."
+    },
+    {
+      "id": "t5",
+      "label": "c",
+      "prompt": "Translate into Vai: the eagle’s snake; the small child’s eye; the tall man’s sister; the small baby-snake. ! !   Vai belongs to the Central group of the Mande language family. It is spoken by approx. 105 000 people in Liberia and Sierra Leone. ny and N are consonants; E and O are vowels. The marks “´”, “`” and “ˇ” denote tones. —Olga Kuznetsova Problem #4 (20 points). Given are words in Nahuatl as well as their English translations in"
+    },
+    {
+      "id": "t6",
+      "label": "a",
+      "prompt": "Determine the correct correspondences."
+    },
+    {
+      "id": "t7",
+      "label": "b",
+      "prompt": "Translate into Nahuatl: house, stone, possessor of water, reve"
+    }
+  ],
+  "pdf_url": "https://olimpicos.net/files/iol/IOL_2011_Q1-5.pdf",
+  "solution_pdf_url": "https://olimpicos.net/files/iol/IOL_2011_S1-5.pdf"
+}

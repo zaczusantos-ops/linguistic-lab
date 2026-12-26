@@ -1,0 +1,267 @@
+{
+  "id": "naclo-2024-round-202-16-stressed-out-in-kilivila",
+  "title": "Stressed Out in Kilivila",
+  "olympiad": "NACLO",
+  "year": 2024,
+  "language": "Kilivila",
+  "type": "phonology",
+  "difficulty": "Intermediate",
+  "source_url": "https://olimpicos.net/naclo/#2024",
+  "round": "Problems",
+  "problem_number": "16",
+  "intro": "G            G             a green lamppost           G                 (n)     (o)   hipcop/ticop\n\nMake sure you record your answers in your Answer Sheets!\n\nKilivila belongs to the Oceanic branch of the Austronesian family. It is spoken by approximately 20,000 people on the Trobriand islands of Papua New Guinea. Here are some words in Kilivila, along with their pronunciations, presented in a slightly simplified writing system. The mark [.] indicates a syllable boundary, and the mark [´] indicates stress (the syllable that receives the greatest emphasis is said to be stressed). Unfortunately, you notice that some of the data is missing... boundaries, if there are any. P3. The words marked with are missing their pronunciations entirely! Give the correct pronunciations. P4. Explain your observations about the way Kilivila words are pronounced.",
+  "corpus": {
+    "formALabel": "Form A",
+    "formBLabel": "Form B",
+    "entries": [
+      {
+        "id": "p-1",
+        "formA": "Kilivila word",
+        "formB": "Pronunciation",
+        "gloss": "English translation"
+      },
+      {
+        "id": "p-2",
+        "formA": "gugwadi",
+        "formB": "[gu.gwá.di]",
+        "gloss": "children"
+      },
+      {
+        "id": "p-3",
+        "formA": "ikoisuvi",
+        "formB": "[i.koi.sú.vi]",
+        "gloss": "he puts (it) in"
+      },
+      {
+        "id": "p-4",
+        "formA": "tauau",
+        "formB": "[tau.áu]",
+        "gloss": "hey, men!"
+      },
+      {
+        "id": "p-5",
+        "formA": "peula",
+        "formB": "[péu.la]",
+        "gloss": "strong"
+      },
+      {
+        "id": "p-6",
+        "formA": "ambaisa",
+        "formB": "[am.bái.sa]",
+        "gloss": "where?"
+      },
+      {
+        "id": "p-7",
+        "formA": "duosisia",
+        "formB": "[du.o.sí.si.a]",
+        "gloss": "straight"
+      },
+      {
+        "id": "p-8",
+        "formA": "mlomwaluva",
+        "formB": "[m.lo.mwá.lu.va]",
+        "gloss": "a red soil"
+      },
+      {
+        "id": "p-9",
+        "formA": "ikium",
+        "formB": "[i.ki.úm]",
+        "gloss": "he did (it) secretly"
+      },
+      {
+        "id": "p-10",
+        "formA": "lakatupoi",
+        "formB": "[la.ka.tu.pói]",
+        "gloss": "I have asked"
+      },
+      {
+        "id": "p-11",
+        "formA": "keiuna",
+        "formB": "[kei.ú.na]",
+        "gloss": "snake"
+      },
+      {
+        "id": "p-12",
+        "formA": "gugulombwailigu",
+        "formB": "[gu.gu.lom.bwai.lí.gu]",
+        "gloss": "the meeting I love"
+      },
+      {
+        "id": "p-13",
+        "formA": "idoja",
+        "formB": "[idója]",
+        "gloss": "it drifts"
+      },
+      {
+        "id": "p-14",
+        "formA": "bakam",
+        "formB": "[bakám]",
+        "gloss": "I will eat"
+      },
+      {
+        "id": "p-15",
+        "formA": "mwo",
+        "formB": "[ḿwo]",
+        "gloss": "(the name of an island)"
+      },
+      {
+        "id": "p-16",
+        "formA": "igibului",
+        "formB": "[igibulúi]",
+        "gloss": "he is angry at (it)"
+      },
+      {
+        "id": "p-17",
+        "formA": "laodila",
+        "formB": "[laódila]",
+        "gloss": "jungle"
+      },
+      {
+        "id": "p-18",
+        "formA": "mkiuta",
+        "formB": "[mkíuta]",
+        "gloss": "(a species of fish)"
+      },
+      {
+        "id": "p-19",
+        "formA": "pakula",
+        "formB": "[pa.ku.la]",
+        "gloss": "blame"
+      },
+      {
+        "id": "p-20",
+        "formA": "mtumwatu",
+        "formB": "[m.tu.mwa.tu]",
+        "gloss": "shaggy"
+      },
+      {
+        "id": "p-21",
+        "formA": "tomtomota",
+        "formB": "[tom.to.mo.ta]",
+        "gloss": "dumb"
+      },
+      {
+        "id": "p-22",
+        "formA": "ivabodanim",
+        "formB": "[i.va.bo.da.nim]",
+        "gloss": "he came last walking"
+      },
+      {
+        "id": "p-23",
+        "formA": "isaim",
+        "formB": "[i.saim]",
+        "gloss": "he put (it) down"
+      },
+      {
+        "id": "p-24",
+        "formA": "tommeikita",
+        "formB": "[tom.mei.ki.ta]",
+        "gloss": "selfish person"
+      },
+      {
+        "id": "p-25",
+        "formA": "kawala",
+        "formB": "?",
+        "gloss": "canoe pole"
+      },
+      {
+        "id": "p-26",
+        "formA": "kulia",
+        "formB": "?",
+        "gloss": "cooking pot"
+      },
+      {
+        "id": "p-27",
+        "formA": "dumdabogi",
+        "formB": "?",
+        "gloss": "early dawn"
+      },
+      {
+        "id": "p-28",
+        "formA": "mlopu",
+        "formB": "?",
+        "gloss": "cave"
+      },
+      {
+        "id": "p-29",
+        "formA": "kusunupuloi",
+        "formB": "?",
+        "gloss": "you push (it) out"
+      },
+      {
+        "id": "p-30",
+        "formA": "kilivila",
+        "formB": "?",
+        "gloss": "the Kilivila language"
+      },
+      {
+        "id": "p-31",
+        "formA": "lahunheb’ yoxk’al",
+        "formB": "A.",
+        "gloss": "1"
+      },
+      {
+        "id": "p-32",
+        "formA": "b’alunheb’",
+        "formB": "B.",
+        "gloss": "4"
+      },
+      {
+        "id": "p-33",
+        "formA": "hunlahunheb’ sb’alunhk’al",
+        "formB": "C.",
+        "gloss": "7"
+      },
+      {
+        "id": "p-34",
+        "formA": "hujeb’",
+        "formB": "D.",
+        "gloss": "9"
+      },
+      {
+        "id": "p-35",
+        "formA": "kanheb’ skab’lahunhk’al",
+        "formB": "E.",
+        "gloss": "16"
+      },
+      {
+        "id": "p-36",
+        "formA": "hujeb’ shujk’al",
+        "formB": "F.",
+        "gloss": "20"
+      },
+      {
+        "id": "p-37",
+        "formA": "oxk’al",
+        "formB": "G.",
+        "gloss": "50"
+      },
+      {
+        "id": "p-38",
+        "formA": "kanhlahunheb’ swajk’al",
+        "formB": "H.",
+        "gloss": "60"
+      },
+      {
+        "id": "p-39",
+        "formA": "oxeb’ slahunhk’al",
+        "formB": "I.",
+        "gloss": "114"
+      },
+      {
+        "id": "p-40",
+        "formA": "hune’",
+        "formB": "J.",
+        "gloss": "127"
+      }
+    ]
+  },
+  "tasks": [
+    {
+      "id": "t1",
+      "label": "1",
+      "prompt": "Solve the tasks in the Official Problem PDF and record your rules and translations here."
+    }
+  ],
+  "pdf_url": "https://olimpicos.net/files/naclo/NACLO_2024_2_Q9-18.pdf"
+}

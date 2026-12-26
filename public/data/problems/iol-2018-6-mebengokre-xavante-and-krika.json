@@ -1,0 +1,270 @@
+{
+  "id": "iol-2018-6-mebengokre-xavante-and-krika",
+  "title": "Mẽbêngôkre, Xavante and Krĩkatí",
+  "olympiad": "IOL",
+  "year": 2018,
+  "language": "Mẽbêngôkre, Xavante and Krĩkatí",
+  "type": "kibuzi",
+  "difficulty": "Olympiad",
+  "source_url": "https://olimpicos.net/iol/#2018",
+  "round": "Team Contest",
+  "problem_number": "6",
+  "intro": "en Prague (Czechia), 26–30 July 2018 Team Contest Problem\n\nMẽbêngôkre, Xavante and Krĩkatí are languages of the Jê branch of the Macro-Jê family spoken in Brazil. Although the three of them are related to each other, they are not mutually understandable, and many words are completely diﬀerent between them. For example: (a) Here are some words in Xavante and their Mẽbêngôkre translations in a diﬀerent order: Team Contest Problem Mẽbêngôkre                    22.      kro                43.       nhĩ Determine the correct correspondences. A    B     C    D         E   F        G     H     I                J               K        L    M",
+  "corpus": {
+    "sourceLabel": "Mẽbêngôkre, Xavante and Krĩkatí",
+    "targetLabel": "Translations (Scrambled)",
+    "sourceItems": [
+      {
+        "id": "s-1",
+        "text": "ba                         23.      krwỳdy, krwỳt-     44.       nhõkôt"
+      },
+      {
+        "id": "s-2",
+        "text": "djà                        24.      kry                46.       no"
+      },
+      {
+        "id": "s-3",
+        "text": "djôm                       25.      kryt               47.       par"
+      },
+      {
+        "id": "s-4",
+        "text": "djỳ                        26.      kudjỳ              48.       pĩ"
+      },
+      {
+        "id": "s-5",
+        "text": "ga                         27.      kukryt             49.       po"
+      },
+      {
+        "id": "s-6",
+        "text": "jaê                        28.      kupê               50.       prãm"
+      },
+      {
+        "id": "s-7",
+        "text": "kà                         29.      kupu               51.       prõ"
+      },
+      {
+        "id": "s-8",
+        "text": "kak                        30.      kuwy               52.       pur"
+      },
+      {
+        "id": "s-9",
+        "text": "kamrô                      31.      ma                 53.       py"
+      },
+      {
+        "id": "s-10",
+        "text": "kangô                      32.      mã                 54.       ràm"
+      },
+      {
+        "id": "s-11",
+        "text": "kangro                     33.      mẽ (sg), rẽ (pl)   55.       ta (sg), kà (pl)"
+      },
+      {
+        "id": "s-12",
+        "text": "kanhê                      34.      mut                56.       tàm"
+      },
+      {
+        "id": "s-13",
+        "text": "katõk                      35.      myt                57.       te"
+      },
+      {
+        "id": "s-14",
+        "text": "kẽn                        36.      nã                 58.       tẽ (sg), mõ (pl)"
+      },
+      {
+        "id": "s-15",
+        "text": "kôp                        37.      ngà                59.       tep"
+      },
+      {
+        "id": "s-16",
+        "text": "kra                        38.      ngô                60.       tõ"
+      },
+      {
+        "id": "s-17",
+        "text": "krã                        39.      ngrà               61.       tu"
+      },
+      {
+        "id": "s-18",
+        "text": "kre                        40.      ngre               62.       tu ≈ tik"
+      },
+      {
+        "id": "s-19",
+        "text": "krẽ                        41.      ngrwa pu           63.       twỳm"
+      },
+      {
+        "id": "s-20",
+        "text": "krẽ (sg), ku (pl)          42.      ngryk              64.       wakõ"
+      }
+    ],
+    "targetItems": [
+      {
+        "id": "t-1",
+        "label": "A",
+        "text": "a           cough                         CC.   té        raw"
+      },
+      {
+        "id": "t-2",
+        "label": "B",
+        "text": "a hã        yousg                         DD.   tebe      ﬁsh"
+      },
+      {
+        "id": "t-3",
+        "label": "C",
+        "text": "bâ          achiote                       EE.   to        eye"
+      },
+      {
+        "id": "t-4",
+        "label": "D",
+        "text": "bâdâ        sun                           FF.   u         water"
+      },
+      {
+        "id": "t-5",
+        "label": "E",
+        "text": "budu        neck                          GG.   ubu       ﬂy (insect); to wrap"
+      },
+      {
+        "id": "t-6",
+        "label": "F",
+        "text": "buru        ﬁeld                          HH.   uhâdâ tapir"
+      },
+      {
+        "id": "t-7",
+        "label": "G",
+        "text": "du (sg), ’wapé (du), ’wasa (pl)           II.   upi       to touch"
+      },
+      {
+        "id": "t-8",
+        "label": "H",
+        "text": "du ∼ di     belly                         KK.   uzé       stench"
+      },
+      {
+        "id": "t-9",
+        "label": "I",
+        "text": "ẽne         stone                         LL.   wa        fat, grease"
+      },
+      {
+        "id": "t-10",
+        "label": "J",
+        "text": "hâ          angry; men’s house; cold;     MM.   wa hã I"
+      },
+      {
+        "id": "t-11",
+        "label": "K",
+        "text": "hâdâ        piece of metal                OO.   wada      beak"
+      },
+      {
+        "id": "t-12",
+        "label": "L",
+        "text": "ma          greater rhea / to(wards), for PP.   wano      to explode, to burst"
+      },
+      {
+        "id": "t-13",
+        "label": "N",
+        "text": "mi          wood (material)               SS.   wa’õ      coati"
+      },
+      {
+        "id": "t-14",
+        "label": "P",
+        "text": "mra         hungry                        VV.   wĩ (sg), pã (du), simro (pl)"
+      },
+      {
+        "id": "t-15",
+        "label": "R",
+        "text": "na          mother                        WW.   zasi      nest"
+      },
+      {
+        "id": "t-16",
+        "label": "S",
+        "text": "nhi         meat                          XX.   zé        pain/to hurt; bitter"
+      },
+      {
+        "id": "t-17",
+        "label": "T",
+        "text": "nhorõwa home                              YY.   zu        powder/ﬂour"
+      },
+      {
+        "id": "t-18",
+        "label": "U",
+        "text": "nho’udu chest (of a man)                  ZZ.   ’ra       son/daughter"
+      },
+      {
+        "id": "t-19",
+        "label": "V",
+        "text": "no          brother                       AAA. ’rã        head"
+      },
+      {
+        "id": "t-20",
+        "label": "W",
+        "text": "pa          liver                         BBB.  ’re       to plant; egg"
+      },
+      {
+        "id": "t-21",
+        "label": "X",
+        "text": "para        foot                          CCC. ’ré        dry"
+      },
+      {
+        "id": "t-22",
+        "label": "Y",
+        "text": "po          ﬂat and wide                  DDD. ’rẽ        parakeet"
+      }
+    ]
+  },
+  "tasks": [
+    {
+      "id": "t1",
+      "label": "1",
+      "prompt": "Match the questions and the answers. A     B C D E F G H I J K                        L   M   N    O   P   Q   R   S   T"
+    },
+    {
+      "id": "t2",
+      "label": "2",
+      "prompt": "Translate as many sentences as you can into English. In order to make your task easier, here are some words in Krĩkatí (c = qu = k): Krĩkatí                                            ẽhmpa        liver caj           kind of basket                        ẽhmpej       good caprẽehre     sad                                   ẽhmpoht      neck caxiire       little star                           ẽhnto        eye caxỳt jẽeh    cotton                                ẽh’quẽhn     to like"
+    },
+    {
+      "id": "t3",
+      "label": "c",
+      "prompt": "Translate into English: Mẽbêngôkre                                      Krĩkatí"
+    },
+    {
+      "id": "t4",
+      "label": "1",
+      "prompt": "Nhỹm ne kukôj pa?                            6. cohhyh"
+    },
+    {
+      "id": "t5",
+      "label": "2",
+      "prompt": "Nhỹm ne ngôkõn rẽ?                           7. cupre"
+    },
+    {
+      "id": "t6",
+      "label": "3",
+      "prompt": "Aje kukôj bĩn kêt rã’ã.                      8. pohr"
+    },
+    {
+      "id": "t7",
+      "label": "4",
+      "prompt": "Djãm arỳm ne aprõ kadjàt kre?                9. xy"
+    },
+    {
+      "id": "t8",
+      "label": "5",
+      "prompt": "Wakõ ne krwỳdy kêt, krẽ ne krwỳdy."
+    },
+    {
+      "id": "t9",
+      "label": "d",
+      "prompt": "Translate into Xavante: Krĩkatí"
+    },
+    {
+      "id": "t10",
+      "label": "10",
+      "prompt": "ẽh’tyhc dead"
+    },
+    {
+      "id": "t11",
+      "label": "11",
+      "prompt": "ẽhncuu louse ! △    Mẽbêngôkre belongs to the Northern group of the Jê branch. It is spoken by approx. 10,000 people of the Kayapó and Xikrín ethnic groups in the states of Pará and Mato Grosso, Brazil. Krĩkatí, a variety of the Timbira macro-language, also belongs to the Northern group of the Jê branch. It is spoken by approx. 1,000 people in the state of Maranhão, Brazil. Xavante belongs to the Central group of the Jê branch. It is spoken by approx. 15,000"
+    }
+  ],
+  "pdf_url": "https://olimpicos.net/files/iol/IOL_2018_Q6.pdf",
+  "solution_pdf_url": "https://olimpicos.net/files/iol/IOL_2018_S6.pdf"
+}

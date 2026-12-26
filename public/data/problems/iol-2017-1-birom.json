@@ -1,0 +1,67 @@
+{
+  "id": "iol-2017-1-birom",
+  "title": "Birom",
+  "olympiad": "IOL",
+  "year": 2017,
+  "language": "Birom",
+  "type": "numerals",
+  "difficulty": "Olympiad",
+  "source_url": "https://olimpicos.net/iol/#2017",
+  "round": "Individual Contest",
+  "problem_number": "1",
+  "intro": "Problem 1 (20 points). Here are some arithmetic equalities in Birom:\n\nAll numbers in this problem are greater than 0 and less than 125.",
+  "corpus": {
+    "kind": "equations",
+    "entries": [
+      {
+        "id": "n-1",
+        "expression": "1. tùŋūn2 + tàt + nààs = bākūrū bībā ná vɛ̀ rwīīt"
+      },
+      {
+        "id": "n-2",
+        "expression": "3. tàāmà2 + ʃāātàt + gwīnìŋ = bākūrū bīnāās ná vɛ̀ ʃāāgwīnìŋ"
+      },
+      {
+        "id": "n-3",
+        "expression": "5. rwīīt2 + bà + tùŋūn = bākūrū bītūŋūn ná vɛ̀ ʃāāgwīnìŋ"
+      },
+      {
+        "id": "n-4",
+        "expression": "7. ʃāātàt2 + nààs + tàt = bākūrū bītāāmà ná vɛ̀ nààs"
+      },
+      {
+        "id": "n-5",
+        "expression": "9. kūrū ná vɛ̀ nààs + kūrū ná vɛ̀ ʃāātàt = kūrū ná vɛ̀ tìīmìn + bà + kūrū ná vɛ̀ tùŋūn"
+      }
+    ]
+  },
+  "tasks": [
+    {
+      "id": "t1",
+      "label": "a",
+      "prompt": "Write the equalities (1–9) in numerals."
+    },
+    {
+      "id": "t2",
+      "label": "b",
+      "prompt": "Write the numbers bākūrū bītāt, ʃāāgwīnìŋ, kūrū and the equalities (A) and (B) in numerals."
+    },
+    {
+      "id": "t3",
+      "label": "A",
+      "prompt": "bākūrū ʃāābītāt − tàt − kūrū ná gwɛ̄ gwīnìŋ = bākūrū bītāāmà ná vɛ̀ rwīīt"
+    },
+    {
+      "id": "t4",
+      "label": "B",
+      "prompt": "bākūrū bīnāās ná gwɛ̄ gwīnìŋ − kūrū ná vɛ̀ bà − kūrū ná vɛ̀ tàt = kūrū ná vɛ̀ rwīīt"
+    },
+    {
+      "id": "t5",
+      "label": "c",
+      "prompt": "Write out in Birom: 6, 22, 97, 120. △ !      Birom belongs to the Plateau group of the Benue-Congo branch of the Atlantic-Congo family. It is spoken by approx. 1,000,000 people in Nigeria. ɛ is a vowel. ŋ and ʃ are consonants. The doubling of a vowel denotes length. The marks ˊ, ˉ and ˋ indicate high, middle, and low tone, respectively. ak = |a × a ×{z· · · × a}; a1 = a.                                      —Milena Veneva"
+    }
+  ],
+  "pdf_url": "https://olimpicos.net/files/iol/IOL_2017_Q1-5.pdf",
+  "solution_pdf_url": "https://olimpicos.net/files/iol/IOL_2017_S1-5.pdf"
+}

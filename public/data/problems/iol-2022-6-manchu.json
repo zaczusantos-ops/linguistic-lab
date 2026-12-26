@@ -1,0 +1,341 @@
+{
+  "id": "iol-2022-6-manchu",
+  "title": "Manchu",
+  "olympiad": "IOL",
+  "year": 2022,
+  "language": "Manchu",
+  "type": "kibuzi",
+  "difficulty": "Olympiad",
+  "source_url": "https://olimpicos.net/iol/#2022",
+  "round": "Team Contest",
+  "problem_number": "6",
+  "intro": "Castletown (Isle of Man), 25–29 July 2022 Answer sheet\n\nTeam:\n\n(a)   30     31     32    33    34       35    36   37    38    39    40    41\n\n42     43     44    45    46       47    48   49    50    51    52    53\n\n(d)   66     67     68    69    70       71    72   73    74    75    76    77\n\n78     79     80    81    82       83    84   85    86    87    88    89\n\n(g)   100   101     102   103   104     105   106   107   108   109   110   111\n\nᡥᠣᠨ ᠣᡥᠣᠨ ᠠ ᡳᠶᠠ ᡠᠨᠴᡝ Ch’ŏngŏ Nogŏltae is a 17th-century Manchu textbook published by the Chosŏn dynasty govern-\n\nment of Korea. It features fictional dialogues between a Korean merchant Kim and a Chinese\n\nᡴᠠᡳ             ᠰᡳ ᡳ ᡨᠠᠴᡳᡥᠠ                 ᡠ         ᠠ ᡳᠶᠠ ᠣᡥᠣ                        ᠮᡳ ᡳ ᡨᠠᠴᡳᡥᠠ",
+  "corpus": {
+    "sourceLabel": "Manchu",
+    "targetLabel": "Translations (Scrambled)",
+    "sourceItems": [
+      {
+        "id": "s-1",
+        "text": "afaha alban de kiceme yabufi hergen baharangge udu labdu bicibe baharakūngge inu bi"
+      },
+      {
+        "id": "s-2",
+        "text": "aika duleke aniya adali elgiyen bargiyaha bici gemu jeterengge bufi ulebumbihe"
+      },
+      {
+        "id": "s-3",
+        "text": "amba age sain menggun be bucina ere menggun umesi juken adarame baitalambi"
+      },
+      {
+        "id": "s-4",
+        "text": "be morin be tataha boode ulebume genembi si bithe araha manggi mini tataha boode benju"
+      },
+      {
+        "id": "s-5",
+        "text": "bi inu donjici ere aniya ubade usin jeku be asuru bargiyahakū sembi"
+      },
+      {
+        "id": "s-6",
+        "text": "bi sinde fulu inu burakū komso inu burakū sunja yan oci uthai tob seme teherere hūda"
+      },
+      {
+        "id": "s-7",
+        "text": "booi jasigan tumen yan i aisin salimbi"
+      },
+      {
+        "id": "s-8",
+        "text": "coko hūlaha manggi ilifi uthai yabuki"
+      },
+      {
+        "id": "s-9",
+        "text": "ere honin de enteke mangga hūda be gaiki seci funiyehe sain honin be udu hūda de uncambi"
+      },
+      {
+        "id": "s-10",
+        "text": "gemun hecen i jetere jaka hajio elgiyūn"
+      },
+      {
+        "id": "s-11",
+        "text": "gucuse ilicina coko ilanggeri hūlafi abka gereme hamika"
+      },
+      {
+        "id": "s-12",
+        "text": "jakūn fun menggun de emu hiyase šanyan bele sunja fun menggun de emu hiyase je bele"
+      },
+      {
+        "id": "s-13",
+        "text": "juwe fun menggun de emu ginggin honin yali bumbi sere"
+      },
+      {
+        "id": "s-14",
+        "text": "muse tubade dedume yoki aikabade duleme geneci cargi orin ba i sidende niyalma boo akū"
+      },
+      {
+        "id": "s-15",
+        "text": "niyengniyeri yacin sijigiyan šanyan ceri dorgi etuku be etumbi"
+      },
+      {
+        "id": "s-16",
+        "text": "orho turi gemu bi turi oci sahaliyan turi orho oci jeku orho"
+      },
+      {
+        "id": "s-17",
+        "text": "orho turi haji ba oci ilan duin jiha menggun be baitalambi"
+      },
+      {
+        "id": "s-18",
+        "text": "sain sirgei araha boro genggiyen bocoi suje boro ninggude aisin dingse hadafi etumbi"
+      },
+      {
+        "id": "s-19",
+        "text": "si tere kubun be da bade udu hūda de udafi wang ging de genefi udu hūda de uncambi"
+      },
+      {
+        "id": "s-20",
+        "text": "si uttu balai gaire naka bi udu hūdašara niyalma waka ocibe ere suje hūda be gemu sambi"
+      },
+      {
+        "id": "s-21",
+        "text": "sini ere geren morin ihan dobori dari jetere orho turi uheri udu jiha baibumbi"
+      },
+      {
+        "id": "s-22",
+        "text": "suweni geren šusai dorgi de nikan i niyalma udu coohiyan i niyalma udu"
+      },
+      {
+        "id": "s-23",
+        "text": "ubaci gemun hecen de isinarangge amba muru sunja tanggū ba funcembi"
+      },
+      {
+        "id": "s-24",
+        "text": "uncara niyalma majige eberembu udara niyalma jai sunja yan be nonggime bu"
+      }
+    ],
+    "targetItems": [
+      {
+        "id": "t-1",
+        "label": "A",
+        "text": "Among your(pl) many classmates, how many are Chinese and how many are Korean?"
+      },
+      {
+        "id": "t-2",
+        "label": "B",
+        "text": "Are things to eat scarce or abundant at the imperial palace?"
+      },
+      {
+        "id": "t-3",
+        "label": "C",
+        "text": "For eight fen of silver [they give] one dou of white rice; for five fen of silver [they give]"
+      },
+      {
+        "id": "t-4",
+        "label": "D",
+        "text": "It is said that for two fen of silver [they] give one jin of lamb meat."
+      },
+      {
+        "id": "t-5",
+        "label": "E",
+        "text": "Let us go there to sleep. If [we] pass [there], over there are no people or houses in a span"
+      },
+      {
+        "id": "t-6",
+        "label": "F",
+        "text": "Roughly five hundred li are left to arrive at the imperial palace from here."
+      },
+      {
+        "id": "t-7",
+        "label": "G",
+        "text": "How many qian in total are spent on straw and beans for these many horses and cattle of"
+      },
+      {
+        "id": "t-8",
+        "label": "H",
+        "text": "If one is in a place where straw and beans are scarce, one spends three to four qian of"
+      },
+      {
+        "id": "t-9",
+        "label": "I",
+        "text": "At what price do yousg buy that cotton at the place of origin and [then] at what price do"
+      },
+      {
+        "id": "t-10",
+        "label": "J",
+        "text": "There are both straw and beans — the beans are black beans and the straw is straw from"
+      },
+      {
+        "id": "t-11",
+        "label": "K",
+        "text": "Let us wake up and immediately leave after the cock crows."
+      },
+      {
+        "id": "t-12",
+        "label": "L",
+        "text": "If [we] had harvested abundantly like last year, [we] would have given [you] all something"
+      },
+      {
+        "id": "t-13",
+        "label": "M",
+        "text": "I also heard that, this year, field crops were not much harvested here."
+      },
+      {
+        "id": "t-14",
+        "label": "N",
+        "text": "Friends, could you wake up? The cock has crowed three times and the sky has almost"
+      },
+      {
+        "id": "t-15",
+        "label": "O",
+        "text": "Mister, could you give [me] good silver? This silver is very flat — how would [I] use it?"
+      },
+      {
+        "id": "t-16",
+        "label": "P",
+        "text": "A letter from home is worth ten thousand liang of gold."
+      },
+      {
+        "id": "t-17",
+        "label": "Q",
+        "text": "Seller, reduce [the price] a bit. Buyer, again add five liang [of silver] and give."
+      },
+      {
+        "id": "t-18",
+        "label": "R",
+        "text": "If [you] wish to be paid such an expensive price for this sheep, at what price do [you] sell"
+      },
+      {
+        "id": "t-19",
+        "label": "S",
+        "text": "You, stop trying to be paid arbitrarily like this. Even though I am not a broker, I know all"
+      },
+      {
+        "id": "t-20",
+        "label": "T",
+        "text": "I will neither give more nor give less to you. Five liang [of silver] is exactly the right"
+      },
+      {
+        "id": "t-21",
+        "label": "U",
+        "text": "We will go to feed the horses at the inn. After yousg write the document, send [it] to my"
+      },
+      {
+        "id": "t-22",
+        "label": "V",
+        "text": "Even though those who go to work at the assigned jobs and get [government] positions are"
+      },
+      {
+        "id": "t-23",
+        "label": "W",
+        "text": "[We] wear blue long-sleeved garments and white gauze inner garments in spring."
+      },
+      {
+        "id": "t-24",
+        "label": "X",
+        "text": "Hats made of good threads and light-coloured silk hats—[we] rivet gold brooches on top and"
+      }
+    ]
+  },
+  "tasks": [
+    {
+      "id": "t1",
+      "label": "a",
+      "prompt": "Determine the correct correspondences."
+    },
+    {
+      "id": "t2",
+      "label": "b",
+      "prompt": "Here are some Manchu sentences from a fictional maths textbook featuring conversion of units of measurement and basic operations (+, −, ×). Translate into English:"
+    },
+    {
+      "id": "t3",
+      "label": "54",
+      "prompt": "ilan minggan ninggun tanggū jušuru,         56. ilan tanggū nadanju duin ginggin de juwe ba, ishunde teherebumbi                   jakūn tanggū dehu juwe ginggin be"
+    },
+    {
+      "id": "t4",
+      "label": "55",
+      "prompt": "orin hule i dorgici emu hule ilan moro          nonggici, bahara ton udu hiyase be ekiyebuci, juwan jakūn hule      57. ninju duin fun be tofohon de kamcime uyun hiyase nadan moro hiyase                  bodoci, uyun yan ninggun jiha be funcembi                                       bahambi"
+    },
+    {
+      "id": "t5",
+      "label": "c",
+      "prompt": "Write in the Manchu script:"
+    },
+    {
+      "id": "t6",
+      "label": "58",
+      "prompt": "manju hergen ‘Manchu script’                62. tanggūt tacikū ‘Tangut school’"
+    },
+    {
+      "id": "t7",
+      "label": "59",
+      "prompt": "monggo tala ‘Mongolian steppe’              63. tiyan ju gurun ‘India’"
+    },
+    {
+      "id": "t8",
+      "label": "60",
+      "prompt": "tumen ula    ‘Tumen river’                  64. huhu hoton     ‘Hohhot’ (city)"
+    },
+    {
+      "id": "t9",
+      "label": "61",
+      "prompt": "i i niyalma  ‘Yi people’                    65. cicihar hoton ‘Qiqihar’ (city) Nineteenth International Linguistics Olympiad (2022)                                                                                 5 Team Contest Problem Part II (25 points) The Imperially Commissioned Mirror of the Manchu Language is an 18th-century monolingual Manchu dictionary published by the Qing emperor Kangxi. Here are some entries from the dictionary:"
+    },
+    {
+      "id": "t10",
+      "label": "66",
+      "prompt": "abka . . . . . . . . . . . . . umesi den tumen jaka be elbehengge be, abka sembi."
+    },
+    {
+      "id": "t11",
+      "label": "67",
+      "prompt": "alin . . . . . . . . . . . . . . den amba ningge be, alin sembi."
+    },
+    {
+      "id": "t12",
+      "label": "68",
+      "prompt": "amargi . . . . . . . . . . hadaha usiha bisire ergi be, amargi sembi."
+    },
+    {
+      "id": "t13",
+      "label": "69",
+      "prompt": "arašan aga . . . . . erin de acabume agaha aga be, arašan aga sembi."
+    },
+    {
+      "id": "t14",
+      "label": "70",
+      "prompt": "bolori . . . . . . . . . . . . nadan biya jakūn biya uyun biya tumen jaka bargiyara be, bolori sembi."
+    },
+    {
+      "id": "t15",
+      "label": "71",
+      "prompt": "cecike . . . . . . . . . . . . yaya ajige gasha be, cecike sembi."
+    },
+    {
+      "id": "t16",
+      "label": "72",
+      "prompt": "dosimbi . . . . . . . . . bata be gidame julesi genere be, dosimbi sembi."
+    },
+    {
+      "id": "t17",
+      "label": "73",
+      "prompt": "edun . . . . . . . . . . . . . abka na i sukdun selgiyebume dara be, edun sembi."
+    },
+    {
+      "id": "t18",
+      "label": "74",
+      "prompt": "elden . . . . . . . . . . . . šun biya usiha tuwai genggiyen yasa de fosoro be, elden sembi."
+    },
+    {
+      "id": "t19",
+      "label": "75",
+      "prompt": "ergen . . . . . . . . . . . . beye i da sukdun be, ergen sembi."
+    },
+    {
+      "id": "t20",
+      "label": "76",
+      "prompt": "gasha . . . . . . . . . . . . juwe bethe dethe funggala bisirengge be, gasha sembi."
+    }
+  ],
+  "pdf_url": "https://olimpicos.net/files/iol/IOL_2022_Q6.pdf",
+  "solution_pdf_url": "https://olimpicos.net/files/iol/IOL_2022_S6.pdf"
+}

@@ -1,0 +1,66 @@
+{
+  "id": "naclo-2016-round-201-7-signs-from-above",
+  "title": "Signs from Above",
+  "olympiad": "NACLO",
+  "year": 2016,
+  "language": "Cistercian Sign",
+  "type": "kibuzi",
+  "difficulty": "Intermediate",
+  "source_url": "https://olimpicos.net/naclo/#2016",
+  "round": "Problems",
+  "problem_number": "7",
+  "intro": "The Cistercians are an order of Christian monks still active today, who, for reasons including vows of silence, have developed rudimentary sign languages. Below are several words in the Cistercian Sign Language (each group of signs below is1 one word - each individual sign is labeled with a number) in arbitrary order, and their translations in English. The particular variety of Cistercian sign language represented here is that of a monastery in the U.S.; signs in other communities may vary from those presented here. G1. Determine the correct correspondences. For each part, write the capital letter corresponding to a Cis- tercian Sign Language word. a.              b.                c.              d.               e.               f.        g.           h. i.              j.               k.               l.             m.               n.         o.           p. q.               r.               s.              t.              u.               v.         w. G2. Translate the following into Cistercian Sign Language (for each word, the answer will be a single sign.",
+  "corpus": {
+    "sourceLabel": "Cistercian Sign",
+    "targetLabel": "Translations (Scrambled)",
+    "sourceItems": [
+      {
+        "id": "s-1",
+        "text": "(D)"
+      },
+      {
+        "id": "s-2",
+        "text": "h. Christmas4"
+      },
+      {
+        "id": "s-3",
+        "text": "a."
+      },
+      {
+        "id": "s-4",
+        "text": "c."
+      }
+    ],
+    "targetItems": [
+      {
+        "id": "t-1",
+        "label": "A",
+        "text": "(E)"
+      },
+      {
+        "id": "t-2",
+        "label": "B",
+        "text": "p. Italy"
+      },
+      {
+        "id": "t-3",
+        "label": "C",
+        "text": "b."
+      },
+      {
+        "id": "t-4",
+        "label": "D",
+        "text": "d."
+      }
+    ]
+  },
+  "tasks": [
+    {
+      "id": "t1",
+      "label": "1",
+      "prompt": "Solve the tasks in the Official Problem PDF and record your rules and translations here."
+    }
+  ],
+  "pdf_url": "https://olimpicos.net/files/naclo/NACLO_2016_1_Q7.pdf",
+  "solution_pdf_url": "https://olimpicos.net/files/naclo/NACLO_2016_1_S7.pdf"
+}

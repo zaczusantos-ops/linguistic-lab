@@ -1,0 +1,128 @@
+{
+  "id": "iol-2019-1-yonggom",
+  "title": "Yonggom",
+  "olympiad": "IOL",
+  "year": 2019,
+  "language": "Yonggom",
+  "type": "rosetta",
+  "difficulty": "Olympiad",
+  "source_url": "https://olimpicos.net/iol/#2019",
+  "round": "Individual Contest",
+  "problem_number": "1",
+  "intro": "Problem 1 (20 points). Here are some sentences in Yonggom and their English transla- tions: awon ye weng wengambaraneen.",
+  "corpus": {
+    "sourceLabel": "Yonggom",
+    "targetLabel": "English / Gloss",
+    "entries": [
+      {
+        "id": "r-1",
+        "source": "2. Wingkeewa yeediriin.",
+        "target": "You(sg) sing and I get up."
+      },
+      {
+        "id": "r-2",
+        "source": "3. Ambib wedmoona awon baan.",
+        "target": "He saw the house and I took the pig."
+      },
+      {
+        "id": "r-3",
+        "source": "4. Yeederenu om banuun.",
+        "target": "She will get up and will take the bread."
+      },
+      {
+        "id": "r-4",
+        "source": "5. Wenenub wingkanuub.",
+        "target": "We will go away and will sing."
+      },
+      {
+        "id": "r-5",
+        "source": "6. Oma oka aniib.",
+        "target": "They eat the bread and drink the water."
+      },
+      {
+        "id": "r-6",
+        "source": "8. Ok anaana oon wedmeen.",
+        "target": "I drank the water and she saw the ﬁsh."
+      },
+      {
+        "id": "r-7",
+        "source": "9. Yeederenib miniib.",
+        "target": "They get up and come."
+      },
+      {
+        "id": "r-8",
+        "source": "10. Wingkenu wunuun.",
+        "target": "She sings and goes away."
+      },
+      {
+        "id": "r-9",
+        "source": "11. Om bene aneen.",
+        "target": "He takes the bread and eats it."
+      }
+    ]
+  },
+  "tasks": [
+    {
+      "id": "t1",
+      "label": "a",
+      "prompt": "Translate into English:"
+    },
+    {
+      "id": "t2",
+      "label": "12",
+      "prompt": "Om benu aneen."
+    },
+    {
+      "id": "t3",
+      "label": "13",
+      "prompt": "Munuuna wunuub."
+    },
+    {
+      "id": "t4",
+      "label": "14",
+      "prompt": "Wingkiiwa wengamburuun."
+    },
+    {
+      "id": "t5",
+      "label": "15",
+      "prompt": "Anon ye weng wengamberenib yeedaraniib."
+    },
+    {
+      "id": "t6",
+      "label": "16",
+      "prompt": "Oon wedmaniina karub wedmaneeb."
+    },
+    {
+      "id": "t7",
+      "label": "17",
+      "prompt": "Ok wedmeena aniin."
+    },
+    {
+      "id": "t8",
+      "label": "b",
+      "prompt": "Translate into Yonggom:"
+    },
+    {
+      "id": "t9",
+      "label": "18",
+      "prompt": "We will go away and they will come."
+    },
+    {
+      "id": "t10",
+      "label": "19",
+      "prompt": "I take the pig and he takes the ﬁsh."
+    },
+    {
+      "id": "t11",
+      "label": "20",
+      "prompt": "He saw the water and the house and heard the dog."
+    },
+    {
+      "id": "t12",
+      "label": "21",
+      "prompt": "You(sg) eat the bread and sing. △ !   Yonggom belongs to the Ok group of the Trans-New Guinea family. It is spoken by approx. 6,000 people in Papua New Guinea.                        —Ivan Derzhanski Individual Contest Problems"
+    }
+  ],
+  "pdf_url": "https://olimpicos.net/files/iol/IOL_2019_Q1-5.pdf",
+  "solution_pdf_url": "https://olimpicos.net/files/iol/IOL_2019_S1-5.pdf"
+}

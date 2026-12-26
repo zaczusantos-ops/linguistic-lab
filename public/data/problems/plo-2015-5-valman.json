@@ -1,0 +1,53 @@
+{
+  "id": "plo-2015-5-valman",
+  "title": "Valman",
+  "olympiad": "PLO",
+  "year": 2015,
+  "language": "Valman",
+  "type": "rosetta",
+  "difficulty": "Foundation",
+  "source_url": "https://olimpicos.net/plo/#2015",
+  "round": "Junior",
+  "problem_number": "5",
+  "intro": "Problem #2: Valman (15 marks) The English conjunction and is translated into the Valman language differently depending on the words it connects. Consider some English phrases, and the corresponding forms of the conjunction and which will appear in the Valman translations of these phrases:\n\nlanguage of the Torricelli Assignment: Predict the form of the conjunction and in Valman translations of the following English phrases? Explain your solution. the chieftain and you, the guest and the hosts, your neighbours and I, you and the guests’ wives, my brother and the chieftain, me and the chieftains, grandmother and my wife - P. Arkadiev",
+  "corpus": {
+    "sourceLabel": "Valman",
+    "targetLabel": "English / Gloss",
+    "entries": [
+      {
+        "id": "r-1",
+        "source": "me and you",
+        "target": "mcha"
+      },
+      {
+        "id": "r-2",
+        "source": "you and the chieftain",
+        "target": "nan"
+      },
+      {
+        "id": "r-3",
+        "source": "you and your neighbours",
+        "target": "nay"
+      },
+      {
+        "id": "r-4",
+        "source": "my wife and the guests",
+        "target": "way"
+      },
+      {
+        "id": "r-5",
+        "source": "my brothers and the chieftain’s mother",
+        "target": "ya"
+      }
+    ]
+  },
+  "tasks": [
+    {
+      "id": "t1",
+      "label": "1",
+      "prompt": "Solve the tasks in the Official Problem PDF and record your rules and translations here."
+    }
+  ],
+  "pdf_url": "https://olimpicos.net/files/plo/PLO_2015_Q5.pdf",
+  "solution_pdf_url": "https://olimpicos.net/files/plo/PLO_2015_S5.pdf"
+}

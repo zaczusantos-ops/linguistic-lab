@@ -1,0 +1,113 @@
+{
+  "id": "uklo-2025-round-202-2-sakata",
+  "title": "Sakata",
+  "olympiad": "UKLO",
+  "year": 2025,
+  "language": "Sakata",
+  "type": "rosetta",
+  "difficulty": "Intermediate",
+  "source_url": "https://olimpicos.net/uklo/#2025",
+  "round": "Problems",
+  "problem_number": "2",
+  "intro": "Problem 2. Sakata (20 marks) Sakata (also known as Kisakata) is a Bantu language spoken by several thousand people in the Democratic Republic of Congo. It consists of several quite distinct dialects; this problem features the dialect spoken in the village of Bosobe in the 1980s. Below are some Sakata sentences, with their English translations. Note that ə and ü are both vowels.\n\nQ 2.3 Explain your solution.",
+  "corpus": {
+    "sourceLabel": "Sakata",
+    "targetLabel": "English / Gloss",
+    "entries": [
+      {
+        "id": "r-1",
+        "source": "Banka balülü bamwi bebil benini.",
+        "target": "The good women saw the big fields."
+      },
+      {
+        "id": "r-2",
+        "source": "Banjir babibə badzo ibat lelülü.",
+        "target": "The bad men killed the good duck."
+      },
+      {
+        "id": "r-3",
+        "source": "Keto ketita kejo ntaw ne banjir.",
+        "target": "The long snake heard the men’s goat."
+      },
+      {
+        "id": "r-4",
+        "source": "Mabat masinxunə ola mokan mo munjir.",
+        "target": "The ducks wanted to eat the man’s book."
+      },
+      {
+        "id": "r-5",
+        "source": "Mva nekikə ne banka nejao otang.",
+        "target": "The women’s little dog learnt to read."
+      },
+      {
+        "id": "r-6",
+        "source": "Nə ala ipe le ibat lenini?",
+        "target": "Who ate the big duck’s wing?"
+      },
+      {
+        "id": "r-7",
+        "source": "Munkar nejo nko ne bang.",
+        "target": "The woman heard the children’s chicken."
+      },
+      {
+        "id": "r-8",
+        "source": "Nko ibibə ila ncher i bang.",
+        "target": "The bad chickens ate the children’s peanuts."
+      },
+      {
+        "id": "r-9",
+        "source": "Bande bachunga ntaw ilülü.",
+        "target": "The white men bought the good goats."
+      },
+      {
+        "id": "r-10",
+        "source": "Ntaw i banka ikwi o kebil ke munde.",
+        "target": "The women’s goats went to the white man’s field."
+      },
+      {
+        "id": "r-11",
+        "source": "Nə amwi bena be bande?",
+        "target": "Who saw the white men’s things?"
+      },
+      {
+        "id": "r-12",
+        "source": "Ngombe nekikə nemwi lecher lenini.",
+        "target": "The little cow saw the big peanut."
+      },
+      {
+        "id": "r-13",
+        "source": "Q 2.1 Translate into English:",
+        "target": "Q 2.2 Translate into Sakata:"
+      },
+      {
+        "id": "r-14",
+        "source": "13. Mva imwi ntaw nebibə.",
+        "target": "17. The cows heard the big dogs."
+      },
+      {
+        "id": "r-15",
+        "source": "14. Bang basinxunə ochunga ngombe nenini.",
+        "target": "18. The white man learnt to eat wings."
+      },
+      {
+        "id": "r-16",
+        "source": "15. Munjir nekikə netang mekan melülü.",
+        "target": "19. Who bought the children’s little thing?"
+      },
+      {
+        "id": "r-17",
+        "source": "16. Nə adzo beto be munkar?",
+        "target": "20. The snakes of the field read the big books."
+      }
+    ]
+  },
+  "tasks": [
+    {
+      "id": "t1",
+      "label": "1",
+      "prompt": "Solve the tasks in the Official Problem PDF and record your rules and translations here."
+    }
+  ],
+  "pdf_url": "https://olimpicos.net/files/uklo/UKLO_2025_2_Q2.pdf",
+  "solution_pdf_url": "https://olimpicos.net/files/uklo/UKLO_2025_2_S2.pdf"
+}

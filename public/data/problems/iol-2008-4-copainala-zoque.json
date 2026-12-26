@@ -1,0 +1,203 @@
+{
+  "id": "iol-2008-4-copainala-zoque",
+  "title": "Copainalá Zoque",
+  "olympiad": "IOL",
+  "year": 2008,
+  "language": "Copainalá Zoque",
+  "type": "rosetta",
+  "difficulty": "Olympiad",
+  "source_url": "https://olimpicos.net/iol/#2008",
+  "round": "Individual Contest",
+  "problem_number": "4",
+  "intro": "A sanctuary is the principal, most sacred part of a church.                    —Ksenia Gilyarova\n\nProblem #4 (20 points). The following are words in Copainalá Zoque and their English translations:",
+  "corpus": {
+    "sourceLabel": "Copainalá Zoque",
+    "targetLabel": "English / Gloss",
+    "entries": [
+      {
+        "id": "r-1",
+        "source": "mis nakpatpit",
+        "target": "with your cactus"
+      },
+      {
+        "id": "r-2",
+        "source": "k2m2NdaPm",
+        "target": "shadows"
+      },
+      {
+        "id": "r-3",
+        "source": "nakpat",
+        "target": "a cactus"
+      },
+      {
+        "id": "r-4",
+        "source": "P2s ncapk2sm2šeh",
+        "target": "as if above my sky"
+      },
+      {
+        "id": "r-5",
+        "source": "mokpittih",
+        "target": "only with the corn"
+      },
+      {
+        "id": "r-6",
+        "source": "capšeh",
+        "target": "like a sky"
+      },
+      {
+        "id": "r-7",
+        "source": "pokskuy",
+        "target": "a chair"
+      },
+      {
+        "id": "r-8",
+        "source": "pahsunšehtaPmdih",
+        "target": "just like squashes"
+      },
+      {
+        "id": "r-9",
+        "source": "peroltih",
+        "target": "only a kettle"
+      },
+      {
+        "id": "r-10",
+        "source": "t2ckotoyatih",
+        "target": "only for the tooth"
+      },
+      {
+        "id": "r-11",
+        "source": "koc2ktaPm",
+        "target": "mountains"
+      },
+      {
+        "id": "r-12",
+        "source": "kumguky2sm2",
+        "target": "above the town"
+      },
+      {
+        "id": "r-13",
+        "source": "P2s Ngom",
+        "target": "my post"
+      },
+      {
+        "id": "r-14",
+        "source": "cakyotoya",
+        "target": "for the vine"
+      },
+      {
+        "id": "r-15",
+        "source": "k2m2Nbitšeh",
+        "target": "as if with the shadow"
+      },
+      {
+        "id": "r-16",
+        "source": "mis ncay",
+        "target": "your vine"
+      }
+    ]
+  },
+  "tasks": [
+    {
+      "id": "t1",
+      "label": "a",
+      "prompt": "Translate into English:                              (b) Translate into Copainalá Zoque: caky2sm2tih                                              for the chair k2m2Nšeh                                                with my kettle P2s mok                                                  just like a mountain mis nd2ctaPm                                             posts pahsunbit                                                above the shadows"
+    },
+    {
+      "id": "t2",
+      "label": "1",
+      "prompt": "Qingmivit takujaatit.                          Your dog saw you."
+    },
+    {
+      "id": "t3",
+      "label": "2",
+      "prompt": "Inuuhuktuup iluaqhaiji qukiqtanga.             The boy shot the doctor."
+    },
+    {
+      "id": "t4",
+      "label": "3",
+      "prompt": "Aanniqtutit.                                   You hurt yourself."
+    },
+    {
+      "id": "t5",
+      "label": "4",
+      "prompt": "Iluaqhaijiup aarqijaatit.                      The doctor cured you."
+    },
+    {
+      "id": "t6",
+      "label": "5",
+      "prompt": "Qingmiq iputujait.                             You speared the dog."
+    },
+    {
+      "id": "t7",
+      "label": "6",
+      "prompt": "Angatkuq iluaqhaijimik aarqisijuq.             The shaman cured a doctor."
+    },
+    {
+      "id": "t8",
+      "label": "7",
+      "prompt": "Nanuq qaijuq.                                  The polar bear came."
+    },
+    {
+      "id": "t9",
+      "label": "8",
+      "prompt": "Iluaqhaijivit inuuhuktuit aarqijanga.          Your doctor cured your boy."
+    },
+    {
+      "id": "t10",
+      "label": "9",
+      "prompt": "Angunahuktiup amaruq iputujanga.               The hunter speared the wolf."
+    },
+    {
+      "id": "t11",
+      "label": "10",
+      "prompt": "Qingmiup ilinniaqtitsijiit aanniqtanga.        The dog hurt your teacher."
+    },
+    {
+      "id": "t12",
+      "label": "11",
+      "prompt": "Ukiakhaqtutit.                                 You fell."
+    },
+    {
+      "id": "t13",
+      "label": "12",
+      "prompt": "Angunahukti nanurmik qukiqsijuq.               The hunter shot a polar bear."
+    },
+    {
+      "id": "t14",
+      "label": "a",
+      "prompt": "Translate into English:"
+    },
+    {
+      "id": "t15",
+      "label": "13",
+      "prompt": "Amaruup angatkuit takujanga."
+    },
+    {
+      "id": "t16",
+      "label": "14",
+      "prompt": "Nanuit inuuhukturmik aanniqsijuq."
+    },
+    {
+      "id": "t17",
+      "label": "15",
+      "prompt": "Angunahuktiit aarqijuq."
+    },
+    {
+      "id": "t18",
+      "label": "16",
+      "prompt": "Ilinniaqtitsiji qukiqtait."
+    },
+    {
+      "id": "t19",
+      "label": "17",
+      "prompt": "Qaijutit."
+    },
+    {
+      "id": "t20",
+      "label": "18",
+      "prompt": "Angunahuktimik aarqisijutit."
+    }
+  ],
+  "pdf_url": "https://olimpicos.net/files/iol/IOL_2008_Q1-5.pdf",
+  "solution_pdf_url": "https://olimpicos.net/files/iol/IOL_2008_S1-5.pdf"
+}

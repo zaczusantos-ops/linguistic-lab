@@ -1,6 +1,6 @@
 # Linguistic Lab
 
-**Linguistic Lab** is a static, 100% client-side interactive digital workbench for solving Linguistics Olympiad problems across **IOL, APLO, NACLO, UKLO, OnLing, HKLO, and OBL**.
+**Linguistic Lab** is a static, 100% client-side interactive digital workbench for solving Linguistics Olympiad problems across **IOL, APLO, NACLO, UKLO, OnLing, HKLO, PLO, and OBL**.
 
 Designed with an editorial *Paper & Ink* field-notebook aesthetic, it eliminates repetitive copying and rewriting: drag cards to pair scrambled translations, click between letters to slice morphemes, paint morphemes with automatic corpus-wide propagation, sort by word endings (reverse alphabetical order), annotate numeral cycles inline, and inspect character-level phonological diffs.
 
@@ -94,7 +94,7 @@ Individual problems live in `public/data/problems/<id>.json` and are indexed by 
 | --- | --- | --- |
 | `id` | `string` | Deterministic slug, e.g. `uklo-2021-swahili-verbs` |
 | `title` | `string` | Human-readable problem title |
-| `olympiad` | `string` | `UKLO` \| `NACLO` \| `IOL` \| `APLO` \| `OnLing` \| `HKLO` \| `OBL` |
+| `olympiad` | `string` | `UKLO` \| `NACLO` \| `IOL` \| `APLO` \| `OnLing` \| `HKLO` \| `PLO` \| `OBL` |
 | `year` | `number` | 4-digit competition year |
 | `language` | `string` | Target language name (UTF-8 supported) |
 | `type` | `string` | `rosetta` \| `kibuzi` \| `numerals` \| `phonology` |
@@ -152,7 +152,13 @@ Individual problems live in `public/data/problems/<id>.json` and are indexed by 
   pip install -r scripts/requirements.txt
   ```
 
-### Batch Examples
+### Syncing the Full `olimpicos.net/linguistics/` Archive (`scripts/sync_olimpicos.py`)
+To re-sync all 7 linguistics olympiads (`IOL`, `APLO`, `NACLO`, `UKLO`, `OnLing`, `HKLO`, `PLO`) directly from `https://olimpicos.net/linguistics/`:
+```bash
+python3 scripts/sync_olimpicos.py --workers 10
+```
+
+### Batch Examples (`scripts/ingest_olimpicos.py`)
 ```bash
 # Preview ingestion of a folder of .tex and .pdf files without writing
 python3 scripts/ingest_olimpicos.py --input ./downloads/olimpicos_iol/ --olympiad IOL --dry-run

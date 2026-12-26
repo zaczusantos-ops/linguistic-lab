@@ -1,0 +1,83 @@
+{
+  "id": "naclo-2020-round-201-5-breton-numbers",
+  "title": "Breton Numbers",
+  "olympiad": "NACLO",
+  "year": 2020,
+  "language": "Breton",
+  "type": "numerals",
+  "difficulty": "Intermediate",
+  "source_url": "https://olimpicos.net/naclo/#2020",
+  "round": "Problems",
+  "problem_number": "5",
+  "intro": "Breton is a language spoken by approximately 200,000 people in Brittany, France. Part of the Celtic family of the Indo-European languages, it is distantly related to English, as well as other European languages such as French and Russian. Below are some equations in Breton: E1. Fill in the gaps in the following equations. E2. As well as an interesting numbering system, Breton has an unusual method of forming the plurals of some nouns, which is partly connected to the numbering system. Here are three plural nouns in Breton: which of them means “(one person’s) eyes”? Circle the word. E3. An “irregular” number in the Breton system is triwec’h. It represents a number between 10 and 20. Which one? Number:",
+  "corpus": {
+    "kind": "equations",
+    "entries": [
+      {
+        "id": "n-1",
+        "expression": "trizek + daouzek = pemp warn ugent"
+      },
+      {
+        "id": "n-2",
+        "expression": "unan ha pevar-ugent ÷ nav = nav"
+      },
+      {
+        "id": "n-3",
+        "expression": "pevar ha tri-ugent − ugent = pevar ha daou-ugent"
+      },
+      {
+        "id": "n-4",
+        "expression": "seizh warn ugent + pevarzek = unan ha daou-ugent"
+      },
+      {
+        "id": "n-5",
+        "expression": "daou × seizh = pevarzek"
+      },
+      {
+        "id": "n-6",
+        "expression": "kant ÷ daou = hanter kant"
+      },
+      {
+        "id": "n-7",
+        "expression": "nav × c’hwec’h = pevar ha hanter kant"
+      },
+      {
+        "id": "n-8",
+        "expression": "c’hwec’h ha tri-ugent ÷ tri = daou warn ugent"
+      },
+      {
+        "id": "n-9",
+        "expression": "c’hwezek × c’hwec’h = c’hwezek ha pevar-ugent"
+      },
+      {
+        "id": "n-10",
+        "expression": "daouzek × pemp = tri-ugent"
+      },
+      {
+        "id": "n-11",
+        "expression": "a.   pevar-ugent ÷ pemp = _______________________________"
+      },
+      {
+        "id": "n-12",
+        "expression": "b.   pemp ha hanter kant − daouzek = _______________________________"
+      },
+      {
+        "id": "n-13",
+        "expression": "c.   nav warn ugent + _______________________________ = tri ha daou-ugent"
+      },
+      {
+        "id": "n-14",
+        "expression": "d.   kant ÷ _______________________________ = pemp"
+      }
+    ]
+  },
+  "tasks": [
+    {
+      "id": "t1",
+      "label": "1",
+      "prompt": "Solve the tasks in the Official Problem PDF and record your rules and translations here."
+    }
+  ],
+  "pdf_url": "https://olimpicos.net/files/naclo/NACLO_2020_1_Q5.pdf",
+  "solution_pdf_url": "https://olimpicos.net/files/naclo/NACLO_2020_1_S5.pdf"
+}

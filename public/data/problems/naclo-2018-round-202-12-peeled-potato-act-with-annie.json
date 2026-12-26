@@ -1,0 +1,80 @@
+{
+  "id": "naclo-2018-round-202-12-peeled-potato-act-with-annie",
+  "title": "Peeled Potato Act with Annie",
+  "olympiad": "NACLO",
+  "year": 2018,
+  "language": "Peeled Potato Act with Annie",
+  "type": "kibuzi",
+  "difficulty": "Intermediate",
+  "source_url": "https://olimpicos.net/naclo/#2018",
+  "round": "Problems",
+  "problem_number": "12",
+  "intro": "Consider the following sentence: There are multiple different things that this sentence could mean. It could mean that the girl ate rice which contained shrimp; with this meaning, the phrase with shrimp modifies the noun rice. On the other hand, it could instead mean that the girl used shrimp as tools that allowed her to eat the rice; with this meaning, with shrimp modifies the verb ate. For this sentence, it is obvious to a human reader that the intended meaning is the one where with shrimp modifies the noun rather than the verb, because it is common for shrimp to ap- pear in rice while it is uncommon for people to use shrimp as eating implements. However, this changes if we change the word shrimp to chopsticks: Now it is much more likely that with chopsticks modifies the verb ate rather than the noun rice because chop- sticks are usually eating implements rather than ingredients. With chopsticks and with shrimp are examples of prepositional phrases, which modify other phrases to pro- vide more information about those phrases. Prepositional phrases always start with a preposition, such as to,",
+  "corpus": {
+    "sourceLabel": "Peeled Potato Act with Annie",
+    "targetLabel": "Translations (Scrambled)",
+    "sourceItems": [
+      {
+        "id": "s-1",
+        "text": "The girl ate rice with shrimp."
+      },
+      {
+        "id": "s-2",
+        "text": "The girl ate rice with chopsticks."
+      },
+      {
+        "id": "s-3",
+        "text": "__A__"
+      },
+      {
+        "id": "s-4",
+        "text": "__B__"
+      },
+      {
+        "id": "s-5",
+        "text": "__C__"
+      }
+    ],
+    "targetItems": [
+      {
+        "id": "t-1",
+        "label": "L",
+        "text": "Peeled Potato Act with Annie (1/3) [5 points]"
+      },
+      {
+        "id": "t-2",
+        "label": "L",
+        "text": "Peeled Potato Act with Annie (2/3)"
+      },
+      {
+        "id": "t-3",
+        "label": "A",
+        "text": "If the Verb is a form of “to like” (e.g., likes, like, liked), label the instance as N."
+      },
+      {
+        "id": "t-4",
+        "label": "B",
+        "text": "If the Preposition is “with” and Noun2 contains a food item, label the instance as N."
+      },
+      {
+        "id": "t-5",
+        "label": "C",
+        "text": "If Noun1 is “act”, label the instance as V."
+      },
+      {
+        "id": "t-6",
+        "label": "L",
+        "text": "Peeled Potato Act with Annie (3/3)"
+      }
+    ]
+  },
+  "tasks": [
+    {
+      "id": "t1",
+      "label": "1",
+      "prompt": "Solve the tasks in the Official Problem PDF and record your rules and translations here."
+    }
+  ],
+  "pdf_url": "https://olimpicos.net/files/naclo/NACLO_2018_2_Q12.pdf",
+  "solution_pdf_url": "https://olimpicos.net/files/naclo/NACLO_2018_2_S12.pdf"
+}

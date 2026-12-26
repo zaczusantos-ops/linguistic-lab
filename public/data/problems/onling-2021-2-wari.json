@@ -1,0 +1,26 @@
+{
+  "id": "onling-2021-2-wari",
+  "title": "Wari",
+  "olympiad": "OnLing",
+  "year": 2021,
+  "language": "Wari",
+  "type": "rosetta",
+  "difficulty": "Intermediate",
+  "source_url": "https://olimpicos.net/onling/#2021",
+  "round": "Problems",
+  "problem_number": "2",
+  "intro": "OnLing 2021 (Problems) — Problem 2: Wari.\n\nOpen the Official Problem PDF above to inspect any diagrams, scripts, or full formatting.",
+  "corpus": {
+    "sourceLabel": "Wari",
+    "targetLabel": "English / Notes",
+    "entries": []
+  },
+  "tasks": [
+    {
+      "id": "t1",
+      "label": "1",
+      "prompt": "Solve the tasks in the Official Problem PDF and record your rules and translations here."
+    }
+  ],
+  "solution_pdf_url": "https://olimpicos.net/files/onling/OnLing_2021_S1-4.pdf"
+}

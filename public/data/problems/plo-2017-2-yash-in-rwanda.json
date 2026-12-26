@@ -1,0 +1,138 @@
+{
+  "id": "plo-2017-2-yash-in-rwanda",
+  "title": "Yash in Rwanda",
+  "olympiad": "PLO",
+  "year": 2017,
+  "language": "Yash in Rwanda",
+  "type": "rosetta",
+  "difficulty": "Advanced",
+  "source_url": "https://olimpicos.net/plo/#2017",
+  "round": "Junior and Senior",
+  "problem_number": "2",
+  "intro": "Problem designed by Yash Sinha Yash, who is studying linguistics in the University of Chicago, went to Rwanda on a field trip. His task was to analyze the Kinyarwanda language, which is one of the three official languages of Rwanda along with French and English. What flummoxed him though is while some English sentences had only one translation in Kinyarwanda, some had two and some even more. To crack the mystery, Yash collected the Kinyarwanda translations of a few English sentences from the locals, though he could not make his subjects speak out all the possible translations (after all they were not linguists and said whatever came to their mind). Yash prepared the following table of Kinyarwanda sentences and their English sentences and also made some notes of how many translations he thought the English sentence actually had for cases where he did not get all possible translations. pen. [There are 2 more possible ibaruwa",
+  "corpus": {
+    "sourceLabel": "Yash in Rwanda",
+    "targetLabel": "English / Gloss",
+    "entries": [
+      {
+        "id": "r-1",
+        "source": "Umugabo arakora",
+        "target": "The man is working."
+      },
+      {
+        "id": "r-2",
+        "source": "Abogore baragenda",
+        "target": "The women are going."
+      },
+      {
+        "id": "r-3",
+        "source": "Umugabo arabona umugore",
+        "target": "The man is seeing the woman."
+      },
+      {
+        "id": "r-4",
+        "source": "4.",
+        "target": "Umugore arabonwa numugabo"
+      },
+      {
+        "id": "r-5",
+        "source": "Umuhungu arabonwa nabogore",
+        "target": "The women are seeing the boy."
+      },
+      {
+        "id": "r-6",
+        "source": "6.",
+        "target": "Abogore barabona umuhungu"
+      },
+      {
+        "id": "r-7",
+        "source": "Abogabo baraandika ibaruwa nikarumu",
+        "target": "The men are writing the letter with the"
+      },
+      {
+        "id": "r-8",
+        "source": "Abogabo baraandikiisha ikarumu",
+        "target": "translations in Kinyarwanda]"
+      },
+      {
+        "id": "r-9",
+        "source": "Umuhungu arabona abogore nijisho",
+        "target": "The boy is seeing the women with the"
+      },
+      {
+        "id": "r-10",
+        "source": "10. Ijisho araboniishwa abogore numuhungu",
+        "target": "translations in Kinyarwanda]"
+      },
+      {
+        "id": "r-11",
+        "source": "11. Umualimu araandikera umuhungu",
+        "target": "The teacher is writing the book for the"
+      },
+      {
+        "id": "r-12",
+        "source": "igitabo",
+        "target": "boy. [there are 2 more possible"
+      }
+    ]
+  },
+  "tasks": [
+    {
+      "id": "t1",
+      "label": "1",
+      "prompt": "Assignment 1: Explain how the same meaning can be expressed in multiple ways."
+    },
+    {
+      "id": "t2",
+      "label": "2",
+      "prompt": "[Answer-booklet]: Translate the following sentences into English"
+    },
+    {
+      "id": "t3",
+      "label": "a",
+      "prompt": "Ibaruwa araandikwa nabogabo"
+    },
+    {
+      "id": "t4",
+      "label": "b",
+      "prompt": "Ibaruwa araandikwa numugore kuabogabo"
+    },
+    {
+      "id": "t5",
+      "label": "c",
+      "prompt": "Abogabo barabonera umugore abohungu"
+    },
+    {
+      "id": "t6",
+      "label": "3",
+      "prompt": "[Answer-booklet]: Now translate the two sentences below. Consider the verb form carefully."
+    },
+    {
+      "id": "t7",
+      "label": "d",
+      "prompt": "Ikarumu araandiishwa ibaruwa numagabo"
+    },
+    {
+      "id": "t8",
+      "label": "e",
+      "prompt": "Abogore barabonerwa abohungu numugabo"
+    },
+    {
+      "id": "t9",
+      "label": "4",
+      "prompt": "[Answer-booklet]: Provide Kinyarwanda translations for these two English sentences. See instructions besides each sentence for the number of translations you are expected to provide."
+    },
+    {
+      "id": "t10",
+      "label": "f",
+      "prompt": "The boys are writing the book. (Give two Kinyarwanda equivalents)"
+    },
+    {
+      "id": "t11",
+      "label": "g",
+      "prompt": "The boy is writing the book for the women. (Give four Kinyarwanda equivalents)"
+    }
+  ],
+  "pdf_url": "https://olimpicos.net/files/plo/PLO_2017_Q2.pdf",
+  "solution_pdf_url": "https://olimpicos.net/files/plo/PLO_2017_S2.pdf"
+}

@@ -1,0 +1,27 @@
+{
+  "id": "uklo-2016-round-202-4-devanagari",
+  "title": "Devanagari",
+  "olympiad": "UKLO",
+  "year": 2016,
+  "language": "Nepali",
+  "type": "rosetta",
+  "difficulty": "Intermediate",
+  "source_url": "https://olimpicos.net/uklo/#2016",
+  "round": "Problems",
+  "problem_number": "4",
+  "intro": "UKLO Round 2 March 2016\n\nDevanagari Devanagari is a writing script used for a range of languages in South Asia – including Hindi and Nepali; Nepali is an Indo-Aryan language spoken by around 18 million people. Below are some Nepali words using a very limited number of letters. In the left column are words written in Devanagari (labelled 1 - 14), in the right column are the transliterations (labelled A - N) – that is, the same word written in the Roman alphabet – but not in the same order. The English meaning is also given with the transliteration. Be warned: there is one word in each column that doesn’t match up!\n\nQ.4.1 In the grid on the answer sheet, match each number 1-14 in Column A with the letter A-N in column B for its transliteration. One number will be blank, and one letter will be unused.\n\nQ.4.2 Write in the answer sheet the letter in our alphabet that has no equivalent in\n\nDevanagari.\n\nQ.4.3 In the answer sheet, write  (a) a transliteration for the unmatched Devanagari word in column A.  (b) a Devanagari word for the unmatched transliteration in column B.\n\nQ.4.4 Complete the table on the answer sheet by adding roman or Devanagari words.",
+  "corpus": {
+    "sourceLabel": "Nepali",
+    "targetLabel": "English / Notes",
+    "entries": []
+  },
+  "tasks": [
+    {
+      "id": "t1",
+      "label": "1",
+      "prompt": "Solve the tasks in the Official Problem PDF and record your rules and translations here."
+    }
+  ],
+  "pdf_url": "https://olimpicos.net/files/uklo/UKLO_2016_2_Q4.pdf",
+  "solution_pdf_url": "https://olimpicos.net/files/uklo/UKLO_2016_2_S4.pdf"
+}

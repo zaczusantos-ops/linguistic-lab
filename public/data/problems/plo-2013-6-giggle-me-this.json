@@ -1,0 +1,103 @@
+{
+  "id": "plo-2013-6-giggle-me-this",
+  "title": "Giggle me this",
+  "olympiad": "PLO",
+  "year": 2013,
+  "language": "Giggle me this",
+  "type": "rosetta",
+  "difficulty": "Foundation",
+  "source_url": "https://olimpicos.net/plo/#2013",
+  "round": "Junior",
+  "problem_number": "6",
+  "intro": "Problem No. 6. [20 Marks] Identify the pattern of errors in the child language data. Attempt an explanation for this pattern. Set A Set B a. Account for the changes in consonants in the child’s pronunciation (informally). How many sounds in the adult vocabulary are realized as [d] in the child’s pronunciation? b. Can you predict how the child is likely to pronounce the word ‘Sally’?",
+  "corpus": {
+    "sourceLabel": "Giggle me this",
+    "targetLabel": "English / Gloss",
+    "entries": [
+      {
+        "id": "r-1",
+        "source": "1.",
+        "target": "Don’t giggle me [=make me giggle]."
+      },
+      {
+        "id": "r-2",
+        "source": "2.",
+        "target": "He cried me [=made me cry]."
+      },
+      {
+        "id": "r-3",
+        "source": "3.",
+        "target": "But I can’t eat her. [= feed]"
+      },
+      {
+        "id": "r-4",
+        "source": "4.",
+        "target": "Please see me the book. [=show]"
+      },
+      {
+        "id": "r-5",
+        "source": "5.",
+        "target": "I disappeared the bear at the back of the car. [=made the bear disappear]"
+      },
+      {
+        "id": "r-6",
+        "source": "6.",
+        "target": "Who died him? [=killed]"
+      },
+      {
+        "id": "r-7",
+        "source": "i. [bek] ‘peg’",
+        "target": "ii."
+      },
+      {
+        "id": "r-8",
+        "source": "[gi]",
+        "target": "‘key’"
+      },
+      {
+        "id": "r-9",
+        "source": "iii. [gѩm] ‘come’",
+        "target": "iv."
+      },
+      {
+        "id": "r-10",
+        "source": "[di]",
+        "target": "‘tea’"
+      },
+      {
+        "id": "r-11",
+        "source": "i. [dut]",
+        "target": "‘juice’"
+      },
+      {
+        "id": "r-12",
+        "source": "ii.",
+        "target": "[don] ‘John’"
+      },
+      {
+        "id": "r-13",
+        "source": "iii. [deidi]",
+        "target": "‘lady’"
+      },
+      {
+        "id": "r-14",
+        "source": "iv.",
+        "target": "[dait] ‘light’"
+      },
+      {
+        "id": "r-15",
+        "source": "v. [deidi]",
+        "target": "‘lazy’"
+      }
+    ]
+  },
+  "tasks": [
+    {
+      "id": "t1",
+      "label": "1",
+      "prompt": "Solve the tasks in the Official Problem PDF and record your rules and translations here."
+    }
+  ],
+  "pdf_url": "https://olimpicos.net/files/plo/PLO_2013_Q6.pdf",
+  "solution_pdf_url": "https://olimpicos.net/files/plo/PLO_2013_S6.pdf"
+}

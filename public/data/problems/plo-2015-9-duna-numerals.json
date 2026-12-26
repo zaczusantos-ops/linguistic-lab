@@ -1,0 +1,26 @@
+{
+  "id": "plo-2015-9-duna-numerals",
+  "title": "Duna Numerals",
+  "olympiad": "PLO",
+  "year": 2015,
+  "language": "Duna Numerals",
+  "type": "numerals",
+  "difficulty": "Advanced",
+  "source_url": "https://olimpicos.net/plo/#2015",
+  "round": "Senior",
+  "problem_number": "9",
+  "intro": "invited A to his house on the 18th of May, but he said he wasn't available that day, but he was available a day before that, \"17 Mayıs'ta müsait değilim\". B also went and invited C.\n\nWhen A, B and C met on 17th May, A told C, \"Şehir merkezi eskiymiş\" and also that the minister is recovering now: \"Bakan şu an iyileşiyor\". He further said that the minister was seen earlier, “Daha önce görüldü”.\n\nNow, consider small excerpts from two news reports in Turkish. They are reporting the same event(s). One of these reports is based on the other one, i.e., one of them was written earlier and the other report used the original one as a basis. Your task is to determine which is the original report. As always, justify your answer. Also, translate as much of the reports as you can. There will be portions which you cannot translate; you can put ellipses (...) for them and translate whatever else you can.\n\nReport 1: Bakan yorum yapmaya müsait değilmiş. Daha önce hastaymış, şu an iyileşiyor. 12 Mart'ta şehir merkezinde görülmüş.\n\nReport 2: Bakan en son 12 Mart'ta şehir merkezinde görüldü. Gazetemiz ona ulaşmaya çalıştığında yorum yapmaya müsait değildi. Daha önce hastaydı, şu an iyileşiyor.\n\nTurkish belongs to the Turkic language family. It is spoken in Turkey and within smaller communities in many other countries. It is the mother tongue of more than 63 million people. Note that i and ı are distinct letters.\n\n– Yash Sinha & Atınç çağan şengül\n\nProblem #5: Duna Numerals (20 marks) Below are some numbers written in the Duna Language and their translations in the Hindu-Arabic numeral system, arranged in no particular order. Malura yaba, Konane, Pou pou malura-da yaba, Malura-da rabagia, Raga raga konane, Konane konane malura-da rabagia, Malura-da yaba, Rebu rebu rabagia, Malura yaba-da pou, Yaba, Malura\n\nTranslations: 2, 10, 12, 16, 14, 24, 28, 36",
+  "corpus": {
+    "kind": "list",
+    "entries": []
+  },
+  "tasks": [
+    {
+      "id": "t1",
+      "label": "1",
+      "prompt": "Duna belongs to the Trans-New Guinea group of Find the correct correspondences between              languages and is spoken in Papua New Guinea by the Duna numbers and their translations. around 20000 speakers. Assignment 2 Write in Duna: 70, 112, 196 - Sagar Sarda and Zarana Sarda"
+    }
+  ],
+  "pdf_url": "https://olimpicos.net/files/plo/PLO_2015_Q9.pdf",
+  "solution_pdf_url": "https://olimpicos.net/files/plo/PLO_2015_S9.pdf"
+}

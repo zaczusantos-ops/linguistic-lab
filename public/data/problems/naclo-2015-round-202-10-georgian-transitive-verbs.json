@@ -1,0 +1,83 @@
+{
+  "id": "naclo-2015-round-202-10-georgian-transitive-verbs",
+  "title": "Georgian Transitive Verbs",
+  "olympiad": "NACLO",
+  "year": 2015,
+  "language": "Georgian Transitive Verbs",
+  "type": "rosetta",
+  "difficulty": "Intermediate",
+  "source_url": "https://olimpicos.net/naclo/#2015",
+  "round": "Problems",
+  "problem_number": "10",
+  "intro": "Georgian (Kartuli) is the official language of the country Georgia that is unrelated to neighboring Russian and Turkish. Below are twelve Georgian sentences with their English translations. (sg.) stands for singular; (pl.) stands for plural. J1. Translate the following sentences into English: a. წერილს აღებენ. b. კომპუტერი შეაკეთეთ. c. ადამ მუზეუმს აშენებს. Khachapuri is a traditional Georgian dish of cheese-filled bread. d. ისტორია დავწერეთ. J2. Translate the following sentences into Georgian: a. You (sg.) are opening a barn. b. I have repaired the car.",
+  "corpus": {
+    "sourceLabel": "Georgian Transitive Verbs",
+    "targetLabel": "English / Gloss",
+    "entries": [
+      {
+        "id": "r-1",
+        "source": "კარს ვაღებ.",
+        "target": "I am opening the door."
+      },
+      {
+        "id": "r-2",
+        "source": "სახლს აშენებ.",
+        "target": "You (sg.) are building a house."
+      },
+      {
+        "id": "r-3",
+        "source": "ედუარდ წერილს იღებს.",
+        "target": "Eduard is receiving a letter."
+      },
+      {
+        "id": "r-4",
+        "source": "ფარდულს ვაშენებთ.",
+        "target": "We are building a barn."
+      },
+      {
+        "id": "r-5",
+        "source": "საჩუქარს აღებთ.",
+        "target": "You (pl.) are opening a gift."
+      },
+      {
+        "id": "r-6",
+        "source": "ანდრია და მისი დედა პაკეტს იღებენ.",
+        "target": "Andria and his mother are receiving a package."
+      },
+      {
+        "id": "r-7",
+        "source": "ხაჭაპური გავაკეთე.",
+        "target": "I have made khachapuri1."
+      },
+      {
+        "id": "r-8",
+        "source": "კარი შეაკეთე.",
+        "target": "You (sg.) have repaired the door."
+      },
+      {
+        "id": "r-9",
+        "source": "ანდრიამ პოემა დაწერა.",
+        "target": "Andria has written a poem."
+      },
+      {
+        "id": "r-10",
+        "source": "10. ლევან და მე აკტომობილი შევაკეთეთ.",
+        "target": "Levan and I have repaired the car."
+      },
+      {
+        "id": "r-11",
+        "source": "11. სადილი გააკეთეთ.",
+        "target": "You (pl.) have made dinner."
+      }
+    ]
+  },
+  "tasks": [
+    {
+      "id": "t1",
+      "label": "1",
+      "prompt": "Solve the tasks in the Official Problem PDF and record your rules and translations here."
+    }
+  ],
+  "pdf_url": "https://olimpicos.net/files/naclo/NACLO_2015_2_Q10.pdf",
+  "solution_pdf_url": "https://olimpicos.net/files/naclo/NACLO_2015_2_S10.pdf"
+}

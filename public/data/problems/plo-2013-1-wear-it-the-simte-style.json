@@ -1,0 +1,53 @@
+{
+  "id": "plo-2013-1-wear-it-the-simte-style",
+  "title": "Wear it the Simte style!",
+  "olympiad": "PLO",
+  "year": 2013,
+  "language": "Simte",
+  "type": "rosetta",
+  "difficulty": "Advanced",
+  "source_url": "https://olimpicos.net/plo/#2013",
+  "round": "Junior and Senior",
+  "problem_number": "1",
+  "intro": "Problem no 3. Simte Verbs\n\nFollowing is the data given from Simte language. Simte is a language of the Kuki-Chin group spoken in southern parts of Manipur.\n\nKa puanaahtung lian ahi = my coat is big. Guul lian = big snake Kei puanaahtung silh = I am wearing a coat Amah lalluh khuh paat= He is wearing a crown Ka puan asan rong ahi = my dress is red in colour Kei puan teng = I am wearing a dress Chi puanaahtung asang rong ahi = this coat is red in colour Na khi bangtan akhat ahi = your necklace is pretty Ka puan bangtan akhat ahi = my dress is pretty Nang puannah silh = you are wearing a shirt Amah puanten teng = she is wearing a puanten (a traditional wear worn like a wrap- around skirt by the women) Chi lukhuh maidawh aeng rong ahi = this cap is yellow in colour Kei khi awh = I am wearing a necklace Chi kengtophah lian ahi = these shoes are big Kei kengtophah deih = I like shoes Kei kengtophah but = I am wearing shoes Nang tau but = you are wearing bangles Amah tokatual teng = he is wearing pants Samuldial akang ahi = the muffler is white in colour Nang samuldial awh = you are wearing a muffler Lalluh khuh neo ahi = the crowns are small Amah lukhuh maidawh paat = she is wearing a cap\n\nQ1. Translate the following:",
+  "corpus": {
+    "sourceLabel": "Simte",
+    "targetLabel": "English / Gloss",
+    "entries": [
+      {
+        "id": "r-1",
+        "source": "1) Samul puanaah (sweater)",
+        "target": "a) teng"
+      },
+      {
+        "id": "r-2",
+        "source": "2) Bil bah (earring)",
+        "target": "b) silh"
+      },
+      {
+        "id": "r-3",
+        "source": "3) Ngwang tuamna dial (scarf)",
+        "target": "c) but"
+      },
+      {
+        "id": "r-4",
+        "source": "4) Lukhuh (hat)",
+        "target": "d) paat"
+      },
+      {
+        "id": "r-5",
+        "source": "5) Tokatual (trouser)",
+        "target": "e) awh"
+      }
+    ]
+  },
+  "tasks": [
+    {
+      "id": "t1",
+      "label": "1",
+      "prompt": "Solve the tasks in the Official Problem PDF and record your rules and translations here."
+    }
+  ],
+  "pdf_url": "https://olimpicos.net/files/plo/PLO_2013_Q1.pdf",
+  "solution_pdf_url": "https://olimpicos.net/files/plo/PLO_2013_S1.pdf"
+}

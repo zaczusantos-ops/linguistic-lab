@@ -1,0 +1,148 @@
+{
+  "id": "hklo-2025-1-kuchean",
+  "title": "Kuchean",
+  "olympiad": "HKLO",
+  "year": 2025,
+  "language": "Kuchean",
+  "type": "rosetta",
+  "difficulty": "Intermediate",
+  "source_url": "https://olimpicos.net/hklo/#2025",
+  "round": "Problems",
+  "problem_number": "1",
+  "intro": "I sought the heart and hid from the village. The monk conceals the word and dies. We remembered the men. The house owner crossed my villages. Our boys died. I seek his flowers on the boat and go astray. We drop the bodies on the pond. The house owners trip the boy. The men rejoiced and dropped the monk. His heart remembers me. The man misleads us and rejoices. We went astray from the words and killed the house owners in the house.",
+  "corpus": {
+    "sourceLabel": "Kuchean",
+    "targetLabel": "English / Gloss",
+    "entries": [
+      {
+        "id": "r-1",
+        "source": "Problem 1 (25 points).",
+        "target": "Here are some sentences in Kuchean and their English translations:"
+      },
+      {
+        "id": "r-2",
+        "source": "1.",
+        "target": "arañc ritāwa kuṣaimeṃ ṣpä tukāmai"
+      },
+      {
+        "id": "r-3",
+        "source": "2.",
+        "target": "ṣamāne plāc tukäskäṃ sruketär ṣpä"
+      },
+      {
+        "id": "r-4",
+        "source": "3.",
+        "target": "eṅkweṃ pälskāmo"
+      },
+      {
+        "id": "r-5",
+        "source": "4.",
+        "target": "kattāke kuṣaiṃ-ñ kätkā"
+      },
+      {
+        "id": "r-6",
+        "source": "5.",
+        "target": "śamaśki-me srukānte"
+      },
+      {
+        "id": "r-7",
+        "source": "6.",
+        "target": "pyāpyaiṃ-ne kolmaine ritanau trikemar ṣpä"
+      },
+      {
+        "id": "r-8",
+        "source": "7.",
+        "target": "kektseñäṃ kaumaine klāyäskem"
+      },
+      {
+        "id": "r-9",
+        "source": "8.",
+        "target": "kattāki śamaśkeṃ trāppäskeṃ"
+      },
+      {
+        "id": "r-10",
+        "source": "9.",
+        "target": "eṅkwi plantānte ṣamāneṃ ṣpä klāyare"
+      },
+      {
+        "id": "r-11",
+        "source": "10.",
+        "target": "arañce-ne pälskanäṃ-ñ"
+      },
+      {
+        "id": "r-12",
+        "source": "11.",
+        "target": "eṅkwe trikäskäṃ-me plontotär ṣpä"
+      },
+      {
+        "id": "r-13",
+        "source": "12.",
+        "target": "plācäṃmeṃ trikāmte kattākeṃ ṣpä oskaine sraukamo"
+      }
+    ]
+  },
+  "tasks": [
+    {
+      "id": "t1",
+      "label": "a",
+      "prompt": "Translate into English:"
+    },
+    {
+      "id": "t2",
+      "label": "13",
+      "prompt": "plāci-ñ arañcäṃ traikare"
+    },
+    {
+      "id": "t3",
+      "label": "14",
+      "prompt": "pyāpyo plānta-ne"
+    },
+    {
+      "id": "t4",
+      "label": "15",
+      "prompt": "kaumai kuṣaine-ne kätkanau"
+    },
+    {
+      "id": "t5",
+      "label": "16",
+      "prompt": "kektseñ-me ritanem kolmaiṃmeṃ ṣpä troppomtär"
+    },
+    {
+      "id": "t6",
+      "label": "17",
+      "prompt": "kolmaiñ oskaiṃne tukentär"
+    },
+    {
+      "id": "t7",
+      "label": "b",
+      "prompt": "Translate into Kuchean:"
+    },
+    {
+      "id": "t8",
+      "label": "18",
+      "prompt": "I concealed my body."
+    },
+    {
+      "id": "t9",
+      "label": "19",
+      "prompt": "The men sought the boy and crossed the house."
+    },
+    {
+      "id": "t10",
+      "label": "20",
+      "prompt": "The flowers fall from our boat and die in the ponds."
+    },
+    {
+      "id": "t11",
+      "label": "21",
+      "prompt": "The monk gladdens the house owner."
+    },
+    {
+      "id": "t12",
+      "label": "22",
+      "prompt": "The hearts remember him and rejoice. △ !    Kuchean, or Tocharian B, belongs to the Indo-European language family. It was spoken in the Tarim Basin of modern-day China, with manuscripts dating from 5th -9th c. AD. ā and ä are vowels. ṃ, ñ, ś, and ṣ are consonants. —Tam Lok Hang"
+    }
+  ],
+  "pdf_url": "https://olimpicos.net/files/hklo/HKLO_2025_Q1.pdf",
+  "solution_pdf_url": "https://olimpicos.net/files/hklo/HKLO_2025_S1.pdf"
+}

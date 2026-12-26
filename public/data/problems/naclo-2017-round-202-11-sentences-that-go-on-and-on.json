@@ -1,0 +1,48 @@
+{
+  "id": "naclo-2017-round-202-11-sentences-that-go-on-and-on",
+  "title": "Sentences that go on and on and on and on",
+  "olympiad": "NACLO",
+  "year": 2017,
+  "language": "Linguistics Problem",
+  "type": "rosetta",
+  "difficulty": "Intermediate",
+  "source_url": "https://olimpicos.net/naclo/#2017",
+  "round": "Problems",
+  "problem_number": "11",
+  "intro": "Sometimes a sentence can be made longer by adding words in a regular way. In some cases a consistent pattern of several words can be added (“climbing up a tree” and “growing on a planet” use different words, but have the same word types): I saw a cat. I saw a cat climbing up a tree. I saw a cat climbing up a tree growing on a planet. I saw a cat climbing up a tree growing on a planet orbiting around the sun. I live in the house. I live in the house on the hill. I live in the house on the hill in the city. I live in the house on the hill in the city on the border. Answer the following questions in the Answer Sheets.",
+  "corpus": {
+    "sourceLabel": "Linguistics Problem",
+    "targetLabel": "English / Gloss",
+    "entries": [
+      {
+        "id": "r-1",
+        "source": "",
+        "target": "Set current guess to None"
+      },
+      {
+        "id": "r-2",
+        "source": "",
+        "target": "Return the current guess"
+      },
+      {
+        "id": "r-3",
+        "source": "hill",
+        "target": "tree"
+      },
+      {
+        "id": "r-4",
+        "source": "live",
+        "target": "and"
+      }
+    ]
+  },
+  "tasks": [
+    {
+      "id": "t1",
+      "label": "1",
+      "prompt": "Solve the tasks in the Official Problem PDF and record your rules and translations here."
+    }
+  ],
+  "pdf_url": "https://olimpicos.net/files/naclo/NACLO_2017_2_Q11.pdf",
+  "solution_pdf_url": "https://olimpicos.net/files/naclo/NACLO_2017_2_S11.pdf"
+}

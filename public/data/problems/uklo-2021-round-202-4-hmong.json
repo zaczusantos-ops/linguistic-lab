@@ -1,0 +1,300 @@
+{
+  "id": "uklo-2021-round-202-4-hmong",
+  "title": "Hmong",
+  "olympiad": "UKLO",
+  "year": 2021,
+  "language": "Hmong",
+  "type": "kibuzi",
+  "difficulty": "Intermediate",
+  "source_url": "https://olimpicos.net/uklo/#2021",
+  "round": "Problems",
+  "problem_number": "4",
+  "intro": "The UK Linguistics Olympiad 2021 Round 2\n\nProblem 4. Hmong (25 marks) Hmong is spoken by about 2.7 million speakers across the globe, with roots in China but not related to Chinese. In the standard orthography used here, a syllable-final consonant letter indicates a consonant sound if it is m, but otherwise it indicates a tone; for example, the -s in mis indicates low tone (so, mis = /mì/).\n\nHere is a list of phrases in Hmong, and their English translations in a random order.\n\nQ4.1. In your answer booklet, match up the Hmong phrases A-S with their English translations 1-19.",
+  "corpus": {
+    "sourceLabel": "Hmong",
+    "targetLabel": "Translations (Scrambled)",
+    "sourceItems": [
+      {
+        "id": "s-1",
+        "text": "A"
+      },
+      {
+        "id": "s-2",
+        "text": "1"
+      },
+      {
+        "id": "s-3",
+        "text": "B"
+      },
+      {
+        "id": "s-4",
+        "text": "2"
+      },
+      {
+        "id": "s-5",
+        "text": "C"
+      },
+      {
+        "id": "s-6",
+        "text": "3"
+      },
+      {
+        "id": "s-7",
+        "text": "D"
+      },
+      {
+        "id": "s-8",
+        "text": "4"
+      },
+      {
+        "id": "s-9",
+        "text": "E"
+      },
+      {
+        "id": "s-10",
+        "text": "5"
+      },
+      {
+        "id": "s-11",
+        "text": "F"
+      },
+      {
+        "id": "s-12",
+        "text": "6"
+      },
+      {
+        "id": "s-13",
+        "text": "G"
+      },
+      {
+        "id": "s-14",
+        "text": "7"
+      },
+      {
+        "id": "s-15",
+        "text": "H"
+      },
+      {
+        "id": "s-16",
+        "text": "8"
+      },
+      {
+        "id": "s-17",
+        "text": "I"
+      },
+      {
+        "id": "s-18",
+        "text": "9"
+      },
+      {
+        "id": "s-19",
+        "text": "J"
+      },
+      {
+        "id": "s-20",
+        "text": "10"
+      },
+      {
+        "id": "s-21",
+        "text": "K"
+      },
+      {
+        "id": "s-22",
+        "text": "11"
+      },
+      {
+        "id": "s-23",
+        "text": "L"
+      },
+      {
+        "id": "s-24",
+        "text": "12"
+      },
+      {
+        "id": "s-25",
+        "text": "M"
+      },
+      {
+        "id": "s-26",
+        "text": "13"
+      },
+      {
+        "id": "s-27",
+        "text": "N"
+      },
+      {
+        "id": "s-28",
+        "text": "14"
+      },
+      {
+        "id": "s-29",
+        "text": "O"
+      },
+      {
+        "id": "s-30",
+        "text": "15"
+      }
+    ],
+    "targetItems": [
+      {
+        "id": "t-1",
+        "label": "A",
+        "text": "daim nplooj"
+      },
+      {
+        "id": "t-2",
+        "label": "B",
+        "text": "the book"
+      },
+      {
+        "id": "t-3",
+        "label": "C",
+        "text": "daim ntawv"
+      },
+      {
+        "id": "t-4",
+        "label": "D",
+        "text": "the breast"
+      },
+      {
+        "id": "t-5",
+        "label": "E",
+        "text": "kua mis"
+      },
+      {
+        "id": "t-6",
+        "label": "F",
+        "text": "the coin"
+      },
+      {
+        "id": "t-7",
+        "label": "G",
+        "text": "kua txiv hmab"
+      },
+      {
+        "id": "t-8",
+        "label": "H",
+        "text": "the fruit"
+      },
+      {
+        "id": "t-9",
+        "label": "I",
+        "text": "lub mis"
+      },
+      {
+        "id": "t-10",
+        "label": "J",
+        "text": "the grape juice"
+      },
+      {
+        "id": "t-11",
+        "label": "K",
+        "text": "lub ntaws"
+      },
+      {
+        "id": "t-12",
+        "label": "L",
+        "text": "the leaf"
+      },
+      {
+        "id": "t-13",
+        "label": "M",
+        "text": "lub nyiaj"
+      },
+      {
+        "id": "t-14",
+        "label": "N",
+        "text": "the message (spoken)"
+      },
+      {
+        "id": "t-15",
+        "label": "O",
+        "text": "lub txiv"
+      },
+      {
+        "id": "t-16",
+        "label": "P",
+        "text": "the message (written)"
+      },
+      {
+        "id": "t-17",
+        "label": "Q",
+        "text": "phau khaub"
+      },
+      {
+        "id": "t-18",
+        "label": "R",
+        "text": "the milk"
+      },
+      {
+        "id": "t-19",
+        "label": "S",
+        "text": "phau ntawv"
+      },
+      {
+        "id": "t-20",
+        "label": "T",
+        "text": "the navel"
+      },
+      {
+        "id": "t-21",
+        "label": "U",
+        "text": "phau nyiaj"
+      },
+      {
+        "id": "t-22",
+        "label": "V",
+        "text": "the nerves"
+      },
+      {
+        "id": "t-23",
+        "label": "W",
+        "text": "tsab ntawv"
+      },
+      {
+        "id": "t-24",
+        "label": "X",
+        "text": "the pile of clothes"
+      },
+      {
+        "id": "t-25",
+        "label": "Y",
+        "text": "tsab xov"
+      },
+      {
+        "id": "t-26",
+        "label": "Z",
+        "text": "the postal letter"
+      },
+      {
+        "id": "t-27",
+        "label": "A",
+        "text": "txoj hmab"
+      },
+      {
+        "id": "t-28",
+        "label": "B",
+        "text": "the road"
+      },
+      {
+        "id": "t-29",
+        "label": "C",
+        "text": "txoj kev"
+      },
+      {
+        "id": "t-30",
+        "label": "D",
+        "text": "the sheet of paper"
+      }
+    ]
+  },
+  "tasks": [
+    {
+      "id": "t1",
+      "label": "1",
+      "prompt": "Solve the tasks in the Official Problem PDF and record your rules and translations here."
+    }
+  ],
+  "pdf_url": "https://olimpicos.net/files/uklo/UKLO_2021_2_Q4.pdf",
+  "solution_pdf_url": "https://olimpicos.net/files/uklo/UKLO_2021_2_S4.pdf"
+}

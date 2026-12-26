@@ -1,0 +1,111 @@
+{
+  "id": "naclo-2025-round-201-5-around-the-world-in-armenian",
+  "title": "Around the World in Armenian",
+  "olympiad": "NACLO",
+  "year": 2025,
+  "language": "Around the World in Armenian",
+  "type": "kibuzi",
+  "difficulty": "Intermediate",
+  "source_url": "https://olimpicos.net/naclo/#2025",
+  "round": "Problems",
+  "problem_number": "5",
+  "intro": "Armenian, the official language of Armenia, is part of the Indo-European language family, the language family that contains most European languages like English and Russian, as well as many South Asian languages like Punjabi and Hindi. Its alphabet, developed in the early 5 th century CE, is also related to the Latin alphabet we use for English, since both descend from an archaic form of the Greek alphabet. Below are the names of several of the world’s countries in the Armenian script, and their English equivalents in a random order. Note that some of the names of countries are slightly different in the Armenian language. E1. Write one letter (A-O) per box to match the English country name to the Armenian country name: E2. What are the names for “England” and “Russia” in Armenian? Use the Latin (English) alphabet to write how you think they are pronounced. E3. Write the names of the four countries below in the Armenian script. The names of these countries are pronounced the same in Armenian as in English. Use the dotted lines provided as a guide: the tops and/or bottoms of some Armenian symbols should touch",
+  "corpus": {
+    "sourceLabel": "Around the World in Armenian",
+    "targetLabel": "Translations (Scrambled)",
+    "sourceItems": [
+      {
+        "id": "s-1",
+        "text": "2."
+      },
+      {
+        "id": "s-2",
+        "text": "4."
+      },
+      {
+        "id": "s-3",
+        "text": "7."
+      },
+      {
+        "id": "s-4",
+        "text": "9."
+      },
+      {
+        "id": "s-5",
+        "text": "12."
+      },
+      {
+        "id": "s-6",
+        "text": "14."
+      },
+      {
+        "id": "s-7",
+        "text": "England:"
+      },
+      {
+        "id": "s-8",
+        "text": "a. Iran:"
+      },
+      {
+        "id": "s-9",
+        "text": "c. Cameroon:"
+      }
+    ],
+    "targetItems": [
+      {
+        "id": "t-1",
+        "label": "A",
+        "text": "3."
+      },
+      {
+        "id": "t-2",
+        "label": "B",
+        "text": "5."
+      },
+      {
+        "id": "t-3",
+        "label": "C",
+        "text": "8."
+      },
+      {
+        "id": "t-4",
+        "label": "D",
+        "text": "10."
+      },
+      {
+        "id": "t-5",
+        "label": "E",
+        "text": "13."
+      },
+      {
+        "id": "t-6",
+        "label": "F",
+        "text": "15."
+      },
+      {
+        "id": "t-7",
+        "label": "G",
+        "text": "Russia:"
+      },
+      {
+        "id": "t-8",
+        "label": "H",
+        "text": "b. Pakistan:"
+      },
+      {
+        "id": "t-9",
+        "label": "I",
+        "text": "d. Burundi:"
+      }
+    ]
+  },
+  "tasks": [
+    {
+      "id": "t1",
+      "label": "1",
+      "prompt": "Solve the tasks in the Official Problem PDF and record your rules and translations here."
+    }
+  ],
+  "pdf_url": "https://olimpicos.net/files/naclo/NACLO_2025_1_Q5.pdf",
+  "solution_pdf_url": "https://olimpicos.net/files/naclo/NACLO_2025_1_S5.pdf"
+}

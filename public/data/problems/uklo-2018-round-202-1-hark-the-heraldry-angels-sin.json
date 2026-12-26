@@ -1,0 +1,133 @@
+{
+  "id": "uklo-2018-round-202-1-hark-the-heraldry-angels-sin",
+  "title": "Hark the Heraldry Angels Sing",
+  "olympiad": "UKLO",
+  "year": 2018,
+  "language": "Hark the Heraldry Angels Sing",
+  "type": "rosetta",
+  "difficulty": "Intermediate",
+  "source_url": "https://olimpicos.net/uklo/#2018",
+  "round": "Problems",
+  "problem_number": "1",
+  "intro": "The UK Linguistics Olympiad 2018 Round 2 Problem 1 Hark the Heraldry Angels Sing Heraldry is the study of rank and heraldic arms, and there is a part which looks particularly at the way that coats-of-arms and shields are put together. The language for describing arms is known as blazon and derives many of its terms from French. The aim of blazon is to describe heraldic arms unambiguously and as concisely as possible.\n\nOn the next page are some blazon descriptions that correspond to the shields (escutcheons) A-L. However, the descriptions and the shields are not in the same order.\n\nOn your answer sheet:",
+  "corpus": {
+    "sourceLabel": "Hark the Heraldry Angels Sing",
+    "targetLabel": "Notes",
+    "entries": [
+      {
+        "id": "r-1",
+        "source": "Quarterly 1 & 4 checky vert and argent 2 & 3 argent three gouttes gules two one",
+        "target": ""
+      },
+      {
+        "id": "r-2",
+        "source": "Azure a bend sinister argent in dexter chief four roundels sable",
+        "target": ""
+      },
+      {
+        "id": "r-3",
+        "source": "Per pale azure and gules on a chevron sable four roses argent a chief or",
+        "target": ""
+      },
+      {
+        "id": "r-4",
+        "source": "Per fess checky or and sable and azure overall a roundel counterchanged a bordure gules",
+        "target": ""
+      },
+      {
+        "id": "r-5",
+        "source": "Per chevron azure and vert overall a lozenge counterchanged in sinister chief a rose or",
+        "target": ""
+      },
+      {
+        "id": "r-6",
+        "source": "Quarterly azure and gules overall an escutcheon checky sable and argent",
+        "target": ""
+      },
+      {
+        "id": "r-7",
+        "source": "Vert on a fess sable three lozenges argent",
+        "target": ""
+      },
+      {
+        "id": "r-8",
+        "source": "Gules three annulets or one two impaling sable on a fess indented azure a rose argent",
+        "target": ""
+      },
+      {
+        "id": "r-9",
+        "source": "Argent a bend embattled between two lozenges sable",
+        "target": ""
+      },
+      {
+        "id": "r-10",
+        "source": "Per bend or and argent in sinister chief a cross crosslet sable",
+        "target": ""
+      },
+      {
+        "id": "r-11",
+        "source": "Gules a cross argent between four cross crosslets or on a chief sable three roses argent",
+        "target": ""
+      },
+      {
+        "id": "r-12",
+        "source": "Or three chevrons gules impaling or a cross gules on a bordure sable gouttes or",
+        "target": ""
+      }
+    ]
+  },
+  "tasks": [
+    {
+      "id": "t1",
+      "label": "a",
+      "prompt": "Match up the escutcheons A-L with their blazon descriptions."
+    },
+    {
+      "id": "t2",
+      "label": "b",
+      "prompt": "Write the blazon descriptions of M and N."
+    },
+    {
+      "id": "t3",
+      "label": "c",
+      "prompt": "Draw the escutcheons described by the following blazons:"
+    },
+    {
+      "id": "t4",
+      "label": "1",
+      "prompt": "Quarterly azure and or overall five roses sable three one one a bordure vert."
+    },
+    {
+      "id": "t5",
+      "label": "2",
+      "prompt": "Per chevron sable and argent in sinister chief an annulet or in dexter chief a roundel vert. Your drawing isn’t a test of artistic skills, but of how well you understand blazons, so don’t worry about graphic quality. Your diagrams should indicate the colours of the various parts, but you’re welcome to use any method you choose for showing colours, including coloured pens, annotation (with arrows) or any combination. If you are colour blind, please tell us on your answer sheet."
+    },
+    {
+      "id": "t6",
+      "label": "d",
+      "prompt": "Explain how the language of blazon works. The UK Linguistics Olympiad 2018"
+    },
+    {
+      "id": "t7",
+      "label": "A",
+      "prompt": "B.        C.             D."
+    },
+    {
+      "id": "t8",
+      "label": "E",
+      "prompt": "F.        G.             H."
+    },
+    {
+      "id": "t9",
+      "label": "I",
+      "prompt": "J.        K.             L."
+    },
+    {
+      "id": "t10",
+      "label": "M",
+      "prompt": "N."
+    }
+  ],
+  "pdf_url": "https://olimpicos.net/files/uklo/UKLO_2018_2_Q1.pdf",
+  "solution_pdf_url": "https://olimpicos.net/files/uklo/UKLO_2018_2_S1.pdf"
+}

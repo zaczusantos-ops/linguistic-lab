@@ -1,0 +1,193 @@
+{
+  "id": "iol-2004-5-chuvash",
+  "title": "Chuvash",
+  "olympiad": "IOL",
+  "year": 2004,
+  "language": "Chuvash",
+  "type": "rosetta",
+  "difficulty": "Olympiad",
+  "source_url": "https://olimpicos.net/iol/#2004",
+  "round": "Individual Contest",
+  "problem_number": "5",
+  "intro": "Problem No.5 (10 points) The table below contains Chuvash verbs (in Latin transliteration) and their English translations. Some of the data has been left out. one flat to another) Assignment. Fill in the gaps. If in some cases you cannot form a Chuvash verb with certainty, indicate it. Explain your solution. Note. & is pronounced as a short a, ' is pronounced as a short e, ü is pronounced similarly to English ew as in stew, ç is pronounced similarly to English c as in cereal, ( is pronounced similarly to English ch as in church. Chuvash is a Turkic language. It is spoken by some 1.5 million people in Chuvashia and some other regions of Russian Federation.",
+  "corpus": {
+    "sourceLabel": "Chuvash",
+    "targetLabel": "English / Gloss",
+    "entries": [
+      {
+        "id": "r-1",
+        "source": "aman",
+        "target": "to be crippled"
+      },
+      {
+        "id": "r-2",
+        "source": "amant",
+        "target": "to cripple"
+      },
+      {
+        "id": "r-3",
+        "source": "av,n",
+        "target": "to be flexible"
+      },
+      {
+        "id": "r-4",
+        "source": "av",
+        "target": "to bend"
+      },
+      {
+        "id": "r-5",
+        "source": "ç-t",
+        "target": "to get lost"
+      },
+      {
+        "id": "r-6",
+        "source": "ç-ter",
+        "target": "to lose"
+      },
+      {
+        "id": "r-7",
+        "source": "hup,n",
+        "target": "to close"
+      },
+      {
+        "id": "r-8",
+        "source": "hur,n",
+        "target": "to lie (e.g. on the"
+      },
+      {
+        "id": "r-9",
+        "source": "hur",
+        "target": "to lay (e.g. something"
+      },
+      {
+        "id": "r-10",
+        "source": "table)",
+        "target": "on the table)"
+      },
+      {
+        "id": "r-11",
+        "source": "k,vakar",
+        "target": "to become blue"
+      },
+      {
+        "id": "r-12",
+        "source": "k,vakart",
+        "target": "to make blue"
+      },
+      {
+        "id": "r-13",
+        "source": "kuç",
+        "target": "to migrate"
+      },
+      {
+        "id": "r-14",
+        "source": "kuçar",
+        "target": "to resettle"
+      },
+      {
+        "id": "r-15",
+        "source": "puçtar,n",
+        "target": "to get together"
+      },
+      {
+        "id": "r-16",
+        "source": "puçtar",
+        "target": "to gather"
+      },
+      {
+        "id": "r-17",
+        "source": "taptan",
+        "target": "to be trampled"
+      },
+      {
+        "id": "r-18",
+        "source": "tapta",
+        "target": "to trample down"
+      },
+      {
+        "id": "r-19",
+        "source": "tup,n",
+        "target": "to be found"
+      },
+      {
+        "id": "r-20",
+        "source": "tup",
+        "target": "to find"
+      },
+      {
+        "id": "r-21",
+        "source": "uç,n",
+        "target": "to be revealed"
+      },
+      {
+        "id": "r-22",
+        "source": "uç",
+        "target": "to reveal"
+      },
+      {
+        "id": "r-23",
+        "source": "vacka",
+        "target": "to be in a hurry"
+      },
+      {
+        "id": "r-24",
+        "source": "vackat",
+        "target": "to precipitate"
+      },
+      {
+        "id": "r-25",
+        "source": "varalan",
+        "target": "to be smirched"
+      },
+      {
+        "id": "r-26",
+        "source": "varala",
+        "target": "to besmirch"
+      },
+      {
+        "id": "r-27",
+        "source": "v-re",
+        "target": "to be boiling"
+      },
+      {
+        "id": "r-28",
+        "source": "v-ret",
+        "target": "to boil (e.g. water)"
+      },
+      {
+        "id": "r-29",
+        "source": "v-ren",
+        "target": "to learn"
+      },
+      {
+        "id": "r-30",
+        "source": "verent",
+        "target": "to teach"
+      },
+      {
+        "id": "r-31",
+        "source": "vit-n",
+        "target": "to be covered"
+      },
+      {
+        "id": "r-32",
+        "source": "vit",
+        "target": "to cover"
+      },
+      {
+        "id": "r-33",
+        "source": "to enter",
+        "target": "k-rt"
+      }
+    ]
+  },
+  "tasks": [
+    {
+      "id": "t1",
+      "label": "1",
+      "prompt": "Solve the tasks in the Official Problem PDF and record your rules and translations here."
+    }
+  ],
+  "pdf_url": "https://olimpicos.net/files/iol/IOL_2004_Q1-5.pdf",
+  "solution_pdf_url": "https://olimpicos.net/files/iol/IOL_2004_S1-5.pdf"
+}

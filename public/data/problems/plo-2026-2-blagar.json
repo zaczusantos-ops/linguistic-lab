@@ -1,0 +1,72 @@
+{
+  "id": "plo-2026-2-blagar",
+  "title": "Blagar",
+  "olympiad": "PLO",
+  "year": 2026,
+  "language": "Blagar",
+  "type": "rosetta",
+  "difficulty": "Advanced",
+  "source_url": "https://olimpicos.net/plo/#2026",
+  "round": "Junior and Senior",
+  "problem_number": "2",
+  "intro": "Your first task is to determine which ones belong together and then match each pair to its corre- sponding English meaning (answer in index triples, arranged in the order Naijá-Tok Pisin-English, e.g. if you think “101. miks” is a Naijá word that corresponds to “213. salat” that is a Tok Pisin word and both mean “72. mess” in English, then your answer would be 101-213-72). Hint: Both Naijá and Tok Pisin evolved from English contact in multilingual communities; they often resem- ble distant cousins, sharing simple spellings, short compound words, and a love of expressive metaphors, particularly those involving body parts. At the same time, each language has its own personality and its own way of building meanings.",
+  "corpus": {
+    "sourceLabel": "Blagar",
+    "targetLabel": "English / Notes",
+    "entries": [
+      {
+        "id": "r-1",
+        "source": "Assignment 1      (14 marks)",
+        "target": ""
+      }
+    ]
+  },
+  "tasks": [
+    {
+      "id": "t1",
+      "label": "2",
+      "prompt": "(6 marks) Translate the following:"
+    },
+    {
+      "id": "t2",
+      "label": "a",
+      "prompt": "get (English → Tok Pisin)"
+    },
+    {
+      "id": "t3",
+      "label": "b",
+      "prompt": "chop knuckle (Naijá → English)"
+    },
+    {
+      "id": "t4",
+      "label": "c",
+      "prompt": "gras bilong ai (Tok Pisin → English) – Mukund Choudhary Problem 2: Blagar                                                                         (10 marks) In the Blagar language, spoken by 10,000 people in Indonesia, many verbs of motion are used to describe coming and going between different parts of Pura island. Here is a map of the island and a location of 8 villages, with two of them labeled. The names of other villages on the island are Abira,"
+    },
+    {
+      "id": "t5",
+      "label": "1",
+      "prompt": "(6 marks) Write the names of villages 1–6."
+    },
+    {
+      "id": "t6",
+      "label": "2",
+      "prompt": "(2 marks) For going from Abira to Reta, some people say mida and some say ipa. For those that say ipa, which one of the two villages do they pass through on their way to Reta: Harilolong or Melangvala? Observe the following verbs for coming and going between the villages on Pura and places on other islands in Indonesia (Makassar and Maluku): Melangvala to Makassar        ipa Maluku to Harilolong          ipa Going from"
+    },
+    {
+      "id": "t7",
+      "label": "3",
+      "prompt": "(2 marks) What are the motion verbs for the following:"
+    },
+    {
+      "id": "t8",
+      "label": "a",
+      "prompt": "Coming from Maluku to Dolap"
+    },
+    {
+      "id": "t9",
+      "label": "b",
+      "prompt": "Coming from Makassar to Puravemetang – Deeraj Pothapragada"
+    }
+  ],
+  "pdf_url": "https://olimpicos.net/files/plo/PLO_2026_Q2.pdf"
+}

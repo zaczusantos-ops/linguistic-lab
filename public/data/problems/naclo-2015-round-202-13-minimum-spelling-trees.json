@@ -1,0 +1,53 @@
+{
+  "id": "naclo-2015-round-202-13-minimum-spelling-trees",
+  "title": "Minimum Spelling Trees",
+  "olympiad": "NACLO",
+  "year": 2015,
+  "language": "Minimum Spelling Trees",
+  "type": "rosetta",
+  "difficulty": "Intermediate",
+  "source_url": "https://olimpicos.net/naclo/#2015",
+  "round": "Problems",
+  "problem_number": "13",
+  "intro": "Computing devices are limited by their available memory. One can, however, use clever methods to reduce the amount of memory needed to store a text. If one word is already represented in memory, then a similar word can be represented compactly by recording only the differences from the original word. The German word for \"house\" is \"Haus\". German has multiple ways to say \"the house\" depending on the syn- tactic role (case) it plays in the sentence. \"Das Haus\" is used as the subject or direct object of a sentence (nominative or accusative case): \"Das Haus ist grün\" (The house is green) or \"Tom liebt das Haus\" (Tom loves the house). \"Des Hauses\" is used for possessives (genitive case) as in \"Des Hauses Tür\" (the house's door). \"Dem Haus\" (dative case) is used with indirect objects and some locations as in \"auf dem Haus\" (on the house). In this puzzle, we will just be concerned with the noun Haus itself, not with the articles (das, dem, des). The table below shows the singular and plural forms of Haus in each syntactic role (case). For a computer to remember all of these forms, it must efficiently encode them. To do so, we will encode each of the words in the set based on either an already-encoded word in the set or the empty word, along",
+  "corpus": {
+    "sourceLabel": "Minimum Spelling Trees",
+    "targetLabel": "English / Gloss",
+    "entries": [
+      {
+        "id": "r-1",
+        "source": "singular",
+        "target": "plural"
+      },
+      {
+        "id": "r-2",
+        "source": "(““",
+        "target": "( 1+H 2+a"
+      },
+      {
+        "id": "r-3",
+        "source": "3+u 4+s",
+        "target": "→"
+      },
+      {
+        "id": "r-4",
+        "source": "( 2-a 2+ä 6-s",
+        "target": "6+r"
+      },
+      {
+        "id": "r-5",
+        "source": "7+n",
+        "target": "→"
+      }
+    ]
+  },
+  "tasks": [
+    {
+      "id": "t1",
+      "label": "1",
+      "prompt": "Solve the tasks in the Official Problem PDF and record your rules and translations here."
+    }
+  ],
+  "pdf_url": "https://olimpicos.net/files/naclo/NACLO_2015_2_Q13.pdf",
+  "solution_pdf_url": "https://olimpicos.net/files/naclo/NACLO_2015_2_S13.pdf"
+}

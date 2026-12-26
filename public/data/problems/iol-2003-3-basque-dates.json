@@ -1,0 +1,27 @@
+{
+  "id": "iol-2003-3-basque-dates",
+  "title": "Basque Dates",
+  "olympiad": "IOL",
+  "year": 2003,
+  "language": "Basque Dates",
+  "type": "rosetta",
+  "difficulty": "Olympiad",
+  "source_url": "https://olimpicos.net/iol/#2003",
+  "round": "Individual Contest",
+  "problem_number": "3",
+  "intro": "IOL 2003 (Individual Contest) — Problem 3: Basque Dates.\n\nOpen the Official Problem PDF above to inspect any diagrams, scripts, or full formatting.",
+  "corpus": {
+    "sourceLabel": "Basque Dates",
+    "targetLabel": "English / Notes",
+    "entries": []
+  },
+  "tasks": [
+    {
+      "id": "t1",
+      "label": "1",
+      "prompt": "Solve the tasks in the Official Problem PDF and record your rules and translations here."
+    }
+  ],
+  "pdf_url": "https://olimpicos.net/files/iol/IOL_2003_Q1-5.pdf",
+  "solution_pdf_url": "https://olimpicos.net/files/iol/IOL_2003_S1-5.pdf"
+}

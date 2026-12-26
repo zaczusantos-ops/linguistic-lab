@@ -1,0 +1,47 @@
+{
+  "id": "uklo-2020-round-202-5-arapaho-nouns",
+  "title": "Arapaho nouns",
+  "olympiad": "UKLO",
+  "year": 2020,
+  "language": "Arapaho",
+  "type": "rosetta",
+  "difficulty": "Intermediate",
+  "source_url": "https://olimpicos.net/uklo/#2020",
+  "round": "Problems",
+  "problem_number": "5",
+  "intro": "Your name:\n\nThe UK Linguistics Olympiad 2020 Round 2\n\nProblem 5. Arapaho nouns (20 marks) Arapaho is an Algonquian language spoken by about 1,000 people in Wyoming and Oklahoma in the United States.\n\nHere are some Arapaho nouns in the language’s official written form, plus the English meaning. Each noun has several grammatical forms.\n\nFor further explanations (including the meanings marked with *) and the",
+  "corpus": {
+    "sourceLabel": "Arapaho",
+    "targetLabel": "English / Notes",
+    "entries": []
+  },
+  "tasks": [
+    {
+      "id": "t1",
+      "label": "1",
+      "prompt": "questions, see the next page. obviative         locative singular singular        plural singular hisei           hiseinoʔ              hisein            hiseineweʔ          woman hotii           hotiiwoʔ              hotiiw            hotiiwoweʔ          car nebi            nebihoʔ               hibio             nebiheweʔ           my* older sister neicet          neicetino                               neicetineʔ          my* hand"
+    },
+    {
+      "id": "t2",
+      "label": "b",
+      "prompt": "ooto                                    ooteʔ               leg beici3          beicito                                 beiciteʔ            tooth coox            (c)                   (d)               (e)                 enemy ceʔeinox        ceʔeino3o                               ceʔeino3eʔ          bag hinen           hineninoʔ             (f)               (g)                 man wotoo           (h)                   (i)               wotooheʔ            pair of pants"
+    },
+    {
+      "id": "t3",
+      "label": "j",
+      "prompt": "wo3onohoeno           (k)               wo3onohoeneʔ        book"
+    },
+    {
+      "id": "t4",
+      "label": "l",
+      "prompt": "(m)                   niiʔeihiio        (n)                 eagle ceʔibes         ceʔibexo              (o)               (p)                 block (of wood) benes           (q)                   (r)               (s)                 arm"
+    },
+    {
+      "id": "t5",
+      "label": "t",
+      "prompt": "nesihoʔ               (u)               (v)                 my* uncle Your name: The UK Linguistics Olympiad 2020 Round 2 Notes: •    The greyed-out cells indicate that the form does not exist. •    ʔ and 3 are both consonants. ʔ is a glottal stop, the sound in the middle of “uh-oh,” and 3 is θ, the th in think. •    Arapaho pronunciation also involves tones, which have not been included in this problem. •    The ‘obviative’, sometimes called the ‘fourth person’, is a noun form used in some"
+    }
+  ],
+  "pdf_url": "https://olimpicos.net/files/uklo/UKLO_2020_2_Q5.pdf",
+  "solution_pdf_url": "https://olimpicos.net/files/uklo/UKLO_2020_2_S5.pdf"
+}

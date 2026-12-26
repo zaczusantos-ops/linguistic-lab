@@ -1,0 +1,78 @@
+{
+  "id": "uklo-2020-round-202-2-yoruba",
+  "title": "Yoruba",
+  "olympiad": "UKLO",
+  "year": 2020,
+  "language": "Yoruba",
+  "type": "rosetta",
+  "difficulty": "Intermediate",
+  "source_url": "https://olimpicos.net/uklo/#2020",
+  "round": "Problems",
+  "problem_number": "2",
+  "intro": "Your name:\n\nThe UK Linguistics Olympiad 2020 Round 2\n\nProblem 2. Yoruba (20 marks) Yoruba is spoken by almost 30 million people in West Africa. It is written with Roman script, with some additions: • The accents on the vowels represent tones. • e and ẹ represent different vowel sounds. These distinctions are important in Yoruba pronunciation.\n\nHere are some numbers in Yoruba:",
+  "corpus": {
+    "sourceLabel": "Yoruba",
+    "targetLabel": "English / Gloss",
+    "entries": [
+      {
+        "id": "r-1",
+        "source": "èji",
+        "target": "2"
+      },
+      {
+        "id": "r-2",
+        "source": "ẹẹ́rìndilogóji",
+        "target": "36"
+      },
+      {
+        "id": "r-3",
+        "source": "ẹ̀ rin",
+        "target": "4"
+      },
+      {
+        "id": "r-4",
+        "source": "ẹ̀ rìndogóji",
+        "target": "44"
+      },
+      {
+        "id": "r-5",
+        "source": "àrun",
+        "target": "5"
+      },
+      {
+        "id": "r-6",
+        "source": "àádorin",
+        "target": "70"
+      },
+      {
+        "id": "r-7",
+        "source": "ẹ̀ rinlá",
+        "target": "14"
+      },
+      {
+        "id": "r-8",
+        "source": "ẹẹ́tàdilogórin",
+        "target": "77"
+      },
+      {
+        "id": "r-9",
+        "source": "eéjìdilogun",
+        "target": "18"
+      },
+      {
+        "id": "r-10",
+        "source": "ẹ̀ tàdogórin",
+        "target": "83"
+      }
+    ]
+  },
+  "tasks": [
+    {
+      "id": "t1",
+      "label": "1",
+      "prompt": "Solve the tasks in the Official Problem PDF and record your rules and translations here."
+    }
+  ],
+  "pdf_url": "https://olimpicos.net/files/uklo/UKLO_2020_2_Q2.pdf",
+  "solution_pdf_url": "https://olimpicos.net/files/uklo/UKLO_2020_2_S2.pdf"
+}

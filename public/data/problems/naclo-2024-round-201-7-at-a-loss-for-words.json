@@ -1,0 +1,48 @@
+{
+  "id": "naclo-2024-round-201-7-at-a-loss-for-words",
+  "title": "At a Loss for Words",
+  "olympiad": "NACLO",
+  "year": 2024,
+  "language": "At a Loss for Words",
+  "type": "rosetta",
+  "difficulty": "Intermediate",
+  "source_url": "https://olimpicos.net/naclo/#2024",
+  "round": "Problems",
+  "problem_number": "7",
+  "intro": "Make sure you record your answers in your Answer Sheets! Researchers at NACLO Labs are working on machine-to-machine communication, and they need your help with something! They are trying to program two robots to talk to each other about cards with shapes on them. Here are some shapes they are using: The two robots are called Describo and Selectrix. Describo’s job will be to choose a card at random and describe it. Selectrix’s job will be to select the correct card that Describo described. It would be easy for Describo to describe each card uniquely. For example, it could say “filled circle”, “unfilled circle”, and “unfilled square.” But NACLO Labs wants the descriptions to be more efficient. They want the robots to follow something called Rational Speech Acts theory. This theory says that a rational speaker, when deciding what to say, will consider both the cost of their utterance as well as the likelihood that they will be understood. To make matters simple, we will say that the cost of an utterance will just be the number of words it contains: Saying nothing has a cost of zero; saying “filled”, “unfilled”, “square”, or “circle” has a cost",
+  "corpus": {
+    "sourceLabel": "At a Loss for Words",
+    "targetLabel": "English / Gloss",
+    "entries": [
+      {
+        "id": "r-1",
+        "source": "masasevalit",
+        "target": "to take a turn"
+      },
+      {
+        "id": "r-2",
+        "source": "(f)",
+        "target": "taking turns"
+      },
+      {
+        "id": "r-3",
+        "source": "1. “filled”",
+        "target": "2. “unfilled”"
+      },
+      {
+        "id": "r-4",
+        "source": "3. “striped”",
+        "target": "4. “spotted”"
+      }
+    ]
+  },
+  "tasks": [
+    {
+      "id": "t1",
+      "label": "1",
+      "prompt": "Solve the tasks in the Official Problem PDF and record your rules and translations here."
+    }
+  ],
+  "pdf_url": "https://olimpicos.net/files/naclo/NACLO_2024_1_Q1-8.pdf",
+  "solution_pdf_url": "https://olimpicos.net/files/naclo/NACLO_2024_1_S1-8.pdf"
+}

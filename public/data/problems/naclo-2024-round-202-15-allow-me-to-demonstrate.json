@@ -1,0 +1,42 @@
+{
+  "id": "naclo-2024-round-202-15-allow-me-to-demonstrate",
+  "title": "Allow Me To Demonstrate",
+  "olympiad": "NACLO",
+  "year": 2024,
+  "language": "Allow Me To Demonstrate",
+  "type": "rosetta",
+  "difficulty": "Intermediate",
+  "source_url": "https://olimpicos.net/naclo/#2024",
+  "round": "Problems",
+  "problem_number": "15",
+  "intro": "are: 100%       are: 0%          are: 0%         are: 0%          are: 50%\n\nMake sure you record your answers in your Answer Sheets!\n\nDemonstratives are words, such as this and that, that speakers of a language can use to indicate which object or objects they are referring to, and to distinguish those objects from others. Most dialects of English have four demonstratives—this, that, these, those—although some also have yon or yonder. These encode two properties: distance from the speaker (this/that), and the number of the object (this/these). This problem is about other properties that languages might encode in their demonstratives. Specifically, in this problem, we are interested in the following scenario: Two speakers of a language and some objects are at various locations in a valley. One of the speakers uses demonstratives to indicate some of these objects to the other.",
+  "corpus": {
+    "sourceLabel": "Allow Me To Demonstrate",
+    "targetLabel": "English / Gloss",
+    "entries": [
+      {
+        "id": "r-1",
+        "source": "Description of object",
+        "target": "Waray"
+      },
+      {
+        "id": "r-2",
+        "source": "Buru",
+        "target": "Seri"
+      },
+      {
+        "id": "r-3",
+        "source": "G",
+        "target": "G"
+      }
+    ]
+  },
+  "tasks": [
+    {
+      "id": "t1",
+      "label": "1",
+      "prompt": "Solve the tasks in the Official Problem PDF and record your rules and translations here."
+    }
+  ],
+  "pdf_url": "https://olimpicos.net/files/naclo/NACLO_2024_2_Q9-18.pdf"
+}

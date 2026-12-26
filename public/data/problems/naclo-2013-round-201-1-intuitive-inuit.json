@@ -1,0 +1,73 @@
+{
+  "id": "naclo-2013-round-201-1-intuitive-inuit",
+  "title": "Intuitive Inuit",
+  "olympiad": "NACLO",
+  "year": 2013,
+  "language": "Inuit",
+  "type": "rosetta",
+  "difficulty": "Intermediate",
+  "source_url": "https://olimpicos.net/naclo/#2013",
+  "round": "Problems",
+  "problem_number": "1",
+  "intro": "Do not scan this page\n\nThe Inuit live in the Arctic regions of Canada and Greenland, and speak a language called Inuktitut. The In- uit used to be known as Eskimos, but this term is now considered insulting. The writing system used for the Inuktitut language is based on the one devised for writing Cree, a Native American language not related to Inuktitut. The writing system is highly regular and systematic, which should make your task all the easier. One area of Canada where Inuit is spoken is called Nunavut and its capital is Iqaluit. Here is how these two words are written: English has borrowed some words from the Inuit, such as ‘igloo’ which in Inuktitut is written as      wL and is pronounced ‘ihlu’: the ‘hl’ is a lateral fricative, like the LL sound in Welsh, a bit like an ‘s’ combined with an ‘l’.1 The ‘hl’ is treated as a single sound. Your task is to look at the text below – it’s the first part of the Universal Declaration of Human Rights – and",
+  "corpus": {
+    "sourceLabel": "Inuit",
+    "targetLabel": "English / Gloss",
+    "entries": [
+      {
+        "id": "r-1",
+        "source": "YOUR NAME:",
+        "target": "REGISTRATION #"
+      },
+      {
+        "id": "r-2",
+        "source": "Nunavut",
+        "target": "kNK5"
+      },
+      {
+        "id": "r-3",
+        "source": "Iqaluit",
+        "target": "wclw5"
+      },
+      {
+        "id": "r-4",
+        "source": "silarjuarmiut",
+        "target": "nalunaiqsiutingga"
+      },
+      {
+        "id": "r-5",
+        "source": "kinakkutuinnait",
+        "target": "pijunnautinggat"
+      },
+      {
+        "id": "r-6",
+        "source": "YOUR NAME:",
+        "target": "REGISTRATION #"
+      },
+      {
+        "id": "r-7",
+        "source": "YOUR NAME:",
+        "target": "REGISTRATION #"
+      },
+      {
+        "id": "r-8",
+        "source": "B. aput",
+        "target": "‘snow on the ground’"
+      },
+      {
+        "id": "r-9",
+        "source": "D. umiaq",
+        "target": "‘canoe’"
+      }
+    ]
+  },
+  "tasks": [
+    {
+      "id": "t1",
+      "label": "1",
+      "prompt": "Solve the tasks in the Official Problem PDF and record your rules and translations here."
+    }
+  ],
+  "pdf_url": "https://olimpicos.net/files/naclo/NACLO_2013_1_Q1.pdf",
+  "solution_pdf_url": "https://olimpicos.net/files/naclo/NACLO_2013_1_S1.pdf"
+}

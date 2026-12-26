@@ -5,6 +5,7 @@ export type OlympiadCode =
   | 'APLO'
   | 'OnLing'
   | 'HKLO'
+  | 'PLO'
   | 'OBL';
 
 export type ProblemType = 'rosetta' | 'kibuzi' | 'numerals' | 'phonology';
@@ -21,7 +22,11 @@ export interface CatalogEntry {
   language: string;
   type: ProblemType;
   difficulty: ProblemDifficulty;
+  round?: string;
+  problem_number?: string;
   source_url?: string;
+  pdf_url?: string;
+  solution_pdf_url?: string;
   path?: string;
   isCustom?: boolean;
 }
@@ -100,7 +105,11 @@ export interface BaseProblem {
   year: number;
   language: string;
   difficulty: ProblemDifficulty;
+  round?: string;
+  problem_number?: string;
   source_url?: string;
+  pdf_url?: string;
+  solution_pdf_url?: string;
   intro: string;
   tasks: TaskItem[];
   solution?: ProblemSolution;

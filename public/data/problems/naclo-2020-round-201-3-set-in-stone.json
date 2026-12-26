@@ -1,0 +1,246 @@
+{
+  "id": "naclo-2020-round-201-3-set-in-stone",
+  "title": "Set in Stone",
+  "olympiad": "NACLO",
+  "year": 2020,
+  "language": "Set in Stone",
+  "type": "kibuzi",
+  "difficulty": "Intermediate",
+  "source_url": "https://olimpicos.net/naclo/#2020",
+  "round": "Problems",
+  "problem_number": "3",
+  "intro": "Old Persian, one of the two attested Old Iranian languages, was spoken from 600-300 BCE in Achaemenid Persia. Old Persian was written in cuneiform, a writing system produced using wedge-shaped marks in clay tablets inherited from the Sumerian Empire. Below are some words written in Old Persian Cuneiform. On the next page are their transcriptions and English translations in no particular order. Note that one word can be written in two different ways in cuneiform! Here are the transcriptions and English translations of the words on the previous page in no particular order. Note that y, š and č are consonants; ā, ī, and ū are long versions of their corresponding vowels (a, i, and u). Capitalization in transcription is not reflected in the Persian script. C1. Determine the correct correspondences. 26. Equivalent to the Greek name Theodoros (“God-given”)",
+  "corpus": {
+    "sourceLabel": "Set in Stone",
+    "targetLabel": "Translations (Scrambled)",
+    "sourceItems": [
+      {
+        "id": "s-1",
+        "text": "1."
+      },
+      {
+        "id": "s-2",
+        "text": "2."
+      },
+      {
+        "id": "s-3",
+        "text": "3."
+      },
+      {
+        "id": "s-4",
+        "text": "4."
+      },
+      {
+        "id": "s-5",
+        "text": "5."
+      },
+      {
+        "id": "s-6",
+        "text": "6."
+      },
+      {
+        "id": "s-7",
+        "text": "7."
+      },
+      {
+        "id": "s-8",
+        "text": "8."
+      },
+      {
+        "id": "s-9",
+        "text": "9."
+      },
+      {
+        "id": "s-10",
+        "text": "10."
+      },
+      {
+        "id": "s-11",
+        "text": "11."
+      },
+      {
+        "id": "s-12",
+        "text": "12."
+      },
+      {
+        "id": "s-13",
+        "text": "13."
+      },
+      {
+        "id": "s-14",
+        "text": "M. radīy"
+      },
+      {
+        "id": "s-15",
+        "text": "2."
+      },
+      {
+        "id": "s-16",
+        "text": "4."
+      },
+      {
+        "id": "s-17",
+        "text": "7."
+      },
+      {
+        "id": "s-18",
+        "text": "9."
+      },
+      {
+        "id": "s-19",
+        "text": "12."
+      },
+      {
+        "id": "s-20",
+        "text": "14."
+      },
+      {
+        "id": "s-21",
+        "text": "17."
+      },
+      {
+        "id": "s-22",
+        "text": "19."
+      },
+      {
+        "id": "s-23",
+        "text": "22."
+      },
+      {
+        "id": "s-24",
+        "text": "24."
+      }
+    ],
+    "targetItems": [
+      {
+        "id": "t-1",
+        "label": "A",
+        "text": "14."
+      },
+      {
+        "id": "t-2",
+        "label": "B",
+        "text": "15."
+      },
+      {
+        "id": "t-3",
+        "label": "C",
+        "text": "16."
+      },
+      {
+        "id": "t-4",
+        "label": "D",
+        "text": "17."
+      },
+      {
+        "id": "t-5",
+        "label": "E",
+        "text": "18."
+      },
+      {
+        "id": "t-6",
+        "label": "F",
+        "text": "19."
+      },
+      {
+        "id": "t-7",
+        "label": "G",
+        "text": "20."
+      },
+      {
+        "id": "t-8",
+        "label": "H",
+        "text": "21."
+      },
+      {
+        "id": "t-9",
+        "label": "I",
+        "text": "22."
+      },
+      {
+        "id": "t-10",
+        "label": "J",
+        "text": "23."
+      },
+      {
+        "id": "t-11",
+        "label": "K",
+        "text": "24."
+      },
+      {
+        "id": "t-12",
+        "label": "L",
+        "text": "25."
+      },
+      {
+        "id": "t-13",
+        "label": "M",
+        "text": "26."
+      },
+      {
+        "id": "t-14",
+        "label": "N",
+        "text": "because of"
+      },
+      {
+        "id": "t-15",
+        "label": "O",
+        "text": "3."
+      },
+      {
+        "id": "t-16",
+        "label": "P",
+        "text": "5."
+      },
+      {
+        "id": "t-17",
+        "label": "Q",
+        "text": "8."
+      },
+      {
+        "id": "t-18",
+        "label": "R",
+        "text": "10."
+      },
+      {
+        "id": "t-19",
+        "label": "S",
+        "text": "13."
+      },
+      {
+        "id": "t-20",
+        "label": "T",
+        "text": "15."
+      },
+      {
+        "id": "t-21",
+        "label": "U",
+        "text": "18."
+      },
+      {
+        "id": "t-22",
+        "label": "V",
+        "text": "20."
+      },
+      {
+        "id": "t-23",
+        "label": "W",
+        "text": "23."
+      },
+      {
+        "id": "t-24",
+        "label": "X",
+        "text": "25."
+      }
+    ]
+  },
+  "tasks": [
+    {
+      "id": "t1",
+      "label": "1",
+      "prompt": "Solve the tasks in the Official Problem PDF and record your rules and translations here."
+    }
+  ],
+  "pdf_url": "https://olimpicos.net/files/naclo/NACLO_2020_1_Q3.pdf",
+  "solution_pdf_url": "https://olimpicos.net/files/naclo/NACLO_2020_1_S3.pdf"
+}

@@ -1,0 +1,133 @@
+{
+  "id": "iol-2008-2-old-norse",
+  "title": "Old Norse",
+  "olympiad": "IOL",
+  "year": 2008,
+  "language": "Old Norse",
+  "type": "rosetta",
+  "difficulty": "Olympiad",
+  "source_url": "https://olimpicos.net/iol/#2008",
+  "round": "Individual Contest",
+  "problem_number": "2",
+  "intro": "Problem #2 (20 points). The following are four excerpts from Old Norse poems composed around 900 C.E. All of them are written using the meter named dróttkvætt (lit. ‘court meter’): III II One of the main principles of dróttkvætt is alliteration. The first line of each distich (pair of lines) contains two words beginning with the same sound, and the first word of the second line begins with this sound, too: e. g., rausnarsamr, rimmu and ríðviggs (III:3–4). All vowels are considered to alliterate with one another and with j: e. g., ók, ísarnleiki and Jarðar (I:1–2). But this is not the only rule. The texts given above have been handed down in more than one manuscript. Sometimes different words are found in corresponding parts of the text, and the scholars have to decide which of the variants is original. Different considerations may motivate the conclusion. Sometimes the",
+  "corpus": {
+    "sourceLabel": "Old Norse",
+    "targetLabel": "English / Gloss",
+    "entries": [
+      {
+        "id": "r-1",
+        "source": "4",
+        "target": "ríðviggs lagar skíðum."
+      },
+      {
+        "id": "r-2",
+        "source": "þekkiligr með þegnum",
+        "target": "IV"
+      },
+      {
+        "id": "r-3",
+        "source": "6",
+        "target": "(réð egglituðr) seggir . . ."
+      },
+      {
+        "id": "r-4",
+        "source": "b",
+        "target": "; kno ´ttu"
+      },
+      {
+        "id": "r-5",
+        "source": "˛",
+        "target": "spjo´r"
+      },
+      {
+        "id": "r-6",
+        "source": "d",
+        "target": "bitu seggi"
+      },
+      {
+        "id": "r-7",
+        "source": "þás (",
+        "target": "f"
+      },
+      {
+        "id": "r-8",
+        "source": "ho˛lða)",
+        "target": "hugfyldra, hœgra, ríks, rymr,"
+      },
+      {
+        "id": "r-9",
+        "source": "g",
+        "target": "h"
+      },
+      {
+        "id": "r-10",
+        "source": "i",
+        "target": "svírum, so˛ngr, vigra"
+      },
+      {
+        "id": "r-11",
+        "source": "7",
+        "target": "(ho"
+      },
+      {
+        "id": "r-12",
+        "source": "l",
+        "target": "(flugbeiddra"
+      },
+      {
+        "id": "r-13",
+        "source": "m",
+        "target": ")."
+      },
+      {
+        "id": "r-14",
+        "source": "conform to the rules of the genre.",
+        "target": "—Alexander Piperski"
+      },
+      {
+        "id": "r-15",
+        "source": "Drehu",
+        "target": "English"
+      },
+      {
+        "id": "r-16",
+        "source": "drai-hmitrötr, gaa-hmitrötr, i-drai,",
+        "target": "sanctuary, bunch of bananas, calendar,"
+      },
+      {
+        "id": "r-17",
+        "source": "i-jun, i-wahnawa, jun, ngöne-gejë,",
+        "target": "bone, church, coast, awl, Sunday,"
+      },
+      {
+        "id": "r-18",
+        "source": "ngöne-uma, nyine-thin, uma-hmitrötr",
+        "target": "skeleton, wall"
+      },
+      {
+        "id": "r-19",
+        "source": "Cemuhî",
+        "target": "English"
+      },
+      {
+        "id": "r-20",
+        "source": "a-pulut, ba-bwén, ba-jié, bé-ôdu,",
+        "target": "bed, animal, fork, cup, pencil, coast,"
+      },
+      {
+        "id": "r-21",
+        "source": "bé-tii, bé-wöli, bé-wöli-wöta, tii, wöta",
+        "target": "to write, twilight, spur"
+      }
+    ]
+  },
+  "tasks": [
+    {
+      "id": "t1",
+      "label": "1",
+      "prompt": "Solve the tasks in the Official Problem PDF and record your rules and translations here."
+    }
+  ],
+  "pdf_url": "https://olimpicos.net/files/iol/IOL_2008_Q1-5.pdf",
+  "solution_pdf_url": "https://olimpicos.net/files/iol/IOL_2008_S1-5.pdf"
+}

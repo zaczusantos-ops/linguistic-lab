@@ -1,0 +1,156 @@
+{
+  "id": "aplo-2020-1-iaai",
+  "title": "Iaai",
+  "olympiad": "APLO",
+  "year": 2020,
+  "language": "Iaai",
+  "type": "phonology",
+  "difficulty": "Advanced",
+  "source_url": "https://olimpicos.net/aplo/#2020",
+  "round": "Problems",
+  "problem_number": "1",
+  "intro": "Problem 1 (20 points). Here are some phrases spoken by two speakers of Iaai and their English translations in arbitrary order.\n\nSpeaker 1 (male, 50 years old) Speaker 2 (male, 12 years old) (a) For each speaker, determine the correct correspondences. (b) Translate into English: Mention any meaning that is not reflected in the literal translation. (c) Given below are some English words and their Iaai translations:",
+  "corpus": {
+    "formALabel": "Form A",
+    "formBLabel": "Form B",
+    "entries": [
+      {
+        "id": "p-1",
+        "formA": "hoom hu",
+        "formB": "a.",
+        "gloss": "your fire"
+      },
+      {
+        "id": "p-2",
+        "formA": "belem mââng",
+        "formB": "b.",
+        "gloss": "my water"
+      },
+      {
+        "id": "p-3",
+        "formA": "waau haalee Aiawa",
+        "formB": "c.",
+        "gloss": "my bus"
+      },
+      {
+        "id": "p-4",
+        "formA": "uutap taben than",
+        "formB": "d.",
+        "gloss": "your mango"
+      },
+      {
+        "id": "p-5",
+        "formA": "tabik kar",
+        "formB": "e.",
+        "gloss": "your boat"
+      },
+      {
+        "id": "p-6",
+        "formA": "anyik sawakiny",
+        "formB": "f.",
+        "gloss": "the chief ’s chair"
+      },
+      {
+        "id": "p-7",
+        "formA": "anyim meic",
+        "formB": "g.",
+        "gloss": "my necklace"
+      },
+      {
+        "id": "p-8",
+        "formA": "belik köiö",
+        "formB": "h.",
+        "gloss": "Aiawa’s cat"
+      },
+      {
+        "id": "p-9",
+        "formA": "belen koka",
+        "formB": "i.",
+        "gloss": "your goat"
+      },
+      {
+        "id": "p-10",
+        "formA": "anyik tang",
+        "formB": "j.",
+        "gloss": "his yam"
+      },
+      {
+        "id": "p-11",
+        "formA": "anyim karopëë",
+        "formB": "k.",
+        "gloss": "Kua’s mother"
+      },
+      {
+        "id": "p-12",
+        "formA": "haaleem nani",
+        "formB": "l.",
+        "gloss": "his watermelon"
+      },
+      {
+        "id": "p-13",
+        "formA": "an koko",
+        "formB": "m.",
+        "gloss": "his car"
+      },
+      {
+        "id": "p-14",
+        "formA": "hinyö anyi Kua",
+        "formB": "n.",
+        "gloss": "my basket"
+      },
+      {
+        "id": "p-15",
+        "formA": "belik nu",
+        "formB": "o.",
+        "gloss": "his Coke"
+      },
+      {
+        "id": "p-16",
+        "formA": "anyin loto",
+        "formB": "p.",
+        "gloss": "my coconut"
+      },
+      {
+        "id": "p-17",
+        "formA": "an waajem",
+        "formB": "q.",
+        "gloss": "your dugout"
+      },
+      {
+        "id": "p-18",
+        "formA": "dog = kuli",
+        "formB": "tea = trii",
+        "gloss": "canoe = ok"
+      }
+    ]
+  },
+  "tasks": [
+    {
+      "id": "t1",
+      "label": "1",
+      "prompt": "Translate into Iaai in all possible ways:"
+    },
+    {
+      "id": "t2",
+      "label": "r",
+      "prompt": "the cat’s tea"
+    },
+    {
+      "id": "t3",
+      "label": "s",
+      "prompt": "Kua’s coconut"
+    },
+    {
+      "id": "t4",
+      "label": "t",
+      "prompt": "his canoe"
+    },
+    {
+      "id": "t5",
+      "label": "u",
+      "prompt": "my dog △ !    Iaai belongs to the Austronesian family. It is spoken by approx. 4,000 people in Ouvéa Island, New Caledonia. â, ë and ö are vowels. A dugout is a long, narrow canoe made of a tree trunk. A yam is a starchy vegetable, similar to a sweet potato. Coke is a carbonated beverage sold around the world by The Coca-Cola Company, an American multinational company. Aiawa and Kua are names of people. —Rujul Gandhi"
+    }
+  ],
+  "pdf_url": "https://olimpicos.net/files/aplo/APLO_2020_Q1.pdf",
+  "solution_pdf_url": "https://olimpicos.net/files/aplo/APLO_2020_S1.pdf"
+}

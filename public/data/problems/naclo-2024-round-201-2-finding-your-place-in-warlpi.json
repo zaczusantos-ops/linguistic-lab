@@ -1,0 +1,223 @@
+{
+  "id": "naclo-2024-round-201-2-finding-your-place-in-warlpi",
+  "title": "Finding Your Place in Warlpiri",
+  "olympiad": "NACLO",
+  "year": 2024,
+  "language": "Warlpiri",
+  "type": "rosetta",
+  "difficulty": "Intermediate",
+  "source_url": "https://olimpicos.net/naclo/#2024",
+  "round": "Problems",
+  "problem_number": "2",
+  "intro": "birthday gift for a Medieval monk. What is the English word? Write it on your Answer Sheet.\n\nMake sure you record your answers in your Answer Sheets!\n\nWarlpiri is a language spoken by about 3,000 people in Central Australia. The Warlpiri people are originally from the Tanami Desert in Australia’s Northern Territory; most still live in that area, but many also live in other parts of Australia. In Warlpiri-speaking communities, such as Lajamanu, Yuendumu, Willowra, and Nyirripi, schools offer bilingual education programs in both Warlpiri and English. B1. Below are some sentences in Warlpiri, along with English translations. On your Answer Sheet, write the sentences that should go in the two blank spaces. Here are some more sentences. Study them, and then answer the questions below. B2. Two of the Warlpiri words in the following list have the same meaning as each other. On your Answer",
+  "corpus": {
+    "sourceLabel": "Warlpiri",
+    "targetLabel": "English / Gloss",
+    "entries": [
+      {
+        "id": "r-1",
+        "source": "Warlpiri",
+        "target": "English"
+      },
+      {
+        "id": "r-2",
+        "source": "Maliki ka marlungka karrimi.",
+        "target": "The dog is standing on the kangaroo."
+      },
+      {
+        "id": "r-3",
+        "source": "Maliki ka marlungka nyinami.",
+        "target": "The dog is sitting on the kangaroo."
+      },
+      {
+        "id": "r-4",
+        "source": "Maliki ka karntangka karrimi.",
+        "target": "The dog is standing on the woman."
+      },
+      {
+        "id": "r-5",
+        "source": "Marlu ka nantuwurla karrimi.",
+        "target": "The kangaroo is standing on the horse."
+      },
+      {
+        "id": "r-6",
+        "source": "Karnta ka kuurlurla ngunami.",
+        "target": "The woman is lying in the school."
+      },
+      {
+        "id": "r-7",
+        "source": "Maliki ka nantuwurla ngunami.",
+        "target": "(a)"
+      },
+      {
+        "id": "r-8",
+        "source": "(b)",
+        "target": "The kangaroo is sitting in the school."
+      },
+      {
+        "id": "r-9",
+        "source": "Warlpiri",
+        "target": "English"
+      },
+      {
+        "id": "r-10",
+        "source": "Nantuwu ka yaparranjirla nyinami.",
+        "target": "The horse is sitting on the teenage boy."
+      },
+      {
+        "id": "r-11",
+        "source": "Luurnpa ka mardukujarla nyinami.",
+        "target": "The kingfisher bird is sitting on the woman."
+      },
+      {
+        "id": "r-12",
+        "source": "10. Yaparranji ka paarlparla nyinami.",
+        "target": "The teenage boy is sitting on the calf (of the leg)."
+      },
+      {
+        "id": "r-13",
+        "source": "11. Mardukuja ka pirlingka ngunami.",
+        "target": "The woman is lying on the hill."
+      },
+      {
+        "id": "r-14",
+        "source": "12. Pirli ka raangka nyinami.",
+        "target": "The hill is sitting in the clearing."
+      },
+      {
+        "id": "r-15",
+        "source": "i. Wati means “man”, so “on the man” is:",
+        "target": "iv. Wulpayi means “creek”, so “in the creek” is:"
+      },
+      {
+        "id": "r-16",
+        "source": "A. watirla",
+        "target": "B. watingka"
+      },
+      {
+        "id": "r-17",
+        "source": "A. wulpayirla",
+        "target": "B. wulpayingka"
+      },
+      {
+        "id": "r-18",
+        "source": "ii. Warlu means “fire”, so “in the fire” is:",
+        "target": "v. Ngurra means “home”, so “at home” is:"
+      },
+      {
+        "id": "r-19",
+        "source": "A. warlurla",
+        "target": "B. warlungka"
+      },
+      {
+        "id": "r-20",
+        "source": "A. ngurrarla",
+        "target": "B. ngurrangka"
+      },
+      {
+        "id": "r-21",
+        "source": "iii. Jaaji means “church”, so “in the church” is:",
+        "target": "vi. Yama means “shade”, so “in the shade” is:"
+      },
+      {
+        "id": "r-22",
+        "source": "A. jaajirla",
+        "target": "B. jaajingka"
+      },
+      {
+        "id": "r-23",
+        "source": "A. yamarla",
+        "target": "B. yamangka"
+      },
+      {
+        "id": "r-24",
+        "source": "January 7",
+        "target": "Kɔsi (male child)"
+      },
+      {
+        "id": "r-25",
+        "source": "January 27",
+        "target": "Kwami (male child)"
+      },
+      {
+        "id": "r-26",
+        "source": "January 9",
+        "target": "Kɔbla (male child)"
+      },
+      {
+        "id": "r-27",
+        "source": "February 6",
+        "target": "Abla (female child)"
+      },
+      {
+        "id": "r-28",
+        "source": "January 11",
+        "target": "Yawa (female child)"
+      },
+      {
+        "id": "r-29",
+        "source": "February 11",
+        "target": "Akosua (female child)"
+      },
+      {
+        "id": "r-30",
+        "source": "January 14",
+        "target": "Kwasi (male child)"
+      },
+      {
+        "id": "r-31",
+        "source": "February 13",
+        "target": "Kwamla (male child)"
+      },
+      {
+        "id": "r-32",
+        "source": "January 15",
+        "target": "Kɔdzo (male child)"
+      },
+      {
+        "id": "r-33",
+        "source": "February 22",
+        "target": "Yao (male child)"
+      },
+      {
+        "id": "r-34",
+        "source": "January 20",
+        "target": "Ami (female child)"
+      },
+      {
+        "id": "r-35",
+        "source": "February 26",
+        "target": "Adzoa (female child)"
+      },
+      {
+        "id": "r-36",
+        "source": "January 24",
+        "target": "Aku (female child)"
+      },
+      {
+        "id": "r-37",
+        "source": "(i) January 10",
+        "target": "(a) Afua"
+      },
+      {
+        "id": "r-38",
+        "source": "(ii) January 13",
+        "target": "(b) Kɔku"
+      },
+      {
+        "id": "r-39",
+        "source": "(iii) January 16",
+        "target": "(c) Yao"
+      }
+    ]
+  },
+  "tasks": [
+    {
+      "id": "t1",
+      "label": "1",
+      "prompt": "Solve the tasks in the Official Problem PDF and record your rules and translations here."
+    }
+  ],
+  "pdf_url": "https://olimpicos.net/files/naclo/NACLO_2024_1_Q1-8.pdf",
+  "solution_pdf_url": "https://olimpicos.net/files/naclo/NACLO_2024_1_S1-8.pdf"
+}

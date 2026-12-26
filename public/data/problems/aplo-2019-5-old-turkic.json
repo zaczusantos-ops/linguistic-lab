@@ -1,0 +1,218 @@
+{
+  "id": "aplo-2019-5-old-turkic",
+  "title": "Old Turkic",
+  "olympiad": "APLO",
+  "year": 2019,
+  "language": "Old Turkic",
+  "type": "phonology",
+  "difficulty": "Advanced",
+  "source_url": "https://olimpicos.net/aplo/#2019",
+  "round": "Problems",
+  "problem_number": "5",
+  "intro": "Problem 5 (20 points). Here are some Old Turkic words written in the Old Turkic script, their Roman transcriptions and their English translations:",
+  "corpus": {
+    "formALabel": "Form A",
+    "formBLabel": "Form B",
+    "entries": [
+      {
+        "id": "p-1",
+        "formA": "𐰴𐰑",
+        "formB": "adaq",
+        "gloss": "foot"
+      },
+      {
+        "id": "p-2",
+        "formA": "𐰣𐰆𐱃𐰞",
+        "formB": "altun",
+        "gloss": "gold"
+      },
+      {
+        "id": "p-3",
+        "formA": "𐰃𐱃𐰢",
+        "formB": "amtï",
+        "gloss": "now"
+      },
+      {
+        "id": "p-4",
+        "formA": "𐰃𐱅𐰇𐰏𐰓",
+        "formB": "ädgüti",
+        "gloss": "well (adv.)"
+      },
+      {
+        "id": "p-5",
+        "formA": "𐰇𐰏𐰭𐰋",
+        "formB": "bäŋgü",
+        "gloss": "eternal"
+      },
+      {
+        "id": "p-6",
+        "formA": "𐰍𐰍𐰞𐱁𐰉",
+        "formB": "bašlïɣïɣ",
+        "gloss": "the head-bearer, the arrogant one"
+      },
+      {
+        "id": "p-7",
+        "formA": "𐰔𐰢𐰠𐰃𐰋",
+        "formB": "bilmäz",
+        "gloss": "he/she does not know"
+      },
+      {
+        "id": "p-8",
+        "formA": "𐰣𐰑𐰆𐰉",
+        "formB": "bodun",
+        "gloss": "populace"
+      },
+      {
+        "id": "p-9",
+        "formA": "𐰭𐰞𐰆𐰉",
+        "formB": "buluŋ",
+        "gloss": "corner"
+      },
+      {
+        "id": "p-10",
+        "formA": "𐰀𐰼𐰲𐰃",
+        "formB": "ičrä",
+        "gloss": "inside"
+      },
+      {
+        "id": "p-11",
+        "formA": "𐰆𐰣𐰍𐰲𐰃",
+        "formB": "ïčɣïnu",
+        "gloss": "after losing"
+      },
+      {
+        "id": "p-12",
+        "formA": "𐰢𐱅𐰼𐰇𐰠𐰚",
+        "formB": "kälürtüm",
+        "gloss": "I brought"
+      },
+      {
+        "id": "p-13",
+        "formA": "𐰀𐱅𐰠𐰇𐰚",
+        "formB": "költä",
+        "gloss": "at the lake"
+      },
+      {
+        "id": "p-14",
+        "formA": "𐰣𐰞𐰍𐰆",
+        "formB": "oɣlan",
+        "gloss": "boy"
+      },
+      {
+        "id": "p-15",
+        "formA": "𐰃𐱃𐰃𐰞𐰍𐰆",
+        "formB": "oɣlïtï",
+        "gloss": "their sons"
+      },
+      {
+        "id": "p-16",
+        "formA": "𐰃𐱅𐰠𐰇",
+        "formB": "ölti",
+        "gloss": "he/she killed"
+      },
+      {
+        "id": "p-17",
+        "formA": "𐰀𐰺𐰴",
+        "formB": "qara",
+        "gloss": "black"
+      },
+      {
+        "id": "p-18",
+        "formA": "𐱁𐰃𐰴",
+        "formB": "qïš",
+        "gloss": "winter"
+      },
+      {
+        "id": "p-19",
+        "formA": "𐰉𐰆𐰽",
+        "formB": "sub",
+        "gloss": "water"
+      },
+      {
+        "id": "p-20",
+        "formA": "𐱁𐰚𐰼𐰃𐱅",
+        "formB": "tirkiš",
+        "gloss": "to go on in a sequence"
+      },
+      {
+        "id": "p-21",
+        "formA": "𐰾𐰃𐰠𐰇𐱅",
+        "formB": "tölis",
+        "gloss": "Tölis (personal name)"
+      },
+      {
+        "id": "p-22",
+        "formA": "𐰍𐰞𐰆",
+        "formB": "uluɣ",
+        "gloss": "great"
+      },
+      {
+        "id": "p-23",
+        "formA": "𐰤𐰾𐰔𐰢𐰇",
+        "formB": "ümüzsän",
+        "gloss": "you will not think"
+      },
+      {
+        "id": "p-24",
+        "formA": "𐰃𐰔𐰖",
+        "formB": "yazï",
+        "gloss": "plains, ﬁeld"
+      },
+      {
+        "id": "p-25",
+        "formA": "𐰃𐱅𐰼𐰏𐰇𐰘",
+        "formB": "yügürti",
+        "gloss": "it ﬂowed"
+      }
+    ]
+  },
+  "tasks": [
+    {
+      "id": "t1",
+      "label": "a",
+      "prompt": "Write out in the Old Turkic script:"
+    },
+    {
+      "id": "t2",
+      "label": "1",
+      "prompt": "ärän       men"
+    },
+    {
+      "id": "t3",
+      "label": "2",
+      "prompt": "bïčdï      he/she cut"
+    },
+    {
+      "id": "t4",
+      "label": "3",
+      "prompt": "köŋül      heart"
+    },
+    {
+      "id": "t5",
+      "label": "4",
+      "prompt": "otuz       thirty"
+    },
+    {
+      "id": "t6",
+      "label": "5",
+      "prompt": "qaɣan      khagan"
+    },
+    {
+      "id": "t7",
+      "label": "6",
+      "prompt": "tizligig   the knee-bearer, the mighty one"
+    },
+    {
+      "id": "t8",
+      "label": "b",
+      "prompt": "Provide all possible Roman transcriptions of the following word: 𐰢𐰏𐰠𐰇"
+    },
+    {
+      "id": "t9",
+      "label": "c",
+      "prompt": "Describe the spelling rules of the Old Turkic script. ! △    Old Turkic is the earliest attested member of the Turkic language family, found in Göktürk and Uyghur inscriptions dating from the 7th to the 13th century. Old Turkic is attested in various writing systems including the Old Turkic script, which was in use from the 8th to the 10th century. ä ≈ e in pet. ï is pronounced somewhat like u in put, but without rounding the lips. ö and"
+    }
+  ],
+  "pdf_url": "https://olimpicos.net/files/aplo/APLO_2019_Q5.pdf",
+  "solution_pdf_url": "https://olimpicos.net/files/aplo/APLO_2019_S5.pdf"
+}

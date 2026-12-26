@@ -1,0 +1,26 @@
+{
+  "id": "iol-2003-2-arabic-arithmetic",
+  "title": "Arabic Arithmetic",
+  "olympiad": "IOL",
+  "year": 2003,
+  "language": "Arabic Arithmetic",
+  "type": "numerals",
+  "difficulty": "Olympiad",
+  "source_url": "https://olimpicos.net/iol/#2003",
+  "round": "Individual Contest",
+  "problem_number": "2",
+  "intro": "IOL 2003 (Individual Contest) — Problem 2: Arabic Arithmetic.\n\nOpen the Official Problem PDF above to inspect any diagrams, scripts, or full formatting.",
+  "corpus": {
+    "kind": "list",
+    "entries": []
+  },
+  "tasks": [
+    {
+      "id": "t1",
+      "label": "1",
+      "prompt": "Solve the tasks in the Official Problem PDF and record your rules and translations here."
+    }
+  ],
+  "pdf_url": "https://olimpicos.net/files/iol/IOL_2003_Q1-5.pdf",
+  "solution_pdf_url": "https://olimpicos.net/files/iol/IOL_2003_S1-5.pdf"
+}

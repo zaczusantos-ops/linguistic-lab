@@ -1,0 +1,153 @@
+{
+  "id": "uklo-2023-round-202-3-pular",
+  "title": "Pular",
+  "olympiad": "UKLO",
+  "year": 2023,
+  "language": "Pular",
+  "type": "rosetta",
+  "difficulty": "Intermediate",
+  "source_url": "https://olimpicos.net/uklo/#2023",
+  "round": "Problems",
+  "problem_number": "3",
+  "intro": "Problem 3. Pular (20 marks) Pular is an Atlantic-Congo language spoken by approximately 13.8 million Fula people mostly in the Fouta Djallon region of Guinea. Below are some sentences in Pular with their English translations. Note that Q 3.1 Translate into English: Q 3.2 Translate into Pular: Q 3.3 Explain your solution.",
+  "corpus": {
+    "sourceLabel": "Pular",
+    "targetLabel": "English / Gloss",
+    "entries": [
+      {
+        "id": "r-1",
+        "source": "Name:",
+        "target": "2023-Round 2"
+      },
+      {
+        "id": "r-2",
+        "source": "ɓ, ɗ, and ñ are consonants.",
+        "target": "Fouta Djallon, Guinea"
+      },
+      {
+        "id": "r-3",
+        "source": "Wañoowo remi puteeje.",
+        "target": "A hunter has farmed sweet potatoes."
+      },
+      {
+        "id": "r-4",
+        "source": "Ñaariiru ndun jooɗoo.",
+        "target": "The cat sits."
+      },
+      {
+        "id": "r-5",
+        "source": "Jannoowo asii.",
+        "target": "A teacher has dug."
+      },
+      {
+        "id": "r-6",
+        "source": "Kerooru luɓi booto on.",
+        "target": "A monkey has shut the sack."
+      },
+      {
+        "id": "r-7",
+        "source": "Defooɓe ɓen janna bareeji ɗin.",
+        "target": "The chefs teach the dogs."
+      },
+      {
+        "id": "r-8",
+        "source": "Jangoowo on defa puteere.",
+        "target": "The student cooks a sweet potato."
+      },
+      {
+        "id": "r-9",
+        "source": "Gookiiji jannee.",
+        "target": "Gorillas are taught."
+      },
+      {
+        "id": "r-10",
+        "source": "Kobokoboore nden ñaamaa.",
+        "target": "The aubergine has been eaten."
+      },
+      {
+        "id": "r-11",
+        "source": "Maafeeji ɗin danndee.",
+        "target": "The sauces are saved."
+      },
+      {
+        "id": "r-12",
+        "source": "Ñawndooɓe ɓen udditi saaku on.",
+        "target": "The doctors have opened the bag."
+      },
+      {
+        "id": "r-13",
+        "source": "Bareeru asa luuro.",
+        "target": "A dog digs a hole."
+      },
+      {
+        "id": "r-14",
+        "source": "Kerooru lootoo.",
+        "target": "A monkey washes itself."
+      },
+      {
+        "id": "r-15",
+        "source": "Deemuuji ɗin looti ɓoheeje ɗen.",
+        "target": "The chimpanzees have washed the baobab fruits."
+      },
+      {
+        "id": "r-16",
+        "source": "Bootooji ɗin udditii.",
+        "target": "The sacks were open / have opened themselves."
+      },
+      {
+        "id": "r-17",
+        "source": "(a)",
+        "target": "Jannooɓe ñawndi jangooɓe ɓen."
+      },
+      {
+        "id": "r-18",
+        "source": "(b)",
+        "target": "Luurooji ɗin lootaa."
+      },
+      {
+        "id": "r-19",
+        "source": "(c)",
+        "target": "Kerooji ɗin jooɗii."
+      },
+      {
+        "id": "r-20",
+        "source": "(d)",
+        "target": "Defoowo on loota puteere nden."
+      },
+      {
+        "id": "r-21",
+        "source": "(a)",
+        "target": "The chimpanzee is hunted."
+      },
+      {
+        "id": "r-22",
+        "source": "(b)",
+        "target": "Farmers eat the aubergines."
+      },
+      {
+        "id": "r-23",
+        "source": "(c)",
+        "target": "Bags are shut / shut themselves."
+      },
+      {
+        "id": "r-24",
+        "source": "(d)",
+        "target": "The gorilla has saved the baobab fruit."
+      },
+      {
+        "id": "r-25",
+        "source": "(e)",
+        "target": "The saviour cooks the sauce."
+      }
+    ]
+  },
+  "tasks": [
+    {
+      "id": "t1",
+      "label": "1",
+      "prompt": "Question 3 Page 1 of 1"
+    }
+  ],
+  "pdf_url": "https://olimpicos.net/files/uklo/UKLO_2023_2_Q3.pdf",
+  "solution_pdf_url": "https://olimpicos.net/files/uklo/UKLO_2023_2_S3.pdf"
+}

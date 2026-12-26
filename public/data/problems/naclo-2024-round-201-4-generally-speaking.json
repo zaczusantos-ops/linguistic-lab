@@ -1,0 +1,126 @@
+{
+  "id": "naclo-2024-round-201-4-generally-speaking",
+  "title": "Generally Speaking",
+  "olympiad": "NACLO",
+  "year": 2024,
+  "language": "Generally Speaking",
+  "type": "kibuzi",
+  "difficulty": "Intermediate",
+  "source_url": "https://olimpicos.net/naclo/#2024",
+  "round": "Problems",
+  "problem_number": "4",
+  "intro": "Below are calendars for January and February 2024, which may be helpful for answering the questions on the previous page.\n\nThink about these two examples: It’s unlikely that you have seen either of these examples before. Nonetheless, you can probably tell that example A is a possible English sentence (it’s certainly strange, but it is grammatical—that is, it obeys all the rules of English sentence structure), while example B could not be an English sentence. How are we able to make judgments about sentences we have never seen before? This question relates to the broader topic of generalization—applying what you have learned to new situations or examples. Generalization is an important concept in computational linguistics because we want to build computers that can effectively generalize to sentences they have never seen before. At NACLO Labs, to study generalization, we have created four different computers that are able to learn from",
+  "corpus": {
+    "sourceLabel": "Generally Speaking",
+    "targetLabel": "Translations (Scrambled)",
+    "sourceItems": [
+      {
+        "id": "s-1",
+        "text": "The programmer visited the blacksmith."
+      },
+      {
+        "id": "s-2",
+        "text": "The main detective visited the ballerina.          G         G         G        G         G"
+      },
+      {
+        "id": "s-3",
+        "text": "The linguist is tall.                              G         G         G        G         G"
+      },
+      {
+        "id": "s-4",
+        "text": "The cartoonist saw the spy.                        G         G         G        G         G"
+      },
+      {
+        "id": "s-5",
+        "text": "The linguist visited the spy.                      U         G         G        G         G"
+      },
+      {
+        "id": "s-6",
+        "text": "The main concierge saw the blacksmith.             U         G         G        G         G"
+      },
+      {
+        "id": "s-7",
+        "text": "The ballerina is asleep.                           U         G         G        G         G"
+      },
+      {
+        "id": "s-8",
+        "text": "The cartoonist met the programmer.                 U         G         G        G         G"
+      },
+      {
+        "id": "s-9",
+        "text": "The woodcarver visited the programmer.             U         U         G        G         G"
+      },
+      {
+        "id": "s-10",
+        "text": "The linguist saw the haberdasher.                  U         U         G        G         G"
+      },
+      {
+        "id": "s-11",
+        "text": "The famous concierge visited the watchmaker.       U         U         G        G         G"
+      },
+      {
+        "id": "s-12",
+        "text": "The linguist is cheerful.                          U         U         G        G         G"
+      },
+      {
+        "id": "s-13",
+        "text": "The calligrapher watchmaker visited met.           U         U         U        G         U"
+      },
+      {
+        "id": "s-14",
+        "text": "The knowledgeable cheerful talented.               U         U         U        G         U"
+      },
+      {
+        "id": "s-15",
+        "text": "The tall detective saw the ballerina.              U             (a)   G        G         G"
+      },
+      {
+        "id": "s-16",
+        "text": "The linguist saw the yodeler.                      U             (b)   G        G         G"
+      },
+      {
+        "id": "s-17",
+        "text": "The visited met linguist programmer.               U             (c)   U        G         U"
+      },
+      {
+        "id": "s-18",
+        "text": "The yodeler met the woodcarver.                    U             (d)   G        G         G"
+      },
+      {
+        "id": "s-19",
+        "text": "The watchmaker is famous.                          U             (e)   G        G         G"
+      }
+    ],
+    "targetItems": [
+      {
+        "id": "t-1",
+        "label": "D",
+        "text": "Generally Speaking (1/4) [20 Points]"
+      },
+      {
+        "id": "t-2",
+        "label": "A",
+        "text": "The hummingbird interviewed the penguin."
+      },
+      {
+        "id": "t-3",
+        "label": "B",
+        "text": "The the interviewed penguin hummingbird."
+      },
+      {
+        "id": "t-4",
+        "label": "D",
+        "text": "Generally Speaking (2/4)"
+      }
+    ]
+  },
+  "tasks": [
+    {
+      "id": "t1",
+      "label": "1",
+      "prompt": "Solve the tasks in the Official Problem PDF and record your rules and translations here."
+    }
+  ],
+  "pdf_url": "https://olimpicos.net/files/naclo/NACLO_2024_1_Q1-8.pdf",
+  "solution_pdf_url": "https://olimpicos.net/files/naclo/NACLO_2024_1_S1-8.pdf"
+}

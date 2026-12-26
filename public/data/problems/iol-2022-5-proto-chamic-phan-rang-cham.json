@@ -1,0 +1,303 @@
+{
+  "id": "iol-2022-5-proto-chamic-phan-rang-cham",
+  "title": "Proto-Chamic, Phan Rang Cham and Tsat",
+  "olympiad": "IOL",
+  "year": 2022,
+  "language": "Proto-Chamic",
+  "type": "rosetta",
+  "difficulty": "Olympiad",
+  "source_url": "https://olimpicos.net/iol/#2022",
+  "round": "Individual Contest",
+  "problem_number": "5",
+  "intro": "Problem 5 (20 points). Proto-Chamic is the theorised common ancestor of all the languages in the Chamic group within the Austronesian family. It was reconstructed by linguists by comparing its many present-day descendants, among which are Phan Rang Cham and Tsat. Here are some words in Proto-Chamic, Phan Rang Cham and Tsat, and their meanings: Cham (a) No descendant of the Proto-Chamic word *bala can be found in the present-day Tsat language. However, what would it have become if it had survived? Individual Contest Problems (b) Fill in the blanks (1–18). The shaded cells do not need to be filled. Proto-Chamic       Phan                           Rang                 Tsat                                                 meaning Cham *kulit             kaliʔ                                                . . . . . . . . . . . . . . . . . . . . . . . (1)   skin",
+  "corpus": {
+    "sourceLabel": "Proto-Chamic",
+    "targetLabel": "English / Gloss",
+    "entries": [
+      {
+        "id": "r-1",
+        "source": "Proto-Chamic",
+        "target": "Phan"
+      },
+      {
+        "id": "r-2",
+        "source": "Rang Tsat",
+        "target": "meaning"
+      },
+      {
+        "id": "r-3",
+        "source": "*ʔikaːn",
+        "target": "ikan"
+      },
+      {
+        "id": "r-4",
+        "source": "kaːn³³",
+        "target": "fish"
+      },
+      {
+        "id": "r-5",
+        "source": "*dikiʔ",
+        "target": "takiʔ"
+      },
+      {
+        "id": "r-6",
+        "source": "kiʔ⁴²",
+        "target": "few"
+      },
+      {
+        "id": "r-7",
+        "source": "*dilah",
+        "target": "talàh"
+      },
+      {
+        "id": "r-8",
+        "source": "la⁵⁵",
+        "target": "tongue"
+      },
+      {
+        "id": "r-9",
+        "source": "*jalaːn",
+        "target": "calàn"
+      },
+      {
+        "id": "r-10",
+        "source": "laːn¹¹",
+        "target": "road"
+      },
+      {
+        "id": "r-11",
+        "source": "*lima",
+        "target": "limɨ"
+      },
+      {
+        "id": "r-12",
+        "source": "ma³³",
+        "target": "5"
+      },
+      {
+        "id": "r-13",
+        "source": "*lanah",
+        "target": "linɨh"
+      },
+      {
+        "id": "r-14",
+        "source": "na⁵⁵",
+        "target": "pus"
+      },
+      {
+        "id": "r-15",
+        "source": "*dua lapan",
+        "target": "tàlipan"
+      },
+      {
+        "id": "r-16",
+        "source": "paːnʔ⁴²",
+        "target": "8"
+      },
+      {
+        "id": "r-17",
+        "source": "*labaːt",
+        "target": "lipàʔ"
+      },
+      {
+        "id": "r-18",
+        "source": "phaːʔ⁴²",
+        "target": "to walk"
+      },
+      {
+        "id": "r-19",
+        "source": "*bara",
+        "target": "pirà"
+      },
+      {
+        "id": "r-20",
+        "source": "phia¹¹",
+        "target": "shoulder"
+      },
+      {
+        "id": "r-21",
+        "source": "*bahrow",
+        "target": "piròw"
+      },
+      {
+        "id": "r-22",
+        "source": "phiə¹¹",
+        "target": "new"
+      },
+      {
+        "id": "r-23",
+        "source": "*bulow",
+        "target": "pilòw"
+      },
+      {
+        "id": "r-24",
+        "source": "phiə¹¹",
+        "target": "body hair"
+      },
+      {
+        "id": "r-25",
+        "source": "*paley",
+        "target": "paley"
+      },
+      {
+        "id": "r-26",
+        "source": "piai³³",
+        "target": "village"
+      },
+      {
+        "id": "r-27",
+        "source": "*masam",
+        "target": "mɨtham"
+      },
+      {
+        "id": "r-28",
+        "source": "saːnʔ⁴²",
+        "target": "vinegar"
+      },
+      {
+        "id": "r-29",
+        "source": "*basah",
+        "target": "pathah"
+      },
+      {
+        "id": "r-30",
+        "source": "sa⁵⁵",
+        "target": "wet"
+      },
+      {
+        "id": "r-31",
+        "source": "*bəsey",
+        "target": "pathey"
+      },
+      {
+        "id": "r-32",
+        "source": "sai¹¹",
+        "target": "iron"
+      },
+      {
+        "id": "r-33",
+        "source": "*mata",
+        "target": "mɨta"
+      },
+      {
+        "id": "r-34",
+        "source": "ta³³",
+        "target": "eye"
+      },
+      {
+        "id": "r-35",
+        "source": "*rataːk",
+        "target": "rataʔ"
+      },
+      {
+        "id": "r-36",
+        "source": "taːʔ²⁴",
+        "target": "beans"
+      },
+      {
+        "id": "r-37",
+        "source": "*hatay",
+        "target": "hatay"
+      },
+      {
+        "id": "r-38",
+        "source": "taːiʔ⁴²",
+        "target": "liver"
+      },
+      {
+        "id": "r-39",
+        "source": "*paday",
+        "target": "patày"
+      },
+      {
+        "id": "r-40",
+        "source": "thaːiʔ⁴²",
+        "target": "paddy rice"
+      },
+      {
+        "id": "r-41",
+        "source": "*padam",
+        "target": "patàm"
+      },
+      {
+        "id": "r-42",
+        "source": "thaːnʔ⁴²",
+        "target": "to extinguish"
+      },
+      {
+        "id": "r-43",
+        "source": "*ʔiduŋ",
+        "target": "itùng"
+      },
+      {
+        "id": "r-44",
+        "source": "thuŋ¹¹",
+        "target": "nose"
+      },
+      {
+        "id": "r-45",
+        "source": "*batuk",
+        "target": "patuʔ"
+      },
+      {
+        "id": "r-46",
+        "source": "tuʔ⁴²",
+        "target": "to cough"
+      },
+      {
+        "id": "r-47",
+        "source": "*maray",
+        "target": "mɨray"
+      },
+      {
+        "id": "r-48",
+        "source": "zaːiʔ⁴²",
+        "target": "to come"
+      },
+      {
+        "id": "r-49",
+        "source": "*ʔurat",
+        "target": "uraʔ"
+      },
+      {
+        "id": "r-50",
+        "source": "zaʔ²⁴",
+        "target": "tendon"
+      },
+      {
+        "id": "r-51",
+        "source": "*rək",
+        "target": "rəʔ"
+      },
+      {
+        "id": "r-52",
+        "source": "zəʔ²⁴",
+        "target": "grass"
+      },
+      {
+        "id": "r-53",
+        "source": "*bala",
+        "target": "pilà"
+      },
+      {
+        "id": "r-54",
+        "source": "[see (a)]",
+        "target": "widowed"
+      },
+      {
+        "id": "r-55",
+        "source": "!",
+        "target": "Phan Rang Cham (or Eastern Cham) is spoken by approx. 73,000 people in south-central"
+      }
+    ]
+  },
+  "tasks": [
+    {
+      "id": "t1",
+      "label": "1",
+      "prompt": "Solve the tasks in the Official Problem PDF and record your rules and translations here."
+    }
+  ],
+  "pdf_url": "https://olimpicos.net/files/iol/IOL_2022_Q1-5.pdf",
+  "solution_pdf_url": "https://olimpicos.net/files/iol/IOL_2022_S1-5.pdf"
+}

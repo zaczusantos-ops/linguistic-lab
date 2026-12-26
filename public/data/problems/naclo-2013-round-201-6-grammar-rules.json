@@ -1,0 +1,103 @@
+{
+  "id": "naclo-2013-round-201-6-grammar-rules",
+  "title": "Grammar Rules!",
+  "olympiad": "NACLO",
+  "year": 2013,
+  "language": "Grammar Rules!",
+  "type": "rosetta",
+  "difficulty": "Intermediate",
+  "source_url": "https://olimpicos.net/naclo/#2013",
+  "round": "Problems",
+  "problem_number": "6",
+  "intro": "Do not scan this page\n\nOne way for computers to understand language is by parsing sentences to figure out the role of each word. A context free grammar (CFG) (also called phrase structure grammar) is a set of rules for forming sentences. Only sentences that can be generated using such a set of rules are then deemed grammatically correct and ‘well-formed’. Computer scientists and linguists use CFGs to define and parse languages, where a “language” is defined as any and all sentences that a given CFG can generate. S is the starting symbol for each sentence. The following rules make up a simple CFG: S→NV                 N → children           N → squirrels          V → sing              V → eat Each rule says that the element to the left of the arrow can be expanded into the elements to the right of the arrow. By repeatedly replacing symbols, this CFG can expand the symbol S into “squirrels sing”, “children sing”, “squirrels eat”, and “children eat”. It cannot, however, generate “children eat squirrels” or “squirrels",
+  "corpus": {
+    "sourceLabel": "Grammar Rules!",
+    "targetLabel": "English / Gloss",
+    "entries": [
+      {
+        "id": "r-1",
+        "source": "YOUR NAME:",
+        "target": "REGISTRATION #"
+      },
+      {
+        "id": "r-2",
+        "source": "1. S → NP VP",
+        "target": "2. VP → VP PP"
+      },
+      {
+        "id": "r-3",
+        "source": "3. PP → P",
+        "target": "4. IV → runs"
+      },
+      {
+        "id": "r-4",
+        "source": "5. NP → N",
+        "target": "6. VP → VP CONJ VP"
+      },
+      {
+        "id": "r-5",
+        "source": "7. PP → P NP",
+        "target": "8. C → that"
+      },
+      {
+        "id": "r-6",
+        "source": "9. NP → D N",
+        "target": "10. N → squirrel"
+      },
+      {
+        "id": "r-7",
+        "source": "11. TV → chases",
+        "target": "12. P → in"
+      },
+      {
+        "id": "r-8",
+        "source": "13. NP → NP CONJ NP",
+        "target": "14. N → he"
+      },
+      {
+        "id": "r-9",
+        "source": "15. TV → eats",
+        "target": "16. P → away"
+      },
+      {
+        "id": "r-10",
+        "source": "17. VP → IV",
+        "target": "18. N → John"
+      },
+      {
+        "id": "r-11",
+        "source": "19. TV → catches",
+        "target": "20. CONJ → and"
+      },
+      {
+        "id": "r-12",
+        "source": "21. VP → IV PP",
+        "target": "22. N → Mary"
+      },
+      {
+        "id": "r-13",
+        "source": "23. TV → tells",
+        "target": "24. D → the"
+      },
+      {
+        "id": "r-14",
+        "source": "YOUR NAME:",
+        "target": "REGISTRATION #"
+      },
+      {
+        "id": "r-15",
+        "source": "YOUR NAME:",
+        "target": "REGISTRATION #"
+      }
+    ]
+  },
+  "tasks": [
+    {
+      "id": "t1",
+      "label": "1",
+      "prompt": "Solve the tasks in the Official Problem PDF and record your rules and translations here."
+    }
+  ],
+  "pdf_url": "https://olimpicos.net/files/naclo/NACLO_2013_1_Q6.pdf",
+  "solution_pdf_url": "https://olimpicos.net/files/naclo/NACLO_2013_1_S6.pdf"
+}

@@ -1,0 +1,98 @@
+{
+  "id": "plo-2020-7-twisted-translations",
+  "title": "Twisted Translations",
+  "olympiad": "PLO",
+  "year": 2020,
+  "language": "Twisted Translations",
+  "type": "rosetta",
+  "difficulty": "Advanced",
+  "source_url": "https://olimpicos.net/plo/#2020",
+  "round": "Senior",
+  "problem_number": "7",
+  "intro": "$VVLJQPHQW \u0014 \u0019 PDUNV 7UDQVODWH WKH IROORZLQJ (QJOLVK VHQWHQFHV WR $OWDL\n\nD 7KH PRWKHU IRXQG WKLV ERRN LQ WKH VFKRRO\u0011 E :H SOD\\HG RQ WKH PRXQWDLQ \\HVWHUGD\\\u0011 F 7KH ER\\ IHG D KRUVH RQ WKH ODZQ\u0011 G <RX ZURWH D OHWWHU \\HVWHUGD\\\u0011\n\n$VVLJQPHQW \u0015 \u0019 PDUNV 7UDQVODWH WKH IROORZLQJ $OWDLDQ VHQWHQFHV WR (QJOLVK\n\nD RϦ RϦ Ϭϛϧϛϫϛϟ϶ ϥ϶ϲ϶ϫϟ϶\u0011 E ϜϛϦϛ ϧϠϨϟϣ Ϭϛϥϟ϶\u0011 F RϦϩϫ ϥϠϲϠ ϥҒϦϟH ЃҜϬϞHϨ\u0011 G ϧϠϨ ϥϠϲϠ ϳϥϩϦ϶Ϫϟ϶ ϜϛϫϞDϨϧ\u0011\n\n$VVLJQPHQW \u0016 \u001b PDUNV +RZ DUH ZRUGV RU SDUWV RI ZRUGV SXW WRJHWKHU WR IRUP D YDOLG $OWDLDQ VHQWHQFH\" :KDW DUH WKHLU PHDQLQJV DQG IXQFWLRQV\"\n\nߪ $SDUQD *XSWH\n\n3UREOHP \u0019",
+  "corpus": {
+    "sourceLabel": "Twisted Translations",
+    "targetLabel": "English / Gloss",
+    "entries": [
+      {
+        "id": "r-1",
+        "source": "7ZLVWHG 7UDQVODWLRQV",
+        "target": "\u0015\u0013 PDUNV"
+      },
+      {
+        "id": "r-2",
+        "source": "SDJH \u001b RI \u0014\u0013",
+        "target": "3DQLQL /LQJXLVWLFV 2O\\PSLDG \u0015\u0013\u0015\u0013 ߪ 5RXQG \u0014 6HQLRU ߪ 4XHVWLRQ %RRNOHW"
+      },
+      {
+        "id": "r-3",
+        "source": "D EXOO (k- k)",
+        "target": "H VRQ\u0010LQ\u0010ODZ (@8- R)"
+      },
+      {
+        "id": "r-4",
+        "source": "L Y¶NFKDO (@9- e)",
+        "target": "YL YDW¶NKRQJ (9- 9)"
+      },
+      {
+        "id": "r-5",
+        "source": "LL Y¶NSXL (@e- 3)",
+        "target": "YLL YDLNLNKRQJ (3- 9)"
+      },
+      {
+        "id": "r-6",
+        "source": "LLL VDNRUFKDO (@3- e)",
+        "target": "YLLL QDLSD (@9- @Rk)"
+      },
+      {
+        "id": "r-7",
+        "source": "LY DUNKRQJ (9- k)",
+        "target": "L[ QDLQX (@e- @Ry)"
+      },
+      {
+        "id": "r-8",
+        "source": "Y DUSXL (k- 9)",
+        "target": "[ WXQX (@3- @Ry)"
+      },
+      {
+        "id": "r-9",
+        "source": "$ PDOH SDUURW",
+        "target": ") JUDQGGDXJKWHU"
+      },
+      {
+        "id": "r-10",
+        "source": "% KHQ",
+        "target": "* GUDNH"
+      },
+      {
+        "id": "r-11",
+        "source": "& VRZ",
+        "target": "+ VWDOOLRQ"
+      },
+      {
+        "id": "r-12",
+        "source": "' GDXJKWHU",
+        "target": ", VRQ"
+      },
+      {
+        "id": "r-13",
+        "source": "( ERDU",
+        "target": "- URRVWHU"
+      },
+      {
+        "id": "r-14",
+        "source": "SDJH \u0014\u0013 RI \u0014\u0013",
+        "target": "3DQLQL /LQJXLVWLFV 2O\\PSLDG \u0015\u0013\u0015\u0013 ߪ 5RXQG \u0014 6HQLRU ߪ 4XHVWLRQ %RRNOHW"
+      }
+    ]
+  },
+  "tasks": [
+    {
+      "id": "t1",
+      "label": "1",
+      "prompt": "Solve the tasks in the Official Problem PDF and record your rules and translations here."
+    }
+  ],
+  "pdf_url": "https://olimpicos.net/files/plo/PLO_2020_Q7.pdf",
+  "solution_pdf_url": "https://olimpicos.net/files/plo/PLO_2020_S7.pdf"
+}

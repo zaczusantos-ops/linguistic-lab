@@ -1,0 +1,93 @@
+{
+  "id": "naclo-2011-round-201-2-mix-up-on-the-farm",
+  "title": "Mix Up on the Farm",
+  "olympiad": "NACLO",
+  "year": 2011,
+  "language": "Mix Up on the Farm",
+  "type": "rosetta",
+  "difficulty": "Intermediate",
+  "source_url": "https://olimpicos.net/naclo/#2011",
+  "round": "Problems",
+  "problem_number": "2",
+  "intro": "(10 points) Tohono O’odham, formerly known as Papago, is spoken in south central Arizona in the U.S. and in northern Sonora in Mexico.1 B1.        The following are eight Tohono O’odham sentences and their English translations in random order.",
+  "corpus": {
+    "sourceLabel": "Mix Up on the Farm",
+    "targetLabel": "English / Notes",
+    "entries": [
+      {
+        "id": "r-1",
+        "source": "(B) Mix Up on the Farm (1/2)",
+        "target": ""
+      }
+    ]
+  },
+  "tasks": [
+    {
+      "id": "t1",
+      "label": "1",
+      "prompt": "Match each Tohono O’odham sentence with its English translation. Pronunciation notes: A colon ( : ) after a vowel means that the vowel is long. The apostrophe ( ‘ ) denotes a consonant called a glottal stop, like the stopping of air flow in the throat between the syllables of the English exclamation uh-oh. The letter c is pronounced like ch in English chair. The letter ñ is pronounced as it is in Spanish, corresponding to the ni sound in the English word onion. A"
+    },
+    {
+      "id": "t2",
+      "label": "1",
+      "prompt": "Ha-cecposid ‘o g wakial g wipsilo.                    A. I am speaking"
+    },
+    {
+      "id": "t3",
+      "label": "2",
+      "prompt": "Pi ‘ac ñeñok ‘a:cim.                                  B.   The man is speaking."
+    },
+    {
+      "id": "t4",
+      "label": "3",
+      "prompt": "Ceposid ‘o g wakial g wisilo.                         C. I am working."
+    },
+    {
+      "id": "t5",
+      "label": "4",
+      "prompt": "Pi ‘o cickpan g cecoj.                                D. The cowboys aren’t branding the calf."
+    },
+    {
+      "id": "t6",
+      "label": "5",
+      "prompt": "Pi ‘o ceposid g wapkial g wisilo.                     E.   We are not speaking."
+    },
+    {
+      "id": "t7",
+      "label": "6",
+      "prompt": "Cipkan ‘añ ‘a:ñi.                                     F.   The men are not working."
+    },
+    {
+      "id": "t8",
+      "label": "7",
+      "prompt": "Ñeok ‘o g ceoj.                                       G. The cowboy is branding the calf."
+    },
+    {
+      "id": "t9",
+      "label": "8",
+      "prompt": "Ñeok ‘añ ‘a:ñi.                                       H. The cowboy is branding the calves. Papago 1           2          3            4           5           6           7           8 Sentence English Sentence ______________ The data presented in this problem is from homework assignments used by Professor Kenneth Hale at MIT in the 1980’s. YOUR NAME:                                                                  REGISTRATION #:"
+    },
+    {
+      "id": "t10",
+      "label": "B",
+      "prompt": "Mix Up on the Farm (2/2) B2.   An English speaker trying to learn Tohono O’odham might make mistakes. For each sentence below, place one check mark to indicate whether the sentence is correct or whether it is a mistake. Correct       Mistake"
+    },
+    {
+      "id": "t11",
+      "label": "1",
+      "prompt": "Ha-cecposid ‘o g wakial g wisilo.                        ____          ____"
+    },
+    {
+      "id": "t12",
+      "label": "2",
+      "prompt": "Cickpan ‘añ ‘a:ñi.                                       ____          ____"
+    },
+    {
+      "id": "t13",
+      "label": "3",
+      "prompt": "Cickpan ‘ac ‘a:cim.                                      ____          ____"
+    }
+  ],
+  "pdf_url": "https://olimpicos.net/files/naclo/NACLO_2011_1_Q2.pdf",
+  "solution_pdf_url": "https://olimpicos.net/files/naclo/NACLO_2011_1_S2.pdf"
+}

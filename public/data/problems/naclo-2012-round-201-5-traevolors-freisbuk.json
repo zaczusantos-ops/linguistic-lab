@@ -1,0 +1,38 @@
+{
+  "id": "naclo-2012-round-201-5-traevolors-freisbuk",
+  "title": "Traevölörs Freisbuk",
+  "olympiad": "NACLO",
+  "year": 2012,
+  "language": "Traevölörs Freisbuk",
+  "type": "rosetta",
+  "difficulty": "Intermediate",
+  "source_url": "https://olimpicos.net/naclo/#2012",
+  "round": "Problems",
+  "problem_number": "5",
+  "intro": "E.Traevölörs Freisbuk (1/1) [15 points] The language below looks like some strange relative of Dutch or Swedish... and it is! It’s American English, as written in a phrasebook for foreign tourists. Why? Well, it’s difficult to know how an English word is pronounced from how it is written, and it’s doubly hard if you’re completely unfamiliar with the language. The relationship between how English words are pronounced and how they’re spelled can be pretty arbitrary! So to help readers with the unfamiliar language, this book used pronunciation guides that represent the actual sounds of English words more systematically, and made use of spelling conventions from their own language. The thirty words above are taken from various word-lists in the phrasebook, and can be sorted into six cate- gories of five words each. Your task is to sort them into six categories and then name the categories – using the same writing system! We’ve started you off with one of the category names; can you figure out the rest?",
+  "corpus": {
+    "sourceLabel": "Traevölörs Freisbuk",
+    "targetLabel": "English / Gloss",
+    "entries": [
+      {
+        "id": "r-1",
+        "source": "YOUR NAME:",
+        "target": "REGISTRATION #"
+      },
+      {
+        "id": "r-2",
+        "source": "Category names (one letter per box)",
+        "target": "Words from list (one number per box)"
+      }
+    ]
+  },
+  "tasks": [
+    {
+      "id": "t1",
+      "label": "1",
+      "prompt": "Solve the tasks in the Official Problem PDF and record your rules and translations here."
+    }
+  ],
+  "pdf_url": "https://olimpicos.net/files/naclo/NACLO_2012_1_Q5.pdf",
+  "solution_pdf_url": "https://olimpicos.net/files/naclo/NACLO_2012_1_S5.pdf"
+}

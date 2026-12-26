@@ -1,0 +1,78 @@
+{
+  "id": "iol-2006-5-ngoni",
+  "title": "Ngoni",
+  "olympiad": "IOL",
+  "year": 2006,
+  "language": "Ngoni",
+  "type": "rosetta",
+  "difficulty": "Olympiad",
+  "source_url": "https://olimpicos.net/iol/#2006",
+  "round": "Individual Contest",
+  "problem_number": "5",
+  "intro": "Problem №5 (20 marks) Below you see sentences in English and their translations into the Ngoni5 language. In fact each English sentence can be translated into Ngoni in more than one way, but only one variant is given here. Assignment. Each of the Ngoni sentences 11–16 contains an error. Translate these sentences into English, explain what the error is in each case, and then correct it, giving for each example four correct sentences in Ngoni that describe the same situation. Olga Fyodorova Editors: Alexander Berdichevsky (editor-in-chief), Svetlana Burlak, Ivan Derzhanski, Dmitry Gerasimov, Xenia Guiliarova, Stanislav Gurevich, Boris Iomdin, Axel Jagau, Elena Muravenko, Maria Rubinstein, Michiel de Vaan",
+  "corpus": {
+    "sourceLabel": "Ngoni",
+    "targetLabel": "English / Gloss",
+    "entries": [
+      {
+        "id": "r-1",
+        "source": "Kamau bought a farm for the women.",
+        "target": "Kamau aguli vadala mgunda."
+      },
+      {
+        "id": "r-2",
+        "source": "The grandmothers bought a hoe for the grandson.",
+        "target": "Vabuya vaguli mjukulu ligela."
+      },
+      {
+        "id": "r-3",
+        "source": "The grandsons bought beer for the guest.",
+        "target": "Vajukulu vamguli mgeni ugimbi."
+      },
+      {
+        "id": "r-4",
+        "source": "The grandmother bought a knife for Kamau.",
+        "target": "Mbuya guli Kamau chipula."
+      },
+      {
+        "id": "r-5",
+        "source": "The guest bought a goat for the grandsons.",
+        "target": "Mgeni avaguli mene vajukulu."
+      },
+      {
+        "id": "r-6",
+        "source": "The grandson bought a farm for Zenda.",
+        "target": "Mjukulu amguli mgunda Zenda."
+      },
+      {
+        "id": "r-7",
+        "source": "Zenda bought a house for the grandmother.",
+        "target": "Zenda amguli mbuya nyumba."
+      },
+      {
+        "id": "r-8",
+        "source": "The guests bought a knife for the woman.",
+        "target": "Vageni vamguli chipula mdala."
+      },
+      {
+        "id": "r-9",
+        "source": "Mwangi bought a hoe for the guests.",
+        "target": "Mwangi avaguli vageni ligela."
+      },
+      {
+        "id": "r-10",
+        "source": "The women bought a house for Mwangi.",
+        "target": "Vadala guli Mwangi nyumba."
+      }
+    ]
+  },
+  "tasks": [
+    {
+      "id": "t1",
+      "label": "1",
+      "prompt": "Solve the tasks in the Official Problem PDF and record your rules and translations here."
+    }
+  ],
+  "pdf_url": "https://olimpicos.net/files/iol/IOL_2006_Q1-5.pdf",
+  "solution_pdf_url": "https://olimpicos.net/files/iol/IOL_2006_S1-5.pdf"
+}

@@ -1,0 +1,73 @@
+{
+  "id": "naclo-2022-round-202-12-stopping-for-a-spell",
+  "title": "Stopping for a Spell",
+  "olympiad": "NACLO",
+  "year": 2022,
+  "language": "Stopping for a Spell",
+  "type": "rosetta",
+  "difficulty": "Intermediate",
+  "source_url": "https://olimpicos.net/naclo/#2022",
+  "round": "Problems",
+  "problem_number": "12",
+  "intro": "Many types of technology have to convert writing to sounds, a process known as text to speech. For example, a GPS needs to read street names to the person driving the car, and virtual assistants (such as Siri or Alexa) may need to read text from a webpage. An important step in this process is grapheme-to-phoneme conversion: changing a sequence of graphemes (the basic units of writing, such as letters) to a sequence of phonemes (the basic units of speech). In this problem, we will study finite-state transducers (FSTs), one type of system that can perform grapheme- to-phoneme conversion. Below is an example of an FST: The FST takes in a sequence of letters (in lowercase, before the colons) and outputs a sequence of sounds (in uppercase, after the colons). The FST starts at the circle labeled “start.” When it reads in some lowercase letter(s), it follows the arrow marked with the letter(s) and also outputs the phoneme(s) associated with the letter(s), until the entire input has been used up. For example, given the input “siding,” the system would produce SAYDIHNG. Ø is a special symbol which means that no output is produced: for the input “side”, the",
+  "corpus": {
+    "sourceLabel": "Stopping for a Spell",
+    "targetLabel": "English / Gloss",
+    "entries": [
+      {
+        "id": "r-1",
+        "source": "(a) time",
+        "target": "(b) traded"
+      },
+      {
+        "id": "r-2",
+        "source": "(c) striding",
+        "target": "(d) framing"
+      },
+      {
+        "id": "r-3",
+        "source": "(a) staging",
+        "target": "(b) gaming"
+      },
+      {
+        "id": "r-4",
+        "source": "Spelling",
+        "target": "Pronunciation"
+      },
+      {
+        "id": "r-5",
+        "source": "colonel",
+        "target": "KUHRNUHL"
+      },
+      {
+        "id": "r-6",
+        "source": "he",
+        "target": "HEA"
+      },
+      {
+        "id": "r-7",
+        "source": "people",
+        "target": "PEAPUHL"
+      },
+      {
+        "id": "r-8",
+        "source": "phase",
+        "target": "FEYZ"
+      },
+      {
+        "id": "r-9",
+        "source": "built",
+        "target": "BIHLT"
+      }
+    ]
+  },
+  "tasks": [
+    {
+      "id": "t1",
+      "label": "1",
+      "prompt": "Solve the tasks in the Official Problem PDF and record your rules and translations here."
+    }
+  ],
+  "pdf_url": "https://olimpicos.net/files/naclo/NACLO_2022_2_Q12.pdf",
+  "solution_pdf_url": "https://olimpicos.net/files/naclo/NACLO_2022_2_S12.pdf"
+}

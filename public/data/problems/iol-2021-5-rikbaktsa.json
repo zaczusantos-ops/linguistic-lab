@@ -1,0 +1,103 @@
+{
+  "id": "iol-2021-5-rikbaktsa",
+  "title": "Rikbaktsa",
+  "olympiad": "IOL",
+  "year": 2021,
+  "language": "Rikbaktsa",
+  "type": "rosetta",
+  "difficulty": "Olympiad",
+  "source_url": "https://olimpicos.net/iol/#2021",
+  "round": "Individual Contest",
+  "problem_number": "5",
+  "intro": "Problem 5 (20 points). Here are some words in Rikbaktsa and their English translations: [ puru piksi [ mywak myzomo [ piwy",
+  "corpus": {
+    "sourceLabel": "Rikbaktsa",
+    "targetLabel": "English / Gloss",
+    "entries": [
+      {
+        "id": "r-1",
+        "source": "ahapery",
+        "target": "I waited for youpl"
+      },
+      {
+        "id": "r-2",
+        "source": "nisiboro",
+        "target": "he bit them"
+      },
+      {
+        "id": "r-3",
+        "source": "tsiksi",
+        "target": "yousg left"
+      },
+      {
+        "id": "r-4",
+        "source": "tsipurunaha",
+        "target": "we will sleep"
+      },
+      {
+        "id": "r-5",
+        "source": "he will sleep",
+        "target": "I will leave"
+      },
+      {
+        "id": "r-6",
+        "source": "tsikmoronaha",
+        "target": "we bathed"
+      },
+      {
+        "id": "r-7",
+        "source": "zahaboro",
+        "target": "he bit youpl"
+      },
+      {
+        "id": "r-8",
+        "source": "tsimymoro",
+        "target": "yousg will bathe"
+      },
+      {
+        "id": "r-9",
+        "source": "[",
+        "target": "I will hunt"
+      },
+      {
+        "id": "r-10",
+        "source": "I will arrive",
+        "target": "he will hunt"
+      },
+      {
+        "id": "r-11",
+        "source": "he will bite it",
+        "target": "[ sg arrived"
+      },
+      {
+        "id": "r-12",
+        "source": "nimypery",
+        "target": "he waited for us"
+      },
+      {
+        "id": "r-13",
+        "source": "pikbeze",
+        "target": "he will kill me"
+      },
+      {
+        "id": "r-14",
+        "source": "tsipikharapyryk",
+        "target": "yousg will hug me"
+      },
+      {
+        "id": "r-15",
+        "source": "tsimykarinaha",
+        "target": "we will dance"
+      }
+    ]
+  },
+  "tasks": [
+    {
+      "id": "t1",
+      "label": "a",
+      "prompt": "Translate into English:                        (b) Translate into Rikbaktsa: • aharapyryk                                      • we will fall • mymyboro                                        • I bathed • uru                                             • yousg bit us [ • tsiksiwynaha                                            I will wait for them • • ikwak                                                   he will wait for them"
+    }
+  ],
+  "pdf_url": "https://olimpicos.net/files/iol/IOL_2021_Q1-5.pdf",
+  "solution_pdf_url": "https://olimpicos.net/files/iol/IOL_2021_S1-5.pdf"
+}

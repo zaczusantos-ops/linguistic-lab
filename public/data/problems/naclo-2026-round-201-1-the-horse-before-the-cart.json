@@ -1,0 +1,300 @@
+{
+  "id": "naclo-2026-round-201-1-the-horse-before-the-cart",
+  "title": "The Horse Before The Cart",
+  "olympiad": "NACLO",
+  "year": 2026,
+  "language": "Sranan Tongo",
+  "type": "kibuzi",
+  "difficulty": "Intermediate",
+  "source_url": "https://olimpicos.net/naclo/#2026",
+  "round": "Problems",
+  "problem_number": "1",
+  "intro": "Sranan Tongo is a language spoken by around 670,000 people in Suriname, a country on the northern coast of South America. Much of its vocabulary is based on English. For example, the Sranan Tongo word kaw is borrowed from English cow. It is also heavily influenced by various African languages and by Dutch, as Suriname is a former colony of the Netherlands. You came across a Sranan Tongo calendar for this month, January 2026. A portion of the calendar is pictured below. (It may be helpful to know that January 29, 2026 is a Thursday.) A1. Below are five days of the week in Sranan Tongo. Identify the English day of the week they Below are some more words in Sranan Tongo, along with their English translations, given in arbitrary order. A2. Match each Sranan Tongo word or phrase 6–14 to its English translation A–Ɪ: Below are some more words in Sranan Tongo, along with their English translations, given in arbitrary order. Notes: An airstrip is a strip of land where airplanes land and take off. A gadfly is a fly that feeds on the blood of",
+  "corpus": {
+    "sourceLabel": "Sranan Tongo",
+    "targetLabel": "Translations (Scrambled)",
+    "sourceItems": [
+      {
+        "id": "s-1",
+        "text": "each correspond to:"
+      },
+      {
+        "id": "s-2",
+        "text": "munde —"
+      },
+      {
+        "id": "s-3",
+        "text": "satra"
+      },
+      {
+        "id": "s-4",
+        "text": "2."
+      },
+      {
+        "id": "s-5",
+        "text": "3"
+      },
+      {
+        "id": "s-6",
+        "text": "10"
+      },
+      {
+        "id": "s-7",
+        "text": "17"
+      },
+      {
+        "id": "s-8",
+        "text": "5. dridewroko —"
+      },
+      {
+        "id": "s-9",
+        "text": "tin‐na‐seibi"
+      },
+      {
+        "id": "s-10",
+        "text": "6. amerkankondre"
+      },
+      {
+        "id": "s-11",
+        "text": "7. asipen"
+      },
+      {
+        "id": "s-12",
+        "text": "8. asiwagi"
+      },
+      {
+        "id": "s-13",
+        "text": "9. babywagi"
+      },
+      {
+        "id": "s-14",
+        "text": "10. fokanti"
+      },
+      {
+        "id": "s-15",
+        "text": "11. liba"
+      },
+      {
+        "id": "s-16",
+        "text": "12. libakanti"
+      },
+      {
+        "id": "s-17",
+        "text": "13. osowroko"
+      },
+      {
+        "id": "s-18",
+        "text": "14. pikin kaw"
+      },
+      {
+        "id": "s-19",
+        "text": "15. baiman"
+      },
+      {
+        "id": "s-20",
+        "text": "16. bakra"
+      },
+      {
+        "id": "s-21",
+        "text": "17. bakrakawfrei"
+      },
+      {
+        "id": "s-22",
+        "text": "18. bakratongo"
+      },
+      {
+        "id": "s-23",
+        "text": "19. fayadosu"
+      },
+      {
+        "id": "s-24",
+        "text": "20. fayatongo"
+      },
+      {
+        "id": "s-25",
+        "text": "21. freigron"
+      },
+      {
+        "id": "s-26",
+        "text": "22. gadobuku"
+      },
+      {
+        "id": "s-27",
+        "text": "23. gadokondre"
+      },
+      {
+        "id": "s-28",
+        "text": "24. gronman"
+      },
+      {
+        "id": "s-29",
+        "text": "25. manpikin"
+      },
+      {
+        "id": "s-30",
+        "text": "26. onifrei"
+      }
+    ],
+    "targetItems": [
+      {
+        "id": "t-1",
+        "label": "A",
+        "text": "Januari 2026"
+      },
+      {
+        "id": "t-2",
+        "label": "B",
+        "text": "freida"
+      },
+      {
+        "id": "t-3",
+        "label": "C",
+        "text": "sonde"
+      },
+      {
+        "id": "t-4",
+        "label": "D",
+        "text": "sonde —"
+      },
+      {
+        "id": "t-5",
+        "label": "E",
+        "text": "4"
+      },
+      {
+        "id": "t-6",
+        "label": "F",
+        "text": "11"
+      },
+      {
+        "id": "t-7",
+        "label": "G",
+        "text": "18"
+      },
+      {
+        "id": "t-8",
+        "label": "H",
+        "text": "tin‐na‐siksi"
+      },
+      {
+        "id": "t-9",
+        "label": "I",
+        "text": "tin‐na‐aiti"
+      },
+      {
+        "id": "t-10",
+        "label": "J",
+        "text": "A. calf"
+      },
+      {
+        "id": "t-11",
+        "label": "K",
+        "text": "B. horse cart"
+      },
+      {
+        "id": "t-12",
+        "label": "L",
+        "text": "C. horse pen"
+      },
+      {
+        "id": "t-13",
+        "label": "M",
+        "text": "D. housework"
+      },
+      {
+        "id": "t-14",
+        "label": "N",
+        "text": "E. river"
+      },
+      {
+        "id": "t-15",
+        "label": "O",
+        "text": "F. riverside"
+      },
+      {
+        "id": "t-16",
+        "label": "P",
+        "text": "G. square"
+      },
+      {
+        "id": "t-17",
+        "label": "Q",
+        "text": "H. stroller"
+      },
+      {
+        "id": "t-18",
+        "label": "R",
+        "text": "Ɪ. the USA"
+      },
+      {
+        "id": "t-19",
+        "label": "S",
+        "text": "J. airstrip"
+      },
+      {
+        "id": "t-20",
+        "label": "T",
+        "text": "K. bee"
+      },
+      {
+        "id": "t-21",
+        "label": "U",
+        "text": "L. Bible"
+      },
+      {
+        "id": "t-22",
+        "label": "V",
+        "text": "M. customer"
+      },
+      {
+        "id": "t-23",
+        "label": "W",
+        "text": "N. dictionary"
+      },
+      {
+        "id": "t-24",
+        "label": "X",
+        "text": "O. Dutch language"
+      },
+      {
+        "id": "t-25",
+        "label": "Y",
+        "text": "P. employee"
+      },
+      {
+        "id": "t-26",
+        "label": "Z",
+        "text": "Q. farmer"
+      },
+      {
+        "id": "t-27",
+        "label": "A",
+        "text": "R. flame"
+      },
+      {
+        "id": "t-28",
+        "label": "B",
+        "text": "S. heaven"
+      },
+      {
+        "id": "t-29",
+        "label": "C",
+        "text": "T. lighter (fire‐producing device)"
+      },
+      {
+        "id": "t-30",
+        "label": "D",
+        "text": "U. radio"
+      }
+    ]
+  },
+  "tasks": [
+    {
+      "id": "t1",
+      "label": "1",
+      "prompt": "Solve the tasks in the Official Problem PDF and record your rules and translations here."
+    }
+  ],
+  "pdf_url": "https://olimpicos.net/files/naclo/NACLO_2026_1_Q1.pdf",
+  "solution_pdf_url": "https://olimpicos.net/files/naclo/NACLO_2026_1_S1.pdf"
+}

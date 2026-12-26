@@ -1,0 +1,148 @@
+{
+  "id": "aplo-2022-1-panara",
+  "title": "Panará",
+  "olympiad": "APLO",
+  "year": 2022,
+  "language": "Panará",
+  "type": "rosetta",
+  "difficulty": "Advanced",
+  "source_url": "https://olimpicos.net/aplo/#2022",
+  "round": "Problems",
+  "problem_number": "1",
+  "intro": "Fill in the blanks (1–8). △ people in the Brazilian states of Mato Grosso and Pará. One of the main customs of Panará people is body painting, usually done with extracts from the achiote fruit, which has a bright-red colour. Inajá is a type of coconut. Genipap (right) is the fruit of the Genipa americana tree. A peccary is a type of wild boar. â, ê, ô and y are vowels. A tilde above a vowel (e.g., ã) denotes nasalisation. SG = singular; PL = plural. genipaps — João Henrique Fontes",
+  "corpus": {
+    "sourceLabel": "Panará",
+    "targetLabel": "English / Gloss",
+    "entries": [
+      {
+        "id": "r-1",
+        "source": "Problem 1 (20 points).",
+        "target": "Here are some sentences in Panará and their English translations:"
+      },
+      {
+        "id": "r-2",
+        "source": "fêsãw jysy",
+        "target": "The bean is ripe."
+      },
+      {
+        "id": "r-3",
+        "source": "ĩkôrãkritira jymẽkuarãpio",
+        "target": "The two watermelons are warm."
+      },
+      {
+        "id": "r-4",
+        "source": "mõsy jysypiâ",
+        "target": "The corn has grown."
+      },
+      {
+        "id": "r-5",
+        "source": "mara jyrãprâ",
+        "target": "He is painted."
+      },
+      {
+        "id": "r-6",
+        "source": "prĩra kamẽrãpio",
+        "target": "The two children will be sick."
+      },
+      {
+        "id": "r-7",
+        "source": "nãkôwsia jykuatẽ",
+        "target": "The orange has fallen."
+      },
+      {
+        "id": "r-8",
+        "source": "ĩkjẽ hẽ rikuakâ kwati",
+        "target": "I have cut the inajá."
+      },
+      {
+        "id": "r-9",
+        "source": "ka hẽ kamẽkâ yôritira",
+        "target": "You (SG) have cut the two peccaries."
+      },
+      {
+        "id": "r-10",
+        "source": "ĩkjẽrã karimẽasa",
+        "target": "We two will bite you (SG)."
+      },
+      {
+        "id": "r-11",
+        "source": "prĩrã timẽramẽsa",
+        "target": "The two children have bitten us two."
+      },
+      {
+        "id": "r-12",
+        "source": "yôriti hẽ tisysa mõsy",
+        "target": "The peccary has bitten the corn."
+      },
+      {
+        "id": "r-13",
+        "source": "ka hẽ kakasytõpy fêsãw",
+        "target": "You (SG) will buy the bean."
+      },
+      {
+        "id": "r-14",
+        "source": "ĩkjẽrã karimẽakâ",
+        "target": "We two will cut you (SG)."
+      },
+      {
+        "id": "r-15",
+        "source": "mara hẽ katikuasa ĩkôrãkriti",
+        "target": "He will bite the watermelon."
+      },
+      {
+        "id": "r-16",
+        "source": "kara jyamẽtẽ",
+        "target": "(1)"
+      },
+      {
+        "id": "r-17",
+        "source": "piutĩ jykua",
+        "target": "(2)"
+      },
+      {
+        "id": "r-18",
+        "source": "karã kamẽsysa kiorĩpê",
+        "target": "(3)"
+      },
+      {
+        "id": "r-19",
+        "source": "(4)",
+        "target": "They two have bought the inajá."
+      },
+      {
+        "id": "r-20",
+        "source": "(5)",
+        "target": "The child has cut the rice."
+      },
+      {
+        "id": "r-21",
+        "source": "(6)",
+        "target": "The two corns are red."
+      },
+      {
+        "id": "r-22",
+        "source": "(7)",
+        "target": "The peccary has bitten the two genipaps."
+      },
+      {
+        "id": "r-23",
+        "source": "(8)",
+        "target": "I will grow."
+      },
+      {
+        "id": "r-24",
+        "source": "!",
+        "target": "Panará belongs to the Macro-Jê family. It is spoken by approx. 500"
+      }
+    ]
+  },
+  "tasks": [
+    {
+      "id": "t1",
+      "label": "1",
+      "prompt": "Solve the tasks in the Official Problem PDF and record your rules and translations here."
+    }
+  ],
+  "pdf_url": "https://olimpicos.net/files/aplo/APLO_2022_Q1.pdf",
+  "solution_pdf_url": "https://olimpicos.net/files/aplo/APLO_2022_S1.pdf"
+}

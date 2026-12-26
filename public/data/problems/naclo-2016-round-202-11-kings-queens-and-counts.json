@@ -1,0 +1,303 @@
+{
+  "id": "naclo-2016-round-202-11-kings-queens-and-counts",
+  "title": "Kings, Queens, and Counts",
+  "olympiad": "NACLO",
+  "year": 2016,
+  "language": "Kings, Queens, and Counts",
+  "type": "rosetta",
+  "difficulty": "Intermediate",
+  "source_url": "https://olimpicos.net/naclo/#2016",
+  "round": "Problems",
+  "problem_number": "11",
+  "intro": "Suppose your computer asks you, “What is the meaning of life?” Not being much of a philosopher, you de- cide to interpret the question as “What is the definition of the word life?” because that question is much more straightforward than “What is the purpose of existing?” Even though you’ve simplified the problem, it’s still not very easy. Language users have so much background knowledge wrapped up in their mental definitions of words that it is tough to teach a computer all the shades of meaning encompassed by each word. One of the most effective ways of defining words for computers is also one of the simplest: Get a sample of text and define each word by counting how often it occurs near each other word. Using this method, life might be defined as “the word that occurs 657 times near the, 423 times near a, 11 times near bug’s, 0 times near gumption, 0 times near ellipsis, 8 times near preserver, …” and the list would continue for every word in the sample of text. The following questions deal with this method of representing word meaning. K1. For question K1, the following poem will be the sample text used to obtain word counts:",
+  "corpus": {
+    "sourceLabel": "Kings, Queens, and Counts",
+    "targetLabel": "English / Gloss",
+    "entries": [
+      {
+        "id": "r-1",
+        "source": "8",
+        "target": "8"
+      },
+      {
+        "id": "r-2",
+        "source": "7",
+        "target": "7"
+      },
+      {
+        "id": "r-3",
+        "source": "6",
+        "target": "6"
+      },
+      {
+        "id": "r-4",
+        "source": "5",
+        "target": "5"
+      },
+      {
+        "id": "r-5",
+        "source": "4",
+        "target": "4"
+      },
+      {
+        "id": "r-6",
+        "source": "3",
+        "target": "3"
+      },
+      {
+        "id": "r-7",
+        "source": "2",
+        "target": "2"
+      },
+      {
+        "id": "r-8",
+        "source": "1",
+        "target": "1"
+      },
+      {
+        "id": "r-9",
+        "source": "8",
+        "target": "8"
+      },
+      {
+        "id": "r-10",
+        "source": "7",
+        "target": "7"
+      },
+      {
+        "id": "r-11",
+        "source": "6",
+        "target": "6"
+      },
+      {
+        "id": "r-12",
+        "source": "5",
+        "target": "5"
+      },
+      {
+        "id": "r-13",
+        "source": "4",
+        "target": "4"
+      },
+      {
+        "id": "r-14",
+        "source": "3",
+        "target": "3"
+      },
+      {
+        "id": "r-15",
+        "source": "2",
+        "target": "2"
+      },
+      {
+        "id": "r-16",
+        "source": "1",
+        "target": "1"
+      },
+      {
+        "id": "r-17",
+        "source": "10",
+        "target": "10"
+      },
+      {
+        "id": "r-18",
+        "source": "9",
+        "target": "9"
+      },
+      {
+        "id": "r-19",
+        "source": "8",
+        "target": "8"
+      },
+      {
+        "id": "r-20",
+        "source": "7",
+        "target": "7"
+      },
+      {
+        "id": "r-21",
+        "source": "6",
+        "target": "6"
+      },
+      {
+        "id": "r-22",
+        "source": "5",
+        "target": "5"
+      },
+      {
+        "id": "r-23",
+        "source": "4",
+        "target": "4"
+      },
+      {
+        "id": "r-24",
+        "source": "3",
+        "target": "3"
+      },
+      {
+        "id": "r-25",
+        "source": "2",
+        "target": "2"
+      },
+      {
+        "id": "r-26",
+        "source": "1",
+        "target": "1"
+      },
+      {
+        "id": "r-27",
+        "source": "10",
+        "target": "10"
+      },
+      {
+        "id": "r-28",
+        "source": "9",
+        "target": "9"
+      },
+      {
+        "id": "r-29",
+        "source": "8",
+        "target": "8"
+      },
+      {
+        "id": "r-30",
+        "source": "7",
+        "target": "7"
+      },
+      {
+        "id": "r-31",
+        "source": "6",
+        "target": "6"
+      },
+      {
+        "id": "r-32",
+        "source": "5",
+        "target": "5"
+      },
+      {
+        "id": "r-33",
+        "source": "4",
+        "target": "4"
+      },
+      {
+        "id": "r-34",
+        "source": "3",
+        "target": "3"
+      },
+      {
+        "id": "r-35",
+        "source": "2",
+        "target": "2"
+      },
+      {
+        "id": "r-36",
+        "source": "1",
+        "target": "1"
+      },
+      {
+        "id": "r-37",
+        "source": "10",
+        "target": "10"
+      },
+      {
+        "id": "r-38",
+        "source": "9",
+        "target": "9"
+      },
+      {
+        "id": "r-39",
+        "source": "8",
+        "target": "8"
+      },
+      {
+        "id": "r-40",
+        "source": "7",
+        "target": "7"
+      },
+      {
+        "id": "r-41",
+        "source": "6",
+        "target": "6"
+      },
+      {
+        "id": "r-42",
+        "source": "5",
+        "target": "5"
+      },
+      {
+        "id": "r-43",
+        "source": "4",
+        "target": "4"
+      },
+      {
+        "id": "r-44",
+        "source": "3",
+        "target": "3"
+      },
+      {
+        "id": "r-45",
+        "source": "2",
+        "target": "2"
+      },
+      {
+        "id": "r-46",
+        "source": "1",
+        "target": "1"
+      },
+      {
+        "id": "r-47",
+        "source": "10",
+        "target": "10"
+      },
+      {
+        "id": "r-48",
+        "source": "9",
+        "target": "9"
+      },
+      {
+        "id": "r-49",
+        "source": "8",
+        "target": "8"
+      },
+      {
+        "id": "r-50",
+        "source": "7",
+        "target": "7"
+      },
+      {
+        "id": "r-51",
+        "source": "6",
+        "target": "6"
+      },
+      {
+        "id": "r-52",
+        "source": "5",
+        "target": "5"
+      },
+      {
+        "id": "r-53",
+        "source": "4",
+        "target": "4"
+      },
+      {
+        "id": "r-54",
+        "source": "3",
+        "target": "3"
+      },
+      {
+        "id": "r-55",
+        "source": "2",
+        "target": "2"
+      }
+    ]
+  },
+  "tasks": [
+    {
+      "id": "t1",
+      "label": "1",
+      "prompt": "Solve the tasks in the Official Problem PDF and record your rules and translations here."
+    }
+  ],
+  "pdf_url": "https://olimpicos.net/files/naclo/NACLO_2016_2_Q11.pdf",
+  "solution_pdf_url": "https://olimpicos.net/files/naclo/NACLO_2016_2_S11.pdf"
+}

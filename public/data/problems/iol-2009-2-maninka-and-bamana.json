@@ -1,0 +1,113 @@
+{
+  "id": "iol-2009-2-maninka-and-bamana",
+  "title": "Maninka and Bamana",
+  "olympiad": "IOL",
+  "year": 2009,
+  "language": "Maninka and Bamana",
+  "type": "rosetta",
+  "difficulty": "Olympiad",
+  "source_url": "https://olimpicos.net/iol/#2009",
+  "round": "Individual Contest",
+  "problem_number": "2",
+  "intro": "Individual Contest Problems\n\nProblem #2 (20 points). The following are words of the Maninka and Bamana languages written in the N’Ko and the Roman script and their English translations: (a) (b)",
+  "corpus": {
+    "sourceLabel": "Maninka and Bamana",
+    "targetLabel": "English / Gloss",
+    "entries": [
+      {
+        "id": "r-1",
+        "source": "bàlákàwúli",
+        "target": "unexpectedness; sandgrouse (a kind of bird)"
+      },
+      {
+        "id": "r-2",
+        "source": "játùrú",
+        "target": "hyena"
+      },
+      {
+        "id": "r-3",
+        "source": "kòlijı́",
+        "target": "washing water"
+      },
+      {
+        "id": "r-4",
+        "source": "wàlá",
+        "target": "slate"
+      },
+      {
+        "id": "r-5",
+        "source": "kúmayira",
+        "target": "advertising"
+      },
+      {
+        "id": "r-6",
+        "source": "tùbabumóri",
+        "target": "Christian priest"
+      },
+      {
+        "id": "r-7",
+        "source": "?",
+        "target": "uncircumcised boy"
+      },
+      {
+        "id": "r-8",
+        "source": "?",
+        "target": "match-seller"
+      },
+      {
+        "id": "r-9",
+        "source": "márajàba",
+        "target": "hail!"
+      },
+      {
+        "id": "r-10",
+        "source": "jı́lasama",
+        "target": "hippopotamus"
+      },
+      {
+        "id": "r-11",
+        "source": "kÒrOkarası́",
+        "target": "gerontocracy"
+      },
+      {
+        "id": "r-12",
+        "source": "kàna",
+        "target": "may it be that"
+      },
+      {
+        "id": "r-13",
+        "source": "bàsitÉmE",
+        "target": "wide-meshed sieve"
+      },
+      {
+        "id": "r-14",
+        "source": "nàmátòrokó",
+        "target": "hyena"
+      },
+      {
+        "id": "r-15",
+        "source": "?",
+        "target": "rainbow"
+      },
+      {
+        "id": "r-16",
+        "source": "?",
+        "target": "light (of a lamp)"
+      },
+      {
+        "id": "r-17",
+        "source": "?",
+        "target": "a kind of midges; honey from such midges"
+      }
+    ]
+  },
+  "tasks": [
+    {
+      "id": "t1",
+      "label": "1",
+      "prompt": "Fill in the gaps. ! ! The N’Ko script was invented in 1949 by the Guinean enlightener Soulemayne Kante. In the Roman script j = j in judge, y = y in yay! , E ≈ a in hat, O ≈ a in hall . The marks ´ ␣ and `␣ indicate high and low tone (level of voice when pronouncing the syllable), respectively; if neither is present, the syllable has middle tone. The Bamana and Maninka languages belong to the Manding group of the Mande language"
+    }
+  ],
+  "pdf_url": "https://olimpicos.net/files/iol/IOL_2009_Q1-5.pdf",
+  "solution_pdf_url": "https://olimpicos.net/files/iol/IOL_2009_S1-5.pdf"
+}

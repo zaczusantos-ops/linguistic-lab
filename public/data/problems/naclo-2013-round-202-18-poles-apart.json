@@ -1,0 +1,303 @@
+{
+  "id": "naclo-2013-round-202-18-poles-apart",
+  "title": "Poles Apart",
+  "olympiad": "NACLO",
+  "year": 2013,
+  "language": "Poles Apart",
+  "type": "rosetta",
+  "difficulty": "Intermediate",
+  "source_url": "https://olimpicos.net/naclo/#2013",
+  "round": "Problems",
+  "problem_number": "18",
+  "intro": "And you thought that learning the periodical table was hard. Now try doing it in Polish! How about in Polish Sign Language? The next page lists all chemical elements in English. The seven pages thereafter include the names of 40 of them, written in Polish Sign Language. Figure out how this language works and then use it to write the names of the following chemical elements: Selenium, Molybdenum, Helium, Xenon, Ytterbium using the key on the last page of the problem. In each box add the numeric code for the sign. Note: knowledge of Chemistry is not needed to solve this problem. R1. Selenium R2. Molybdenum R3. Helium R4. Xenon",
+  "corpus": {
+    "sourceLabel": "Poles Apart",
+    "targetLabel": "English / Gloss",
+    "entries": [
+      {
+        "id": "r-1",
+        "source": "YOUR NAME:",
+        "target": "REGISTRATION #"
+      },
+      {
+        "id": "r-2",
+        "source": "YOUR NAME:",
+        "target": "REGISTRATION #"
+      },
+      {
+        "id": "r-3",
+        "source": "Actinium",
+        "target": "Fluorine"
+      },
+      {
+        "id": "r-4",
+        "source": "Nitrogen",
+        "target": "Tellurium"
+      },
+      {
+        "id": "r-5",
+        "source": "Aluminum",
+        "target": "Francium"
+      },
+      {
+        "id": "r-6",
+        "source": "Nobelium",
+        "target": "Terbium"
+      },
+      {
+        "id": "r-7",
+        "source": "Americium",
+        "target": "Gadolinium"
+      },
+      {
+        "id": "r-8",
+        "source": "Osmium",
+        "target": "Thallium"
+      },
+      {
+        "id": "r-9",
+        "source": "Antimony",
+        "target": "Gallium"
+      },
+      {
+        "id": "r-10",
+        "source": "Oxygen",
+        "target": "Thorium"
+      },
+      {
+        "id": "r-11",
+        "source": "Argon",
+        "target": "Germanium"
+      },
+      {
+        "id": "r-12",
+        "source": "Palladium",
+        "target": "Thulium"
+      },
+      {
+        "id": "r-13",
+        "source": "Arsenic",
+        "target": "Gold"
+      },
+      {
+        "id": "r-14",
+        "source": "Phosphorus",
+        "target": "Tin"
+      },
+      {
+        "id": "r-15",
+        "source": "Astatine",
+        "target": "Hafnium"
+      },
+      {
+        "id": "r-16",
+        "source": "Platinum",
+        "target": "Titanium"
+      },
+      {
+        "id": "r-17",
+        "source": "Barium",
+        "target": "Hassium"
+      },
+      {
+        "id": "r-18",
+        "source": "Plutonium",
+        "target": "Tungsten"
+      },
+      {
+        "id": "r-19",
+        "source": "Berkelium",
+        "target": "Helium"
+      },
+      {
+        "id": "r-20",
+        "source": "Polonium",
+        "target": "Uranium"
+      },
+      {
+        "id": "r-21",
+        "source": "Beryllium",
+        "target": "Holmium"
+      },
+      {
+        "id": "r-22",
+        "source": "Potassium",
+        "target": "Vanadium"
+      },
+      {
+        "id": "r-23",
+        "source": "Bismuth",
+        "target": "Hydrogen"
+      },
+      {
+        "id": "r-24",
+        "source": "Praseodymium",
+        "target": "Xenon"
+      },
+      {
+        "id": "r-25",
+        "source": "Bohrium",
+        "target": "Indium"
+      },
+      {
+        "id": "r-26",
+        "source": "Promethium",
+        "target": "Ytterbium"
+      },
+      {
+        "id": "r-27",
+        "source": "Boron",
+        "target": "Iodine"
+      },
+      {
+        "id": "r-28",
+        "source": "Protactinium",
+        "target": "Yttrium"
+      },
+      {
+        "id": "r-29",
+        "source": "Bromine",
+        "target": "Iridium"
+      },
+      {
+        "id": "r-30",
+        "source": "Radium",
+        "target": "Zinc"
+      },
+      {
+        "id": "r-31",
+        "source": "Cadmium",
+        "target": "Iron"
+      },
+      {
+        "id": "r-32",
+        "source": "Radon",
+        "target": "Zirconium"
+      },
+      {
+        "id": "r-33",
+        "source": "Darmstadtium Mercury",
+        "target": "Silicon"
+      },
+      {
+        "id": "r-34",
+        "source": "YOUR NAME:",
+        "target": "REGISTRATION #"
+      },
+      {
+        "id": "r-35",
+        "source": "X",
+        "target": "II"
+      },
+      {
+        "id": "r-36",
+        "source": "VI",
+        "target": "III"
+      },
+      {
+        "id": "r-37",
+        "source": "YOUR NAME:",
+        "target": "REGISTRATION #"
+      },
+      {
+        "id": "r-38",
+        "source": "YOUR NAME:",
+        "target": "REGISTRATION #"
+      },
+      {
+        "id": "r-39",
+        "source": "YOUR NAME:",
+        "target": "REGISTRATION #"
+      },
+      {
+        "id": "r-40",
+        "source": "YOUR NAME:",
+        "target": "REGISTRATION #"
+      },
+      {
+        "id": "r-41",
+        "source": "XVII",
+        "target": "VII"
+      },
+      {
+        "id": "r-42",
+        "source": "II",
+        "target": "XIV"
+      },
+      {
+        "id": "r-43",
+        "source": "YOUR NAME:",
+        "target": "REGISTRATION #"
+      },
+      {
+        "id": "r-44",
+        "source": "X",
+        "target": "V"
+      },
+      {
+        "id": "r-45",
+        "source": "VI",
+        "target": "II"
+      },
+      {
+        "id": "r-46",
+        "source": "XIV",
+        "target": "II"
+      },
+      {
+        "id": "r-47",
+        "source": "VI",
+        "target": "III"
+      },
+      {
+        "id": "r-48",
+        "source": "IX",
+        "target": "XVI"
+      },
+      {
+        "id": "r-49",
+        "source": "XIII",
+        "target": "II"
+      },
+      {
+        "id": "r-50",
+        "source": "YOUR NAME:",
+        "target": "REGISTRATION #"
+      },
+      {
+        "id": "r-51",
+        "source": "XIV",
+        "target": "VI"
+      },
+      {
+        "id": "r-52",
+        "source": "XX",
+        "target": "II"
+      },
+      {
+        "id": "r-53",
+        "source": "IX",
+        "target": "I"
+      },
+      {
+        "id": "r-54",
+        "source": "XVIII",
+        "target": "III"
+      },
+      {
+        "id": "r-55",
+        "source": "XXII",
+        "target": "XII"
+      }
+    ]
+  },
+  "tasks": [
+    {
+      "id": "t1",
+      "label": "1",
+      "prompt": "Solve the tasks in the Official Problem PDF and record your rules and translations here."
+    }
+  ],
+  "pdf_url": "https://olimpicos.net/files/naclo/NACLO_2013_2_Q18.pdf",
+  "solution_pdf_url": "https://olimpicos.net/files/naclo/NACLO_2013_2_S18.pdf"
+}

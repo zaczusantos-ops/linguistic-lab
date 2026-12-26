@@ -1,0 +1,118 @@
+{
+  "id": "uklo-2021-round-202-3-ainu",
+  "title": "Ainu",
+  "olympiad": "UKLO",
+  "year": 2021,
+  "language": "Shizunai",
+  "type": "rosetta",
+  "difficulty": "Intermediate",
+  "source_url": "https://olimpicos.net/uklo/#2021",
+  "round": "Problems",
+  "problem_number": "3",
+  "intro": "Your name:\n\nThe UK Linguistics Olympiad 2021 Round 2\n\nProblem 3. Ainu (20 marks) Ainu is an indigenous language of Japan that is unrelated to Japanese. Although previously spoken in Russia as well as Japan, it is now almost extinct, but was previously spoken by the Ainu people around the northern island of Hokkaido up until the last century. Given below are some sentences in the Shizunai dialect of Ainu and their translations into English.",
+  "corpus": {
+    "sourceLabel": "Shizunai",
+    "targetLabel": "English / Gloss",
+    "entries": [
+      {
+        "id": "r-1",
+        "source": "korpa as wa isam",
+        "target": "We have had."
+      },
+      {
+        "id": "r-2",
+        "source": "inkartek an wa an",
+        "target": "I was glancing."
+      },
+      {
+        "id": "r-3",
+        "source": "e inkar wa an",
+        "target": "You (sg) were seeing."
+      },
+      {
+        "id": "r-4",
+        "source": "inu wa isam",
+        "target": "He has listened."
+      },
+      {
+        "id": "r-5",
+        "source": "iperepa wa oka",
+        "target": "They were feeding."
+      },
+      {
+        "id": "r-6",
+        "source": "e ipe wa an",
+        "target": "You (sg) were eating."
+      },
+      {
+        "id": "r-7",
+        "source": "eci inuruypa wa oka",
+        "target": "You (pl) were listening a lot."
+      },
+      {
+        "id": "r-8",
+        "source": "cie koretek wa isam",
+        "target": "We have lent you (sg)."
+      },
+      {
+        "id": "r-9",
+        "source": "cieci nukarruypa wa isam",
+        "target": "We have stared at you (pl)."
+      },
+      {
+        "id": "r-10",
+        "source": "eun nurepa wa oka",
+        "target": "You (sg) were telling us."
+      },
+      {
+        "id": "r-11",
+        "source": "un etekpa wa oka",
+        "target": "He was tasting us."
+      },
+      {
+        "id": "r-12",
+        "source": "ecien nutek wa an",
+        "target": "You (pl) were listening to me a little."
+      },
+      {
+        "id": "r-13",
+        "source": "an yaynu wa isam",
+        "target": "I have thought."
+      },
+      {
+        "id": "r-14",
+        "source": "an eruypa wa oka",
+        "target": "I was devouring them."
+      },
+      {
+        "id": "r-15",
+        "source": "inuruypa as wa isam",
+        "target": "We have listened a lot."
+      },
+      {
+        "id": "r-16",
+        "source": "en e wa an",
+        "target": "They were eating me."
+      },
+      {
+        "id": "r-17",
+        "source": "e yaykore wa isam",
+        "target": "You (sg) have given yourself (sg)."
+      },
+      {
+        "id": "r-18",
+        "source": "cieci nurepa wa oka",
+        "target": "We were telling you (pl)."
+      }
+    ]
+  },
+  "tasks": [
+    {
+      "id": "t1",
+      "label": "1",
+      "prompt": "Solve the tasks in the Official Problem PDF and record your rules and translations here."
+    }
+  ],
+  "pdf_url": "https://olimpicos.net/files/uklo/UKLO_2021_2_Q3.pdf",
+  "solution_pdf_url": "https://olimpicos.net/files/uklo/UKLO_2021_2_S3.pdf"
+}

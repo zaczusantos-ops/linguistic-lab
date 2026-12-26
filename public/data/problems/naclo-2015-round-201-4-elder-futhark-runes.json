@@ -1,0 +1,78 @@
+{
+  "id": "naclo-2015-round-201-4-elder-futhark-runes",
+  "title": "Elder Futhark Runes",
+  "olympiad": "NACLO",
+  "year": 2015,
+  "language": "Elder Futhark Runes",
+  "type": "rosetta",
+  "difficulty": "Intermediate",
+  "source_url": "https://olimpicos.net/naclo/#2015",
+  "round": "Problems",
+  "problem_number": "4",
+  "intro": "Old Norse was the language of the Vikings, the language spoken in Scandinavia and in the Scandinavian settle- ments found throughout the Northern Hemisphere from the 700s through the 1300s. Much as Latin was the forerunner of the Romance languages, among them Italian, Spanish, and French, Old Norse was the ancestor of the North Germanic languages: Icelandic, Faroese, Norwegian, Danish, and Swedish. Old Norse was writ- ten first in runic alphabets, then later in the Roman alphabet. The first runic alphabet, found on inscriptions dating from throughout the first millennium CE, is known as “Elder Futhark” and was used for both proto- Norse and early Old Norse. Below are nine Anglicized names of Old Norse gods and the nine Elder Futhark names to which they corre- spond. Listed below are also two other runic names for gods. Anglicized names a. Baldur b. Dallinger c. Day        d. Earth        e. Freya    f. Freyr    g. Ithun        h. Night   i. Sun Old Norse Runes",
+  "corpus": {
+    "sourceLabel": "Elder Futhark Runes",
+    "targetLabel": "English / Notes",
+    "entries": [
+      {
+        "id": "r-1",
+        "source": "(D) Elder Futhark Runes (1/1)",
+        "target": ""
+      },
+      {
+        "id": "r-2",
+        "source": "(1)   ᛒᚨᛚᛞᚱ             (4)   ᛞᚨᚷᚱ               (7)    ᛃᛟᚱᚦ                 (10)   ᛟᛞᛁᚾ",
+        "target": ""
+      },
+      {
+        "id": "r-3",
+        "source": "(2)   ᚦᛟᚱ               (5)   ᚾᛟᛏᛏ               (8)    ᛞᛖᛚᛁᛜᛖᚱ (11) ᛊᛟᛚ",
+        "target": ""
+      },
+      {
+        "id": "r-4",
+        "source": "(3)   ᛁᚦᚢᚾᚾ             (6)   ᚠᚱᛖᛁᛃᚨ             (9)    ᚠᚱᛖᛁᚱ",
+        "target": ""
+      },
+      {
+        "id": "r-5",
+        "source": "D1. Match the Anglicized names to the correct Elder Futhark names.",
+        "target": ""
+      },
+      {
+        "id": "r-6",
+        "source": "a.     b.       c.             d.         e.          f.              g.          h.         i.",
+        "target": ""
+      },
+      {
+        "id": "r-7",
+        "source": "D2. What are the two leftover Elder Futhark names, in the Roman alphabet?",
+        "target": ""
+      },
+      {
+        "id": "r-8",
+        "source": "D3. Write the runic names of the following gods:",
+        "target": ""
+      },
+      {
+        "id": "r-9",
+        "source": "a. Tyr     b. Ran        c. Sif",
+        "target": ""
+      },
+      {
+        "id": "r-10",
+        "source": "a.                                                            b.",
+        "target": ""
+      }
+    ]
+  },
+  "tasks": [
+    {
+      "id": "t1",
+      "label": "1",
+      "prompt": "Solve the tasks in the Official Problem PDF and record your rules and translations here."
+    }
+  ],
+  "pdf_url": "https://olimpicos.net/files/naclo/NACLO_2015_1_Q4.pdf",
+  "solution_pdf_url": "https://olimpicos.net/files/naclo/NACLO_2015_1_S4.pdf"
+}

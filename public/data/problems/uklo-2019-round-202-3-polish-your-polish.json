@@ -1,0 +1,108 @@
+{
+  "id": "uklo-2019-round-202-3-polish-your-polish",
+  "title": "Polish your Polish!",
+  "olympiad": "UKLO",
+  "year": 2019,
+  "language": "Polish",
+  "type": "rosetta",
+  "difficulty": "Intermediate",
+  "source_url": "https://olimpicos.net/uklo/#2019",
+  "round": "Problems",
+  "problem_number": "3",
+  "intro": "The UK Linguistics Olympiad 2019 Round 2\n\nProblem 3. Polish your Polish! (10 marks) Polish is a West Slavic language spoken by about 50 million people in Poland, some bordering regions and in the Polish diaspora. The table on this page shows some Polish masculine nouns and adjectives in singular and plural. Note that sz, rz, cz, dz, ń, and ł are consonants and that ą, ó, and y are vowels. The UK Linguistics Olympiad 2019 Round 2 Q.3.1. The Polish word darmozjad means \"a loafer,\" or a person who lives on others' expense. You might expect the plural to be darmozjadzi. However, the plural is actually darmozjady.",
+  "corpus": {
+    "sourceLabel": "Polish",
+    "targetLabel": "English / Gloss",
+    "entries": [
+      {
+        "id": "r-1",
+        "source": "a. kalendar [should be",
+        "target": "calendar"
+      },
+      {
+        "id": "r-2",
+        "source": "i. chybki pilot",
+        "target": "swift pilot"
+      },
+      {
+        "id": "r-3",
+        "source": "b. jarski kapelusz",
+        "target": "vegetarian hat"
+      },
+      {
+        "id": "r-4",
+        "source": "j. czepek",
+        "target": "bonnet"
+      },
+      {
+        "id": "r-5",
+        "source": "c. łotr",
+        "target": "villain"
+      },
+      {
+        "id": "r-6",
+        "source": "k. grzejnik",
+        "target": "heater"
+      },
+      {
+        "id": "r-7",
+        "source": "d. robotnik",
+        "target": "worker"
+      },
+      {
+        "id": "r-8",
+        "source": "l. rudy grób",
+        "target": "red tomb"
+      },
+      {
+        "id": "r-9",
+        "source": "e. chorowity chirurg",
+        "target": "sickly surgeon"
+      },
+      {
+        "id": "r-10",
+        "source": "m. szympans",
+        "target": "chimpanzee"
+      },
+      {
+        "id": "r-11",
+        "source": "f. partner",
+        "target": "partner"
+      },
+      {
+        "id": "r-12",
+        "source": "n. pan",
+        "target": "lord"
+      },
+      {
+        "id": "r-13",
+        "source": "g. zwalisty golfista",
+        "target": "stocky golfer"
+      },
+      {
+        "id": "r-14",
+        "source": "o. zalążek",
+        "target": "seed"
+      },
+      {
+        "id": "r-15",
+        "source": "h. zachodnioeuropejski",
+        "target": "Western European"
+      },
+      {
+        "id": "r-16",
+        "source": "akordeonista",
+        "target": "accordionist"
+      }
+    ]
+  },
+  "tasks": [
+    {
+      "id": "t1",
+      "label": "1",
+      "prompt": "Solve the tasks in the Official Problem PDF and record your rules and translations here."
+    }
+  ],
+  "pdf_url": "https://olimpicos.net/files/uklo/UKLO_2019_2_Q3.pdf",
+  "solution_pdf_url": "https://olimpicos.net/files/uklo/UKLO_2019_2_S3.pdf"
+}

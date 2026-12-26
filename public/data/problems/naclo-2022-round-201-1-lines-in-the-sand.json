@@ -1,0 +1,40 @@
+{
+  "id": "naclo-2022-round-201-1-lines-in-the-sand",
+  "title": "Lines in the Sand",
+  "olympiad": "NACLO",
+  "year": 2022,
+  "language": "Lines in the Sand",
+  "type": "rosetta",
+  "difficulty": "Intermediate",
+  "source_url": "https://olimpicos.net/naclo/#2022",
+  "round": "Problems",
+  "problem_number": "1",
+  "intro": "The Avoiuli writing system is used on Pentecost Island in Vanuatu, a Pacific island country (near the center of the map below). With a design inspired by traditional sand drawings, Avoiuli was developed over fourteen years by Chief Viraleo Boborenvanua, as part of a movement he leads to revitalize Vanuatuan culture and language. One of the languages that Avoiuli is used for is Bislama, one of the official languages of Vanuatu. As you will see, Bislama is a creole language1 – many of its words come from English, some come from French, and others from the indigenous languages of Vanuatu. called a pidgin, which mixes words from their various languages but lacks the grammatical complexity of a language. When a pidgin is taught to a new generation of children, they typically develop it into a fully complex language called a creole. Below is a sign written in Bislama, using the Avoiuli script, on the front of a college on Pentecost Island. For the purposes of this problem, each of the words in the script below has been allotted a number: A1. Give the number of a word (any one, if there are multiple) which corresponds to these Bislama words:",
+  "corpus": {
+    "sourceLabel": "Lines in the Sand",
+    "targetLabel": "Translation",
+    "entries": [
+      {
+        "id": "r-1",
+        "source": "a. filosofi",
+        "target": "b. institiut",
+        "note": "c. blong"
+      },
+      {
+        "id": "r-2",
+        "source": "a. village",
+        "target": "b. center",
+        "note": "c. teach(ing)"
+      }
+    ]
+  },
+  "tasks": [
+    {
+      "id": "t1",
+      "label": "1",
+      "prompt": "Solve the tasks in the Official Problem PDF and record your rules and translations here."
+    }
+  ],
+  "pdf_url": "https://olimpicos.net/files/naclo/NACLO_2022_1_Q1.pdf",
+  "solution_pdf_url": "https://olimpicos.net/files/naclo/NACLO_2022_1_S1.pdf"
+}

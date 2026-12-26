@@ -1,0 +1,61 @@
+{
+  "id": "plo-2023-5-maldivian",
+  "title": "Maldivian",
+  "olympiad": "PLO",
+  "year": 2023,
+  "language": "Maldivian",
+  "type": "rosetta",
+  "difficulty": "Foundation",
+  "source_url": "https://olimpicos.net/plo/#2023",
+  "round": "Junior",
+  "problem_number": "5",
+  "intro": "(b) The man hasn’t written the letters. (c) The turtlesF don’t catch the woman. (d) The childrenM have loved the queens.",
+  "corpus": {
+    "sourceLabel": "Maldivian",
+    "targetLabel": "English / Notes",
+    "entries": []
+  },
+  "tasks": [
+    {
+      "id": "t1",
+      "label": "1",
+      "prompt": "Assignment 3: (8 marks) Explain how these sentences are structured in Epun. – Vlad A. Neacşu (inspired by a problem created by Adina Dragomirescu) Problem 5: Maldivian                                                                                          (18 marks) Below are four lines of a poem written in the Maldivian10 language, using the Thaana ‫ނ‬ެ ޭ ‫ެގލ‬The writing system.       ި ޭ‫އ‬Latin ‫ތ‬     ‫ ައ ަވ ަހ‬transcriptions"
+    },
+    {
+      "id": "t2",
+      "label": "A",
+      "prompt": "‫ނ‬   ‫ސ ް ަރ‬ ‫ތ ޫ ެޅ‬ ި ‫ރގ‬ީ ‫ނ ްމ ެކމލ‬  ‫ނ‬ ް ‫ލގ ަގ ެއ ުޑ‬ ޯ ެ ‫ނ ަބ ީމލާ ަމ‬ ު ޫ‫މ‬    i. ekam [1] avaha eythi geleyne"
+    },
+    {
+      "id": "t3",
+      "label": "B",
+      "prompt": "‫ނ‬ް ‫ތ ެޅ‬  ި ‫ރ‬ީ ‫ނ ްމ ެމ‬     ް ‫ީމ ަމ ެގ ެއ‬                         ii. [2] mage [3] reethi lhen ޫ ‫ބިގ‬ ‫ސ ަރ‬         ޯ  ު ެ ާ‫ނއ ަކލލ‬ް  ަ     ެ ‫ލމ ަގ ުޑފހ‬  ޯ‫ނ‬ް ާ‫ނގޭ ަބ ެއލ‬ ‫ތމޫ ު ަމ‬ ި"
+    },
+    {
+      "id": "t4",
+      "label": "C",
+      "prompt": "ެ ޭ ‫ތ ެގލ‬ ‫ނ‬       ި ޭ‫ެއ ަކ ްމ ަވ ަރ ްހ ައ ަވ ަހ އ‬                       iii. moonu balaa loagadun [4] soora ‫ސ ަރ‬ ޫ ‫ނ ަކލާ ެގ‬   ް ‫ލ ަގ ުޑ‬ޯ ާ‫ނ ަބލ‬ު ޫ‫މ‬ ޯ ‫ނ ެމ ަފ ްހ ުއ‬ ި‫ލބ‬               ް ‫ތ ަމގޭ ެއ‬ ި ް ‫ތ ެޅ‬ ީ ‫ނ ްމ ެމ‬ ް ‫ީމ ަމ ެގ ެއ‬"
+    },
+    {
+      "id": "t5",
+      "label": "D",
+      "prompt": "iv. thi [5] enme fahu loabi ‫ނ‬    ި ‫ރ‬ ޯ ‫ނ ެމ ަފ ްހ ުއ‬ ި‫ލބ‬             ް ‫ތ ަމގޭ ެއ‬ ި ‫ސ ަރ‬ Assignment ޫ (4‫ ެގ‬marks) 1:     ާ‫ނ ަކލ‬ ް ‫ލ ަގ ުޑ‬ ޯ ާ‫ނ ަބލ‬ ު ޫ‫މ‬ Determine the correct correspondences between lines (A-D) written in Thaana and the transcriptions (i-iv). ޯ ‫ނ ެމ ަފ ްހ ުއ‬ ި‫ލބ‬             ް ‫ތ ަމގޭ ެއ‬ ި Assignment 2: (2 marks) One of the words in Maldivian is written in an unexpected way. What is this word? Explain"
+    },
+    {
+      "id": "t6",
+      "label": "a",
+      "prompt": "finey"
+    },
+    {
+      "id": "t7",
+      "label": "b",
+      "prompt": "baarah"
+    },
+    {
+      "id": "t8",
+      "label": "c",
+      "prompt": "angaagau Assignment 5: (4 marks) Explain how the Thaana writing system works. You do not need to list the meaning of every symbol. – Vlad A. Neacşu This is the end."
+    }
+  ],
+  "pdf_url": "https://olimpicos.net/files/plo/PLO_2023_Q5.pdf"
+}

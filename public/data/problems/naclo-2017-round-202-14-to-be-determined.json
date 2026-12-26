@@ -1,0 +1,93 @@
+{
+  "id": "naclo-2017-round-202-14-to-be-determined",
+  "title": "To Be Determined",
+  "olympiad": "NACLO",
+  "year": 2017,
+  "language": "Bulgarian",
+  "type": "kibuzi",
+  "difficulty": "Intermediate",
+  "source_url": "https://olimpicos.net/naclo/#2017",
+  "round": "Problems",
+  "problem_number": "14",
+  "intro": "Bulgarian is a Slavic language and, along with the closely related Macedonian language, has several character- istics that set it apart from all other Slavic languages. Old Bulgarian was a highly synthetic language; synthetic languages express meaning by building complex words from smaller pieces. Modern day Bulgarian is a typical analytic language, one which expresses meaning more with word order, like English. Bulgarian currently uses the Cyrillic script, created after the older Glagolitic alphabets. In this problem, a Roman transliteration is used. The letter ‘ǎ’ represents the vowel in the English word but. Here are some sentences given in Bulgarian and the translated equivalents (in no particular order) in English. Answer these questions in the Answer Sheets. N1. Match the Bulgarian sentences with their corresponding English translations. a.            b.             c.              d.            e.           f.              g.          h. N2. Translate the following sentences into English: a. Maymunata gleda tvoyata veshtitsa.",
+  "corpus": {
+    "sourceLabel": "Bulgarian",
+    "targetLabel": "Translations (Scrambled)",
+    "sourceItems": [
+      {
+        "id": "s-1",
+        "text": "Bulgarian"
+      },
+      {
+        "id": "s-2",
+        "text": "i."
+      },
+      {
+        "id": "s-3",
+        "text": "(I)"
+      },
+      {
+        "id": "s-4",
+        "text": "j."
+      },
+      {
+        "id": "s-5",
+        "text": "(J)"
+      },
+      {
+        "id": "s-6",
+        "text": "i."
+      },
+      {
+        "id": "s-7",
+        "text": "k."
+      }
+    ],
+    "targetItems": [
+      {
+        "id": "t-1",
+        "label": "A",
+        "text": "English"
+      },
+      {
+        "id": "t-2",
+        "label": "B",
+        "text": "Tvoyat sin te gleda."
+      },
+      {
+        "id": "t-3",
+        "label": "C",
+        "text": "The wizard fed the monkey."
+      },
+      {
+        "id": "t-4",
+        "label": "D",
+        "text": "Veshterǎt pregǎrna edna kamila."
+      },
+      {
+        "id": "t-5",
+        "label": "E",
+        "text": "The son dressed your baby."
+      },
+      {
+        "id": "t-6",
+        "label": "F",
+        "text": "j."
+      },
+      {
+        "id": "t-7",
+        "label": "G",
+        "text": "l."
+      }
+    ]
+  },
+  "tasks": [
+    {
+      "id": "t1",
+      "label": "1",
+      "prompt": "Solve the tasks in the Official Problem PDF and record your rules and translations here."
+    }
+  ],
+  "pdf_url": "https://olimpicos.net/files/naclo/NACLO_2017_2_Q14.pdf",
+  "solution_pdf_url": "https://olimpicos.net/files/naclo/NACLO_2017_2_S14.pdf"
+}

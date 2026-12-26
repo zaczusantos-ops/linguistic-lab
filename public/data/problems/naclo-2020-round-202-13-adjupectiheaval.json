@@ -1,0 +1,142 @@
+{
+  "id": "naclo-2020-round-202-13-adjupectiheaval",
+  "title": "Adjupectiheaval!",
+  "olympiad": "NACLO",
+  "year": 2020,
+  "language": "Adjupectiheaval!",
+  "type": "phonology",
+  "difficulty": "Intermediate",
+  "source_url": "https://olimpicos.net/naclo/#2020",
+  "round": "Problems",
+  "problem_number": "13",
+  "intro": "You are the administrator of the newest and greatest restaurant review site, whelp.com, which compiles reviews from the most noted gastronomical connoisseurs from around the world. Recently, you’ve discovered that dishonest restaurants have been sneakily trying to increase their rating on Whelp! To do this, they’re posting thousands of reviews written by spambots, small computer programs that pretend to be human reviewers. To ensure quality, you need to constantly delete these fake reviews. However, being just one administrator, you obviously can’t read all of them manually. Thankfully, spambots make some common mistakes in their fake reviews. Even if a review is grammatically correct, the review still might not make sense; some errors of this category can easily be spotted by anti- spam programs. For example, consider the following two reviews: One of these was probably written by a spambot, while the other could plausibly be a real review. Sometimes, the mistakes made by a spambot may be more subtle. For example, the following sentence is quite reasonable:",
+  "corpus": {
+    "formALabel": "Form A",
+    "formBLabel": "Form B",
+    "entries": [
+      {
+        "id": "p-1",
+        "formA": "Kemplang manis namun berminyak.",
+        "formB": "7.",
+        "gloss": "Poffertjes baik namun mahal."
+      },
+      {
+        "id": "p-2",
+        "formA": "Rengginang manis dan lezat.",
+        "formB": "8.",
+        "gloss": "Kemplang baik dan sehat."
+      },
+      {
+        "id": "p-3",
+        "formA": "Poffertjes manis serta lezat.",
+        "formB": "9.",
+        "gloss": "Lemang sehat serta manis."
+      },
+      {
+        "id": "p-4",
+        "formA": "Rempeyek lezat dan menggugah selera.",
+        "formB": "10.",
+        "gloss": "Rempeyek berminyak dan hambar."
+      },
+      {
+        "id": "p-5",
+        "formA": "Lemang menggugah selera dan manis.",
+        "formB": "11.",
+        "gloss": "Rengginang tidak sehat serta mahal."
+      },
+      {
+        "id": "p-6",
+        "formA": "Onde-onde lezat namun mahal.",
+        "formB": "12.",
+        "gloss": "Onde-onde berminyak dan tidak sehat."
+      },
+      {
+        "id": "p-7",
+        "formA": "13. Kemplang menggugah selera serta baik.",
+        "formB": "real",
+        "gloss": "/ spam"
+      },
+      {
+        "id": "p-8",
+        "formA": "14. Rengginang hambar namun sehat.",
+        "formB": "real",
+        "gloss": "/ spam"
+      },
+      {
+        "id": "p-9",
+        "formA": "15. Poffertjes baik namun tidak berminyak.",
+        "formB": "real",
+        "gloss": "/ spam"
+      },
+      {
+        "id": "p-10",
+        "formA": "16. Rempeyek tidak manis serta berminyak.",
+        "formB": "real",
+        "gloss": "/ spam"
+      },
+      {
+        "id": "p-11",
+        "formA": "17. Lemang manis dan sehat.",
+        "formB": "real",
+        "gloss": "/ spam"
+      },
+      {
+        "id": "p-12",
+        "formA": "Onde-onde halus dan manis.",
+        "formB": "24.",
+        "gloss": "Onde-onde berminyak dan garing."
+      },
+      {
+        "id": "p-13",
+        "formA": "Rengginang halus serta hambar.",
+        "formB": "25.",
+        "gloss": "Renggingang lembut namun lezat."
+      },
+      {
+        "id": "p-14",
+        "formA": "Rempeyek garing serta baik.",
+        "formB": "26.",
+        "gloss": "Lemang lembut namun mahal."
+      },
+      {
+        "id": "p-15",
+        "formA": "Lemang tidak mahal namun garing.",
+        "formB": "27.",
+        "gloss": "Rempeyek garing dan sehat."
+      },
+      {
+        "id": "p-16",
+        "formA": "28. Onde-onde halus serta mahal.",
+        "formB": "real",
+        "gloss": "/ spam"
+      },
+      {
+        "id": "p-17",
+        "formA": "29. Rempeyek lembut namun tidak sehat.",
+        "formB": "real",
+        "gloss": "/ spam"
+      },
+      {
+        "id": "p-18",
+        "formA": "30. Kemplang garing dan tidak berminyak.",
+        "formB": "real",
+        "gloss": "/ spam"
+      },
+      {
+        "id": "p-19",
+        "formA": "31. Poffertjes garing serta hambar.",
+        "formB": "real",
+        "gloss": "/ spam"
+      }
+    ]
+  },
+  "tasks": [
+    {
+      "id": "t1",
+      "label": "1",
+      "prompt": "Solve the tasks in the Official Problem PDF and record your rules and translations here."
+    }
+  ],
+  "pdf_url": "https://olimpicos.net/files/naclo/NACLO_2020_2_Q13.pdf",
+  "solution_pdf_url": "https://olimpicos.net/files/naclo/NACLO_2020_2_S13.pdf"
+}

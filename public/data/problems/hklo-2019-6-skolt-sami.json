@@ -1,0 +1,83 @@
+{
+  "id": "hklo-2019-6-skolt-sami",
+  "title": "Skolt Sámi",
+  "olympiad": "HKLO",
+  "year": 2019,
+  "language": "Skolt Sámi",
+  "type": "rosetta",
+  "difficulty": "Intermediate",
+  "source_url": "https://olimpicos.net/hklo/#2019",
+  "round": "Problems",
+  "problem_number": "6",
+  "intro": "Individual Contest Problems\n\nProblem 6 (20 points). Skolt Sami\n\nBelow are ten Skolt Sami sentences and their translations: Hint: Definiteness need not be considered in this problem.\n\n(1) Translate the following Skolt Sami sentences into English: (2) Translate the following English sentences into Skolt Sami: (3) Here’s a Skolt Sami word in its dictionary form: norddâd “to smash”, translate: (4) Please write down your observations about Skolt Sami language.",
+  "corpus": {
+    "sourceLabel": "Skolt Sámi",
+    "targetLabel": "English / Gloss",
+    "entries": [
+      {
+        "id": "r-1",
+        "source": "Skolt Sami",
+        "target": "English"
+      },
+      {
+        "id": "r-2",
+        "source": "ââ´lj poo´rdid ta´ncce",
+        "target": "The boys stepped on tables."
+      },
+      {
+        "id": "r-3",
+        "source": "ââ´lj põrggâp",
+        "target": "We kick a boy."
+      },
+      {
+        "id": "r-4",
+        "source": "aa´rbid kau´nnem õõ´ljivui´m",
+        "target": "I found treasures with the boys."
+      },
+      {
+        "id": "r-5",
+        "source": "lå´dd čõõ´lmid kaauni",
+        "target": "A bird found flakes."
+      },
+      {
+        "id": "r-6",
+        "source": "låå´dd smaa´ttid käu´nne saa´ltin",
+        "target": "The birds find lizards with salt."
+      },
+      {
+        "id": "r-7",
+        "source": "påå´rd põõrgam õõ´ljin",
+        "target": "I kick a table with a boy."
+      },
+      {
+        "id": "r-8",
+        "source": "šââ´ld tanccâp poo´rdivui´m",
+        "target": "We step on a floor with tables."
+      },
+      {
+        "id": "r-9",
+        "source": "smä´tt čââ´lm pârgg",
+        "target": "A lizard kicks a flake."
+      },
+      {
+        "id": "r-10",
+        "source": "smä´tt sää´lt käunn",
+        "target": "A lizard finds salt."
+      },
+      {
+        "id": "r-11",
+        "source": "smää´tt ta´nccem",
+        "target": "I stepped on a lizard."
+      }
+    ]
+  },
+  "tasks": [
+    {
+      "id": "t1",
+      "label": "1",
+      "prompt": "Solve the tasks in the Official Problem PDF and record your rules and translations here."
+    }
+  ],
+  "pdf_url": "https://olimpicos.net/files/hklo/HKLO_2019_Q6.pdf",
+  "solution_pdf_url": "https://olimpicos.net/files/hklo/HKLO_2019_S6.pdf"
+}

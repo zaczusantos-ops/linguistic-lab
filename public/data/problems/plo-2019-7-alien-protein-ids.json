@@ -1,0 +1,112 @@
+{
+  "id": "plo-2019-7-alien-protein-ids",
+  "title": "Alien Protein ids",
+  "olympiad": "PLO",
+  "year": 2019,
+  "language": "Alien Protein ids",
+  "type": "rosetta",
+  "difficulty": "Foundation",
+  "source_url": "https://olimpicos.net/plo/#2019",
+  "round": "Junior",
+  "problem_number": "7",
+  "intro": "Dr. Muzabique figured out how to manipulate six alien proteins to do three functions: construct, cut, and pack. The alien genetic code used to manipulate the proteins was found to have 6 “alphabet letters”: \u001b, h, :, *, ., L. Only he knew the top-secret algorithm, and two weeks ago, he was mysteriously found dead in his apartment. The top-secret project is now in a fund crunch but the government decides to give it one more chance if the algorithm can be decoded. They send you the only page that was recovered from Dr. Muzabique’s notebook, with one set of input instructions and output genetic codes, and ask you to decode the algorithm: “Today was a great breakthrough! I found that large and small proteins inherently behave in different ways. The way they operate under different cellular functions…” M/ +mi h2`` FBQM",
+  "corpus": {
+    "sourceLabel": "Alien Protein ids",
+    "targetLabel": "English / Gloss",
+    "entries": [
+      {
+        "id": "r-1",
+        "source": "Problem 5: Alien Protein Codes",
+        "target": "(13 marks)"
+      },
+      {
+        "id": "r-2",
+        "source": "Input:",
+        "target": "*2H2#B- +QMbi`m+i \u001b`iB+mMQ"
+      },
+      {
+        "id": "r-3",
+        "source": "Output:",
+        "target": "*L.\u001bh\u001b*\u001b**L.h:h\u001bhh*:::\u001bh:*L.h:***\u001b****LLL*L.*hhhh**\u001b*hL\u001bL*L."
+      },
+      {
+        "id": "r-4",
+        "source": "Input:",
+        "target": "\u001b`iB+mMQ- +QMbi`m+i"
+      },
+      {
+        "id": "r-5",
+        "source": "Output:",
+        "target": "*L.h:h\u001bhh*:::\u001bh:*L.\u001b*h:*\u001b:::\u001b*h**L.:*\u001bh:\u001b*\u001bh*LLLLLL*L.h:***\u001b***"
+      },
+      {
+        "id": "r-6",
+        "source": "Input:",
+        "target": "h2``"
+      },
+      {
+        "id": "r-7",
+        "source": "Output:",
+        "target": "*L.\u001b*h:*\u001b:::\u001b*h**L.*\u001b::*h*L.:*\u001bh:\u001b*\u001bh*LLLL\u001bL*L.*hhhh**\u001b*hLLL*L."
+      },
+      {
+        "id": "r-8",
+        "source": "Input:",
+        "target": "*`2bb2H"
+      },
+      {
+        "id": "r-9",
+        "source": "Output:",
+        "target": "*L.**\u001bh\u001bh:\u001bh:*:\u001b*L.:hh:\u001bh*L.:*\u001bh:\u001b*\u001bh*LLLL\u001bL*L.h:***\u001b****L\u001bL*L."
+      },
+      {
+        "id": "r-10",
+        "source": "Input:",
+        "target": "*2H2#B- +mi *`2bb2H"
+      },
+      {
+        "id": "r-11",
+        "source": "Output:",
+        "target": "*L.\u001bh\u001b*\u001b**L.**\u001bh\u001bh:\u001bh:*:\u001b*L.:*\u001bh:\u001b*\u001bh*L\u001bLLLL*L.*hhhh**\u001b*hL\u001bL*L."
+      },
+      {
+        "id": "r-12",
+        "source": "Input:",
+        "target": "a?"
+      },
+      {
+        "id": "r-13",
+        "source": "Output:",
+        "target": "*L.*\u001b::*h*L.:hh:\u001bh*L.h:***\u001b****L\u001bL*L."
+      },
+      {
+        "id": "r-14",
+        "source": "Input:",
+        "target": "*2H2#B- +QMbi`m+i"
+      },
+      {
+        "id": "r-15",
+        "source": "Output:",
+        "target": "*L.\u001bh\u001b*\u001b**L.**\u001bh\u001bh:\u001bh:*:\u001b*L."
+      },
+      {
+        "id": "r-16",
+        "source": "Input:",
+        "target": "h2``"
+      },
+      {
+        "id": "r-17",
+        "source": "Output:",
+        "target": "*L.\u001b*h:*\u001b:::\u001b*h**L.h:h\u001bhh*:::\u001bh:*L.*hhhh**\u001b*hLLL*L."
+      }
+    ]
+  },
+  "tasks": [
+    {
+      "id": "t1",
+      "label": "1",
+      "prompt": "Assignment 1: (13 marks) Preserve the legacy of Dr. Muzabique! Explain how the algorithm converts input commands into output genetic codes. – Anshuman Swain"
+    }
+  ],
+  "pdf_url": "https://olimpicos.net/files/plo/PLO_2019_Q7.pdf"
+}

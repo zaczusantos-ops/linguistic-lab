@@ -1,0 +1,37 @@
+{
+  "id": "plo-2015-3-finish-finnish",
+  "title": "Finish Finnish",
+  "olympiad": "PLO",
+  "year": 2015,
+  "language": "Finish Finnish",
+  "type": "rosetta",
+  "difficulty": "Advanced",
+  "source_url": "https://olimpicos.net/plo/#2015",
+  "round": "Junior and Senior",
+  "problem_number": "3",
+  "intro": "Problem #6: Finnish (20 marks) Following are some words in English and their Finnish translations, in no particular order:\n\nEnglish cellphone, to talk, time, e-cash, time traveler, to write, airplane, blog, to type, telephone, computer, to hatch, Information Technology, bus, service, e-mail, incubator\n\nFinnish hautoma, aikamatkailija, sähköposti, linja, hautomakone, matkapuhelin, nettipäiväkirja, sähköinen raha, kirjoitus, tietotekniikka, lentokone, sähkönkirjoitus, aika, tietokone, puhelin, puhua, linja-auto",
+  "corpus": {
+    "sourceLabel": "Finish Finnish",
+    "targetLabel": "English / Notes",
+    "entries": []
+  },
+  "tasks": [
+    {
+      "id": "t1",
+      "label": "1",
+      "prompt": "Assignment 1 Figure out the correct correspondences.                   Finnish is spoken by about five million people, most of whom reside in Finland. It is"
+    },
+    {
+      "id": "t2",
+      "label": "2",
+      "prompt": "a member of the Finnic group of the Uralic Translate to Finnish:                                     family of languages. The Finnic group also Diary, Journey, Flight / To Fly                           includes Estonian and a few minority languages spoken around the Baltic Sea."
+    },
+    {
+      "id": "t3",
+      "label": "3",
+      "prompt": "a, e, i, o, u, ä, ö and y are vowels and rest of Translate to English: matkatietokone,                     the letters are consonants. sähkön, tieto linja, kirjoituskone - Rajan Dalal -------------------------------------------- END OF THE BOOKLET ---------------------------------------"
+    }
+  ],
+  "pdf_url": "https://olimpicos.net/files/plo/PLO_2015_Q3.pdf",
+  "solution_pdf_url": "https://olimpicos.net/files/plo/PLO_2015_S3.pdf"
+}

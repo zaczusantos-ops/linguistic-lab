@@ -1,0 +1,43 @@
+{
+  "id": "naclo-2022-round-202-10-sounds-fishy",
+  "title": "Sounds Fishy",
+  "olympiad": "NACLO",
+  "year": 2022,
+  "language": "Sounds Fishy",
+  "type": "rosetta",
+  "difficulty": "Intermediate",
+  "source_url": "https://olimpicos.net/naclo/#2022",
+  "round": "Problems",
+  "problem_number": "10",
+  "intro": "As a child learns to talk, they “acquire” the sound system of their language bit by bit, with some speech sounds appearing later than others. Unfortunately, some children have difficulties during this process, and may be referred to a speech therapist. One of the first things a therapist does is try to assess the state of the child’s sound “system”, and they sometimes do this by administering an “articulation test” in which the child is asked to name pictures and in this way pronounce a set of words specifically chosen to profile the child’s sound system. Here are some examples slightly adapted from a genuine case: Scott, a 4-year-old British boy. Each example contains the target word (the word being pronounced) and Scott’s pronunciation (see below the tables for an explanation of the unfamiliar symbols). Note that, in this particular case, we are not interested in the vowels, which are all pronounced “correctly”. Target          Pronunciation         Target           Pronunciation         Target          Pronunciation church          dɜ:x                  Christmas        gixməx                plane           bein",
+  "corpus": {
+    "sourceLabel": "Sounds Fishy",
+    "targetLabel": "English / Gloss",
+    "entries": [
+      {
+        "id": "r-1",
+        "source": "(a) little",
+        "target": "(b) friends"
+      },
+      {
+        "id": "r-2",
+        "source": "(c) please",
+        "target": "(d) chunky"
+      },
+      {
+        "id": "r-3",
+        "source": "(e) quiz",
+        "target": "(f) smash"
+      }
+    ]
+  },
+  "tasks": [
+    {
+      "id": "t1",
+      "label": "1",
+      "prompt": "Solve the tasks in the Official Problem PDF and record your rules and translations here."
+    }
+  ],
+  "pdf_url": "https://olimpicos.net/files/naclo/NACLO_2022_2_Q10.pdf",
+  "solution_pdf_url": "https://olimpicos.net/files/naclo/NACLO_2022_2_S10.pdf"
+}

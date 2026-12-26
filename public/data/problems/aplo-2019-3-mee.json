@@ -1,0 +1,153 @@
+{
+  "id": "aplo-2019-3-mee",
+  "title": "Mee",
+  "olympiad": "APLO",
+  "year": 2019,
+  "language": "Mee",
+  "type": "rosetta",
+  "difficulty": "Advanced",
+  "source_url": "https://olimpicos.net/aplo/#2019",
+  "round": "Problems",
+  "problem_number": "3",
+  "intro": "First Asia Paciﬁc Linguistics Olympiad (2019).\n\ntions:",
+  "corpus": {
+    "sourceLabel": "Mee",
+    "targetLabel": "English / Gloss",
+    "entries": [
+      {
+        "id": "r-1",
+        "source": "Problem 3 (20 points).",
+        "target": "Here are some sentences in Mee and their possible English transla-"
+      },
+      {
+        "id": "r-2",
+        "source": "yanameege",
+        "target": "You(sg) brought me for him today."
+      },
+      {
+        "id": "r-3",
+        "source": "nakadoogi",
+        "target": "He saw you(sg) for me today."
+      },
+      {
+        "id": "r-4",
+        "source": "teenedoogi",
+        "target": "He did not see us today."
+      },
+      {
+        "id": "r-5",
+        "source": "niyanedoope",
+        "target": "You(sg) saw us for us."
+      },
+      {
+        "id": "r-6",
+        "source": "ebukaipa",
+        "target": "I saved them."
+      },
+      {
+        "id": "r-7",
+        "source": "meege",
+        "target": "You(sg) came today."
+      },
+      {
+        "id": "r-8",
+        "source": "kaaaakadoope",
+        "target": "We two met for you(sg)."
+      },
+      {
+        "id": "r-9",
+        "source": "naakawageegai",
+        "target": "They fought for me today."
+      },
+      {
+        "id": "r-10",
+        "source": "aanabukaipaa",
+        "target": "You two saved me."
+      },
+      {
+        "id": "r-11",
+        "source": "teekameege",
+        "target": "We did not bring you(sg) today."
+      },
+      {
+        "id": "r-12",
+        "source": "teeedokaipe",
+        "target": "You(sg) did not carry him."
+      },
+      {
+        "id": "r-13",
+        "source": "teekiyaaameepe",
+        "target": "We two did not come for you(pl)."
+      }
+    ]
+  },
+  "tasks": [
+    {
+      "id": "t1",
+      "label": "a",
+      "prompt": "Translate into English:"
+    },
+    {
+      "id": "t2",
+      "label": "13",
+      "prompt": "aameepai"
+    },
+    {
+      "id": "t3",
+      "label": "14",
+      "prompt": "teekedoogi"
+    },
+    {
+      "id": "t4",
+      "label": "15",
+      "prompt": "naaameegaa"
+    },
+    {
+      "id": "t5",
+      "label": "16",
+      "prompt": "teenadokaipaa"
+    },
+    {
+      "id": "t6",
+      "label": "b",
+      "prompt": "Translate into Mee:"
+    },
+    {
+      "id": "t7",
+      "label": "17",
+      "prompt": "You(sg) saw them today."
+    },
+    {
+      "id": "t8",
+      "label": "18",
+      "prompt": "I did not come for him today."
+    },
+    {
+      "id": "t9",
+      "label": "19",
+      "prompt": "You two saw him for us."
+    },
+    {
+      "id": "t10",
+      "label": "20",
+      "prompt": "They saved each other."
+    },
+    {
+      "id": "t11",
+      "label": "c",
+      "prompt": "These sentences can be interpreted in diﬀerent ways. Give all possible translations."
+    },
+    {
+      "id": "t12",
+      "label": "21",
+      "prompt": "kameepi"
+    },
+    {
+      "id": "t13",
+      "label": "22",
+      "prompt": "edoope ! △   Mee (Ekari) belongs to the Trans–New Guinean family. It is spoken by approx. 100,000 people in Papua province, Indonesia.                                —Tsuyoshi Kobayashi"
+    }
+  ],
+  "pdf_url": "https://olimpicos.net/files/aplo/APLO_2019_Q3.pdf",
+  "solution_pdf_url": "https://olimpicos.net/files/aplo/APLO_2019_S3.pdf"
+}

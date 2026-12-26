@@ -1,0 +1,88 @@
+{
+  "id": "plo-2020-4-bahinemo",
+  "title": "Bahinemo",
+  "olympiad": "PLO",
+  "year": 2020,
+  "language": "Bahinemo",
+  "type": "rosetta",
+  "difficulty": "Advanced",
+  "source_url": "https://olimpicos.net/plo/#2020",
+  "round": "Junior and Senior",
+  "problem_number": "4",
+  "intro": "Here are the first ten multiples of a number less than 10 written in Bahinemo4 in ascending order: (a) həl baɸú həl ɸənbí husí (b) həl baɸú həl baɸú wá ɸənbí gə́dà (c) ímà th ú hwəsə́ dəbáth à (d) ímà th ú hwəsə́ yemú həl baɸú həl ɸənbí huməlí (e) ímà th ú hwəsə́ yemú həl baɸú həl baɸú wá baɸú (f) ímà th ú hwəsə́ husí husí (g) ímà th ú hwəsə́ husí həl baɸú həl ɸənbí gə́dà (h) ímà th ú hwəsə́ husí həl baɸú həl baɸú wá baɸú wá ɸənbí dəbáth à (i) ímà th ú hwəsə́ huməlí huməlí (j) ímà th ú hwəsə́ huməlí həl baɸú həl baɸú",
+  "corpus": {
+    "sourceLabel": "Bahinemo",
+    "targetLabel": "English / Notes",
+    "entries": [
+      {
+        "id": "r-1",
+        "source": "Problem 5: Bahinemo                                                                         (20 marks)",
+        "target": ""
+      },
+      {
+        "id": "r-2",
+        "source": "Bahinemo speakers often use a shortened form for some numbers. This, however, can",
+        "target": ""
+      },
+      {
+        "id": "r-3",
+        "source": "lead to some ambiguity: a Bahinemo numeral in its shortened form can be interpreted as",
+        "target": ""
+      },
+      {
+        "id": "r-4",
+        "source": "two different numbers.",
+        "target": ""
+      }
+    ]
+  },
+  "tasks": [
+    {
+      "id": "t1",
+      "label": "1",
+      "prompt": "Assignment 1: (4 marks) Exactly one of the numbers given above is in its shortened form. All the other numbers are in the long form. In this case, the shortened numeral has only one interpretation, so there is no ambiguity. Which number is this, and what is its Hindu-Arabic equivalent? What is its Bahinemo long form? How is the shorthand form of a numeral derived from the long form? Assignment 2: (8 marks) Give all possible translations of the following Bahinemo numerals to Hindu-Arabic numbers."
+    },
+    {
+      "id": "t2",
+      "label": "a",
+      "prompt": "ímà th ú hwəsə́"
+    },
+    {
+      "id": "t3",
+      "label": "b",
+      "prompt": "ímà th ú hwəsə́ həl baɸú həl ɸənbí huməlí"
+    },
+    {
+      "id": "t4",
+      "label": "c",
+      "prompt": "həl baɸú həl ɸənbí gə́dà"
+    },
+    {
+      "id": "t5",
+      "label": "d",
+      "prompt": "ímà th ú hwəsə́ həl baɸú həl baɸú həl baɸú həl baɸú wá ɸənbí husí"
+    },
+    {
+      "id": "t6",
+      "label": "e",
+      "prompt": "ímà th ú hwəsə́ həl baɸú Bahinemo is a Sepik language spoken in East Sepik Province, Papua-New Guinea. It is spoken in 4 villages, including in Gahom village of Tunap-Hunstein Rural LLG in East Sepik Province. Traditionally, Bahinemo speaking people rarely used large numbers in their daily life. Numbers above one hundred could in theory be correctly spoken, but the resulting phrase is so long and convoluted that hearers in the 1970s puzzled over"
+    },
+    {
+      "id": "t7",
+      "label": "a",
+      "prompt": "17                                                  (d) 180"
+    },
+    {
+      "id": "t8",
+      "label": "b",
+      "prompt": "29                                                  (e) 23"
+    },
+    {
+      "id": "t9",
+      "label": "c",
+      "prompt": "81 – Aparna Gupte Problem 6: Altai-ed up                                                                      (20 marks) Here are some sentences in English and their corresponding Altaian5 translations6 : мен кече oл aтды сарайдa тапгaнм.                       I found that horse in the barn yesterday. мен сенди айылдa сакдым.                                I waited for you at home. бис ӧлӧҥдe ойнодыыс.                                    We played on the lawn."
+    }
+  ],
+  "pdf_url": "https://olimpicos.net/files/plo/PLO_2020_Q4.pdf",
+  "solution_pdf_url": "https://olimpicos.net/files/plo/PLO_2020_S4.pdf"
+}

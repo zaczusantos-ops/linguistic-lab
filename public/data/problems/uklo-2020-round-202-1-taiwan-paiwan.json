@@ -1,0 +1,103 @@
+{
+  "id": "uklo-2020-round-202-1-taiwan-paiwan",
+  "title": "Taiwan Paiwan",
+  "olympiad": "UKLO",
+  "year": 2020,
+  "language": "Paiwan",
+  "type": "rosetta",
+  "difficulty": "Intermediate",
+  "source_url": "https://olimpicos.net/uklo/#2020",
+  "round": "Problems",
+  "problem_number": "1",
+  "intro": "Your name:\n\nThe UK Linguistics Olympiad 2020 Round 2\n\nProblem 1. Taiwan Paiwan (20 marks) Paiwan is a minority language in Taiwan/Republic of China, spoken by around 66,000 native speakers in the southern region of the island. One of the major components of Paiwan syntax is “focus”, which applies to the new piece of information that the sentence is conveying. In English, this can be represented by sentences like “It is the dog which the man likes”: in this example, the dog is focused.\n\nBelow are some sentences in Paiwan with their English translations. Sentence elements in italics are focused. (The digraph dj represents a single sound. The word langedaen in sentence 8 is actually langedain, but this was edited for the sake of simplicity.)",
+  "corpus": {
+    "sourceLabel": "Paiwan",
+    "targetLabel": "English / Gloss",
+    "entries": [
+      {
+        "id": "r-1",
+        "source": "Paiwan",
+        "target": "English"
+      },
+      {
+        "id": "r-2",
+        "source": "1. kanan nua uqaɬay tua kuka a quma nua tsakaw",
+        "target": "The man eats the chicken in the thief’s field."
+      },
+      {
+        "id": "r-3",
+        "source": "2. qmaɬup tua vavuy a kuvatu",
+        "target": "My dog hunts the pig."
+      },
+      {
+        "id": "r-4",
+        "source": "3. djavisen nua tsemas a kukama",
+        "target": "The spirit snatches my father."
+      },
+      {
+        "id": "r-5",
+        "source": "4. sitarang nua uqaɬay a vuluq",
+        "target": "The man protects (it) with the spear."
+      },
+      {
+        "id": "r-6",
+        "source": "6. kman tua kuka a tsemas",
+        "target": "The spirit eats the chicken."
+      },
+      {
+        "id": "r-7",
+        "source": "7. djavisan nua pulingaw tua vuluq a gadu",
+        "target": "The shaman snatches the spear in the mountain."
+      },
+      {
+        "id": "r-8",
+        "source": "8. langedaen nua sivitay a qaya-qayam",
+        "target": "The soldier hears the bird."
+      }
+    ]
+  },
+  "tasks": [
+    {
+      "id": "t1",
+      "label": "1",
+      "prompt": "Question                                              Answer"
+    },
+    {
+      "id": "t2",
+      "label": "12",
+      "prompt": "inu a tmarang a tsakaw?                           tmarang      a     tsakaw          i     tua   quma The thief who protects (it) is in the field."
+    },
+    {
+      "id": "t3",
+      "label": "13",
+      "prompt": "anema a siqaɬup nua sukama tua vatu?              siqaɬup nua kukama tua vatu a kuvuluq"
+    },
+    {
+      "id": "t4",
+      "label": "14",
+      "prompt": "anema a sudjavisen?                               kudjavisen a qaya-qayam nua vavaian"
+    },
+    {
+      "id": "t5",
+      "label": "15",
+      "prompt": "inu a kanan nua uqaɬay?                           kanan nua uqaɬay a gadu Q1.2. Based on these examples, translate the following responses into English, underlining focused elements, and saying what questions (in Paiwan) could have prompted them."
+    },
+    {
+      "id": "t6",
+      "label": "16",
+      "prompt": "susitarang tua qaya-qayam nua pulingaw a tsemas"
+    },
+    {
+      "id": "t7",
+      "label": "17",
+      "prompt": "kanen nua uqaɬay a vavuy i tua gadu"
+    },
+    {
+      "id": "t8",
+      "label": "18",
+      "prompt": "kuqaɬupan tua suvatu a kuquma"
+    }
+  ],
+  "pdf_url": "https://olimpicos.net/files/uklo/UKLO_2020_2_Q1.pdf",
+  "solution_pdf_url": "https://olimpicos.net/files/uklo/UKLO_2020_2_S1.pdf"
+}

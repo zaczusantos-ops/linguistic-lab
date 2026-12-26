@@ -1,0 +1,68 @@
+{
+  "id": "naclo-2012-round-202-9-the-silence-of-the-goats",
+  "title": "The silence of the goats",
+  "olympiad": "NACLO",
+  "year": 2012,
+  "language": "Esperanto",
+  "type": "rosetta",
+  "difficulty": "Intermediate",
+  "source_url": "https://olimpicos.net/naclo/#2012",
+  "round": "Problems",
+  "problem_number": "9",
+  "intro": "(5 points) I.The silence of the goats (1/1) Study these sentences in spoken Esperanto* and their translations: I-1 Translate the following sentences into English: I-2 Translate the following sentences into spoken Esperanto: *Esperanto is an artificial language created by Ludwig Lazarus Zamenhof in 1887 and designed for international communication. According to different sources, Esperanto is spoken by 100,000-2,000,000 people all around the world, but only for 200-2,000 is it their mother tongue. ** ‘ĝ’ is pronounced like ‘g’ in the word ‘gem’.",
+  "corpus": {
+    "sourceLabel": "Esperanto",
+    "targetLabel": "English / Gloss",
+    "entries": [
+      {
+        "id": "r-1",
+        "source": "YOUR NAME:",
+        "target": "REGISTRATION #:"
+      },
+      {
+        "id": "r-2",
+        "source": "1. La kapro manĝintas.",
+        "target": "The goat has eaten**."
+      },
+      {
+        "id": "r-3",
+        "source": "2. La kapro manĝitos.",
+        "target": "The goat will have been eaten."
+      },
+      {
+        "id": "r-4",
+        "source": "3. La kapro manĝis.",
+        "target": "The goat ate."
+      },
+      {
+        "id": "r-5",
+        "source": "4. La kapro manĝas.",
+        "target": "The goat eats."
+      },
+      {
+        "id": "r-6",
+        "source": "5. La kapro manĝotas.",
+        "target": "The goat is going to be eaten."
+      },
+      {
+        "id": "r-7",
+        "source": "6. La kapro manĝontis.",
+        "target": "The goat was going to eat."
+      },
+      {
+        "id": "r-8",
+        "source": "7. La kapro manĝintos.",
+        "target": "The goat will have eaten."
+      }
+    ]
+  },
+  "tasks": [
+    {
+      "id": "t1",
+      "label": "1",
+      "prompt": "Solve the tasks in the Official Problem PDF and record your rules and translations here."
+    }
+  ],
+  "pdf_url": "https://olimpicos.net/files/naclo/NACLO_2012_2_Q9.pdf",
+  "solution_pdf_url": "https://olimpicos.net/files/naclo/NACLO_2012_2_S9.pdf"
+}

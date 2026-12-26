@@ -1,0 +1,128 @@
+{
+  "id": "iol-2017-3-kimbundu",
+  "title": "Kimbundu",
+  "olympiad": "IOL",
+  "year": 2017,
+  "language": "Kimbundu",
+  "type": "rosetta",
+  "difficulty": "Olympiad",
+  "source_url": "https://olimpicos.net/iol/#2017",
+  "round": "Individual Contest",
+  "problem_number": "3",
+  "intro": "Problem 3 (20 points). Here are some sentences in Kimbundu and their English transla- tions: I saw the banana on the plate. The sorcerers met the man in the cave. I ate my banana. There are stars in the sky. My friend sang and danced. Did I see my cave? I saw the men in the square. I met my sorcerer in Luanda. My man (husband) is in the square. Did I see the roosters in the cave?",
+  "corpus": {
+    "sourceLabel": "Kimbundu",
+    "targetLabel": "Notes",
+    "entries": [
+      {
+        "id": "r-1",
+        "source": "ŋgámónà dìhónʒò mùdìlóŋgà",
+        "target": ""
+      },
+      {
+        "id": "r-2",
+        "source": "àlóʒí ásáŋgá djálà mùdìkúŋgù",
+        "target": ""
+      },
+      {
+        "id": "r-3",
+        "source": "ŋgádjà dìhónʒó djámì",
+        "target": ""
+      },
+      {
+        "id": "r-4",
+        "source": "mùdjúlù mwálà ʒìtéténbwà",
+        "target": ""
+      },
+      {
+        "id": "r-5",
+        "source": "dìkámbá djámí djáʃíkà nì djákínà",
+        "target": ""
+      },
+      {
+        "id": "r-6",
+        "source": "ŋgámónà dìkúŋgú djámí",
+        "target": ""
+      },
+      {
+        "id": "r-7",
+        "source": "ŋgámóná málà mùkìtándà",
+        "target": ""
+      },
+      {
+        "id": "r-8",
+        "source": "ŋgásáŋgá múlóʒí mwámì mùlwándà",
+        "target": ""
+      },
+      {
+        "id": "r-9",
+        "source": "mùkìtándà mwálá djálá djámì",
+        "target": ""
+      },
+      {
+        "id": "r-10",
+        "source": "mùdìkúŋgù ŋgámónà màkòlómbóló",
+        "target": ""
+      },
+      {
+        "id": "r-11",
+        "source": "àtú ádjà dìhónʒò mùlwándá",
+        "target": ""
+      }
+    ]
+  },
+  "tasks": [
+    {
+      "id": "t1",
+      "label": "a",
+      "prompt": "Translate into English (one of the sentences is very similar in meaning to one of the sentences above):"
+    },
+    {
+      "id": "t2",
+      "label": "12",
+      "prompt": "múlóʒí mwámónà ʒìtéténbwá"
+    },
+    {
+      "id": "t3",
+      "label": "13",
+      "prompt": "ʒìtéténbwá ʒjálà mùdjúlù"
+    },
+    {
+      "id": "t4",
+      "label": "14",
+      "prompt": "ŋgákínà"
+    },
+    {
+      "id": "t5",
+      "label": "15",
+      "prompt": "djálá djámónà màhónʒò mùlwándá"
+    },
+    {
+      "id": "t6",
+      "label": "b",
+      "prompt": "Translate into Kimbundu (one of the sentences may have more than one translation):"
+    },
+    {
+      "id": "t7",
+      "label": "16",
+      "prompt": "Did I sing?"
+    },
+    {
+      "id": "t8",
+      "label": "17",
+      "prompt": "The person met the sorcerer and the friend in the square."
+    },
+    {
+      "id": "t9",
+      "label": "18",
+      "prompt": "My man (husband) saw the cave."
+    },
+    {
+      "id": "t10",
+      "label": "19",
+      "prompt": "There are sorcerers in Luanda. △ !    Kimbundu (North Mbundu) belongs to the Bantu group of the Benue-Congo branch of the Atlantic-Congo family. It is spoken by approx. 50,000 people in Angola. w = w in win. j = y in yum. ʃ and ʒ are consonants. The marks ˊ and ˋ indicate high and low tone, respectively.                                                —Bruno L’Astorina Individual Contest Problems"
+    }
+  ],
+  "pdf_url": "https://olimpicos.net/files/iol/IOL_2017_Q1-5.pdf",
+  "solution_pdf_url": "https://olimpicos.net/files/iol/IOL_2017_S1-5.pdf"
+}

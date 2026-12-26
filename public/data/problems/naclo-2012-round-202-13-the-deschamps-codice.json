@@ -1,0 +1,88 @@
+{
+  "id": "naclo-2012-round-202-13-the-deschamps-codice",
+  "title": "The Deschamps Codice",
+  "olympiad": "NACLO",
+  "year": 2012,
+  "language": "The Deschamps Codice",
+  "type": "rosetta",
+  "difficulty": "Intermediate",
+  "source_url": "https://olimpicos.net/naclo/#2012",
+  "round": "Problems",
+  "problem_number": "13",
+  "intro": "(20 points) M.The Deschamps Codice (1/2) Nine immigrants moved to Italy, and each of them obtained a tax identification number (codice fiscale). Here are some of their personal data and their codici fiscali: Claudia Torres                  F        Sep 10, 1988    Chile                TRRCLD88P50Z603B Miguel Vaca                     M         Jul 31, 1968   Bolivia              VCAMGL68L31Z601R Andreas Wackernagel             M        Jun 19, 1976    Switzerland          WCKNRS76H19Z133G Mary Louw                       F         May 3, 1928    South Africa         LWOMRY28E43Z347L M-1 Describe how codice fiscale is generated (using the data presented above, you will be able to generate maximally 15 out of the 16 symbols). M.The Deschamps Codice (2/2) M-2 How is the letter Y handled in codice fiscale?",
+  "corpus": {
+    "sourceLabel": "The Deschamps Codice",
+    "targetLabel": "English / Gloss",
+    "entries": [
+      {
+        "id": "r-1",
+        "source": "YOUR NAME:",
+        "target": "REGISTRATION #:"
+      },
+      {
+        "id": "r-2",
+        "source": "Gustavo Aguirre",
+        "target": "M"
+      },
+      {
+        "id": "r-3",
+        "source": "Jan 12, 1980 Argentina",
+        "target": "GRRGTV80A12Z600S"
+      },
+      {
+        "id": "r-4",
+        "source": "Veronique Deschamps",
+        "target": "F"
+      },
+      {
+        "id": "r-5",
+        "source": "Dec 16, 1958 France",
+        "target": "DSCVNQ58T56Z110N"
+      },
+      {
+        "id": "r-6",
+        "source": "Stefanos Papadopoulos",
+        "target": "M"
+      },
+      {
+        "id": "r-7",
+        "source": "Mar 14, 1950 Greece",
+        "target": "PPDSFN50C14Z115G"
+      },
+      {
+        "id": "r-8",
+        "source": "Nalini Sharma",
+        "target": "F"
+      },
+      {
+        "id": "r-9",
+        "source": "Jun 8, 1949 India",
+        "target": "SHRNLN49H48Z222W"
+      },
+      {
+        "id": "r-10",
+        "source": "Harry Yeats",
+        "target": "M"
+      },
+      {
+        "id": "r-11",
+        "source": "Oct 9, 1989 USA",
+        "target": "YTSHRY89R09Z404M"
+      },
+      {
+        "id": "r-12",
+        "source": "YOUR NAME:",
+        "target": "REGISTRATION #:"
+      }
+    ]
+  },
+  "tasks": [
+    {
+      "id": "t1",
+      "label": "1",
+      "prompt": "Solve the tasks in the Official Problem PDF and record your rules and translations here."
+    }
+  ],
+  "pdf_url": "https://olimpicos.net/files/naclo/NACLO_2012_2_Q13.pdf",
+  "solution_pdf_url": "https://olimpicos.net/files/naclo/NACLO_2012_2_S13.pdf"
+}

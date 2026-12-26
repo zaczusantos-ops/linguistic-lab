@@ -1,0 +1,78 @@
+{
+  "id": "uklo-2019-round-202-4-cupeno",
+  "title": "Cupeño",
+  "olympiad": "UKLO",
+  "year": 2019,
+  "language": "Cupeño",
+  "type": "rosetta",
+  "difficulty": "Intermediate",
+  "source_url": "https://olimpicos.net/uklo/#2019",
+  "round": "Problems",
+  "problem_number": "4",
+  "intro": "The UK Linguistics Olympiad 2019 Round 2\n\nProblem 4. Cupeño (10 marks) Cupeño is an extinct language of the Uto-Aztecan family, formerly spoken in Southern California. The last native speaker, Roscinda Nolasquez, died in 1987.\n\nHere are some words in Cupeño and their translations in English: Q.4. Translate the following:",
+  "corpus": {
+    "sourceLabel": "Cupeño",
+    "targetLabel": "English / Gloss",
+    "entries": [
+      {
+        "id": "r-1",
+        "source": "a. pulinchemyax",
+        "target": "We were born."
+      },
+      {
+        "id": "r-2",
+        "source": "b. pinehamaninqal",
+        "target": "I used to embarrass him."
+      },
+      {
+        "id": "r-3",
+        "source": "c. empulinwen",
+        "target": "You (pl.) used to bear children."
+      },
+      {
+        "id": "r-4",
+        "source": "d. imihamachemin",
+        "target": "We upset [past] you (pl.)."
+      },
+      {
+        "id": "r-5",
+        "source": "e. chimichungpen",
+        "target": "He kissed us."
+      },
+      {
+        "id": "r-6",
+        "source": "f. echix",
+        "target": "You (sg.) died."
+      },
+      {
+        "id": "r-7",
+        "source": "g. nipulinen",
+        "target": "You (sg.) assisted at my birth."
+      },
+      {
+        "id": "r-8",
+        "source": "h. wixpemyax",
+        "target": "They were stepped on."
+      },
+      {
+        "id": "r-9",
+        "source": "i. pemhamawen",
+        "target": "They used to be ashamed."
+      },
+      {
+        "id": "r-10",
+        "source": "j. piwixenqal",
+        "target": "You (sg.) used to step on him."
+      }
+    ]
+  },
+  "tasks": [
+    {
+      "id": "t1",
+      "label": "1",
+      "prompt": "Solve the tasks in the Official Problem PDF and record your rules and translations here."
+    }
+  ],
+  "pdf_url": "https://olimpicos.net/files/uklo/UKLO_2019_2_Q4.pdf",
+  "solution_pdf_url": "https://olimpicos.net/files/uklo/UKLO_2019_2_S4.pdf"
+}

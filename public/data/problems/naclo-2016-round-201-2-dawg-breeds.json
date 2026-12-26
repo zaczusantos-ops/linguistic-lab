@@ -1,0 +1,48 @@
+{
+  "id": "naclo-2016-round-201-2-dawg-breeds",
+  "title": "DAWG Breeds",
+  "olympiad": "NACLO",
+  "year": 2016,
+  "language": "DAWG Breeds",
+  "type": "rosetta",
+  "difficulty": "Intermediate",
+  "source_url": "https://olimpicos.net/naclo/#2016",
+  "round": "Problems",
+  "problem_number": "2",
+  "intro": "“DAWG” (directed acyclic word graph) describes a diagram that stores a set of words in a graph (in the sense of a web of paths) that is directed (each path can only be traveled in one direction) and acyclic (there is no possibility of traveling in a circle). When storing a set of words (say, HYDROGEN, OXYGEN, and NITROGEN), there is often some redundancy. All three of these words, for example, end in -GEN, and two of them end in -ROGEN. The DAWG below stores all three words without storing the redundant parts multiple times. start           H   Y   D                R   O           G   E       N           end This DAWG can “recognize” all three words, in that each word constitutes a valid path from the start symbol to the end symbol, and no other sequence of letters forms such a path. However, it is not correct to just “merge” any redundant letters like this, because inappropriately merged letters will lead to incorrect words being recognized. start           H   Y   D           R        O                           G       E   N         end",
+  "corpus": {
+    "sourceLabel": "DAWG Breeds",
+    "targetLabel": "English / Gloss",
+    "entries": [
+      {
+        "id": "r-1",
+        "source": "X",
+        "target": "Y"
+      },
+      {
+        "id": "r-2",
+        "source": "start",
+        "target": "end"
+      },
+      {
+        "id": "r-3",
+        "source": "start",
+        "target": "end"
+      },
+      {
+        "id": "r-4",
+        "source": "start",
+        "target": "end"
+      }
+    ]
+  },
+  "tasks": [
+    {
+      "id": "t1",
+      "label": "1",
+      "prompt": "Solve the tasks in the Official Problem PDF and record your rules and translations here."
+    }
+  ],
+  "pdf_url": "https://olimpicos.net/files/naclo/NACLO_2016_1_Q2.pdf",
+  "solution_pdf_url": "https://olimpicos.net/files/naclo/NACLO_2016_1_S2.pdf"
+}

@@ -1,0 +1,83 @@
+{
+  "id": "naclo-2024-round-202-9-in-the-scottish-highlands",
+  "title": "In the Scottish Highlands",
+  "olympiad": "NACLO",
+  "year": 2024,
+  "language": "Scottish Gaelic",
+  "type": "kibuzi",
+  "difficulty": "Intermediate",
+  "source_url": "https://olimpicos.net/naclo/#2024",
+  "round": "Problems",
+  "problem_number": "9",
+  "intro": "All material in this booklet © 2024, North American Computational Linguistics Open Competition and the authors of the individual problems. Please do not copy or distribute without permission.\n\nScottish Gaelic is a Celtic language spoken by about 57,000 people in Scotland and another 1,300 in Nova Scotia, Canada. In the past, most of modern Scotland was Gaelic-speaking, but English has now become much more prevalent. However, a language revitalization movement is currently in progress. Scotland is famous for its rocky peaks, and hikers in Scotland may notice that many famous mountains have Scottish Gaelic names. Below are 15 place names in Scotland (most of which are mountains), along with their English meanings in no particular order. I1. In your Answer Sheets, indicate the correct correspondences. I2. One word in Scottish Gaelic corresponds to two meanings in English. What word is it? Notes:",
+  "corpus": {
+    "sourceLabel": "Scottish Gaelic",
+    "targetLabel": "Translations (Scrambled)",
+    "sourceItems": [
+      {
+        "id": "s-1",
+        "text": "Beinn Teallach"
+      },
+      {
+        "id": "s-2",
+        "text": "1."
+      },
+      {
+        "id": "s-3",
+        "text": "I have so many guests coming over to-"
+      },
+      {
+        "id": "s-4",
+        "text": "G."
+      },
+      {
+        "id": "s-5",
+        "text": "7."
+      },
+      {
+        "id": "s-6",
+        "text": "8."
+      }
+    ],
+    "targetItems": [
+      {
+        "id": "t-1",
+        "label": "A",
+        "text": "M. red lumpy hill"
+      },
+      {
+        "id": "t-2",
+        "label": "B",
+        "text": "What’s the date of the next Super Bowl?"
+      },
+      {
+        "id": "t-3",
+        "label": "C",
+        "text": "NACLaude responses"
+      },
+      {
+        "id": "t-4",
+        "label": "D",
+        "text": "Sorry, I am not a music streaming service!"
+      },
+      {
+        "id": "t-5",
+        "label": "E",
+        "text": "I need to play it safe."
+      },
+      {
+        "id": "t-6",
+        "label": "F",
+        "text": "It’s obvious that I throw the best par-"
+      }
+    ]
+  },
+  "tasks": [
+    {
+      "id": "t1",
+      "label": "1",
+      "prompt": "Solve the tasks in the Official Problem PDF and record your rules and translations here."
+    }
+  ],
+  "pdf_url": "https://olimpicos.net/files/naclo/NACLO_2024_2_Q9-18.pdf"
+}

@@ -1,0 +1,63 @@
+{
+  "id": "hklo-2023-3-yao",
+  "title": "Yao",
+  "olympiad": "HKLO",
+  "year": 2023,
+  "language": "Yao",
+  "type": "rosetta",
+  "difficulty": "Intermediate",
+  "source_url": "https://olimpicos.net/hklo/#2023",
+  "round": "Problems",
+  "problem_number": "3",
+  "intro": "Problem 3 (25 points). Reading a book about Yao people and the Yao language, you stumble across a chapter explaining the different meanings of kinship terms with other kinship terms:\n\natati jua amao amao jua atati ambuje atati jua atati amao jua amao acimweni jua atati mwanache ŵandu jua atati ŵakongwe jua amao cemwali jua atati mwanache ŵakongwe jua atati ŵakongwe jua amao",
+  "corpus": {
+    "sourceLabel": "Yao",
+    "targetLabel": "English / Gloss",
+    "entries": [
+      {
+        "id": "r-1",
+        "source": "Kinshp term",
+        "target": "Description"
+      },
+      {
+        "id": "r-2",
+        "source": "atati",
+        "target": "mwanache ŵandu jua akwelume jua amao"
+      },
+      {
+        "id": "r-3",
+        "source": "atati ŵakongwe",
+        "target": "mwanache ŵakongwe jua akwelume jua amao"
+      },
+      {
+        "id": "r-4",
+        "source": "amao",
+        "target": "mwanache ŵakongwe jua atati ŵakongwe jua atati"
+      },
+      {
+        "id": "r-5",
+        "source": "akwelume",
+        "target": "mwanache ŵandu jua atati ŵakongwe jua atati"
+      },
+      {
+        "id": "r-6",
+        "source": "yisikulu",
+        "target": "mwanache jua mwanache"
+      }
+    ]
+  },
+  "tasks": [
+    {
+      "id": "t1",
+      "label": "a",
+      "prompt": "Fill in the blanks (1—11)."
+    },
+    {
+      "id": "t2",
+      "label": "b",
+      "prompt": "Now that you understand how the Yao kinship works, you’re trying to test your knowledge as- signing the proper kinship terms in the following kinship tree: Fill in the blanks (12—30). (!) No additional explanation besides the answers is required, nor will be marked. △ !     Yao belongs to the Bantu branch of the Atlantic-Congo language family. It is spoken by approx. 3.1 million people in Malawi, Mozambique, and Tanzania."
+    }
+  ],
+  "pdf_url": "https://olimpicos.net/files/hklo/HKLO_2023_Q3.pdf",
+  "solution_pdf_url": "https://olimpicos.net/files/hklo/HKLO_2023_S3.pdf"
+}

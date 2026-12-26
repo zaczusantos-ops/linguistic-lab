@@ -1,0 +1,103 @@
+{
+  "id": "iol-2007-3-georgian",
+  "title": "Georgian",
+  "olympiad": "IOL",
+  "year": 2007,
+  "language": "Georgian",
+  "type": "rosetta",
+  "difficulty": "Olympiad",
+  "source_url": "https://olimpicos.net/iol/#2007",
+  "round": "Individual Contest",
+  "problem_number": "3",
+  "intro": "Problem !3 (20 marks) Given below are verb forms of the Georgian2 language (in Roman transcription) and their English translations in arbitrary order: vtkvi, kenit, inadiret, itavmGdomareve, vsadilobt, tkvi, vigoreb, vkeni, nadirob, visadileb, vinadire, ambob, vitavmGdomareve, izamt, vivlit you say, we dine, you hunt, I said, you (pl.) did, I did, you said, I hunted, we will walk, I presided, I will roll, I will dine, you (pl.) hunted, you presided, you (pl.) will do indicate which one you think is more plausible and explain why. Note. G is a consonant pronounced as the first or the last sound in judge. Yakov Testelets Problem !4 (20 marks)",
+  "corpus": {
+    "sourceLabel": "Georgian",
+    "targetLabel": "English / Gloss",
+    "entries": [
+      {
+        "id": "r-1",
+        "source": "§§.",
+        "target": "Determine the correct correspondences. If you find more than one solution possible,"
+      },
+      {
+        "id": "r-2",
+        "source": "§1.",
+        "target": "Determine which is which."
+      },
+      {
+        "id": "r-3",
+        "source": "§2.",
+        "target": "Write this equality in numerals:"
+      },
+      {
+        "id": "r-4",
+        "source": "§3.",
+        "target": "Write in numerals:"
+      },
+      {
+        "id": "r-5",
+        "source": "§4.",
+        "target": "Write out in Ndom: 58; 87."
+      },
+      {
+        "id": "r-6",
+        "source": "3 The Ndom language belongs to the Trans-New Guinea family.",
+        "target": "It is spoken by about 1200 people on the isle of"
+      },
+      {
+        "id": "r-7",
+        "source": "osta",
+        "target": "master"
+      },
+      {
+        "id": "r-8",
+        "source": "küzänäk",
+        "target": "pore"
+      },
+      {
+        "id": "r-9",
+        "source": "yılan",
+        "target": "snake"
+      },
+      {
+        "id": "r-10",
+        "source": "yedi&er",
+        "target": "seven each"
+      },
+      {
+        "id": "r-11",
+        "source": "bilezik",
+        "target": "bracelet"
+      },
+      {
+        "id": "r-12",
+        "source": "üstünde",
+        "target": "on top of"
+      },
+      {
+        "id": "r-13",
+        "source": "bin",
+        "target": "mount!"
+      },
+      {
+        "id": "r-14",
+        "source": "yumru",
+        "target": "lump, swelling"
+      },
+      {
+        "id": "r-15",
+        "source": "§§.",
+        "target": "Fill the gaps."
+      }
+    ]
+  },
+  "tasks": [
+    {
+      "id": "t1",
+      "label": "1",
+      "prompt": "Solve the tasks in the Official Problem PDF and record your rules and translations here."
+    }
+  ],
+  "pdf_url": "https://olimpicos.net/files/iol/IOL_2007_Q1-5.pdf",
+  "solution_pdf_url": "https://olimpicos.net/files/iol/IOL_2007_S1-5.pdf"
+}

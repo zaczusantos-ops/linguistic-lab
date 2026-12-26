@@ -1,0 +1,26 @@
+{
+  "id": "plo-2015-4-lepcha",
+  "title": "Lepcha",
+  "olympiad": "PLO",
+  "year": 2015,
+  "language": "Lepcha",
+  "type": "rosetta",
+  "difficulty": "Foundation",
+  "source_url": "https://olimpicos.net/plo/#2015",
+  "round": "Junior",
+  "problem_number": "4",
+  "intro": "Problem #1: Lepcha (15 marks) Sikkim has 11 official languages, which are listed below in English as well as the Lepcha Script.\n\nNepali ᰍᰬᰎᰦᰧᰜᰶ, Lepcha ᰜᰬᰱᰆᰦ, Sikkimese ᰌᰥᰬᰰᰴᰩᰙᰀᰬᰶ, Tamang ᰊᰦᰴᰕᰦ, Limbu ᰧᰜᰶᰮᰓᰪ, Newar\n\nᰍᰬᰢᰦᰲ, Rai ᰛᰦᰧᰣ, Gurung ᰃᰪᰴᰛᰪ, Magar ᰕᰃᰲ, Sunwar ᰠᰪᰰᰢᰦᰲ, English ᰴᰧᰣᰧᰜᰡ",
+  "corpus": {
+    "sourceLabel": "Lepcha",
+    "targetLabel": "English / Notes",
+    "entries": []
+  },
+  "tasks": [
+    {
+      "id": "t1",
+      "label": "1",
+      "prompt": "Assignment 1: The Lepcha name for one of the above languages does not match its English name. Which one? It is actually written as Drendzongke (dz is pronounced somewhat like the j in jug.) Assignment 2: The Lepcha speakers, who call themselves the Roong haagiit (ᰴᰩᰛ ᰝᰦᰧᰃᰶᰳ), are composed of four main distinct communities: ᰛᰬᰰᰴᰩᰙᰕᰪ, ᰊᰦᰮᰴᰠᰦᰕᰪ, ᰧᰝᰜᰦᰮᰕᰪ, ᰨᰎᰥᰕᰪ Transcribe these four community names into English. Assignment 3:"
+    }
+  ],
+  "pdf_url": "https://olimpicos.net/files/plo/PLO_2015_Q4.pdf"
+}

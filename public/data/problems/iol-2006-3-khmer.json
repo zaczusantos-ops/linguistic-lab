@@ -1,0 +1,143 @@
+{
+  "id": "iol-2006-3-khmer",
+  "title": "Khmer",
+  "olympiad": "IOL",
+  "year": 2006,
+  "language": "Khmer",
+  "type": "rosetta",
+  "difficulty": "Olympiad",
+  "source_url": "https://olimpicos.net/iol/#2006",
+  "round": "Individual Contest",
+  "problem_number": "3",
+  "intro": "Problem №3 (20 marks) Here are several Khmer words written in a special variety of the traditional Khmer alphabet (the so- called ‘Round Script’), their English translations, as well as Roman transcriptions of these words in arbitrary order:\n\npoьm, a:c, noьm, ŋoьm, cam, peьŋ, aŋ, caŋ, am, piъm, ŋiъk, ka:m, miъn",
+  "corpus": {
+    "sourceLabel": "Khmer",
+    "targetLabel": "English / Gloss",
+    "entries": [
+      {
+        "id": "r-1",
+        "source": "A¨Y",
+        "target": "‘passion’"
+      },
+      {
+        "id": "r-2",
+        "source": "i¨F",
+        "target": "‘be able’"
+      },
+      {
+        "id": "r-3",
+        "source": "i¨Ä",
+        "target": "‘suck (a breast)’"
+      },
+      {
+        "id": "r-4",
+        "source": "F¨Ä",
+        "target": "‘wait’"
+      },
+      {
+        "id": "r-5",
+        "source": "W¨Y",
+        "target": "‘delta’"
+      },
+      {
+        "id": "r-6",
+        "source": "W¨Ä",
+        "target": "‘hold in one’s teeth’"
+      },
+      {
+        "id": "r-7",
+        "source": "T¨Ä",
+        "target": "‘lead, guide’"
+      },
+      {
+        "id": "r-8",
+        "source": "i¨ÄE",
+        "target": "‘roast on a spit’"
+      },
+      {
+        "id": "r-9",
+        "source": "E¨Ä",
+        "target": "‘inarticulately’"
+      },
+      {
+        "id": "r-10",
+        "source": "W¨ ÄE",
+        "target": "‘bar the way’"
+      },
+      {
+        "id": "r-11",
+        "source": "E¨ A",
+        "target": "‘turn around’"
+      },
+      {
+        "id": "r-12",
+        "source": "Y¨ T",
+        "target": "‘have’"
+      },
+      {
+        "id": "r-13",
+        "source": "F¨ÄE",
+        "target": "‘trim, rough-hew’"
+      }
+    ]
+  },
+  "tasks": [
+    {
+      "id": "t1",
+      "label": "1",
+      "prompt": "Assignment 1. Determine the correct correspondences. Assignment 2. Write in the Roman script: A¨Ä         ‘spoke (in a wheel)’ A¨A         ‘crow’ E¨ÄE        ‘bright red’ F¨Y         ‘Cham’ T¨Y         ‘name’ Y¨Ä         ‘robust’ Notes. a, eь, oь are short vowels, a:, iъ are long vowels, ŋ, c are consonants; Cham is an ethnic group in Southeast Asia. Sergey Dmitrenko 3 Khmer is the official language of the Kingdom of Cambodia.   It is spoken by approx. 9 mln people."
+    },
+    {
+      "id": "t2",
+      "label": "1",
+      "prompt": "Kamau bought a farm for the women.                          Kamau aguli vadala mgunda."
+    },
+    {
+      "id": "t3",
+      "label": "2",
+      "prompt": "The grandmothers bought a hoe for the grandson.             Vabuya vaguli mjukulu ligela."
+    },
+    {
+      "id": "t4",
+      "label": "3",
+      "prompt": "The grandsons bought beer for the guest.                    Vajukulu vamguli mgeni ugimbi."
+    },
+    {
+      "id": "t5",
+      "label": "4",
+      "prompt": "The grandmother bought a knife for Kamau.                   Mbuya guli Kamau chipula."
+    },
+    {
+      "id": "t6",
+      "label": "5",
+      "prompt": "The guest bought a goat for the grandsons.                  Mgeni avaguli mene vajukulu."
+    },
+    {
+      "id": "t7",
+      "label": "6",
+      "prompt": "The grandson bought a farm for Zenda.                       Mjukulu amguli mgunda Zenda."
+    },
+    {
+      "id": "t8",
+      "label": "7",
+      "prompt": "Zenda bought a house for the grandmother.                   Zenda amguli mbuya nyumba."
+    },
+    {
+      "id": "t9",
+      "label": "8",
+      "prompt": "The guests bought a knife for the woman.                    Vageni vamguli chipula mdala."
+    },
+    {
+      "id": "t10",
+      "label": "9",
+      "prompt": "Mwangi bought a hoe for the guests.                         Mwangi avaguli vageni ligela."
+    },
+    {
+      "id": "t11",
+      "label": "10",
+      "prompt": "The women bought a house for Mwangi.                        Vadala guli Mwangi nyumba. Assignment. Each of the Ngoni sentences 11–16 contains an error. Translate these sentences into English, explain what the error is in each case, and then correct it, giving for each example four correct sentences in Ngoni that describe the same situation."
+    }
+  ],
+  "pdf_url": "https://olimpicos.net/files/iol/IOL_2006_Q1-5.pdf",
+  "solution_pdf_url": "https://olimpicos.net/files/iol/IOL_2006_S1-5.pdf"
+}

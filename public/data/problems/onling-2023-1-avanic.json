@@ -1,0 +1,26 @@
+{
+  "id": "onling-2023-1-avanic",
+  "title": "Avanic",
+  "olympiad": "OnLing",
+  "year": 2023,
+  "language": "Avanic",
+  "type": "rosetta",
+  "difficulty": "Intermediate",
+  "source_url": "https://olimpicos.net/onling/#2023",
+  "round": "Problems",
+  "problem_number": "1",
+  "intro": "OnLing 2023 (Problems) — Problem 1: Avanic.\n\nOpen the Official Problem PDF above to inspect any diagrams, scripts, or full formatting.",
+  "corpus": {
+    "sourceLabel": "Avanic",
+    "targetLabel": "English / Notes",
+    "entries": []
+  },
+  "tasks": [
+    {
+      "id": "t1",
+      "label": "1",
+      "prompt": "Solve the tasks in the Official Problem PDF and record your rules and translations here."
+    }
+  ],
+  "solution_pdf_url": "https://olimpicos.net/files/onling/OnLing_2023_S1-4.pdf"
+}

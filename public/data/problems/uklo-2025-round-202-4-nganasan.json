@@ -1,0 +1,130 @@
+{
+  "id": "uklo-2025-round-202-4-nganasan",
+  "title": "Nganasan",
+  "olympiad": "UKLO",
+  "year": 2025,
+  "language": "Nganasan",
+  "type": "phonology",
+  "difficulty": "Intermediate",
+  "source_url": "https://olimpicos.net/uklo/#2025",
+  "round": "Problems",
+  "problem_number": "4",
+  "intro": "Problem 4. Nganasan (20 marks) Nganasan is a Uralic language spoken by the Nganasan people. Traditionally they have been the northernmost people in Eurasia, living in the Taimyr Peninsula, although today only around 470 Nganasan remain there, and fewer still speak the language. Below are some Nganasan words written in a phonetic transcription, with their English transla- tions given in alphabetical order. Note that ð = th in this, d' ≈ j in judge, j = y in yes; č, ń, ŋ, and ʔ are consonants; ə, ü, and ɨ are vowels. Traditional Nganasan mythology includes several ŋuəʔ or gods, such as bəndubtuə ŋuə and ńilɨtɨə ŋuə. The Nganasan people made small wooden idols, some of which would be kept in family homes, and offered them gifts to help please the gods.\n\nQ 4.1 Determine the correct correspondences between the words 1–15 and the words/phrases a–o. Q 4.2 What is the literal translation of the Nganasan word kojküʔmaðəʔ?",
+  "corpus": {
+    "formALabel": "Form A",
+    "formBLabel": "Form B",
+    "entries": [
+      {
+        "id": "p-1",
+        "formA": "bad'ačimi",
+        "formB": "a.",
+        "gloss": "aeroplane"
+      },
+      {
+        "id": "p-2",
+        "formA": "bad'aʔbəbə",
+        "formB": "b.",
+        "gloss": "boat"
+      },
+      {
+        "id": "p-3",
+        "formA": "čimiʔ",
+        "formB": "c.",
+        "gloss": "branches"
+      },
+      {
+        "id": "p-4",
+        "formA": "d'üðübad'aʔ",
+        "formB": "d.",
+        "gloss": "churches"
+      },
+      {
+        "id": "p-5",
+        "formA": "d'üəbəbə",
+        "formB": "e.",
+        "gloss": "earring"
+      },
+      {
+        "id": "p-6",
+        "formA": "d'ütü",
+        "formB": "f.",
+        "gloss": "gunpowder sack"
+      },
+      {
+        "id": "p-7",
+        "formA": "huaad'ütüʔ",
+        "formB": "g.",
+        "gloss": "hand"
+      },
+      {
+        "id": "p-8",
+        "formA": "kojkəʔ",
+        "formB": "h.",
+        "gloss": "hook"
+      },
+      {
+        "id": "p-9",
+        "formA": "kojküʔmaðəʔ",
+        "formB": "i.",
+        "gloss": "idols"
+      },
+      {
+        "id": "p-10",
+        "formA": "koubasa",
+        "formB": "j.",
+        "gloss": "purse"
+      },
+      {
+        "id": "p-11",
+        "formA": "maðəʔ",
+        "formB": "k.",
+        "gloss": "rings (for your fingers)"
+      },
+      {
+        "id": "p-12",
+        "formA": "ŋənduj",
+        "formB": "l.",
+        "gloss": "steamboats"
+      },
+      {
+        "id": "p-13",
+        "formA": "təiriəŋənduj",
+        "formB": "m.",
+        "gloss": "stove"
+      },
+      {
+        "id": "p-14",
+        "formA": "tuuŋəntuʔ",
+        "formB": "n.",
+        "gloss": "teeth"
+      },
+      {
+        "id": "p-15",
+        "formA": "tuusan",
+        "formB": "o.",
+        "gloss": "tents"
+      },
+      {
+        "id": "p-16",
+        "formA": "16. bəbəʔ",
+        "formB": "17. kojkə",
+        "gloss": "18. kouʔ"
+      },
+      {
+        "id": "p-17",
+        "formA": "19. boats",
+        "formB": "20. fires",
+        "gloss": "21. (piece of) metal"
+      }
+    ]
+  },
+  "tasks": [
+    {
+      "id": "t1",
+      "label": "1",
+      "prompt": "Solve the tasks in the Official Problem PDF and record your rules and translations here."
+    }
+  ],
+  "pdf_url": "https://olimpicos.net/files/uklo/UKLO_2025_2_Q4.pdf",
+  "solution_pdf_url": "https://olimpicos.net/files/uklo/UKLO_2025_2_S4.pdf"
+}

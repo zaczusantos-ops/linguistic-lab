@@ -1,0 +1,108 @@
+{
+  "id": "iol-2017-2-abui",
+  "title": "Abui",
+  "olympiad": "IOL",
+  "year": 2017,
+  "language": "Abui",
+  "type": "rosetta",
+  "difficulty": "Olympiad",
+  "source_url": "https://olimpicos.net/iol/#2017",
+  "round": "Individual Contest",
+  "problem_number": "2",
+  "intro": "Problem 2 (20 points). Here are some words and word combinations in Abui and their English translations in arbitrary order:\n\na. his ﬁngertip b. your (sg.) branch c. my face d. one’s own rope e. your (sg.) shoulder f. your (pl.) mother’s hand (the nose of each of us) m. his knife n. seashore",
+  "corpus": {
+    "sourceLabel": "Abui",
+    "targetLabel": "English / Gloss",
+    "entries": [
+      {
+        "id": "r-1",
+        "source": "5. ebataa hatáng",
+        "target": "g. our pigs’ ears"
+      },
+      {
+        "id": "r-2",
+        "source": "6. ekuda hawata",
+        "target": "(the ear of the pig of each of us)"
+      },
+      {
+        "id": "r-3",
+        "source": "7. falepak hawei",
+        "target": "h. father’s pistol"
+      },
+      {
+        "id": "r-4",
+        "source": "8. hatáng hamin",
+        "target": "i. your (sg.) horse’s neck"
+      },
+      {
+        "id": "r-5",
+        "source": "9. helui",
+        "target": "j. trigger"
+      },
+      {
+        "id": "r-6",
+        "source": "&",
+        "target": "-"
+      },
+      {
+        "id": "r-7",
+        "source": "12. rièng",
+        "target": "k. your (pl.) eyes"
+      },
+      {
+        "id": "r-8",
+        "source": "13. ritama",
+        "target": "l. our noses"
+      }
+    ]
+  },
+  "tasks": [
+    {
+      "id": "t1",
+      "label": "a",
+      "prompt": "Determine the correct correspondences."
+    },
+    {
+      "id": "t2",
+      "label": "b",
+      "prompt": "Translate into English: 1. amin; 2. deya hebataa."
+    },
+    {
+      "id": "t3",
+      "label": "c",
+      "prompt": "Translate into Abui:"
+    },
+    {
+      "id": "t4",
+      "label": "1",
+      "prompt": "pig"
+    },
+    {
+      "id": "t5",
+      "label": "2",
+      "prompt": "your (pl.) knife"
+    },
+    {
+      "id": "t6",
+      "label": "3",
+      "prompt": "your (sg.) mother’s father"
+    },
+    {
+      "id": "t7",
+      "label": "4",
+      "prompt": "my father’s face"
+    },
+    {
+      "id": "t8",
+      "label": "5",
+      "prompt": "one’s own ear"
+    },
+    {
+      "id": "t9",
+      "label": "6",
+      "prompt": "my sea △ !   Abui belongs to the Timor-Alor-Pantar family. It is spoken by approx. 16,000 people in Indonesia. The marks ́ and ̀ denote tones.                                    —Aleksejs Peguševs Individual Contest Problems"
+    }
+  ],
+  "pdf_url": "https://olimpicos.net/files/iol/IOL_2017_Q1-5.pdf",
+  "solution_pdf_url": "https://olimpicos.net/files/iol/IOL_2017_S1-5.pdf"
+}

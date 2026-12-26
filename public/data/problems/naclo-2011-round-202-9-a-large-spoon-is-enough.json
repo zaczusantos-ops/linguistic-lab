@@ -1,0 +1,108 @@
+{
+  "id": "naclo-2011-round-202-9-a-large-spoon-is-enough",
+  "title": "A Large Spoon is Enough",
+  "olympiad": "NACLO",
+  "year": 2011,
+  "language": "Swahili",
+  "type": "rosetta",
+  "difficulty": "Intermediate",
+  "source_url": "https://olimpicos.net/naclo/#2011",
+  "round": "Problems",
+  "problem_number": "9",
+  "intro": "(10 points) Swahili is a Bantu language spoken by various ethnic groups that inhabit large areas of eastern Africa. Although only 5-10 million people speak it as their native language, Swahili is a lingua franca for much of the region, it is a national or official language of four nations, and it is the only language of African origin among the official working languages of the African Union. Study the following sentences with their English translations, given in order, and then translate the sentences given below. Swahili does not have any words for ‘the’ or ‘a’. a. The small children have good spoons. b. A long umbrella is enough. c. A bad potato has a good bag. d. Good kings are enough. e. The long island has bad rivers.",
+  "corpus": {
+    "sourceLabel": "Swahili",
+    "targetLabel": "English / Gloss",
+    "entries": [
+      {
+        "id": "r-1",
+        "source": "YOUR NAME:",
+        "target": "REGISTRATION #:"
+      },
+      {
+        "id": "r-2",
+        "source": "Mtu ana watoto wazuri.",
+        "target": "The man has good children."
+      },
+      {
+        "id": "r-3",
+        "source": "Mto mrefu una visiwa vikubwa.",
+        "target": "The long river has large islands."
+      },
+      {
+        "id": "r-4",
+        "source": "Wafalme wana vijiko vidogo.",
+        "target": "The kings have small spoons."
+      },
+      {
+        "id": "r-5",
+        "source": "Watoto wabaya wana miwavuli midogo.",
+        "target": "The bad children have small umbrellas."
+      },
+      {
+        "id": "r-6",
+        "source": "Kijiko kikubwa kinatosha.",
+        "target": "A large spoon is enough."
+      },
+      {
+        "id": "r-7",
+        "source": "Mwavuli una mfuko mdogo.",
+        "target": "The umbrella has a small bag."
+      },
+      {
+        "id": "r-8",
+        "source": "Kisiwa kikubwa kina mfalme mbaya.",
+        "target": "The large island has a bad king."
+      },
+      {
+        "id": "r-9",
+        "source": "Watu wana mifuko mikubwa.",
+        "target": "The men have large bags."
+      },
+      {
+        "id": "r-10",
+        "source": "Viazi vibaya vinatosha.",
+        "target": "The bad potatoes are enough."
+      },
+      {
+        "id": "r-11",
+        "source": "Mtoto ana mwavuli mkubwa.",
+        "target": "The child has a large umbrella."
+      },
+      {
+        "id": "r-12",
+        "source": "Mito mizuri mirefu inatosha.",
+        "target": "Good long rivers are enough"
+      },
+      {
+        "id": "r-13",
+        "source": "Mtoto mdogo ana kiazi kizuri.",
+        "target": "A small child has a good potato."
+      },
+      {
+        "id": "r-14",
+        "source": "I1.",
+        "target": "Translate the following phrases into Swahili:"
+      },
+      {
+        "id": "r-15",
+        "source": "YOUR NAME:",
+        "target": "REGISTRATION #:"
+      },
+      {
+        "id": "r-16",
+        "source": "YOUR NAME:",
+        "target": "REGISTRATION #:"
+      }
+    ]
+  },
+  "tasks": [
+    {
+      "id": "t1",
+      "label": "1",
+      "prompt": "Solve the tasks in the Official Problem PDF and record your rules and translations here."
+    }
+  ],
+  "pdf_url": "https://olimpicos.net/files/naclo/NACLO_2011_2_Q9.pdf",
+  "solution_pdf_url": "https://olimpicos.net/files/naclo/NACLO_2011_2_S9.pdf"
+}

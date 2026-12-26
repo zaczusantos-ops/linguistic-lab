@@ -1,0 +1,88 @@
+{
+  "id": "iol-2018-4-mountain-arapesh-bukiyip",
+  "title": "Mountain Arapesh (Bukiyip)",
+  "olympiad": "IOL",
+  "year": 2018,
+  "language": "Mountain Arapesh (Bukiyip)",
+  "type": "rosetta",
+  "difficulty": "Olympiad",
+  "source_url": "https://olimpicos.net/iol/#2018",
+  "round": "Individual Contest",
+  "problem_number": "4",
+  "intro": "Problem 4 (20 points). Here are some word combinations in Mountain Arapesh and their English translations: (a) A linguist who was examining the data ﬁrst thought that the word X was missing in three of the examples above. However, studying the language further, the linguist went on to realize that no word is missing, as the word X is usually not used but implied by the context. Name the word X. In which three examples did the linguist think it was missing? How is it implied by the context? (b) Translate into English: (c) Translate into Mountain Arapesh: ! 15,000 people in Papua New Guinea. Betel nuts are actually seeds of a certain kind of palm.           —Aleksejs Peguševs",
+  "corpus": {
+    "sourceLabel": "Mountain Arapesh (Bukiyip)",
+    "targetLabel": "English / Gloss",
+    "entries": [
+      {
+        "id": "r-1",
+        "source": "biaruh atuh araruh",
+        "target": "3 sugar canes"
+      },
+      {
+        "id": "r-2",
+        "source": "nybat biabys juhurubys",
+        "target": "6 eggs"
+      },
+      {
+        "id": "r-3",
+        "source": "anowip biabys bøbys",
+        "target": "8 betel nuts"
+      },
+      {
+        "id": "r-4",
+        "source": "biogu nybat atuh araruh",
+        "target": "9 sugar canes"
+      },
+      {
+        "id": "r-5",
+        "source": "anowip biagas atugas atug baigas",
+        "target": "10 sheets of sago bark"
+      },
+      {
+        "id": "r-6",
+        "source": "biogu atut atub juhurubys",
+        "target": "13 eggs"
+      },
+      {
+        "id": "r-7",
+        "source": "wiwis atug baigas",
+        "target": "13 sheets of sago bark"
+      },
+      {
+        "id": "r-8",
+        "source": "wiwis biabys bøbys",
+        "target": "14 betel nuts"
+      },
+      {
+        "id": "r-9",
+        "source": "biogu atugu biogu biaruh atuh araruh",
+        "target": "23 sugar canes"
+      },
+      {
+        "id": "r-10",
+        "source": "araman biabys bøbys",
+        "target": "26 betel nuts"
+      },
+      {
+        "id": "r-11",
+        "source": "anowip biabys juhurubys",
+        "target": "26 eggs"
+      },
+      {
+        "id": "r-12",
+        "source": "△",
+        "target": "Mountain Arapesh (Bukiyip) belongs to the Torricelli family. It is spoken by approx."
+      }
+    ]
+  },
+  "tasks": [
+    {
+      "id": "t1",
+      "label": "1",
+      "prompt": "Solve the tasks in the Official Problem PDF and record your rules and translations here."
+    }
+  ],
+  "pdf_url": "https://olimpicos.net/files/iol/IOL_2018_Q1-5.pdf",
+  "solution_pdf_url": "https://olimpicos.net/files/iol/IOL_2018_S1-5.pdf"
+}

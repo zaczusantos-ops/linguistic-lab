@@ -1,0 +1,68 @@
+{
+  "id": "uklo-2016-round-202-1-malay",
+  "title": "Malay",
+  "olympiad": "UKLO",
+  "year": 2016,
+  "language": "Malay",
+  "type": "rosetta",
+  "difficulty": "Intermediate",
+  "source_url": "https://olimpicos.net/uklo/#2016",
+  "round": "Problems",
+  "problem_number": "1",
+  "intro": "UKLO Round 2 March 2016\n\nMalay is an Austronesian language spoken by the Malay people and people of other ethnic groups in the Malay Peninsula, southern Thailand, the Philippines and Singapore. Here are eight Malay sentences and their English translations. singer. Q.1. Translate the following into Malay. a. Beauty is not a gift. b. The rich girl is not a singer. c. His wealth is not for the girl. d. The man is not coming.",
+  "corpus": {
+    "sourceLabel": "Malay",
+    "targetLabel": "English / Gloss",
+    "entries": [
+      {
+        "id": "r-1",
+        "source": "Gadis cantik itu tidak kaya.",
+        "target": "The beautiful girl is not rich."
+      },
+      {
+        "id": "r-2",
+        "source": "Penyani itu tidak bahagia.",
+        "target": "The singer is not happy."
+      },
+      {
+        "id": "r-3",
+        "source": "Kekayaan itu bukan dari bapanya.",
+        "target": "The wealth is not from his father."
+      },
+      {
+        "id": "r-4",
+        "source": "Wang bukan kebahagiaan.",
+        "target": "Money is not happiness."
+      },
+      {
+        "id": "r-5",
+        "source": "Kereta itu tidak datang dari medan itu.",
+        "target": "The car is not coming from the field"
+      },
+      {
+        "id": "r-6",
+        "source": "Manusia itu depan rumah itu bukan penyani.",
+        "target": "The man in front of the house is not a"
+      },
+      {
+        "id": "r-7",
+        "source": "7 Hadiah itu bukan untuk bapa itu.",
+        "target": "The gift is not for the father."
+      },
+      {
+        "id": "r-8",
+        "source": "8 Gadis bahagia itu tidak menangis.",
+        "target": "The happy girl is not crying."
+      }
+    ]
+  },
+  "tasks": [
+    {
+      "id": "t1",
+      "label": "1",
+      "prompt": "Solve the tasks in the Official Problem PDF and record your rules and translations here."
+    }
+  ],
+  "pdf_url": "https://olimpicos.net/files/uklo/UKLO_2016_2_Q1.pdf",
+  "solution_pdf_url": "https://olimpicos.net/files/uklo/UKLO_2016_2_S1.pdf"
+}

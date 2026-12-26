@@ -1,0 +1,53 @@
+{
+  "id": "naclo-2017-round-201-7-magik-yupik",
+  "title": "Magik Yup’ik",
+  "olympiad": "NACLO",
+  "year": 2017,
+  "language": "Magik Yup’ik",
+  "type": "rosetta",
+  "difficulty": "Intermediate",
+  "source_url": "https://olimpicos.net/naclo/#2017",
+  "round": "Problems",
+  "problem_number": "7",
+  "intro": "Central Alaskan Yup’ik belongs to the Eskimo-Aleut language family. It is spoken in western and southwestern Alaska by around 20,000 speakers. Two other Yup’ik languages are still spoken: the Alutiiq language and the Siberian Yup’ik language. Yup’ik people have an interesting concept when it comes to counting – the words for the numbers can be broken down into meaningful parts which may be related to their body parts. For example, the word for five, talliman, means an arm and the word for six, arvinlegen, means cross over, as you need to change hand to go on counting. The Yup’ik people often include geometry in their Yup’ik parkas, often having border patterns. One such pattern comes in the form of a 3 by 3 square: (a) 9 (b) (c) (d) (e) (f) (g) (h)",
+  "corpus": {
+    "sourceLabel": "Magik Yup’ik",
+    "targetLabel": "English / Gloss",
+    "entries": [
+      {
+        "id": "r-1",
+        "source": "2",
+        "target": "3"
+      },
+      {
+        "id": "r-2",
+        "source": "Across",
+        "target": "Down"
+      },
+      {
+        "id": "r-3",
+        "source": "1 Yuinaat yuinaq cetaman qula malruk",
+        "target": "1 Yuinaat yuinaq atauciq akimiaq pingayun"
+      },
+      {
+        "id": "r-4",
+        "source": "2 Yuinaat akimiaq malruk akimiaq malruk",
+        "target": "2 Yuinaat yuinaak malruk yuinaat malrunglegen qula atauciq"
+      },
+      {
+        "id": "r-5",
+        "source": "3 Yuinaat yuinaak malruk akimiaq atauciq",
+        "target": "3 Yuinaat qula pingayun akimiaq atauciq"
+      }
+    ]
+  },
+  "tasks": [
+    {
+      "id": "t1",
+      "label": "1",
+      "prompt": "Solve the tasks in the Official Problem PDF and record your rules and translations here."
+    }
+  ],
+  "pdf_url": "https://olimpicos.net/files/naclo/NACLO_2017_1_Q7.pdf",
+  "solution_pdf_url": "https://olimpicos.net/files/naclo/NACLO_2017_1_S7.pdf"
+}

@@ -1,0 +1,125 @@
+{
+  "id": "naclo-2013-round-201-8-twodee",
+  "title": "Twodee",
+  "olympiad": "NACLO",
+  "year": 2013,
+  "language": "Twodee",
+  "type": "kibuzi",
+  "difficulty": "Intermediate",
+  "source_url": "https://olimpicos.net/naclo/#2013",
+  "round": "Problems",
+  "problem_number": "8",
+  "intro": "Do not scan this page\n\nSpoken language is one-dimensional — the words of a sentence are pronounced in some order. Standard writing systems merely record that order. But spoken language is often ambiguous. Written language might be clearer if we used Twodee, a two-dimensional writing system that places words on the cells of a rectangu- lar grid. Here are all the ways to write “Frogs eat flies” in Twodee: Frogs     eat      flies.           Frogs   eat                Frogs                     Frogs flies. Why so many layout options? If a sentence or other phrase consists of two sub-phrases A and B, where A is spoken first, then Twodee lets you write A either to the left of B (as in ordinary writing) or above B. If A or B has multiple words, then it will have sub-phrases of its own. The diagrams below reveal how the four Twodee sentences above were put together.",
+  "corpus": {
+    "sourceLabel": "Twodee",
+    "targetLabel": "Translations (Scrambled)",
+    "sourceItems": [
+      {
+        "id": "s-1",
+        "text": "The trademarked group"
+      },
+      {
+        "id": "s-2",
+        "text": "Jack ascended the hill"
+      },
+      {
+        "id": "s-3",
+        "text": "The citizens hugged the soldiers"
+      },
+      {
+        "id": "s-4",
+        "text": "Because his sweetheart was rich,"
+      },
+      {
+        "id": "s-5",
+        "text": "Alice used the faulty data"
+      },
+      {
+        "id": "s-6",
+        "text": "Heavy farmers and heavy cattle"
+      },
+      {
+        "id": "s-7",
+        "text": "Cattle and heavy farmers"
+      },
+      {
+        "id": "s-8",
+        "text": "Please add the raisins by shaking them."
+      },
+      {
+        "id": "s-9",
+        "text": "Please get into the raisins and shake"
+      },
+      {
+        "id": "s-10",
+        "text": "If you are going to shake yourself,"
+      },
+      {
+        "id": "s-11",
+        "text": "The hut of the dark magician"
+      },
+      {
+        "id": "s-12",
+        "text": "The dark hut of the magician"
+      },
+      {
+        "id": "s-13",
+        "text": "Out by the hut of the dark"
+      },
+      {
+        "id": "s-14",
+        "text": "The business sold things to the bank"
+      },
+      {
+        "id": "s-15",
+        "text": "The business that was sold to the bank"
+      }
+    ],
+    "targetItems": [
+      {
+        "id": "t-1",
+        "label": "H",
+        "text": "Twodee (1/7) [20 points]"
+      },
+      {
+        "id": "t-2",
+        "label": "H",
+        "text": "Twodee (2/7)"
+      },
+      {
+        "id": "t-3",
+        "label": "H",
+        "text": "Twodee (3/7)"
+      },
+      {
+        "id": "t-4",
+        "label": "H",
+        "text": "Twodee (4/7)"
+      },
+      {
+        "id": "t-5",
+        "label": "H",
+        "text": "Twodee (5/7)"
+      },
+      {
+        "id": "t-6",
+        "label": "H",
+        "text": "Twodee (6/7)"
+      },
+      {
+        "id": "t-7",
+        "label": "H",
+        "text": "Twodee (7/7)"
+      }
+    ]
+  },
+  "tasks": [
+    {
+      "id": "t1",
+      "label": "1",
+      "prompt": "Solve the tasks in the Official Problem PDF and record your rules and translations here."
+    }
+  ],
+  "pdf_url": "https://olimpicos.net/files/naclo/NACLO_2013_1_Q8.pdf",
+  "solution_pdf_url": "https://olimpicos.net/files/naclo/NACLO_2013_1_S8.pdf"
+}

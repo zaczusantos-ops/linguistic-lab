@@ -1,0 +1,210 @@
+{
+  "id": "naclo-2022-round-201-6-splash-to-save",
+  "title": "Splash to Save",
+  "olympiad": "NACLO",
+  "year": 2022,
+  "language": "Ende",
+  "type": "kibuzi",
+  "difficulty": "Intermediate",
+  "source_url": "https://olimpicos.net/naclo/#2022",
+  "round": "Problems",
+  "problem_number": "6",
+  "intro": "Ende is a Pahoturi River language spoken by 600 to 1,000 people in Western Province, Papua New Guinea. Ende speakers are often multilingual due to marriages with speakers of other languages (e.g., Taeme and Kawam). However, in this problem we focus only on Ende. The first part of an Ende story is given below, with the English translation of each sentence directly below the Ende.1 Ant and Small Fish, they were really very good friends. Ant was in his house on top of a tree. Small Fish was in the river with some fish friends. One morning that place was about to rain. Clouds covered the sun. It wasn’t long before a big wind began. F1. On the next page, the English translation for the rest of the story is presented. The Ende sentences follow, in scrambled order. Match the sentences with their translations by writing the letter of the Ende",
+  "corpus": {
+    "sourceLabel": "Ende",
+    "targetLabel": "Translations (Scrambled)",
+    "sourceItems": [
+      {
+        "id": "s-1",
+        "text": "(1)"
+      },
+      {
+        "id": "s-2",
+        "text": "(2)"
+      },
+      {
+        "id": "s-3",
+        "text": "(3)"
+      },
+      {
+        "id": "s-4",
+        "text": "(4)"
+      },
+      {
+        "id": "s-5",
+        "text": "(5)"
+      },
+      {
+        "id": "s-6",
+        "text": "(6)"
+      },
+      {
+        "id": "s-7",
+        "text": "(7)"
+      },
+      {
+        "id": "s-8",
+        "text": "(8)"
+      },
+      {
+        "id": "s-9",
+        "text": "(9)"
+      },
+      {
+        "id": "s-10",
+        "text": "(10)"
+      },
+      {
+        "id": "s-11",
+        "text": "(11)"
+      },
+      {
+        "id": "s-12",
+        "text": "(A)"
+      },
+      {
+        "id": "s-13",
+        "text": "(C)"
+      },
+      {
+        "id": "s-14",
+        "text": "(D)"
+      },
+      {
+        "id": "s-15",
+        "text": "(E)"
+      },
+      {
+        "id": "s-16",
+        "text": "(F)"
+      },
+      {
+        "id": "s-17",
+        "text": "a. tärko"
+      },
+      {
+        "id": "s-18",
+        "text": "c. daspunän"
+      },
+      {
+        "id": "s-19",
+        "text": "a. Ant"
+      },
+      {
+        "id": "s-20",
+        "text": "c. tree"
+      }
+    ],
+    "targetItems": [
+      {
+        "id": "t-1",
+        "label": "A",
+        "text": "Ankom a tärko ubi eragwaeya ddobae ai abal nag dagwaeya."
+      },
+      {
+        "id": "t-2",
+        "label": "B",
+        "text": "Ankom obo ma me daeya llo toko me."
+      },
+      {
+        "id": "t-3",
+        "label": "C",
+        "text": "Tärko walle me daeya ddob kollba nagnag oba peyang."
+      },
+      {
+        "id": "t-4",
+        "label": "D",
+        "text": "Ttongo ag me däbe ttängäm a säresäremang gogon."
+      },
+      {
+        "id": "t-5",
+        "label": "E",
+        "text": "Yäbäd de ddapall käkan da dakonewän."
+      },
+      {
+        "id": "t-6",
+        "label": "F",
+        "text": "Malla wätali gogon, wel ulle da gongkamän."
+      },
+      {
+        "id": "t-7",
+        "label": "G",
+        "text": "It blew down and broke the tree."
+      },
+      {
+        "id": "t-8",
+        "label": "H",
+        "text": "The wind tore Ant’s house and threw Ant into the river."
+      },
+      {
+        "id": "t-9",
+        "label": "I",
+        "text": "When Small Fish saw, he moved closer to him."
+      },
+      {
+        "id": "t-10",
+        "label": "J",
+        "text": "But some big fish were trying to kill him."
+      },
+      {
+        "id": "t-11",
+        "label": "K",
+        "text": "A catfish was about to swallow him."
+      },
+      {
+        "id": "t-12",
+        "label": "L",
+        "text": "Bunkuttang a mäse ngänygäny e dängkamän."
+      },
+      {
+        "id": "t-13",
+        "label": "M",
+        "text": "Ankom bo ma de wel a dapisamän a ankom bom daspunän walle we."
+      },
+      {
+        "id": "t-14",
+        "label": "N",
+        "text": "Be ddob kollba ulleulle da gäz e de ada däganeyo."
+      },
+      {
+        "id": "t-15",
+        "label": "O",
+        "text": "Llo de duduaibnegnän a dattkaemnegnän."
+      },
+      {
+        "id": "t-16",
+        "label": "P",
+        "text": "Tärko da angde ikop dägagän, obo dowae e guinggolän."
+      },
+      {
+        "id": "t-17",
+        "label": "Q",
+        "text": "b. walle"
+      },
+      {
+        "id": "t-18",
+        "label": "R",
+        "text": "d. gongkamän"
+      },
+      {
+        "id": "t-19",
+        "label": "S",
+        "text": "b. and"
+      },
+      {
+        "id": "t-20",
+        "label": "T",
+        "text": "d. catfish"
+      }
+    ]
+  },
+  "tasks": [
+    {
+      "id": "t1",
+      "label": "1",
+      "prompt": "Solve the tasks in the Official Problem PDF and record your rules and translations here."
+    }
+  ],
+  "pdf_url": "https://olimpicos.net/files/naclo/NACLO_2022_1_Q6.pdf",
+  "solution_pdf_url": "https://olimpicos.net/files/naclo/NACLO_2022_1_S6.pdf"
+}

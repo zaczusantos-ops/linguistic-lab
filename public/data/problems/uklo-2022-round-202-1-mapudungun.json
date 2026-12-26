@@ -1,0 +1,148 @@
+{
+  "id": "uklo-2022-round-202-1-mapudungun",
+  "title": "Mapudungun",
+  "olympiad": "UKLO",
+  "year": 2022,
+  "language": "Mapudungun",
+  "type": "rosetta",
+  "difficulty": "Intermediate",
+  "source_url": "https://olimpicos.net/uklo/#2022",
+  "round": "Problems",
+  "problem_number": "1",
+  "intro": "Your name:\n\nThe UK Linguistics Olympiad 2022 - Round 2\n\nProblem 1. Mapudungun (15 marks) Mapudungun is an Araucanian language spoken by approximately 258,000 people (as of 2012) in Chile and Argentina.\n\nNote that in Mapudungun, y is a vowel; c, č, ʎ, θ, ŋ, n̪ and l ̪ are consonants; an acute accent as in á marks a stressed syllable.\n\nNouns in Mapudungun can be classified into two types: simplex nouns and nominal compounds. Here are some simplex nouns, with the stress marked and meanings given:",
+  "corpus": {
+    "sourceLabel": "Mapudungun",
+    "targetLabel": "English / Gloss",
+    "entries": [
+      {
+        "id": "r-1",
+        "source": "koʎkóma coot",
+        "target": "anúŋka plant"
+      },
+      {
+        "id": "r-2",
+        "source": "n̪ amýn foot",
+        "target": "waŋilén star"
+      },
+      {
+        "id": "r-3",
+        "source": "mawíθa woodland",
+        "target": "pifýʎka flute"
+      },
+      {
+        "id": "r-4",
+        "source": "elkoɲíwe womb",
+        "target": "acuʎpéɲ floating ash"
+      },
+      {
+        "id": "r-5",
+        "source": "(a) yna itch",
+        "target": "(c) la̪ fken̪ sea"
+      },
+      {
+        "id": "r-6",
+        "source": "(b) puɲpuja armpit",
+        "target": "(d) piwke heart"
+      },
+      {
+        "id": "r-7",
+        "source": "cafó-kučán cold (lit. ‘cough-disease’)",
+        "target": "kuθi-fóro spine (lit. ‘mortar-bone’)"
+      },
+      {
+        "id": "r-8",
+        "source": "caŋúʎ-namýn̪ toe (lit. ‘finger-foot’)",
+        "target": "iló-čewa dogmeat (lit. ‘meat-dog’)"
+      },
+      {
+        "id": "r-9",
+        "source": "loŋkó-kacíʎa head of wheat (lit. ‘head-wheat’)",
+        "target": "ŋé-čewa dog’s eye (lit. ‘eye-dog’)"
+      },
+      {
+        "id": "r-10",
+        "source": "myta-píru snail (lit. ‘horn-worm’)",
+        "target": "wecóθ-yu nostril (lit. ‘hole-nose’)"
+      },
+      {
+        "id": "r-11",
+        "source": "(a) mapu-ce Mapuche people (lit. ‘land-people’)",
+        "target": "(e) wenu-mapu heaven (lit. ‘high-land’)"
+      },
+      {
+        "id": "r-12",
+        "source": "(b) lypi-acawaʎ chicken wing (lit. ‘wing-chicken’)",
+        "target": "(f) foro-caʎwa fishbone (lit. ‘bone-fish’)"
+      },
+      {
+        "id": "r-13",
+        "source": "(c) kyčal-ko petroleum (lit. ‘fire-water’)",
+        "target": "(g) loŋko-moyo nipple (lit. ‘head-breast’)"
+      },
+      {
+        "id": "r-14",
+        "source": "(d) θomo-lamŋen sister (lit. ‘woman-sister’)",
+        "target": "(h) ciʎkatuwe-ruka school (lit. ‘writing-house’)"
+      },
+      {
+        "id": "r-15",
+        "source": "yčýfkelafíjmi you do not usually throw it",
+        "target": "lá̪ ŋlawájmi you will not die"
+      },
+      {
+        "id": "r-16",
+        "source": "čipákelájmi you do not usually go out",
+        "target": "yčyffín I throw it"
+      },
+      {
+        "id": "r-17",
+        "source": "θewmálawafíj s/he will not make it",
+        "target": "amulájmi you do not go"
+      },
+      {
+        "id": "r-18",
+        "source": "la̪ ŋýmkefín I usually kill it",
+        "target": "yčyfŋélajmi you are not thrown"
+      },
+      {
+        "id": "r-19",
+        "source": "leliŋékelájmi you are not usually watched",
+        "target": "lelifíjmi you watch it"
+      },
+      {
+        "id": "r-20",
+        "source": "amuýmfij s/he causes it to come",
+        "target": "jékeláj s/he does not usually bring"
+      },
+      {
+        "id": "r-21",
+        "source": "θewmafín I make it",
+        "target": "θewmaýmwafíj s/he will cause it to make"
+      },
+      {
+        "id": "r-22",
+        "source": "(a) leliŋelawan",
+        "target": "(d) jeŋekelawaj"
+      },
+      {
+        "id": "r-23",
+        "source": "(b) jeŋelajmi",
+        "target": "(e) θewmakejmi"
+      },
+      {
+        "id": "r-24",
+        "source": "(c) čipalawan",
+        "target": "(f) yčyfymkelawafij"
+      }
+    ]
+  },
+  "tasks": [
+    {
+      "id": "t1",
+      "label": "1",
+      "prompt": "Solve the tasks in the Official Problem PDF and record your rules and translations here."
+    }
+  ],
+  "pdf_url": "https://olimpicos.net/files/uklo/UKLO_2022_2_Q1.pdf",
+  "solution_pdf_url": "https://olimpicos.net/files/uklo/UKLO_2022_2_S1.pdf"
+}

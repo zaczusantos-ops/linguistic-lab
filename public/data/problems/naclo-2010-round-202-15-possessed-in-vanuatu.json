@@ -1,0 +1,283 @@
+{
+  "id": "naclo-2010-round-202-15-possessed-in-vanuatu",
+  "title": "Possessed in Vanuatu",
+  "olympiad": "NACLO",
+  "year": 2010,
+  "language": "Possessed in Vanuatu",
+  "type": "rosetta",
+  "difficulty": "Intermediate",
+  "source_url": "https://olimpicos.net/naclo/#2010",
+  "round": "Problems",
+  "problem_number": "15",
+  "intro": "(15 points) Vanuatu is a South Pacific country with 74 populated islands and more than 100 languages belonging to the Oceanic language family made up of languages spoken from Papua New Guinea to Hawaii to Easter Island. In Vanuatu, speakers of these languages have developed interesting ways of saying that something belongs to someone. You are invited to examine some examples from the language spoken on the island of Tanna. Take a look at the examples of how possession is expressed in this language (given on the next page) and then answer the questions which follow. [ŋ] represents a sound like the last sound of ‘hang'. Map courtesy of Cindy Schneider, U. of New England (Australia) nəmtalaw nəkawə, ian mwamnəm O1 (6 points). Using the examples above as your model, translate each of these five expressions into the",
+  "corpus": {
+    "sourceLabel": "Possessed in Vanuatu",
+    "targetLabel": "English / Gloss",
+    "entries": [
+      {
+        "id": "r-1",
+        "source": "YOUR NAME:",
+        "target": "REGISTRATION #:"
+      },
+      {
+        "id": "r-2",
+        "source": "NOTE:",
+        "target": "[ə] represents a sound like the last sound of ‘the' in ‘the book'."
+      },
+      {
+        "id": "r-3",
+        "source": "YOUR NAME:",
+        "target": "REGISTRATION #:"
+      },
+      {
+        "id": "r-4",
+        "source": "TANNA",
+        "target": "ENGLISH TRANSLATION"
+      },
+      {
+        "id": "r-5",
+        "source": "ralah neŋow",
+        "target": "their canoe"
+      },
+      {
+        "id": "r-6",
+        "source": "rahan nasumien",
+        "target": "his garden"
+      },
+      {
+        "id": "r-7",
+        "source": "raham nima",
+        "target": "your house"
+      },
+      {
+        "id": "r-8",
+        "source": "nepikə kahaw",
+        "target": "rat's tail"
+      },
+      {
+        "id": "r-9",
+        "source": "nəməm nəkawə",
+        "target": "your (=one person's) kava to drink"
+      },
+      {
+        "id": "r-10",
+        "source": "netetamlaw",
+        "target": "your child (speaking to mother and father of child)"
+      },
+      {
+        "id": "r-11",
+        "source": "niŋlaw nahwel",
+        "target": "their laplap pudding (a food) (for both of them)"
+      },
+      {
+        "id": "r-12",
+        "source": "nenien raha enteni",
+        "target": "Tanna’s speech (enteni 'earth' = Tanna)"
+      },
+      {
+        "id": "r-13",
+        "source": "ratah naŋhatien",
+        "target": "our language (=yours (one person) and mine)"
+      },
+      {
+        "id": "r-14",
+        "source": "narmen",
+        "target": "his image"
+      },
+      {
+        "id": "r-15",
+        "source": "rahak nien",
+        "target": "my coconut (that I'm selling)"
+      },
+      {
+        "id": "r-16",
+        "source": "rahak sot",
+        "target": "my shirt"
+      },
+      {
+        "id": "r-17",
+        "source": "narfu tem",
+        "target": "man's belly"
+      },
+      {
+        "id": "r-18",
+        "source": "neiwok mil",
+        "target": "my two female cousins"
+      },
+      {
+        "id": "r-19",
+        "source": "pukah asoli",
+        "target": "big pig"
+      },
+      {
+        "id": "r-20",
+        "source": "niŋək nien",
+        "target": "my coconut (for eating)"
+      },
+      {
+        "id": "r-21",
+        "source": "nelkak",
+        "target": "my leg"
+      },
+      {
+        "id": "r-22",
+        "source": "piam",
+        "target": "your (=one person) same sex sibling [sibling is a brother or sister]"
+      },
+      {
+        "id": "r-23",
+        "source": "nisiməteliŋəm",
+        "target": "your (=one person) ear-wax"
+      },
+      {
+        "id": "r-24",
+        "source": "narunien raha Tjotam",
+        "target": "Jotham's knowledge"
+      },
+      {
+        "id": "r-25",
+        "source": "niŋlah kuri",
+        "target": "their dog (for eating)"
+      },
+      {
+        "id": "r-26",
+        "source": "niŋən nawanien",
+        "target": "his food"
+      },
+      {
+        "id": "r-27",
+        "source": "nepiken",
+        "target": "his tail"
+      },
+      {
+        "id": "r-28",
+        "source": "ratalaw jow",
+        "target": "their turtle (belonging to both of them)"
+      },
+      {
+        "id": "r-29",
+        "source": "rahak jerehi",
+        "target": "my lobster"
+      },
+      {
+        "id": "r-30",
+        "source": "nisin",
+        "target": "his excrement"
+      },
+      {
+        "id": "r-31",
+        "source": "nentowi jow",
+        "target": "turtle's neck"
+      },
+      {
+        "id": "r-32",
+        "source": "nerow raha jow",
+        "target": "the turtle's spear"
+      },
+      {
+        "id": "r-33",
+        "source": "nelka pukah",
+        "target": "pig's leg"
+      },
+      {
+        "id": "r-34",
+        "source": "nakale naw mil",
+        "target": "The two edges of the knife OR The two knives' edges"
+      },
+      {
+        "id": "r-35",
+        "source": "nisi kunget",
+        "target": "louse excrement"
+      },
+      {
+        "id": "r-36",
+        "source": "32",
+        "target": "As for the kava (drink) belonging to you two, go and drink it!"
+      },
+      {
+        "id": "r-37",
+        "source": "ratamlaw kuri ije?",
+        "target": "Where is your dog (belonging to the two of you)?"
+      },
+      {
+        "id": "r-38",
+        "source": "niŋək kuri u, ojakawan",
+        "target": "My dog here, I'm going to eat (it)."
+      },
+      {
+        "id": "r-39",
+        "source": "rahak nima takaku",
+        "target": "My house is small"
+      },
+      {
+        "id": "r-40",
+        "source": "YOUR NAME:",
+        "target": "REGISTRATION #:"
+      },
+      {
+        "id": "r-41",
+        "source": "1.",
+        "target": "rat's ear"
+      },
+      {
+        "id": "r-42",
+        "source": "2.",
+        "target": "my two dogs (that I own)"
+      },
+      {
+        "id": "r-43",
+        "source": "3.",
+        "target": "their bellies"
+      },
+      {
+        "id": "r-44",
+        "source": "4.",
+        "target": "a brother of those two (men)"
+      },
+      {
+        "id": "r-45",
+        "source": "5.",
+        "target": "our child (= yours (1 person) and mine)"
+      },
+      {
+        "id": "r-46",
+        "source": "1.",
+        "target": "Jawkelpi's house"
+      },
+      {
+        "id": "r-47",
+        "source": "2.",
+        "target": "the pig's canoe"
+      },
+      {
+        "id": "r-48",
+        "source": "3.",
+        "target": "My picture of you (=the one that I own that"
+      },
+      {
+        "id": "r-49",
+        "source": "4.",
+        "target": "The house belonging to you two is big"
+      },
+      {
+        "id": "r-50",
+        "source": "5.",
+        "target": "Where is my lobster (that I am going to eat)?"
+      },
+      {
+        "id": "r-51",
+        "source": "'Their' in Tanna",
+        "target": "Used when...."
+      }
+    ]
+  },
+  "tasks": [
+    {
+      "id": "t1",
+      "label": "1",
+      "prompt": "Solve the tasks in the Official Problem PDF and record your rules and translations here."
+    }
+  ],
+  "pdf_url": "https://olimpicos.net/files/naclo/NACLO_2010_2_Q15.pdf",
+  "solution_pdf_url": "https://olimpicos.net/files/naclo/NACLO_2010_2_S15.pdf"
+}

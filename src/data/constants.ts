@@ -3,12 +3,13 @@ import type { GroupColorKey, MorphemeCategory } from '../types/workspace';
 
 export const OLYMPIADS: Array<'All' | OlympiadCode> = [
   'All',
-  'UKLO',
-  'NACLO',
   'IOL',
   'APLO',
+  'NACLO',
+  'UKLO',
   'OnLing',
   'HKLO',
+  'PLO',
   'OBL',
 ];
 

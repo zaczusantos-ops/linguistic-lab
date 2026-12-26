@@ -1,0 +1,103 @@
+{
+  "id": "naclo-2020-round-202-11-the-pimpled-toad",
+  "title": "The Pimpled Toad",
+  "olympiad": "NACLO",
+  "year": 2020,
+  "language": "The Pimpled Toad",
+  "type": "rosetta",
+  "difficulty": "Intermediate",
+  "source_url": "https://olimpicos.net/naclo/#2020",
+  "round": "Problems",
+  "problem_number": "11",
+  "intro": "Below is a famous Miao folk tale, “The Pimpled Toad who was Wise,” written in the Large Flowery Miao language, which is spoken by about 300,000 people in Weining Autonomous County, Guizhou, China. Large Flowery Miao is generally written in two different scripts: the Pollard script, created in 1904 by the English missionary Samuel Pollard, as well as Miao Pinyin, which uses Roman script. Below is the Pollard script ver- sion.                                       ,  .      .  .",
+  "corpus": {
+    "sourceLabel": "The Pimpled Toad",
+    "targetLabel": "English / Gloss",
+    "entries": [
+      {
+        "id": "r-1",
+        "source": "C. tú 3 jĩ-tá jìeu",
+        "target": "L. tái lí-á lí-mù 12 lí-fáo ghá hì"
+      },
+      {
+        "id": "r-2",
+        "source": "D. gū yā não jỳ ⁿghãi 4 d",
+        "target": "M. á á 13 bè-lá-lá"
+      },
+      {
+        "id": "r-3",
+        "source": "E. tú lí-á 5 jìeu",
+        "target": "N. tái lí-á 14 lái lí-fáo"
+      },
+      {
+        "id": "r-4",
+        "source": "F. gū yā não jỳ ⁿghãi",
+        "target": "O. tái á-jìeu hì jỳ 15 não gú 16 d"
+      },
+      {
+        "id": "r-5",
+        "source": "H. ⁿzā 7 drài 8 táo gū ⁿghãi",
+        "target": "Q. lái 17 lái á-ⁿtú bào áo"
+      },
+      {
+        "id": "r-6",
+        "source": "Missing Miao Pinyin",
+        "target": "English"
+      },
+      {
+        "id": "r-7",
+        "source": "Missing Miao Pinyin",
+        "target": "English"
+      },
+      {
+        "id": "r-8",
+        "source": "1",
+        "target": "10"
+      },
+      {
+        "id": "r-9",
+        "source": "2",
+        "target": "11"
+      },
+      {
+        "id": "r-10",
+        "source": "3",
+        "target": "12"
+      },
+      {
+        "id": "r-11",
+        "source": "4",
+        "target": "13"
+      },
+      {
+        "id": "r-12",
+        "source": "5",
+        "target": "14"
+      },
+      {
+        "id": "r-13",
+        "source": "6",
+        "target": "15"
+      },
+      {
+        "id": "r-14",
+        "source": "7",
+        "target": "16"
+      },
+      {
+        "id": "r-15",
+        "source": "8",
+        "target": "17"
+      }
+    ]
+  },
+  "tasks": [
+    {
+      "id": "t1",
+      "label": "1",
+      "prompt": "Solve the tasks in the Official Problem PDF and record your rules and translations here."
+    }
+  ],
+  "pdf_url": "https://olimpicos.net/files/naclo/NACLO_2020_2_Q11.pdf",
+  "solution_pdf_url": "https://olimpicos.net/files/naclo/NACLO_2020_2_S11.pdf"
+}

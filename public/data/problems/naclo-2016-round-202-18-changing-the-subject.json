@@ -1,0 +1,118 @@
+{
+  "id": "naclo-2016-round-202-18-changing-the-subject",
+  "title": "Changing the Subject",
+  "olympiad": "NACLO",
+  "year": 2016,
+  "language": "Somali",
+  "type": "phonology",
+  "difficulty": "Intermediate",
+  "source_url": "https://olimpicos.net/naclo/#2016",
+  "round": "Problems",
+  "problem_number": "18",
+  "intro": "Somali is a Cushitic language spoken by approximately 16.6 million speakers, of which about half live in So- malia, the remainder living in Djibouti (where it is an official language), Ethiopia, and in the Somali diaspora. R1. In the table below are given the inflected forms of 1st conjugation verbs in the 1st person (‘I’) and 3rd person singular (‘he/she/it’) past tense. Fill in the missing words. Pronunciation: Vowel sounds are much like in English. A double vowel indicates that the vowel is long. Conso- nants are also as in English except as follows: dh: a retroflex ‘d’ pronounced with the tongue tip curled backward like the ‘dr’ in drive q: a voiced uvular plosive, like a ‘g’ but pronounced at the back of the throat like the sound of drinking water kh: a bit like the ‘ch’ in Scottish loch but pronounced at the back of the throat x: a voiceless pharyngeal fricative, like an ‘h’ pronounced deep in the throat c: same as ‘x’, but voiced r: a rolled ‘r’ as in Italian",
+  "corpus": {
+    "formALabel": "Form A",
+    "formBLabel": "Form B",
+    "entries": [
+      {
+        "id": "p-1",
+        "formA": "I taught",
+        "formB": "bartay",
+        "gloss": "He taught"
+      },
+      {
+        "id": "p-2",
+        "formA": "baajiyay",
+        "formB": "I prevented",
+        "gloss": "He prevented"
+      },
+      {
+        "id": "p-3",
+        "formA": "bi’iyay",
+        "formB": "I destroyed",
+        "gloss": "He destroyed"
+      },
+      {
+        "id": "p-4",
+        "formA": "bilaabay",
+        "formB": "I began",
+        "gloss": "He began"
+      },
+      {
+        "id": "p-5",
+        "formA": "I ate",
+        "formB": "cuntay",
+        "gloss": "He ate"
+      },
+      {
+        "id": "p-6",
+        "formA": "daaqay",
+        "formB": "I grazed",
+        "gloss": "He grazed"
+      },
+      {
+        "id": "p-7",
+        "formA": "dhacay",
+        "formB": "I fell",
+        "gloss": "He fell"
+      },
+      {
+        "id": "p-8",
+        "formA": "faraxay",
+        "formB": "I was happy",
+        "gloss": "He was happy"
+      },
+      {
+        "id": "p-9",
+        "formA": "galay",
+        "formB": "I entered",
+        "gloss": "He entered"
+      },
+      {
+        "id": "p-10",
+        "formA": "go’ay",
+        "formB": "I cut",
+        "gloss": "He cut"
+      },
+      {
+        "id": "p-11",
+        "formA": "I found",
+        "formB": "heshay",
+        "gloss": "He found"
+      },
+      {
+        "id": "p-12",
+        "formA": "kacay",
+        "formB": "I rose",
+        "gloss": "He rose"
+      },
+      {
+        "id": "p-13",
+        "formA": "qaaday",
+        "formB": "I took",
+        "gloss": "He took"
+      },
+      {
+        "id": "p-14",
+        "formA": "xidhay",
+        "formB": "I closed",
+        "gloss": "He closed"
+      },
+      {
+        "id": "p-15",
+        "formA": "walaaqay",
+        "formB": "I stirred",
+        "gloss": "He stirred"
+      }
+    ]
+  },
+  "tasks": [
+    {
+      "id": "t1",
+      "label": "1",
+      "prompt": "Solve the tasks in the Official Problem PDF and record your rules and translations here."
+    }
+  ],
+  "pdf_url": "https://olimpicos.net/files/naclo/NACLO_2016_2_Q18.pdf",
+  "solution_pdf_url": "https://olimpicos.net/files/naclo/NACLO_2016_2_S18.pdf"
+}

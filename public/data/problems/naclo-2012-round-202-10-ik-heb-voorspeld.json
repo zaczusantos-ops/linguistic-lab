@@ -1,0 +1,160 @@
+{
+  "id": "naclo-2012-round-202-10-ik-heb-voorspeld",
+  "title": "Ik heb voorspeld",
+  "olympiad": "NACLO",
+  "year": 2012,
+  "language": "Ik heb voorspeld",
+  "type": "phonology",
+  "difficulty": "Intermediate",
+  "source_url": "https://olimpicos.net/naclo/#2012",
+  "round": "Problems",
+  "problem_number": "10",
+  "intro": "(10 points) Here are some examples of regular Dutch verbs in their infinitive or plain form and their past participles; for instance, slibben means to silt up, and its past participle geslibd means silted up, as in “It has silted up”. The English meaning is given for information only: it has no bearing on the solution. J-1: What are the past participles for the following verbs? 1 delen                2 horen                3 tappen               4 verhuizen            5 landen to share               to hear                to pour a beer         to move house          to land 6 kloppen              7 mokken               8 roken                9 rotten               10 tobben to knock               to sulk                to smoke               to rot                  to worry J-2: In part J-1 you were asked to predict (or derive) the past participle from the plain form. But doing it the other way round, i.e. deriving the plain form from its past participle, is not always possible. Give one reason why. Illustrate your answer with one of the examples given here.",
+  "corpus": {
+    "formALabel": "Form A",
+    "formBLabel": "Form B",
+    "entries": [
+      {
+        "id": "p-1",
+        "formA": "Verb",
+        "formB": "Translation",
+        "gloss": "Past participle"
+      },
+      {
+        "id": "p-2",
+        "formA": "slibben",
+        "formB": "to silt up",
+        "gloss": "geslibd"
+      },
+      {
+        "id": "p-3",
+        "formA": "klagen",
+        "formB": "to complain",
+        "gloss": "geklaagd"
+      },
+      {
+        "id": "p-4",
+        "formA": "branden",
+        "formB": "to burn",
+        "gloss": "gebrand"
+      },
+      {
+        "id": "p-5",
+        "formA": "weren",
+        "formB": "to resist",
+        "gloss": "geweerd"
+      },
+      {
+        "id": "p-6",
+        "formA": "tochten",
+        "formB": "to make a draft (wind)",
+        "gloss": "getocht"
+      },
+      {
+        "id": "p-7",
+        "formA": "tellen",
+        "formB": "to count",
+        "gloss": "geteld"
+      },
+      {
+        "id": "p-8",
+        "formA": "raken",
+        "formB": "to hit (target)",
+        "gloss": "geraakt"
+      },
+      {
+        "id": "p-9",
+        "formA": "lijmen",
+        "formB": "to glue",
+        "gloss": "gelijmd"
+      },
+      {
+        "id": "p-10",
+        "formA": "kunnen",
+        "formB": "can, to be able",
+        "gloss": "gekund"
+      },
+      {
+        "id": "p-11",
+        "formA": "vertellen",
+        "formB": "to tell",
+        "gloss": "verteld"
+      },
+      {
+        "id": "p-12",
+        "formA": "telen",
+        "formB": "to cultivate",
+        "gloss": "geteeld"
+      },
+      {
+        "id": "p-13",
+        "formA": "verhoren",
+        "formB": "to interrogate",
+        "gloss": "verhoord"
+      },
+      {
+        "id": "p-14",
+        "formA": "trouwen",
+        "formB": "to marry",
+        "gloss": "getrouwd"
+      },
+      {
+        "id": "p-15",
+        "formA": "schaven",
+        "formB": "to shave (woodwork)",
+        "gloss": "geschaafd"
+      },
+      {
+        "id": "p-16",
+        "formA": "razen",
+        "formB": "to storm",
+        "gloss": "geraasd"
+      },
+      {
+        "id": "p-17",
+        "formA": "prijzen",
+        "formB": "to put a price on",
+        "gloss": "geprijsd"
+      },
+      {
+        "id": "p-18",
+        "formA": "lappen",
+        "formB": "to clean",
+        "gloss": "gelapt"
+      },
+      {
+        "id": "p-19",
+        "formA": "smaken",
+        "formB": "to taste",
+        "gloss": "gesmaakt"
+      },
+      {
+        "id": "p-20",
+        "formA": "praten",
+        "formB": "to talk",
+        "gloss": "gepraat"
+      },
+      {
+        "id": "p-21",
+        "formA": "fietsen",
+        "formB": "to cycle",
+        "gloss": "gefietst"
+      },
+      {
+        "id": "p-22",
+        "formA": "boffen",
+        "formB": "to be lucky",
+        "gloss": "geboft"
+      }
+    ]
+  },
+  "tasks": [
+    {
+      "id": "t1",
+      "label": "1",
+      "prompt": "Solve the tasks in the Official Problem PDF and record your rules and translations here."
+    }
+  ],
+  "pdf_url": "https://olimpicos.net/files/naclo/NACLO_2012_2_Q10.pdf",
+  "solution_pdf_url": "https://olimpicos.net/files/naclo/NACLO_2012_2_S10.pdf"
+}

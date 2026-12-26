@@ -1,0 +1,93 @@
+{
+  "id": "hklo-2020-4-thai",
+  "title": "Thai",
+  "olympiad": "HKLO",
+  "year": 2020,
+  "language": "Thai",
+  "type": "rosetta",
+  "difficulty": "Intermediate",
+  "source_url": "https://olimpicos.net/hklo/#2020",
+  "round": "Problems",
+  "problem_number": "4",
+  "intro": "Individual Contest Problems\n\nProblem 4 (25 points). Thai\n\nHere are some words in Thai4 that were loaned from English written in the Thai script, as well as the English words they were loaned from, both in arbitrary order:",
+  "corpus": {
+    "sourceLabel": "Thai",
+    "targetLabel": "Notes",
+    "entries": [
+      {
+        "id": "r-1",
+        "source": "การ์ ด               a. Afghanistan                    10.   สตาร์ บัคส์                         j. Mickey Mouse",
+        "target": ""
+      },
+      {
+        "id": "r-2",
+        "source": "ขลับ                 b. album                          11.   อัลบั้ม                            k. Netherlands",
+        "target": ""
+      },
+      {
+        "id": "r-3",
+        "source": "มิคกีเ้ มาส์         c. card                           12.   สเปน                                l. New Zealand",
+        "target": ""
+      },
+      {
+        "id": "r-4",
+        "source": "อียิปต์              d. club                           13.   วิสกี้                            m. rum",
+        "target": ""
+      },
+      {
+        "id": "r-5",
+        "source": "อิตาลี               e. Egypt                          14.   ทีวี                               n. Spain",
+        "target": ""
+      },
+      {
+        "id": "r-6",
+        "source": "กอล์ฟ                f. golf                           15.   ไวน์                               o. Starbucks",
+        "target": ""
+      },
+      {
+        "id": "r-7",
+        "source": "แจ็ก                 g. Italy                          16.   นิวซีแลนด์                         p. TV",
+        "target": ""
+      },
+      {
+        "id": "r-8",
+        "source": "เนเธอร์ แลนด์        h. Jack                           17.   อัฟกานิสถาน                        q. whiskey",
+        "target": ""
+      },
+      {
+        "id": "r-9",
+        "source": "รัม                  i. Leonardo Dicaprio              18.   ลีโอนาร์ โด ดิแคพรีโอ               r. wine",
+        "target": ""
+      }
+    ]
+  },
+  "tasks": [
+    {
+      "id": "t1",
+      "label": "a",
+      "prompt": "Match the correct correspondences."
+    },
+    {
+      "id": "t2",
+      "label": "b",
+      "prompt": "Translate the following into English:"
+    },
+    {
+      "id": "t3",
+      "label": "19",
+      "prompt": "ฟรี                   22.   พาสปอร์ ต                    25.    บาสเก็ตบอล                       27.    รักบี้"
+    },
+    {
+      "id": "t4",
+      "label": "20",
+      "prompt": "แท็กซี่            23.   แบดมินตัน                    26.    อินโดนีเซีย                      28.    โกโก้"
+    },
+    {
+      "id": "t5",
+      "label": "21",
+      "prompt": "ปาร์ ตี้           24.   เค็ก (!) No additional explanation besides the answers is required, nor will be marked. —Pengye Yang, Tung-Le Pan Editors: Xuefeng Gao†, Chu-Ren Huang (editor-in-chief), Xin Luo, Vlad A. Neacșu, Tung-Le Pan, Yin Zhong. Good Luck! This year’s HKLO problem set is dedicated to the memory of Xuefeng Gao 4 Thai (historically: Siamese) is the official language of Thailand and the first language of the Central Thai people. It is a member of the"
+    }
+  ],
+  "pdf_url": "https://olimpicos.net/files/hklo/HKLO_2020_Q4.pdf",
+  "solution_pdf_url": "https://olimpicos.net/files/hklo/HKLO_2020_S4.pdf"
+}

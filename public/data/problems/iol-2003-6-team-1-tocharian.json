@@ -1,0 +1,27 @@
+{
+  "id": "iol-2003-6-team-1-tocharian",
+  "title": "Team 1: Tocharian",
+  "olympiad": "IOL",
+  "year": 2003,
+  "language": "Team 1: Tocharian",
+  "type": "rosetta",
+  "difficulty": "Olympiad",
+  "source_url": "https://olimpicos.net/iol/#2003",
+  "round": "Individual Contest",
+  "problem_number": "6",
+  "intro": "IOL 2003 (Individual Contest) — Problem 6: Team 1: Tocharian.\n\nOpen the Official Problem PDF above to inspect any diagrams, scripts, or full formatting.",
+  "corpus": {
+    "sourceLabel": "Team 1: Tocharian",
+    "targetLabel": "English / Notes",
+    "entries": []
+  },
+  "tasks": [
+    {
+      "id": "t1",
+      "label": "1",
+      "prompt": "Solve the tasks in the Official Problem PDF and record your rules and translations here."
+    }
+  ],
+  "pdf_url": "https://olimpicos.net/files/iol/IOL_2003_Q6-8.pdf",
+  "solution_pdf_url": "https://olimpicos.net/files/iol/IOL_2003_S6-8.pdf"
+}

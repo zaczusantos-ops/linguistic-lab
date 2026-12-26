@@ -1,0 +1,93 @@
+{
+  "id": "hklo-2024-1-tiene",
+  "title": "Tiene",
+  "olympiad": "HKLO",
+  "year": 2024,
+  "language": "Tiene",
+  "type": "rosetta",
+  "difficulty": "Intermediate",
+  "source_url": "https://olimpicos.net/hklo/#2024",
+  "round": "Problems",
+  "problem_number": "1",
+  "intro": "Problem 1 (25 points). Here are some pairs of Tiene verbs along with a possible English translations. The two forms are referred to as “basic” verbs and “extended” verbs: bela      speak          belɛ       speak for         kota    tie                kotɛ         untie bela      speak          besɛ       make speak        pina    be black           pisɛ         blacken give birth        toma    send               tosebɛ       make send for duma      run fast       dunemɛ     run fast for      yoka    hear               yolekɛ       listen kena      dance          kenɛ       dance for         yoma    become dry         yosebɛ       dry out",
+  "corpus": {
+    "sourceLabel": "Tiene",
+    "targetLabel": "English / Gloss",
+    "entries": [
+      {
+        "id": "r-1",
+        "source": "Basic",
+        "target": "Extended"
+      },
+      {
+        "id": "r-2",
+        "source": "Basic",
+        "target": "Extended"
+      },
+      {
+        "id": "r-3",
+        "source": "become",
+        "target": "become"
+      },
+      {
+        "id": "r-4",
+        "source": "stick into the",
+        "target": "pull out of"
+      },
+      {
+        "id": "r-5",
+        "source": "bika",
+        "target": "bilekɛ"
+      },
+      {
+        "id": "r-6",
+        "source": "suma",
+        "target": "sunemɛ"
+      },
+      {
+        "id": "r-7",
+        "source": "cured",
+        "target": "cured for"
+      },
+      {
+        "id": "r-8",
+        "source": "ground",
+        "target": "the ground"
+      }
+    ]
+  },
+  "tasks": [
+    {
+      "id": "t1",
+      "label": "a",
+      "prompt": "Translate into Tiene:"
+    },
+    {
+      "id": "t2",
+      "label": "1",
+      "prompt": "become dry for             2. be black for     3. make stick into the          4. make tie ground Below are some more pairs of Tiene verbs with their possible English translations: Basic                    Extended                      Basic                     Extended drive                        be driven         lɔŋɔ       load          lɔnɔŋɔ       be loaded fasa                       fasaka through                      through           mata       go away       masa         drive away"
+    },
+    {
+      "id": "t3",
+      "label": "b",
+      "prompt": "Given that kasa is an extended form of the verb fight, and tinemɛ is an extended form of the verb dig, give three distinct possibilities for what each of the two extended forms could mean."
+    },
+    {
+      "id": "t4",
+      "label": "c",
+      "prompt": "Knowing that bolekɛ means be broken and solekɛ means take out, translate into Tiene:"
+    },
+    {
+      "id": "t5",
+      "label": "5",
+      "prompt": "be torn           7. deliver (a baby)    9. make twist         11. send to/for"
+    },
+    {
+      "id": "t6",
+      "label": "6",
+      "prompt": "break                   8. dig             10. make put in              12. write for One of the verbs has two possible translations. Give them both. △ !   Tiene is a Bantu language spoken by 24,000 people in the Democratic Republic of the Congo. Words in Tiene distinguish length and tone, but this is not relevant to the problem and has not been marked. ŋ = ng in king; ɲ = ny in canyon; ɛ and ɔ are vowels similar to e and o respectively, but"
+    }
+  ],
+  "pdf_url": "https://olimpicos.net/files/hklo/HKLO_2024_Q1.pdf",
+  "solution_pdf_url": "https://olimpicos.net/files/hklo/HKLO_2024_S1.pdf"
+}

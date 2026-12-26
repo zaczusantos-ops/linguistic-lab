@@ -1,0 +1,73 @@
+{
+  "id": "iol-2004-2-swift-news-agency",
+  "title": "Swift News Agency",
+  "olympiad": "IOL",
+  "year": 2004,
+  "language": "Swift News Agency",
+  "type": "rosetta",
+  "difficulty": "Olympiad",
+  "source_url": "https://olimpicos.net/iol/#2004",
+  "round": "Individual Contest",
+  "problem_number": "2",
+  "intro": "Note. ! and ê are specific vowels of Kayapo. Problem No.2 (10 points) A translator at the Swift News agency, which regularly receives lots of material in English, tries to work as fast and efficiently as possible, and therefore first translates titles of articles and only then some of the articles. Because of this technique, however, some of the titles do not correspond to the contents of the translated articles and have to be reconsidered. This happened to three of the articles whose titles are given below.\n\nKayapo! is an Indian language (Ge family). It is spoken by some 4000 people in Brazil.\n\nModernization Project Funding. Shipping Season in Small Lakes.",
+  "corpus": {
+    "sourceLabel": "Swift News Agency",
+    "targetLabel": "English / Gloss",
+    "entries": [
+      {
+        "id": "r-1",
+        "source": "barba \"beard\"",
+        "target": "vidua \"widow\""
+      },
+      {
+        "id": "r-2",
+        "source": "d$vidit \"he divides\"",
+        "target": "mord%x \"biting\""
+      },
+      {
+        "id": "r-3",
+        "source": "f&mus \"smoke\"",
+        "target": "glabra \"hairless\""
+      },
+      {
+        "id": "r-4",
+        "source": "frac's \"sediment\"",
+        "target": "falx \"sickle\""
+      },
+      {
+        "id": "r-5",
+        "source": "fov're \"to heat\"",
+        "target": "rubr$ca \"red paint\""
+      },
+      {
+        "id": "r-6",
+        "source": "mandere \"to chew\"",
+        "target": "mediocris \"moderate\""
+      },
+      {
+        "id": "r-7",
+        "source": "verbum \"word\"",
+        "target": "fingo \"I sculpt\""
+      },
+      {
+        "id": "r-8",
+        "source": "beard",
+        "target": "word"
+      },
+      {
+        "id": "r-9",
+        "source": "widow",
+        "target": "red"
+      }
+    ]
+  },
+  "tasks": [
+    {
+      "id": "t1",
+      "label": "1",
+      "prompt": "Assignment 1. Indicate the Latin word of the above list that never contained the dh sound. Explain your solution. Assignment 2. Consider six more Latin words: brevis \"short\"                                    gurdus \"silly\" fr$gus \"cold\"                                     unda \"wave\" combr'tum \"reed\"                                  d'beo \"I owe\" Which of these words are sure to have never contained the dh sound? Why?"
+    }
+  ],
+  "pdf_url": "https://olimpicos.net/files/iol/IOL_2004_Q1-5.pdf",
+  "solution_pdf_url": "https://olimpicos.net/files/iol/IOL_2004_S1-5.pdf"
+}

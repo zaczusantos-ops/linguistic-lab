@@ -1,0 +1,68 @@
+{
+  "id": "plo-2011-4-tiwa-s-sentences",
+  "title": "Tiwa's sentences",
+  "olympiad": "PLO",
+  "year": 2011,
+  "language": "Southern Tiwa",
+  "type": "rosetta",
+  "difficulty": "Intermediate",
+  "source_url": "https://olimpicos.net/plo/#2011",
+  "round": "Problems",
+  "problem_number": "4",
+  "intro": "Problem No. 4 (25 Points): Tiwa\n\nConsider the following sentences in the Southern Tiwa language1 and their English translations:",
+  "corpus": {
+    "sourceLabel": "Southern Tiwa",
+    "targetLabel": "English / Gloss",
+    "entries": [
+      {
+        "id": "r-1",
+        "source": "kakhwianmuban",
+        "target": "I saw your dog."
+      },
+      {
+        "id": "r-2",
+        "source": "kamkeuapthãban",
+        "target": "I found your boot."
+      },
+      {
+        "id": "r-3",
+        "source": "kampimikiban",
+        "target": "I fed your deers."
+      },
+      {
+        "id": "r-4",
+        "source": "kanide amkahunmuban",
+        "target": "You saw the horse’s box."
+      },
+      {
+        "id": "r-5",
+        "source": "piide owkeuaptuwiban",
+        "target": "You bought the deer’s boots."
+      },
+      {
+        "id": "r-6",
+        "source": "seuanide amkantuwiban",
+        "target": "You bought the man’s horses."
+      },
+      {
+        "id": "r-7",
+        "source": "seuanide towmukhithãban",
+        "target": "I found the man’s hats."
+      },
+      {
+        "id": "r-8",
+        "source": "’uide takhwianmikiban",
+        "target": "I fed the child’s dog."
+      }
+    ]
+  },
+  "tasks": [
+    {
+      "id": "t1",
+      "label": "1",
+      "prompt": "Assignment 1. Translate into English: kowkahuntuwiban ’uide tamkhwianthãban Assignment 2. Translate into Southern Tiwa: I bought the dog’s hat. I saw your boots. You fed the man’s child. Note. ã is a specific vowel and ’, kh and th are specific consonants of the Southern Tiwa language. The Southern Tiwa language belongs to the Kiowa-Tanoan language family. It is spoken by 1500 people in the U.S. state of New Mexico. - P. Arkadiev"
+    }
+  ],
+  "pdf_url": "https://olimpicos.net/files/plo/PLO_2011_Q4.pdf",
+  "solution_pdf_url": "https://olimpicos.net/files/plo/PLO_2011_S4.pdf"
+}

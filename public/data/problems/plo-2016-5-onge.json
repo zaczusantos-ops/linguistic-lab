@@ -1,0 +1,133 @@
+{
+  "id": "plo-2016-5-onge",
+  "title": "Onge",
+  "olympiad": "PLO",
+  "year": 2016,
+  "language": "Önge",
+  "type": "rosetta",
+  "difficulty": "Intermediate",
+  "source_url": "https://olimpicos.net/plo/#2016",
+  "round": "Problems",
+  "problem_number": "5",
+  "intro": "Problem 5: Önge (20 marks) Given below are some sentences in Önge along with their corresponding English translations.",
+  "corpus": {
+    "sourceLabel": "Önge",
+    "targetLabel": "English / Gloss",
+    "entries": [
+      {
+        "id": "r-1",
+        "source": "mi chogegantitebe tukirikotalotaga",
+        "target": "I pierced the fish with all the spears."
+      },
+      {
+        "id": "r-2",
+        "source": "uemetabetebe",
+        "target": "The dog drowned."
+      },
+      {
+        "id": "r-3",
+        "source": "etia niko angibete belebe",
+        "target": "We gave you a matchbox."
+      },
+      {
+        "id": "r-4",
+        "source": "uemekotalotagatekkebe",
+        "target": "All the dogs barked."
+      },
+      {
+        "id": "r-5",
+        "source": "entoge ngialabukebe",
+        "target": "The bachelor scolded you."
+      },
+      {
+        "id": "r-6",
+        "source": "ueme ogentitebe",
+        "target": "The dog pierced the husband."
+      },
+      {
+        "id": "r-7",
+        "source": "onggege mi entueme belebe",
+        "target": "The father gave me the puppy."
+      },
+      {
+        "id": "r-8",
+        "source": "onggengegatekkebe",
+        "target": "The old man barked."
+      },
+      {
+        "id": "r-9",
+        "source": "allekotalota mialabukebe",
+        "target": "All the women scolded me."
+      },
+      {
+        "id": "r-10",
+        "source": "onggebe onggege choge belebe",
+        "target": "The mother gave fish to the father."
+      },
+      {
+        "id": "r-11",
+        "source": "etakotalota entuementitebe",
+        "target": "All of us pierced the young dog."
+      },
+      {
+        "id": "r-12",
+        "source": "entalle uema uebe chogega",
+        "target": "The girl covered the dog with the fish."
+      }
+    ]
+  },
+  "tasks": [
+    {
+      "id": "t1",
+      "label": "1",
+      "prompt": "Assignment 1: Translate the following sentences to Önge. If a sentence cannot be formed in Önge from the given data, write “NP” in your Answer Booklet and explain your reasoning."
+    },
+    {
+      "id": "t2",
+      "label": "a",
+      "prompt": "All the old women covered the matchbox with the spear."
+    },
+    {
+      "id": "t3",
+      "label": "b",
+      "prompt": "The big dog barked."
+    },
+    {
+      "id": "t4",
+      "label": "c",
+      "prompt": "The unmarried woman gave you the fish."
+    },
+    {
+      "id": "t5",
+      "label": "d",
+      "prompt": "We pierced using all the spears."
+    },
+    {
+      "id": "t6",
+      "label": "e",
+      "prompt": "You all drowned. Assignment 2: Give words in Önge for the following:"
+    },
+    {
+      "id": "t7",
+      "label": "a",
+      "prompt": "Old Woman                       e.   Bachelor Man (yet to marry)"
+    },
+    {
+      "id": "t8",
+      "label": "b",
+      "prompt": "Man                             f.   Boy"
+    },
+    {
+      "id": "t9",
+      "label": "c",
+      "prompt": "Woman                           g.   Mother"
+    },
+    {
+      "id": "t10",
+      "label": "d",
+      "prompt": "Girl                            h.   Father Önge is a language belonging to the Andamanese-Ongan language family, spoken by the Ongan people of South Andaman. It was once a widespread language in the Andaman Islands until the British colonizers arrived. Önge is on the verge of extinction: In 1997, it was estimated that there were only 96 native speakers of the language. The surviving speakers are located at Dugong Creek and South Bay in Little"
+    }
+  ],
+  "pdf_url": "https://olimpicos.net/files/plo/PLO_2016_Q5.pdf",
+  "solution_pdf_url": "https://olimpicos.net/files/plo/PLO_2016_S5.pdf"
+}

@@ -1,0 +1,128 @@
+{
+  "id": "iol-2012-3-basque",
+  "title": "Basque",
+  "olympiad": "IOL",
+  "year": 2012,
+  "language": "Basque",
+  "type": "rosetta",
+  "difficulty": "Olympiad",
+  "source_url": "https://olimpicos.net/iol/#2012",
+  "round": "Individual Contest",
+  "problem_number": "3",
+  "intro": "Problem #3 (20 points). Here are some sentences in Basque as well as their English translations in arbitrary order. One of the English sentences corresponds to two sentences in Basque: ahaztu ditut, ahaztu zaizkit, ahaztu zaizu, hurbildu natzaizue, hurbildu zait, lagundu ditugu, lagundu dituzu, lagundu dute, lagundu nauzue, mintzatu natzaizu, mintzatu gatzaizkizue, mintzatu zaizkigu, ukitu ditugu, ukitu naute you(sg) forgot him, they talked to us, I approached you(pl), I talked to you(sg), we helped them, you(pl) helped me, he approached me, we touched them, they touched me, you(sg) helped them, they helped him, we talked to you(pl), I forgot them",
+  "corpus": {
+    "sourceLabel": "Basque",
+    "targetLabel": "English / Notes",
+    "entries": [
+      {
+        "id": "r-1",
+        "source": "approx. 34 200 people in Papua New Guinea.                     —Ksenia Gilyarova",
+        "target": ""
+      }
+    ]
+  },
+  "tasks": [
+    {
+      "id": "t1",
+      "label": "a",
+      "prompt": "Determine the correct correspondences."
+    },
+    {
+      "id": "t2",
+      "label": "b",
+      "prompt": "Translate into Basque: you(sg) touched me, they approached me."
+    },
+    {
+      "id": "t3",
+      "label": "c",
+      "prompt": "Translate into English: lagundu dut, hurbildu gatzaizkizu."
+    },
+    {
+      "id": "t4",
+      "label": "d",
+      "prompt": "One of the English sentences can be translated into Basque in one more way. Identify this sentence and give the other possible translation. —Natalya Zaika Individual Contest Problems Problem #4 (20 points). One linguist decided to write a grammar of the Teop language. First she asked her informants to translate separate sentences into their mother tongue. Here is what she got:"
+    },
+    {
+      "id": "t5",
+      "label": "1",
+      "prompt": "You (sg.) struck me.                           Ean paa tasu anaa."
+    },
+    {
+      "id": "t6",
+      "label": "2",
+      "prompt": "He ate the fish.                               Eove paa ani bona iana."
+    },
+    {
+      "id": "t7",
+      "label": "3",
+      "prompt": "We struck the child.                           Enam paa tasu a beiko."
+    },
+    {
+      "id": "t8",
+      "label": "4",
+      "prompt": "The man saw the bag.                           A otei paa tara bona kae."
+    },
+    {
+      "id": "t9",
+      "label": "5",
+      "prompt": "The boy killed him.                            A visoasi paa asun bona."
+    },
+    {
+      "id": "t10",
+      "label": "6",
+      "prompt": "I saw the food.                                Enaa paa tara a taba’ani."
+    },
+    {
+      "id": "t11",
+      "label": "7",
+      "prompt": "You (pl.) heard him.                           Eam paa baitono e."
+    },
+    {
+      "id": "t12",
+      "label": "8",
+      "prompt": "I gave the coconut to the man.                 Enaa paa hee a otei bona overe."
+    },
+    {
+      "id": "t13",
+      "label": "9",
+      "prompt": "The woman gave the food to you (pl.).          A moon paa hee ameam bona taba’ani."
+    },
+    {
+      "id": "t14",
+      "label": "10",
+      "prompt": "I struck you (sg.) with the stone.             Enaa paa tasu vuan a vasu."
+    },
+    {
+      "id": "t15",
+      "label": "11",
+      "prompt": "They killed the woman with the axe.            Eori paa asun bona moon bona toraara."
+    },
+    {
+      "id": "t16",
+      "label": "12",
+      "prompt": "We called the boy a sorcerer.                  Enam paa dao a visoasi bona oraoraa."
+    },
+    {
+      "id": "t17",
+      "label": "a",
+      "prompt": "Translate into English:"
+    },
+    {
+      "id": "t18",
+      "label": "13",
+      "prompt": "Eam paa ani a overe."
+    },
+    {
+      "id": "t19",
+      "label": "14",
+      "prompt": "Ean paa tasu a oraoraa bona kae."
+    },
+    {
+      "id": "t20",
+      "label": "15",
+      "prompt": "Eove paa tara ameam."
+    }
+  ],
+  "pdf_url": "https://olimpicos.net/files/iol/IOL_2012_Q1-5.pdf",
+  "solution_pdf_url": "https://olimpicos.net/files/iol/IOL_2012_S1-5.pdf"
+}

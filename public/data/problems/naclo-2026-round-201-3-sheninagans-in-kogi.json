@@ -1,0 +1,120 @@
+{
+  "id": "naclo-2026-round-201-3-sheninagans-in-kogi",
+  "title": "Sheninagans in Kogi",
+  "olympiad": "NACLO",
+  "year": 2026,
+  "language": "Kogi",
+  "type": "kibuzi",
+  "difficulty": "Intermediate",
+  "source_url": "https://olimpicos.net/naclo/#2026",
+  "round": "Problems",
+  "problem_number": "3",
+  "intro": "akhiengua nigukú Kogi is a language spoken by around 10,000 people in Colombia. Two Kogi‐speaking friends are talking to each other. The picture on the right shows an illustration of one situation where the phrase akhiengua nigukú might occur in their dialogue. Below are eight more excerpts of dialogue in Kogi and illustrations of situations in which they might occur, in arbitrary order. C1. Match each excerpt of dialogue 1–8 to its corresponding situation A–H: C2. Here are three more situations: Write the Kogi dialogue that would be appropriate for each of the situations above:",
+  "corpus": {
+    "sourceLabel": "Kogi",
+    "targetLabel": "Translations (Scrambled)",
+    "sourceItems": [
+      {
+        "id": "s-1",
+        "text": "1. akhiengua nagukú"
+      },
+      {
+        "id": "s-2",
+        "text": "5. kwisaté nagukú"
+      },
+      {
+        "id": "s-3",
+        "text": "2. akhiengua namagu"
+      },
+      {
+        "id": "s-4",
+        "text": "6. kwisaté nigukú"
+      },
+      {
+        "id": "s-5",
+        "text": "A."
+      },
+      {
+        "id": "s-6",
+        "text": "E."
+      },
+      {
+        "id": "s-7",
+        "text": "B."
+      },
+      {
+        "id": "s-8",
+        "text": "F."
+      },
+      {
+        "id": "s-9",
+        "text": "10."
+      },
+      {
+        "id": "s-10",
+        "text": "10."
+      }
+    ],
+    "targetItems": [
+      {
+        "id": "t-1",
+        "label": "A",
+        "text": "3. ga nigukú"
+      },
+      {
+        "id": "t-2",
+        "label": "B",
+        "text": "7. mowi nagukú"
+      },
+      {
+        "id": "t-3",
+        "label": "C",
+        "text": "4. ga nimagu"
+      },
+      {
+        "id": "t-4",
+        "label": "D",
+        "text": "8. mowi nimagu"
+      },
+      {
+        "id": "t-5",
+        "label": "E",
+        "text": "C."
+      },
+      {
+        "id": "t-6",
+        "label": "F",
+        "text": "G."
+      },
+      {
+        "id": "t-7",
+        "label": "G",
+        "text": "D."
+      },
+      {
+        "id": "t-8",
+        "label": "H",
+        "text": "H."
+      },
+      {
+        "id": "t-9",
+        "label": "I",
+        "text": "11."
+      },
+      {
+        "id": "t-10",
+        "label": "J",
+        "text": "11."
+      }
+    ]
+  },
+  "tasks": [
+    {
+      "id": "t1",
+      "label": "1",
+      "prompt": "Solve the tasks in the Official Problem PDF and record your rules and translations here."
+    }
+  ],
+  "pdf_url": "https://olimpicos.net/files/naclo/NACLO_2026_1_Q3.pdf",
+  "solution_pdf_url": "https://olimpicos.net/files/naclo/NACLO_2026_1_S3.pdf"
+}

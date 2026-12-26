@@ -1,0 +1,88 @@
+{
+  "id": "naclo-2017-round-201-1-a-little-tshiluba",
+  "title": "A Little Tshiluba",
+  "olympiad": "NACLO",
+  "year": 2017,
+  "language": "Tshiluba",
+  "type": "rosetta",
+  "difficulty": "Intermediate",
+  "source_url": "https://olimpicos.net/naclo/#2017",
+  "round": "Problems",
+  "problem_number": "1",
+  "intro": "Tshiluba, spoken by about 6 million people, is one of the official languages of the Democratic Republic of the Congo. Below are some sentences in Tshiluba, along with their English translations: Answer these questions in the Answer Sheets. A1. Translate the following into Tshiluba: a. the dog b. The man saw the child. c. The chicken saw the dogs. d. The adult found the goat. e. The small goats found the small child. a. b. c.",
+  "corpus": {
+    "sourceLabel": "Tshiluba",
+    "targetLabel": "English / Gloss",
+    "entries": [
+      {
+        "id": "r-1",
+        "source": "Tshiluba",
+        "target": "English"
+      },
+      {
+        "id": "r-2",
+        "source": "mukaji uvwa mumona muana.",
+        "target": "The woman saw the child."
+      },
+      {
+        "id": "r-3",
+        "source": "bakaji bavwa bamona muana.",
+        "target": "The women saw the child."
+      },
+      {
+        "id": "r-4",
+        "source": "muluma uvwa mumona bakaji.",
+        "target": "The man saw the women."
+      },
+      {
+        "id": "r-5",
+        "source": "muluma uvwa mumona bambuji.",
+        "target": "The man saw the goats."
+      },
+      {
+        "id": "r-6",
+        "source": "banzolu bavwa bamona bantambwe.",
+        "target": "The chickens saw the lions."
+      },
+      {
+        "id": "r-7",
+        "source": "tubambwa tuvwa tumona baluma.",
+        "target": "The small dogs saw the men."
+      },
+      {
+        "id": "r-8",
+        "source": "mbwa uvwa mumona ntambwe.",
+        "target": "The dog saw the lion."
+      },
+      {
+        "id": "r-9",
+        "source": "ntambwe uvwa mumona tubanzolu.",
+        "target": "The lion saw the small chickens."
+      },
+      {
+        "id": "r-10",
+        "source": "kanzolu kavwa kamona tubantambwe.",
+        "target": "The small chicken saw the small lions."
+      },
+      {
+        "id": "r-11",
+        "source": "tubakulu tuvwa tumona mbwa.",
+        "target": "The small adults saw the dog."
+      },
+      {
+        "id": "r-12",
+        "source": "kamuntu kavwa kapeta kantambwe.",
+        "target": "The small person found the small lion."
+      }
+    ]
+  },
+  "tasks": [
+    {
+      "id": "t1",
+      "label": "1",
+      "prompt": "Solve the tasks in the Official Problem PDF and record your rules and translations here."
+    }
+  ],
+  "pdf_url": "https://olimpicos.net/files/naclo/NACLO_2017_1_Q1.pdf",
+  "solution_pdf_url": "https://olimpicos.net/files/naclo/NACLO_2017_1_S1.pdf"
+}

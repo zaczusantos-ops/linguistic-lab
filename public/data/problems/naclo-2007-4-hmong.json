@@ -1,0 +1,113 @@
+{
+  "id": "naclo-2007-4-hmong",
+  "title": "Hmong",
+  "olympiad": "NACLO",
+  "year": 2007,
+  "language": "Hmong",
+  "type": "rosetta",
+  "difficulty": "Intermediate",
+  "source_url": "https://olimpicos.net/naclo/#2007",
+  "round": "Problems",
+  "problem_number": "4",
+  "intro": "( 20 points )\n\n)               &               1         '              %               )   \" H                 8                  %          1      *)              0   + )         - ' 2 \"                          )          %           \"       $             ) 1         \"        )                         1         *)              )                8 !                          &                      %         % \") $                  (           $ %            &                     6                                          0           % $ &     -                                   &      -                 8 & 0          /       2              0      /      2",
+  "corpus": {
+    "sourceLabel": "Hmong",
+    "targetLabel": "English / Gloss",
+    "entries": [
+      {
+        "id": "r-1",
+        "source": "& '",
+        "target": "("
+      },
+      {
+        "id": "r-2",
+        "source": "1",
+        "target": "*)0"
+      },
+      {
+        "id": "r-3",
+        "source": "2",
+        "target": "+ &"
+      },
+      {
+        "id": "r-4",
+        "source": "/",
+        "target": ">CB"
+      },
+      {
+        "id": "r-5",
+        "source": "F",
+        "target": "$"
+      },
+      {
+        "id": "r-6",
+        "source": "!",
+        "target": ">GC"
+      },
+      {
+        "id": "r-7",
+        "source": "&",
+        "target": "&"
+      },
+      {
+        "id": "r-8",
+        "source": "&",
+        "target": "$"
+      },
+      {
+        "id": "r-9",
+        "source": "&",
+        "target": ")"
+      },
+      {
+        "id": "r-10",
+        "source": "1.",
+        "target": "degree"
+      },
+      {
+        "id": "r-11",
+        "source": "2.",
+        "target": "inside"
+      },
+      {
+        "id": "r-12",
+        "source": "3.",
+        "target": "legal"
+      },
+      {
+        "id": "r-13",
+        "source": "4.",
+        "target": "transfer"
+      },
+      {
+        "id": "r-14",
+        "source": "5.",
+        "target": "guest"
+      },
+      {
+        "id": "r-15",
+        "source": "6.",
+        "target": "it is raining"
+      },
+      {
+        "id": "r-16",
+        "source": "7.",
+        "target": "guess"
+      },
+      {
+        "id": "r-17",
+        "source": "8.",
+        "target": "Bermuda shorts"
+      }
+    ]
+  },
+  "tasks": [
+    {
+      "id": "t1",
+      "label": "1",
+      "prompt": "Solve the tasks in the Official Problem PDF and record your rules and translations here."
+    }
+  ],
+  "pdf_url": "https://olimpicos.net/files/naclo/NACLO_2007_Q4.pdf",
+  "solution_pdf_url": "https://olimpicos.net/files/naclo/NACLO_2007_S4.pdf"
+}

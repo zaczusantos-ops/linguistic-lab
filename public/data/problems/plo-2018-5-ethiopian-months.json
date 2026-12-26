@@ -1,0 +1,42 @@
+{
+  "id": "plo-2018-5-ethiopian-months",
+  "title": "Ethiopian Months",
+  "olympiad": "PLO",
+  "year": 2018,
+  "language": "Amharic",
+  "type": "rosetta",
+  "difficulty": "Foundation",
+  "source_url": "https://olimpicos.net/plo/#2018",
+  "round": "Junior",
+  "problem_number": "5",
+  "intro": "Problem designed by Monojit Choudhury Here are the names of the Ethiopian months in the Fidel script along with their beginning dates: The transcriptions of the month names, in no particular order, are: Ṗagume, Gənbot, Taḫśaś, Ḥamle, Ḫədar, Mägabit, Ṭəqəmt, Yäkatit, Mäskäräm, Nähase, Säne, Ṭərr, Miyazya",
+  "corpus": {
+    "sourceLabel": "Amharic",
+    "targetLabel": "English / Notes",
+    "entries": [
+      {
+        "id": "r-1",
+        "source": "2. Ethiopian Months (20 marks)",
+        "target": ""
+      }
+    ]
+  },
+  "tasks": [
+    {
+      "id": "t1",
+      "label": "1",
+      "prompt": "[Answer Booklet]: Match the names of months written in the Fidel script with their transcriptions."
+    },
+    {
+      "id": "t2",
+      "label": "2",
+      "prompt": "[Answer Booklet]: Sunday,            and Monday,        are called əhud and sañño respectively, in Amharic. Transcribe the names of the other days using the same transcription scheme"
+    },
+    {
+      "id": "t3",
+      "label": "3",
+      "prompt": "[Answer Booklet]: Write down in Fidel script the Amharic word for “Ethiopia”, which is transcribed as ityoṗṗya and contains the letter         . Notes: (1) Amharic is a Semitic language spoken in Ethiopia. It is the native tongue of more than 25 million people and is the second most spoken Semitic language after Arabic. (2) The consonants are pronounced like in English; a dot below the consonant (Ḥ and Ṭ) means that it is an ejective (pronounced with a kind of stress); q is the ejective"
+    }
+  ],
+  "pdf_url": "https://olimpicos.net/files/plo/PLO_2018_Q5.pdf"
+}

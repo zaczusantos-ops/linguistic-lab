@@ -1,0 +1,73 @@
+{
+  "id": "plo-2017-8-aryabhatt-s-enigma",
+  "title": "Aryabhatt's Enigma",
+  "olympiad": "PLO",
+  "year": 2017,
+  "language": "Aryabhatt's Enigma",
+  "type": "rosetta",
+  "difficulty": "Advanced",
+  "source_url": "https://olimpicos.net/plo/#2017",
+  "round": "Senior",
+  "problem_number": "8",
+  "intro": "Problem designed by Apoorva Bhagwat and Angikar Ghoshal Lenny was studying number theory from an old Sanskrit tome, when he came across the following curious shloka (left, transcribed using Latin script from the original Devanagari script): Lenny soon realized that the shloka was referring to several Indian poets: Tukaram, Eknath, Kabir, Namdeo, G. D. Madgulkar (gadimā), Gulzar, Ravindranath Thakur, Mirza Galib and Bahinabai Chaudhari. Being a good student of Sanskrit, Lenny promptly translated the shloka, and came up with this slightly nonsensical translation (shown in the right above). Realizing that there was something fishy about this shloka, Lenny took it to Prof Arya Bhat, and asked him what the shloka meant. “Ah, a classic Aryabhata numeration shloka”, said the professor, pulling out a piece of paper from his drawer. “Each poet represents an integer with a different number of distinct prime factors”, he said. Poet         Integer     Number of distinct                  Poet        Integer      Number of distinct",
+  "corpus": {
+    "sourceLabel": "Aryabhatt's Enigma",
+    "targetLabel": "English / Gloss",
+    "entries": [
+      {
+        "id": "r-1",
+        "source": "tukā nātha kabīra ete ādikavayah |",
+        "target": "Tuka, Nath and Kabir were the original poets."
+      },
+      {
+        "id": "r-2",
+        "source": "nāmā gadimā kintu dwijakavīdvayah ||",
+        "target": "Nama and Gadima were both born twice."
+      },
+      {
+        "id": "r-3",
+        "source": "gula ravi thākūra gāliba trimūrtī |",
+        "target": "Gulzar, Ravi Thakur and Galib were a trio."
+      },
+      {
+        "id": "r-4",
+        "source": "bahiṇā ekamevā caturastrā kavayitrī ||",
+        "target": "Bahina was the sole versatile poet."
+      },
+      {
+        "id": "r-5",
+        "source": "prime factors",
+        "target": "prime factors"
+      },
+      {
+        "id": "r-6",
+        "source": "Consonants: k kh g gh ṅ",
+        "target": "c ch j jh ñ ṭ ṭh ḍ ḍh ṇ t th d dh n p ph b bh m y r l v ś ṣ s h"
+      }
+    ]
+  },
+  "tasks": [
+    {
+      "id": "t1",
+      "label": "1",
+      "prompt": "[Answer-Booklet]: Write down the numbers corresponding to the following words:"
+    },
+    {
+      "id": "t2",
+      "label": "a",
+      "prompt": "jāveda, b) kāli, c) tulasī, d) dāsa, e) sāhira"
+    },
+    {
+      "id": "t3",
+      "label": "2",
+      "prompt": "[Answer-Booklet]: Write down words representing the following numbers (if there are multiple valid representations, any single one is acceptable)"
+    },
+    {
+      "id": "t4",
+      "label": "f",
+      "prompt": "230019, g) 7070, h) 21000017 Assignment 3: Explain the Aryabhata numeration scheme. ------------------------------------------------------END OF QUESTION BOOKLET----------------------------------------------"
+    }
+  ],
+  "pdf_url": "https://olimpicos.net/files/plo/PLO_2017_Q8.pdf",
+  "solution_pdf_url": "https://olimpicos.net/files/plo/PLO_2017_S8.pdf"
+}

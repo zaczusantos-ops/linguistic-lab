@@ -1,0 +1,98 @@
+{
+  "id": "uklo-2017-round-202-2-proto-algonquian",
+  "title": "Proto-Algonquian",
+  "olympiad": "UKLO",
+  "year": 2017,
+  "language": "Proto-Algonquian",
+  "type": "rosetta",
+  "difficulty": "Intermediate",
+  "source_url": "https://olimpicos.net/uklo/#2017",
+  "round": "Problems",
+  "problem_number": "2",
+  "intro": "Your name:\n\nThe UK Linguistics Olympiad 2017 Round 2 Problem 2. Proto-Algonquian Proto-Algonquian, like Proto-Indo-European, is an extinct language that has been reconstructed on the basis of its modern descendants. It is believed to have been spoken about 3000 years ago by the ancestors of the current speakers of the various Algonquian languages, which are spoken in Canada and the USA. In the data below, the ‘:’ indicates a long vowel, and the ‘θ’ indicates a ‘th’ sound, as in ‘thing’.\n\nHere are some Proto-Algonquian words that can be translated as entire English sentences. (The data are somewhat simplified.)",
+  "corpus": {
+    "sourceLabel": "Proto-Algonquian",
+    "targetLabel": "English / Gloss",
+    "entries": [
+      {
+        "id": "r-1",
+        "source": "kewa:pameθehm",
+        "target": "I see you (singular)."
+      },
+      {
+        "id": "r-2",
+        "source": "kewa:pameθehmwa:",
+        "target": "I see you (plural)."
+      },
+      {
+        "id": "r-3",
+        "source": "newa:pama:ehma",
+        "target": "I see him/her."
+      },
+      {
+        "id": "r-4",
+        "source": "newa:pama:ehmaki",
+        "target": "I see them."
+      },
+      {
+        "id": "r-5",
+        "source": "kewa:pameθehmwa:ena:n",
+        "target": "We see you (plural)."
+      },
+      {
+        "id": "r-6",
+        "source": "newa:pama:ehmena:na",
+        "target": "We see him/her."
+      },
+      {
+        "id": "r-7",
+        "source": "newa:pama:ehmena:naki",
+        "target": "We see them."
+      },
+      {
+        "id": "r-8",
+        "source": "kewa:pamiehm",
+        "target": "You (singular) see me."
+      },
+      {
+        "id": "r-9",
+        "source": "kewa:pama:ehm",
+        "target": "You (singular) see her/him."
+      },
+      {
+        "id": "r-10",
+        "source": "kewa:pamiehmwa:",
+        "target": "You (plural) see me."
+      },
+      {
+        "id": "r-11",
+        "source": "kewa:pamiehmwa:ena:n",
+        "target": "You (plural) see us."
+      },
+      {
+        "id": "r-12",
+        "source": "newa:pamekwehmena:naki",
+        "target": "They see us."
+      }
+    ]
+  },
+  "tasks": [
+    {
+      "id": "t1",
+      "label": "1",
+      "prompt": "Problem 2.2 Proto-Algonquian (answer sheet) 2.1. a. kewa:pamiehmena:n"
+    },
+    {
+      "id": "t2",
+      "label": "b",
+      "prompt": "We see them."
+    },
+    {
+      "id": "t3",
+      "label": "c",
+      "prompt": "They see me. 2.2. affix          position                          meaning Explanation of the conventions you use in this table:"
+    }
+  ],
+  "pdf_url": "https://olimpicos.net/files/uklo/UKLO_2017_2_Q2.pdf",
+  "solution_pdf_url": "https://olimpicos.net/files/uklo/UKLO_2017_2_S2.pdf"
+}

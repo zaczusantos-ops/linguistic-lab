@@ -1,0 +1,87 @@
+{
+  "id": "naclo-2021-round-202-17-a-stress-test",
+  "title": "A Stress Test",
+  "olympiad": "NACLO",
+  "year": 2021,
+  "language": "A Stress Test",
+  "type": "kibuzi",
+  "difficulty": "Intermediate",
+  "source_url": "https://olimpicos.net/naclo/#2021",
+  "round": "Problems",
+  "problem_number": "17",
+  "intro": "Although languages are different around the world, one feature that is found in many languages is stress. In these languages, each word features one or more syllables with extra emphasis (which linguists call stress). Let's consider English for a moment. The word scofflaw means \"a person who openly disregards the law.\" Try saying this word out loud. Even if you've never seen scofflaw before, you probably pronounced it correctly, with the emphasis on the first syllable (SCOFF.law), instead of on the second syllable (scoff.LAW). Now take a deep breath and try saying these next two words: galligaskins (\"loose-fitting breeches\") and ul- tracrepidarian (\"a person who expresses opinions on matters outside their expertise\"). Once again, even if you've never seen these words before, you probably intuitively knew which syllables to stress. The correct pronunciations of these words are GALL.i.*GAS.kins and UL.tra.CRE.pi.*DA.ri.an. How should you read this notation? There are 3 things to remember: ● We use periods to mark approximate syllable boundaries. ● We capitalize every stressed syllable.",
+  "corpus": {
+    "sourceLabel": "A Stress Test",
+    "targetLabel": "Translations (Scrambled)",
+    "sourceItems": [
+      {
+        "id": "s-1",
+        "text": "Start at the [left / right] edge of the word. [Skip / don’t skip] the syllable at that edge and"
+      },
+      {
+        "id": "s-2",
+        "text": "If the word is longer than one syllable and if step (1) made the word’s final syllable stressed,"
+      },
+      {
+        "id": "s-3",
+        "text": "Mapudungun, also known as Mapuche, is an Araucanian language spoken by approximately 250,000 na-"
+      },
+      {
+        "id": "s-4",
+        "text": "Maranungku is a dialect of Marranj, an Australian Aboriginal language spoken in Northern Australia."
+      },
+      {
+        "id": "s-5",
+        "text": "Weri is a Kunimaipa language spoken by approximately 14,000 native speakers in Papua New Guinea."
+      },
+      {
+        "id": "s-6",
+        "text": "Mansi is a Uralic language spoken by about 1000 speakers, most of whom are situated around Russia’s"
+      },
+      {
+        "id": "s-7",
+        "text": "Warao is spoken by approximately 33,000 native speakers in Venezuela, Suriname, and Guyana. It is a"
+      },
+      {
+        "id": "s-8",
+        "text": "Comalapa Kaqchikel is a variety of Kaqchikel, a Quichean language of the Mayan family spoken by about"
+      }
+    ],
+    "targetItems": [
+      {
+        "id": "t-1",
+        "label": "Q",
+        "text": "A Stress Test (1/5) [10 points]"
+      },
+      {
+        "id": "t-2",
+        "label": "Q",
+        "text": "A Stress Test (2/5)"
+      },
+      {
+        "id": "t-3",
+        "label": "Q",
+        "text": "A Stress Test (3/5)"
+      },
+      {
+        "id": "t-4",
+        "label": "Q",
+        "text": "A Stress Test (4/5)"
+      },
+      {
+        "id": "t-5",
+        "label": "Q",
+        "text": "A Stress Test (5/5)"
+      }
+    ]
+  },
+  "tasks": [
+    {
+      "id": "t1",
+      "label": "1",
+      "prompt": "Solve the tasks in the Official Problem PDF and record your rules and translations here."
+    }
+  ],
+  "pdf_url": "https://olimpicos.net/files/naclo/NACLO_2021_2_Q17.pdf",
+  "solution_pdf_url": "https://olimpicos.net/files/naclo/NACLO_2021_2_S17.pdf"
+}

@@ -1,0 +1,148 @@
+{
+  "id": "aplo-2020-4-tubatulabal",
+  "title": "Tübatulabal",
+  "olympiad": "APLO",
+  "year": 2020,
+  "language": "Tübatulabal",
+  "type": "rosetta",
+  "difficulty": "Advanced",
+  "source_url": "https://olimpicos.net/aplo/#2020",
+  "round": "Problems",
+  "problem_number": "4",
+  "intro": "Problem 4 (20 points). Here are some words in Tübatulabal and their English translations. The marks ́ and ̀ on a vowel denote primary and secondary stresses respectively, on the syllable containing that vowel.\n\nBelow are other words in Tübatulabal with all twenty-four (24) stress marks removed. Place the missing stress marks on (9–17), making sure to place primary and secondary stresses correctly. △ Tübatulabal people. It is now extinct. č, ŋ, š, z̨, ž̨ and ʔ are consonants. ɨ is a vowel. ː denotes a long vowel. A willow blind is a piece of equipment used for bird-hunting. —Rujul Gandhi, Shardul Chiplunkar",
+  "corpus": {
+    "sourceLabel": "Tübatulabal",
+    "targetLabel": "English / Gloss",
+    "entries": [
+      {
+        "id": "r-1",
+        "source": "ʔaʔàːz̨owáːl",
+        "target": "the shamans"
+      },
+      {
+        "id": "r-2",
+        "source": "2.",
+        "target": "̀"
+      },
+      {
+        "id": "r-3",
+        "source": "nɨxnanáːk",
+        "target": "in the company of"
+      },
+      {
+        "id": "r-4",
+        "source": "pàŋhamát",
+        "target": "the willow blind"
+      },
+      {
+        "id": "r-5",
+        "source": "4.",
+        "target": "̀"
+      },
+      {
+        "id": "r-6",
+        "source": "tabiːtlaláh",
+        "target": "(a type of singing bird)"
+      },
+      {
+        "id": "r-7",
+        "source": "5.",
+        "target": "̀"
+      },
+      {
+        "id": "r-8",
+        "source": "ʔɨndɨnàːwaí",
+        "target": "to buy"
+      },
+      {
+        "id": "r-9",
+        "source": "6.",
+        "target": "́"
+      },
+      {
+        "id": "r-10",
+        "source": "haliːl",
+        "target": "Sunday"
+      },
+      {
+        "id": "r-11",
+        "source": "7.",
+        "target": "́"
+      },
+      {
+        "id": "r-12",
+        "source": "wàhcipɨːl",
+        "target": "the mocassin"
+      },
+      {
+        "id": "r-13",
+        "source": "8.",
+        "target": "́"
+      },
+      {
+        "id": "r-14",
+        "source": "naŋgàwiliʔ",
+        "target": "at the earrings"
+      },
+      {
+        "id": "r-15",
+        "source": "ʔamaŋatal",
+        "target": "anyone"
+      },
+      {
+        "id": "r-16",
+        "source": "ʔaːhaːiž̨iːbiʔ",
+        "target": "to chew cud"
+      },
+      {
+        "id": "r-17",
+        "source": "naːbunz̨iya",
+        "target": "eight"
+      },
+      {
+        "id": "r-18",
+        "source": "piːʔišt",
+        "target": "berry"
+      },
+      {
+        "id": "r-19",
+        "source": "wohomboːl",
+        "target": "the bull pine"
+      },
+      {
+        "id": "r-20",
+        "source": "naːwidami",
+        "target": "in the middle"
+      },
+      {
+        "id": "r-21",
+        "source": "nɨmbuŋgul",
+        "target": "the poor man"
+      },
+      {
+        "id": "r-22",
+        "source": "caːyaːu",
+        "target": "to yell"
+      },
+      {
+        "id": "r-23",
+        "source": "ʔalalalibič",
+        "target": "thin"
+      },
+      {
+        "id": "r-24",
+        "source": "!",
+        "target": "Tübatulabal was a Uto-Aztecan language spoken in Kern County, California, USA by the"
+      }
+    ]
+  },
+  "tasks": [
+    {
+      "id": "t1",
+      "label": "1",
+      "prompt": "Solve the tasks in the Official Problem PDF and record your rules and translations here."
+    }
+  ],
+  "pdf_url": "https://olimpicos.net/files/aplo/APLO_2020_Q4.pdf",
+  "solution_pdf_url": "https://olimpicos.net/files/aplo/APLO_2020_S4.pdf"
+}

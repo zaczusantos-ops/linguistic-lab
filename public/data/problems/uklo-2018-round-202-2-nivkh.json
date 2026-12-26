@@ -1,0 +1,88 @@
+{
+  "id": "uklo-2018-round-202-2-nivkh",
+  "title": "Nivkh",
+  "olympiad": "UKLO",
+  "year": 2018,
+  "language": "Nivkh",
+  "type": "rosetta",
+  "difficulty": "Intermediate",
+  "source_url": "https://olimpicos.net/uklo/#2018",
+  "round": "Problems",
+  "problem_number": "2",
+  "intro": "The UK Linguistics Olympiad 2018 Round 2 Problem 2 Nivkh Nivkh (also known as Gilyak) is a language (apparently unrelated to any other language) spoken by approximately 1,000 people in Outer Manchuria. In the following problem, someone called Balda (a male Nivkh name) needs supplies quickly because he must leave for a long journey immediately, where he must accomplish many quests. If he doesn’t have all of these items, he will not be able to complete the quests he has been assigned. Figure out how to say what Balda is asking for so that he can get going in time! Note that p', t', and k' are single sounds in Nivkh.\n\nHere are some Nivkh statements and (in a different order) their English translations, followed by some further Nivkh nouns.\n\nThe UK Linguistics Olympiad 2018 Q.2.1. Match the Nivkh statements 1-23 to their English translations A-W.\n\nQ.2.2. Translate the following into English:",
+  "corpus": {
+    "sourceLabel": "Nivkh",
+    "targetLabel": "English / Gloss",
+    "entries": [
+      {
+        "id": "r-1",
+        "source": "a.",
+        "target": "ñi ţpilamuxekiḑ"
+      },
+      {
+        "id": "r-2",
+        "source": "b.",
+        "target": "ñi hәzɣәfk’ekiḑ"
+      },
+      {
+        "id": "r-3",
+        "source": "c.",
+        "target": "ñi tәfləŋgxekiḑ"
+      },
+      {
+        "id": "r-4",
+        "source": "d.",
+        "target": "ñi p’eţusk’ekiḑ"
+      },
+      {
+        "id": "r-5",
+        "source": "e.",
+        "target": "ñi ahaqxekiḑ"
+      },
+      {
+        "id": "r-6",
+        "source": "a.",
+        "target": "I need your big track."
+      },
+      {
+        "id": "r-7",
+        "source": "b.",
+        "target": "I need my knife."
+      },
+      {
+        "id": "r-8",
+        "source": "c.",
+        "target": "I need that cap over there."
+      },
+      {
+        "id": "r-9",
+        "source": "d.",
+        "target": "I need your hare."
+      },
+      {
+        "id": "r-10",
+        "source": "e.",
+        "target": "I need my nail."
+      },
+      {
+        "id": "r-11",
+        "source": "c.",
+        "target": "d."
+      },
+      {
+        "id": "r-12",
+        "source": "c.",
+        "target": "d."
+      }
+    ]
+  },
+  "tasks": [
+    {
+      "id": "t1",
+      "label": "1",
+      "prompt": "Solve the tasks in the Official Problem PDF and record your rules and translations here."
+    }
+  ],
+  "pdf_url": "https://olimpicos.net/files/uklo/UKLO_2018_2_Q2.pdf",
+  "solution_pdf_url": "https://olimpicos.net/files/uklo/UKLO_2018_2_S2.pdf"
+}

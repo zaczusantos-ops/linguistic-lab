@@ -1,0 +1,78 @@
+{
+  "id": "naclo-2008-round-202-6-fakepapershelfmaker",
+  "title": "Fakepapershelfmaker",
+  "olympiad": "NACLO",
+  "year": 2008,
+  "language": "Fakepapershelfmaker",
+  "type": "rosetta",
+  "difficulty": "Intermediate",
+  "source_url": "https://olimpicos.net/naclo/#2008",
+  "round": "Problems",
+  "problem_number": "6",
+  "intro": "( 10 points ) In English, we can combine two nouns to get a compound noun, such as in ‘mailbox’ or ‘sandcastle’. We can do this in Japanese as well, but just sticking the two words together isn’t enough. Instead, the words themselves undergo predictable changes: ike                 hana                 asa                   kiri               hoshi                   sora ‘arrange’             ‘flower’         ‘morning’               ‘fog’                 ‘star’                  ‘sky’ Compound words can then be compounded again, creating compounds with three or more members. Study the diagrams below carefully. You’ll notice that the order in which the com- pound is built affects both the meaning and the final form of the word. nuri                 hashi               hako                nuri                  hashi                   hako ‘lacquered’        ‘chopsticks’             ‘box’           ‘lacquered’           ‘chopsticks’                ‘box’ F1. The following is a list of several Japanese words with their English meanings. Use this",
+  "corpus": {
+    "sourceLabel": "Fakepapershelfmaker",
+    "targetLabel": "English / Gloss",
+    "entries": [
+      {
+        "id": "r-1",
+        "source": "YOUR NAME:",
+        "target": "REGISTRATION #:"
+      },
+      {
+        "id": "r-2",
+        "source": "nurihashibako",
+        "target": "nuribashibako"
+      },
+      {
+        "id": "r-3",
+        "source": "‘lacquered box for chopsticks’",
+        "target": "‘box for lacquered chopsticks’"
+      },
+      {
+        "id": "r-4",
+        "source": "hashibako",
+        "target": "nuribashi"
+      },
+      {
+        "id": "r-5",
+        "source": "‘box for chopsticks’",
+        "target": "‘lacquered chopsticks’"
+      },
+      {
+        "id": "r-6",
+        "source": "YOUR NAME:",
+        "target": "REGISTRATION #:"
+      },
+      {
+        "id": "r-7",
+        "source": "____ (1) a fake (fraudulent) shelf-maker made of paper",
+        "target": "(A) nisegamidanadzukuri"
+      },
+      {
+        "id": "r-8",
+        "source": "____ (2) a maker of fake shelves for paper",
+        "target": "(B) nisekamitanadzukuri"
+      },
+      {
+        "id": "r-9",
+        "source": "____ (3) a fake (fraudulent) maker of shelves for paper",
+        "target": "(C) nisegamitanadzukuri"
+      },
+      {
+        "id": "r-10",
+        "source": "____ (4) a shelf-maker made of fake paper",
+        "target": "(D) nisekamidanadzukuri"
+      }
+    ]
+  },
+  "tasks": [
+    {
+      "id": "t1",
+      "label": "1",
+      "prompt": "Solve the tasks in the Official Problem PDF and record your rules and translations here."
+    }
+  ],
+  "pdf_url": "https://olimpicos.net/files/naclo/NACLO_2008_2_Q6.pdf",
+  "solution_pdf_url": "https://olimpicos.net/files/naclo/NACLO_2008_2_S6.pdf"
+}

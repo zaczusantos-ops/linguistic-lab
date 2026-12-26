@@ -1,0 +1,60 @@
+{
+  "id": "plo-2024-1-jowulu",
+  "title": "Jowulu",
+  "olympiad": "PLO",
+  "year": 2024,
+  "language": "Jowulu",
+  "type": "numerals",
+  "difficulty": "Advanced",
+  "source_url": "https://olimpicos.net/plo/#2024",
+  "round": "Senior",
+  "problem_number": "1",
+  "intro": "Here are some arithmetic equations in Jowulu1 . All numbers are less than 200. fuulitḛen̰ a = fuuli ta̰abʒei",
+  "corpus": {
+    "kind": "equations",
+    "entries": [
+      {
+        "id": "n-1",
+        "expression": "fulpʊn × fulpʊn = yaa bʒei vapʃire"
+      },
+      {
+        "id": "n-2",
+        "expression": "tḛmpʊn × fuuli = bvʊnfulpʊn"
+      },
+      {
+        "id": "n-3",
+        "expression": "bvʊnfulpʊn + bʒei = kɔn vatḛe ̰"
+      },
+      {
+        "id": "n-4",
+        "expression": "bʒei × fuuli = tontḛe ̰"
+      },
+      {
+        "id": "n-5",
+        "expression": "pʃire + pʃire = fulpʊn"
+      },
+      {
+        "id": "n-6",
+        "expression": "bvʊntḛe ̰ × tḛmpʊn = yaa pʃire vabvʊntḛmpʊn"
+      }
+    ]
+  },
+  "tasks": [
+    {
+      "id": "t1",
+      "label": "1",
+      "prompt": "Assignment 1: (8 marks) Rewrite the equations above with regular (Hindu-Arabic) numerals (like “1 + 1 = 2”). Assignment 2: (6 marks) Write in Jowulu: (a) 78; (b) 185; (c) 25. Assignment 3: (3 marks) Write with regular (Hindu-Arabic) numerals:"
+    },
+    {
+      "id": "t2",
+      "label": "a",
+      "prompt": "yaa tontḛe ̰ vabvʊntḛmpʊn"
+    },
+    {
+      "id": "t3",
+      "label": "b",
+      "prompt": "yaa pʃire vata̰a̰ – Animikha Dutta Dhar Problem 2: GaeilGo Doesn’t Go                                                            (20 marks) Everybody and everything in Ireland warmly welcomes visitors. Well, almost everything, as Aalok finds out when he decides to visit; it seems impossible to figure out the pronunciation of Gaeilge2 words from their spelling! Aalok turns to his trusty pronunciation app called “GaeilGo” for help."
+    }
+  ],
+  "pdf_url": "https://olimpicos.net/files/plo/PLO_2024_Q1.pdf"
+}

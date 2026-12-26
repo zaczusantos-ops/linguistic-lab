@@ -1,0 +1,123 @@
+{
+  "id": "hklo-2025-4-classical-tibetan",
+  "title": "Classical Tibetan",
+  "olympiad": "HKLO",
+  "year": 2025,
+  "language": "Classical Tibetan",
+  "type": "rosetta",
+  "difficulty": "Intermediate",
+  "source_url": "https://olimpicos.net/hklo/#2025",
+  "round": "Problems",
+  "problem_number": "4",
+  "intro": "English translations:",
+  "corpus": {
+    "sourceLabel": "Classical Tibetan",
+    "targetLabel": "English / Gloss",
+    "entries": [
+      {
+        "id": "r-1",
+        "source": "Problem 4 (25 points).",
+        "target": "Here are some Classical Tibetan verb forms and all of their possible"
+      },
+      {
+        "id": "r-2",
+        "source": "sos",
+        "target": "feed!"
+      },
+      {
+        "id": "r-3",
+        "source": "dkrol",
+        "target": "will play"
+      },
+      {
+        "id": "r-4",
+        "source": "byon",
+        "target": "travelled, will travel, travel!"
+      },
+      {
+        "id": "r-5",
+        "source": "phud",
+        "target": "pulled off, pull off!"
+      },
+      {
+        "id": "r-6",
+        "source": "bza",
+        "target": "will eat"
+      },
+      {
+        "id": "r-7",
+        "source": "khol",
+        "target": "use as a servant!, spin!"
+      },
+      {
+        "id": "r-8",
+        "source": "dbrad",
+        "target": "will scratch"
+      },
+      {
+        "id": "r-9",
+        "source": "gtad",
+        "target": "will lean on"
+      },
+      {
+        "id": "r-10",
+        "source": "mñan",
+        "target": "listened, will listen"
+      },
+      {
+        "id": "r-11",
+        "source": "bkru",
+        "target": "will bathe"
+      },
+      {
+        "id": "r-12",
+        "source": "phral",
+        "target": "separated"
+      },
+      {
+        "id": "r-13",
+        "source": "bsad",
+        "target": "killed"
+      },
+      {
+        "id": "r-14",
+        "source": "bkal",
+        "target": "spun, will spin"
+      }
+    ]
+  },
+  "tasks": [
+    {
+      "id": "t1",
+      "label": "a",
+      "prompt": "Translate into English:"
+    },
+    {
+      "id": "t2",
+      "label": "1",
+      "prompt": "bkrol                    3. zos               5. gso                     7. phrol"
+    },
+    {
+      "id": "t3",
+      "label": "2",
+      "prompt": "btad                     4. dpud              6. ñon All forms only have one possible translation."
+    },
+    {
+      "id": "t4",
+      "label": "b",
+      "prompt": "Translate into Classical Tibetan:"
+    },
+    {
+      "id": "t5",
+      "label": "8",
+      "prompt": "used as a servant      10. will separate     12. bathe!                 14. scratch!"
+    },
+    {
+      "id": "t6",
+      "label": "9",
+      "prompt": "bathed                 11. will kill         13. lean on! △ !    Classical Tibetan, also known as Written Tibetan, is a Sino-Tibetan language of the Bodic branch. Since the 12th century, it has been the main literary language of Tibet and associated regions. Traditionally, Tibetan is written in the Tibetan script, but in this problem it has been transliterated into Latin script. ñ ≈ ny in canyon; an h after a consonant indicates aspiration."
+    }
+  ],
+  "pdf_url": "https://olimpicos.net/files/hklo/HKLO_2025_Q4.pdf",
+  "solution_pdf_url": "https://olimpicos.net/files/hklo/HKLO_2025_S4.pdf"
+}

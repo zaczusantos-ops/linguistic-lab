@@ -1,0 +1,168 @@
+{
+  "id": "naclo-2013-round-202-9-beja",
+  "title": "Beja",
+  "olympiad": "NACLO",
+  "year": 2013,
+  "language": "Beja",
+  "type": "rosetta",
+  "difficulty": "Intermediate",
+  "source_url": "https://olimpicos.net/naclo/#2013",
+  "round": "Problems",
+  "problem_number": "9",
+  "intro": "‘Beja’ is the Arabic name for the language which calls itself ‘ti bedawye’, the unwritten language of a group of mainly nomadic tribes that have probably occupied the north-east corner of the Sudan (between the Nile and the Red Sea) for thousands of years. It is classified as an ‘Afro-Asiatic’ language, which means that it is distant- ly related to Arabic, Hebrew, and Ancient Egyptian. In the following examples, ’ stands for a glottal stop (the middle sound in the word “uh-oh”). Translate: Translate: I11. Explain your answers. ________________________________________________________________________________ ________________________________________________________________________________ ________________________________________________________________________________ ________________________________________________________________________________",
+  "corpus": {
+    "sourceLabel": "Beja",
+    "targetLabel": "English / Gloss",
+    "entries": [
+      {
+        "id": "r-1",
+        "source": "YOUR NAME:",
+        "target": "REGISTRATION #"
+      },
+      {
+        "id": "r-2",
+        "source": "a. ilaga diwiini",
+        "target": "The male calf is sleeping"
+      },
+      {
+        "id": "r-3",
+        "source": "b. doobaab rhitni",
+        "target": "She sees a bridegroom"
+      },
+      {
+        "id": "r-4",
+        "source": "c. gwibu",
+        "target": "It is a mouse"
+      },
+      {
+        "id": "r-5",
+        "source": "d. oomeek kiike",
+        "target": "He is not the donkey"
+      },
+      {
+        "id": "r-6",
+        "source": "e. tuukaam b’ata",
+        "target": "The female camel lay down"
+      },
+      {
+        "id": "r-7",
+        "source": "f. iragad winu",
+        "target": "The leg is big"
+      },
+      {
+        "id": "r-8",
+        "source": "g. tilaga wint kitte",
+        "target": "The female calf is not big"
+      },
+      {
+        "id": "r-9",
+        "source": "h. uutak tim’ari tamya",
+        "target": "The man ate the food"
+      },
+      {
+        "id": "r-10",
+        "source": "i. yooaab tidbil",
+        "target": "She collected some oxen"
+      },
+      {
+        "id": "r-11",
+        "source": "j. oofaar rhita",
+        "target": "She saw the flower"
+      },
+      {
+        "id": "r-12",
+        "source": "k. tidooba kadiwta",
+        "target": "The bride is not sleeping"
+      },
+      {
+        "id": "r-13",
+        "source": "l. uumeek b’iini",
+        "target": "The donkey is lying down"
+      },
+      {
+        "id": "r-14",
+        "source": "m. uuyaas ookaam danbiil",
+        "target": "The dog is collecting the camel"
+      },
+      {
+        "id": "r-15",
+        "source": "n. hataay tamaabu",
+        "target": "He has eaten a horse"
+      },
+      {
+        "id": "r-16",
+        "source": "o. ooyoo diblaab kiike",
+        "target": "He has not collected the ox."
+      },
+      {
+        "id": "r-17",
+        "source": "p. kil’oob kiidbil",
+        "target": "He is not collecting a shell"
+      },
+      {
+        "id": "r-18",
+        "source": "q. m’ariit tamtiniit kitte",
+        "target": "She cannot eat food"
+      },
+      {
+        "id": "r-19",
+        "source": "r. ootak kanriifu",
+        "target": "He can meet the man"
+      },
+      {
+        "id": "r-20",
+        "source": "s. yam kitdibil",
+        "target": "She is not collecting water"
+      },
+      {
+        "id": "r-21",
+        "source": "I1. uukaam ootak rhaabu.",
+        "target": "____________________________________________________"
+      },
+      {
+        "id": "r-22",
+        "source": "I2. faar katamya.",
+        "target": "____________________________________________________"
+      },
+      {
+        "id": "r-23",
+        "source": "I3. hataay tamtiniitu.",
+        "target": "____________________________________________________"
+      },
+      {
+        "id": "r-24",
+        "source": "I4. uutak yam danbiilu.",
+        "target": "____________________________________________________"
+      },
+      {
+        "id": "r-25",
+        "source": "I5. meek rhitniit kitte.",
+        "target": "____________________________________________________"
+      },
+      {
+        "id": "r-26",
+        "source": "YOUR NAME:",
+        "target": "REGISTRATION #"
+      },
+      {
+        "id": "r-27",
+        "source": "I8.",
+        "target": "The donkey has not eaten the flower. _______________________________________________"
+      },
+      {
+        "id": "r-28",
+        "source": "I10. The female dog cannot collect oxen.",
+        "target": "_______________________________________________"
+      }
+    ]
+  },
+  "tasks": [
+    {
+      "id": "t1",
+      "label": "1",
+      "prompt": "Solve the tasks in the Official Problem PDF and record your rules and translations here."
+    }
+  ],
+  "pdf_url": "https://olimpicos.net/files/naclo/NACLO_2013_2_Q9.pdf",
+  "solution_pdf_url": "https://olimpicos.net/files/naclo/NACLO_2013_2_S9.pdf"
+}

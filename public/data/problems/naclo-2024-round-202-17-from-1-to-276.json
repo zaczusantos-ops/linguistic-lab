@@ -1,0 +1,74 @@
+{
+  "id": "naclo-2024-round-202-17-from-1-to-276",
+  "title": "From 1 to 276",
+  "olympiad": "NACLO",
+  "year": 2024,
+  "language": "Jakaltek",
+  "type": "kibuzi",
+  "difficulty": "Intermediate",
+  "source_url": "https://olimpicos.net/naclo/#2024",
+  "round": "Problems",
+  "problem_number": "17",
+  "intro": "P3. The words marked with are missing their pronunciations entirely! Give the correct pronunciations. P4. Explain your observations about the way Kilivila words are pronounced.\n\nBelow are fifteen numbers from the Jakaltek language, spoken in Guatemala, with their equivalents in digits in random order. Q1. On your Answer Sheets, indicate the correct correspondences. Q2. Translate into digits: Q3. Give the Jakaltek for: Q4. Explain the structure of the Jakaltek numbering system. Make sure you record your answers in your Answer Sheets! Languages change over time in systematic ways. For example, Old English had many words beginning with the letter f followed by n, which in Modern English has become s. Thus, Old English fnesen became Modern",
+  "corpus": {
+    "sourceLabel": "Jakaltek",
+    "targetLabel": "Translations (Scrambled)",
+    "sourceItems": [
+      {
+        "id": "s-1",
+        "text": "Jakaltek"
+      },
+      {
+        "id": "s-2",
+        "text": "hunlahunhk’al"
+      },
+      {
+        "id": "s-3",
+        "text": "+Const: all English consonants"
+      },
+      {
+        "id": "s-4",
+        "text": "+Stop: p"
+      },
+      {
+        "id": "s-5",
+        "text": "d, k"
+      }
+    ],
+    "targetItems": [
+      {
+        "id": "t-1",
+        "label": "A",
+        "text": "Digits"
+      },
+      {
+        "id": "t-2",
+        "label": "B",
+        "text": "M. 220"
+      },
+      {
+        "id": "t-3",
+        "label": "C",
+        "text": "+Vow: all English vowels or sequences of vowels"
+      },
+      {
+        "id": "t-4",
+        "label": "D",
+        "text": "b, t"
+      },
+      {
+        "id": "t-5",
+        "label": "E",
+        "text": "g"
+      }
+    ]
+  },
+  "tasks": [
+    {
+      "id": "t1",
+      "label": "1",
+      "prompt": "Solve the tasks in the Official Problem PDF and record your rules and translations here."
+    }
+  ],
+  "pdf_url": "https://olimpicos.net/files/naclo/NACLO_2024_2_Q9-18.pdf"
+}

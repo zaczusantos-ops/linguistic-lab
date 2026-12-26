@@ -1,0 +1,98 @@
+{
+  "id": "naclo-2018-round-201-5-parties-in-palauan",
+  "title": "Parties in Palauan",
+  "olympiad": "NACLO",
+  "year": 2018,
+  "language": "Palauan",
+  "type": "rosetta",
+  "difficulty": "Intermediate",
+  "source_url": "https://olimpicos.net/naclo/#2018",
+  "round": "Problems",
+  "problem_number": "5",
+  "intro": "Palau is a country in the Pacific Ocean composed of eight islands and over 200 islets. In addition to English, the Austronesian language Palauan is an official language of Palau. Below are some noun phrases from the Palauan language, with their English translations: tęruich me a euid ęl sikang seventeen hours E1. Give the English for: a. telolem ęl sensei b. tęruich me a etiu ęl buil c. ongetęruich me a ongeru ęl buil d. ongeim ęl ureor E2. Give the Palauan for: a. eight days b. nineteen people",
+  "corpus": {
+    "sourceLabel": "Palauan",
+    "targetLabel": "English / Gloss",
+    "entries": [
+      {
+        "id": "r-1",
+        "source": "Palauan",
+        "target": "English"
+      },
+      {
+        "id": "r-2",
+        "source": "eru ęl buil",
+        "target": "two months"
+      },
+      {
+        "id": "r-3",
+        "source": "ede ęl sils",
+        "target": "three days"
+      },
+      {
+        "id": "r-4",
+        "source": "tede ęl chad",
+        "target": "three people"
+      },
+      {
+        "id": "r-5",
+        "source": "kllolem ęl malk",
+        "target": "six chickens"
+      },
+      {
+        "id": "r-6",
+        "source": "teim ęl sensei",
+        "target": "five teachers"
+      },
+      {
+        "id": "r-7",
+        "source": "eim ęl rak",
+        "target": "five years"
+      },
+      {
+        "id": "r-8",
+        "source": "etiu ęl klębęse",
+        "target": "nine nights"
+      },
+      {
+        "id": "r-9",
+        "source": "kltiu ęl hong",
+        "target": "nine books"
+      },
+      {
+        "id": "r-10",
+        "source": "kllolem ęl lius",
+        "target": "six coconuts"
+      },
+      {
+        "id": "r-11",
+        "source": "teai ęl ngalęk",
+        "target": "eight children"
+      },
+      {
+        "id": "r-12",
+        "source": "tęruich me a tede ęl buik",
+        "target": "thirteen boys"
+      },
+      {
+        "id": "r-13",
+        "source": "ongeru ęl buil",
+        "target": "February"
+      },
+      {
+        "id": "r-14",
+        "source": "ongede ęl ureor",
+        "target": "Wednesday"
+      }
+    ]
+  },
+  "tasks": [
+    {
+      "id": "t1",
+      "label": "1",
+      "prompt": "Solve the tasks in the Official Problem PDF and record your rules and translations here."
+    }
+  ],
+  "pdf_url": "https://olimpicos.net/files/naclo/NACLO_2018_1_Q5.pdf",
+  "solution_pdf_url": "https://olimpicos.net/files/naclo/NACLO_2018_1_S5.pdf"
+}

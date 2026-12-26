@@ -1,0 +1,103 @@
+{
+  "id": "plo-2016-6-epic-greek-poetry",
+  "title": "Epic Greek Poetry",
+  "olympiad": "PLO",
+  "year": 2016,
+  "language": "Epic Greek Poetry",
+  "type": "numerals",
+  "difficulty": "Intermediate",
+  "source_url": "https://olimpicos.net/plo/#2016",
+  "round": "Problems",
+  "problem_number": "6",
+  "intro": "Problem 6: Epic Greek Poetry (20 marks)\n\nThe Ancient Greeks were well-known for their love of mathematics, sciences, the arts and, of course, poetry. The great epics, the “Iliad” and the “Odyssey” were composed by Homer around 3000 years ago.\n\nAs with most Greek Poetry, Homer’s poems followed a rhythmic meter, so that each line contained syllables in a well-defined pattern. Homer’s epics, in particular, followed the Dactylic Hexameter, where each line of the poem contains 6 metrical ‘feet’. The first 5 ‘feet’ are identical, but the 6th ‘foot‘ is shorter than the rest.\n\nFor this problem, the translations of the words are not important. Tone is also not important. This problem requires you to analyze rhythmic meters and find a general pattern in the arrangement of syllables.\n\nEach of the following verses has been adapted from Homer’s “Odyssey” and follows the Dactylic Hexameter:\n\nândra moi ênnepe, Moûsa, po lûtropon, hôs mala pôlla plângthe, e peî Troli nês hiler ôn ptoli êthron e pêrse; pôllone d'ânthrope pôn iden âstela kaî nolon êgno, pôlla d'ho g'ên nopon tô pathen âlgela hôn kata thûmon ârnumen ôs luthen tê hipsuch ên makai nôston he taîron. âll' maloud' hôs heta roûs kaper rûsato, îemen ôs per; aûtomon gâr spheter êsin a tâsthali eîsin o lônto, nêpiloi, hoî kata boûs hipe îonos êeli oîo êsthilon; aûtar ho toîsin a pheîleto nôstimon êmar. tôn hamo thênge, the â, thuga têr Dios, eîpe kai hêmin. Zênos en î mega roîsin Olŷmpia hâthrokoi êsan. Laêrten he rôa, ton oûketi phâsi po lînde Pâllamas Âthena îe, ku rê Dikos, ôphra min aûton ôuth᾽a Hêrakel î okut᾽ Eûrytoi Oîchali êi, ôichet᾽, Ôdysse ôs mera gâthymou phaîdimon hyîon\n\nTo help you understand the syllable-structure of Homer’s Epics, here are ten more verses in Ancient Greek. These verses could not have been part of the “Odyssey” because they do not follow the Dactylic Hexameter.\n\nlabôntes de, ân dê kaì autoî amphoterô: Pelise men en eurychoroi Iaolkoi autar ho gymnothe rhakeon polymetis Odysseus, Hêliyos d'anôro ûse, li pôn peri kallêla limnên, âîpsâ d᾽ê mîos hêta rôisin pot rŷnas ê kêlsâ kéklyte nŷn, Ithakḗsioi, hótti: lygrón, hòn ek Trôlîes êpêteilâtô Pallâs Âthêne. Zeûs pater alloi mâkares theoî aiên…",
+  "corpus": {
+    "kind": "list",
+    "entries": [
+      {
+        "id": "n-1",
+        "expression": "Zeûs pater alloi mâkares theoî aiên eôntes,"
+      },
+      {
+        "id": "n-2",
+        "expression": "égreo, Pênelopêia, phîlon ku tekôs, ôphra min idêai"
+      },
+      {
+        "id": "n-3",
+        "expression": "hôs êphamen, hô êpeita Pôseidoni ânakti"
+      },
+      {
+        "id": "n-4",
+        "expression": "Assignment:"
+      },
+      {
+        "id": "n-5",
+        "expression": "Here are five more verses in Ancient Greek. Which of these verses could have been part of Homer’s"
+      },
+      {
+        "id": "n-6",
+        "expression": "Epics? In other words, which verses follow the Dactylic Hexameter?"
+      },
+      {
+        "id": "n-7",
+        "expression": "If a verse follows the Dactylic Hexameter, mark “Y” next to the corresponding verse number in your"
+      },
+      {
+        "id": "n-8",
+        "expression": "Answer Booklet. Otherwise, mark “N”."
+      },
+      {
+        "id": "n-9",
+        "expression": "a) ângeliên periphrô Pênelopêia,"
+      },
+      {
+        "id": "n-10",
+        "expression": "b) Têlemach᾽, oûketi kâla domôn apo têk᾽ alalēsai,"
+      },
+      {
+        "id": "n-11",
+        "expression": "c) hôs ephath᾽ Hêrmei pot, âll᾽ ophra Aîgisthoi hâthrokoi hêmin"
+      },
+      {
+        "id": "n-12",
+        "expression": "d) tôn d᾽emeîbet᾽ epeîta Gerêniôs hippôta Nêstor:"
+      },
+      {
+        "id": "n-13",
+        "expression": "e) oûte pôt᾽ ein agora dîch᾽ êbazomên oût᾽ eni boûle,"
+      },
+      {
+        "id": "n-14",
+        "expression": "Be sure to describe the structure of the Dactylic Hexameter in Homer’s Epics in your explanation."
+      },
+      {
+        "id": "n-15",
+        "expression": "1. A syllable is a unit of pronunciation uttered without interruption, loosely, a single sound. All"
+      },
+      {
+        "id": "n-16",
+        "expression": "words are made from at least one syllable. 2. A ‘foot’ is an arbitrary unit in poetry consisting of a"
+      },
+      {
+        "id": "n-17",
+        "expression": "definite pattern of syllables. 3. â, ê, î, ô, û and ŷ are specific vowels in Ancient Greek. h᾽, t᾽, d',"
+      },
+      {
+        "id": "n-18",
+        "expression": "g' and l' are specific consonants in Ancient Greek."
+      },
+      {
+        "id": "n-19",
+        "expression": "- Sesh Sadasivam"
+      }
+    ]
+  },
+  "tasks": [
+    {
+      "id": "t1",
+      "label": "1",
+      "prompt": "Solve the tasks in the Official Problem PDF and record your rules and translations here."
+    }
+  ],
+  "pdf_url": "https://olimpicos.net/files/plo/PLO_2016_Q6.pdf",
+  "solution_pdf_url": "https://olimpicos.net/files/plo/PLO_2016_S6.pdf"
+}

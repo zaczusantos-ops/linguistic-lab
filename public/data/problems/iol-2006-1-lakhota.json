@@ -1,0 +1,138 @@
+{
+  "id": "iol-2006-1-lakhota",
+  "title": "Lakhota",
+  "olympiad": "IOL",
+  "year": 2006,
+  "language": "Lakhota",
+  "type": "rosetta",
+  "difficulty": "Olympiad",
+  "source_url": "https://olimpicos.net/iol/#2006",
+  "round": "Individual Contest",
+  "problem_number": "1",
+  "intro": "low rating unless accompanied by an explanation. Problem №1 (20 marks) Below you see romanised sentences in the Lakhota1 language and their English translations:",
+  "corpus": {
+    "sourceLabel": "Lakhota",
+    "targetLabel": "English / Gloss",
+    "entries": [
+      {
+        "id": "r-1",
+        "source": "1. lakhota ki wičhakte",
+        "target": "The Indian killed them."
+      },
+      {
+        "id": "r-2",
+        "source": "2. matho ki wakte",
+        "target": "I killed the bear."
+      },
+      {
+        "id": "r-3",
+        "source": "3. lakhota ki mačho",
+        "target": "The Indian called me."
+      },
+      {
+        "id": "r-4",
+        "source": "4. tuwa ničho he",
+        "target": "Who called you?"
+      },
+      {
+        "id": "r-5",
+        "source": "5. wičhaša ki tuwa kte",
+        "target": "The person killed someone."
+      },
+      {
+        "id": "r-6",
+        "source": "6. tuwa hi he",
+        "target": "Who came?"
+      },
+      {
+        "id": "r-7",
+        "source": "7. matho ki wičhačho",
+        "target": "He called the bears."
+      },
+      {
+        "id": "r-8",
+        "source": "8. yahi čha hi",
+        "target": "You came, and he came."
+      },
+      {
+        "id": "r-9",
+        "source": "9. matho ki hipi ną lakhota ki čhopi",
+        "target": "The bears came and called the Indian."
+      },
+      {
+        "id": "r-10",
+        "source": "10. yahi čha hokšila ki nikte",
+        "target": "You came, and the boy killed you."
+      },
+      {
+        "id": "r-11",
+        "source": "11. lakhota ki wačho ną hokšila ki wakte",
+        "target": "I called the Indian and killed the boy."
+      },
+      {
+        "id": "r-12",
+        "source": "12. hokšila ki wakte čha tuwa lakhota ki",
+        "target": "I killed the boy, and someone called the"
+      },
+      {
+        "id": "r-13",
+        "source": "wičhačho",
+        "target": "Indians."
+      },
+      {
+        "id": "r-14",
+        "source": "13. lakhota ki hipi čha mayačho",
+        "target": "The Indians came, and you called me."
+      }
+    ]
+  },
+  "tasks": [
+    {
+      "id": "t1",
+      "label": "1",
+      "prompt": "Assignment 1. Translate into English:"
+    },
+    {
+      "id": "t2",
+      "label": "1",
+      "prompt": "wahi čha lakhota ki matho ki wičhačhopi"
+    },
+    {
+      "id": "t3",
+      "label": "2",
+      "prompt": "wičhaša ki nikte ną mačho"
+    },
+    {
+      "id": "t4",
+      "label": "3",
+      "prompt": "wičhaša ki nikte čha mačho"
+    },
+    {
+      "id": "t5",
+      "label": "4",
+      "prompt": "nikte Assignment 2. Translate into English in all possible ways: tuwa kte he Assignment 3. Translate into Lakhota:"
+    },
+    {
+      "id": "t6",
+      "label": "1",
+      "prompt": "The Indians killed the boy, and the bear came."
+    },
+    {
+      "id": "t7",
+      "label": "2",
+      "prompt": "You came and killed the Indian."
+    },
+    {
+      "id": "t8",
+      "label": "3",
+      "prompt": "Whom did I call?"
+    },
+    {
+      "id": "t9",
+      "label": "4",
+      "prompt": "The people came, and someone killed them. Note. š, č, h, y, w, ą are specific sounds of the Lakhota language. Pyotr Arkadiev 1 The Lakhota (Dakota) language is of the Sioux family.   It is spoken by 6000 people in the Midwest of the USA. Fourth International Olympiad in Linguistics. Problems for the Individual Contest                                 2 Problem №2 (20 marks) The plural of Catalan2 nouns is usually formed by adding the ending -s. But if the noun ends in one"
+    }
+  ],
+  "pdf_url": "https://olimpicos.net/files/iol/IOL_2006_Q1-5.pdf",
+  "solution_pdf_url": "https://olimpicos.net/files/iol/IOL_2006_S1-5.pdf"
+}

@@ -1,0 +1,43 @@
+{
+  "id": "plo-2014-9-encoding-trees",
+  "title": "Encoding Trees",
+  "olympiad": "PLO",
+  "year": 2014,
+  "language": "Encoding Trees",
+  "type": "rosetta",
+  "difficulty": "Advanced",
+  "source_url": "https://olimpicos.net/plo/#2014",
+  "round": "Senior",
+  "problem_number": "9",
+  "intro": "Problem #6: Encoding Trees (20 marks) Linguistic structures, such as grammatical relations between words in a sentence, are often represented as a Tree. For example, the following parse or phrase-structure trees represent two different interpretations of the same sentence.\n\nThe above trees are known as strictly binary trees because at every branching point of the tree, there are exactly two branches – a left and a right one. Since drawing a tree takes more space and time, trees are often encoded as strings. According to one such encoding scheme for binary trees, the above trees are represented as: Tree-A: I 3 shot 1 an 0 elephant 2 in 1 my 0 pajama Tree-B: I 4 shot 3 an 0 elephant 2 in 1 my 0 pajama For this encoding scheme, every distinct binary tree has a unique string representation and for every",
+  "corpus": {
+    "sourceLabel": "Encoding Trees",
+    "targetLabel": "English / Notes",
+    "entries": [
+      {
+        "id": "r-1",
+        "source": "Tree-A                                              Tree-B",
+        "target": ""
+      },
+      {
+        "id": "r-2",
+        "source": "distinct valid string representation (like the two examples above), one can also uniquely construct a",
+        "target": ""
+      },
+      {
+        "id": "r-3",
+        "source": "binary tree. Your task is to figure out this encoding scheme and prove certain facts about it.",
+        "target": ""
+      }
+    ]
+  },
+  "tasks": [
+    {
+      "id": "t1",
+      "label": "1",
+      "prompt": "Assignment 1: Shown below are two phrase-structure trees, Tree-C and Tree-D for two different interpretations of a sentence. Write down the string encodings for Tree-C and Tree-D. Explain your assumptions. Tree-C                                         Tree-D Assignment 2: Construct the trees corresponding to the following encoded representations (words have been replaced by letters): a 0 b 3 c 0 d 1 e 2 f 0 g        a0b1c2d3e4f"
+    }
+  ],
+  "pdf_url": "https://olimpicos.net/files/plo/PLO_2014_Q9.pdf",
+  "solution_pdf_url": "https://olimpicos.net/files/plo/PLO_2014_S9.pdf"
+}

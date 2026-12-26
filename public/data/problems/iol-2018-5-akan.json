@@ -1,0 +1,68 @@
+{
+  "id": "iol-2018-5-akan",
+  "title": "Akan",
+  "olympiad": "IOL",
+  "year": 2018,
+  "language": "Akan",
+  "type": "rosetta",
+  "difficulty": "Olympiad",
+  "source_url": "https://olimpicos.net/iol/#2018",
+  "round": "Individual Contest",
+  "problem_number": "5",
+  "intro": "Problem 5 (20 points). Below three Akan men who belong to one family introduce them- selves and some members of their family (see the family tree):\n\nKunto. Yɛfrɛ me nuanom Awotwi ne Nsia. Yɛfrɛ me wɔfaase Berko. Dubaku ne Kunto. Yɛfrɛ me sewaabanom Yaw ne Ama ne Kobina. Yaw ne Ama. Yɛfrɛ me wɔfa Ofori. Yɛfrɛ me yere Efua. △         ⃝          ⃝             △          △     ⃝            ⃝ = woman = marriage = siblings ⃝       △ △ ⃝ △ ⃝                                 ⃝     △                = son/daughter (a) Supply the family tree with names. (b) Here are some more statements by two other men from this family:",
+  "corpus": {
+    "sourceLabel": "Akan",
+    "targetLabel": "English / Gloss",
+    "entries": [
+      {
+        "id": "r-1",
+        "source": "✗",
+        "target": "✔"
+      },
+      {
+        "id": "r-2",
+        "source": "✗",
+        "target": "✔"
+      },
+      {
+        "id": "r-3",
+        "source": "Awotwi",
+        "target": "△ = man"
+      },
+      {
+        "id": "r-4",
+        "source": "Awotwi. Yɛfrɛ me",
+        "target": "Ofori. Yɛfrɛ me"
+      },
+      {
+        "id": "r-5",
+        "source": "Esi ne",
+        "target": "."
+      },
+      {
+        "id": "r-6",
+        "source": "Yɛfrɛ me",
+        "target": "Berko."
+      },
+      {
+        "id": "r-7",
+        "source": "Yaw ne",
+        "target": ". Yɛfrɛ me"
+      },
+      {
+        "id": "r-8",
+        "source": "Kunto ne",
+        "target": "."
+      }
+    ]
+  },
+  "tasks": [
+    {
+      "id": "t1",
+      "label": "1",
+      "prompt": "Fill in the gaps. (Some gaps contain more than one word.) ! △    Akan belongs to the Kwa group of the Atlantic-Congo family. It is spoken by approx. 8,000,000 people in Ghana.                                            —Ksenia Gilyarova Editors: Samuel Ahmed, Bozhidar Bozhanov, Qitong Cao, Ivan Derzhanski (technical editor), Hugh Dobbs, Dmitry Gerasimov, Ksenia Gilyarova, Stanislav Gurevich, Gabrijela Hladnik, Boris Iomdin, Tsuyoshi Kobayashi,"
+    }
+  ],
+  "pdf_url": "https://olimpicos.net/files/iol/IOL_2018_Q1-5.pdf",
+  "solution_pdf_url": "https://olimpicos.net/files/iol/IOL_2018_S1-5.pdf"
+}

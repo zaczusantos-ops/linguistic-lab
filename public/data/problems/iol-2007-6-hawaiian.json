@@ -1,0 +1,188 @@
+{
+  "id": "iol-2007-6-hawaiian",
+  "title": "Hawaiian",
+  "olympiad": "IOL",
+  "year": 2007,
+  "language": "Hawaiian",
+  "type": "rosetta",
+  "difficulty": "Olympiad",
+  "source_url": "https://olimpicos.net/iol/#2007",
+  "round": "Team Contest",
+  "problem_number": "6",
+  "intro": "and Applied Linguistics Russia, St Petersburg, 31 July–4 August 2007 Team Contest\n\nPresented below is the genealogical tree of one Hawaiian family. Also available is some information in the Hawaiian1 language concerning kinship relations of some members of this family (designated by numbers 1–11) in the following format: first the name of some other member of the family is given, and then it is stated in what relation s/he stands to the family member designated by the corresponding number. Finally, translations of five Hawaiian words are also provided.\n\n1 The Hawaiian language belongs to the Austronesian language family. It is spoken by about 2000 people in the American state\n\nof Hawaii.",
+  "corpus": {
+    "sourceLabel": "Hawaiian",
+    "targetLabel": "English / Gloss",
+    "entries": [
+      {
+        "id": "r-1",
+        "source": "1.",
+        "target": "6."
+      },
+      {
+        "id": "r-2",
+        "source": "Akamu, kupuna kāne kualua.",
+        "target": "Mihil, kupuna wahine kuakāhi."
+      },
+      {
+        "id": "r-3",
+        "source": "Elta, makuakāne hanauna.",
+        "target": "Halia, makuahine hanauna."
+      },
+      {
+        "id": "r-4",
+        "source": "Mano, hūnōna kāne.",
+        "target": "Kimo, makuakāne."
+      },
+      {
+        "id": "r-5",
+        "source": "Loni, makuahine.",
+        "target": "Akamu, kupuna kāne."
+      },
+      {
+        "id": "r-6",
+        "source": "2.",
+        "target": "7."
+      },
+      {
+        "id": "r-7",
+        "source": "Mihil, kupuna wahine kualua.",
+        "target": "Kani, mo`opuna wahine."
+      },
+      {
+        "id": "r-8",
+        "source": "Nani, wahine.",
+        "target": "Elta, kāne."
+      },
+      {
+        "id": "r-9",
+        "source": "Halia, kupuna wahine.",
+        "target": "8."
+      },
+      {
+        "id": "r-10",
+        "source": "Kalena, makuahine.",
+        "target": "Kalena, makuahine."
+      },
+      {
+        "id": "r-11",
+        "source": "Alika, hūnōna kāne.",
+        "target": "Abia, keikikāne."
+      },
+      {
+        "id": "r-12",
+        "source": "Etana, makuakāne.",
+        "target": "Etana, makuakāne kōlea."
+      },
+      {
+        "id": "r-13",
+        "source": "3.",
+        "target": "9."
+      },
+      {
+        "id": "r-14",
+        "source": "Nani, hūnōna wahine.",
+        "target": "Malia, mo`opuna wahine kuakolu."
+      },
+      {
+        "id": "r-15",
+        "source": "Kai, mo`opuna kāne kualua.",
+        "target": "Mihil, makuahūnōai wahine."
+      },
+      {
+        "id": "r-16",
+        "source": "Kalena, wahine.",
+        "target": "Akamu, kāne."
+      },
+      {
+        "id": "r-17",
+        "source": "Kani, mo`opuna wahine kuakāhi.",
+        "target": "Etana, mo`opuna kāne."
+      },
+      {
+        "id": "r-18",
+        "source": "Akela, keikikāne.",
+        "target": "Kani, mo`opuna wahine kuakolu."
+      },
+      {
+        "id": "r-19",
+        "source": "4.",
+        "target": "10."
+      },
+      {
+        "id": "r-20",
+        "source": "Nani, makuahūnōai wahine.",
+        "target": "Mano, kāne."
+      },
+      {
+        "id": "r-21",
+        "source": "Elta, makuahūnōai kāne.",
+        "target": "Keoki, makuakāne."
+      },
+      {
+        "id": "r-22",
+        "source": "Ola, wahine.",
+        "target": "Akamu, kupuna kāne kuakolu."
+      },
+      {
+        "id": "r-23",
+        "source": "5.",
+        "target": "Etana, kupuna kāne kuakāhi."
+      },
+      {
+        "id": "r-24",
+        "source": "Etana, keikikāne hanauna.",
+        "target": "11."
+      },
+      {
+        "id": "r-25",
+        "source": "Lola, makuahine kōlea.",
+        "target": "Abia, mo`opuna kāne."
+      },
+      {
+        "id": "r-26",
+        "source": "Akamu, makuakāne.",
+        "target": "Makani, keikikāne."
+      },
+      {
+        "id": "r-27",
+        "source": "kupuna",
+        "target": "source"
+      },
+      {
+        "id": "r-28",
+        "source": "wahine",
+        "target": "woman"
+      },
+      {
+        "id": "r-29",
+        "source": "`ekāhi",
+        "target": "one"
+      },
+      {
+        "id": "r-30",
+        "source": "`elua",
+        "target": "two"
+      },
+      {
+        "id": "r-31",
+        "source": "`ekolu",
+        "target": "three"
+      },
+      {
+        "id": "r-32",
+        "source": "§2.",
+        "target": "Write down the names of the eleven family members designated by numbers."
+      }
+    ]
+  },
+  "tasks": [
+    {
+      "id": "t1",
+      "label": "1",
+      "prompt": "Solve the tasks in the Official Problem PDF and record your rules and translations here."
+    }
+  ],
+  "pdf_url": "https://olimpicos.net/files/iol/IOL_2007_Q6.pdf",
+  "solution_pdf_url": "https://olimpicos.net/files/iol/IOL_2007_S6.pdf"
+}

@@ -1,0 +1,130 @@
+{
+  "id": "uklo-2021-round-202-2-hawu-and-dhao",
+  "title": "Hawu and Dhao",
+  "olympiad": "UKLO",
+  "year": 2021,
+  "language": "Hawu",
+  "type": "phonology",
+  "difficulty": "Intermediate",
+  "source_url": "https://olimpicos.net/uklo/#2021",
+  "round": "Problems",
+  "problem_number": "2",
+  "intro": "Your name:\n\nThe UK Linguistics Olympiad 2021 Round 2\n\nProblem 2. Hawu and Dhao (15 marks) Hawu (with around 110,000 speakers in 5 dialects) and Dhao (with around 5,000 speakers) are spoken on three islands in the southernmost province of Indonesia. Similarities between the vocabulary and phonology of Hawu and Dhao led some writers to conclude that Dhao is a dialect of Hawu. For example:",
+  "corpus": {
+    "formALabel": "Form A",
+    "formBLabel": "Form B",
+    "entries": [
+      {
+        "id": "p-1",
+        "formA": "Hawu",
+        "formB": "Dhao",
+        "gloss": "English"
+      },
+      {
+        "id": "p-2",
+        "formA": "ana telora",
+        "formB": "ana talora",
+        "gloss": "middle child"
+      },
+      {
+        "id": "p-3",
+        "formA": "bèj’i",
+        "formB": "bhèj’i",
+        "gloss": "sleep, lie down"
+      },
+      {
+        "id": "p-4",
+        "formA": "b’èhi",
+        "formB": "bèsi",
+        "gloss": "iron, steel"
+      },
+      {
+        "id": "p-5",
+        "formA": "do",
+        "formB": "dhu",
+        "gloss": "relativizer ‘which’"
+      },
+      {
+        "id": "p-6",
+        "formA": "d’ida",
+        "formB": "dedha",
+        "gloss": "above"
+      },
+      {
+        "id": "p-7",
+        "formA": "d’ue",
+        "formB": "dua",
+        "gloss": "two"
+      },
+      {
+        "id": "p-8",
+        "formA": "hupa",
+        "formB": "subha",
+        "gloss": "swear an oath"
+      },
+      {
+        "id": "p-9",
+        "formA": "pedutu",
+        "formB": "madhutu",
+        "gloss": "follow"
+      },
+      {
+        "id": "p-10",
+        "formA": "pepuru",
+        "formB": "papuru",
+        "gloss": "lower (something)"
+      },
+      {
+        "id": "p-11",
+        "formA": "puru",
+        "formB": "puru",
+        "gloss": "descend"
+      },
+      {
+        "id": "p-12",
+        "formA": "Na èra titu-kèna",
+        "formB": "A.",
+        "gloss": "She is walking along the edge of the sea."
+      },
+      {
+        "id": "p-13",
+        "formA": "Pebèlo noo ri roo",
+        "formB": "B.",
+        "gloss": "They keep walking to Seba."
+      },
+      {
+        "id": "p-14",
+        "formA": "Ra kako taruu asa Sèba",
+        "formB": "C.",
+        "gloss": "They see her head."
+      },
+      {
+        "id": "p-15",
+        "formA": "Ladhe ama na bhèlu, baku nasa",
+        "formB": "D.",
+        "gloss": "They made her forget."
+      },
+      {
+        "id": "p-16",
+        "formA": "Ta nèru ke noo oro ngidi dahi",
+        "formB": "E.",
+        "gloss": "If her father forgets, don’t be angry."
+      },
+      {
+        "id": "p-17",
+        "formA": "D’ai-tèra noo ne rui",
+        "formB": "F.",
+        "gloss": "She was incredibly strong."
+      }
+    ]
+  },
+  "tasks": [
+    {
+      "id": "t1",
+      "label": "1",
+      "prompt": "Solve the tasks in the Official Problem PDF and record your rules and translations here."
+    }
+  ],
+  "pdf_url": "https://olimpicos.net/files/uklo/UKLO_2021_2_Q2.pdf",
+  "solution_pdf_url": "https://olimpicos.net/files/uklo/UKLO_2021_2_S2.pdf"
+}

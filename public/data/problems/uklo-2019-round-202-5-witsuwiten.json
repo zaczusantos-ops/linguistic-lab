@@ -1,0 +1,103 @@
+{
+  "id": "uklo-2019-round-202-5-witsuwiten",
+  "title": "Witsuwit’en",
+  "olympiad": "UKLO",
+  "year": 2019,
+  "language": "Witsuwit’en",
+  "type": "rosetta",
+  "difficulty": "Intermediate",
+  "source_url": "https://olimpicos.net/uklo/#2019",
+  "round": "Problems",
+  "problem_number": "5",
+  "intro": "Your name:\n\nThe UK Linguistics Olympiad 2019 Round 2\n\nProblem 5. Witsuwit’en (10 marks) There are many First Nations peoples living in British Columbia, Canada’s westernmost province. Land is critically important to these peoples’ cultures and ways of life – in one language of the Wet’suwet’en people, the word for First Nations person is “Yənqadəniʔ”, which literally translates to “man of the land”. The languages of these First Nations peoples reflect the complex interactions of land with other natural elements like water, plants (including the broadleaf plantain, Plantago major, whose leaves provide shelter for many small reptiles and amphibians), and animals (including wolves, bats, ducks, frogs of varying sizes and colours). In early 2019, First Nations communities in British Columbia made international headlines when energy corporation Coastal GasLink began constructing a natural gas pipeline through Wet’suwet’en territory. The project threatened Wet’suwet’en land, waters, plants, and animals, so the community organised a non-violent resistance campaign. In response, the Royal Canadian Mounted Police intervened and arrested or forcibly removed dozens of demonstrators. The project continued until two arrowheads were uncovered in the pipeline’s path, and Coastal GasLink agreed to halt construction to preserve Wet’suwet’en artefacts. Yet even before the arrowheads were found, the pipeline project already threatened the most valuable Wet’suwet’en “artefacts” – their culture and their languages. Witsuwit’en, an Athabaskan language with about 130 speakers, is one of several languages spoken by Wet’suwet’en people. On the next page are some words and phrases in Witsuwit’en and their English translations. Your task is to work out how the words’ forms interrelate their meanings.\n\nYour name:\n\nThe UK Linguistics Olympiad 2019 Round 2",
+  "corpus": {
+    "sourceLabel": "Witsuwit’en",
+    "targetLabel": "English / Gloss",
+    "entries": [
+      {
+        "id": "r-1",
+        "source": "Witsuwit’en",
+        "target": "English"
+      },
+      {
+        "id": "r-2",
+        "source": "1. bət",
+        "target": "A. abdomen, belly"
+      },
+      {
+        "id": "r-3",
+        "source": "2. bətdeꭓ",
+        "target": "B. bat (animal)"
+      },
+      {
+        "id": "r-4",
+        "source": "3. dəlkw’aꭓ",
+        "target": "C. blanket"
+      },
+      {
+        "id": "r-5",
+        "source": "4. dəlkw’aꭓbət",
+        "target": "D. broadleaf plantain"
+      },
+      {
+        "id": "r-6",
+        "source": "5. dəlkw’aꭓdət’ay",
+        "target": "E. dog harness"
+      },
+      {
+        "id": "r-7",
+        "source": "6. dəlkw’aꭓneɬdəc",
+        "target": "F. duck"
+      },
+      {
+        "id": "r-8",
+        "source": "7. dət’ay",
+        "target": "G. duck feather"
+      },
+      {
+        "id": "r-9",
+        "source": "8. dət’ay cəs",
+        "target": "H. frog"
+      },
+      {
+        "id": "r-10",
+        "source": "9. ɬəctl’ol",
+        "target": "I. light blue"
+      },
+      {
+        "id": "r-11",
+        "source": "10. ɬəcyəs",
+        "target": "J. my rope"
+      },
+      {
+        "id": "r-12",
+        "source": "11. neɬdəc",
+        "target": "K. snow"
+      },
+      {
+        "id": "r-13",
+        "source": "12. sətl'ol",
+        "target": "L. snowflake"
+      },
+      {
+        "id": "r-14",
+        "source": "13. yəs",
+        "target": "M. upper part of stomach"
+      },
+      {
+        "id": "r-15",
+        "source": "14. yəscəs",
+        "target": "N. wolf"
+      }
+    ]
+  },
+  "tasks": [
+    {
+      "id": "t1",
+      "label": "1",
+      "prompt": "Solve the tasks in the Official Problem PDF and record your rules and translations here."
+    }
+  ],
+  "pdf_url": "https://olimpicos.net/files/uklo/UKLO_2019_2_Q5.pdf",
+  "solution_pdf_url": "https://olimpicos.net/files/uklo/UKLO_2019_2_S5.pdf"
+}

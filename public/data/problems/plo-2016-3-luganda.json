@@ -1,0 +1,37 @@
+{
+  "id": "plo-2016-3-luganda",
+  "title": "Luganda",
+  "olympiad": "PLO",
+  "year": 2016,
+  "language": "Luganda",
+  "type": "rosetta",
+  "difficulty": "Intermediate",
+  "source_url": "https://olimpicos.net/plo/#2016",
+  "round": "Problems",
+  "problem_number": "3",
+  "intro": "Assignment 1: Find the correspondences between the names of cities in the Sundanese script and English script. Explain your answers. Write only the number corresponding to the Roman transliteration next to the letter corresponding to the Sundanese transliteration in your Answer Booklet. (For example: K - 11)",
+  "corpus": {
+    "sourceLabel": "Luganda",
+    "targetLabel": "English / Notes",
+    "entries": []
+  },
+  "tasks": [
+    {
+      "id": "t1",
+      "label": "1",
+      "prompt": "Assignment 2: Here are the names of some more cities in the Sundanese script. Which cities are they? If you cannot figure out the name of a city from the given data, write “NP” in your Answer Booklet, and then explain your reasoning. a) Aksara Sunda Kuna is the written script of Sundanese, a Malayo-Polynesian language spoken by about 39 million"
+    },
+    {
+      "id": "t2",
+      "label": "b",
+      "prompt": "people mainly in Western Java in Indonesia. It is the third most-spoken language in Indonesia. Sundanese is closely"
+    },
+    {
+      "id": "t3",
+      "label": "c",
+      "prompt": "related to Madurese and Malay, and more distantly related to Javanese. d) e) - Saujas Vaduguru Problem 3: Luganda (15 marks) Given below are some words in Luganda, along with their English translations in random order: kantu, muti, kagga, nbogo, bulawuzi, kawuzi, nbwa, bulangiti, mugga, bayibuli, kabwa, muti blanket, tree, dwarf, dog, stream, the Bible, thread, buffalo, river, blouse, puppy, pole Assignment 1: Determine the correct correspondences."
+    }
+  ],
+  "pdf_url": "https://olimpicos.net/files/plo/PLO_2016_Q3.pdf",
+  "solution_pdf_url": "https://olimpicos.net/files/plo/PLO_2016_S3.pdf"
+}

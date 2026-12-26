@@ -1,0 +1,153 @@
+{
+  "id": "naclo-2023-round-202-15-tone-s-puzzle",
+  "title": "Tone's Puzzle",
+  "olympiad": "NACLO",
+  "year": 2023,
+  "language": "Tone's Puzzle",
+  "type": "rosetta",
+  "difficulty": "Intermediate",
+  "source_url": "https://olimpicos.net/naclo/#2023",
+  "round": "Problems",
+  "problem_number": "15",
+  "intro": ";KͿ\u0003dŽŶĞ͛Ɛ\u0003WƵǌǌůĞ\u0003;ϭͬϮͿ\u0003΀ϭϬ\u0003WŽŝŶƚƐ΁ \u0011ĞůŽǁ\u0003ĂƌĞ\u0003ƐŽŵĞ\u0003ƉŚƌĂƐĞƐ\u0003ŝŶ\u0003\u0004ďĂǁŝƌŝ͕\u0003Ă\u0003>ĂŬĞƐ\u0003WůĂŝŶ\u0003ůĂŶŐƵĂŐĞ\u0003ƐƉŽŬĞŶ\u0003ďǇ\u0003ƐĞǀĞƌĂů\u0003ŚƵŶĚƌĞĚ\u0003ƉĞŽƉůĞ\u0003ŝŶ\u0003EĞǁ\u0003 'ƵŝŶĞĂ͘\u0003dŚĞŝƌ\u0003 ŶŐůŝƐŚ\u0003ƚƌĂŶƐůĂƟŽŶƐ\u0003ĂƌĞ\u0003ŐŝǀĞŶ\u0003ŽŶ\u0003ƚŚĞ\u0003ƌŝŐŚƚ\u0003ŝŶ\u0003ƐĐƌĂŵďůĞĚ\u0003ŽƌĚĞƌ͘\n\nKϭ͘\u0003DĂƚĐŚ\u0003ƚŚĞ\u0003 ŶŐůŝƐŚ\u0003ƚƌĂŶƐůĂƟŽŶƐ\u0003ƚŽ\u0003ƚŚĞ\u0003\u0004ďĂǁŝƌŝ\u0003ƉŚƌĂƐĞƐ͘ ϭ͘           Ϯ͘               ϯ͘        ϰ͘         ϱ͘           ϲ͘            ϳ͘         ϴ͘ KϮ͘\u0003dƌĂŶƐůĂƚĞ\u0003ŝŶƚŽ\u0003 ŶŐůŝƐŚ͗ Kϯ͘\u0003dƌĂŶƐůĂƚĞ\u0003ŝŶƚŽ\u0003\u0004ďĂǁŝƌŝ͗ Kϰ͘\u0003",
+  "corpus": {
+    "sourceLabel": "Tone's Puzzle",
+    "targetLabel": "English / Gloss",
+    "entries": [
+      {
+        "id": "r-1",
+        "source": "ϭ͘",
+        "target": ">E‫ܧ‬ғ‫\u0003~ݐ‬JZiN@"
+      },
+      {
+        "id": "r-2",
+        "source": "Ă͘\u0003",
+        "target": "ďŝƌĚ͛Ɛ\u0003ĞĂƌƚŚ\u0003"
+      },
+      {
+        "id": "r-3",
+        "source": "Ϯ͘",
+        "target": ">V‫ܧ‬ҒN‫\u0003ࡃܭݐ‬G~N‫ܭ‬Ғ@"
+      },
+      {
+        "id": "r-4",
+        "source": "ď͘",
+        "target": "ĐŚŝĐŬĞŶ͛Ɛ\u0003ƌĂƚ"
+      },
+      {
+        "id": "r-5",
+        "source": "ϯ͘",
+        "target": ">G‫ܭ‬Ғȕu\u0003jLW‫ܭ‬Ғ@"
+      },
+      {
+        "id": "r-6",
+        "source": "Đ͘\u0003",
+        "target": "ĐŚŝůĚ͛Ɛ\u0003ĐĂƌ"
+      },
+      {
+        "id": "r-7",
+        "source": "ϰ͘",
+        "target": ">jLW‫ܭ‬ғ\u0003G‫ܭ‬Ғȕu@"
+      },
+      {
+        "id": "r-8",
+        "source": "Ě͘\u0003",
+        "target": "ĐŚŝůĚ͛Ɛ\u0003ĨĂƚŚĞƌ"
+      },
+      {
+        "id": "r-9",
+        "source": "ϱ͘",
+        "target": ">jMj\u0003V‫ܧ‬ҒN‫ܭݐ‬Ғ@"
+      },
+      {
+        "id": "r-10",
+        "source": "Ğ͘\u0003",
+        "target": "ĞĂƌƚŚ͛Ɛ\u0003ĮƐŚ"
+      },
+      {
+        "id": "r-11",
+        "source": "ϲ͘",
+        "target": ">G~N‫ܭ‬ғ\u0003V‫ܧ‬Ғ‫ݐ‬u@"
+      },
+      {
+        "id": "r-12",
+        "source": "Ĩ͘\u0003",
+        "target": "ĨĂƚŚĞƌ͛Ɛ\u0003ĐŚŝůĚ"
+      },
+      {
+        "id": "r-13",
+        "source": "ϳ͘",
+        "target": ">G‫ܭ‬Ғȕt\u0003ZW@"
+      },
+      {
+        "id": "r-14",
+        "source": "Ő͘\u0003",
+        "target": "ĮƐŚ͛Ɛ\u0003ĞĂƌ"
+      },
+      {
+        "id": "r-15",
+        "source": "ϴ͘",
+        "target": ">V‫ܧ‬Ғ‫ݐ‬u\u0003ȕ‫ܧ‬ғ‫@ݐ‬"
+      },
+      {
+        "id": "r-16",
+        "source": "Ś͘\u0003",
+        "target": "ƌĂƚ͛Ɛ\u0003ďŝƌĚ"
+      },
+      {
+        "id": "r-17",
+        "source": "Ă͘",
+        "target": ">jMƗ\u0003ȕ‫ܧ‬ғ‫@ݐ‬"
+      },
+      {
+        "id": "r-18",
+        "source": "ď͘",
+        "target": ">G~N‫ܭ‬ғ\u0003jLW‫ܭ‬Ғ@"
+      },
+      {
+        "id": "r-19",
+        "source": "Đ͘",
+        "target": ">ZW\u0003G~N‫ܭ‬Ғ@"
+      },
+      {
+        "id": "r-20",
+        "source": "Ă͘",
+        "target": "ĐĂƌ͛Ɛ\u0003ĞĂƌƚŚ"
+      },
+      {
+        "id": "r-21",
+        "source": "ď͘",
+        "target": "ďŝƌĚ͛Ɛ\u0003ĐĂƌ"
+      },
+      {
+        "id": "r-22",
+        "source": "Đ͘",
+        "target": "ĨĂƚŚĞƌ͛Ɛ\u0003ƌĂƚ"
+      },
+      {
+        "id": "r-23",
+        "source": "Ě͘",
+        "target": "ĐŚŝůĚ͛Ɛ\u0003ĮƐŚ"
+      },
+      {
+        "id": "r-24",
+        "source": "Ğ͘",
+        "target": "ĞĂƌƚŚ͛Ɛ\u0003ĐŚŝĐŬĞŶ"
+      },
+      {
+        "id": "r-25",
+        "source": "Ĩ͘",
+        "target": "ĨĂƚŚĞƌ͛Ɛ\u0003ĞĂƌ"
+      }
+    ]
+  },
+  "tasks": [
+    {
+      "id": "t1",
+      "label": "1",
+      "prompt": "Solve the tasks in the Official Problem PDF and record your rules and translations here."
+    }
+  ],
+  "pdf_url": "https://olimpicos.net/files/naclo/NACLO_2023_2_Q15.pdf",
+  "solution_pdf_url": "https://olimpicos.net/files/naclo/NACLO_2023_2_S15.pdf"
+}

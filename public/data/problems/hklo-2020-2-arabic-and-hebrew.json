@@ -1,0 +1,128 @@
+{
+  "id": "hklo-2020-2-arabic-and-hebrew",
+  "title": "Arabic and Hebrew",
+  "olympiad": "HKLO",
+  "year": 2020,
+  "language": "Arabic and Hebrew",
+  "type": "rosetta",
+  "difficulty": "Intermediate",
+  "source_url": "https://olimpicos.net/hklo/#2020",
+  "round": "Problems",
+  "problem_number": "2",
+  "intro": "Individual Contest Problems\n\nProblem 2 (25 points). Semitic semi-Seminar on Cognates\n\nArabic and Hebrew2 today are two different, mutually unintelligible languages, but apart from grammatical similarities they do share a number of lexical correspondences as well. Besides loanwords (mostly from Arabic to Hebrew) from different historical periods, scholars identified over a thousand cognates: words with a common etymological origin from Proto-Semitic, the partially reconstructed common ancestor language spoken around 6000 years ago. The two lists below show pairs of cognates, but the pairs are mixed: Arabic on the left, Hebrew on the right. The first match (1- a) is given for you.",
+  "corpus": {
+    "sourceLabel": "Arabic and Hebrew",
+    "targetLabel": "English / Gloss",
+    "entries": [
+      {
+        "id": "r-1",
+        "source": "‫شمس‬",
+        "target": "1."
+      },
+      {
+        "id": "r-2",
+        "source": "a.",
+        "target": "‫ׁש‬"
+      },
+      {
+        "id": "r-3",
+        "source": "‫غضب‬",
+        "target": "2."
+      },
+      {
+        "id": "r-4",
+        "source": "b.",
+        "target": "‫ּכל ׁב‬"
+      },
+      {
+        "id": "r-5",
+        "source": "‫ولد‬",
+        "target": "3."
+      },
+      {
+        "id": "r-6",
+        "source": "c.",
+        "target": "‫מלך‬"
+      },
+      {
+        "id": "r-7",
+        "source": "‫أرض‬",
+        "target": "4."
+      },
+      {
+        "id": "r-8",
+        "source": "d.",
+        "target": "‫עב ׁד‬"
+      },
+      {
+        "id": "r-9",
+        "source": "‫بطن‬",
+        "target": "5."
+      },
+      {
+        "id": "r-10",
+        "source": "e.",
+        "target": "‫ארץ‬"
+      },
+      {
+        "id": "r-11",
+        "source": "‫كلب‬",
+        "target": "6."
+      },
+      {
+        "id": "r-12",
+        "source": "f.",
+        "target": "‫עצ ׁב‬"
+      },
+      {
+        "id": "r-13",
+        "source": "‫حبل‬",
+        "target": "7."
+      },
+      {
+        "id": "r-14",
+        "source": "g.",
+        "target": "‫קרן‬"
+      },
+      {
+        "id": "r-15",
+        "source": "‫ملك‬",
+        "target": "8."
+      },
+      {
+        "id": "r-16",
+        "source": "h.",
+        "target": "‫יל ׁד‬"
+      },
+      {
+        "id": "r-17",
+        "source": "‫قرن‬",
+        "target": "9."
+      },
+      {
+        "id": "r-18",
+        "source": "i.",
+        "target": "‫חב ׁל‬"
+      },
+      {
+        "id": "r-19",
+        "source": "‫عبد‬",
+        "target": "10."
+      },
+      {
+        "id": "r-20",
+        "source": "j.",
+        "target": "‫ּבטן‬"
+      }
+    ]
+  },
+  "tasks": [
+    {
+      "id": "t1",
+      "label": "1",
+      "prompt": "Solve the tasks in the Official Problem PDF and record your rules and translations here."
+    }
+  ],
+  "pdf_url": "https://olimpicos.net/files/hklo/HKLO_2020_Q2.pdf",
+  "solution_pdf_url": "https://olimpicos.net/files/hklo/HKLO_2020_S2.pdf"
+}

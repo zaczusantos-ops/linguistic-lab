@@ -1,0 +1,113 @@
+{
+  "id": "naclo-2025-round-201-1-fox-out-of-the-box",
+  "title": "Fox out of the Box",
+  "olympiad": "NACLO",
+  "year": 2025,
+  "language": "Totonac",
+  "type": "rosetta",
+  "difficulty": "Intermediate",
+  "source_url": "https://olimpicos.net/naclo/#2025",
+  "round": "Problems",
+  "problem_number": "1",
+  "intro": "Zorro the fox is looking for his friend Mapache the raccoon, who likes to hang out in houses where humans live. The following picture shows the fox’s search through the house and its surroundings. On the next page, sentences in Totonac describe the numbered phases of the search. Although we’ve given English descriptions to clarify the drawings, don’t assume that the Totonac sentences are direct translations of the English sentences. The sentences in both languages describe the fox’s journey, but different languages can focus on different aspects of a scene. Notes: -     In the Totonac sentences, a colon “:” indicates a long vowel. The word “n” is added to sentences based on phrasal prosody (making the sound flow well). It doesn’t have a meaning (but you are still responsible for using it correctly in your answers). The fox goes into the house through the front door. The fox comes out of the chimney.",
+  "corpus": {
+    "sourceLabel": "Totonac",
+    "targetLabel": "English / Gloss",
+    "entries": [
+      {
+        "id": "r-1",
+        "source": "1",
+        "target": "4"
+      },
+      {
+        "id": "r-2",
+        "source": "-",
+        "target": "This problem features the variety of Totonac spoken in the town of Zongozotla, Mexico."
+      },
+      {
+        "id": "r-3",
+        "source": "1.",
+        "target": "Tanu:yi kchiki wa:qni’"
+      },
+      {
+        "id": "r-4",
+        "source": "2.",
+        "target": "Akpu:tukuta n chiki wa:qni’"
+      },
+      {
+        "id": "r-5",
+        "source": "3.",
+        "target": "Akpu:tanu:yi n chiki wa:qni’"
+      },
+      {
+        "id": "r-6",
+        "source": "4.",
+        "target": "Cha:qe:taxtiyi n chiki wa:qni’"
+      },
+      {
+        "id": "r-7",
+        "source": "5.",
+        "target": "Lakpa:tuju:yi n chiki wa:qni’"
+      },
+      {
+        "id": "r-8",
+        "source": "6.",
+        "target": "Tampi:tanu:yi n chiki wa:qni’"
+      },
+      {
+        "id": "r-9",
+        "source": "7.",
+        "target": "Tampi:taxtiyi n chiki wa:qni’"
+      },
+      {
+        "id": "r-10",
+        "source": "8.",
+        "target": "Tuju:yi ktaqalhwaxni wa:qni’"
+      },
+      {
+        "id": "r-11",
+        "source": "9.",
+        "target": "Tukuta ktaqalhwaxni wa:qni’"
+      },
+      {
+        "id": "r-12",
+        "source": "10.",
+        "target": "The fox comes out the front door."
+      },
+      {
+        "id": "r-13",
+        "source": "11.",
+        "target": "The fox goes into the chimney."
+      },
+      {
+        "id": "r-14",
+        "source": "12.",
+        "target": "The fox comes out a hole in the roof."
+      },
+      {
+        "id": "r-15",
+        "source": "13.",
+        "target": "The fox comes in the back door."
+      },
+      {
+        "id": "r-16",
+        "source": "14.",
+        "target": "The fox goes into a window on the side of the house."
+      },
+      {
+        "id": "r-17",
+        "source": "15.",
+        "target": "The fox comes out of a flower box on the back of the house."
+      }
+    ]
+  },
+  "tasks": [
+    {
+      "id": "t1",
+      "label": "1",
+      "prompt": "Solve the tasks in the Official Problem PDF and record your rules and translations here."
+    }
+  ],
+  "pdf_url": "https://olimpicos.net/files/naclo/NACLO_2025_1_Q1.pdf",
+  "solution_pdf_url": "https://olimpicos.net/files/naclo/NACLO_2025_1_S1.pdf"
+}

@@ -1,0 +1,148 @@
+{
+  "id": "naclo-2025-round-201-7-the-little-dog-that-could-re",
+  "title": "The Little Dog That Could Read",
+  "olympiad": "NACLO",
+  "year": 2025,
+  "language": "The Little Dog That Could Read",
+  "type": "rosetta",
+  "difficulty": "Intermediate",
+  "source_url": "https://olimpicos.net/naclo/#2025",
+  "round": "Problems",
+  "problem_number": "7",
+  "intro": "Sakata (also known as Kisakata or Kesakata) is a language in the Bantu family spoken by several thousand people in the Democratic Republic of the Congo. It consists of several quite distinct dialects; this problem features the dialect spoken in the village of Bosobe in the 1980s. Below are some Sakata sentences, alongside their English translations. Note that ə and ü are both vowels, and that one Sakata noun is slightly irregular. G1. Translate into English: G2. Translate into Sakata: Below are some numerical phrases in Sakata, alongside their English translations. G3. Translate into Sakata:",
+  "corpus": {
+    "sourceLabel": "The Little Dog That Could Read",
+    "targetLabel": "English / Gloss",
+    "entries": [
+      {
+        "id": "r-1",
+        "source": "Banka balülü bamwi bebil benini.",
+        "target": "The good women saw the big fields."
+      },
+      {
+        "id": "r-2",
+        "source": "Banjir babibə badzo ibat lelülü.",
+        "target": "The bad men killed the good duck."
+      },
+      {
+        "id": "r-3",
+        "source": "Keto ketita kejo ntaw ne banjir.",
+        "target": "The long snake heard the men’s goat."
+      },
+      {
+        "id": "r-4",
+        "source": "Mabat masinxunə ola mokan mo munjir.",
+        "target": "The ducks wanted to eat the man’s book."
+      },
+      {
+        "id": "r-5",
+        "source": "Mva nekikə ne banka nejao otang.",
+        "target": "The women’s little dog learned to read."
+      },
+      {
+        "id": "r-6",
+        "source": "Nə ala ipe le ibat lenini?",
+        "target": "Who ate the big duck’s wing?"
+      },
+      {
+        "id": "r-7",
+        "source": "Munkar nejo nko ne bang.",
+        "target": "The woman heard the children’s chicken."
+      },
+      {
+        "id": "r-8",
+        "source": "Nko ibibə ila ncher i bang.",
+        "target": "The bad chickens ate the children’s peanuts."
+      },
+      {
+        "id": "r-9",
+        "source": "Bande bachunga ntaw ilülü.",
+        "target": "The white men bought the good goats."
+      },
+      {
+        "id": "r-10",
+        "source": "Ntaw i banka ikwi o kebil ke munde.",
+        "target": "The women’s goats went to the white man’s field."
+      },
+      {
+        "id": "r-11",
+        "source": "Nə amwi bena be bande?",
+        "target": "Who saw the white men’s things?"
+      },
+      {
+        "id": "r-12",
+        "source": "Ngombe nekikə nemwi lecher lenini.",
+        "target": "The little cow saw the big peanut."
+      },
+      {
+        "id": "r-13",
+        "source": "a.",
+        "target": "Mva imwi ntaw nebibə."
+      },
+      {
+        "id": "r-14",
+        "source": "b.",
+        "target": "Munjir nekikə netang mekan melülü."
+      },
+      {
+        "id": "r-15",
+        "source": "c.",
+        "target": "Nə adzo beto be munkar?"
+      },
+      {
+        "id": "r-16",
+        "source": "a.",
+        "target": "The cows heard the big dogs."
+      },
+      {
+        "id": "r-17",
+        "source": "b.",
+        "target": "The white man learned to eat wings."
+      },
+      {
+        "id": "r-18",
+        "source": "c.",
+        "target": "The snakes of the field read the big books."
+      },
+      {
+        "id": "r-19",
+        "source": "ledze lemo",
+        "target": "one finger"
+      },
+      {
+        "id": "r-20",
+        "source": "ipyao lemo",
+        "target": "one shoulder"
+      },
+      {
+        "id": "r-21",
+        "source": "nchungə ipə",
+        "target": "two pigs"
+      },
+      {
+        "id": "r-22",
+        "source": "befwa besa",
+        "target": "three bones"
+      },
+      {
+        "id": "r-23",
+        "source": "mete meni",
+        "target": "four trees"
+      },
+      {
+        "id": "r-24",
+        "source": "d. two shoulders",
+        "target": "e. three fingers"
+      }
+    ]
+  },
+  "tasks": [
+    {
+      "id": "t1",
+      "label": "1",
+      "prompt": "Solve the tasks in the Official Problem PDF and record your rules and translations here."
+    }
+  ],
+  "pdf_url": "https://olimpicos.net/files/naclo/NACLO_2025_1_Q7.pdf",
+  "solution_pdf_url": "https://olimpicos.net/files/naclo/NACLO_2025_1_S7.pdf"
+}

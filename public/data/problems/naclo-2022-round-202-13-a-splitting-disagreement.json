@@ -1,0 +1,78 @@
+{
+  "id": "naclo-2022-round-202-13-a-splitting-disagreement",
+  "title": "A Splitting Disagreement",
+  "olympiad": "NACLO",
+  "year": 2022,
+  "language": "A Splitting Disagreement",
+  "type": "rosetta",
+  "difficulty": "Intermediate",
+  "source_url": "https://olimpicos.net/naclo/#2022",
+  "round": "Problems",
+  "problem_number": "13",
+  "intro": "Note: This problem builds upon the previous problem, (L) Stopping for a Spell, so we recommend solving that one first. There are parts of this problem that you may not be able to solve unless you have first completed (L) Stopping for a Spell. Thai, the official language of Thailand and a member of the Kra-Dai family, uses a writing system derived from the Old Khmer script. Unlike in English, in Thai writing there are no spaces between words. Thus, Thai word segmentation — the task of breaking a piece of Thai text into words — is a complex problem in computational linguistics. Pavan and Arun are both computer scientists who are trying to develop a word segmentation model for Thai. To evaluate the performance of their model, they use the F1-score which is calculated using the following equation: TP represents the number of true positives, FP represents the number of false positives, and FN represents the number of false negatives. A true positive is a case where the correct answer is a positive label, and the",
+  "corpus": {
+    "sourceLabel": "A Splitting Disagreement",
+    "targetLabel": "English / Gloss",
+    "entries": [
+      {
+        "id": "r-1",
+        "source": "added)",
+        "target": "Alg A Alg B Alg C"
+      },
+      {
+        "id": "r-2",
+        "source": "(1)",
+        "target": "“Thai”"
+      },
+      {
+        "id": "r-3",
+        "source": "(2)",
+        "target": "“language”"
+      },
+      {
+        "id": "r-4",
+        "source": "(3)",
+        "target": "“Thai”"
+      },
+      {
+        "id": "r-5",
+        "source": "•",
+        "target": "Punctuation:"
+      },
+      {
+        "id": "r-6",
+        "source": "•",
+        "target": "Tone:"
+      },
+      {
+        "id": "r-7",
+        "source": "•",
+        "target": "Vowel:"
+      },
+      {
+        "id": "r-8",
+        "source": "•",
+        "target": "Initial consonant:"
+      },
+      {
+        "id": "r-9",
+        "source": "•",
+        "target": "Final consonant:"
+      },
+      {
+        "id": "r-10",
+        "source": "•",
+        "target": "Any: Can match any character from any of the 5 categories above"
+      }
+    ]
+  },
+  "tasks": [
+    {
+      "id": "t1",
+      "label": "1",
+      "prompt": "Solve the tasks in the Official Problem PDF and record your rules and translations here."
+    }
+  ],
+  "pdf_url": "https://olimpicos.net/files/naclo/NACLO_2022_2_Q13.pdf",
+  "solution_pdf_url": "https://olimpicos.net/files/naclo/NACLO_2022_2_S13.pdf"
+}

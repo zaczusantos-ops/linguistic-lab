@@ -1,0 +1,73 @@
+{
+  "id": "iol-2007-5-turkish-and-tatar",
+  "title": "Turkish and Tatar",
+  "olympiad": "IOL",
+  "year": 2007,
+  "language": "Turkish and Tatar",
+  "type": "rosetta",
+  "difficulty": "Olympiad",
+  "source_url": "https://olimpicos.net/iol/#2007",
+  "round": "Individual Contest",
+  "problem_number": "5",
+  "intro": "Problem !5 (20 marks) Given are pairs of cognate words of two closely related languages—Turkish and Tatar. Some words have been left out: Notes: The letters ä, ı, ö, ü stand for specific vowels (the first two are not unlike the ones in cat and bird, respectively), while % is a specific Turkish consonant; c, ç, &, y are pronounced as the initial consonants in jet, chip, ship, yet. Boza is a weakly alcoholic drink made from millet. Ivan Derzhanski Editors: Alexander Berdichevsky, Svetlana Burlak, Ivan Derzhanski, Dmitry Gerasimov (editor-in-chief), Ivaylo Grozdev, Xenia Guiliarova, Boris Iomdin, Ilya Itkin, Axel Jagau, Alexander Piperski,",
+  "corpus": {
+    "sourceLabel": "Turkish and Tatar",
+    "targetLabel": "English / Gloss",
+    "entries": [
+      {
+        "id": "r-1",
+        "source": "osta",
+        "target": "master"
+      },
+      {
+        "id": "r-2",
+        "source": "küzänäk",
+        "target": "pore"
+      },
+      {
+        "id": "r-3",
+        "source": "yılan",
+        "target": "snake"
+      },
+      {
+        "id": "r-4",
+        "source": "yedi&er",
+        "target": "seven each"
+      },
+      {
+        "id": "r-5",
+        "source": "bilezik",
+        "target": "bracelet"
+      },
+      {
+        "id": "r-6",
+        "source": "üstünde",
+        "target": "on top of"
+      },
+      {
+        "id": "r-7",
+        "source": "bin",
+        "target": "mount!"
+      },
+      {
+        "id": "r-8",
+        "source": "yumru",
+        "target": "lump, swelling"
+      },
+      {
+        "id": "r-9",
+        "source": "§§.",
+        "target": "Fill the gaps."
+      }
+    ]
+  },
+  "tasks": [
+    {
+      "id": "t1",
+      "label": "1",
+      "prompt": "Solve the tasks in the Official Problem PDF and record your rules and translations here."
+    }
+  ],
+  "pdf_url": "https://olimpicos.net/files/iol/IOL_2007_Q1-5.pdf",
+  "solution_pdf_url": "https://olimpicos.net/files/iol/IOL_2007_S1-5.pdf"
+}

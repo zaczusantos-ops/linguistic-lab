@@ -1,0 +1,77 @@
+{
+  "id": "hklo-2025-3-meyah",
+  "title": "Meyah",
+  "olympiad": "HKLO",
+  "year": 2025,
+  "language": "Meyah",
+  "type": "numerals",
+  "difficulty": "Intermediate",
+  "source_url": "https://olimpicos.net/hklo/#2025",
+  "round": "Problems",
+  "problem_number": "3",
+  "intro": "eɡéns × setka kuŋkob cinjá erfens + setka eɡeka noba tohkuru",
+  "corpus": {
+    "kind": "equations",
+    "entries": [
+      {
+        "id": "n-1",
+        "expression": "b.                            cinjá × cinjá orfomu = setka tohkuru                   = 40"
+      },
+      {
+        "id": "n-2",
+        "expression": "c.          eɡeka + setka kuŋkob jah enama erfens = setka kuŋkob jah enama orfomu = 13"
+      },
+      {
+        "id": "n-3",
+        "expression": "d.   setka kuŋkob jah enama erfens + cinjá tohkuru = setka eɡeka                     = 20"
+      },
+      {
+        "id": "n-4",
+        "expression": "e.              tohkuru + setka eɡeka noba erfeka = setka eɡeka noba cinjá erfens"
+      },
+      {
+        "id": "n-5",
+        "expression": "f.                                setka + cinjá erfeka = setka kuŋkob cinjá erfeka"
+      }
+    ]
+  },
+  "tasks": [
+    {
+      "id": "t1",
+      "label": "a",
+      "prompt": "Write the above equalities in numerals."
+    },
+    {
+      "id": "t2",
+      "label": "b",
+      "prompt": "Write in digits:"
+    },
+    {
+      "id": "t3",
+      "label": "g",
+      "prompt": "orɡomu"
+    },
+    {
+      "id": "t4",
+      "label": "h",
+      "prompt": "setka cinjá erfeka"
+    },
+    {
+      "id": "t5",
+      "label": "i",
+      "prompt": "setka eɡeka noba cinjá"
+    },
+    {
+      "id": "t6",
+      "label": "j",
+      "prompt": "setka kuŋkob jah enama tohkuru"
+    },
+    {
+      "id": "t7",
+      "label": "c",
+      "prompt": "Write in Meyah: 6, 12, 19, 28, 90. △ !    Meyah is an East Bird’s Head language spoken by 16,000-20,000 people in North Manok- wari, Indonesia. ◌́ in á and é denotes rising pitch.                                     —Farhan Ishraq The remainder of this page is intentionally left blank."
+    }
+  ],
+  "pdf_url": "https://olimpicos.net/files/hklo/HKLO_2025_Q3.pdf",
+  "solution_pdf_url": "https://olimpicos.net/files/hklo/HKLO_2025_S3.pdf"
+}

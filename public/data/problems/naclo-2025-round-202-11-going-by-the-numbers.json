@@ -1,0 +1,38 @@
+{
+  "id": "naclo-2025-round-202-11-going-by-the-numbers",
+  "title": "Going By the Numbers",
+  "olympiad": "NACLO",
+  "year": 2025,
+  "language": "Going By the Numbers",
+  "type": "rosetta",
+  "difficulty": "Intermediate",
+  "source_url": "https://olimpicos.net/naclo/#2025",
+  "round": "Problems",
+  "problem_number": "11",
+  "intro": "In artificial intelligence, it is common to represent a word with a vector — that is, a list of numbers. For example, the word wandered might be represented with the vector shown below: How can we make sense of this vector? One approach is to use something called a classifier, which takes in a vector and determines whether that vector belongs to a particular category. As a starting example, we will consider a classifier that makes the following decisions: Words that are labeled YES by the classifier: wandered, thought, noticed, cheered Words that are labeled NO by the classifier: wandering, thinking, noticing, cheering, wanders, thinks, notices, cheers K1. What is the category of words that receive a label of YES from this classifier? Let's take a closer look at how the classifier makes its decisions. The classifier is defined by another vector that we will call w. For our example, w looks like this: A classifier uses its vector w to make a decision as follows:",
+  "corpus": {
+    "sourceLabel": "Going By the Numbers",
+    "targetLabel": "English / Gloss",
+    "entries": [
+      {
+        "id": "r-1",
+        "source": "Classifier...",
+        "target": "Returns YES for words that are likely in the context..."
+      },
+      {
+        "id": "r-2",
+        "source": "w1",
+        "target": "I found these _______"
+      }
+    ]
+  },
+  "tasks": [
+    {
+      "id": "t1",
+      "label": "1",
+      "prompt": "Solve the tasks in the Official Problem PDF and record your rules and translations here."
+    }
+  ],
+  "pdf_url": "https://olimpicos.net/files/naclo/NACLO_2025_2_Q11.pdf",
+  "solution_pdf_url": "https://olimpicos.net/files/naclo/NACLO_2025_2_S11.pdf"
+}

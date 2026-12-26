@@ -1,0 +1,43 @@
+{
+  "id": "naclo-2010-round-201-4-huevos-y-pimientos",
+  "title": "Huevos y Pimientos",
+  "olympiad": "NACLO",
+  "year": 2010,
+  "language": "Huevos y Pimientos",
+  "type": "rosetta",
+  "difficulty": "Intermediate",
+  "source_url": "https://olimpicos.net/naclo/#2010",
+  "round": "Problems",
+  "problem_number": "4",
+  "intro": "(10 points) Paula went shopping while her mother was sick in bed. The only items that Paula had to buy were (according to her mother's instructions) \"red peppers and cucumbers\". On the way to the corner store, Paula thought more about her shopping order. It was clear that the peppers had to be red while the cucumbers didn't have to be red (after all, Paula didn't think that red cucumbers existed). Paula imagined what she would have had to do if her mom had sent her to buy \"red peppers and grapefruit\". In that case, she thought, maybe she would have to make sure that the grapefruit were red as well. Or maybe not... Paula was confused. In linguistics, the problem pondered by Paula is called \"attachment ambiguity\". Does the adjective (\"red\") at- tach to (describe) the nearest noun (\"peppers\") only or does it attach to the entire noun phrase \"peppers and cucumbers\")? In some cases, world knowledge can help. We agree with Paula that cucumbers cannot be red so one of the possible interpretations of \"red peppers and cucumbers\" is actually unlikely. In other cases, e.g., \"old boys and girls\", both interpretations (\"old boys and old girls\" and \"old boys and girls of any age\") are",
+  "corpus": {
+    "sourceLabel": "Huevos y Pimientos",
+    "targetLabel": "English / Gloss",
+    "entries": [
+      {
+        "id": "r-1",
+        "source": "YOUR NAME:",
+        "target": "REGISTRATION #:"
+      },
+      {
+        "id": "r-2",
+        "source": "YOUR NAME:",
+        "target": "REGISTRATION #:"
+      },
+      {
+        "id": "r-3",
+        "source": "D3.",
+        "target": "Consider the following translations from English into Spanish. (3 points)"
+      }
+    ]
+  },
+  "tasks": [
+    {
+      "id": "t1",
+      "label": "1",
+      "prompt": "Solve the tasks in the Official Problem PDF and record your rules and translations here."
+    }
+  ],
+  "pdf_url": "https://olimpicos.net/files/naclo/NACLO_2010_1_Q4.pdf",
+  "solution_pdf_url": "https://olimpicos.net/files/naclo/NACLO_2010_1_S4.pdf"
+}

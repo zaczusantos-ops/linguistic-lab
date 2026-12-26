@@ -1,0 +1,153 @@
+{
+  "id": "aplo-2020-5-mantauran",
+  "title": "Mantauran",
+  "olympiad": "APLO",
+  "year": 2020,
+  "language": "Mantauran",
+  "type": "rosetta",
+  "difficulty": "Advanced",
+  "source_url": "https://olimpicos.net/aplo/#2020",
+  "round": "Problems",
+  "problem_number": "5",
+  "intro": "Problem 5 (20 points). Here are some verb forms in Mantauran and their English transla- tions. ’ika’amadhelraimia’e I am hated by you. madhalamelraimia’e I love you.",
+  "corpus": {
+    "sourceLabel": "Mantauran",
+    "targetLabel": "English / Gloss",
+    "entries": [
+      {
+        "id": "r-1",
+        "source": "’ialroholrao",
+        "target": "I am lifted by it."
+      },
+      {
+        "id": "r-2",
+        "source": "’iamece",
+        "target": "It is brought by it."
+      },
+      {
+        "id": "r-3",
+        "source": "’ika’acelraimia’e",
+        "target": "I am bitten by you."
+      },
+      {
+        "id": "r-4",
+        "source": "’ikadhalamemi’iae",
+        "target": "You are loved by me."
+      },
+      {
+        "id": "r-5",
+        "source": "’ikadhangelrao",
+        "target": "I am kicked by it."
+      },
+      {
+        "id": "r-6",
+        "source": "’ikelrakelrangimia’e",
+        "target": "It is hit by you."
+      },
+      {
+        "id": "r-7",
+        "source": "iciva",
+        "target": "Grill it!"
+      },
+      {
+        "id": "r-8",
+        "source": "ma’amadha",
+        "target": "Hate it!"
+      },
+      {
+        "id": "r-9",
+        "source": "maopongomi’iae",
+        "target": "You bother me."
+      },
+      {
+        "id": "r-10",
+        "source": "oalroho",
+        "target": "It lifts it."
+      },
+      {
+        "id": "r-11",
+        "source": "omeca",
+        "target": "Bring it!"
+      },
+      {
+        "id": "r-12",
+        "source": "ocengeliae",
+        "target": "It sees me."
+      },
+      {
+        "id": "r-13",
+        "source": "ocengelemi’iae",
+        "target": "You see me."
+      },
+      {
+        "id": "r-14",
+        "source": "odhapelelrao",
+        "target": "I fish it (by poisoning)."
+      },
+      {
+        "id": "r-15",
+        "source": "oicivilrao",
+        "target": "I grill it."
+      },
+      {
+        "id": "r-16",
+        "source": "okadhange",
+        "target": "It kicks it."
+      },
+      {
+        "id": "r-17",
+        "source": "okadhangelrao",
+        "target": "I kick it."
+      },
+      {
+        "id": "r-18",
+        "source": "okane",
+        "target": "It eats it."
+      },
+      {
+        "id": "r-19",
+        "source": "okelrakelrangelrao",
+        "target": "I hit it."
+      },
+      {
+        "id": "r-20",
+        "source": "olroha",
+        "target": "Lift it!"
+      }
+    ]
+  },
+  "tasks": [
+    {
+      "id": "t1",
+      "label": "a",
+      "prompt": "Translate into English:                        (b) Translate into Mantauran:"
+    },
+    {
+      "id": "t2",
+      "label": "1",
+      "prompt": "dhopela                                      6.   It sees it."
+    },
+    {
+      "id": "t3",
+      "label": "2",
+      "prompt": "madhalama                                    7.   It is lifted by me."
+    },
+    {
+      "id": "t4",
+      "label": "3",
+      "prompt": "’icengelelraimia’e                           8.   Eat it!"
+    },
+    {
+      "id": "t5",
+      "label": "4",
+      "prompt": "ma’amadhiae                                  9.   You bite me."
+    },
+    {
+      "id": "t6",
+      "label": "5",
+      "prompt": "’ikaopongimia’e                             10.   Bother it! △ !    Mantauran is a dialect of the Rukai language, a Formosan language. It is spoken in Kaohsiung, Taiwan. Mantauran is the most endangered amongst the six Rukai dialects, with only a few elderly residents considered fluent in Kaohsiung, Taiwan. dh, lr, ’ are consonants.                                            —Yung-Jui Yao Editors: Bal Krishna Bal, George Enrique Dueñas, Rujul Gandhi (editor-in-chief),"
+    }
+  ],
+  "pdf_url": "https://olimpicos.net/files/aplo/APLO_2020_Q5.pdf",
+  "solution_pdf_url": "https://olimpicos.net/files/aplo/APLO_2020_S5.pdf"
+}

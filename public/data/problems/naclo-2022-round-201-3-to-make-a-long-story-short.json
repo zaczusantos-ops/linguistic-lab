@@ -1,0 +1,76 @@
+{
+  "id": "naclo-2022-round-201-3-to-make-a-long-story-short",
+  "title": "To Make a Long Story Short",
+  "olympiad": "NACLO",
+  "year": 2022,
+  "language": "To Make a Long Story Short",
+  "type": "phonology",
+  "difficulty": "Intermediate",
+  "source_url": "https://olimpicos.net/naclo/#2022",
+  "round": "Problems",
+  "problem_number": "3",
+  "intro": "Every day, the Internet brings a flood of new information: scientific articles, blog posts, Tweets, news stories, Wikipedia pages, and more. One way we can take advantage of this information without being overwhelmed is through automatic summarization, where a computer condenses a long document into a summary that is much shorter. With this summary, you can get the main points of the document without reading the whole thing. You can also read the summaries of many documents to help decide which of the documents are worth reading in their entirety. Below is a news article that we wish to summarize (written out as a list of numbered sentences): A STICKY SITUATION SS1: On January 22, Ronald McBubble, president of the Bigger Bubble corporation, was found chewing a stick of gum from rival company Made to Stick. SS2: The incident set off an uproar among Bigger Bubble faithfuls, with over 10,000 gum enthusiasts in just one week signing a petition for McBubble to step down.",
+  "corpus": {
+    "formALabel": "Form A",
+    "formBLabel": "Form B",
+    "entries": [
+      {
+        "id": "p-1",
+        "formA": "on Language",
+        "formB": "The NACLO News",
+        "gloss": "a comeback? Story on G3."
+      },
+      {
+        "id": "p-2",
+        "formA": "Sentence",
+        "formB": "Features",
+        "gloss": "Sum of"
+      },
+      {
+        "id": "p-3",
+        "formA": "on Language",
+        "formB": "The NACLO News",
+        "gloss": "sleeping. More on E1."
+      },
+      {
+        "id": "p-4",
+        "formA": "Sentence",
+        "formB": "Features",
+        "gloss": "Sum of"
+      },
+      {
+        "id": "p-5",
+        "formA": "on Language",
+        "formB": "The NACLO News",
+        "gloss": "reference. Turn to C4."
+      },
+      {
+        "id": "p-6",
+        "formA": "Sentence",
+        "formB": "Features",
+        "gloss": "Sum of"
+      },
+      {
+        "id": "p-7",
+        "formA": "First sentence:",
+        "formB": "Second sentence:",
+        "gloss": "Third sentence:"
+      },
+      {
+        "id": "p-8",
+        "formA": "First sentence:",
+        "formB": "Second sentence:",
+        "gloss": "Third sentence:"
+      }
+    ]
+  },
+  "tasks": [
+    {
+      "id": "t1",
+      "label": "1",
+      "prompt": "Solve the tasks in the Official Problem PDF and record your rules and translations here."
+    }
+  ],
+  "pdf_url": "https://olimpicos.net/files/naclo/NACLO_2022_1_Q3.pdf",
+  "solution_pdf_url": "https://olimpicos.net/files/naclo/NACLO_2022_1_S3.pdf"
+}

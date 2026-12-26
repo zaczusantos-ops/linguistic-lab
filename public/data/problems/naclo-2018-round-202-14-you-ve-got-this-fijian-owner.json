@@ -1,0 +1,123 @@
+{
+  "id": "naclo-2018-round-202-14-you-ve-got-this-fijian-owner",
+  "title": "You've Got This: Fijian Ownership",
+  "olympiad": "NACLO",
+  "year": 2018,
+  "language": "Fijian",
+  "type": "rosetta",
+  "difficulty": "Intermediate",
+  "source_url": "https://olimpicos.net/naclo/#2018",
+  "round": "Problems",
+  "problem_number": "14",
+  "intro": "(1/2) [10 points] Below you can see a number of phrases in Fijian orthography. Note that ‘our (incl.)’ means ‘belonging to me and you and other people’ in contrast to ‘our (excl.)’, which would mean ‘belonging to me and other people, not including you’. A club-like tool. N1. Now the Fijian words are given for you. Your task is to translate the phrases in the table on the next page into Fijian. Ceremonial drink widely consumed in the Pacific. N2. a. Explain your translation of ‘his kava (drunk in his honor)’. b. The word for ‘coconut’ is ‘niu’. List all the ways to say ‘my coconut’ and explain what they could mean.",
+  "corpus": {
+    "sourceLabel": "Fijian",
+    "targetLabel": "English / Gloss",
+    "entries": [
+      {
+        "id": "r-1",
+        "source": "Fijian",
+        "target": "English"
+      },
+      {
+        "id": "r-2",
+        "source": "na uluqu",
+        "target": "my head"
+      },
+      {
+        "id": "r-3",
+        "source": "na nona wau",
+        "target": "his weapon1 (he owns)"
+      },
+      {
+        "id": "r-4",
+        "source": "na memunī bia",
+        "target": "your (pl.) beer"
+      },
+      {
+        "id": "r-5",
+        "source": "na kemudrau itukutuku",
+        "target": "your (dual) story (about you two)"
+      },
+      {
+        "id": "r-6",
+        "source": "na nona motokaa",
+        "target": "her car"
+      },
+      {
+        "id": "r-7",
+        "source": "na meda tī",
+        "target": "our (incl.) tea"
+      },
+      {
+        "id": "r-8",
+        "source": "na kelemu",
+        "target": "your (sing.) belly"
+      },
+      {
+        "id": "r-9",
+        "source": "na nona dio",
+        "target": "her oyster (she’ll sell)"
+      },
+      {
+        "id": "r-10",
+        "source": "na kequ uvi",
+        "target": "my yam (edible starchy root)"
+      },
+      {
+        "id": "r-11",
+        "source": "na noqu itukutuku",
+        "target": "my story (that I tell)"
+      },
+      {
+        "id": "r-12",
+        "source": "na watiqu",
+        "target": "my spouse"
+      },
+      {
+        "id": "r-13",
+        "source": "na kemunī vuaka",
+        "target": "your (pl.) pig (you’ll eat)"
+      },
+      {
+        "id": "r-14",
+        "source": "na nomu kato",
+        "target": "your (sing.) basket"
+      },
+      {
+        "id": "r-15",
+        "source": "na tamana",
+        "target": "his father"
+      },
+      {
+        "id": "r-16",
+        "source": "na memudrau dio",
+        "target": "their (dual) oyster (you’ll slurp)"
+      },
+      {
+        "id": "r-17",
+        "source": "na nodra vuaka",
+        "target": "their pig (they raise)"
+      },
+      {
+        "id": "r-18",
+        "source": "na keda wau",
+        "target": "our (incl.) weapon (we’ll be hit with)"
+      },
+      {
+        "id": "r-19",
+        "source": "na kedra raisi",
+        "target": "their rice"
+      }
+    ]
+  },
+  "tasks": [
+    {
+      "id": "t1",
+      "label": "1",
+      "prompt": "Solve the tasks in the Official Problem PDF and record your rules and translations here."
+    }
+  ],
+  "pdf_url": "https://olimpicos.net/files/naclo/NACLO_2018_2_Q14.pdf",
+  "solution_pdf_url": "https://olimpicos.net/files/naclo/NACLO_2018_2_S14.pdf"
+}

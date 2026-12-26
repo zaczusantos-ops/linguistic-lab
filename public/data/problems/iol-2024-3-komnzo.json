@@ -1,0 +1,123 @@
+{
+  "id": "iol-2024-3-komnzo",
+  "title": "Komnzo",
+  "olympiad": "IOL",
+  "year": 2024,
+  "language": "Komnzo",
+  "type": "rosetta",
+  "difficulty": "Olympiad",
+  "source_url": "https://olimpicos.net/iol/#2024",
+  "round": "Individual Contest",
+  "problem_number": "3",
+  "intro": "Problem 3 (20 points). You are given the family tree of a Komnzo-speaking family and statements describing the family members’ relation to each other. Siblings are displayed in descending age order from left to right. The position of one family member, Toko, is known.\n\nToko",
+  "corpus": {
+    "sourceLabel": "Komnzo",
+    "targetLabel": "English / Gloss",
+    "entries": [
+      {
+        "id": "r-1",
+        "source": "woman",
+        "target": "siblings"
+      },
+      {
+        "id": "r-2",
+        "source": "1. Wafine Kuraiane nge rä.",
+        "target": "16. Trafe Tawthane …③."
+      },
+      {
+        "id": "r-3",
+        "source": "2. Mea Gwamane bäiŋaf yé.",
+        "target": "17. Mea Maragaane zath yé."
+      },
+      {
+        "id": "r-4",
+        "source": "3. Naimr Tokoane ŋame rä.",
+        "target": "18. Nfiyam Wimsane bäiŋam rä."
+      },
+      {
+        "id": "r-5",
+        "source": "4. Mea Wimsane ŋafe yé.",
+        "target": "19. Wims Gwamane yamit rä."
+      },
+      {
+        "id": "r-6",
+        "source": "5. Marua Kuraiane enat yé.",
+        "target": "20. Maraga Tawthane …④."
+      },
+      {
+        "id": "r-7",
+        "source": "6. Naimr Gwamane …①.",
+        "target": "21. Skri Gwamane ŋafe yé."
+      },
+      {
+        "id": "r-8",
+        "source": "7. Abia Maragaane ŋäwi yé.",
+        "target": "22. Naimr Maragaane zath ŋare rä."
+      },
+      {
+        "id": "r-9",
+        "source": "8. Tawth Kuraiane zath yé.",
+        "target": "23. Maraga Tokoane nge yé."
+      },
+      {
+        "id": "r-10",
+        "source": "9. Trafe Wafineane ŋame rä.",
+        "target": "24. Abia Tokoane ngth yé."
+      },
+      {
+        "id": "r-11",
+        "source": "10. Marua Maragaane zath yé.",
+        "target": "25. Toko Wimsane nane rä."
+      },
+      {
+        "id": "r-12",
+        "source": "11. Tawth Meaane …②.",
+        "target": "26. Toko Gwamane yamit rä."
+      },
+      {
+        "id": "r-13",
+        "source": "12. Abia Gwamane yamit yé.",
+        "target": "27. Maraga Wafineane zath yé."
+      },
+      {
+        "id": "r-14",
+        "source": "13. Tawth Wafineane nge yé.",
+        "target": "28. Nakre Wimsane yumad rä."
+      },
+      {
+        "id": "r-15",
+        "source": "14. Wafine Maragaane zath ŋare rä.",
+        "target": "29. Abia Wimsane nane yé."
+      },
+      {
+        "id": "r-16",
+        "source": "15. Kurai Wafineane ŋafe yé.",
+        "target": "30. Mabata …⑤ ngth …⑥."
+      }
+    ]
+  },
+  "tasks": [
+    {
+      "id": "t1",
+      "label": "a",
+      "prompt": "Fill in the family tree."
+    },
+    {
+      "id": "t2",
+      "label": "b",
+      "prompt": "Fill in the gaps (1–6)."
+    },
+    {
+      "id": "t3",
+      "label": "c",
+      "prompt": "The following statement is incorrect. Explain why and correct the mistake."
+    },
+    {
+      "id": "t4",
+      "label": "31",
+      "prompt": "Skri Abiaane ŋäwi yé. △ !      The Komnzo language belongs to the Yam family. It is spoken by approx. 250 people in Rouku village and the town of Morehead in the Western Province of Papua New Guinea. The Farem people – the primary speakers of Komnzo – practice sister exchange, whereby two men from different clans marry each other’s sisters (as seen in the family tree). ä = a in cat. ŋ = ng in hang. th = th in leather. z = ts in cats.            —Aida Davletova"
+    }
+  ],
+  "pdf_url": "https://olimpicos.net/files/iol/IOL_2024_Q1-5.pdf",
+  "solution_pdf_url": "https://olimpicos.net/files/iol/IOL_2024_S1-5.pdf"
+}

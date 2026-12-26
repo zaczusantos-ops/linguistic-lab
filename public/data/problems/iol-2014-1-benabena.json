@@ -1,0 +1,113 @@
+{
+  "id": "iol-2014-1-benabena",
+  "title": "Benabena",
+  "olympiad": "IOL",
+  "year": 2014,
+  "language": "Benabena",
+  "type": "rosetta",
+  "difficulty": "Olympiad",
+  "source_url": "https://olimpicos.net/iol/#2014",
+  "round": "Individual Contest",
+  "problem_number": "1",
+  "intro": "Your answers must be well-supported by argument. Even a perfectly correct answer will be given a low score unless accompanied by an explanation.\n\nProblem #1 (20 points). Here are some verb forms of Benabena and their English trans- lations: noli no ni leni",
+  "corpus": {
+    "sourceLabel": "Benabena",
+    "targetLabel": "English / Gloss",
+    "entries": [
+      {
+        "id": "r-1",
+        "source": "nohobe",
+        "target": "I am striking him"
+      },
+      {
+        "id": "r-2",
+        "source": "kahalune",
+        "target": "we will strike yousg"
+      },
+      {
+        "id": "r-3",
+        "source": "nokoho'ibe",
+        "target": "we both are striking yousg"
+      },
+      {
+        "id": "r-4",
+        "source": "nolenufu'inagihe",
+        "target": "because we both are piercing youpl"
+      },
+      {
+        "id": "r-5",
+        "source": "'ibe",
+        "target": "you both are piercing us"
+      },
+      {
+        "id": "r-6",
+        "source": "nofunagihe",
+        "target": "because I am piercing him"
+      },
+      {
+        "id": "r-7",
+        "source": "ne",
+        "target": "yousg are piercing him"
+      },
+      {
+        "id": "r-8",
+        "source": "la'ibe",
+        "target": "you both will pierce me"
+      },
+      {
+        "id": "r-9",
+        "source": "nonahatagihe",
+        "target": "because yousg are striking me"
+      },
+      {
+        "id": "r-10",
+        "source": "lenahalube",
+        "target": "I will strike youpl"
+      },
+      {
+        "id": "r-11",
+        "source": "nahalanagihe",
+        "target": "because youpl will strike me"
+      },
+      {
+        "id": "r-12",
+        "source": "lahala'ibe",
+        "target": "you both will strike us"
+      },
+      {
+        "id": "r-13",
+        "source": "nofutagihe",
+        "target": "because we are piercing him"
+      },
+      {
+        "id": "r-14",
+        "source": "lu'ibe",
+        "target": "we both will pierce youpl"
+      },
+      {
+        "id": "r-15",
+        "source": "noho'inagihe",
+        "target": "because we both are striking him"
+      }
+    ]
+  },
+  "tasks": [
+    {
+      "id": "t1",
+      "label": "a",
+      "prompt": "Translate into English: noni be, halu'ibe, li latagihe, nokufune, nolahanagihe."
+    },
+    {
+      "id": "t2",
+      "label": "b",
+      "prompt": "Translate into Benabena: • you both are striking him; • we will pierce yousg ; • because we are striking youpl ; • because youpl will pierce him. △! The Benabena language belongs to the Trans-New Guinea family. It is spoken by approx. 45,000 people in Papua New Guinea.                       \u0016Ivan Derzhanski Individual Contest Problems Problem #2 (20 points). Here are the singular, dual and plural forms of some Kiowa nouns and their English translations. Not all forms are given, although all exis"
+    },
+    {
+      "id": "t3",
+      "label": "1",
+      "prompt": "Ldiu ±e"
+    }
+  ],
+  "pdf_url": "https://olimpicos.net/files/iol/IOL_2014_Q1-5.pdf",
+  "solution_pdf_url": "https://olimpicos.net/files/iol/IOL_2014_S1-5.pdf"
+}

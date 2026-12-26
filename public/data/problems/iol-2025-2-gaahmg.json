@@ -1,0 +1,163 @@
+{
+  "id": "iol-2025-2-gaahmg",
+  "title": "Gaahmg",
+  "olympiad": "IOL",
+  "year": 2025,
+  "language": "Gaahmg",
+  "type": "rosetta",
+  "difficulty": "Olympiad",
+  "source_url": "https://olimpicos.net/iol/#2025",
+  "round": "Individual Contest",
+  "problem_number": "2",
+  "intro": "Problem 2 (20 points). Here are some phrases in Gaahmg and their English translations in arbitrary order:",
+  "corpus": {
+    "sourceLabel": "Gaahmg",
+    "targetLabel": "English / Gloss",
+    "entries": [
+      {
+        "id": "r-1",
+        "source": "1. ā fə̄ndə́g",
+        "target": "A. my aunts"
+      },
+      {
+        "id": "r-2",
+        "source": "2. á máámààd",
+        "target": "B. his horn"
+      },
+      {
+        "id": "r-3",
+        "source": "3. á tááðà",
+        "target": "C. yoursg anchor"
+      },
+      {
+        "id": "r-4",
+        "source": "4. áðág ūyùg",
+        "target": "D. my grandmother"
+      },
+      {
+        "id": "r-5",
+        "source": "5. āg pɛ̀bàrɛ̄ɛḡ",
+        "target": "E. our ribs"
+      },
+      {
+        "id": "r-6",
+        "source": "6. āg máàm",
+        "target": "F. his hammer"
+      },
+      {
+        "id": "r-7",
+        "source": "7. ɖɔ̄ɔr̄ íìnī",
+        "target": "G. my grindstones"
+      },
+      {
+        "id": "r-8",
+        "source": "8. ɛ̄ îl",
+        "target": "H. their grandmothers"
+      },
+      {
+        "id": "r-9",
+        "source": "9. ɛ̄ pɛ̄bārɛ̄ɛḡ",
+        "target": "I. yourpl grandfathers"
+      },
+      {
+        "id": "r-10",
+        "source": "10. ɛ̄g ìlə̄əḡ",
+        "target": "J. my cheeks"
+      },
+      {
+        "id": "r-11",
+        "source": "11. ɛ̄g tááðàd",
+        "target": "K. yoursg horns"
+      },
+      {
+        "id": "r-12",
+        "source": "12. gùùr ə̄yə̀n",
+        "target": "L. their horns"
+      },
+      {
+        "id": "r-13",
+        "source": "13. gùùrììg ə́nə̀g",
+        "target": "M. yoursg uncle"
+      },
+      {
+        "id": "r-14",
+        "source": "14. ɔ́ ābɛ́ɛ ́",
+        "target": "N. our grindstone"
+      },
+      {
+        "id": "r-15",
+        "source": "15. ɔ̄ bɔ̄ɔr̄ àà",
+        "target": "O. yourpl elbows"
+      },
+      {
+        "id": "r-16",
+        "source": "16. ɔ̄ ílə̀ə̀g",
+        "target": "P. his ribs"
+      },
+      {
+        "id": "r-17",
+        "source": "17. ɔ̄g tùndùlīīg",
+        "target": "Q. yoursg shoulder"
+      },
+      {
+        "id": "r-18",
+        "source": "̄",
+        "target": "R. his anchors"
+      },
+      {
+        "id": "r-19",
+        "source": "19. ʈɛ́ɛl̀ úùn",
+        "target": "S. our aunt"
+      },
+      {
+        "id": "r-20",
+        "source": "20. ʈɛ́ɛĺ ààg ínìgī",
+        "target": "T. yourpl dogs"
+      }
+    ]
+  },
+  "tasks": [
+    {
+      "id": "t1",
+      "label": "a",
+      "prompt": "Determine the correct correspondences."
+    },
+    {
+      "id": "t2",
+      "label": "b",
+      "prompt": "Based on the above data, you might think that the phrases ɛ̄ tááðà and ɛ̄ mə̄əð̄ would be incorrect, but in fact, they are correct. Translate the phrases and explain why they are unexpected."
+    },
+    {
+      "id": "t3",
+      "label": "c",
+      "prompt": "Translate to English:                               (d) Translate to Gaahmg:"
+    },
+    {
+      "id": "t4",
+      "label": "21",
+      "prompt": "āg bɔ̀ɔ̀rāāg                                       26. my grindstone"
+    },
+    {
+      "id": "t5",
+      "label": "22",
+      "prompt": "ɖɔ̄ɔr̄ ɛ́ɛḡ ə̄yə̀g                                27. their cheeks"
+    },
+    {
+      "id": "t6",
+      "label": "23",
+      "prompt": "ɛ̄ bɔ̄ɔr̄ ààg                                      28. yourpl anchor"
+    },
+    {
+      "id": "t7",
+      "label": "24",
+      "prompt": "ɔ̄ túndúlììg                                       29. our uncle"
+    },
+    {
+      "id": "t8",
+      "label": "25",
+      "prompt": "ɔ́ máàm                                            30. yoursg dogs △ !    The Gaahmg language belongs to the Eastern Sudanic family. It is spoken by approx. 100,000 people in the southeastern part of Sudan. a ≈ a in father, ə = a in about, ɛ = e in bed, i = ee in see, ɔ ≈ o in lord, u ≈ oo in pool. Signs above a vowel indicate tone: ˊ = high, ˉ = mid, ˋ = low, ˆ = falling. Double vowels are pronounced long. Other letters denote consonants."
+    }
+  ],
+  "pdf_url": "https://olimpicos.net/files/iol/IOL_2025_Q1-5.pdf",
+  "solution_pdf_url": "https://olimpicos.net/files/iol/IOL_2025_S1-5.pdf"
+}

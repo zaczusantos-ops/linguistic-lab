@@ -1,0 +1,111 @@
+{
+  "id": "naclo-2017-round-202-10-the-norwegian-problem-a-norw",
+  "title": "The Norwegian Problem / A Norwegian Problem / Norwegian Problems / The Norwegian Problems?",
+  "olympiad": "NACLO",
+  "year": 2017,
+  "language": "Norwegian",
+  "type": "kibuzi",
+  "difficulty": "Intermediate",
+  "source_url": "https://olimpicos.net/naclo/#2017",
+  "round": "Problems",
+  "problem_number": "10",
+  "intro": "Norwegian Problems? (1/3) [5 points] Norwegian is a Germanic language spoken by over 5 million people; it is one of the official languages of Nor- way. Below are some Norwegian sentences and their English translations mixed up. Answer the following questions in the Answer Sheets. J1. Match the correct English translation to its Norwegian counterpart. a.            b.                  c.            d.               e.              f.        g.     h. J2. Nouns in Norwegian can belong to one of three classes: Common (masculine-feminine), Feminine, or Neuter. The class determines how the noun can be used with determiners (words such as “the”, “a”, “an”) and be made plural. The nouns you encountered above are all regular and feature examples of all three clas- ses: Here are some more regular Norwegian nouns and their translations: Norwegian Problems? (2/3)",
+  "corpus": {
+    "sourceLabel": "Norwegian",
+    "targetLabel": "Translations (Scrambled)",
+    "sourceItems": [
+      {
+        "id": "s-1",
+        "text": "i."
+      },
+      {
+        "id": "s-2",
+        "text": "Norwegian noun"
+      },
+      {
+        "id": "s-3",
+        "text": "kvinne"
+      },
+      {
+        "id": "s-4",
+        "text": "bil"
+      },
+      {
+        "id": "s-5",
+        "text": "eple"
+      },
+      {
+        "id": "s-6",
+        "text": "Norwegian word"
+      },
+      {
+        "id": "s-7",
+        "text": "sko"
+      },
+      {
+        "id": "s-8",
+        "text": "mann"
+      },
+      {
+        "id": "s-9",
+        "text": "ikke"
+      }
+    ],
+    "targetItems": [
+      {
+        "id": "t-1",
+        "label": "A",
+        "text": "j."
+      },
+      {
+        "id": "t-2",
+        "label": "B",
+        "text": "Class"
+      },
+      {
+        "id": "t-3",
+        "label": "C",
+        "text": "Feminine"
+      },
+      {
+        "id": "t-4",
+        "label": "D",
+        "text": "Common"
+      },
+      {
+        "id": "t-5",
+        "label": "E",
+        "text": "Neuter"
+      },
+      {
+        "id": "t-6",
+        "label": "F",
+        "text": "English translation"
+      },
+      {
+        "id": "t-7",
+        "label": "G",
+        "text": "shoe"
+      },
+      {
+        "id": "t-8",
+        "label": "H",
+        "text": "man"
+      },
+      {
+        "id": "t-9",
+        "label": "I",
+        "text": "not"
+      }
+    ]
+  },
+  "tasks": [
+    {
+      "id": "t1",
+      "label": "1",
+      "prompt": "Solve the tasks in the Official Problem PDF and record your rules and translations here."
+    }
+  ],
+  "pdf_url": "https://olimpicos.net/files/naclo/NACLO_2017_2_Q10.pdf",
+  "solution_pdf_url": "https://olimpicos.net/files/naclo/NACLO_2017_2_S10.pdf"
+}

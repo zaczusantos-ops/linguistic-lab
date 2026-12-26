@@ -1,0 +1,48 @@
+{
+  "id": "naclo-2021-round-201-4-made-you-look",
+  "title": "Made You Look!",
+  "olympiad": "NACLO",
+  "year": 2021,
+  "language": "Made You Look!",
+  "type": "rosetta",
+  "difficulty": "Intermediate",
+  "source_url": "https://olimpicos.net/naclo/#2021",
+  "round": "Problems",
+  "problem_number": "4",
+  "intro": "How do humans process language? One way to study this question is with eye tracking, a technique that allows scientists to monitor where an experimental participant is looking while they listen to a sentence. Suppose that a person has been familiarized with this grid of images: The person is then read the sentences in the table below, and we track where their eyes fall as they listen to the bolded words.1 The table shows what the person’s predicted eye trajectory is for each of five different hypotheses about how humans might process language (note that the question mark means “not looking at any particular image”). For example, for the first sentence, Hypothesis 4 predicts the listener starts out looking at no specific image, then looks at Image U, then T, then Image E. Hypothesis 1 Hypothesis 2 Hypothesis 3 Hypothesis 4 Hypothesis 5 Mary had a little *lamp*                                          ?,E                 U                  ?,U,E               ?,U,T,E             (a) The guitar needs an *amp*                                         ?,T                 T                  ?,T                 ?,T                 T The flour is from a *mill*                                        ?,P                 P                  ?,P                 ?,P                 P",
+  "corpus": {
+    "sourceLabel": "Made You Look!",
+    "targetLabel": "English / Gloss",
+    "entries": [
+      {
+        "id": "r-1",
+        "source": "As a rabbit:",
+        "target": "As a duck:"
+      },
+      {
+        "id": "r-2",
+        "source": "pop",
+        "target": "soda"
+      },
+      {
+        "id": "r-3",
+        "source": "coke",
+        "target": "fizzy drink"
+      },
+      {
+        "id": "r-4",
+        "source": "Sentence",
+        "target": "Trajectory"
+      }
+    ]
+  },
+  "tasks": [
+    {
+      "id": "t1",
+      "label": "1",
+      "prompt": "Solve the tasks in the Official Problem PDF and record your rules and translations here."
+    }
+  ],
+  "pdf_url": "https://olimpicos.net/files/naclo/NACLO_2021_1_Q4.pdf",
+  "solution_pdf_url": "https://olimpicos.net/files/naclo/NACLO_2021_1_S4.pdf"
+}

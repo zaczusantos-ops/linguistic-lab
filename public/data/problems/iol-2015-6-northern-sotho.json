@@ -1,0 +1,238 @@
+{
+  "id": "iol-2015-6-northern-sotho",
+  "title": "Northern Sotho",
+  "olympiad": "IOL",
+  "year": 2015,
+  "language": "Northern Sotho",
+  "type": "rosetta",
+  "difficulty": "Olympiad",
+  "source_url": "https://olimpicos.net/iol/#2015",
+  "round": "Team Contest",
+  "problem_number": "6",
+  "intro": "Blagoevgrad (Bulgaria), 20–24 July 2015 Team Contest Problem\n\nWhile travelling in South Africa, one tourist was faced with a need to ﬁll in a certain document in Northern Sotho. Even though he did not know a word of that language, he easily ﬁgured out what this meant:\n\nNomoro ya phaspoto: (‘passport number’) Aterese ya emeile: (‘email address’)\n\nBut he did not know what this meant:\n\nLeina, sefane: Naga: Letšatšikgwedi la matswalo: Bong: Batswadi: Mma: Tate: Bana: Mmala wa mahlo:\n\nUnfortunately, no interpreter was available, just a monolingual dictionary of Northern Sotho. Here is what the tourist found there:",
+  "corpus": {
+    "sourceLabel": "Northern Sotho",
+    "targetLabel": "English / Gloss",
+    "entries": [
+      {
+        "id": "r-1",
+        "source": "mma",
+        "target": "motswadi wa ka wa mosadi, yo a mpelegego"
+      },
+      {
+        "id": "r-2",
+        "source": "tate",
+        "target": "monna yo a ntswetšego"
+      },
+      {
+        "id": "r-3",
+        "source": "bong",
+        "target": "sepharologanyi seo se šupago gore motho goba phoofolo ke monna goba mosadi"
+      },
+      {
+        "id": "r-4",
+        "source": "matswalo",
+        "target": "letšatši le kgwedi tšeo motho a belegilwego ka tšona"
+      },
+      {
+        "id": "r-5",
+        "source": "naga",
+        "target": "lefase leo le arotšwego la go ba le batho ba bantši, leo le nago le mmušo wo o"
+      },
+      {
+        "id": "r-6",
+        "source": "mmala",
+        "target": "ponagalo ya selo yeo gantši e ka tšwelelago gabotse ge e le mosegare ka lebaka"
+      },
+      {
+        "id": "r-7",
+        "source": "mahlo",
+        "target": "dikgokolwana tše pedi tša bošweu le boso tšeo di lego sefahlegong ka godimo"
+      },
+      {
+        "id": "r-8",
+        "source": "Basotho",
+        "target": "batho ba Afrika Borwa bao setlogong sa bona ba tšwago nageng ya Lesotho,"
+      },
+      {
+        "id": "r-9",
+        "source": "beke",
+        "target": "lebaka la go bopša ke matšatši a šupago"
+      },
+      {
+        "id": "r-10",
+        "source": "bona",
+        "target": "go diriša mahlo go lebelela"
+      },
+      {
+        "id": "r-11",
+        "source": "iri",
+        "target": "lebaka la nako la go bopša ke metsotso ye masometshela"
+      },
+      {
+        "id": "r-12",
+        "source": "kgwedi",
+        "target": "lebaka le le bopšago ke dibeke tše nne go iša go tše hlano"
+      },
+      {
+        "id": "r-13",
+        "source": "leina",
+        "target": "lentšu goba sehlopha sa mantšu seo se ﬁwago le go relwa motho gomme a"
+      },
+      {
+        "id": "r-14",
+        "source": "lekgolo",
+        "target": "nomoro ye kgolo ya go bopša ke masome a lesome"
+      },
+      {
+        "id": "r-15",
+        "source": "lesome",
+        "target": "nomoro ye nnyane ye e fetago senyane, ya go bopša ke ge go hlakanywa"
+      },
+      {
+        "id": "r-16",
+        "source": "letšatši",
+        "target": "1. lebaka la nako la go bopša ke diiri tše masomepedinne"
+      },
+      {
+        "id": "r-17",
+        "source": "metsotso",
+        "target": "lebaka la nako la go bopša ke metsotswana ye masometshela"
+      },
+      {
+        "id": "r-18",
+        "source": "monna",
+        "target": "motho wa bong bja botona"
+      },
+      {
+        "id": "r-19",
+        "source": "monwana",
+        "target": "setho sa mmele seo se lego seatleng goba leotong, sa dinokonoko sa go otlologa,"
+      },
+      {
+        "id": "r-20",
+        "source": "morwa",
+        "target": "ngwana wa mošemane"
+      },
+      {
+        "id": "r-21",
+        "source": "morwedi",
+        "target": "ngwana wa mosetsana"
+      },
+      {
+        "id": "r-22",
+        "source": "mosadi",
+        "target": "motho wa bong bja botshadi"
+      },
+      {
+        "id": "r-23",
+        "source": "mošemane",
+        "target": "ngwana wa bong bja botona"
+      },
+      {
+        "id": "r-24",
+        "source": "mosetsana",
+        "target": "ngwana wa bong bja botshadi"
+      },
+      {
+        "id": "r-25",
+        "source": "motswadi",
+        "target": "mosadi goba monna yo a nago le ngwana goba bana"
+      },
+      {
+        "id": "r-26",
+        "source": "ngwaga",
+        "target": "lebaka la dikgwedi tše lesomepedi"
+      },
+      {
+        "id": "r-27",
+        "source": "ngwedi",
+        "target": "selo sa nkgokolo seo se bonagalago bošego leratadimeng seo se tlišago seedi"
+      },
+      {
+        "id": "r-28",
+        "source": "nkgokolo",
+        "target": "sebopego sa go raretša seo se swanago le kgwele ya maoto, kenywa ya tamati,"
+      },
+      {
+        "id": "r-29",
+        "source": "nne",
+        "target": "nomoro ye nnyane ye e fetago tharo, ya go bopša ke ge go hlakanywa tharo"
+      },
+      {
+        "id": "r-30",
+        "source": "pedi",
+        "target": "nomoro ye nnyane ye e fetago tee, ya go bopša ke ge go hlakanywa tee le tee"
+      },
+      {
+        "id": "r-31",
+        "source": "seatla",
+        "target": "setho sa mmele seo se lego mafelelong a letsogo sa mphaphathi sa menwana,"
+      },
+      {
+        "id": "r-32",
+        "source": "sefane",
+        "target": "leina le tee leo maloko ka moka a lapa a le šomišago"
+      },
+      {
+        "id": "r-33",
+        "source": "šupa",
+        "target": "1. go emišetša letsogo pejana mola monwana o lebile pele ka nepo ya gore"
+      },
+      {
+        "id": "r-34",
+        "source": "tšhelete",
+        "target": "silibera le koporo tša nkgokolo goba pampiri yeo e ngwadilwego ya khutlonne,"
+      },
+      {
+        "id": "r-35",
+        "source": "koko",
+        "target": " makgolo, rakgolo"
+      },
+      {
+        "id": "r-36",
+        "source": "makgolo",
+        "target": "mmagotate goba mmagomma"
+      },
+      {
+        "id": "r-37",
+        "source": "rakgolo",
+        "target": "tatagotate goba tatagomma"
+      },
+      {
+        "id": "r-38",
+        "source": "setlogolo",
+        "target": "ngwana wa ngwanake"
+      },
+      {
+        "id": "r-39",
+        "source": "kgaetšedi",
+        "target": "ngwana wa batswadi ba ka wa mosetsana goba wa mosadi"
+      },
+      {
+        "id": "r-40",
+        "source": "moratho",
+        "target": "ngwana wa mmago, e ka ba wa mosetsana goba mošemane"
+      },
+      {
+        "id": "r-41",
+        "source": "!",
+        "target": "The Northern Sotho language belongs to the Bantu sub-branch of the Niger-Congo fam-"
+      },
+      {
+        "id": "r-42",
+        "source": "people use it as their ﬁrst language.",
+        "target": "—Boris Iomdin"
+      }
+    ]
+  },
+  "tasks": [
+    {
+      "id": "t1",
+      "label": "1",
+      "prompt": "Solve the tasks in the Official Problem PDF and record your rules and translations here."
+    }
+  ],
+  "pdf_url": "https://olimpicos.net/files/iol/IOL_2015_Q6.pdf",
+  "solution_pdf_url": "https://olimpicos.net/files/iol/IOL_2015_S6.pdf"
+}

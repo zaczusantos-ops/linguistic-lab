@@ -1,0 +1,174 @@
+{
+  "id": "naclo-2025-round-201-8-there-is-another-hand",
+  "title": "There Is Another Hand",
+  "olympiad": "NACLO",
+  "year": 2025,
+  "language": "Proto-Basque",
+  "type": "kibuzi",
+  "difficulty": "Intermediate",
+  "source_url": "https://olimpicos.net/naclo/#2025",
+  "round": "Problems",
+  "problem_number": "8",
+  "intro": "Most languages spoken in Europe today are Indo-European, brought to Europe by waves of migration 3000 to 8000 years ago. Before this, various other languages were spoken, such as the language of Minoan Crete, famous for its undeciphered writing system known as Linear A. Of these old European languages, only Basque survives, being spoken by around 800,000 people in northern Spain and southern France. In the same way that French and Spanish descend from Latin, modern-day Basque descends from an older language called Proto-Basque. Although there are no speakers of Proto-Basque left, linguists can use historical methods to attempt to reconstruct what words in Proto-Basque may have looked like. For example, here is one proposal for the Proto-Basque numbers 1-9, given in a random order. Note that since these words are reconstructed, rather than known for certain, they are preceded by *. Each of the Proto-Basque numbers are made of smaller word-parts, with meanings related to counting on your hand. For example, *berr-eri literally means another finger. Below are the word-parts of Proto-Basque numbers, with their English translations given in a random order.",
+  "corpus": {
+    "sourceLabel": "Proto-Basque",
+    "targetLabel": "Translations (Scrambled)",
+    "sourceItems": [
+      {
+        "id": "s-1",
+        "text": "i."
+      },
+      {
+        "id": "s-2",
+        "text": "J."
+      },
+      {
+        "id": "s-3",
+        "text": "ii."
+      },
+      {
+        "id": "s-4",
+        "text": "K."
+      },
+      {
+        "id": "s-5",
+        "text": "iii."
+      },
+      {
+        "id": "s-6",
+        "text": "L."
+      },
+      {
+        "id": "s-7",
+        "text": "iv."
+      },
+      {
+        "id": "s-8",
+        "text": "M."
+      },
+      {
+        "id": "s-9",
+        "text": "v."
+      },
+      {
+        "id": "s-10",
+        "text": "N."
+      },
+      {
+        "id": "s-11",
+        "text": "vi."
+      },
+      {
+        "id": "s-12",
+        "text": "O."
+      },
+      {
+        "id": "s-13",
+        "text": "vii."
+      },
+      {
+        "id": "s-14",
+        "text": "P."
+      },
+      {
+        "id": "s-15",
+        "text": "F."
+      },
+      {
+        "id": "s-16",
+        "text": "H."
+      }
+    ],
+    "targetItems": [
+      {
+        "id": "t-1",
+        "label": "A",
+        "text": "*ahur"
+      },
+      {
+        "id": "t-2",
+        "label": "B",
+        "text": "another"
+      },
+      {
+        "id": "t-3",
+        "label": "C",
+        "text": "*atz"
+      },
+      {
+        "id": "t-4",
+        "label": "D",
+        "text": "finger"
+      },
+      {
+        "id": "t-5",
+        "label": "E",
+        "text": "*az"
+      },
+      {
+        "id": "t-6",
+        "label": "F",
+        "text": "hand"
+      },
+      {
+        "id": "t-7",
+        "label": "G",
+        "text": "*bada"
+      },
+      {
+        "id": "t-8",
+        "label": "H",
+        "text": "(in) palm (of hand)"
+      },
+      {
+        "id": "t-9",
+        "label": "I",
+        "text": "*berr"
+      },
+      {
+        "id": "t-10",
+        "label": "J",
+        "text": "there is"
+      },
+      {
+        "id": "t-11",
+        "label": "K",
+        "text": "*eri"
+      },
+      {
+        "id": "t-12",
+        "label": "L",
+        "text": "with"
+      },
+      {
+        "id": "t-13",
+        "label": "M",
+        "text": "*oro"
+      },
+      {
+        "id": "t-14",
+        "label": "N",
+        "text": "whole"
+      },
+      {
+        "id": "t-15",
+        "label": "O",
+        "text": "G."
+      },
+      {
+        "id": "t-16",
+        "label": "P",
+        "text": "I."
+      }
+    ]
+  },
+  "tasks": [
+    {
+      "id": "t1",
+      "label": "1",
+      "prompt": "Solve the tasks in the Official Problem PDF and record your rules and translations here."
+    }
+  ],
+  "pdf_url": "https://olimpicos.net/files/naclo/NACLO_2025_1_Q8.pdf",
+  "solution_pdf_url": "https://olimpicos.net/files/naclo/NACLO_2025_1_S8.pdf"
+}

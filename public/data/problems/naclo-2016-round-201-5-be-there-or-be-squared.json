@@ -1,0 +1,38 @@
+{
+  "id": "naclo-2016-round-201-5-be-there-or-be-squared",
+  "title": "Be There, or be Squared",
+  "olympiad": "NACLO",
+  "year": 2016,
+  "language": "Arabic",
+  "type": "rosetta",
+  "difficulty": "Intermediate",
+  "source_url": "https://olimpicos.net/naclo/#2016",
+  "round": "Problems",
+  "problem_number": "5",
+  "intro": "The Huli language is a Trans-New Guinea language spoken in Papua New Guinea. E1. The perfect squares from 1 to 100 are written in Huli below, in scrambled order. Perfect squares are the numbers 1, 4, 9, 16, 25, … that are the products of multiplying a whole number by itself (e.g. 4 = 2 * 2). On your answer sheet, write the corresponding numbers in Arabic numerals (e.g., the number twelve is written as 12 in Arabic numerals). a. ngui ki, ngui tebone-gonaga waragaria b. mbira c. ngui dau, ngui waragane-gonaga waragaria d. nguira-ni pira e. nguira-ni mbira f. dira g. maria",
+  "corpus": {
+    "sourceLabel": "Arabic",
+    "targetLabel": "English / Gloss",
+    "entries": [
+      {
+        "id": "r-1",
+        "source": "g.",
+        "target": "h."
+      },
+      {
+        "id": "r-2",
+        "source": "i.",
+        "target": "j."
+      }
+    ]
+  },
+  "tasks": [
+    {
+      "id": "t1",
+      "label": "1",
+      "prompt": "Solve the tasks in the Official Problem PDF and record your rules and translations here."
+    }
+  ],
+  "pdf_url": "https://olimpicos.net/files/naclo/NACLO_2016_1_Q5.pdf",
+  "solution_pdf_url": "https://olimpicos.net/files/naclo/NACLO_2016_1_S5.pdf"
+}

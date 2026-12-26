@@ -1,0 +1,63 @@
+{
+  "id": "naclo-2025-round-202-13-relative-clauses",
+  "title": "Relative Clauses",
+  "olympiad": "NACLO",
+  "year": 2025,
+  "language": "Relative Clauses",
+  "type": "rosetta",
+  "difficulty": "Intermediate",
+  "source_url": "https://olimpicos.net/naclo/#2025",
+  "round": "Problems",
+  "problem_number": "13",
+  "intro": "Irish, also known as Gaeilge or Irish Gaelic, is spoken fluently by approximately 80,000 people in Ireland. It is a Celtic language, distantly related to English and many other languages of Europe. Here are five Irish sentences: M1. Below are three of the translations. To what Irish sentences do they correspond? Write one letter (A-E) beside each translation to match it to an Irish sentence above: A short sister has a kind brother. A smart brother has a greedy grandson. A shy nephew has a kind daughter. M2. Translate the remaining sentences, indicating the letter for each one: M3. Translate the following sentences to Irish: (a) A smart grandson has a shy daughter. (b) A greedy sister has a short nephew.",
+  "corpus": {
+    "sourceLabel": "Relative Clauses",
+    "targetLabel": "English / Gloss",
+    "entries": [
+      {
+        "id": "r-1",
+        "source": "A.",
+        "target": "Tá garmhac santach ag deartháir cliste."
+      },
+      {
+        "id": "r-2",
+        "source": "B.",
+        "target": "Tá iníon chineálta ag nia cúthail."
+      },
+      {
+        "id": "r-3",
+        "source": "C.",
+        "target": "Tá deirfiúr chliste ag garmhac cineálta."
+      },
+      {
+        "id": "r-4",
+        "source": "D.",
+        "target": "Tá deartháir cineálta ag deirfiúr bheag."
+      },
+      {
+        "id": "r-5",
+        "source": "E.",
+        "target": "Tá iníon shantach ag deirfiúr chúthail."
+      },
+      {
+        "id": "r-6",
+        "source": "Letter",
+        "target": "English translation"
+      },
+      {
+        "id": "r-7",
+        "source": "Letter",
+        "target": "English translation"
+      }
+    ]
+  },
+  "tasks": [
+    {
+      "id": "t1",
+      "label": "1",
+      "prompt": "Solve the tasks in the Official Problem PDF and record your rules and translations here."
+    }
+  ],
+  "pdf_url": "https://olimpicos.net/files/naclo/NACLO_2025_2_Q13.pdf",
+  "solution_pdf_url": "https://olimpicos.net/files/naclo/NACLO_2025_2_S13.pdf"
+}

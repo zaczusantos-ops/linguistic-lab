@@ -1,0 +1,58 @@
+{
+  "id": "naclo-2015-round-202-16-the-old-man-the-boats",
+  "title": "The Old Man the Boats",
+  "olympiad": "NACLO",
+  "year": 2015,
+  "language": "The Old Man the Boats",
+  "type": "rosetta",
+  "difficulty": "Intermediate",
+  "source_url": "https://olimpicos.net/naclo/#2015",
+  "round": "Problems",
+  "problem_number": "16",
+  "intro": "Ambiguity in sentences can be a source of humor. For example, \"flies\" can be a noun or a verb and \"like\" can be a verb or a preposition, resulting in the amusing juxtaposition of For this puzzle, we will be concerned with ambiguity in parts of speech (noun, verb, adjective, adverb, prepo- sition) as well as ambiguity in the structure of a sentence. The sentences below are bracketed to show the structure of the sentences. [ [ Time] [ flies [ like [ an arrow ] ] ] ]                [ [ Fruit flies ] [ like [ a banana ] ] ] Local ambiguity arises when there is not enough information midway through a sentence to decide on the parts of speech or the structure. For example, when you hear or see the words \"the old man\" you don't know whether the sentence will continue with \"man\" being a verb as in \"The old man the boats\" or as a noun as in \"The old man is wise.\" The structure of these two sentences is shown below. Notice that in addi- tion to changing its part of speech, the word \"man\" participates differently in the structure of the sentence. In \"The old man the boats\", \"man\" is grouped with \"the boats\" to make a verb phrase \"man the boats\", but in",
+  "corpus": {
+    "sourceLabel": "The Old Man the Boats",
+    "targetLabel": "English / Gloss",
+    "entries": [
+      {
+        "id": "r-1",
+        "source": "Time flies (verb) like (preposition) an arrow.",
+        "target": "Fruit flies (noun) like (verb) a banana."
+      },
+      {
+        "id": "r-2",
+        "source": "1.",
+        "target": "The old train the young."
+      },
+      {
+        "id": "r-3",
+        "source": "2.",
+        "target": "The thief seized by the police turned out to be our cousin."
+      },
+      {
+        "id": "r-4",
+        "source": "3.",
+        "target": "I convinced her children to do their homework."
+      },
+      {
+        "id": "r-5",
+        "source": "4.",
+        "target": "The man who whistles tunes pianos."
+      },
+      {
+        "id": "r-6",
+        "source": "5.",
+        "target": "The cotton clothing is drying in the sun."
+      }
+    ]
+  },
+  "tasks": [
+    {
+      "id": "t1",
+      "label": "1",
+      "prompt": "Solve the tasks in the Official Problem PDF and record your rules and translations here."
+    }
+  ],
+  "pdf_url": "https://olimpicos.net/files/naclo/NACLO_2015_2_Q16.pdf",
+  "solution_pdf_url": "https://olimpicos.net/files/naclo/NACLO_2015_2_S16.pdf"
+}

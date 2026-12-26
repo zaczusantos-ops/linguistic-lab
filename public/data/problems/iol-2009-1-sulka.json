@@ -1,0 +1,118 @@
+{
+  "id": "iol-2009-1-sulka",
+  "title": "Sulka",
+  "olympiad": "IOL",
+  "year": 2009,
+  "language": "Sulka",
+  "type": "rosetta",
+  "difficulty": "Olympiad",
+  "source_url": "https://olimpicos.net/iol/#2009",
+  "round": "Individual Contest",
+  "problem_number": "1",
+  "intro": "score unless accompanied by an explanation.\n\nProblem #1 (20 points). The following are phrases in English and their translations into the Sulka language:",
+  "corpus": {
+    "sourceLabel": "Sulka",
+    "targetLabel": "English / Gloss",
+    "entries": [
+      {
+        "id": "r-1",
+        "source": "1 betel nut",
+        "target": "a vhoi a tgiang"
+      },
+      {
+        "id": "r-2",
+        "source": "1 yam",
+        "target": "a tu a tgiang"
+      },
+      {
+        "id": "r-3",
+        "source": "2 betel nuts",
+        "target": "a lo vhoi a lomin"
+      },
+      {
+        "id": "r-4",
+        "source": "2 coconuts",
+        "target": "a lo ksie a lomin"
+      },
+      {
+        "id": "r-5",
+        "source": "3 betel nuts",
+        "target": "o vuo a korlotge"
+      },
+      {
+        "id": "r-6",
+        "source": "3 breadfruits",
+        "target": "a moulang hori orom a tgiang"
+      },
+      {
+        "id": "r-7",
+        "source": "4 yams",
+        "target": "o sngu a korlolo"
+      },
+      {
+        "id": "r-8",
+        "source": "6 yams",
+        "target": "o sngu a ktiëk hori orom a tgiang"
+      },
+      {
+        "id": "r-9",
+        "source": "7 betel nuts",
+        "target": "o vuo a ktiëk hori orom a lomin"
+      },
+      {
+        "id": "r-10",
+        "source": "10 breadfruits",
+        "target": "a lo ngaitegaap hori orom a moulang"
+      },
+      {
+        "id": "r-11",
+        "source": "10 coconuts",
+        "target": "a lo ngausmia hori orom a lomin"
+      },
+      {
+        "id": "r-12",
+        "source": "10 yams",
+        "target": "o sngu a lo ktiëk"
+      },
+      {
+        "id": "r-13",
+        "source": "15 coconuts",
+        "target": "o ngausmia a korlotge hori orom a korlotge"
+      },
+      {
+        "id": "r-14",
+        "source": "16 coconuts",
+        "target": "o ngausmia a korlolo"
+      },
+      {
+        "id": "r-15",
+        "source": "18 breadfruits",
+        "target": "o ngaitegaap a korlolo hori orom a moulang"
+      },
+      {
+        "id": "r-16",
+        "source": "18 yams",
+        "target": "o sngu a lo ktiëk hori orom a ktiëk hori orom a korlotge"
+      },
+      {
+        "id": "r-17",
+        "source": "19 betel nuts",
+        "target": "o vuo a lo ktiëk hori orom a ktiëk hori orom a korlolo"
+      },
+      {
+        "id": "r-18",
+        "source": "20 yams",
+        "target": "o sngu a mhelom"
+      }
+    ]
+  },
+  "tasks": [
+    {
+      "id": "t1",
+      "label": "a",
+      "prompt": "Translate into English:                                            (b) Translate into Sulka: a ksie a tgiang                                                       2 yams o ngaitegaap a korlotge                                               14 yams o ngausmia a ktiëk                                                   15 breadfruits o vuo a lo ktiëk hori orom a tgiang                                  20 betel nuts ! ! Sulka belongs to the East Papuan language family. It is spoken by approx. 3500 "
+    }
+  ],
+  "pdf_url": "https://olimpicos.net/files/iol/IOL_2009_Q1-5.pdf",
+  "solution_pdf_url": "https://olimpicos.net/files/iol/IOL_2009_S1-5.pdf"
+}

@@ -1,0 +1,163 @@
+{
+  "id": "aplo-2025-5-khasi",
+  "title": "Khasi",
+  "olympiad": "APLO",
+  "year": 2025,
+  "language": "Khasi",
+  "type": "phonology",
+  "difficulty": "Advanced",
+  "source_url": "https://olimpicos.net/aplo/#2025",
+  "round": "Problems",
+  "problem_number": "5",
+  "intro": "arbitrary order:",
+  "corpus": {
+    "formALabel": "Form A",
+    "formBLabel": "Form B",
+    "entries": [
+      {
+        "id": "p-1",
+        "formA": "ka blaŋ",
+        "formB": "A.",
+        "gloss": "to be black"
+      },
+      {
+        "id": "p-2",
+        "formA": "ka matyoŋ",
+        "formB": "B.",
+        "gloss": "big leaf"
+      },
+      {
+        "id": "p-3",
+        "formA": "ka niehblaŋ",
+        "formB": "C.",
+        "gloss": "breeding goat"
+      },
+      {
+        "id": "p-4",
+        "formA": "ka sla",
+        "formB": "D.",
+        "gloss": "father"
+      },
+      {
+        "id": "p-5",
+        "formA": "ki dieŋ",
+        "formB": "E.",
+        "gloss": "goatskin"
+      },
+      {
+        "id": "p-6",
+        "formA": "u kpa",
+        "formB": "F.",
+        "gloss": "iron (e.g. as a rod)"
+      },
+      {
+        "id": "p-7",
+        "formA": "u ladieŋtlaːy",
+        "formB": "G.",
+        "gloss": "palm tree leaf +"
+      },
+      {
+        "id": "p-8",
+        "formA": "u laŋkpa",
+        "formB": "H.",
+        "gloss": "pupil (of the eye)"
+      },
+      {
+        "id": "p-9",
+        "formA": "u nar",
+        "formB": "I.",
+        "gloss": "she-goat"
+      },
+      {
+        "id": "p-10",
+        "formA": "yoŋ",
+        "formB": "J.",
+        "gloss": "trees"
+      }
+    ]
+  },
+  "tasks": [
+    {
+      "id": "t1",
+      "label": "a",
+      "prompt": "Determine the correct correspondences. * *     * Below are some additional words in Khasi and their English translations, again in arbitrary order:"
+    },
+    {
+      "id": "t2",
+      "label": "11",
+      "prompt": "ka yit                     K.     to die"
+    },
+    {
+      "id": "t3",
+      "label": "12",
+      "prompt": "ki labaːmbriew             L.     to feed (someone/something)"
+    },
+    {
+      "id": "t4",
+      "label": "13",
+      "prompt": "ki yitkhmat                M.     glass (e.g. as a sheet)"
+    },
+    {
+      "id": "t5",
+      "label": "14",
+      "prompt": "pɨnbaːm                    N.     (blade of) grass"
+    },
+    {
+      "id": "t6",
+      "label": "15",
+      "prompt": "u khla                     O.     spectacles (plural) +"
+    },
+    {
+      "id": "t7",
+      "label": "16",
+      "prompt": "u laŋyap                   P.     straw"
+    },
+    {
+      "id": "t8",
+      "label": "17",
+      "prompt": "u phlaŋ                    Q.     male tiger"
+    },
+    {
+      "id": "t9",
+      "label": "18",
+      "prompt": "yap                        R.     man-eating tigers"
+    },
+    {
+      "id": "t10",
+      "label": "b",
+      "prompt": "Determine the correct correspondences."
+    },
+    {
+      "id": "t11",
+      "label": "c",
+      "prompt": "Translate into English:"
+    },
+    {
+      "id": "t12",
+      "label": "19",
+      "prompt": "baːm             20.       ka snieh           21.    ki khmat     22.   u laŋyoŋ Note that u laŋyoŋ has two possible translations in English. Give them both."
+    },
+    {
+      "id": "t13",
+      "label": "d",
+      "prompt": "Translate into Khasi:"
+    },
+    {
+      "id": "t14",
+      "label": "23",
+      "prompt": "glass (e.g. as a bottle)                       25.   to kill"
+    },
+    {
+      "id": "t15",
+      "label": "24",
+      "prompt": "iron (e.g. as a sheet)                         26.   tigress"
+    },
+    {
+      "id": "t16",
+      "label": "e",
+      "prompt": "Knowing that ka lieŋ means ‘boat’ in English, translate ‘sailors’ into Khasi. (!) No additional explanation besides the answers is required, nor will be marked. (continued on next page) △ !    Khasi belongs to the Khasic branch of the Austroasiatic family. It is spoken by approx. 1 million people in the Indian state of Meghalaya. kh, ŋ, ph, and y are consonants. ɨ is a vowel. The mark ː after a vowel indicates that it is"
+    }
+  ],
+  "pdf_url": "https://olimpicos.net/files/aplo/APLO_2025_Q5.pdf",
+  "solution_pdf_url": "https://olimpicos.net/files/aplo/APLO_2025_S5.pdf"
+}

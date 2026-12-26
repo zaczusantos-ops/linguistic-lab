@@ -1,0 +1,164 @@
+{
+  "id": "plo-2026-4-karuk",
+  "title": "Karuk",
+  "olympiad": "PLO",
+  "year": 2026,
+  "language": "Karuk",
+  "type": "phonology",
+  "difficulty": "Advanced",
+  "source_url": "https://olimpicos.net/plo/#2026",
+  "round": "Junior and Senior",
+  "problem_number": "4",
+  "intro": "Here are some words in Karuk and their translations in English, in arbitrary order:",
+  "corpus": {
+    "formALabel": "Form A",
+    "formBLabel": "Form B",
+    "entries": [
+      {
+        "id": "p-1",
+        "formA": "achiptik",
+        "formB": "A.",
+        "gloss": "black"
+      },
+      {
+        "id": "p-2",
+        "formA": "ahtaknih",
+        "formB": "B.",
+        "gloss": "car"
+      },
+      {
+        "id": "p-3",
+        "formA": "ahyup",
+        "formB": "C.",
+        "gloss": "cougar"
+      },
+      {
+        "id": "p-4",
+        "formA": "axakinivkih",
+        "formB": "D.",
+        "gloss": "deer excrement"
+      },
+      {
+        "id": "p-5",
+        "formA": "axakitrahyar",
+        "formB": "E.",
+        "gloss": "eight"
+      },
+      {
+        "id": "p-6",
+        "formA": "axaktikih",
+        "formB": "F.",
+        "gloss": "eyebrow"
+      },
+      {
+        "id": "p-7",
+        "formA": "axha",
+        "formB": "G.",
+        "gloss": "middle finger"
+      },
+      {
+        "id": "p-8",
+        "formA": "axkunish",
+        "formB": "H.",
+        "gloss": "midnight"
+      },
+      {
+        "id": "p-9",
+        "formA": "ikxaramkunish",
+        "formB": "I.",
+        "gloss": "red"
+      },
+      {
+        "id": "p-10",
+        "formA": "ikxaram'achip",
+        "formB": "J.",
+        "gloss": "seven"
+      },
+      {
+        "id": "p-11",
+        "formA": "ip'af",
+        "formB": "K.",
+        "gloss": "red deer"
+      },
+      {
+        "id": "p-12",
+        "formA": "ip'axkunish",
+        "formB": "L.",
+        "gloss": "ring finger"
+      },
+      {
+        "id": "p-13",
+        "formA": "kuyrakinivkih",
+        "formB": "M.",
+        "gloss": "to bleed"
+      },
+      {
+        "id": "p-14",
+        "formA": "pithvayupha",
+        "formB": "N.",
+        "gloss": "to have a spot over each eye"
+      },
+      {
+        "id": "p-15",
+        "formA": "uh'af",
+        "formB": "O.",
+        "gloss": "tobacco tar"
+      },
+      {
+        "id": "p-16",
+        "formA": "yupipih",
+        "formB": "P.",
+        "gloss": "twenty"
+      },
+      {
+        "id": "p-17",
+        "formA": "yupthukirar",
+        "formB": "Q.",
+        "gloss": "wildcat"
+      }
+    ]
+  },
+  "tasks": [
+    {
+      "id": "t1",
+      "label": "1",
+      "prompt": "(9 marks) Match between 1-17 and A-Q, knowing that ahpah means “steamship”."
+    },
+    {
+      "id": "t2",
+      "label": "2",
+      "prompt": "(3 marks) Translate to Karuk: night, tobacco, wheel"
+    },
+    {
+      "id": "t3",
+      "label": "3",
+      "prompt": "(3 marks) Translate to English: thukinkunish, yup, ah"
+    },
+    {
+      "id": "t4",
+      "label": "4",
+      "prompt": "(5 marks) Match between the following words in Karuk and the types of deer they describe among R-U:"
+    },
+    {
+      "id": "t5",
+      "label": "18",
+      "prompt": "axaktak"
+    },
+    {
+      "id": "t6",
+      "label": "19",
+      "prompt": "itroopa'ahar"
+    },
+    {
+      "id": "t7",
+      "label": "20",
+      "prompt": "kuyraktak"
+    },
+    {
+      "id": "t8",
+      "label": "21",
+      "prompt": "pithvathip Tobacco tar refers to specifically the sticky, resinous substance produced when tobacco is burned. Wildcats are closely related to domestic cats and are known for their vertical yellow eyes. Panthers, also known as cougars, are related cats known for their round green eyes. An apostrophe represents the sound in the middle of uh-oh. The Karuk language has tone and vowel length distinctions, which were not shown in this problem for simplicity."
+    }
+  ],
+  "pdf_url": "https://olimpicos.net/files/plo/PLO_2026_Q4.pdf"
+}

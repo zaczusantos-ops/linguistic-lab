@@ -1,0 +1,37 @@
+{
+  "id": "iol-2023-6-murrinh-patha",
+  "title": "Murrinh-patha",
+  "olympiad": "IOL",
+  "year": 2023,
+  "language": "Murrinh-patha",
+  "type": "rosetta",
+  "difficulty": "Olympiad",
+  "source_url": "https://olimpicos.net/iol/#2023",
+  "round": "Team Contest",
+  "problem_number": "6",
+  "intro": "en Bansko (Bulgaria), 23–29 July 2023 Team Contest Problem\n\nThe Murrinh-patha dictionary compiled by Chester S. Street with the help of Gregory Panpawa Mollingin 40 years ago, in 1983, begins as follows:\n\nMurrinh-patha is spoken by approximately 1,100 [Aboriginal people] (as either their first or second language) who live at Port Keats — Wadeye, Northern Territory, 250 kilometres to the south-west of Darwin. A small number of Murrinh-patha speakers also live on nearby cattle stations, and a number live at Kununurra, Western Australia.\n\nAt the time of the 2016 census, there were 1,973 native speakers of Murrinh-patha. According to some sources, there are more than 2,500 speakers now. It is one of the few Australian Aboriginal languages whose number of speakers has increased and whose usage has expanded over the past generation. The dictionary includes English–Murrinh-patha and Murrinh-patha–English sections and is 84 pages long. Sometimes there are pictures in the margins. The entries under the letter M in the second section begin on page 57 and end on page 61. All of these pages are reproduced below, with some minor adjustments and omissions. Further examples from the PhD thesis of Michael James Walsh from 1976 have also been added. English translations of the entries on each page are given after the relevant page, in arbitrary order.",
+  "corpus": {
+    "sourceLabel": "Murrinh-patha",
+    "targetLabel": "English / Notes",
+    "entries": []
+  },
+  "tasks": [
+    {
+      "id": "t1",
+      "label": "a",
+      "prompt": "Match the Murrinh-patha words and phrases with their English equivalents. Each Murrinh- patha dictionary entry has a single English equivalent."
+    },
+    {
+      "id": "t2",
+      "label": "b",
+      "prompt": "Restore translation 60-T-54 that was replaced by ***. (du, m) stands for dual masculine form. (du, f) stands for dual feminine form. Knowledge of the different species mentioned in the problem is not necessary for solving the problem. No additional explanation besides the answers is required, nor will be marked. —Boris Iomdin, Milena Veneva Editors: Samuel Ahmed, Ivan Derzhanski (technical editor), Hugh Dobbs, Dmitry Gerasimov, Ksenia Gilyarova, Stanislav Gurevich, Gabrijela Hladnik, Boris Iomdi"
+    },
+    {
+      "id": "t3",
+      "label": "60",
+      "prompt": "60-T-54 = 1   60-T-        12   60-T-        23    60-T-   34   60-T-   45   60-T- 2   60-T-        13   60-T-        24    60-T-   35   60-T-   46   60-T- 3   60-T-        14   60-T-        25    60-T-   36   60-T-   47   60-T- 4   60-T-        15   60-T-        26    60-T-   37   60-T-   48   60-T- 5   60-T-        16   60-T-        27    60-T-   38   60-T-   49   60-T- 6   60-T-        17   60-T-        28    60-T-   39   60-T-   50   60-T-"
+    }
+  ],
+  "pdf_url": "https://olimpicos.net/files/iol/IOL_2023_Q6.pdf",
+  "solution_pdf_url": "https://olimpicos.net/files/iol/IOL_2023_S6.pdf"
+}

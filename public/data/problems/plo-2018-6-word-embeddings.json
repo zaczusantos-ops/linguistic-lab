@@ -1,0 +1,128 @@
+{
+  "id": "plo-2018-6-word-embeddings",
+  "title": "Word Embeddings",
+  "olympiad": "PLO",
+  "year": 2018,
+  "language": "Word Embeddings",
+  "type": "rosetta",
+  "difficulty": "Advanced",
+  "source_url": "https://olimpicos.net/plo/#2018",
+  "round": "Senior",
+  "problem_number": "6",
+  "intro": "Problem designed by Monojit Choudhury Computers can “compute” mathematical functions that take numbers as input and give numbers as output. Therefore, in order to make computers understand and process human language, it is useful to represent words in terms of numbers. Computer scientists have come up with sophisticated techniques that encode words as “vectors”, i.e., a sequence of numbers. These are called word embeddings. It might be easier to think of word embedding as a mapping of words to points in an n-dimensional space. Let us assume that n = 2, i.e., words are mapped to points in a two-dimensional plane. The diagram in the left shows hypothetical word embeddings for 6 English words. As you can see in this example, words which have similar meanings or are used in",
+  "corpus": {
+    "sourceLabel": "Word Embeddings",
+    "targetLabel": "English / Gloss",
+    "entries": [
+      {
+        "id": "r-1",
+        "source": "Embedding",
+        "target": "Embedding"
+      },
+      {
+        "id": "r-2",
+        "source": "A",
+        "target": "<3,3>"
+      },
+      {
+        "id": "r-3",
+        "source": "J",
+        "target": "<8,13>"
+      },
+      {
+        "id": "r-4",
+        "source": "B",
+        "target": "<3,2>"
+      },
+      {
+        "id": "r-5",
+        "source": "K",
+        "target": "<4,7>"
+      },
+      {
+        "id": "r-6",
+        "source": "C",
+        "target": "<5,4>"
+      },
+      {
+        "id": "r-7",
+        "source": "L",
+        "target": "<5,6>"
+      },
+      {
+        "id": "r-8",
+        "source": "D",
+        "target": "<7,2>"
+      },
+      {
+        "id": "r-9",
+        "source": "M",
+        "target": "<3,8>"
+      },
+      {
+        "id": "r-10",
+        "source": "E",
+        "target": "<7,4>"
+      },
+      {
+        "id": "r-11",
+        "source": "N",
+        "target": "<9,10>"
+      },
+      {
+        "id": "r-12",
+        "source": "F",
+        "target": "<8,2>"
+      },
+      {
+        "id": "r-13",
+        "source": "O",
+        "target": "<11,11>"
+      },
+      {
+        "id": "r-14",
+        "source": "G",
+        "target": "<8,4>"
+      },
+      {
+        "id": "r-15",
+        "source": "P",
+        "target": "<8,12>"
+      },
+      {
+        "id": "r-16",
+        "source": "H",
+        "target": "<9,3>"
+      },
+      {
+        "id": "r-17",
+        "source": "Q",
+        "target": "<10,13>"
+      },
+      {
+        "id": "r-18",
+        "source": "I",
+        "target": "<10,6>"
+      }
+    ]
+  },
+  "tasks": [
+    {
+      "id": "t1",
+      "label": "1",
+      "prompt": "[Answer Booklet]: Match the English words to their Santali translations – A to Q. No explanation needed."
+    },
+    {
+      "id": "t2",
+      "label": "2",
+      "prompt": "[Answer Booklet]: Can you guess the embedding of the words: king, linguist, princess? Explain your answer."
+    },
+    {
+      "id": "t3",
+      "label": "3",
+      "prompt": "[Answer Booklet]: Give the English translation of the following Santali word. Notes: Santali is a language in the Munda subfamily of Austroasiatic languages. It is spoken by around 6.2 million people in India, Bangladesh, Bhutan and Nepal. Most of its speakers live in India, in the states of Jharkhand, Bihar, Odisha, Tripura, Mizoram, Assam and West Bengal. Since Santali did not have a script, it was written using the Roman script or the Eastern Nagari (Bangla) script. However, none of the exist"
+    }
+  ],
+  "pdf_url": "https://olimpicos.net/files/plo/PLO_2018_Q6.pdf",
+  "solution_pdf_url": "https://olimpicos.net/files/plo/PLO_2018_S6.pdf"
+}

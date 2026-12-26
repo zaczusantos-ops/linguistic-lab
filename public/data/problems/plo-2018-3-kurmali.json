@@ -1,0 +1,108 @@
+{
+  "id": "plo-2018-3-kurmali",
+  "title": "Kurmali",
+  "olympiad": "PLO",
+  "year": 2018,
+  "language": "Kurmali",
+  "type": "rosetta",
+  "difficulty": "Advanced",
+  "source_url": "https://olimpicos.net/plo/#2018",
+  "round": "Junior and Senior",
+  "problem_number": "3",
+  "intro": "Problem designed by Bornini Lahiri Here are sentences in Kurmali and their respective English translations.",
+  "corpus": {
+    "sourceLabel": "Kurmali",
+    "targetLabel": "English / Gloss",
+    "entries": [
+      {
+        "id": "r-1",
+        "source": "moi bat khau",
+        "target": "I ate rice"
+      },
+      {
+        "id": "r-2",
+        "source": "moira bat khayonu",
+        "target": "We ate rice"
+      },
+      {
+        "id": "r-3",
+        "source": "toi choani ke dekhliae",
+        "target": "You (Masculine) saw a girl"
+      },
+      {
+        "id": "r-4",
+        "source": "toira choara ke dekhlini",
+        "target": "You all saw the boys."
+      },
+      {
+        "id": "r-5",
+        "source": "choara choani ke dekhaone",
+        "target": "Boys saw a girl."
+      },
+      {
+        "id": "r-6",
+        "source": "choara ghar dekhaonu",
+        "target": "Boys saw the house."
+      },
+      {
+        "id": "r-7",
+        "source": "kokur kha",
+        "target": "Dog ate."
+      },
+      {
+        "id": "r-8",
+        "source": "kokura khayon",
+        "target": "Dogs ate."
+      },
+      {
+        "id": "r-9",
+        "source": "toi kokur ke dekhleou",
+        "target": "You (feminine) saw a dog."
+      },
+      {
+        "id": "r-10",
+        "source": "Radha Salman ke dekhuoi",
+        "target": "Radha saw Salman."
+      },
+      {
+        "id": "r-11",
+        "source": "choanira bhat khaenu",
+        "target": "Girls ate rice."
+      },
+      {
+        "id": "r-12",
+        "source": "Salman Radha ke putuli deaoe",
+        "target": "Salman gave a doll to Radha."
+      }
+    ]
+  },
+  "tasks": [
+    {
+      "id": "t1",
+      "label": "1",
+      "prompt": "[Answer Booklet]: Translate the following sentences in Kurmali."
+    },
+    {
+      "id": "t2",
+      "label": "1",
+      "prompt": "I saw Radha.                                4. A girl gave Radha dolls."
+    },
+    {
+      "id": "t3",
+      "label": "2",
+      "prompt": "I gave Salman rice.                         5. Radha saw the boys."
+    },
+    {
+      "id": "t4",
+      "label": "3",
+      "prompt": "Girls ate the rice.                         6. We saw a dog. Assignment 2: Explain how the grammar of the language works. Notes: (1) Kurmali is a language spoken in some of the districts of West Bengal, Jharkhand, Orissa and Madhya Pradesh. It is believed to be a mixed language. (2) The data has been modified slightly for ease of solvability."
+    },
+    {
+      "id": "t5",
+      "label": "4",
+      "prompt": "Imya Imyevna Rossiyov (20 marks) Problem designed by Saujas Vaduguru You are studying a Russian language and culture course in college, and as part of an assignment, you have to figure out how the Russian family naming system works. You are given the scheme of a family tree, and the statements by people where they name some people to whom they are related. These relatives may be their parent, child, or sibling. The statements include names of some people who do not fit in the given"
+    }
+  ],
+  "pdf_url": "https://olimpicos.net/files/plo/PLO_2018_Q3.pdf",
+  "solution_pdf_url": "https://olimpicos.net/files/plo/PLO_2018_S3.pdf"
+}

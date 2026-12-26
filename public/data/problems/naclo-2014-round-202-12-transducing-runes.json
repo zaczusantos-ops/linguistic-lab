@@ -1,0 +1,208 @@
+{
+  "id": "naclo-2014-round-202-12-transducing-runes",
+  "title": "Transducing Runes",
+  "olympiad": "NACLO",
+  "year": 2014,
+  "language": "Transducing Runes",
+  "type": "rosetta",
+  "difficulty": "Intermediate",
+  "source_url": "https://olimpicos.net/naclo/#2014",
+  "round": "Problems",
+  "problem_number": "12",
+  "intro": "Before the Roman alphabet was introduced to Northern Europe, much of Scandinavia and what is now Great Britain used a writing system called Runic. These symbols have recently gained increasing popular- ity because the fantasy author J.R.R. Tolkien adapted an Anglo-Saxon Runic writing called Futhorc in his series Lord of the Rings (and The Hobbit). This problem is about mathematical constructs that we can use to turn Roman text (i.e., what English is written in) into runes. This is not a simple substitution, however, because there is not a one-to-one con- nection between Roman letters and runes. For example, these words become the following runes. To make things cleaner, we're assuming that every word written in Roman characters is followed by a # to mark the end of the word. You can assume that every input Latin word will be terminated by a #, and that this be- sat# eat# heat#",
+  "corpus": {
+    "sourceLabel": "Transducing Runes",
+    "targetLabel": "English / Gloss",
+    "entries": [
+      {
+        "id": "r-1",
+        "source": "YOUR NAME:",
+        "target": "REGISTRATION #"
+      },
+      {
+        "id": "r-2",
+        "source": "comes",
+        "target": "in runes."
+      },
+      {
+        "id": "r-3",
+        "source": "Roman",
+        "target": "Runic"
+      },
+      {
+        "id": "r-4",
+        "source": "a",
+        "target": "ea"
+      },
+      {
+        "id": "r-5",
+        "source": "e",
+        "target": "ee"
+      },
+      {
+        "id": "r-6",
+        "source": "h",
+        "target": "th"
+      },
+      {
+        "id": "r-7",
+        "source": "s",
+        "target": "st"
+      },
+      {
+        "id": "r-8",
+        "source": "t",
+        "target": "#"
+      },
+      {
+        "id": "r-9",
+        "source": "YOUR NAME:",
+        "target": "REGISTRATION #"
+      },
+      {
+        "id": "r-10",
+        "source": "",
+        "target": "but if we see e we output nothing."
+      },
+      {
+        "id": "r-11",
+        "source": "for example, if we then see a, we output",
+        "target": ", which allows us to turn the input of e followed by a into the"
+      },
+      {
+        "id": "r-12",
+        "source": "YOUR NAME:",
+        "target": "REGISTRATION #"
+      },
+      {
+        "id": "r-13",
+        "source": "D) thee#",
+        "target": "start"
+      },
+      {
+        "id": "r-14",
+        "source": "YOUR NAME:",
+        "target": "REGISTRATION #"
+      },
+      {
+        "id": "r-15",
+        "source": "YOUR NAME:",
+        "target": "REGISTRATION #"
+      },
+      {
+        "id": "r-16",
+        "source": "(a) g : A",
+        "target": "_____"
+      },
+      {
+        "id": "r-17",
+        "source": "(e) n : E",
+        "target": "_____"
+      },
+      {
+        "id": "r-18",
+        "source": "(b) g : B",
+        "target": "_____"
+      },
+      {
+        "id": "r-19",
+        "source": "(f) t : G",
+        "target": "_____"
+      },
+      {
+        "id": "r-20",
+        "source": "(c) h : C",
+        "target": "_____"
+      },
+      {
+        "id": "r-21",
+        "source": "(g) n : H",
+        "target": "_____"
+      },
+      {
+        "id": "r-22",
+        "source": "(d) a : D",
+        "target": "_____"
+      },
+      {
+        "id": "r-23",
+        "source": "Transducer Single Runes",
+        "target": "Double Runes"
+      },
+      {
+        "id": "r-24",
+        "source": "States",
+        "target": "Transitions"
+      },
+      {
+        "id": "r-25",
+        "source": "(h),",
+        "target": "(t)"
+      },
+      {
+        "id": "r-26",
+        "source": "(h),",
+        "target": "(s),"
+      },
+      {
+        "id": "r-27",
+        "source": "(st),",
+        "target": "(th)"
+      },
+      {
+        "id": "r-28",
+        "source": "(h),",
+        "target": "(g),"
+      },
+      {
+        "id": "r-29",
+        "source": "(ng),",
+        "target": "(st),"
+      },
+      {
+        "id": "r-30",
+        "source": "(e),",
+        "target": "(h),"
+      },
+      {
+        "id": "r-31",
+        "source": "(nd),",
+        "target": "(ng),"
+      },
+      {
+        "id": "r-32",
+        "source": "(g),",
+        "target": "(n),"
+      },
+      {
+        "id": "r-33",
+        "source": "(st),",
+        "target": "(th)"
+      },
+      {
+        "id": "r-34",
+        "source": "(s),",
+        "target": "(t)"
+      }
+    ]
+  },
+  "tasks": [
+    {
+      "id": "t1",
+      "label": "A",
+      "prompt": "How many transitions does transducer C have?"
+    },
+    {
+      "id": "t2",
+      "label": "B",
+      "prompt": "How many states does transducer D have?"
+    },
+    {
+      "id": "t3",
+      "label": "C",
+      "prompt": "How many transitions does transducer D have?"
+    }
+  ],
+  "pdf_url": "https://olimpicos.net/files/naclo/NACLO_2014_2_Q12.pdf",
+  "solution_pdf_url": "https://olimpicos.net/files/naclo/NACLO_2014_2_S12.pdf"
+}

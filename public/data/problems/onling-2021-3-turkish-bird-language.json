@@ -1,0 +1,26 @@
+{
+  "id": "onling-2021-3-turkish-bird-language",
+  "title": "Turkish Bird Language",
+  "olympiad": "OnLing",
+  "year": 2021,
+  "language": "Turkish Bird Language",
+  "type": "rosetta",
+  "difficulty": "Intermediate",
+  "source_url": "https://olimpicos.net/onling/#2021",
+  "round": "Problems",
+  "problem_number": "3",
+  "intro": "OnLing 2021 (Problems) — Problem 3: Turkish Bird Language.\n\nOpen the Official Problem PDF above to inspect any diagrams, scripts, or full formatting.",
+  "corpus": {
+    "sourceLabel": "Turkish Bird Language",
+    "targetLabel": "English / Notes",
+    "entries": []
+  },
+  "tasks": [
+    {
+      "id": "t1",
+      "label": "1",
+      "prompt": "Solve the tasks in the Official Problem PDF and record your rules and translations here."
+    }
+  ],
+  "solution_pdf_url": "https://olimpicos.net/files/onling/OnLing_2021_S1-4.pdf"
+}

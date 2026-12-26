@@ -1,0 +1,100 @@
+{
+  "id": "naclo-2024-round-201-1-holy-roman-shorthand",
+  "title": "Holy Roman Shorthand",
+  "olympiad": "NACLO",
+  "year": 2024,
+  "language": "Holy Roman Shorthand",
+  "type": "phonology",
+  "difficulty": "Intermediate",
+  "source_url": "https://olimpicos.net/naclo/#2024",
+  "round": "Problems",
+  "problem_number": "1",
+  "intro": "All material in this booklet © 2024, North American Computational Linguistics Open Competition and the authors of the individual problems. Please do not copy or distribute without permission.\n\nBefore the printing press was invented, books had to be copied by hand. In Medieval Europe, most of this copying was done by monks. Poor lighting and other factors made this a difficult, often painful, task 1 – so it’s no wonder that monks developed an extensive system of abbreviations to speed up their work! For example, if a monk wanted to write the Latin words revertitur and illorum, they might have written: and Below are some examples of abbreviated Latin2 words you might find in a Medieval manuscript. Note that we’ve made some formatting changes when typing them up. Next to each one is the full (un-shortened) Latin word it corresponds to. In the right column, one possible English translation of the word is given. The English translations, and knowledge of Latin in general, aren’t necessary or helpful to solve this problem.",
+  "corpus": {
+    "formALabel": "Form A",
+    "formBLabel": "Form B",
+    "entries": [
+      {
+        "id": "p-1",
+        "formA": "Abbreviated Latin word",
+        "formB": "Latin word",
+        "gloss": "English translation"
+      },
+      {
+        "id": "p-2",
+        "formA": "reu9ti2",
+        "formB": "revertitur",
+        "gloss": "she returns"
+      },
+      {
+        "id": "p-3",
+        "formA": "cul",
+        "formB": "procul",
+        "gloss": "far"
+      },
+      {
+        "id": "p-4",
+        "formA": "su9",
+        "formB": "suus",
+        "gloss": "its own"
+      },
+      {
+        "id": "p-5",
+        "formA": "īp9p7uu",
+        "formB": "imperpetuum",
+        "gloss": "not lasting"
+      },
+      {
+        "id": "p-6",
+        "formA": "illo",
+        "formB": "illorum",
+        "gloss": "of theirs"
+      },
+      {
+        "id": "p-7",
+        "formA": "(a)",
+        "formB": "conversatio",
+        "gloss": "conversation"
+      },
+      {
+        "id": "p-8",
+        "formA": "(b)",
+        "formB": "fortis",
+        "gloss": "strong"
+      },
+      {
+        "id": "p-9",
+        "formA": "(c)",
+        "formB": "complexio",
+        "gloss": "combination"
+      },
+      {
+        "id": "p-10",
+        "formA": "(d)",
+        "formB": "martis",
+        "gloss": "of Mars"
+      },
+      {
+        "id": "p-11",
+        "formA": "(e)",
+        "formB": "caveret",
+        "gloss": "he might fear"
+      },
+      {
+        "id": "p-12",
+        "formA": "(f)",
+        "formB": "introductum",
+        "gloss": "introduced"
+      }
+    ]
+  },
+  "tasks": [
+    {
+      "id": "t1",
+      "label": "1",
+      "prompt": "question (A4), there is only one correct abbreviation for each Latin word, because other ways of abbreviating would not satisfy the constraints imposed by the symbol bank."
+    }
+  ],
+  "pdf_url": "https://olimpicos.net/files/naclo/NACLO_2024_1_Q1-8.pdf",
+  "solution_pdf_url": "https://olimpicos.net/files/naclo/NACLO_2024_1_S1-8.pdf"
+}

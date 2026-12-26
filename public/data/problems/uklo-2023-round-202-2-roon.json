@@ -1,0 +1,103 @@
+{
+  "id": "uklo-2023-round-202-2-roon",
+  "title": "Roon",
+  "olympiad": "UKLO",
+  "year": 2023,
+  "language": "Roon",
+  "type": "rosetta",
+  "difficulty": "Intermediate",
+  "source_url": "https://olimpicos.net/uklo/#2023",
+  "round": "Problems",
+  "problem_number": "2",
+  "intro": "Problem 2. Roon (15 marks) Roon is an Austronesian language spoken by more than 1,000 people in Western New Guinea, which has changed significantly since it was first recorded by European explorers over 150 years ago. This problem investigates Roon numerals as they were spoken in 1855, 1955, and 2012. Note that some numerals are slightly simplified, and that ŋ is a consonant. Some numerals such as 2 have remained the same, while others such as 10 have changed once. However, the majority of them, including 7         Teluk Wondama, New Guinea and 32, have changed twice. Below are some more numerical expressions in Roon, representing the same value but in different years. + and × represent addition and multiplication respectively.",
+  "corpus": {
+    "sourceLabel": "Roon",
+    "targetLabel": "English / Gloss",
+    "entries": [
+      {
+        "id": "r-1",
+        "source": "Name:",
+        "target": "2023-Round 2"
+      },
+      {
+        "id": "r-2",
+        "source": "#",
+        "target": "1855"
+      },
+      {
+        "id": "r-3",
+        "source": "1955",
+        "target": "2012"
+      },
+      {
+        "id": "r-4",
+        "source": "#",
+        "target": "1855"
+      },
+      {
+        "id": "r-5",
+        "source": "1955",
+        "target": "2012"
+      },
+      {
+        "id": "r-6",
+        "source": "(a)",
+        "target": "nuru × ŋokor"
+      },
+      {
+        "id": "r-7",
+        "source": "rimeyosier",
+        "target": "yosier + rim"
+      },
+      {
+        "id": "r-8",
+        "source": "(b)",
+        "target": "onem × fak"
+      },
+      {
+        "id": "r-9",
+        "source": "iŋokor × rimiŋokor",
+        "target": "ares nuru beberin fiak"
+      },
+      {
+        "id": "r-10",
+        "source": "(c)",
+        "target": "safur onem + onemefak"
+      },
+      {
+        "id": "r-11",
+        "source": "aresoyosier rim",
+        "target": "siu × nuru + fik"
+      },
+      {
+        "id": "r-12",
+        "source": "#",
+        "target": "1855"
+      },
+      {
+        "id": "r-13",
+        "source": "1955",
+        "target": "2012"
+      },
+      {
+        "id": "r-14",
+        "source": "(l)",
+        "target": "(m)"
+      },
+      {
+        "id": "r-15",
+        "source": "(n)",
+        "target": "safur fik"
+      }
+    ]
+  },
+  "tasks": [
+    {
+      "id": "t1",
+      "label": "1",
+      "prompt": "Question 2 Page 1 of 1"
+    }
+  ],
+  "pdf_url": "https://olimpicos.net/files/uklo/UKLO_2023_2_Q2.pdf",
+  "solution_pdf_url": "https://olimpicos.net/files/uklo/UKLO_2023_2_S2.pdf"
+}

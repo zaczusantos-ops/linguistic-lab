@@ -1,0 +1,88 @@
+{
+  "id": "iol-2006-2-catalan",
+  "title": "Catalan",
+  "olympiad": "IOL",
+  "year": 2006,
+  "language": "Catalan",
+  "type": "rosetta",
+  "difficulty": "Olympiad",
+  "source_url": "https://olimpicos.net/iol/#2006",
+  "round": "Individual Contest",
+  "problem_number": "2",
+  "intro": "Problem №2 (20 marks) The plural of Catalan2 nouns is usually formed by adding the ending -s. But if the noun ends in one of the letters s, x or ç, more complex rules apply. Here are the singular and the plural forms of some Catalan nouns (in simplified spelling) and their English translations. Some forms are missing. el contumaç els contumaços rebel els tastaolletes frivolous person",
+  "corpus": {
+    "sourceLabel": "Catalan",
+    "targetLabel": "English / Gloss",
+    "entries": [
+      {
+        "id": "r-1",
+        "source": "el apèndix",
+        "target": "els apèndixsappendix"
+      },
+      {
+        "id": "r-2",
+        "source": "el bastaix",
+        "target": "carrier"
+      },
+      {
+        "id": "r-3",
+        "source": "el troleibús",
+        "target": "trolleybus"
+      },
+      {
+        "id": "r-4",
+        "source": "les clos",
+        "target": "meadow"
+      },
+      {
+        "id": "r-5",
+        "source": "el iris",
+        "target": "rainbow"
+      },
+      {
+        "id": "r-6",
+        "source": "el llaç",
+        "target": "loop"
+      },
+      {
+        "id": "r-7",
+        "source": "el ònix",
+        "target": "onyx"
+      },
+      {
+        "id": "r-8",
+        "source": "el pàncrees els pàncrees",
+        "target": "pancreas"
+      },
+      {
+        "id": "r-9",
+        "source": "la pelvis",
+        "target": "pelvis"
+      },
+      {
+        "id": "r-10",
+        "source": "el pis",
+        "target": "flat, lodgings"
+      },
+      {
+        "id": "r-11",
+        "source": "la trencadís les trencadís",
+        "target": "piece of crockery"
+      },
+      {
+        "id": "r-12",
+        "source": "la xeix",
+        "target": "(the letter) x"
+      }
+    ]
+  },
+  "tasks": [
+    {
+      "id": "t1",
+      "label": "1",
+      "prompt": "Assignment 1. Fill the gaps. Explain your solution. Assignment 2. The marks ` and ´ indicate the stress in certain Catalan words. Find out when they are used. Assignment 3. Which syllable is stressed in those words where there is no ` or ´ mark? Boris Iomdin 2 Catalan is one of the Romance languages. It is spoken by approx. 8 mln people, mostly living in Spain, but also in France and Andorra. Problem №3 (20 marks) Here are several Khmer words written in a special variety of the traditional Khmer"
+    }
+  ],
+  "pdf_url": "https://olimpicos.net/files/iol/IOL_2006_Q1-5.pdf",
+  "solution_pdf_url": "https://olimpicos.net/files/iol/IOL_2006_S1-5.pdf"
+}

@@ -1,0 +1,108 @@
+{
+  "id": "uklo-2025-round-202-5-kavalan",
+  "title": "Kavalan",
+  "olympiad": "UKLO",
+  "year": 2025,
+  "language": "Kavalan",
+  "type": "rosetta",
+  "difficulty": "Intermediate",
+  "source_url": "https://olimpicos.net/uklo/#2025",
+  "round": "Problems",
+  "problem_number": "5",
+  "intro": "Problem 5. Kavalan (25 marks) Different languages use different strategies to focus on particular words in the sentence. For example, English speakers change their tone of voice to emphasize a particular word: Mary drank the water and Mary drank the water have different meanings. You can even extract the subject for extra emphasis: Mary, she drank the water. Other languages have different strategies. Kavalan is a critically endangered language spoken in Taiwan. As of 2000 it only had 24 re- maining speakers, most of whom were elderly. Below are some sentences in Kavalan in a simplified transcription, along with their English translations. Focused words or phrases are underlined.\n\nQ 5.1 Translate the following sentences into English, indicating the focused words or phrases by underlying: Q 5.2 Translate the following sentences into Kavalan:",
+  "corpus": {
+    "sourceLabel": "Kavalan",
+    "targetLabel": "English / Gloss",
+    "entries": [
+      {
+        "id": "r-1",
+        "source": "qasirr ya tiapzangawcia",
+        "target": "That crab is fast."
+      },
+      {
+        "id": "r-2",
+        "source": "tmaytaiku tu rrutung",
+        "target": "I see the monkey."
+      },
+      {
+        "id": "r-3",
+        "source": "qananti na sunisku ya liuqay qamasimna",
+        "target": "My child begins to eat his rotten sour orange."
+      },
+      {
+        "id": "r-4",
+        "source": "ipirisu ni",
+        "target": "Do you hear?"
+      },
+      {
+        "id": "r-5",
+        "source": "ipiransu ya taquzay lamuku",
+        "target": "You hear my sleeping village."
+      },
+      {
+        "id": "r-6",
+        "source": "tikiskisku tu tarreb ya sarriqsu",
+        "target": "I cut the box with your knife."
+      },
+      {
+        "id": "r-7",
+        "source": "tmataktiina tu rasung ta buqankuan",
+        "target": "He begins to dig the well in my sand."
+      },
+      {
+        "id": "r-8",
+        "source": "qman tu kitutay taquq ya wasucia ta Kalinkuan",
+        "target": "That dog eats the small chicken in Hualien."
+      },
+      {
+        "id": "r-9",
+        "source": "liuq ya qamasim",
+        "target": "The sour orange is rotten."
+      },
+      {
+        "id": "r-10",
+        "source": "tipukunti na suniscia tu taquq ya tunun",
+        "target": "That child begins to hit the chicken with the stick."
+      },
+      {
+        "id": "r-11",
+        "source": "tatakan na wasuku ya rasung",
+        "target": "My dog digs the well."
+      },
+      {
+        "id": "r-12",
+        "source": "tmutun tu krisiwcia ya tazungan ni",
+        "target": "Does the woman burn that money?"
+      },
+      {
+        "id": "r-13",
+        "source": "rrasaansu ya rrutungcia ni",
+        "target": "Do you buy that monkey?"
+      },
+      {
+        "id": "r-14",
+        "source": "taytaannati ya busarray wasuta",
+        "target": "He begins to see our white dog."
+      },
+      {
+        "id": "r-15",
+        "source": "busarr ya buqan ta Taypakan ni",
+        "target": "Is the sand white in Taipei?"
+      },
+      {
+        "id": "r-16",
+        "source": "titaytasu tu kitutay lamu ya matasu",
+        "target": "You see the small village with your eyes."
+      }
+    ]
+  },
+  "tasks": [
+    {
+      "id": "t1",
+      "label": "1",
+      "prompt": "Solve the tasks in the Official Problem PDF and record your rules and translations here."
+    }
+  ],
+  "pdf_url": "https://olimpicos.net/files/uklo/UKLO_2025_2_Q5.pdf",
+  "solution_pdf_url": "https://olimpicos.net/files/uklo/UKLO_2025_2_S5.pdf"
+}

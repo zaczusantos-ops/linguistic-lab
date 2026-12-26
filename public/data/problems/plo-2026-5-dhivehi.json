@@ -1,0 +1,177 @@
+{
+  "id": "plo-2026-5-dhivehi",
+  "title": "Dhivehi",
+  "olympiad": "PLO",
+  "year": 2026,
+  "language": "Dhivehi",
+  "type": "rosetta",
+  "difficulty": "Foundation",
+  "source_url": "https://olimpicos.net/plo/#2026",
+  "round": "Junior",
+  "problem_number": "5",
+  "intro": "Given below are some sentences in English: And here are their translations into Dhivehi, in arbitrary order:",
+  "corpus": {
+    "sourceLabel": "Dhivehi",
+    "targetLabel": "English / Gloss",
+    "entries": [
+      {
+        "id": "r-1",
+        "source": "Problem 5: Dhivehi",
+        "target": "(30 marks)"
+      },
+      {
+        "id": "r-2",
+        "source": "1. I take your chair.",
+        "target": "11. I will hit the donkey."
+      },
+      {
+        "id": "r-3",
+        "source": "2. The friend accidentally asks the bird.",
+        "target": "12. The friend’s bird will look at the fire."
+      },
+      {
+        "id": "r-4",
+        "source": "3. Your child starts (with) the coconut.",
+        "target": "13. The child looks at the tasty coconut."
+      },
+      {
+        "id": "r-5",
+        "source": "4. I will accidentally start the white fire.",
+        "target": "14. The donkey accidentally hits the small chair."
+      },
+      {
+        "id": "r-6",
+        "source": "6. You will drop the small child.",
+        "target": "chair."
+      },
+      {
+        "id": "r-7",
+        "source": "7. The child accidentally takes the chair.",
+        "target": "16. You accidentally ask the friend."
+      },
+      {
+        "id": "r-8",
+        "source": "8. The donkey will accidentally drop the ba-",
+        "target": "17. The bird will accidentally drop the tasty ba-"
+      },
+      {
+        "id": "r-9",
+        "source": "nana.",
+        "target": "nana."
+      },
+      {
+        "id": "r-10",
+        "source": "10. The white banana will start the fire.",
+        "target": "banana."
+      },
+      {
+        "id": "r-11",
+        "source": "A. Aharen himāru jahānan.",
+        "target": "J. Raṭṭessa’ dūni ehē."
+      },
+      {
+        "id": "r-12",
+        "source": "B. Aharena’ hudu alifān feṣēne.",
+        "target": "K. Darifuḷu mīru kāṣi balā."
+      },
+      {
+        "id": "r-13",
+        "source": "C. Hudu kāṭṭa’ goṇḍi jehē.",
+        "target": "L. Kalē kuḍa darifuḷu vaṭṭāne."
+      },
+      {
+        "id": "r-14",
+        "source": "D. Himāra’ donkeyo veṭṭēne.",
+        "target": "M. Dūñña’ mīru donkeyo veṭṭēne."
+      },
+      {
+        "id": "r-15",
+        "source": "E. Aharen kalēge goṇḍi nagan.",
+        "target": "N. Hudu donkeyo alifān faṣāne."
+      },
+      {
+        "id": "r-16",
+        "source": "F. Raṭṭehīge dūni alifān balāne.",
+        "target": "O. Kalēge darifuḷu kāṣi faṣā."
+      },
+      {
+        "id": "r-17",
+        "source": "G. Alifān mīru kāṣi nagā.",
+        "target": "P. Himāra’ kuḍa goṇḍi jehē."
+      },
+      {
+        "id": "r-18",
+        "source": "H. Kalēa’ raṭṭehi ehē.",
+        "target": "Q. Darifuḷa’ goṇḍi negē."
+      },
+      {
+        "id": "r-19",
+        "source": "I. Dūnīge raṭṭehi aharen ahāne.",
+        "target": "R. Himāra’ kuḍa donkeyo belē."
+      }
+    ]
+  },
+  "tasks": [
+    {
+      "id": "t1",
+      "label": "1",
+      "prompt": "(9 marks) Determine the correct correspondences."
+    },
+    {
+      "id": "t2",
+      "label": "2",
+      "prompt": "(4 marks) Translate into Dhivehi:"
+    },
+    {
+      "id": "t3",
+      "label": "a",
+      "prompt": "The white donkey hits the small banana."
+    },
+    {
+      "id": "t4",
+      "label": "b",
+      "prompt": "I accidentally ask you."
+    },
+    {
+      "id": "t5",
+      "label": "c",
+      "prompt": "Your child will accidentally start the coconut’s fire."
+    },
+    {
+      "id": "t6",
+      "label": "d",
+      "prompt": "Your fire will accidentally start my fire."
+    },
+    {
+      "id": "t7",
+      "label": "3",
+      "prompt": "(4 marks) Translate into English:"
+    },
+    {
+      "id": "t8",
+      "label": "a",
+      "prompt": "Aharena’ dūni veṭṭēne."
+    },
+    {
+      "id": "t9",
+      "label": "b",
+      "prompt": "Aharenge raṭṭehīge raṭṭessa’ kalēge raṭṭehīge raṭṭehi jehē."
+    },
+    {
+      "id": "t10",
+      "label": "c",
+      "prompt": "Himāru donkeyo balā."
+    },
+    {
+      "id": "t11",
+      "label": "d",
+      "prompt": "Darifuḷu alifān faṣāne."
+    },
+    {
+      "id": "t12",
+      "label": "4",
+      "prompt": "(13 marks) Explain any patterns and rules you found in the data. Dhivehi is an Indo-European language of the Indo-Aryan branch spoken in Maldives. It is the official language of Maldives, and has over 500,000 speakers. It is closely related to Hindi and distantly related to English. – Advay Misra, Vaageesan Surendran"
+    }
+  ],
+  "pdf_url": "https://olimpicos.net/files/plo/PLO_2026_Q5.pdf"
+}

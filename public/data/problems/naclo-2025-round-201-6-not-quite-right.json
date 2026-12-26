@@ -1,0 +1,58 @@
+{
+  "id": "naclo-2025-round-201-6-not-quite-right",
+  "title": "Not Quite Right",
+  "olympiad": "NACLO",
+  "year": 2025,
+  "language": "Not Quite Right",
+  "type": "rosetta",
+  "difficulty": "Intermediate",
+  "source_url": "https://olimpicos.net/naclo/#2025",
+  "round": "Problems",
+  "problem_number": "6",
+  "intro": "A chatbot is a computer program that is designed to have conversations with people. NacloCorp has recently developed a chatbot, and it is your job to test it out. First, you ask NacloChat to decode five sentences written in a cipher, where each letter has been replaced by a different letter. The table below shows what you found, but some cells in the table are blank. ELLZ JFBS LZZJW F1. Fill in the blanks a. to g. in the table above. Hints: - The same cipher has been used in all five sentences. For example, if Q stands for m in the first sentence, it will stand for m in all other sentences too. - In each of the five sentences, NacloChat got exactly one letter wrong. Next, you ask NacloChat to form acronyms from the names of several organizations. An acronym is created",
+  "corpus": {
+    "sourceLabel": "Not Quite Right",
+    "targetLabel": "English / Gloss",
+    "entries": [
+      {
+        "id": "r-1",
+        "source": "IPVFDDN ZSJ DPQJ SFT",
+        "target": "a."
+      },
+      {
+        "id": "r-2",
+        "source": "BLQJ",
+        "target": "finally the time has come"
+      },
+      {
+        "id": "r-3",
+        "source": "ZSJN BSFVZJG ZSJ",
+        "target": "b."
+      },
+      {
+        "id": "r-4",
+        "source": "LIIPBPFD ULDPBN",
+        "target": "they changed the official policy"
+      },
+      {
+        "id": "r-5",
+        "source": "SJ TZYIIJG ZSJ ULTZJW",
+        "target": "c."
+      },
+      {
+        "id": "r-6",
+        "source": "PVTPGJ F ZYEF",
+        "target": "he stuffed the poster inside a tube"
+      }
+    ]
+  },
+  "tasks": [
+    {
+      "id": "t1",
+      "label": "1",
+      "prompt": "Solve the tasks in the Official Problem PDF and record your rules and translations here."
+    }
+  ],
+  "pdf_url": "https://olimpicos.net/files/naclo/NACLO_2025_1_Q6.pdf",
+  "solution_pdf_url": "https://olimpicos.net/files/naclo/NACLO_2025_1_S6.pdf"
+}

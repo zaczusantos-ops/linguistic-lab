@@ -1,0 +1,148 @@
+{
+  "id": "iol-2025-6-camling-and-bantawa",
+  "title": "Camling and Bantawa",
+  "olympiad": "IOL",
+  "year": 2025,
+  "language": "Camling and Bantawa",
+  "type": "rosetta",
+  "difficulty": "Olympiad",
+  "source_url": "https://olimpicos.net/iol/#2025",
+  "round": "Team Contest",
+  "problem_number": "6",
+  "intro": "Taipei (Taiwan), 20–27 July 2025 Team Contest Problem\n\nThis problem looks at a few languages spoken in eastern Nepal belonging to the Kiranti branch of the Sino-Tibetan family. As part of the same language family, Kiranti languages are distantly related to the Chinese languages, as can be seen by comparing the following Athpare (Kiranti) words with their Mandarin, Cantonese and Hokkien (Chinese) cognates: Athpare    sima         to die                   Mandarin     si3         to die Athpare    sepma        to kill                  Cantonese    saat3       to kill Athpare    khomma       to look for, to search   Hokkien      khòaⁿ       to see, look at, watch In Kiranti languages, personal pronouns can refer to one person (singular: ⃝sg ), two people (dual: ⃝du ) or more than two people (plural: ⃝pl ). They also distinguish between ‘us, including you’ (in- clusive “we”: we+ ) and ‘us, not including you’ (exclusive “we”: we− ); for example, we+du = ‘I + yousg ’. They do not distinguish pronouns on the basis of gender, so for the sake of simplicity, feminine forms (she, her) are used throughout this problem. The verbs in Kiranti languages change depending on the subject and object of the action, but one verbform can often be used for more than one subject-object pair. This can be seen in the following sets of examples in Athpare. The verbs are given in bold.",
+  "corpus": {
+    "sourceLabel": "Camling and Bantawa",
+    "targetLabel": "English / Gloss",
+    "entries": [
+      {
+        "id": "r-1",
+        "source": "unna khani masedie",
+        "target": "she killed youpl"
+      },
+      {
+        "id": "r-2",
+        "source": "unciŋa khani masedie",
+        "target": "theydu/pl killed youpl"
+      },
+      {
+        "id": "r-3",
+        "source": "khanciya aŋa asetciciŋa",
+        "target": "youdu will kill me"
+      },
+      {
+        "id": "r-4",
+        "source": "khanna anciŋa asetciciŋa",
+        "target": "yousg will kill us−"
+      },
+      {
+        "id": "r-5",
+        "source": "\u001b",
+        "target": "-"
+      }
+    ]
+  },
+  "tasks": [
+    {
+      "id": "t1",
+      "label": "1",
+      "prompt": "Match the verbs with their translations."
+    },
+    {
+      "id": "t2",
+      "label": "1",
+      "prompt": "takhisika               3. lodace                   5. khisunga                   7. khisumke"
+    },
+    {
+      "id": "t3",
+      "label": "2",
+      "prompt": "palodunga               4. tyoku                    6. lodumka                    8. talodə̃i"
+    },
+    {
+      "id": "t4",
+      "label": "A",
+      "prompt": "we− pl will comb her                                  E. she saw her"
+    },
+    {
+      "id": "t5",
+      "label": "B",
+      "prompt": "we+ du will tell her/themdu/pl"
+    },
+    {
+      "id": "t6",
+      "label": "F",
+      "prompt": "yousg combed us−   pl"
+    },
+    {
+      "id": "t7",
+      "label": "C",
+      "prompt": "I combed her                                        G. yousg/du/pl will tell me"
+    },
+    {
+      "id": "t8",
+      "label": "D",
+      "prompt": "she/theydu/pl told me                               H. we−du told her"
+    },
+    {
+      "id": "t9",
+      "label": "9",
+      "prompt": "taprata                 11. takhatine               13. khicka                    15. ryunga"
+    },
+    {
+      "id": "t10",
+      "label": "10",
+      "prompt": "mirie                   12. khice                   14. prataci                   16. dungi"
+    },
+    {
+      "id": "t11",
+      "label": "I",
+      "prompt": "we+ pl drank                                         L. youpl will go"
+    },
+    {
+      "id": "t12",
+      "label": "J",
+      "prompt": "we+                                                 M. yousg shouted du will quarrel; theydu will quarrel                                 N. we− du quarrelled"
+    },
+    {
+      "id": "t13",
+      "label": "K",
+      "prompt": "we+du shouted;"
+    },
+    {
+      "id": "t14",
+      "label": "O",
+      "prompt": "theypl will laugh theydu shouted                                      P. I laughed"
+    },
+    {
+      "id": "t15",
+      "label": "17",
+      "prompt": "taidunga                19. taidaci                 21. paidunga                  23. idacka"
+    },
+    {
+      "id": "t16",
+      "label": "18",
+      "prompt": "paidacka                20. idunga                  22. idaci                     24. paidaci"
+    },
+    {
+      "id": "t17",
+      "label": "Q",
+      "prompt": "I gave her                                          T. she/theydu/pl gave me"
+    },
+    {
+      "id": "t18",
+      "label": "R",
+      "prompt": "she/theydu/pl gave youdu ;                          U. she/theydu/pl gave us− du youdu gave her/themdu/pl                            V. yousg/du/pl gave me"
+    },
+    {
+      "id": "t19",
+      "label": "S",
+      "prompt": "theydu gave her/themdu/pl ;                        W. we+du gave her/themdu/pl she/theydu/pl gave us+ du                            X. we− du gave her/themdu/pl Team Contest Problem"
+    },
+    {
+      "id": "t20",
+      "label": "25",
+      "prompt": "seine                     27. khinane                29. khõna                    31. tõne"
+    }
+  ],
+  "pdf_url": "https://olimpicos.net/files/iol/IOL_2025_Q6.pdf",
+  "solution_pdf_url": "https://olimpicos.net/files/iol/IOL_2025_S6.pdf"
+}

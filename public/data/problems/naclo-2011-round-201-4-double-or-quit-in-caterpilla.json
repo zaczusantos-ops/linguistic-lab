@@ -1,0 +1,178 @@
+{
+  "id": "naclo-2011-round-201-4-double-or-quit-in-caterpilla",
+  "title": "Double or Quit in Caterpillar Country",
+  "olympiad": "NACLO",
+  "year": 2011,
+  "language": "Arrernte",
+  "type": "rosetta",
+  "difficulty": "Intermediate",
+  "source_url": "https://olimpicos.net/naclo/#2011",
+  "round": "Problems",
+  "problem_number": "4",
+  "intro": "(15 points) Arrernte is an Australian Aboriginal language, spoken mainly in and around Alice Springs, in the center of the country. It is one of the largest Aboriginal languages, spoken by both adults and children and taught in schools such as the Yipirinya School in Alice Springs.1 When written, Arrernte uses the same alphabet we use for English. Some combinations of letters signal spe- cial sounds, in the same way that English 'th' represents a sound that is not a combination of the 't' and 'h' sounds. For example, 'rr' represents the single sound of a rolled r, 'rl' indicates an l with the tongue tip touching higher and further back, and 'th' indicates a t-like sound with the tongue further forward, touching the back of the upper teeth. Consider the following examples of Arrernte verbs:2 thing' something'",
+  "corpus": {
+    "sourceLabel": "Arrernte",
+    "targetLabel": "English / Gloss",
+    "entries": [
+      {
+        "id": "r-1",
+        "source": "YOUR NAME:",
+        "target": "REGISTRATION #:"
+      },
+      {
+        "id": "r-2",
+        "source": "Arrernte",
+        "target": "English gloss"
+      },
+      {
+        "id": "r-3",
+        "source": "Arrernte",
+        "target": "English gloss"
+      },
+      {
+        "id": "r-4",
+        "source": "atherreme",
+        "target": "'is laughing'"
+      },
+      {
+        "id": "r-5",
+        "source": "areme",
+        "target": "'is looking'"
+      },
+      {
+        "id": "r-6",
+        "source": "atherreke",
+        "target": "'was laughing'"
+      },
+      {
+        "id": "r-7",
+        "source": "areke",
+        "target": "'was looking'"
+      },
+      {
+        "id": "r-8",
+        "source": "atherreperreme",
+        "target": "'keeps laughing'"
+      },
+      {
+        "id": "r-9",
+        "source": "arerlpareme",
+        "target": "'starts to look'"
+      },
+      {
+        "id": "r-10",
+        "source": "atheme",
+        "target": "'is grinding'"
+      },
+      {
+        "id": "r-11",
+        "source": "atakeme",
+        "target": "'demolish some-"
+      },
+      {
+        "id": "r-12",
+        "source": "atheke",
+        "target": "'was grinding'"
+      },
+      {
+        "id": "r-13",
+        "source": "atakepakeme",
+        "target": "'keeps demolishing"
+      },
+      {
+        "id": "r-14",
+        "source": "athelpatheme",
+        "target": "'starts to grind'"
+      },
+      {
+        "id": "r-15",
+        "source": "aterlpatakeme",
+        "target": "'starts to demolish"
+      },
+      {
+        "id": "r-16",
+        "source": "mpwareme",
+        "target": "'is making'"
+      },
+      {
+        "id": "r-17",
+        "source": "untheme",
+        "target": "'is going along'"
+      },
+      {
+        "id": "r-18",
+        "source": "mpwareke",
+        "target": "'was making'"
+      },
+      {
+        "id": "r-19",
+        "source": "unthepuntheme",
+        "target": "'keeps going along'"
+      },
+      {
+        "id": "r-20",
+        "source": "mpwarepareme",
+        "target": "'keeps making'"
+      },
+      {
+        "id": "r-21",
+        "source": "unthepuntheke",
+        "target": "‘kept going along’"
+      },
+      {
+        "id": "r-22",
+        "source": "mpwelpempwareme",
+        "target": "'starts to make'"
+      },
+      {
+        "id": "r-23",
+        "source": "YOUR NAME:",
+        "target": "REGISTRATION #:"
+      },
+      {
+        "id": "r-24",
+        "source": "D2.",
+        "target": "Here are three new words in Arrernte:"
+      },
+      {
+        "id": "r-25",
+        "source": "arlkweme",
+        "target": "'is eating'"
+      },
+      {
+        "id": "r-26",
+        "source": "kwerneme",
+        "target": "'is swallowing’"
+      },
+      {
+        "id": "r-27",
+        "source": "itirreme",
+        "target": "'is thinking'"
+      },
+      {
+        "id": "r-28",
+        "source": "(a)",
+        "target": "was eating"
+      },
+      {
+        "id": "r-29",
+        "source": "(b)",
+        "target": "kept swallowing"
+      },
+      {
+        "id": "r-30",
+        "source": "(c)",
+        "target": "starts to think"
+      }
+    ]
+  },
+  "tasks": [
+    {
+      "id": "t1",
+      "label": "1",
+      "prompt": "Solve the tasks in the Official Problem PDF and record your rules and translations here."
+    }
+  ],
+  "pdf_url": "https://olimpicos.net/files/naclo/NACLO_2011_1_Q4.pdf",
+  "solution_pdf_url": "https://olimpicos.net/files/naclo/NACLO_2011_1_S4.pdf"
+}

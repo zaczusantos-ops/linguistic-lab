@@ -1,0 +1,73 @@
+{
+  "id": "iol-2011-5-ean-13",
+  "title": "EAN-13",
+  "olympiad": "IOL",
+  "year": 2011,
+  "language": "EAN-13",
+  "type": "rosetta",
+  "difficulty": "Olympiad",
+  "source_url": "https://olimpicos.net/iol/#2011",
+  "round": "Individual Contest",
+  "problem_number": "5",
+  "intro": "Individual Contest Problems\n\nProblem #5 (20 points). The barcode language EAN-13 (or GTIN-13) is used in almost every country in the world, yet nobody speaks it. It has 10 main dialects or subcodes, but this problem is not concerned with subcode zero, which is effectively the same as the older language UPC(A).\n\n−→\n\nThis is not a barcode: it belongs to a possible subcode of EAN-13 which is not in use. (On the right the machine-readable part of the code has been enlarged and transferred onto a grid for ease of observation.)\n\n−→\n\nThis is a barcode: it belongs to subcode 5. This barcode is from a packet of biscuits from the UK, and the number starts with the country code or system number for the UK, which is 50. Usually the first part of the code (5-000168) identifies the producer and the next part (08555) is chosen by the producer and identifies the product. The last digit is always a checksum. Here are some more system numbers: 20–29    in-store functions                      539   Ireland                    84    Spain 30–37    France                                  64    Finland                    978   ISBN (books) 40–44    Germany                                 73    Sweden                     ??    Norway\n\n(a) Here are some facts about barcodes A–I, in no particular order. Give the letter of the barcode in each case, and answer any other questions:",
+  "corpus": {
+    "sourceLabel": "EAN-13",
+    "targetLabel": "Notes",
+    "entries": [
+      {
+        "id": "r-1",
+        "source": "toilet paper (Spain) is barcode E;",
+        "target": ""
+      },
+      {
+        "id": "r-2",
+        "source": "smoked salmon (Ireland), product code = 02661, checksum = ?;",
+        "target": ""
+      },
+      {
+        "id": "r-3",
+        "source": "The Lost Symbol (ISBN book);",
+        "target": ""
+      },
+      {
+        "id": "r-4",
+        "source": "pork steak (packed in the store), cost = 4 euros and 16 cents;",
+        "target": ""
+      },
+      {
+        "id": "r-5",
+        "source": "mop head (from where?), full code = 4-023103-075702;",
+        "target": ""
+      },
+      {
+        "id": "r-6",
+        "source": "cholesterol-lowering spread (Finland);",
+        "target": ""
+      },
+      {
+        "id": "r-7",
+        "source": "sirloin steak (packed in the store), cost = ?;",
+        "target": ""
+      },
+      {
+        "id": "r-8",
+        "source": "Korsordboken (puzzle magazine, Sweden), full code = ?;",
+        "target": ""
+      },
+      {
+        "id": "r-9",
+        "source": "Mots Codés (puzzle magazine, France).",
+        "target": ""
+      }
+    ]
+  },
+  "tasks": [
+    {
+      "id": "t1",
+      "label": "1",
+      "prompt": "Solve the tasks in the Official Problem PDF and record your rules and translations here."
+    }
+  ],
+  "pdf_url": "https://olimpicos.net/files/iol/IOL_2011_Q1-5.pdf",
+  "solution_pdf_url": "https://olimpicos.net/files/iol/IOL_2011_S1-5.pdf"
+}

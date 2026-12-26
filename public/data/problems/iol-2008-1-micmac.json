@@ -1,0 +1,103 @@
+{
+  "id": "iol-2008-1-micmac",
+  "title": "Micmac",
+  "olympiad": "IOL",
+  "year": 2008,
+  "language": "Micmac",
+  "type": "rosetta",
+  "difficulty": "Olympiad",
+  "source_url": "https://olimpicos.net/iol/#2008",
+  "round": "Individual Contest",
+  "problem_number": "1",
+  "intro": "score unless accompanied by an explanation. Problem #1 (20 points). The following are words of the Micmac language written in the so-called Listuguj orthography, their phonetic transcriptions and English translations: (a) Transcribe the following words: (b) Write in the Listuguj orthography: NB: Micmac is an Algonquian language. It is spoken by approx. 8000 people in Canada. In the transcription [@] ≈ o in abbot, [c] = ch in church, [j] = j in judge, [x] = ch in Scottish loch, [G] is the same sound but voiced; [w ] shows that the preceding consonant is pronounced with Problem #2 (20 points). The following are four excerpts from Old Norse poems composed around 900 C.E. All of them are written using the meter named dróttkvætt (lit. ‘court meter’): III II",
+  "corpus": {
+    "sourceLabel": "Micmac",
+    "targetLabel": "English / Gloss",
+    "entries": [
+      {
+        "id": "r-1",
+        "source": "gsnqo’qon",
+        "target": "foolishness"
+      },
+      {
+        "id": "r-2",
+        "source": "tg’poq",
+        "target": "spring water"
+      },
+      {
+        "id": "r-3",
+        "source": "gmu’jmin",
+        "target": "raspberry"
+      },
+      {
+        "id": "r-4",
+        "source": "emtoqwatg",
+        "target": "to worship"
+      },
+      {
+        "id": "r-5",
+        "source": "te’plj",
+        "target": "goat"
+      },
+      {
+        "id": "r-6",
+        "source": "[@tp@dēs@n]",
+        "target": "south"
+      },
+      {
+        "id": "r-7",
+        "source": "[@mtesk@m]",
+        "target": "snake"
+      },
+      {
+        "id": "r-8",
+        "source": "[alapt@k]",
+        "target": "to look around"
+      },
+      {
+        "id": "r-9",
+        "source": "[g@lamen]",
+        "target": "so, therefore"
+      },
+      {
+        "id": "r-10",
+        "source": "rounded lips. The mark ¯ denotes vowel length.",
+        "target": "—Bozhidar Bozhanov"
+      },
+      {
+        "id": "r-11",
+        "source": "4",
+        "target": "ríðviggs lagar skíðum."
+      },
+      {
+        "id": "r-12",
+        "source": "þekkiligr með þegnum",
+        "target": "IV"
+      },
+      {
+        "id": "r-13",
+        "source": "6",
+        "target": "(réð egglituðr) seggir . . ."
+      },
+      {
+        "id": "r-14",
+        "source": "b",
+        "target": "; kno ´ttu"
+      },
+      {
+        "id": "r-15",
+        "source": "˛",
+        "target": "spjo´r"
+      }
+    ]
+  },
+  "tasks": [
+    {
+      "id": "t1",
+      "label": "1",
+      "prompt": "Solve the tasks in the Official Problem PDF and record your rules and translations here."
+    }
+  ],
+  "pdf_url": "https://olimpicos.net/files/iol/IOL_2008_Q1-5.pdf",
+  "solution_pdf_url": "https://olimpicos.net/files/iol/IOL_2008_S1-5.pdf"
+}

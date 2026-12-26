@@ -1,0 +1,291 @@
+{
+  "id": "naclo-2024-round-201-3-happy-birthday",
+  "title": "Happy Birthday!",
+  "olympiad": "NACLO",
+  "year": 2024,
+  "language": "Happy Birthday!",
+  "type": "kibuzi",
+  "difficulty": "Intermediate",
+  "source_url": "https://olimpicos.net/naclo/#2024",
+  "round": "Problems",
+  "problem_number": "3",
+  "intro": "Make sure you record your answers in your Answer Sheets! The Ewe language is spoken principally in Ghana, Togo, and Benin. Names in Ewe are often connected to the day on which a person was born. (Not all Ewe names are related to date of birth, but all the names used in this problem are.) Below are some dates along with one possible name for a child born on each date. For your convenience, we have also provided calendars for January 2024 and February 2024 on the next page. All dates in this problem are from 2024. “ɔ” is a vowel sound a little like the “aw” in “paw”. C1. On your Answer Sheets, indicate whether each name below would typically be a female name or a male name. You should record your answers by writing one letter in each box: write F for female or M for male. a. Awusi          b. Kwadzo             c. Adzo          d. Kofi         e. Afiwa C2. On your Answer Sheets, match each date below to a name that could be given to a child born on that day. Some of the names listed here also appear in the examples above. Each name will be used exactly once. C3. On which day could a child named Kofi have been born? Write the correct letter on your Answer Sheet.",
+  "corpus": {
+    "sourceLabel": "Happy Birthday!",
+    "targetLabel": "Translations (Scrambled)",
+    "sourceItems": [
+      {
+        "id": "s-1",
+        "text": "A. jaajirla"
+      },
+      {
+        "id": "s-2",
+        "text": "A. yamarla"
+      },
+      {
+        "id": "s-3",
+        "text": "January 7"
+      },
+      {
+        "id": "s-4",
+        "text": "January 27"
+      },
+      {
+        "id": "s-5",
+        "text": "January 9"
+      },
+      {
+        "id": "s-6",
+        "text": "February 6"
+      },
+      {
+        "id": "s-7",
+        "text": "January 11"
+      },
+      {
+        "id": "s-8",
+        "text": "February 11"
+      },
+      {
+        "id": "s-9",
+        "text": "January 14"
+      },
+      {
+        "id": "s-10",
+        "text": "February 13"
+      },
+      {
+        "id": "s-11",
+        "text": "January 15"
+      },
+      {
+        "id": "s-12",
+        "text": "February 22"
+      },
+      {
+        "id": "s-13",
+        "text": "January 20"
+      },
+      {
+        "id": "s-14",
+        "text": "February 26"
+      },
+      {
+        "id": "s-15",
+        "text": "January 24"
+      },
+      {
+        "id": "s-16",
+        "text": "(i) January 10"
+      },
+      {
+        "id": "s-17",
+        "text": "(ii) January 13"
+      },
+      {
+        "id": "s-18",
+        "text": "(iii) January 16"
+      },
+      {
+        "id": "s-19",
+        "text": "(iv) January 26"
+      },
+      {
+        "id": "s-20",
+        "text": "(v) January 29"
+      },
+      {
+        "id": "s-21",
+        "text": "(vi) February 8"
+      },
+      {
+        "id": "s-22",
+        "text": "i. Dzoɖagbe"
+      },
+      {
+        "id": "s-23",
+        "text": "1. The linguist met the programmer."
+      },
+      {
+        "id": "s-24",
+        "text": "2. The cartoonist saw the spy."
+      },
+      {
+        "id": "s-25",
+        "text": "3. The watchmaker is asleep."
+      },
+      {
+        "id": "s-26",
+        "text": "4. The happy concierge met the ballerina."
+      },
+      {
+        "id": "s-27",
+        "text": "5. The spy saw the woodcarver."
+      },
+      {
+        "id": "s-28",
+        "text": "6. The spy is knowledgeable."
+      },
+      {
+        "id": "s-29",
+        "text": "7. The main detective visited the ballerina."
+      }
+    ],
+    "targetItems": [
+      {
+        "id": "t-1",
+        "label": "A",
+        "text": "B. jaajingka"
+      },
+      {
+        "id": "t-2",
+        "label": "B",
+        "text": "B. yamangka"
+      },
+      {
+        "id": "t-3",
+        "label": "C",
+        "text": "Kɔsi (male child)"
+      },
+      {
+        "id": "t-4",
+        "label": "D",
+        "text": "Kwami (male child)"
+      },
+      {
+        "id": "t-5",
+        "label": "E",
+        "text": "Kɔbla (male child)"
+      },
+      {
+        "id": "t-6",
+        "label": "F",
+        "text": "Abla (female child)"
+      },
+      {
+        "id": "t-7",
+        "label": "G",
+        "text": "Yawa (female child)"
+      },
+      {
+        "id": "t-8",
+        "label": "H",
+        "text": "Akosua (female child)"
+      },
+      {
+        "id": "t-9",
+        "label": "I",
+        "text": "Kwasi (male child)"
+      },
+      {
+        "id": "t-10",
+        "label": "J",
+        "text": "Kwamla (male child)"
+      },
+      {
+        "id": "t-11",
+        "label": "K",
+        "text": "Kɔdzo (male child)"
+      },
+      {
+        "id": "t-12",
+        "label": "L",
+        "text": "Yao (male child)"
+      },
+      {
+        "id": "t-13",
+        "label": "M",
+        "text": "Ami (female child)"
+      },
+      {
+        "id": "t-14",
+        "label": "N",
+        "text": "Adzoa (female child)"
+      },
+      {
+        "id": "t-15",
+        "label": "O",
+        "text": "Aku (female child)"
+      },
+      {
+        "id": "t-16",
+        "label": "P",
+        "text": "(a) Afua"
+      },
+      {
+        "id": "t-17",
+        "label": "Q",
+        "text": "(b) Kɔku"
+      },
+      {
+        "id": "t-18",
+        "label": "R",
+        "text": "(c) Yao"
+      },
+      {
+        "id": "t-19",
+        "label": "S",
+        "text": "(d) Adzoa"
+      },
+      {
+        "id": "t-20",
+        "label": "T",
+        "text": "(e) Kɔmi"
+      },
+      {
+        "id": "t-21",
+        "label": "U",
+        "text": "(f) Abla"
+      },
+      {
+        "id": "t-22",
+        "label": "V",
+        "text": "ii. Fiɖagbe"
+      },
+      {
+        "id": "t-23",
+        "label": "W",
+        "text": "10. The detective met the yodeler."
+      },
+      {
+        "id": "t-24",
+        "label": "X",
+        "text": "11. The spy is happy."
+      },
+      {
+        "id": "t-25",
+        "label": "Y",
+        "text": "12. The ballerina is famous."
+      },
+      {
+        "id": "t-26",
+        "label": "Z",
+        "text": "13. The linguist is tall."
+      },
+      {
+        "id": "t-27",
+        "label": "A",
+        "text": "14. The talented watchmaker visited the astronaut."
+      },
+      {
+        "id": "t-28",
+        "label": "B",
+        "text": "15. The famous programmer visited the blacksmith."
+      },
+      {
+        "id": "t-29",
+        "label": "C",
+        "text": "16. The cheerful concierge me"
+      }
+    ]
+  },
+  "tasks": [
+    {
+      "id": "t1",
+      "label": "1",
+      "prompt": "Solve the tasks in the Official Problem PDF and record your rules and translations here."
+    }
+  ],
+  "pdf_url": "https://olimpicos.net/files/naclo/NACLO_2024_1_Q1-8.pdf",
+  "solution_pdf_url": "https://olimpicos.net/files/naclo/NACLO_2024_1_S1-8.pdf"
+}

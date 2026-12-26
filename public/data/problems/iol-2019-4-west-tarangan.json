@@ -1,0 +1,213 @@
+{
+  "id": "iol-2019-4-west-tarangan",
+  "title": "West Tarangan",
+  "olympiad": "IOL",
+  "year": 2019,
+  "language": "West Tarangan",
+  "type": "rosetta",
+  "difficulty": "Olympiad",
+  "source_url": "https://olimpicos.net/iol/#2019",
+  "round": "Individual Contest",
+  "problem_number": "4",
+  "intro": "Problem 4 (20 points). Here are some words and verb roots in West Tarangan. Each is also given in its so-called reduplicated form in two dialects of the language. The reduplicated form is used as a participle or adjective. Individual Contest Problems",
+  "corpus": {
+    "sourceLabel": "West Tarangan",
+    "targetLabel": "English / Gloss",
+    "entries": [
+      {
+        "id": "r-1",
+        "source": "North dialect",
+        "target": "Coast dialect"
+      },
+      {
+        "id": "r-2",
+        "source": "dakɛru",
+        "target": "they scrape"
+      },
+      {
+        "id": "r-3",
+        "source": "darkɛru",
+        "target": "dakɛrukɛru"
+      },
+      {
+        "id": "r-4",
+        "source": "rɔbik",
+        "target": "it is blunt"
+      },
+      {
+        "id": "r-5",
+        "source": "rɔbrɔbik",
+        "target": "rɔbirɔbik"
+      },
+      {
+        "id": "r-6",
+        "source": "alema",
+        "target": "on the right"
+      },
+      {
+        "id": "r-7",
+        "source": "amlema",
+        "target": "alemalema"
+      },
+      {
+        "id": "r-8",
+        "source": "makay",
+        "target": "you climb"
+      },
+      {
+        "id": "r-9",
+        "source": "makmakay",
+        "target": "mamakay"
+      },
+      {
+        "id": "r-10",
+        "source": "apúk",
+        "target": "other"
+      },
+      {
+        "id": "r-11",
+        "source": "akpuk",
+        "target": "apukpuk"
+      },
+      {
+        "id": "r-12",
+        "source": "lɔpay",
+        "target": "cold"
+      },
+      {
+        "id": "r-13",
+        "source": "lɔplɔpay",
+        "target": "lɔpalɔpay"
+      },
+      {
+        "id": "r-14",
+        "source": "payláwana",
+        "target": "he is talkative"
+      },
+      {
+        "id": "r-15",
+        "source": "paylawlawana",
+        "target": "paylalawana"
+      },
+      {
+        "id": "r-16",
+        "source": "kalpaŋir",
+        "target": "it is obstinate"
+      },
+      {
+        "id": "r-17",
+        "source": "kalpaŋpaŋir",
+        "target": "kalpapaŋir"
+      },
+      {
+        "id": "r-18",
+        "source": "garkɔ́ w",
+        "target": "to be orphaned"
+      },
+      {
+        "id": "r-19",
+        "source": "garkɔwkɔw",
+        "target": "garkɔwkɔw"
+      },
+      {
+        "id": "r-20",
+        "source": "ɛylɛka",
+        "target": "he plays"
+      },
+      {
+        "id": "r-21",
+        "source": "ɛylɛklɛka",
+        "target": "ɛylɛlɛka"
+      },
+      {
+        "id": "r-22",
+        "source": "dubɛmna",
+        "target": "he is seventh"
+      },
+      {
+        "id": "r-23",
+        "source": "dumbɛmna",
+        "target": "dubɛmbɛmna"
+      },
+      {
+        "id": "r-24",
+        "source": "maylɛwa",
+        "target": "(a species of ) tree"
+      },
+      {
+        "id": "r-25",
+        "source": "maylɛwlɛwa",
+        "target": "maylɛlɛwa"
+      },
+      {
+        "id": "r-26",
+        "source": "matay",
+        "target": "his eye"
+      },
+      {
+        "id": "r-27",
+        "source": "matmatay",
+        "target": "matamatay"
+      },
+      {
+        "id": "r-28",
+        "source": "mɔna",
+        "target": "in front"
+      },
+      {
+        "id": "r-29",
+        "source": "mɔnmɔna",
+        "target": "mɔnamɔna"
+      },
+      {
+        "id": "r-30",
+        "source": "bɛbar",
+        "target": "to be scared"
+      },
+      {
+        "id": "r-31",
+        "source": "bɛbɛbar",
+        "target": "bɛbɛbar"
+      },
+      {
+        "id": "r-32",
+        "source": "jaŋil",
+        "target": "it is rotten"
+      },
+      {
+        "id": "r-33",
+        "source": "jaŋjaŋil",
+        "target": "jajaŋil"
+      },
+      {
+        "id": "r-34",
+        "source": "letna",
+        "target": "he is male"
+      },
+      {
+        "id": "r-35",
+        "source": "letletna",
+        "target": "letletna"
+      },
+      {
+        "id": "r-36",
+        "source": "ɛrnɔnaw",
+        "target": "he crawls"
+      },
+      {
+        "id": "r-37",
+        "source": "ɛrnɔnɔnaw",
+        "target": "ɛrnɔnɔnaw"
+      }
+    ]
+  },
+  "tasks": [
+    {
+      "id": "t1",
+      "label": "1",
+      "prompt": "Fill in the gaps: North dialect   Coast dialect ɛtaleŋa        he hears         ?               ? jaga           to guard         ?               ? gasírana       she is old       ?               ? daramota       they vomit       ?               ? pɔwna          he is smelly     ?               ? ɛrtɔpa         he washes        ?               ? dabuka         they dream       ?               ? ŋuŋim          it is damp       ?               ?"
+    }
+  ],
+  "pdf_url": "https://olimpicos.net/files/iol/IOL_2019_Q1-5.pdf",
+  "solution_pdf_url": "https://olimpicos.net/files/iol/IOL_2019_S1-5.pdf"
+}

@@ -1,0 +1,88 @@
+{
+  "id": "aplo-2019-4-hebrew",
+  "title": "Hebrew",
+  "olympiad": "APLO",
+  "year": 2019,
+  "language": "Hebrew",
+  "type": "rosetta",
+  "difficulty": "Advanced",
+  "source_url": "https://olimpicos.net/aplo/#2019",
+  "round": "Problems",
+  "problem_number": "4",
+  "intro": "Problem 4 (20 points). Here are some verb forms in Hebrew and their English translations in arbitrary order:\n\nkatəva, higdil, hitxatavt, hitbatel, gadalti, zakanta, higniva, hikhalta, kitavti, bitalt, ahəva, shimarti, ginev, gadəla",
+  "corpus": {
+    "sourceLabel": "Hebrew",
+    "targetLabel": "English / Gloss",
+    "entries": [
+      {
+        "id": "r-1",
+        "source": "1. I grew up.",
+        "target": "8. You(fem) corresponded (with someone)."
+      },
+      {
+        "id": "r-2",
+        "source": "2. She loved (someone).",
+        "target": "9. She wrote (something)."
+      },
+      {
+        "id": "r-3",
+        "source": "3. She grew up.",
+        "target": "10. He grew (something)."
+      },
+      {
+        "id": "r-4",
+        "source": "4. I rewrote (something).",
+        "target": "11. You(masc) fed (someone)."
+      },
+      {
+        "id": "r-5",
+        "source": "5. You(masc) grew old.",
+        "target": "12. She smuggled (something)."
+      },
+      {
+        "id": "r-6",
+        "source": "6. He stole (something) repeatedly.",
+        "target": "13. He shamed himself."
+      },
+      {
+        "id": "r-7",
+        "source": "7. You(fem) humiliated (someone).",
+        "target": "14. I guarded (something) ﬁrmly."
+      }
+    ]
+  },
+  "tasks": [
+    {
+      "id": "t1",
+      "label": "a",
+      "prompt": "Determine the correct correspondence."
+    },
+    {
+      "id": "t2",
+      "label": "b",
+      "prompt": "Translate into English: zakan, katav, hitshaməra, ganavt"
+    },
+    {
+      "id": "t3",
+      "label": "c",
+      "prompt": "Translate into Hebrew:"
+    },
+    {
+      "id": "t4",
+      "label": "15",
+      "prompt": "I wrote (something)."
+    },
+    {
+      "id": "t5",
+      "label": "16",
+      "prompt": "You(masc) shamed (someone)."
+    },
+    {
+      "id": "t6",
+      "label": "17",
+      "prompt": "She loved (someone) back. ! △    Hebrew belongs to the Semitic branch of the Afro-Asiatic family. It is spoken by approx. 9,000,000 people all over the world. Hebrew is the oﬃcial language of Israel. ə ≈ o in worm. kh, sh and q are consonants.                                 —Aalok Sathe"
+    }
+  ],
+  "pdf_url": "https://olimpicos.net/files/aplo/APLO_2019_Q4.pdf",
+  "solution_pdf_url": "https://olimpicos.net/files/aplo/APLO_2019_S4.pdf"
+}

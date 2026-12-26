@@ -51,8 +51,9 @@ export function parseLatexToDraft(texContent: string, filename?: string): Import
     'NACLO',
     'IOL',
     'APLO',
-    'OnLing' as OlympiadCode,
+    'OnLing',
     'HKLO',
+    'PLO',
     'OBL',
   ];
   let olympiad: OlympiadCode = 'UKLO';
@@ -149,7 +150,7 @@ export function parsePlainTextToDraft(text: string, filename?: string): ImportDr
     (lines[0] && lines[0].length < 90 ? lines[0] : 'Imported Problem');
 
   const upper = `${filename || ''} ${text.slice(0, 500)}`.toUpperCase();
-  const olympiadList: OlympiadCode[] = ['UKLO', 'NACLO', 'IOL', 'APLO', 'OnLing', 'HKLO', 'OBL'];
+  const olympiadList: OlympiadCode[] = ['UKLO', 'NACLO', 'IOL', 'APLO', 'OnLing', 'HKLO', 'PLO', 'OBL'];
   let olympiad: OlympiadCode = 'UKLO';
   for (const code of olympiadList) {
     if (upper.includes(code.toUpperCase())) {

@@ -1,0 +1,258 @@
+{
+  "id": "naclo-2009-round-202-13-orwellspeak",
+  "title": "Orwellspeak",
+  "olympiad": "NACLO",
+  "year": 2009,
+  "language": "Orwellspeak",
+  "type": "rosetta",
+  "difficulty": "Intermediate",
+  "source_url": "https://olimpicos.net/naclo/#2009",
+  "round": "Problems",
+  "problem_number": "13",
+  "intro": "(15 points) ')\u0003#6\u0003\u0002//\u0018!\u0016)\u0017!\u0003\u0012))' )\u0003 \u0003 4\u0006\u0010\u0006\u0003 \u0003\u0013\u0003 \u0010\u0013\u0012\u0017\u0006 \u0003\b \u0003\u0013 \u0003( \u0012\u0011 \u0005\u0003\u0012\u0010\u0013\u0017\u0017\u0013\u0010\u0002\u0003! \u0003\u001f\b\u000f\u0003 \u0015\u0006\u0013\"\u0003\u0013\u0007\u0007\b\u0010\u0014 \u0012\u0003 \b\u0003 \u0005 \u0003\u0012\u0010\u0013\u0017\u0017\u0013\u0010\u0018\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003 \b\u000f\u0003 \u0011\u0011\u0003\u000f \u0006\u0010\u0003 \u0006 \u0006 \u0007\u0006 \u0003\u0011 \"\u0006\u0003happy people love charming bad people. \u0003 \u0003 \u0003 /\u0005\u0013 \u0003\u0014\b\u0003 \u0005\u0006\u0003\u0013\u0016\b\u000e\u0006\u0003\u0012\u0010\u0013\u0017\u0017\u0013\u0010\u0003\u0010\u000f\u0011\u0006 \u0003\u0017\u0006\u0013 K\u0003 \b\u0010\u0003\u0006&\u0013\u0017\u0015\u0011\u0006\u0018\u0003",
+  "corpus": {
+    "sourceLabel": "Orwellspeak",
+    "targetLabel": "English / Gloss",
+    "entries": [
+      {
+        "id": "r-1",
+        "source": "YOUR NAME:",
+        "target": "REGISTRATION #:"
+      },
+      {
+        "id": "r-2",
+        "source": "3!\u00074\u000f\u0010\u0005 \u0006\u0018\u0005",
+        "target": "\u0007\u001f$%5!\u0007"
+      },
+      {
+        "id": "r-3",
+        "source": "\u0001\u0002\u0003",
+        "target": "Sentence"
+      },
+      {
+        "id": "r-4",
+        "source": "ĺ\u0003",
+        "target": "NounPhrase + Verb + NounPhrase"
+      },
+      {
+        "id": "r-5",
+        "source": "\u001b\u0002\u0003",
+        "target": "NounPhrase"
+      },
+      {
+        "id": "r-6",
+        "source": "ĺ\u0003",
+        "target": "Noun"
+      },
+      {
+        "id": "r-7",
+        "source": "\u0002\u0003",
+        "target": "NounPhrase"
+      },
+      {
+        "id": "r-8",
+        "source": "ĺ\u0003",
+        "target": "Adjective + NounPhrase"
+      },
+      {
+        "id": "r-9",
+        "source": "$\u0002\u0003",
+        "target": "Noun"
+      },
+      {
+        "id": "r-10",
+        "source": "ĺ",
+        "target": "people"
+      },
+      {
+        "id": "r-11",
+        "source": "'\u0002\u0003",
+        "target": "Verb"
+      },
+      {
+        "id": "r-12",
+        "source": "ĺ\u0003",
+        "target": "love"
+      },
+      {
+        "id": "r-13",
+        "source": ".\u0002\u0003",
+        "target": "Adjective"
+      },
+      {
+        "id": "r-14",
+        "source": "ĺ\u0003",
+        "target": "good"
+      },
+      {
+        "id": "r-15",
+        "source": "9\u0002\u0003",
+        "target": "Adjective"
+      },
+      {
+        "id": "r-16",
+        "source": "ĺ\u0003",
+        "target": "charming"
+      },
+      {
+        "id": "r-17",
+        "source": "=\u0002\u0003",
+        "target": "Adjective"
+      },
+      {
+        "id": "r-18",
+        "source": "ĺ\u0003",
+        "target": "happy"
+      },
+      {
+        "id": "r-19",
+        "source": "?\u0002\u0003",
+        "target": "Adjective"
+      },
+      {
+        "id": "r-20",
+        "source": "ĺ",
+        "target": "bad"
+      },
+      {
+        "id": "r-21",
+        "source": "\u0001)\u0002\u0003",
+        "target": "Adjective"
+      },
+      {
+        "id": "r-22",
+        "source": "ĺ\u0003",
+        "target": "obnoxious"
+      },
+      {
+        "id": "r-23",
+        "source": "\u0001\u0001\u0002\u0003",
+        "target": "Adjective"
+      },
+      {
+        "id": "r-24",
+        "source": "ĺ\u0003",
+        "target": "unhappy"
+      },
+      {
+        "id": "r-25",
+        "source": "• 3\u000f\u0011\u0006\u0003\u0001\u0003 \u0013",
+        "target": "\u0003 \u0005\u0013 \u0003 \b\u0003\u000f \u0006\u0010\u0003\u0013\u0003Sentence\u0018\u0003\b \u0006\u0003\u0017\u000f \u0003\u000f \u0006\u0010\u0003\u0013\u0003NounPhrase\u0018\u0003 \u0005\u0006 \u0003\u0013\u0003\u0003"
+      },
+      {
+        "id": "r-26",
+        "source": "YOUR NAME:",
+        "target": "REGISTRATION #:"
+      },
+      {
+        "id": "r-27",
+        "source": "3!\u00074\u000f\u0010\u0005 \u0006\u0018\u0005",
+        "target": "\u0007\u001f'%5!\u0007"
+      },
+      {
+        "id": "r-28",
+        "source": "\u0017 \u0003 \u0013\u0011 \u0006\u0003Sentences\u0002\u0001\u0003\u0003\u0004\u0005\u0006\u0003\u0013\u0016\b\u000e\u0006\u0003\u0012\u0010\u0013\u0017\u0017\u0013\u0010\u0003\u0015\u0006\u0010\u0017 \u0003\u0017\u0013",
+        "target": "\u0003Sentences\u0002\u0003%\b\u000f\u0010\u0003\u0010\u0006\u000e \u0006\u0014\u0003"
+      },
+      {
+        "id": "r-29",
+        "source": "\u0003\u0010\u000f\u0011\u0006 \u0003\u0013 \u0014\u0003\u0016\u001f\u0003\u0007\u0010\b",
+        "target": "\u0012\u0003\b\u000f \u0003\b\u0010\u0003\b \u0005\u0006\u0010"
+      },
+      {
+        "id": "r-30",
+        "source": "\u0006\u0003\u0017\b\u0014",
+        "target": "\u0012\u0003 \b\u0017\u0006\u0003"
+      },
+      {
+        "id": "r-31",
+        "source": "YOUR NAME:",
+        "target": "REGISTRATION #:"
+      },
+      {
+        "id": "r-32",
+        "source": "3!\u00074\u000f\u0010\u0005 \u0006\u0018\u0005",
+        "target": "\u0007\u001f(%5!\u0007"
+      },
+      {
+        "id": "r-33",
+        "source": "6\b \u0014\u0006\u0010\u0003\u0013\u0012\u0013 \u0003 \u0005\u0006\u0003 \u0006",
+        "target": "\u0012\u0003\b \u0003 \u0005\u0006\u0003\u0015\u0010\u0006\u000e \b\u000f \u0003\u0015\u0010\b\u0016\u0011\u0006\u0017\u0003F-*\u0015\u0015\b \u0006 \u00030 \u0010\u0013\u0007 EI\u0002\u0003%\b\u000f\u0003\u0007\u0013 \u0003\u0014\b\u0003"
+      },
+      {
+        "id": "r-34",
+        "source": "! \u0003\u0013 \u0003\b\u0010\u0014\u0006\u0010\u0011\u001f\u0003 \b\u0007 \u0006",
+        "target": "\u0018\u0003\b \u0011\u001f\u0003 \u0010\u000f\u0006\u0018\u0003"
+      },
+      {
+        "id": "r-35",
+        "source": "\u0005 \u0007\u0005\u0003 \u0003 \u0013\u0011 \u0006\u0003",
+        "target": "\u0007\u0006\u0003\b \u0011\u001f\u0003\b\u0015\u0015\b@"
+      },
+      {
+        "id": "r-36",
+        "source": "\u0005 \u0007\u0005\u0003 \u0003 \b \u0006 \u0006\u0003\u0013 \u0014\u0003\u0015\b",
+        "target": "\u0016\u0011\u001f\u0003\u0013\u0003 \u000f\u0016\u000e\u0006\u0010 \u000e\u0006\u0003\u0007\b\u0014\u0006I"
+      },
+      {
+        "id": "r-37",
+        "source": "! \u0015\u000f \u0003\u000f \u0006\u0010\u0013 \u0007\u0006 \u0003\u0017\u0013\u001f\u0003\u0016\u0006\u0003\b \u0003\u0013",
+        "target": "\u0003\u0011\u0006 \u0012 \u0005\u0002\u0003%\b\u000f\u0003\u0017\u0013\u001f\u0003\u0013 \u000f\u0017\u0006\u0003 \u0005\u0013 \u0003 \u0005\u0006\u001f\u0003\u0016\u0006\u0012 \u0003"
+      },
+      {
+        "id": "r-38",
+        "source": "YOUR NAME:",
+        "target": "REGISTRATION #:"
+      },
+      {
+        "id": "r-39",
+        "source": "3!\u00074\u000f\u0010\u0005 \u0006\u0018\u0005",
+        "target": "\u0007\u001f&%5!\u0007"
+      },
+      {
+        "id": "r-40",
+        "source": "\u0005 \u0011\u0006\u0003 \b \u0003\u0007\u0006 \b\u0010 \u0012\u0003\u0013",
+        "target": "\u0003\u0011\u0006\u0012\u0013\u0011\u0003\b \u0006 \u0002\u0003/\u0005\u0013 \u0003 \u0003 \u0005\u0006\u0003 \u0005\b\u0010 \u0006 \u0003\u0015\b \u0016\u0011\u0006\u0003"
+      },
+      {
+        "id": "r-41",
+        "source": "\u0003",
+        "target": "\b\u0010\u0003 \u0003\u001f\b\u000f\u0003\u0015\u0010\u0006 \u0006\u0010\u0018\u0003"
+      },
+      {
+        "id": "r-42",
+        "source": "F4 :\u0003\u0004\u0005\u0006\u0003\u000e\b\u0007\u0013\u0016\u000f\u0011\u0013\u0010\u001f\u0003\u0007\b",
+        "target": "\u0003\b \u00031 Noun\u0018\u00031 Verb\u0018\u0003 \u0003\u0015\b \u000e\u0006\u0003Adjective , \u0013 \u0014\u0003 \u0003 \u0006\u0012\u0013@"
+      },
+      {
+        "id": "r-43",
+        "source": "\u000e\u0006\u0003Adjective \u0002\u00030\u0003\u0016\u0013\u0014\u0003\u0015\u0005\u0010\u0013 \u0006\u0003\u0017\u0013\u001f\u0003\u0007\b \u0013 \u0003\u0013",
+        "target": "\u0003\b \u0003 \u0005\u0006 \u0006\u0003"
+      },
+      {
+        "id": "r-44",
+        "source": "START\u0003\u0013 \u0014L\b\u0010\u0003END\u0002\u00033\u0006\u0017\u0006\u0017\u0016\u0006\u0010\u0003 \u0005\u0013 \u0003\u0013\u0003\u0016\u0013\u0014\u0003\u0015\u0005\u0010\u0013 \u0006\u0003\u0017\u0013\u001f\u0003\u0007\b",
+        "target": "\u0003\b \u0003J8\u0003\u0004*\u0003$\u0003\u0013\u0014#\u0013\u0007\u0006 \u0003"
+      },
+      {
+        "id": "r-45",
+        "source": "YOUR NAME:",
+        "target": "REGISTRATION #:"
+      },
+      {
+        "id": "r-46",
+        "source": "3!\u00074\u000f\u0010\u0005 \u0006\u0018\u0005",
+        "target": "\u0007\u001f5%5!\u0007"
+      }
+    ]
+  },
+  "tasks": [
+    {
+      "id": "t1",
+      "label": "1",
+      "prompt": "Solve the tasks in the Official Problem PDF and record your rules and translations here."
+    }
+  ],
+  "pdf_url": "https://olimpicos.net/files/naclo/NACLO_2009_2_Q13.pdf",
+  "solution_pdf_url": "https://olimpicos.net/files/naclo/NACLO_2009_2_S13.pdf"
+}

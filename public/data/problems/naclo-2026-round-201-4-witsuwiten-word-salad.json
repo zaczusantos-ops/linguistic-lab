@@ -1,0 +1,98 @@
+{
+  "id": "naclo-2026-round-201-4-witsuwiten-word-salad",
+  "title": "Witsuwit’en Word Salad",
+  "olympiad": "NACLO",
+  "year": 2026,
+  "language": "Witsuwit",
+  "type": "rosetta",
+  "difficulty": "Intermediate",
+  "source_url": "https://olimpicos.net/naclo/#2026",
+  "round": "Problems",
+  "problem_number": "4",
+  "intro": "Witsuwitʼen is a language spoken by around 3,500 people in British Columbia, Canada. Here are some sentences in Witsuwitʼen and their English translations. It may be helpful to know that c’, dz, gh, kw, k’, lh, ts, t’, y, and ’ are consonants, while ë and ï are vowels. turnip c’it’an tsïlhghis yini’alh — He’s eating a head of lettuce. rhubarb hazelnuts cornflakes D1. For each of the following Witsuwit’en sentences, fill in the circle next to the word that completes it: (1)   lemidec nïlhtiz       hildïlh    nildïlh      yini’alh    yi’alh — He’s eating mashed potatoes. (2)      lemidec st’ë       hildïlh    nildïlh      yini’alh    yi’alh — He’s eating french fries. (3)      lemidec sigï       hildïlh    nildïlh      yini’alh    yi’alh — He’s eating a potato chip.",
+  "corpus": {
+    "sourceLabel": "Witsuwit",
+    "targetLabel": "English / Gloss",
+    "entries": [
+      {
+        "id": "r-1",
+        "source": "lemidec yini’alh",
+        "target": "— He’s eating a potato."
+      },
+      {
+        "id": "r-2",
+        "source": "c’ighïz nildïlh",
+        "target": "— He’s eating (e.g. hard‐boiled) eggs."
+      },
+      {
+        "id": "r-3",
+        "source": "lisuc hildïlh",
+        "target": "— He’s eating sugar."
+      },
+      {
+        "id": "r-4",
+        "source": "lesucam yini’alh",
+        "target": "— He’s eating a turnip."
+      },
+      {
+        "id": "r-5",
+        "source": "be’ yi’alh",
+        "target": "— He’s eating dried fish."
+      },
+      {
+        "id": "r-6",
+        "source": "dïndze yini’alh",
+        "target": "— He’s eating a blueberry."
+      },
+      {
+        "id": "r-7",
+        "source": "tazil yi’alh",
+        "target": "— He’s eating (thick) soup."
+      },
+      {
+        "id": "r-8",
+        "source": "c’it’an hildïlh",
+        "target": "— He’s eating leaves (e.g. kale)."
+      },
+      {
+        "id": "r-9",
+        "source": "hida tsiy yi’alh",
+        "target": "— He’s eating moose meat."
+      },
+      {
+        "id": "r-10",
+        "source": "k’inïh sigï hildïlh",
+        "target": "— He’s eating cornflakes."
+      },
+      {
+        "id": "r-11",
+        "source": "lhës yi’alh",
+        "target": "— He’s eating a slice of bread."
+      },
+      {
+        "id": "r-12",
+        "source": "cit’an hilhtsin nildïlh",
+        "target": "— He’s eating onions."
+      },
+      {
+        "id": "r-13",
+        "source": "ligalat yi’alh",
+        "target": "— He’s eating a carrot."
+      },
+      {
+        "id": "r-14",
+        "source": "c’ik’agh hildïlh",
+        "target": "— He’s eating strips of bacon."
+      }
+    ]
+  },
+  "tasks": [
+    {
+      "id": "t1",
+      "label": "1",
+      "prompt": "Solve the tasks in the Official Problem PDF and record your rules and translations here."
+    }
+  ],
+  "pdf_url": "https://olimpicos.net/files/naclo/NACLO_2026_1_Q4.pdf",
+  "solution_pdf_url": "https://olimpicos.net/files/naclo/NACLO_2026_1_S4.pdf"
+}

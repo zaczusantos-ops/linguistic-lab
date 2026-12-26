@@ -1,0 +1,233 @@
+{
+  "id": "iol-2010-6-mongolian",
+  "title": "Mongolian",
+  "olympiad": "IOL",
+  "year": 2010,
+  "language": "Mongolian",
+  "type": "rosetta",
+  "difficulty": "Olympiad",
+  "source_url": "https://olimpicos.net/iol/#2010",
+  "round": "Team Contest",
+  "problem_number": "6",
+  "intro": "Stockholm (Sweden), 19–24 July 2010 Team Contest Problem\n\nConsider the following words and their explications taken from a monolingual Mongolian dictionary (Mongol qelnij tovč tajlbar tol’ , Ulaanbaatar, 1966), given in Roman translit- eration:\n\nagaaryn tundas bodis (1) gašunduu qurc amttaj talst bodis, qoolond amt oruulaqad qereglene (2) ustörögč atom n’ tömörlögijn atomaar soligdson qimijn bodis (1) kofėjn mod gedeg qaluun orny modny böörönqij ür",
+  "corpus": {
+    "sourceLabel": "Mongolian",
+    "targetLabel": "Notes",
+    "entries": [
+      {
+        "id": "r-1",
+        "source": "asaq: nocoq, gal gerel garaq",
+        "target": ""
+      },
+      {
+        "id": "r-2",
+        "source": "bal: zögijn cecgijn šüüseer bolovsruulaq čiqer amttaj ötgön züjl",
+        "target": ""
+      },
+      {
+        "id": "r-3",
+        "source": "bor: qar cagaan qojor qol’col’dson öngö",
+        "target": ""
+      },
+      {
+        "id": "r-4",
+        "source": "büleen: zöög, qaluun biš, qüjten biš",
+        "target": ""
+      },
+      {
+        "id": "r-5",
+        "source": "cagaan: jumny cas met öngö",
+        "target": ""
+      },
+      {
+        "id": "r-6",
+        "source": "cas: žiqüün cagt agaart usan talstuud bij bolž cav cajm ungaril širqgüüdeer buuq",
+        "target": ""
+      },
+      {
+        "id": "r-7",
+        "source": "čiqer: tusgaj manžingas jalgaruulan avdag cagaan öngötej bögööd amtlag težeelijn talst",
+        "target": ""
+      },
+      {
+        "id": "r-8",
+        "source": "davs:",
+        "target": ""
+      },
+      {
+        "id": "r-9",
+        "source": "gal: šataž bajgaa bodisoos garsan qaluun",
+        "target": ""
+      },
+      {
+        "id": "r-10",
+        "source": "ideq: am’tny jumyg qool bolgon qeregleq",
+        "target": ""
+      },
+      {
+        "id": "r-11",
+        "source": "kal’ci: qimijn ündsen maqbod, qöngön cagaan tömörlög",
+        "target": ""
+      },
+      {
+        "id": "r-12",
+        "source": "kilogramm: qünd qöngönij qemžüür, neg mjangan grammtaj tencüü",
+        "target": ""
+      },
+      {
+        "id": "r-13",
+        "source": "kofė:",
+        "target": ""
+      },
+      {
+        "id": "r-14",
+        "source": "manan: usny uur düürsen tungalag bus agaar",
+        "target": ""
+      },
+      {
+        "id": "r-15",
+        "source": "mös: qöldsön us",
+        "target": ""
+      },
+      {
+        "id": "r-16",
+        "source": "nocoq: asaq, šataq",
+        "target": ""
+      },
+      {
+        "id": "r-17",
+        "source": "nojton: quurajn esreg utga, ustaj",
+        "target": ""
+      },
+      {
+        "id": "r-18",
+        "source": "nüürs: mod šataqad bij boloq šataq qatuu züjl",
+        "target": ""
+      },
+      {
+        "id": "r-19",
+        "source": "ötgön: šingenij esreg utga",
+        "target": ""
+      },
+      {
+        "id": "r-20",
+        "source": "šaraq: ideenij züjlijg gald tülž bolgoq",
+        "target": ""
+      },
+      {
+        "id": "r-21",
+        "source": "šataq: gal nocoq",
+        "target": ""
+      },
+      {
+        "id": "r-22",
+        "source": "šingen: ötgön gedgijn esreg utga",
+        "target": ""
+      },
+      {
+        "id": "r-23",
+        "source": "süü: am’tny qöqnöös garaq cagaan šaranguj öngötej šingen züjl",
+        "target": ""
+      },
+      {
+        "id": "r-24",
+        "source": "talst: tals büqij qatuu bodis",
+        "target": ""
+      },
+      {
+        "id": "r-25",
+        "source": "tülš: gald tüleqed zoriulž beltgesen tülee, argal, nüürs zereg jum",
+        "target": ""
+      },
+      {
+        "id": "r-26",
+        "source": "und: uuq jum, undaan",
+        "target": ""
+      },
+      {
+        "id": "r-27",
+        "source": "us: ustörögč qüčiltörögč qojoryn qimijn cever nijlel boloq öngögüj, tungalag, šingen züjl",
+        "target": ""
+      },
+      {
+        "id": "r-28",
+        "source": "ustaj: us büqij",
+        "target": ""
+      },
+      {
+        "id": "r-29",
+        "source": "utaa: jum šataqad garaq nüürsnij narijn širqeg büqij qööröq züjl",
+        "target": ""
+      },
+      {
+        "id": "r-30",
+        "source": "uur: šingen züjlijn qalaqad garaq nojton qij",
+        "target": ""
+      },
+      {
+        "id": "r-31",
+        "source": "uuq: šingen jumyg balgaž zalgiq",
+        "target": ""
+      },
+      {
+        "id": "r-32",
+        "source": "qaluun: bodisyn qödölgöönij tusgaj negen qelber bögööd bodisyn öčüüqen quv’ molėkul,",
+        "target": ""
+      },
+      {
+        "id": "r-33",
+        "source": "qar: cagaany esreg, qöö, nüürsnij öngö",
+        "target": ""
+      },
+      {
+        "id": "r-34",
+        "source": "qatuu: zöölön gedgijn esreg utga",
+        "target": ""
+      },
+      {
+        "id": "r-35",
+        "source": "qij: gazryn agaar mandlyg bij bolgogč agaar bije, agaar bodis",
+        "target": ""
+      },
+      {
+        "id": "r-36",
+        "source": "qojor: neg deer negijg nemsen too",
+        "target": ""
+      },
+      {
+        "id": "r-37",
+        "source": "qöldmöl:",
+        "target": ""
+      },
+      {
+        "id": "r-38",
+        "source": "qöngön: qünd gedgijn esreg utga",
+        "target": ""
+      },
+      {
+        "id": "r-39",
+        "source": "qöö: jumand togtson utaa",
+        "target": ""
+      },
+      {
+        "id": "r-40",
+        "source": "qool: ideq težeelijn züjl",
+        "target": ""
+      }
+    ]
+  },
+  "tasks": [
+    {
+      "id": "t1",
+      "label": "a",
+      "prompt": "Translate into English: čiqertej kofė, mjangan žin, neg kilogramm, ötgön manan, qaluun us, qojor utga, quuraj süü, qüjten us, süü uuq, süün qöldmöl, süütej kofė, undny us."
+    },
+    {
+      "id": "t2",
+      "label": "b",
+      "prompt": "Translate as many Mongolian words from the text as you can. —Boris Iomdin English text: Boris Iomdin. Good luck!"
+    }
+  ],
+  "pdf_url": "https://olimpicos.net/files/iol/IOL_2010_Q6.pdf",
+  "solution_pdf_url": "https://olimpicos.net/files/iol/IOL_2010_S6.pdf"
+}

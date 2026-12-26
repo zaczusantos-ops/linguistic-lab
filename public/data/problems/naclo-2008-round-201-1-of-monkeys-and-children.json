@@ -1,0 +1,63 @@
+{
+  "id": "naclo-2008-round-201-1-of-monkeys-and-children",
+  "title": "Of monkeys and children",
+  "olympiad": "NACLO",
+  "year": 2008,
+  "language": "Apinayé",
+  "type": "rosetta",
+  "difficulty": "Intermediate",
+  "source_url": "https://olimpicos.net/naclo/#2008",
+  "round": "Problems",
+  "problem_number": "1",
+  "intro": "( 10 points ) Apinayé belongs to the Ge language family of Brazil. Currently it is spoken by less than 800 people, and therefore is seriously endangered. The following are some sentences in Apinayé, along with their English translations. You will see some letters here that do not occur in the English or Portuguese writing systems. You do not need to know exactly how these letters are pronounced in order to solve this problem: A1 (practical). Translate the following into English: Ape ratš mï mεtš. Kukrε̃ ratš kokoi punui. Ape piŋetš mï. A2 (practical). Translate the following into Apinayé: 'The big child works a long time.'",
+  "corpus": {
+    "sourceLabel": "Apinayé",
+    "targetLabel": "English / Gloss",
+    "entries": [
+      {
+        "id": "r-1",
+        "source": "YOUR NAME:",
+        "target": "REGISTRATION #:"
+      },
+      {
+        "id": "r-2",
+        "source": "Kukrε̃ kokoi.",
+        "target": "'The monkey eats.'"
+      },
+      {
+        "id": "r-3",
+        "source": "Ape kra.",
+        "target": "'The child works.'"
+      },
+      {
+        "id": "r-4",
+        "source": "Ape kokoi ratš.",
+        "target": "‘The big monkey works.'"
+      },
+      {
+        "id": "r-5",
+        "source": "Ape mï mεtš.",
+        "target": "'The good man works.'"
+      },
+      {
+        "id": "r-6",
+        "source": "Ape mεtš kra.",
+        "target": "'The child works well.'"
+      },
+      {
+        "id": "r-7",
+        "source": "Ape punui mï piŋetš.",
+        "target": "'The old man works badly.'"
+      }
+    ]
+  },
+  "tasks": [
+    {
+      "id": "t1",
+      "label": "1",
+      "prompt": "Solve the tasks in the Official Problem PDF and record your rules and translations here."
+    }
+  ],
+  "pdf_url": "https://olimpicos.net/files/naclo/NACLO_2008_1_Q1.pdf",
+  "solution_pdf_url": "https://olimpicos.net/files/naclo/NACLO_2008_1_S1.pdf"
+}

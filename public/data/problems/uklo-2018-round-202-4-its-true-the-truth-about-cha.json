@@ -1,0 +1,86 @@
+{
+  "id": "uklo-2018-round-202-4-its-true-the-truth-about-cha",
+  "title": "It’s true: The truth about Chalcatongo Mixtec",
+  "olympiad": "UKLO",
+  "year": 2018,
+  "language": "Chalcatongo Mixtec",
+  "type": "kibuzi",
+  "difficulty": "Intermediate",
+  "source_url": "https://olimpicos.net/uklo/#2018",
+  "round": "Problems",
+  "problem_number": "4",
+  "intro": "The UK Linguistics Olympiad 2018 Round 2 Problem 4. It’s true: The truth about Chalcatongo Mixtec Chalcatongo Mixtec is a language spoken by just under 6,000 people in Oaxaca State of South-Central Mexico. It is famous among linguists for its many unusual characteristics, but it is an endangered language, at risk of extinction. Here are some sentences in Chalcatongo Mixtec. Their English translations have been given in a random order, except that English (a) is the translation of Chalcatongo sentence (1). The pronuciation values of the non-English symbols and accents are not relevant for solving this problem. English words that are underlined are emphasised.\n\nHere is some further Chalcatongo vocabulary: ndáa, true; kwáá, dark, night-like; súčí, young; tûû, black; kuɁu, sick, ill; kǔnú, deep;",
+  "corpus": {
+    "sourceLabel": "Chalcatongo Mixtec",
+    "targetLabel": "Translations (Scrambled)",
+    "sourceItems": [
+      {
+        "id": "s-1",
+        "text": "Chalcatongo Sentences:"
+      },
+      {
+        "id": "s-2",
+        "text": "2. Maria kúu ɨɨ xasɨɁɨ."
+      },
+      {
+        "id": "s-3",
+        "text": "4. Juan kaa lúlí."
+      },
+      {
+        "id": "s-4",
+        "text": "8. Pedro kúu xalúlírí."
+      }
+    ],
+    "targetItems": [
+      {
+        "id": "t-1",
+        "label": "A",
+        "text": "English Translations:"
+      },
+      {
+        "id": "t-2",
+        "label": "B",
+        "text": "b. Pedro is my child."
+      },
+      {
+        "id": "t-3",
+        "label": "C",
+        "text": "d. Maria is a woman."
+      },
+      {
+        "id": "t-4",
+        "label": "D",
+        "text": "h. Juan is small / short."
+      }
+    ]
+  },
+  "tasks": [
+    {
+      "id": "t1",
+      "label": "1",
+      "prompt": "Problem 2.4. Chalcatongo Mixtec 4.1     1        2       3        4   5    6   7   8 a 4.2     a.                            b."
+    },
+    {
+      "id": "t2",
+      "label": "c",
+      "prompt": "d."
+    },
+    {
+      "id": "t3",
+      "label": "e",
+      "prompt": "f."
+    },
+    {
+      "id": "t4",
+      "label": "g",
+      "prompt": "h."
+    },
+    {
+      "id": "t5",
+      "label": "i",
+      "prompt": "j."
+    }
+  ],
+  "pdf_url": "https://olimpicos.net/files/uklo/UKLO_2018_2_Q4.pdf",
+  "solution_pdf_url": "https://olimpicos.net/files/uklo/UKLO_2018_2_S4.pdf"
+}

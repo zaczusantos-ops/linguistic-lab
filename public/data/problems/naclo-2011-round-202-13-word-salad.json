@@ -1,0 +1,133 @@
+{
+  "id": "naclo-2011-round-202-13-word-salad",
+  "title": "Word Salad",
+  "olympiad": "NACLO",
+  "year": 2011,
+  "language": "Word Salad",
+  "type": "rosetta",
+  "difficulty": "Intermediate",
+  "source_url": "https://olimpicos.net/naclo/#2011",
+  "round": "Problems",
+  "problem_number": "13",
+  "intro": "(10 points) Charlie and Jane had been passing notes in class, when suddenly their teacher Mr. Johnson saw what was going on. He rushed to the back of the class, took the note Charlie had just passed Jane, and ripped it up, dropping the pieces on the floor. Jane noticed that he had managed to rip each word of the message onto a separate piece of paper. The pieces of paper were, in alphabetical order, as follows: M2.   In the previous example, Jane could figure out pretty easily what Charlie had intended. But they weren’t always so lucky! The next day, Jane asked Charlie who had won the big football game the previous night between their school and Jefferson High. Charlie wrote Jane a note with the answer, but Mr. Johnson caught it and tore it up again. Jane picked up the pieces, but discovered that she still had no idea who won. What did Charlie write? M3.   A few days later, Charlie and Jane are at it again. Jane asks Charlie what he thought of a recent movie, and he responds by writing a long paragraph—but once again, Mr. Johnson intercepts the note,",
+  "corpus": {
+    "sourceLabel": "Word Salad",
+    "targetLabel": "English / Gloss",
+    "entries": [
+      {
+        "id": "r-1",
+        "source": "YOUR NAME:",
+        "target": "REGISTRATION #:"
+      },
+      {
+        "id": "r-2",
+        "source": "•",
+        "target": "dog"
+      },
+      {
+        "id": "r-3",
+        "source": "•",
+        "target": "in"
+      },
+      {
+        "id": "r-4",
+        "source": "•",
+        "target": "is"
+      },
+      {
+        "id": "r-5",
+        "source": "•",
+        "target": "my"
+      },
+      {
+        "id": "r-6",
+        "source": "•",
+        "target": "school"
+      },
+      {
+        "id": "r-7",
+        "source": "•",
+        "target": "the"
+      },
+      {
+        "id": "r-8",
+        "source": "M1.",
+        "target": "A. Most likely, what did Charlie's note originally say?"
+      },
+      {
+        "id": "r-9",
+        "source": "YOUR NAME:",
+        "target": "REGISTRATION #:"
+      },
+      {
+        "id": "r-10",
+        "source": "YOUR NAME:",
+        "target": "REGISTRATION #:"
+      },
+      {
+        "id": "r-11",
+        "source": "•",
+        "target": "bad"
+      },
+      {
+        "id": "r-12",
+        "source": "•",
+        "target": "dialogue"
+      },
+      {
+        "id": "r-13",
+        "source": "•",
+        "target": "effects"
+      },
+      {
+        "id": "r-14",
+        "source": "•",
+        "target": "and"
+      },
+      {
+        "id": "r-15",
+        "source": "•",
+        "target": "not"
+      },
+      {
+        "id": "r-16",
+        "source": "•",
+        "target": "special"
+      },
+      {
+        "id": "r-17",
+        "source": "•",
+        "target": "the"
+      },
+      {
+        "id": "r-18",
+        "source": "•",
+        "target": "the"
+      },
+      {
+        "id": "r-19",
+        "source": "•",
+        "target": "thrilling"
+      },
+      {
+        "id": "r-20",
+        "source": "•",
+        "target": "was"
+      },
+      {
+        "id": "r-21",
+        "source": "•",
+        "target": "were"
+      }
+    ]
+  },
+  "tasks": [
+    {
+      "id": "t1",
+      "label": "1",
+      "prompt": "Solve the tasks in the Official Problem PDF and record your rules and translations here."
+    }
+  ],
+  "pdf_url": "https://olimpicos.net/files/naclo/NACLO_2011_2_Q13.pdf",
+  "solution_pdf_url": "https://olimpicos.net/files/naclo/NACLO_2011_2_S13.pdf"
+}

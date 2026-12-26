@@ -1,0 +1,88 @@
+{
+  "id": "naclo-2023-round-202-14-a-saharan-sensation",
+  "title": "A Saharan Sensation",
+  "olympiad": "NACLO",
+  "year": 2023,
+  "language": "A Saharan Sensation",
+  "type": "rosetta",
+  "difficulty": "Intermediate",
+  "source_url": "https://olimpicos.net/naclo/#2023",
+  "round": "Problems",
+  "problem_number": "14",
+  "intro": ";EͿ\u0003\u0004\u0003^ĂŚĂƌĂŶ\u0003^ĞŶƐĂƟŽŶ\u0003;ϭͬϭͿ\u0003΀ϭϬ\u0003WŽŝŶƚƐ΁ dŚĞ\u0003DĞƌŽŝƟĐ\u0003ƐĐƌŝƉƚ\u0003ǁĂƐ\u0003ƵƐĞĚ\u0003ƚŽ\u0003ǁƌŝƚĞ\u0003ƚŚĞ\u0003DĞƌŽŝƟĐ\u0003ůĂŶŐƵĂŐĞ\u0003ĨƌŽŵ\u0003ƚŚĞ\u0003ϯƌĚ\u0003ĐĞŶƚƵƌǇ\u0003\u0011\u0012 ͕\u0003ƐƉŽŬĞŶ\u0003ŝŶ\u0003ƚŚĞ\u0003 <ŝŶŐĚŽŵ\u0003ŽĨ\u0003<ƵƐŚ\u0003;ůŽĐĂƚĞĚ\u0003ŝŶ\u0003ƚŚĞ\u0003ĂƌĞĂ\u0003ƚŚĂƚ\u0003ŝƐ\u0003ŶŽǁ\u0003ŶŽƌƚŚĞƌŶ\u0003^ƵĚĂŶ\u0003ĂŶĚ\u0003ƐŽƵƚŚĞƌŶ\u0003 ŐǇƉƚͿ͘\n\n\u0011ĞůŽǁ\u0003ŽŶ\u0003ƚŚĞ\u0003ůĞŌ\u0003ĂƌĞ\u0003ƚǁĞůǀĞ\u0003ǁŽƌĚƐ\u0003ŝŶ\u0003DĞƌŽŝƟĐ\u0003ƐĐƌŝƉƚ͘\u0003KŶ\u0003ƚŚĞ\u0003ƌŝŐŚƚ\u0003ĂƌĞ\u0003ƚŚĞ\u0003ƐĂŵĞ\u0003ƚǁĞůǀĞ\u0003ǁŽƌĚƐ\u0003ǁƌŝƩĞŶ\u0003ŝŶ\u0003 ƚŚĞ\u0003ZŽŵĂŶ\u0003ĂůƉŚĂďĞƚ\u0003ǁŝƚŚ\u0003 ŶŐůŝƐŚ\u0003ƚƌĂŶƐůĂƟŽŶƐ͕\u0003ďƵƚ\u0003ŝŶ\u0003ƐĐƌĂŵďůĞĚ\u0003ŽƌĚĞƌ͘\u0003dŚĞ\u0003 ŶŐůŝƐŚ\u0003ƚƌĂŶƐůĂƟŽŶƐ\u0003ĂƌĞ\u0003ŶŽƚ\u0003 ŶĞĐĞƐƐĂƌǇ\u0003ƚŽ\u0003ƐŽůǀĞ\u0003ƚŚĞ\u0003ƉƌŽďůĞŵ͘",
+  "corpus": {
+    "sourceLabel": "A Saharan Sensation",
+    "targetLabel": "English / Gloss",
+    "entries": [
+      {
+        "id": "r-1",
+        "source": "ϭ͘",
+        "target": "\u0004͘\u0003"
+      },
+      {
+        "id": "r-2",
+        "source": "ĂŶĂƚĂ",
+        "target": "͚ƉƌŝĞƐƚ͛"
+      },
+      {
+        "id": "r-3",
+        "source": "Ϯ͘",
+        "target": "\u0012͘\u0003"
+      },
+      {
+        "id": "r-4",
+        "source": "ĂƉŽƚĞ",
+        "target": "͚ŵĞƐƐĞŶŐĞƌ͛"
+      },
+      {
+        "id": "r-5",
+        "source": "ϰ͘",
+        "target": "'͘\u0003"
+      },
+      {
+        "id": "r-6",
+        "source": "ĂƉĞĚĞŵĂŬĂ",
+        "target": ";Ă\u0003ǁĂƌƌŝŽƌ\u0003ŐŽĚͿ"
+      },
+      {
+        "id": "r-7",
+        "source": "ϱ͘",
+        "target": "/͘"
+      },
+      {
+        "id": "r-8",
+        "source": "ƉĂůĂƐĂŶĂ",
+        "target": "͚ŽǀĞƌƐĞĞƌ\u0003ŽĨ\u0003ƚĞŵƉůĞ͛"
+      },
+      {
+        "id": "r-9",
+        "source": "ϲ͘",
+        "target": "<͘"
+      },
+      {
+        "id": "r-10",
+        "source": "ƚĞǁŝƐĞƟ",
+        "target": "͚ĂĚŽƌĂƟŽŶ\u0003ŝŶƐĐƌŝƉƟŽŶ͛"
+      },
+      {
+        "id": "r-11",
+        "source": ";ĂͿ\u0003",
+        "target": ";ďͿ"
+      },
+      {
+        "id": "r-12",
+        "source": ";ĐͿ",
+        "target": ";ĚͿ"
+      }
+    ]
+  },
+  "tasks": [
+    {
+      "id": "t1",
+      "label": "1",
+      "prompt": "Solve the tasks in the Official Problem PDF and record your rules and translations here."
+    }
+  ],
+  "pdf_url": "https://olimpicos.net/files/naclo/NACLO_2023_2_Q14.pdf",
+  "solution_pdf_url": "https://olimpicos.net/files/naclo/NACLO_2023_2_S14.pdf"
+}

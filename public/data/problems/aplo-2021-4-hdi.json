@@ -1,0 +1,108 @@
+{
+  "id": "aplo-2021-4-hdi",
+  "title": "Hdi",
+  "olympiad": "APLO",
+  "year": 2021,
+  "language": "Hdi",
+  "type": "rosetta",
+  "difficulty": "Advanced",
+  "source_url": "https://olimpicos.net/aplo/#2021",
+  "round": "Problems",
+  "problem_number": "4",
+  "intro": "/ it gave birth to it",
+  "corpus": {
+    "sourceLabel": "Hdi",
+    "targetLabel": "English / Gloss",
+    "entries": [
+      {
+        "id": "r-1",
+        "source": "Problem 4 (20 points).",
+        "target": "Here are some verb forms in Hdi and their English translations:"
+      },
+      {
+        "id": "r-2",
+        "source": "yaka",
+        "target": "you (SG) give birth to it"
+      },
+      {
+        "id": "r-3",
+        "source": "dɗadɗaka",
+        "target": "you (SG) fell"
+      },
+      {
+        "id": "r-4",
+        "source": "ɗifaxən",
+        "target": "they hide it"
+      },
+      {
+        "id": "r-5",
+        "source": "ksiksaxən",
+        "target": "they caught me"
+      },
+      {
+        "id": "r-6",
+        "source": "katakata it helped it",
+        "target": "kakatamukakata it helped us"
+      },
+      {
+        "id": "r-7",
+        "source": "sana",
+        "target": "they know"
+      },
+      {
+        "id": "r-8",
+        "source": "kasakuni",
+        "target": "you (PL) catch them"
+      },
+      {
+        "id": "r-9",
+        "source": "ghali",
+        "target": "I steal it"
+      },
+      {
+        "id": "r-10",
+        "source": "yaya",
+        "target": "it gives birth to them"
+      }
+    ]
+  },
+  "tasks": [
+    {
+      "id": "t1",
+      "label": "a",
+      "prompt": "Translate into English:                        (b) Translate into Hdi:"
+    },
+    {
+      "id": "t2",
+      "label": "1",
+      "prompt": "ksaghaksi                                    5.   it caught you (PL)"
+    },
+    {
+      "id": "t3",
+      "label": "2",
+      "prompt": "kakataghunikakatamu                          6.   we hide it"
+    },
+    {
+      "id": "t4",
+      "label": "3",
+      "prompt": "katakataxən                                  7.   they fell"
+    },
+    {
+      "id": "t5",
+      "label": "4",
+      "prompt": "ɓadza                                        8.   they gave birth to them"
+    },
+    {
+      "id": "t6",
+      "label": "9",
+      "prompt": "you (SG) stole them"
+    },
+    {
+      "id": "t7",
+      "label": "10",
+      "prompt": "I knew △ !    Hdi belongs to the Chadic branch of the Afro-Asiatic family. It is spoken by approx. 29,000 people in Cameroon and Nigeria. x and gh are consonants that are pronounced using the same part of the tongue as k. ɓ, ɗ, dz and y are consonants. ə is a vowel. The language has two tones, but they were not considered in this problem for the sake of simplicity. SG = singular; PL = plural.                                               —Chih-Chun Wang"
+    }
+  ],
+  "pdf_url": "https://olimpicos.net/files/aplo/APLO_2021_Q4.pdf",
+  "solution_pdf_url": "https://olimpicos.net/files/aplo/APLO_2021_S4.pdf"
+}

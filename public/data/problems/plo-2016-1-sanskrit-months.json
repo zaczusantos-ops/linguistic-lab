@@ -1,0 +1,48 @@
+{
+  "id": "plo-2016-1-sanskrit-months",
+  "title": "Sanskrit Months",
+  "olympiad": "PLO",
+  "year": 2016,
+  "language": "Sanskrit Months",
+  "type": "rosetta",
+  "difficulty": "Intermediate",
+  "source_url": "https://olimpicos.net/plo/#2016",
+  "round": "Problems",
+  "problem_number": "1",
+  "intro": "Problem 1: Sanskrit Months (15 marks) The traditional Indian calendars, collectively known as the Hindu calendars, follow a luni-sidereal system of time keeping, where the movement of moon against the fixed background of stars is used as the basis for defining years, months and dates. While the Hindu calendars followed in various regions of India today vary greatly from each other, one thing that is common to all of them is the names of the 12 months. The Sanskrit names for these months, in the temporal order, are:\n\nCaitra, Vaiśākha, Jyeṣṭha, Āṣāḍha, Śrāvaṇa, Bhādrapada, Āśvina, Kārtika, Mārgaśirṣa, Pauṣa, Māgha, Phālguna\n\nThe month of Caitra coincides with mid-March or mid-April in most of the modern Hindu calendars. Interestingly, these names have been systematically derived from the names of the nakṣatra’s (stars or constellations) that coincide with the moon in that month on the full-moon night (Pūrṇimā). There are 27 nakṣatra’s corresponding to the 27 days of the lunar cycle.\n\nGiven below are the names of 23 of the 27 nakṣatra’s, in the right order.\n\nAśvinī, Bharaṇī, Kṛttikā, Rohiṇī, Mṛgaśirṣa, Ārdrā, Punarvasu, Puṣya, Aśleṣā, Pūrva Phalguṇī, Uttara Phalguṇī, Hastā, Svāti, Viśākhā, Anurādhā, Jyeṣṭha, Mūla, Śravaṇa, Śraviṣṭhā, Śatabhiṣak, Pūrva Bhādrapadā, Uttara Bhādrapadā, Revatī\n\nIt is possible to guess the names and positions of the four missing nakṣatra’s if you use the following information:",
+  "corpus": {
+    "sourceLabel": "Sanskrit Months",
+    "targetLabel": "Notes",
+    "entries": [
+      {
+        "id": "r-1",
+        "source": "All of them end with ā.",
+        "target": ""
+      },
+      {
+        "id": "r-2",
+        "source": "All of them begin with a short vowel. (Not really, but you can assume so.)",
+        "target": ""
+      },
+      {
+        "id": "r-3",
+        "source": "There is no missing nakṣatra between Jyeṣṭha and Mūla",
+        "target": ""
+      }
+    ]
+  },
+  "tasks": [
+    {
+      "id": "t1",
+      "label": "1",
+      "prompt": "Assignment 1: Assuming Aśvinī to be the first nakṣatra (and Revatī the 27th), write down the positional numbers and the names of the 4 missing nakṣatra’s in the list. Assignment 2: Write down the names of the 12 nakṣatra’s with whom the full moon coincides for each of the 12 months. Assignment 3: The following 4 nakṣatra’s do not lend their names to any month: Hastā, Punarvasu, Śatabhiṣak, Revatī However, if one had to derive names of months from them, what would they be? In case it is not"
+    },
+    {
+      "id": "t2",
+      "label": "1",
+      "prompt": "h indicates that the preceding consonant is aspirated (pronounced with a puff of air); ṇ, ṣ, ṭ denotes n, sh and t in barn, marsh and art, uttered with the tip of the tongue turned back (also colloquially referred to as the hard consonants); ś is pronounced as sh as in shoe and s is pronounced as s in sea; ṛ is a vowel; a bar over a letter (e.g., ā, ī) denotes a long vowel. 2. Sanskrit is the primary sacred language of Hinduism, a philosophical language in Buddhism, Hinduism and Jainism, and a l"
+    }
+  ],
+  "pdf_url": "https://olimpicos.net/files/plo/PLO_2016_Q1.pdf",
+  "solution_pdf_url": "https://olimpicos.net/files/plo/PLO_2016_S1.pdf"
+}

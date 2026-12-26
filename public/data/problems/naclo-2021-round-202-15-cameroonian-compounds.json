@@ -1,0 +1,255 @@
+{
+  "id": "naclo-2021-round-202-15-cameroonian-compounds",
+  "title": "Cameroonian Compounds",
+  "olympiad": "NACLO",
+  "year": 2021,
+  "language": "Vengo",
+  "type": "kibuzi",
+  "difficulty": "Intermediate",
+  "source_url": "https://olimpicos.net/naclo/#2021",
+  "round": "Problems",
+  "problem_number": "15",
+  "intro": "Vengo is the language of the Vengo ethnic group which consists of approximately 14,000 people living pre- dominantly in the village Vengo in Cameroon.1 The words in this problem are presented in the writing system of the language. The symbol ʼ represents the glottal stop (the consonantal sound we produce between the vowels in the English expression uh-oh). Compounding is a common word formation process in Vengo. Similarly to English, compounds are variably written as one word, two words, or two hyphenated words in Vengo. Each Vengo word in the column on the left has its English translation (which is explicitly marked as a noun (n.) or a verb (v.) for clarity) somewhere in the column on the right, but the translations are in a scrambled order. O1. Match each Vengo entry (1-16) to its English translation (A-P). ___________ Speakers of the language call their village Vengo and their language Ghang Vengo [ɣáŋ vəŋóo]; however, the village is officially called Babungo and appears with this name on maps of Cameroon, and the language is, therefore, often referred to as Babungo.",
+  "corpus": {
+    "sourceLabel": "Vengo",
+    "targetLabel": "Translations (Scrambled)",
+    "sourceItems": [
+      {
+        "id": "s-1",
+        "text": "1. tɔ"
+      },
+      {
+        "id": "s-2",
+        "text": "2. fɔ wi"
+      },
+      {
+        "id": "s-3",
+        "text": "3. nyaa shiŋii"
+      },
+      {
+        "id": "s-4",
+        "text": "4. tɔŋii"
+      },
+      {
+        "id": "s-5",
+        "text": "5. nyaa"
+      },
+      {
+        "id": "s-6",
+        "text": "6. shiŋii"
+      },
+      {
+        "id": "s-7",
+        "text": "7. fɔ"
+      },
+      {
+        "id": "s-8",
+        "text": "8. nyaa yiko’"
+      },
+      {
+        "id": "s-9",
+        "text": "9. wi"
+      },
+      {
+        "id": "s-10",
+        "text": "10. shi"
+      },
+      {
+        "id": "s-11",
+        "text": "11. nyaa ndaw"
+      },
+      {
+        "id": "s-12",
+        "text": "12. ŋii"
+      },
+      {
+        "id": "s-13",
+        "text": "13. ko’"
+      },
+      {
+        "id": "s-14",
+        "text": "14. ndaw"
+      },
+      {
+        "id": "s-15",
+        "text": "15. ŋii-vəfɔ"
+      },
+      {
+        "id": "s-16",
+        "text": "16. vəko’"
+      },
+      {
+        "id": "s-17",
+        "text": "dɨɨ"
+      },
+      {
+        "id": "s-18",
+        "text": "ley"
+      },
+      {
+        "id": "s-19",
+        "text": "nsi"
+      },
+      {
+        "id": "s-20",
+        "text": "sɔ"
+      },
+      {
+        "id": "s-21",
+        "text": "U."
+      },
+      {
+        "id": "s-22",
+        "text": "V."
+      },
+      {
+        "id": "s-23",
+        "text": "W."
+      },
+      {
+        "id": "s-24",
+        "text": "a."
+      },
+      {
+        "id": "s-25",
+        "text": "c."
+      }
+    ],
+    "targetItems": [
+      {
+        "id": "t-1",
+        "label": "A",
+        "text": "A. horn (n.)"
+      },
+      {
+        "id": "t-2",
+        "label": "B",
+        "text": "B. head (n.)"
+      },
+      {
+        "id": "t-3",
+        "label": "C",
+        "text": "C. stay (v.)"
+      },
+      {
+        "id": "t-4",
+        "label": "D",
+        "text": "D. hospital (n.)"
+      },
+      {
+        "id": "t-5",
+        "label": "E",
+        "text": "E. climb/climb onto (v.)"
+      },
+      {
+        "id": "t-6",
+        "label": "F",
+        "text": "F. gun (n.)"
+      },
+      {
+        "id": "t-7",
+        "label": "G",
+        "text": "G. medicine (n.)"
+      },
+      {
+        "id": "t-8",
+        "label": "H",
+        "text": "H. house (n.)"
+      },
+      {
+        "id": "t-9",
+        "label": "I",
+        "text": "I. ladder (n.)"
+      },
+      {
+        "id": "t-10",
+        "label": "J",
+        "text": "J. gunpowder (n.)"
+      },
+      {
+        "id": "t-11",
+        "label": "K",
+        "text": "K. roof (n.)"
+      },
+      {
+        "id": "t-12",
+        "label": "L",
+        "text": "L. bull (n.)"
+      },
+      {
+        "id": "t-13",
+        "label": "M",
+        "text": "M. home (n.)"
+      },
+      {
+        "id": "t-14",
+        "label": "N",
+        "text": "N. pet (n.)"
+      },
+      {
+        "id": "t-15",
+        "label": "O",
+        "text": "O. horse (n.)"
+      },
+      {
+        "id": "t-16",
+        "label": "P",
+        "text": "P. animal (n.)"
+      },
+      {
+        "id": "t-17",
+        "label": "Q",
+        "text": "heavy (adj.)"
+      },
+      {
+        "id": "t-18",
+        "label": "R",
+        "text": "clean, clear, light (adj.)"
+      },
+      {
+        "id": "t-19",
+        "label": "S",
+        "text": "ground (n.)"
+      },
+      {
+        "id": "t-20",
+        "label": "T",
+        "text": "to wash (v.)"
+      },
+      {
+        "id": "t-21",
+        "label": "U",
+        "text": "source (n.)"
+      },
+      {
+        "id": "t-22",
+        "label": "V",
+        "text": "festival (n.)"
+      },
+      {
+        "id": "t-23",
+        "label": "W",
+        "text": "forgiveness (n.)"
+      },
+      {
+        "id": "t-24",
+        "label": "X",
+        "text": "b."
+      },
+      {
+        "id": "t-25",
+        "label": "Y",
+        "text": "d."
+      }
+    ]
+  },
+  "tasks": [
+    {
+      "id": "t1",
+      "label": "1",
+      "prompt": "Solve the tasks in the Official Problem PDF and record your rules and translations here."
+    }
+  ],
+  "pdf_url": "https://olimpicos.net/files/naclo/NACLO_2021_2_Q15.pdf",
+  "solution_pdf_url": "https://olimpicos.net/files/naclo/NACLO_2021_2_S15.pdf"
+}

@@ -1,0 +1,187 @@
+{
+  "id": "iol-2008-3-drehu-and-cemuhi",
+  "title": "Drehu and Cemuhî",
+  "olympiad": "IOL",
+  "year": 2008,
+  "language": "Drehu and Cemuhî",
+  "type": "kibuzi",
+  "difficulty": "Olympiad",
+  "source_url": "https://olimpicos.net/iol/#2008",
+  "round": "Individual Contest",
+  "problem_number": "3",
+  "intro": "Problem #3 (20 points). The following are words and compounds in two languages of New Caledonia – Drehu and Cemuhî – and their English translations given out of order: And here are several words translated from Drehu into Cemuhî: Drehu      gaa    ngöne-gejë      nyine     thin                            spur Cemuhî     a      ba-jié          bé        wöli",
+  "corpus": {
+    "sourceLabel": "Drehu and Cemuhî",
+    "targetLabel": "Translations (Scrambled)",
+    "sourceItems": [
+      {
+        "id": "s-1",
+        "text": "Drehu"
+      },
+      {
+        "id": "s-2",
+        "text": "drai-hmitrötr, gaa-hmitrötr, i-drai,"
+      },
+      {
+        "id": "s-3",
+        "text": "i-jun, i-wahnawa, jun, ngöne-gejë,"
+      },
+      {
+        "id": "s-4",
+        "text": "ngöne-uma, nyine-thin, uma-hmitrötr"
+      },
+      {
+        "id": "s-5",
+        "text": "Cemuhî"
+      },
+      {
+        "id": "s-6",
+        "text": "a-pulut, ba-bwén, ba-jié, bé-ôdu,"
+      },
+      {
+        "id": "s-7",
+        "text": "bé-tii, bé-wöli, bé-wöli-wöta, tii, wöta"
+      },
+      {
+        "id": "s-8",
+        "text": "!"
+      }
+    ],
+    "targetItems": [
+      {
+        "id": "t-1",
+        "label": "A",
+        "text": "English"
+      },
+      {
+        "id": "t-2",
+        "label": "B",
+        "text": "sanctuary, bunch of bananas, calendar,"
+      },
+      {
+        "id": "t-3",
+        "label": "C",
+        "text": "bone, church, coast, awl, Sunday,"
+      },
+      {
+        "id": "t-4",
+        "label": "D",
+        "text": "skeleton, wall"
+      },
+      {
+        "id": "t-5",
+        "label": "E",
+        "text": "English"
+      },
+      {
+        "id": "t-6",
+        "label": "F",
+        "text": "bed, animal, fork, cup, pencil, coast,"
+      },
+      {
+        "id": "t-7",
+        "label": "G",
+        "text": "to write, twilight, spur"
+      },
+      {
+        "id": "t-8",
+        "label": "H",
+        "text": "awl"
+      }
+    ]
+  },
+  "tasks": [
+    {
+      "id": "t1",
+      "label": "a",
+      "prompt": "Determine the correct correspondences."
+    },
+    {
+      "id": "t2",
+      "label": "b",
+      "prompt": "What do you think the words wahnawa and drai mean in Drehu, and wöli and pulut in Cemuhî?"
+    },
+    {
+      "id": "t3",
+      "label": "c",
+      "prompt": "In Drehu tusi is ‘book’ and bii is ‘bee’. Translate from Drehu: i-bii, tusi-hmitrötr. NB: Drehu is spoken by over 10 000 people on Lifu Island to the east of New Caledonia. Cemuhî is spoken by approx. 2000 people on the east coast of New Caledonia. Both languages belong to the Austronesian family. In Drehu ë ≈ a in aspen, ö = French eu or German ö, hm and hn are specific unvoiced consonants; dr and tr ≈ d and t in word and art, uttered with the tip of the tongue turned back; j and th = English"
+    },
+    {
+      "id": "t4",
+      "label": "a",
+      "prompt": "Translate into English:                              (b) Translate into Copainalá Zoque: caky2sm2tih                                              for the chair k2m2Nšeh                                                with my kettle P2s mok                                                  just like a mountain mis nd2ctaPm                                             posts pahsunbit                                                above the shadows"
+    },
+    {
+      "id": "t5",
+      "label": "1",
+      "prompt": "Qingmivit takujaatit.                          Your dog saw you."
+    },
+    {
+      "id": "t6",
+      "label": "2",
+      "prompt": "Inuuhuktuup iluaqhaiji qukiqtanga.             The boy shot the doctor."
+    },
+    {
+      "id": "t7",
+      "label": "3",
+      "prompt": "Aanniqtutit.                                   You hurt yourself."
+    },
+    {
+      "id": "t8",
+      "label": "4",
+      "prompt": "Iluaqhaijiup aarqijaatit.                      The doctor cured you."
+    },
+    {
+      "id": "t9",
+      "label": "5",
+      "prompt": "Qingmiq iputujait.                             You speared the dog."
+    },
+    {
+      "id": "t10",
+      "label": "6",
+      "prompt": "Angatkuq iluaqhaijimik aarqisijuq.             The shaman cured a doctor."
+    },
+    {
+      "id": "t11",
+      "label": "7",
+      "prompt": "Nanuq qaijuq.                                  The polar bear came."
+    },
+    {
+      "id": "t12",
+      "label": "8",
+      "prompt": "Iluaqhaijivit inuuhuktuit aarqijanga.          Your doctor cured your boy."
+    },
+    {
+      "id": "t13",
+      "label": "9",
+      "prompt": "Angunahuktiup amaruq iputujanga.               The hunter speared the wolf."
+    },
+    {
+      "id": "t14",
+      "label": "10",
+      "prompt": "Qingmiup ilinniaqtitsijiit aanniqtanga.        The dog hurt your teacher."
+    },
+    {
+      "id": "t15",
+      "label": "11",
+      "prompt": "Ukiakhaqtutit.                                 You fell."
+    },
+    {
+      "id": "t16",
+      "label": "12",
+      "prompt": "Angunahukti nanurmik qukiqsijuq.               The hunter shot a polar bear."
+    },
+    {
+      "id": "t17",
+      "label": "a",
+      "prompt": "Translate into English:"
+    },
+    {
+      "id": "t18",
+      "label": "13",
+      "prompt": "Amaruup angatkuit takujanga. 14."
+    }
+  ],
+  "pdf_url": "https://olimpicos.net/files/iol/IOL_2008_Q1-5.pdf",
+  "solution_pdf_url": "https://olimpicos.net/files/iol/IOL_2008_S1-5.pdf"
+}

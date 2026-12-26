@@ -1,0 +1,90 @@
+{
+  "id": "iol-2016-2-luwian",
+  "title": "Luwian",
+  "olympiad": "IOL",
+  "year": 2016,
+  "language": "Luwian",
+  "type": "kibuzi",
+  "difficulty": "Olympiad",
+  "source_url": "https://olimpicos.net/iol/#2016",
+  "round": "Individual Contest",
+  "problem_number": "2",
+  "intro": "Problem 2 (20 points). Here are some words in Luwian written in Roman script and their English translations:\n\nAll of the words above can be written in multiple ways in Luwian Hieroglyphs. In what follows, each word has been written in two possible ways, but in arbitrary order: (!) No additional explanation besides the answers is required, nor will be marked.",
+  "corpus": {
+    "sourceLabel": "Luwian",
+    "targetLabel": "Translations (Scrambled)",
+    "sourceItems": [
+      {
+        "id": "s-1",
+        "text": "harnisas ‘fortress’"
+      },
+      {
+        "id": "s-2",
+        "text": "zitis ‘man’"
+      },
+      {
+        "id": "s-3",
+        "text": "iziyanta ‘they made’"
+      },
+      {
+        "id": "s-4",
+        "text": "piyanti ‘they give’"
+      },
+      {
+        "id": "s-5",
+        "text": "turpis ‘bread’"
+      }
+    ],
+    "targetItems": [
+      {
+        "id": "t-1",
+        "label": "G",
+        "text": "å   H. „0s    I. sNWs    J. H!     K. qHWs"
+      },
+      {
+        "id": "t-2",
+        "label": "L",
+        "text": "v   M. f4Wis      N. 5Ts  O. !fss        P. å0T"
+      },
+      {
+        "id": "t-3",
+        "label": "Q",
+        "text": "ÚWs    R. °     S. y2is     T. A50t    U. T"
+      },
+      {
+        "id": "t-4",
+        "label": "V",
+        "text": "´ys       W. vås     X. H´%   Y. f_is     Z. A°s"
+      }
+    ]
+  },
+  "tasks": [
+    {
+      "id": "t1",
+      "label": "a",
+      "prompt": "Match each Luwian word written in Roman script to its two corresponding hieroglyphic forms. State the correspondences as follows: “number ∼ two letters”."
+    },
+    {
+      "id": "t2",
+      "label": "b",
+      "prompt": "Here are two of the 13 words given above, written in a further possible way:"
+    },
+    {
+      "id": "t3",
+      "label": "1",
+      "prompt": "tyis;          2.   f4_ Determine which words they are."
+    },
+    {
+      "id": "t4",
+      "label": "c",
+      "prompt": "Brieﬂy explain all the possible functions of the following Luwian symbols:"
+    },
+    {
+      "id": "t5",
+      "label": "1",
+      "prompt": "´; 2. %; 3. W; 4. t; 5. s; 6. T; 7. 5 △ !    Luwian belongs to the Indo-European family. It was spoken in Asia Minor around 3,000 years ago.                                                                —Tae Hun Lee Individual Contest Problems"
+    }
+  ],
+  "pdf_url": "https://olimpicos.net/files/iol/IOL_2016_Q1-5.pdf",
+  "solution_pdf_url": "https://olimpicos.net/files/iol/IOL_2016_S1-5.pdf"
+}

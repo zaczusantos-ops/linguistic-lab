@@ -1,0 +1,113 @@
+{
+  "id": "naclo-2018-round-202-13-quests-and-requests-in-nivkh",
+  "title": "Quests and Requests in Nivkh",
+  "olympiad": "NACLO",
+  "year": 2018,
+  "language": "Quests and Requests in Nivkh",
+  "type": "rosetta",
+  "difficulty": "Intermediate",
+  "source_url": "https://olimpicos.net/naclo/#2018",
+  "round": "Problems",
+  "problem_number": "13",
+  "intro": "Nivkh (also known as Gilyak) is a language isolate, spoken by approximately 1,000 people in Outer Manchu- ria. In the following problem, Balda needs supplies quickly because he must leave for a long journey immedi- ately, where he must accomplish many quests. If he doesn’t have all of these items, he will not be able to complete the quests he has been assigned. Figure out how to say what Balda is asking for so that he can get going in time! Note that p', t', and k' are single sounds in Nivkh and the clusters fx and sx are not permitted in the language. M1. Match the following statements to their English translations: The following are some other nouns: M2. Translate the following into English: M3. Translate the following into Nivkh: M4. Explain your answers by describing the structure of Nivkh words and sentences.",
+  "corpus": {
+    "sourceLabel": "Quests and Requests in Nivkh",
+    "targetLabel": "English / Gloss",
+    "entries": [
+      {
+        "id": "r-1",
+        "source": "13. ñi ñivrәxekiḑ",
+        "target": "M. I need my own picture"
+      },
+      {
+        "id": "r-2",
+        "source": "23. ñi ţliɣsk’ekiḑ",
+        "target": "W. I need your cap"
+      },
+      {
+        "id": "r-3",
+        "source": "hәjk",
+        "target": "hare"
+      },
+      {
+        "id": "r-4",
+        "source": "ţif",
+        "target": "track"
+      },
+      {
+        "id": "r-5",
+        "source": "ţus",
+        "target": "meat"
+      },
+      {
+        "id": "r-6",
+        "source": "fləŋg",
+        "target": "ash"
+      },
+      {
+        "id": "r-7",
+        "source": "zrovs",
+        "target": "nail"
+      },
+      {
+        "id": "r-8",
+        "source": "a.",
+        "target": "ñi ţpilamuxekiḑ"
+      },
+      {
+        "id": "r-9",
+        "source": "b.",
+        "target": "ñi hәzɣәfk’ekiḑ"
+      },
+      {
+        "id": "r-10",
+        "source": "c.",
+        "target": "ñi tәfləŋgxekiḑ"
+      },
+      {
+        "id": "r-11",
+        "source": "d.",
+        "target": "ñi p’eţusk’ekiḑ"
+      },
+      {
+        "id": "r-12",
+        "source": "e.",
+        "target": "ñi ahaqxekiḑ"
+      },
+      {
+        "id": "r-13",
+        "source": "a.",
+        "target": "I need your big track."
+      },
+      {
+        "id": "r-14",
+        "source": "b.",
+        "target": "I need my knife."
+      },
+      {
+        "id": "r-15",
+        "source": "c.",
+        "target": "I need that cap over there."
+      },
+      {
+        "id": "r-16",
+        "source": "d.",
+        "target": "I need your hare."
+      },
+      {
+        "id": "r-17",
+        "source": "e.",
+        "target": "I need my nail."
+      }
+    ]
+  },
+  "tasks": [
+    {
+      "id": "t1",
+      "label": "1",
+      "prompt": "Solve the tasks in the Official Problem PDF and record your rules and translations here."
+    }
+  ],
+  "pdf_url": "https://olimpicos.net/files/naclo/NACLO_2018_2_Q13.pdf",
+  "solution_pdf_url": "https://olimpicos.net/files/naclo/NACLO_2018_2_S13.pdf"
+}

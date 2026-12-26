@@ -1,0 +1,53 @@
+{
+  "id": "naclo-2022-round-202-15-seeing-the-future",
+  "title": "Seeing the Future",
+  "olympiad": "NACLO",
+  "year": 2022,
+  "language": "Seeing the Future",
+  "type": "rosetta",
+  "difficulty": "Intermediate",
+  "source_url": "https://olimpicos.net/naclo/#2022",
+  "round": "Problems",
+  "problem_number": "15",
+  "intro": "The Chorote Iyo’awujwa’ are a Matacoan people living in the Chaco region of Argentina and Paraguay. A linguist working with one of the varieties of Iyo’awujwa’ obtains the following data from a native speaker (“sg.” and “pl.” mean “singular” and “plural”, respectively): The linguist then starts asking for other tenses. She asks how to say ‘you (sg.) are going to see me’ and gets the form si’wehnayi’ from her consultant. She says to herself, “I got this.” She asks her consultant, “Is ‘you (pl.) are going to see him/her/them’ hi’wehnayiweɬ?” To her surprise, the form she gets is in’wehnayiweɬ. The consultant adds the following explanation: “it can also mean ‘he/she/they are going to see you (pl.)’; and si’wehnayi’ can also mean a few other things, by the way: ‘I am going to see you (sg.)’, ‘I am going to see him/her/them’, and ‘he/she/they are going to see me’.”1 O1. Translate into Iyo’awujwa’: O2. Describe how to form the Iyo’awujwa’ verb meaning “see”. Be sure to reference the present (“see”) and",
+  "corpus": {
+    "sourceLabel": "Seeing the Future",
+    "targetLabel": "English / Gloss",
+    "entries": [
+      {
+        "id": "r-1",
+        "source": "a.",
+        "target": "you (sg.) are going to see him/her/them"
+      },
+      {
+        "id": "r-2",
+        "source": "b.",
+        "target": "he/she/they are going to see you (sg.)"
+      },
+      {
+        "id": "r-3",
+        "source": "c.",
+        "target": "you (sg.) are going to see us"
+      },
+      {
+        "id": "r-4",
+        "source": "d.",
+        "target": "you (pl.) are going to see us"
+      },
+      {
+        "id": "r-5",
+        "source": "e.",
+        "target": "we are going to see you (pl.)"
+      }
+    ]
+  },
+  "tasks": [
+    {
+      "id": "t1",
+      "label": "1",
+      "prompt": "Solve the tasks in the Official Problem PDF and record your rules and translations here."
+    }
+  ],
+  "pdf_url": "https://olimpicos.net/files/naclo/NACLO_2022_2_Q15.pdf",
+  "solution_pdf_url": "https://olimpicos.net/files/naclo/NACLO_2022_2_S15.pdf"
+}

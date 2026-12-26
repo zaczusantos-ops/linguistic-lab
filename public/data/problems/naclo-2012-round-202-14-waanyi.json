@@ -1,0 +1,69 @@
+{
+  "id": "naclo-2012-round-202-14-waanyi",
+  "title": "Waanyi",
+  "olympiad": "NACLO",
+  "year": 2012,
+  "language": "Waanyi",
+  "type": "kibuzi",
+  "difficulty": "Intermediate",
+  "source_url": "https://olimpicos.net/naclo/#2012",
+  "round": "Problems",
+  "problem_number": "14",
+  "intro": "(10 points) Waanyi is an Australian language that used to be spoken south of the Gulf of Carpentaria in country that straddles the border between the state of Queensland and the Northern Territory. Few fluent speakers re- main and our knowledge of this language relies mainly on audio recordings made between the 1960s and 2008. The following is a transcribed and translated story told by a Waanyi speaker. 10   Jarrba barri nyulu, balikajini, nanangkani kirriyaa,   Then that woman hungrily eats that meat, standing jarrba? yanyba ngawu. manangkawurru. -yanykurru. (Continued on Next Page) bilikijawurru, bungkuna.",
+  "corpus": {
+    "sourceLabel": "Waanyi",
+    "targetLabel": "Translations (Scrambled)",
+    "sourceItems": [
+      {
+        "id": "s-1",
+        "text": "Jungku ngawu rajini."
+      },
+      {
+        "id": "s-2",
+        "text": "Jawikajba barri bula nayi burrurri."
+      },
+      {
+        "id": "s-3",
+        "text": "Budangku ngawu balikajba jalanya."
+      },
+      {
+        "id": "s-4",
+        "text": "The man and the woman are sitting here."
+      },
+      {
+        "id": "s-5",
+        "text": "That woman eats fish."
+      },
+      {
+        "id": "s-6",
+        "text": "This man cooks that meat standing under a tree."
+      }
+    ],
+    "targetItems": [
+      {
+        "id": "t-1",
+        "label": "N",
+        "text": "Waanyi (1/3)"
+      },
+      {
+        "id": "t-2",
+        "label": "N",
+        "text": "Waanyi (2/3)"
+      },
+      {
+        "id": "t-3",
+        "label": "N",
+        "text": "Waanyi (3/3)"
+      }
+    ]
+  },
+  "tasks": [
+    {
+      "id": "t1",
+      "label": "1",
+      "prompt": "Solve the tasks in the Official Problem PDF and record your rules and translations here."
+    }
+  ],
+  "pdf_url": "https://olimpicos.net/files/naclo/NACLO_2012_2_Q14.pdf",
+  "solution_pdf_url": "https://olimpicos.net/files/naclo/NACLO_2012_2_S14.pdf"
+}

@@ -1,0 +1,201 @@
+{
+  "id": "uklo-2022-round-202-2-wik-mungkan",
+  "title": "Wik-Mungkan",
+  "olympiad": "UKLO",
+  "year": 2022,
+  "language": "Wik-Mungkan",
+  "type": "kibuzi",
+  "difficulty": "Intermediate",
+  "source_url": "https://olimpicos.net/uklo/#2022",
+  "round": "Problems",
+  "problem_number": "2",
+  "intro": "Your name:\n\nThe UK Linguistics Olympiad 2022 - Round 2\n\nProblem 2. Wik-Mungkan (15 marks) Wik-Mungkan (literally: \"to swallow one's words\") is a Paman language spoken in Queensland, Australia by around 1,650 Wik-Mungkan people. During the dry season, fresh water is often in short supply and is considered valuable.\n\n2.1. Determine the correct correspondences. 2.2. Translate into English: (a) kek, (b) puuy ngangk, (c) way. 2.3. Translate into Wik-Mungkan: (a) shell, (b) hand, (c) worried.",
+  "corpus": {
+    "sourceLabel": "Wik-Mungkan",
+    "targetLabel": "Translations (Scrambled)",
+    "sourceItems": [
+      {
+        "id": "s-1",
+        "text": "1. kek kuchek"
+      },
+      {
+        "id": "s-2",
+        "text": "2. kuchek thayan"
+      },
+      {
+        "id": "s-3",
+        "text": "3. ma' ek"
+      },
+      {
+        "id": "s-4",
+        "text": "4. ma' puk pi'an"
+      },
+      {
+        "id": "s-5",
+        "text": "5. ma' puuy"
+      },
+      {
+        "id": "s-6",
+        "text": "6. ma' thayan"
+      },
+      {
+        "id": "s-7",
+        "text": "7. min"
+      },
+      {
+        "id": "s-8",
+        "text": "8. ngak"
+      },
+      {
+        "id": "s-9",
+        "text": "9. ngak min"
+      },
+      {
+        "id": "s-10",
+        "text": "10. ngak way"
+      },
+      {
+        "id": "s-11",
+        "text": "11. ngangk"
+      },
+      {
+        "id": "s-12",
+        "text": "12. ngangk ek"
+      },
+      {
+        "id": "s-13",
+        "text": "13. ngangk min"
+      },
+      {
+        "id": "s-14",
+        "text": "14. ngangk thayan"
+      },
+      {
+        "id": "s-15",
+        "text": "15. ngangk way"
+      },
+      {
+        "id": "s-16",
+        "text": "16. puuy"
+      },
+      {
+        "id": "s-17",
+        "text": "17. puuy ek"
+      },
+      {
+        "id": "s-18",
+        "text": "18. thayan"
+      },
+      {
+        "id": "s-19",
+        "text": "19. wik thayan"
+      }
+    ],
+    "targetItems": [
+      {
+        "id": "t-1",
+        "label": "A",
+        "text": "A. alcohol"
+      },
+      {
+        "id": "t-2",
+        "label": "B",
+        "text": "B. brave"
+      },
+      {
+        "id": "t-3",
+        "label": "C",
+        "text": "C. crab"
+      },
+      {
+        "id": "t-4",
+        "label": "D",
+        "text": "D. crab shell"
+      },
+      {
+        "id": "t-5",
+        "label": "E",
+        "text": "E. fingernail"
+      },
+      {
+        "id": "t-6",
+        "label": "F",
+        "text": "F. fresh water"
+      },
+      {
+        "id": "t-7",
+        "label": "G",
+        "text": "G. good"
+      },
+      {
+        "id": "t-8",
+        "label": "H",
+        "text": "H. handcuffs"
+      },
+      {
+        "id": "t-9",
+        "label": "I",
+        "text": "I. happy"
+      },
+      {
+        "id": "t-10",
+        "label": "J",
+        "text": "J. heart"
+      },
+      {
+        "id": "t-11",
+        "label": "K",
+        "text": "K. law"
+      },
+      {
+        "id": "t-12",
+        "label": "L",
+        "text": "L. sad"
+      },
+      {
+        "id": "t-13",
+        "label": "M",
+        "text": "M. shoulder blade"
+      },
+      {
+        "id": "t-14",
+        "label": "N",
+        "text": "N. strong, firm"
+      },
+      {
+        "id": "t-15",
+        "label": "O",
+        "text": "O. stubborn"
+      },
+      {
+        "id": "t-16",
+        "label": "P",
+        "text": "P. thumb"
+      },
+      {
+        "id": "t-17",
+        "label": "Q",
+        "text": "Q. top of spear"
+      },
+      {
+        "id": "t-18",
+        "label": "R",
+        "text": "R. trustworthy (with things)"
+      },
+      {
+        "id": "t-19",
+        "label": "S",
+        "text": "S. water"
+      }
+    ]
+  },
+  "tasks": [
+    {
+      "id": "t1",
+      "label": "1",
+      "prompt": "Solve the tasks in the Official Problem PDF and record your rules and translations here."
+    }
+  ],
+  "pdf_url": "https://olimpicos.net/files/uklo/UKLO_2022_2_Q2.pdf",
+  "solution_pdf_url": "https://olimpicos.net/files/uklo/UKLO_2022_2_S2.pdf"
+}

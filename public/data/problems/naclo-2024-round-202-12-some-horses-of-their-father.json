@@ -1,0 +1,97 @@
+{
+  "id": "naclo-2024-round-202-12-some-horses-of-their-father",
+  "title": "Some Horses of Their Father",
+  "olympiad": "NACLO",
+  "year": 2024,
+  "language": "Coptic",
+  "type": "rosetta",
+  "difficulty": "Intermediate",
+  "source_url": "https://olimpicos.net/naclo/#2024",
+  "round": "Problems",
+  "problem_number": "12",
+  "intro": "Make sure you record your answers in your Answer Sheets! Below are some phrases in Coptic along with their English translations. Coptic is a descendant of Ancient Egyptian. It was used as a spoken language until the 18th century, but now it is only used as the language of worship for the Coptic Orthodox Church. Coptic is written in a script derived from Greek; for this problem, we have converted the Coptic writing system into Roman letters. ē and ō are vowels. š is pronounced like the “sh” in “shield.” L1. Translate the following Coptic phrases into English: a. peftoou ntime b. ngafkaf nneneiote c. henanauš nte pason L2. Translate the following English phrases into Coptic: a. your(sg) thirty horses",
+  "corpus": {
+    "sourceLabel": "Coptic",
+    "targetLabel": "English / Gloss",
+    "entries": [
+      {
+        "id": "r-1",
+        "source": "henhtōōr nte peueiōt",
+        "target": "some horses of their father"
+      },
+      {
+        "id": "r-2",
+        "source": "maab nanaš",
+        "target": "thirty oaths"
+      },
+      {
+        "id": "r-3",
+        "source": "pma mpjahj nnobhe",
+        "target": "the place of the gnashing of the teeth"
+      },
+      {
+        "id": "r-4",
+        "source": "oucij nte oushime nte praše",
+        "target": "a hand of a joyful woman"
+      },
+      {
+        "id": "r-5",
+        "source": "paftoou nson",
+        "target": "my four brothers"
+      },
+      {
+        "id": "r-6",
+        "source": "pesanaš",
+        "target": "her oath"
+      },
+      {
+        "id": "r-7",
+        "source": "gafkaf snau",
+        "target": "two chickpeas"
+      },
+      {
+        "id": "r-8",
+        "source": "pehto ntefmaau",
+        "target": "the horse of his mother"
+      },
+      {
+        "id": "r-9",
+        "source": "teshime nnentme",
+        "target": "the woman of our villages"
+      },
+      {
+        "id": "r-10",
+        "source": "tape mpekhto",
+        "target": "the head of your(sg) horse"
+      },
+      {
+        "id": "r-11",
+        "source": "thome mpefson snau",
+        "target": "the cup of his two brothers"
+      },
+      {
+        "id": "r-12",
+        "source": "ouhōb nte tetnmaau",
+        "target": "a thing of your(pl) mother"
+      },
+      {
+        "id": "r-13",
+        "source": "ougafkaf nte permmao",
+        "target": "a chickpea of the rich man"
+      },
+      {
+        "id": "r-14",
+        "source": "neksnēu",
+        "target": "your(sg) brothers"
+      }
+    ]
+  },
+  "tasks": [
+    {
+      "id": "t1",
+      "label": "1",
+      "prompt": "Solve the tasks in the Official Problem PDF and record your rules and translations here."
+    }
+  ],
+  "pdf_url": "https://olimpicos.net/files/naclo/NACLO_2024_2_Q9-18.pdf"
+}

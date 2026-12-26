@@ -1,0 +1,27 @@
+{
+  "id": "plo-2014-3-deciphering-the-brahmi-scrip",
+  "title": "Deciphering the Brahmi Script",
+  "olympiad": "PLO",
+  "year": 2014,
+  "language": "Deciphering the Brahmi Script",
+  "type": "rosetta",
+  "difficulty": "Advanced",
+  "source_url": "https://olimpicos.net/plo/#2014",
+  "round": "Junior and Senior",
+  "problem_number": "3",
+  "intro": "Problem #6: Deciphering the Brahmi Script (20 marks) An archeologist found a rock inscription from the 3rd century BC created by the Great Mauryan Emperor Ashoka. She examined the first five lines of this Ashokan edict, reproduced below:\n\nShe immediately figured out that it is in Prakrit – an ancient Indian language and is written using the Brahmi script. By comparing with other Brahmi inscriptions from the same time period, the archeologist could decipher the first line of this edict, which is:\n\ndevānaṁpiye piyadasi lājā hevaṁ āhā ye atikaṁtaṁ The archeologist could not decipher the other lines completely, but she made a list of seven Prakrit words which she believed were present in the edict:\n\netaṁ, pari, nocujane, ca, esame, ichisu, dhaṁmavaḍhiyā\n\nHowever, later it was found out that one of these seven words is actually not present in these five lines.",
+  "corpus": {
+    "sourceLabel": "Deciphering the Brahmi Script",
+    "targetLabel": "English / Notes",
+    "entries": []
+  },
+  "tasks": [
+    {
+      "id": "t1",
+      "label": "1",
+      "prompt": "Assignment 1: A line over a vowel indicates a long vowel. A Find the word that is not present. dot under ṭ or ḍ indicates a retroflex sound (like in Hindi ṭamāṭar and ḍamru), and is             Assignment 2: different from t and d without a dot, which             Match the remaining words from the list to indicates a dental sound (like in Hindi tum and         the words in the Brahmi text. desh). The letter ṁ indicates nasal sounds."
+    }
+  ],
+  "pdf_url": "https://olimpicos.net/files/plo/PLO_2014_Q3.pdf",
+  "solution_pdf_url": "https://olimpicos.net/files/plo/PLO_2014_S3.pdf"
+}

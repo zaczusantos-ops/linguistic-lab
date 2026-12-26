@@ -1,0 +1,218 @@
+{
+  "id": "plo-2014-8-japanese-compound-words",
+  "title": "Japanese Compound Words",
+  "olympiad": "PLO",
+  "year": 2014,
+  "language": "Japanese Compound Words",
+  "type": "rosetta",
+  "difficulty": "Advanced",
+  "source_url": "https://olimpicos.net/plo/#2014",
+  "round": "Senior",
+  "problem_number": "8",
+  "intro": "Problem #5: Japanese Compound Words (20 marks)\n\nIn Japanese, certain root words undergo a change at their left edge when they form compound words under specific circumstances. This phenomenon is traditionally called Rendaku. Examine the following examples of Japanese compound words:",
+  "corpus": {
+    "sourceLabel": "Japanese Compound Words",
+    "targetLabel": "English / Gloss",
+    "entries": [
+      {
+        "id": "r-1",
+        "source": "Japanese words",
+        "target": "Compound word"
+      },
+      {
+        "id": "r-2",
+        "source": "Gloss",
+        "target": "Meaning"
+      },
+      {
+        "id": "r-3",
+        "source": "hito + hito",
+        "target": "hitobito"
+      },
+      {
+        "id": "r-4",
+        "source": "person + person",
+        "target": "people"
+      },
+      {
+        "id": "r-5",
+        "source": "ike + hana",
+        "target": "ikebana"
+      },
+      {
+        "id": "r-6",
+        "source": "keep alive + flower",
+        "target": "flower arrangement"
+      },
+      {
+        "id": "r-7",
+        "source": "toki + toki",
+        "target": "tokidoki"
+      },
+      {
+        "id": "r-8",
+        "source": "time + time",
+        "target": "sometimes"
+      },
+      {
+        "id": "r-9",
+        "source": "te + kami",
+        "target": "tegami"
+      },
+      {
+        "id": "r-10",
+        "source": "hand + paper",
+        "target": "letter"
+      },
+      {
+        "id": "r-11",
+        "source": "hitori + tabi",
+        "target": "hitoritabi"
+      },
+      {
+        "id": "r-12",
+        "source": "one person + travel",
+        "target": "travelling alone"
+      },
+      {
+        "id": "r-13",
+        "source": "tsuno + tokage",
+        "target": "tsunotokage"
+      },
+      {
+        "id": "r-14",
+        "source": "horn + lizard",
+        "target": "horned lizard"
+      },
+      {
+        "id": "r-15",
+        "source": "yama + kawa",
+        "target": "yamakawa"
+      },
+      {
+        "id": "r-16",
+        "source": "mountains + rivers",
+        "target": "mountains and rivers"
+      },
+      {
+        "id": "r-17",
+        "source": "aka + huda",
+        "target": "akahuda"
+      },
+      {
+        "id": "r-18",
+        "source": "red + tag",
+        "target": "red tag"
+      },
+      {
+        "id": "r-19",
+        "source": "maki + susi",
+        "target": "makizusi"
+      },
+      {
+        "id": "r-20",
+        "source": "rolling + sushi#",
+        "target": "rolled sushi"
+      },
+      {
+        "id": "r-21",
+        "source": "yama + kawa",
+        "target": "yamagawa"
+      },
+      {
+        "id": "r-22",
+        "source": "mountain + river",
+        "target": "mountain’s river"
+      },
+      {
+        "id": "r-23",
+        "source": "hebi + tosi",
+        "target": "hebidosi"
+      },
+      {
+        "id": "r-24",
+        "source": "snake + year",
+        "target": "snake year"
+      },
+      {
+        "id": "r-25",
+        "source": "eda + ha",
+        "target": "edaha"
+      },
+      {
+        "id": "r-26",
+        "source": "branches + leaves",
+        "target": "branches and leaves"
+      },
+      {
+        "id": "r-27",
+        "source": "oo + kaze",
+        "target": "ookaze"
+      },
+      {
+        "id": "r-28",
+        "source": "big + wind",
+        "target": "big wind"
+      },
+      {
+        "id": "r-29",
+        "source": "kokoro + tsukai",
+        "target": "kokorodzukai"
+      },
+      {
+        "id": "r-30",
+        "source": "heart + using",
+        "target": "anxiety"
+      },
+      {
+        "id": "r-31",
+        "source": "denki + kurage",
+        "target": "denkikurage"
+      },
+      {
+        "id": "r-32",
+        "source": "electric + jellyfish",
+        "target": "electric jellyfish"
+      },
+      {
+        "id": "r-33",
+        "source": "yuki + kaeri",
+        "target": "yukikaeri"
+      },
+      {
+        "id": "r-34",
+        "source": "coming + going",
+        "target": "coming and going"
+      },
+      {
+        "id": "r-35",
+        "source": "hana + sono",
+        "target": "hanazono"
+      },
+      {
+        "id": "r-36",
+        "source": "flower + garden",
+        "target": "flower garden"
+      },
+      {
+        "id": "r-37",
+        "source": "nise + karasu",
+        "target": "nisegarasu"
+      },
+      {
+        "id": "r-38",
+        "source": "fake + crow",
+        "target": "fake crow"
+      }
+    ]
+  },
+  "tasks": [
+    {
+      "id": "t1",
+      "label": "1",
+      "prompt": "Assignment 1: Fill in the following compound words. Japanese words     Compound word            Gloss                    Meaning wa + kasi          ____________             Japanese + cake          Japanese cake yama + kazi        ____________             mountain + fire          forest fire juzu + tsunagi     ____________             rosary + sequence        roping together yama + tera        ____________             mountain + temple        mountain temple"
+    }
+  ],
+  "pdf_url": "https://olimpicos.net/files/plo/PLO_2014_Q8.pdf",
+  "solution_pdf_url": "https://olimpicos.net/files/plo/PLO_2014_S8.pdf"
+}

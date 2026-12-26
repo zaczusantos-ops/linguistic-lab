@@ -1,0 +1,133 @@
+{
+  "id": "plo-2014-5-abracadabra",
+  "title": "Abracadabra",
+  "olympiad": "PLO",
+  "year": 2014,
+  "language": "Abracadabra",
+  "type": "rosetta",
+  "difficulty": "Foundation",
+  "source_url": "https://olimpicos.net/plo/#2014",
+  "round": "Junior",
+  "problem_number": "5",
+  "intro": "Problem #2: Abracadabra (15 marks) Prof Lewos Caril, a computational linguist, has designed an artificial language Abracadabra that uses only five letters A, B, C, D and R. A peculiar characteristic of this language is that words are written one after another without any space or punctuation marks in between. In fact, the name of the language is actually Abra cad abra meaning “word after word”, but it is written as Abracadabra. It could also be decomposed into another sequence of valid Abracadabra words: Ab rac adabra which translates to “the of night” and therefore, is not really a meaningful decomposition.\n\nConsider the following Abracadabra sentence:\n\nabbaradracradababadarba Here is the dictionary of all the Abracadabra words along with their meanings and parts-of-speech in parenthesis (n= noun, v = verb, a = adjective or adverb, p = preposition):",
+  "corpus": {
+    "sourceLabel": "Abracadabra",
+    "targetLabel": "English / Gloss",
+    "entries": [
+      {
+        "id": "r-1",
+        "source": "ab",
+        "target": "the"
+      },
+      {
+        "id": "r-2",
+        "source": "car",
+        "target": "before (p)"
+      },
+      {
+        "id": "r-3",
+        "source": "abra",
+        "target": "word (n)"
+      },
+      {
+        "id": "r-4",
+        "source": "cra",
+        "target": "sun (n)"
+      },
+      {
+        "id": "r-5",
+        "source": "adabra",
+        "target": "night (n)"
+      },
+      {
+        "id": "r-6",
+        "source": "crada",
+        "target": "sky (n)"
+      },
+      {
+        "id": "r-7",
+        "source": "adar",
+        "target": "teacher (n)"
+      },
+      {
+        "id": "r-8",
+        "source": "dabab",
+        "target": "enchant (v)"
+      },
+      {
+        "id": "r-9",
+        "source": "adrac",
+        "target": "student (n)"
+      },
+      {
+        "id": "r-10",
+        "source": "draba",
+        "target": "dance (v)"
+      },
+      {
+        "id": "r-11",
+        "source": "arba",
+        "target": "red (a)"
+      },
+      {
+        "id": "r-12",
+        "source": "dara",
+        "target": "never (a)"
+      },
+      {
+        "id": "r-13",
+        "source": "ba",
+        "target": "always (a)"
+      },
+      {
+        "id": "r-14",
+        "source": "rac",
+        "target": "of (p)"
+      },
+      {
+        "id": "r-15",
+        "source": "babad",
+        "target": "glow (v)"
+      },
+      {
+        "id": "r-16",
+        "source": "racrad",
+        "target": "grow (v)"
+      },
+      {
+        "id": "r-17",
+        "source": "bar",
+        "target": "good (a)"
+      },
+      {
+        "id": "r-18",
+        "source": "rad",
+        "target": "blue (a)"
+      },
+      {
+        "id": "r-19",
+        "source": "baradra",
+        "target": "morning (n)"
+      },
+      {
+        "id": "r-20",
+        "source": "radab",
+        "target": "respect (v)"
+      },
+      {
+        "id": "r-21",
+        "source": "cad",
+        "target": "after (p)"
+      }
+    ]
+  },
+  "tasks": [
+    {
+      "id": "t1",
+      "label": "1",
+      "prompt": "Assignment 1: Write down all possible ways in which this sentence can be decomposed into sequences of valid Abracadabra words. Assignment 2: Not all of these decompositions are grammatically correct or meaningful sentences. Which of these decompositions do you think are correct and meaningful? Give their possible English translations. Beware that Abracadabra grammar can be different from English grammar. Prof Lewos Caril also designed a computer program to automatically segment an Abracadabra"
+    }
+  ],
+  "pdf_url": "https://olimpicos.net/files/plo/PLO_2014_Q5.pdf",
+  "solution_pdf_url": "https://olimpicos.net/files/plo/PLO_2014_S5.pdf"
+}

@@ -1,0 +1,147 @@
+{
+  "id": "naclo-2024-round-202-13-maonan-animals",
+  "title": "Maonan Animals",
+  "olympiad": "NACLO",
+  "year": 2024,
+  "language": "Maonan",
+  "type": "phonology",
+  "difficulty": "Intermediate",
+  "source_url": "https://olimpicos.net/naclo/#2024",
+  "round": "Problems",
+  "problem_number": "13",
+  "intro": "L3. Describe what you have figured out about Coptic.\n\nMake sure you record your answers in your Answer Sheets!\n\nMaonan is a Kra-Dai language spoken by around 75,000 people in Northern Guangxi and Southern Guizhou, China. Below are some words and phrases in Maonan with their English translations given in random order. M1. On your Answer Sheets, indicate the correct correspondences. M2. Translate into English: kjɔŋ.mu.dak, nda daːi, tan.tɔk, ɲaːm.tan M3. Translate into Maonan (note that buffalo cows are female buffalo): eyes, to spray, buffalo cows, wearer, domestic/farmyard duck M4. In a Maonan village, you see the following: dɔ.ŋaːn and nɔk.ŋaːn. What is the difference between them? Suggest a possible English translation for nɔk.ŋaːn.",
+  "corpus": {
+    "formALabel": "Form A",
+    "formBLabel": "Form B",
+    "entries": [
+      {
+        "id": "p-1",
+        "formA": "daːi.na",
+        "formB": "A.",
+        "gloss": "bad chicken"
+      },
+      {
+        "id": "p-2",
+        "formA": "dat.na",
+        "formB": "B.",
+        "gloss": "big pig"
+      },
+      {
+        "id": "p-3",
+        "formA": "dat.tan",
+        "formB": "C.",
+        "gloss": "bull (a male buffalo)"
+      },
+      {
+        "id": "p-4",
+        "formA": "dat.put.nam",
+        "formB": "D.",
+        "gloss": "clothing"
+      },
+      {
+        "id": "p-5",
+        "formA": "dɔ.ma",
+        "formB": "E.",
+        "gloss": "delicious"
+      },
+      {
+        "id": "p-6",
+        "formA": "dɔ.kaːi ɲaːm",
+        "formB": "F.",
+        "gloss": "to eat resolutely"
+      },
+      {
+        "id": "p-7",
+        "formA": "dɔ.mu.ni",
+        "formB": "G.",
+        "gloss": "elephant"
+      },
+      {
+        "id": "p-8",
+        "formA": "hiːu.gwi",
+        "formB": "H.",
+        "gloss": "food"
+      },
+      {
+        "id": "p-9",
+        "formA": "kjɔŋ.hiːu daːi",
+        "formB": "I.",
+        "gloss": "good teeth"
+      },
+      {
+        "id": "p-10",
+        "formA": "kjɔŋ.kaːi.ni",
+        "formB": "J.",
+        "gloss": "dog"
+      },
+      {
+        "id": "p-11",
+        "formA": "na.nɔk",
+        "formB": "K.",
+        "gloss": "jealous person"
+      },
+      {
+        "id": "p-12",
+        "formA": "nam.nda",
+        "formB": "L.",
+        "gloss": "red mallard"
+      },
+      {
+        "id": "p-13",
+        "formA": "ni.dzjaːŋ",
+        "formB": "M.",
+        "gloss": "Maonan person"
+      },
+      {
+        "id": "p-14",
+        "formA": "ni.gwi.dak",
+        "formB": "N.",
+        "gloss": "molar"
+      },
+      {
+        "id": "p-15",
+        "formA": "ni.mu",
+        "formB": "O.",
+        "gloss": "pheasant"
+      },
+      {
+        "id": "p-16",
+        "formA": "nɔk.kaːi",
+        "formB": "P.",
+        "gloss": "hens (female chickens)"
+      },
+      {
+        "id": "p-17",
+        "formA": "nɔk.Ɂɛp laːn",
+        "formB": "Q.",
+        "gloss": "sow (a female pig)"
+      },
+      {
+        "id": "p-18",
+        "formA": "put.pɔk",
+        "formB": "R.",
+        "gloss": "to spray resolutely"
+      },
+      {
+        "id": "p-19",
+        "formA": "ʔai.naːn",
+        "formB": "S.",
+        "gloss": "tear (liquid released when crying)"
+      },
+      {
+        "id": "p-20",
+        "formA": "ʔai.nda.laːn",
+        "formB": "T.",
+        "gloss": "water sprayer"
+      }
+    ]
+  },
+  "tasks": [
+    {
+      "id": "t1",
+      "label": "1",
+      "prompt": "Solve the tasks in the Official Problem PDF and record your rules and translations here."
+    }
+  ],
+  "pdf_url": "https://olimpicos.net/files/naclo/NACLO_2024_2_Q9-18.pdf"
+}

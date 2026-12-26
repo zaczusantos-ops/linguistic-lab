@@ -1,0 +1,58 @@
+{
+  "id": "plo-2017-3-chamorro-months",
+  "title": "Chamorro Months",
+  "olympiad": "PLO",
+  "year": 2017,
+  "language": "Chamorro Months",
+  "type": "rosetta",
+  "difficulty": "Foundation",
+  "source_url": "https://olimpicos.net/plo/#2017",
+  "round": "Junior",
+  "problem_number": "3",
+  "intro": "Problem designed by Monojit Choudhury After finishing her undergraduate degree in mathematics, Ms. Vibhashini wanted to explore the world. She took up a job of teaching English in a primary school in the island of Guam located in the Pacific Ocean. One day, in the class, she asked her students to write down the names of the months in English. However, she was surprised to see that 10 year old Tasi, who is a native of the island and speaks Chamorro at home, came up with a list of 23 months: Abrit                 Hulio                Maimu'                Oktubri               Umagahaf Agosto                Huño                 Makmamao              Semu                  Umatalaf Disembre              Ineru                Måtsu                 Sumongsong            Umayanggan Vibhashini asked Tasi what were these. None of them were the names of the months she was expecting. Tasi told her that his grandmother tells him that there are 13 months and he learnt the names of those months. But then his parents use some other month names, some of which he remembers as well. Tasi",
+  "corpus": {
+    "sourceLabel": "Chamorro Months",
+    "targetLabel": "English / Gloss",
+    "entries": [
+      {
+        "id": "r-1",
+        "source": "Fananaf",
+        "target": "Lumamlam"
+      },
+      {
+        "id": "r-2",
+        "source": "Måyu",
+        "target": "Tenhos"
+      },
+      {
+        "id": "r-3",
+        "source": "Fangualu",
+        "target": "Lumuhu"
+      },
+      {
+        "id": "r-4",
+        "source": "Nubembre",
+        "target": "Tumaiguini"
+      }
+    ]
+  },
+  "tasks": [
+    {
+      "id": "t1",
+      "label": "1",
+      "prompt": "[Answer-Booklet]: Identify the 10 months that Tasi has heard from his parents and write their English equivalents?"
+    },
+    {
+      "id": "t2",
+      "label": "2",
+      "prompt": "[Answer-Booklet]: What are the two missing month names in Chamorro? What are their English equivalents? [No explanations needed for parts 1 and 2] Assignment 3: Why do you think Tasi’s grandmother and his parents use a different set of names for the months? Note: Chamorro is an Austronesian language spoken by about 47,000 people who are the indigenous people of Guam and the Northern Mariana Islands, US territories. u' and å are vowels, ñ is a consonant."
+    },
+    {
+      "id": "t3",
+      "label": "3",
+      "prompt": "Yash in Rwanda (20 marks) Problem designed by Yash Sinha Yash, who is studying linguistics in the University of Chicago, went to Rwanda on a field trip. His task was to analyze the Kinyarwanda language, which is one of the three official languages of Rwanda along with French and English. What flummoxed him though is while some English sentences had only one translation in Kinyarwanda, some had two and some even more. To crack the mystery, Yash collected the"
+    }
+  ],
+  "pdf_url": "https://olimpicos.net/files/plo/PLO_2017_Q3.pdf",
+  "solution_pdf_url": "https://olimpicos.net/files/plo/PLO_2017_S3.pdf"
+}

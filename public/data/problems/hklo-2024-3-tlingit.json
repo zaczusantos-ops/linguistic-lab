@@ -1,0 +1,188 @@
+{
+  "id": "hklo-2024-3-tlingit",
+  "title": "Tlingit",
+  "olympiad": "HKLO",
+  "year": 2024,
+  "language": "Tlingit",
+  "type": "phonology",
+  "difficulty": "Intermediate",
+  "source_url": "https://olimpicos.net/hklo/#2024",
+  "round": "Problems",
+  "problem_number": "3",
+  "intro": "Problem 3 (25 points). Here are some words and word combinations in Tlingit and their English translations in random order:",
+  "corpus": {
+    "formALabel": "Form A",
+    "formBLabel": "Form B",
+    "entries": [
+      {
+        "id": "p-1",
+        "formA": "lingitʼaaní",
+        "formB": "A.",
+        "gloss": "around the outside of a house"
+      },
+      {
+        "id": "p-2",
+        "formA": "daaká.hít",
+        "formB": "B.",
+        "gloss": "(a) person’s footprint"
+      },
+      {
+        "id": "p-3",
+        "formA": "dáanaa sʼaatí",
+        "formB": "C.",
+        "gloss": "roofing material"
+      },
+      {
+        "id": "p-4",
+        "formA": "dáanaa yéilaa",
+        "formB": "D.",
+        "gloss": "rich person"
+      },
+      {
+        "id": "p-5",
+        "formA": "G̲ agaan Hít",
+        "formB": "E.",
+        "gloss": "descendants of Raven"
+      },
+      {
+        "id": "p-6",
+        "formA": "g̲agaan waḵdáana",
+        "formB": "F.",
+        "gloss": "sunglasses"
+      },
+      {
+        "id": "p-7",
+        "formA": "g̲agaan x̱ʼus.eetí",
+        "formB": "G.",
+        "gloss": "sunlight"
+      },
+      {
+        "id": "p-8",
+        "formA": "hít sʼaatí",
+        "formB": "H.",
+        "gloss": "clan leader"
+      },
+      {
+        "id": "p-9",
+        "formA": "héen x̱ʼaká",
+        "formB": "I.",
+        "gloss": "Raven House"
+      },
+      {
+        "id": "p-10",
+        "formA": "ḵaa sʼaatí",
+        "formB": "J.",
+        "gloss": "Milky Way"
+      },
+      {
+        "id": "p-11",
+        "formA": "ḵaa x̱ʼus.eetí",
+        "formB": "K.",
+        "gloss": "Sun House"
+      },
+      {
+        "id": "p-12",
+        "formA": "Lḵʼayáakʼw X̱ ʼus.eetí",
+        "formB": "L.",
+        "gloss": "Winter Village"
+      },
+      {
+        "id": "p-13",
+        "formA": "Lḵʼayáakʼw.x̱ʼahéeni",
+        "formB": "M.",
+        "gloss": "(the) world"
+      },
+      {
+        "id": "p-14",
+        "formA": "Tàakw.àani",
+        "formB": "N.",
+        "gloss": "envelope"
+      },
+      {
+        "id": "p-15",
+        "formA": "hít kaxʼúxʼu",
+        "formB": "O.",
+        "gloss": "Lḵʼayáakʼw’s saliva"
+      },
+      {
+        "id": "p-16",
+        "formA": "x̱ʼa",
+        "formB": "P.",
+        "gloss": "on the mouth of the water"
+      },
+      {
+        "id": "p-17",
+        "formA": "xʼúxʼ daakáxʼúxʼu",
+        "formB": "Q.",
+        "gloss": "Halloween mask"
+      },
+      {
+        "id": "p-18",
+        "formA": "Yéil Hít",
+        "formB": "R.",
+        "gloss": "counterfeit money"
+      },
+      {
+        "id": "p-19",
+        "formA": "yéil.eetí ḵaa",
+        "formB": "S.",
+        "gloss": "(a) person’s boss"
+      },
+      {
+        "id": "p-20",
+        "formA": "yéilaa",
+        "formB": "T.",
+        "gloss": "mouth"
+      }
+    ]
+  },
+  "tasks": [
+    {
+      "id": "t1",
+      "label": "a",
+      "prompt": "Determine the correct correspondences."
+    },
+    {
+      "id": "t2",
+      "label": "b",
+      "prompt": "What is the literal translation of Lḵʼayáakʼw X̱ ʼus.eetí? (continued on next page)"
+    },
+    {
+      "id": "t3",
+      "label": "c",
+      "prompt": "Translate literally into English:"
+    },
+    {
+      "id": "t4",
+      "label": "21",
+      "prompt": "wax̱ʼahéeni (tears)"
+    },
+    {
+      "id": "t5",
+      "label": "22",
+      "prompt": "ḵaa x̱ʼa.eetí (leftover food)"
+    },
+    {
+      "id": "t6",
+      "label": "23",
+      "prompt": "tàakw.eeti (spring (season))"
+    },
+    {
+      "id": "t7",
+      "label": "d",
+      "prompt": "Translate into Tlingit:"
+    },
+    {
+      "id": "t8",
+      "label": "24",
+      "prompt": "mayor"
+    },
+    {
+      "id": "t9",
+      "label": "25",
+      "prompt": "On The Water House △ !    Tlingit belongs to the Na-Dene language family. It is spoken by approx. 500 people of the “Tlingit Aani” district, which constitutes the majority of Southwestern Alaska and Western Canada. g̲, k̲, k’, s’, t’, x’, x̲, x̲’, and . are consonants; á, é, ú, and í are vowels. Vowel doubling denotes length. Raven House, Sun House, and On The Water House are names of Tlingit clans. Winter Village is a"
+    }
+  ],
+  "pdf_url": "https://olimpicos.net/files/hklo/HKLO_2024_Q3.pdf",
+  "solution_pdf_url": "https://olimpicos.net/files/hklo/HKLO_2024_S3.pdf"
+}

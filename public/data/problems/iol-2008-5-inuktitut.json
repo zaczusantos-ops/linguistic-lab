@@ -1,0 +1,148 @@
+{
+  "id": "iol-2008-5-inuktitut",
+  "title": "Inuktitut",
+  "olympiad": "IOL",
+  "year": 2008,
+  "language": "Inuktitut",
+  "type": "rosetta",
+  "difficulty": "Olympiad",
+  "source_url": "https://olimpicos.net/iol/#2008",
+  "round": "Individual Contest",
+  "problem_number": "5",
+  "intro": "Problem #5 (20 points). The following are sentences in Inuktitut and their English transla- tions:",
+  "corpus": {
+    "sourceLabel": "Inuktitut",
+    "targetLabel": "English / Gloss",
+    "entries": [
+      {
+        "id": "r-1",
+        "source": "Qingmivit takujaatit.",
+        "target": "Your dog saw you."
+      },
+      {
+        "id": "r-2",
+        "source": "Inuuhuktuup iluaqhaiji qukiqtanga.",
+        "target": "The boy shot the doctor."
+      },
+      {
+        "id": "r-3",
+        "source": "Aanniqtutit.",
+        "target": "You hurt yourself."
+      },
+      {
+        "id": "r-4",
+        "source": "Iluaqhaijiup aarqijaatit.",
+        "target": "The doctor cured you."
+      },
+      {
+        "id": "r-5",
+        "source": "Qingmiq iputujait.",
+        "target": "You speared the dog."
+      },
+      {
+        "id": "r-6",
+        "source": "Angatkuq iluaqhaijimik aarqisijuq.",
+        "target": "The shaman cured a doctor."
+      },
+      {
+        "id": "r-7",
+        "source": "Nanuq qaijuq.",
+        "target": "The polar bear came."
+      },
+      {
+        "id": "r-8",
+        "source": "Iluaqhaijivit inuuhuktuit aarqijanga.",
+        "target": "Your doctor cured your boy."
+      },
+      {
+        "id": "r-9",
+        "source": "Angunahuktiup amaruq iputujanga.",
+        "target": "The hunter speared the wolf."
+      },
+      {
+        "id": "r-10",
+        "source": "Qingmiup ilinniaqtitsijiit aanniqtanga.",
+        "target": "The dog hurt your teacher."
+      },
+      {
+        "id": "r-11",
+        "source": "Ukiakhaqtutit.",
+        "target": "You fell."
+      },
+      {
+        "id": "r-12",
+        "source": "Angunahukti nanurmik qukiqsijuq.",
+        "target": "The hunter shot a polar bear."
+      }
+    ]
+  },
+  "tasks": [
+    {
+      "id": "t1",
+      "label": "a",
+      "prompt": "Translate into English:"
+    },
+    {
+      "id": "t2",
+      "label": "13",
+      "prompt": "Amaruup angatkuit takujanga."
+    },
+    {
+      "id": "t3",
+      "label": "14",
+      "prompt": "Nanuit inuuhukturmik aanniqsijuq."
+    },
+    {
+      "id": "t4",
+      "label": "15",
+      "prompt": "Angunahuktiit aarqijuq."
+    },
+    {
+      "id": "t5",
+      "label": "16",
+      "prompt": "Ilinniaqtitsiji qukiqtait."
+    },
+    {
+      "id": "t6",
+      "label": "17",
+      "prompt": "Qaijutit."
+    },
+    {
+      "id": "t7",
+      "label": "18",
+      "prompt": "Angunahuktimik aarqisijutit."
+    },
+    {
+      "id": "t8",
+      "label": "b",
+      "prompt": "Translate into Inuktitut:"
+    },
+    {
+      "id": "t9",
+      "label": "19",
+      "prompt": "The shaman hurt you."
+    },
+    {
+      "id": "t10",
+      "label": "20",
+      "prompt": "The teacher saw the boy."
+    },
+    {
+      "id": "t11",
+      "label": "21",
+      "prompt": "Your wolf fell."
+    },
+    {
+      "id": "t12",
+      "label": "22",
+      "prompt": "You shot a dog."
+    },
+    {
+      "id": "t13",
+      "label": "23",
+      "prompt": "Your dog hurt a teacher. NB: Inuktitut (Canadian Inuit) belongs to the Eskimo-Aleut family of languages. It is spoken by approx. 35 000 people in the northern part of Canada. The letter r denotes a ‘Parisian’ r (pronounced far back in the mouth), and q stands for a k-like sound made in the same place. A shaman is a priest, sorcerer and healer in some cultures.          —Bozhidar Bozhanov Editors: Alexander Berdichevsky, Bozhidar Bozhanov, Svetlana Burlak, Ivan Derzhanski"
+    }
+  ],
+  "pdf_url": "https://olimpicos.net/files/iol/IOL_2008_Q1-5.pdf",
+  "solution_pdf_url": "https://olimpicos.net/files/iol/IOL_2008_S1-5.pdf"
+}

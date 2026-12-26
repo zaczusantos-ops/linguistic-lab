@@ -29,6 +29,7 @@ export function LibrarySidebar({
   const [typeFilter, setTypeFilter] = useState<'all' | ProblemType>('all');
   const [statusFilter, setStatusFilter] = useState<'all' | ProblemStatus>('all');
   const [search, setSearch] = useState('');
+  const [visibleLimit, setVisibleLimit] = useState(80);
 
   const filtered = useMemo(() => {
     const q = search.trim().toLowerCase();
@@ -44,12 +45,17 @@ export function LibrarySidebar({
         return false;
       }
       if (q) {
-        const hay = `${entry.title} ${entry.language} ${entry.olympiad} ${entry.year}`.toLowerCase();
+        const hay = `${entry.title} ${entry.language} ${entry.olympiad} ${entry.year} ${entry.round || ''}`.toLowerCase();
         if (!hay.includes(q)) return false;
       }
       return true;
     });
   }, [entries, olympiadFilter, typeFilter, statusFilter, search, getStatus]);
+
+  const visibleEntries = useMemo(
+    () => filtered.slice(0, visibleLimit),
+    [filtered, visibleLimit]
+  );
 
   return (
     <aside className="sidebar-left" aria-label="Problem Library">
@@ -136,61 +142,74 @@ export function LibrarySidebar({
             No problems match the selected filters.
           </div>
         ) : (
-          filtered.map((entry) => {
-            const st = getStatus(entry.id);
-            const selected = entry.id === activeProblemId;
-            return (
-              <div
-                key={entry.id}
-                role="button"
-                tabIndex={0}
-                className={`problem-card ${selected ? 'selected' : ''}`}
-                onClick={() => onSelectProblem(entry.id)}
-                onKeyDown={(e) => {
-                  if (e.key === 'Enter' || e.key === ' ') {
-                    e.preventDefault();
-                    onSelectProblem(entry.id);
-                  }
-                }}
-              >
-                <div className="problem-card-meta">
-                  <div style={{ display: 'flex', alignItems: 'center', gap: 5 }}>
-                    <span
-                      className={`status-dot ${st}`}
-                      title={STATUS_META[st].label}
-                    />
-                    <span className="tag">
-                      {entry.olympiad} {entry.year}
+          <>
+            {visibleEntries.map((entry) => {
+              const st = getStatus(entry.id);
+              const selected = entry.id === activeProblemId;
+              return (
+                <div
+                  key={entry.id}
+                  role="button"
+                  tabIndex={0}
+                  className={`problem-card ${selected ? 'selected' : ''}`}
+                  onClick={() => onSelectProblem(entry.id)}
+                  onKeyDown={(e) => {
+                    if (e.key === 'Enter' || e.key === ' ') {
+                      e.preventDefault();
+                      onSelectProblem(entry.id);
+                    }
+                  }}
+                >
+                  <div className="problem-card-meta">
+                    <div style={{ display: 'flex', alignItems: 'center', gap: 5 }}>
+                      <span
+                        className={`status-dot ${st}`}
+                        title={STATUS_META[st].label}
+                      />
+                      <span className="tag">
+                        {entry.olympiad} {entry.year}
+                        {entry.problem_number ? ` #${entry.problem_number}` : ''}
+                      </span>
+                      {entry.isCustom && <span className="tag tag-terracotta">Local</span>}
+                    </div>
+                    <span className="mono" style={{ fontSize: 11, color: 'var(--ink-muted)' }}>
+                      {PROBLEM_TYPE_META[entry.type].shortLabel}
                     </span>
-                    {entry.isCustom && <span className="tag tag-terracotta">Local</span>}
                   </div>
-                  <span className="mono" style={{ fontSize: 11, color: 'var(--ink-muted)' }}>
-                    {PROBLEM_TYPE_META[entry.type].shortLabel}
-                  </span>
-                </div>
 
-                <div className="problem-card-title">{entry.title}</div>
+                  <div className="problem-card-title">{entry.title}</div>
 
-                <div className="problem-card-sub">
-                  <span>{entry.language}</span>
-                  {entry.isCustom && (
-                    <button
-                      type="button"
-                      className="btn btn-icon btn-ghost"
-                      style={{ width: 22, height: 22 }}
-                      title="Remove locally imported problem"
-                      onClick={(e) => {
-                        e.stopPropagation();
-                        onDeleteCustom(entry.id);
-                      }}
-                    >
-                      <Trash2 size={12} strokeWidth={1.5} />
-                    </button>
-                  )}
+                  <div className="problem-card-sub">
+                    <span>{entry.language}</span>
+                    {entry.isCustom && (
+                      <button
+                        type="button"
+                        className="btn btn-icon btn-ghost"
+                        style={{ width: 22, height: 22 }}
+                        title="Remove locally imported problem"
+                        onClick={(e) => {
+                          e.stopPropagation();
+                          onDeleteCustom(entry.id);
+                        }}
+                      >
+                        <Trash2 size={12} strokeWidth={1.5} />
+                      </button>
+                    )}
+                  </div>
                 </div>
-              </div>
-            );
-          })
+              );
+            })}
+            {filtered.length > visibleLimit && (
+              <button
+                type="button"
+                className="btn btn-sm"
+                style={{ margin: '6px 4px' }}
+                onClick={() => setVisibleLimit((n) => n + 80)}
+              >
+                Show more ({filtered.length - visibleLimit} left)
+              </button>
+            )}
+          </>
         )}
       </div>
 

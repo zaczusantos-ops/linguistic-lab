@@ -1,0 +1,98 @@
+{
+  "id": "naclo-2020-round-202-10-you-made-me-see",
+  "title": "You Made Me See",
+  "olympiad": "NACLO",
+  "year": 2020,
+  "language": "Iñapari",
+  "type": "rosetta",
+  "difficulty": "Intermediate",
+  "source_url": "https://olimpicos.net/naclo/#2020",
+  "round": "Problems",
+  "problem_number": "10",
+  "intro": "Iñapari is a critically endangered language of the Arawakan family, spoken by only 4 people in the town of the same name on the border of Peru, Bolivia and Brazil. Below are some verbs in Iñapari with their transla- tions into English. Note that (sg., pl., m., f.) after pronouns represent the singular, plural, masculine, and fem- inine versions of those pronouns, respectively. J1. Translate the following Iñapari verbs into English. pijamamâî aaipinipiramanahanana aaawechaparachajimâî isa J2. Translate the following English phrases into Iñapari. She wants to visit you (pl.) again. I made him hear. You (sg.) did not heal them (f.).",
+  "corpus": {
+    "sourceLabel": "Iñapari",
+    "targetLabel": "English / Gloss",
+    "entries": [
+      {
+        "id": "r-1",
+        "source": "awunahamanahari",
+        "target": "We saw him again."
+      },
+      {
+        "id": "r-2",
+        "source": "ipinimarona isa",
+        "target": "You (pl.) healed them (f.)."
+      },
+      {
+        "id": "r-3",
+        "source": "nechaparapirâî isa",
+        "target": "I want to visit you (pl.)."
+      },
+      {
+        "id": "r-4",
+        "source": "aarunahapiramanahanona",
+        "target": "They (f.) do not want to see me again."
+      },
+      {
+        "id": "r-5",
+        "source": "ijamapirarona",
+        "target": "He wants to hear them (f)."
+      },
+      {
+        "id": "r-6",
+        "source": "aanynapomaro",
+        "target": "I did not find her."
+      },
+      {
+        "id": "r-7",
+        "source": "ajamachajimanahai",
+        "target": "We made you (sg.) hear again."
+      },
+      {
+        "id": "r-8",
+        "source": "rynapomâî isa",
+        "target": "He found you (pl.)."
+      },
+      {
+        "id": "r-9",
+        "source": "rechaparamanaharina",
+        "target": "They (m.) visited him again."
+      },
+      {
+        "id": "r-10",
+        "source": "rupinichajimanahâî",
+        "target": "She made us heal again."
+      },
+      {
+        "id": "r-11",
+        "source": "unahachajimano isa",
+        "target": "You (pl.) made me see."
+      },
+      {
+        "id": "r-12",
+        "source": "punahamanaharo",
+        "target": "You (sg.) see her again."
+      },
+      {
+        "id": "r-13",
+        "source": "aanopinipirai",
+        "target": "I do not want to heal you (sg.)"
+      },
+      {
+        "id": "r-14",
+        "source": "rupinimanahanana",
+        "target": "They (f.) healed them (m.) again."
+      }
+    ]
+  },
+  "tasks": [
+    {
+      "id": "t1",
+      "label": "1",
+      "prompt": "Solve the tasks in the Official Problem PDF and record your rules and translations here."
+    }
+  ],
+  "pdf_url": "https://olimpicos.net/files/naclo/NACLO_2020_2_Q10.pdf",
+  "solution_pdf_url": "https://olimpicos.net/files/naclo/NACLO_2020_2_S10.pdf"
+}

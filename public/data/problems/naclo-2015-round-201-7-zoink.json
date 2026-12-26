@@ -1,0 +1,63 @@
+{
+  "id": "naclo-2015-round-201-7-zoink",
+  "title": "Zoink!",
+  "olympiad": "NACLO",
+  "year": 2015,
+  "language": "Zoink!",
+  "type": "rosetta",
+  "difficulty": "Intermediate",
+  "source_url": "https://olimpicos.net/naclo/#2015",
+  "round": "Problems",
+  "problem_number": "7",
+  "intro": "As everyone who needs to buy sprockets online knows, the crowd-sourced website Zoink! is the place to go to get real evaluations from real users on real sprockets. You might have the most optaxic sprocket out there, but unless it’s getting reviewed on Zoink! nobody’s going to hear about it. To ensure quality, the administrators of Zoink! have to continuously delete reviews written by bots, small software programs that pretend to be human reviewers. The admins can’t read every review by hand so they first need to pre-filter obvious garbage. Thankfully, one common mistake bots make is in using multiple adjec- tives that describe different degrees of a quality in an improper way. (You can think of the adjectives on a scale of intensity, with different scales for different qualities from low intensity to high intensity.) There are correct and incorrect ways of using such ‘scalar’ adjectives when describing sprockets. For example, the phrase: good but not great (CORRECT) is perfectly acceptable and should be marked as such. But this phrase:",
+  "corpus": {
+    "sourceLabel": "Zoink!",
+    "targetLabel": "English / Gloss",
+    "entries": [
+      {
+        "id": "r-1",
+        "source": "1. cromulent but not melaxious",
+        "target": "7."
+      },
+      {
+        "id": "r-2",
+        "source": "not only quarmic, but nistrotic",
+        "target": "13. not nistrotic, just tamacious"
+      },
+      {
+        "id": "r-3",
+        "source": "2. not only efrimious but quarmic",
+        "target": "8."
+      },
+      {
+        "id": "r-4",
+        "source": "shtingly, though not efrimious",
+        "target": "14. wilky but not daxic"
+      },
+      {
+        "id": "r-5",
+        "source": "3. not only hyxilious but fligranish",
+        "target": "9."
+      },
+      {
+        "id": "r-6",
+        "source": "not tamacious, just efrimious",
+        "target": "15. not daxic, just jaronic"
+      },
+      {
+        "id": "r-7",
+        "source": "I.",
+        "target": "not just optaxic but nistrotic"
+      }
+    ]
+  },
+  "tasks": [
+    {
+      "id": "t1",
+      "label": "1",
+      "prompt": "Solve the tasks in the Official Problem PDF and record your rules and translations here."
+    }
+  ],
+  "pdf_url": "https://olimpicos.net/files/naclo/NACLO_2015_1_Q7.pdf",
+  "solution_pdf_url": "https://olimpicos.net/files/naclo/NACLO_2015_1_S7.pdf"
+}

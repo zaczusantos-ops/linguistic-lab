@@ -1,0 +1,138 @@
+{
+  "id": "hklo-2021-1-finnish-estonian",
+  "title": "Finnish-Estonian",
+  "olympiad": "HKLO",
+  "year": 2021,
+  "language": "Finnish-Estonian",
+  "type": "rosetta",
+  "difficulty": "Intermediate",
+  "source_url": "https://olimpicos.net/hklo/#2021",
+  "round": "Problems",
+  "problem_number": "1",
+  "intro": "Individual Contest Problems\n\n9 May 2021 Individual Contest Problems\n\nRules for writing out the solutions Do not copy the statements of the problems. Write down your solution to each problem on the answer booklet. Unless stated differently, you should describe any patterns or rules that you identified in the data, otherwise your solution will not be awarded full marks.\n\nProblem 1 (30 points). Finnish-Estonian\n\nGiven below are some words in Finnish and Estonian declined for the Nominative, Genitive, and Illative.",
+  "corpus": {
+    "sourceLabel": "Finnish-Estonian",
+    "targetLabel": "English / Notes",
+    "entries": [
+      {
+        "id": "r-1",
+        "source": "Nominative                   Genitive                    Illative",
+        "target": ""
+      },
+      {
+        "id": "r-2",
+        "source": "English",
+        "target": ""
+      },
+      {
+        "id": "r-3",
+        "source": "Finnish   Estonian         Finnish     Estonian        Finnish      Estonian",
+        "target": ""
+      },
+      {
+        "id": "r-4",
+        "source": "people            rahvas    rahvas            (1)        rahva            (2)          (3)",
+        "target": ""
+      },
+      {
+        "id": "r-5",
+        "source": "naked              (4)        (5)           paljaan        (6)         paljaaseen     paljasse",
+        "target": ""
+      },
+      {
+        "id": "r-6",
+        "source": "raw                (7)          toores       tuoreen        toore      tuoreeseen     tooresse",
+        "target": ""
+      },
+      {
+        "id": "r-7",
+        "source": "ax                kirves        kirves         (8)           (9)       kirveeseen      (10)",
+        "target": ""
+      },
+      {
+        "id": "r-8",
+        "source": "ready             valmis        (11)         valmiin       valmi          (12)       valmisse",
+        "target": ""
+      },
+      {
+        "id": "r-9",
+        "source": "part                osa         (13)          osan           osa         osaan         ossa",
+        "target": ""
+      },
+      {
+        "id": "r-10",
+        "source": "city               linna        (14)         linnan         linna        (15)          linna",
+        "target": ""
+      },
+      {
+        "id": "r-11",
+        "source": "village             külä         küla         külän          küla        külään        (16)",
+        "target": ""
+      },
+      {
+        "id": "r-12",
+        "source": "shelter            maja         maja          majan         maja        majaan         majja",
+        "target": ""
+      },
+      {
+        "id": "r-13",
+        "source": "ace                (17)          äss          (18)          (19)         ässään        ässa",
+        "target": ""
+      },
+      {
+        "id": "r-14",
+        "source": "turn              püörä         (20)          (21)          (22)          (23)         (24)",
+        "target": ""
+      },
+      {
+        "id": "r-15",
+        "source": "snow               lumi          lumi         lumen         (25)        lumeen        lumme",
+        "target": ""
+      },
+      {
+        "id": "r-16",
+        "source": "horn               sarvi        sarv           (26)        sarve        sarveen       sarve",
+        "target": ""
+      },
+      {
+        "id": "r-17",
+        "source": "cape               niemi        neem         niemen        neeme         (27)         neeme",
+        "target": ""
+      },
+      {
+        "id": "r-18",
+        "source": "hackberry          (28)         toom          (29)         toome         (30)         (31)",
+        "target": ""
+      },
+      {
+        "id": "r-19",
+        "source": "sea                (32)         (33)          (34)         (35)          (36)          merre",
+        "target": ""
+      },
+      {
+        "id": "r-20",
+        "source": "Fill in the blanks (1) – (36).",
+        "target": ""
+      },
+      {
+        "id": "r-21",
+        "source": "(!) No additional explanation besides the answer is required, nor will be marked",
+        "target": ""
+      },
+      {
+        "id": "r-22",
+        "source": "—Vlad A. Neacșu, adapted after Romanian Linguistics Olympiad 2014",
+        "target": ""
+      }
+    ]
+  },
+  "tasks": [
+    {
+      "id": "t1",
+      "label": "1",
+      "prompt": "Solve the tasks in the Official Problem PDF and record your rules and translations here."
+    }
+  ],
+  "pdf_url": "https://olimpicos.net/files/hklo/HKLO_2021_Q1.pdf",
+  "solution_pdf_url": "https://olimpicos.net/files/hklo/HKLO_2021_S1.pdf"
+}

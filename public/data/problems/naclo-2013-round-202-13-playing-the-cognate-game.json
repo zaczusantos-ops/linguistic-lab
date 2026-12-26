@@ -1,0 +1,203 @@
+{
+  "id": "naclo-2013-round-202-13-playing-the-cognate-game",
+  "title": "Playing the Cognate Game",
+  "olympiad": "NACLO",
+  "year": 2013,
+  "language": "Playing the Cognate Game",
+  "type": "rosetta",
+  "difficulty": "Intermediate",
+  "source_url": "https://olimpicos.net/naclo/#2013",
+  "round": "Problems",
+  "problem_number": "13",
+  "intro": "Indonesian (Bahasa Indonesia) is an Austronesian Language widely spoken as a first or second language throughout the countries of Indonesia and East Timor. It is closely related to Malay, which is spoken in Malay- sia, Brunei, and Singapore. Swahili (Kiswahili) is a Bantu language spoken natively by many groups living on the coast of East Africa and as a second language throughout Kenya, Tanzania, Uganda, the Comoros, Mozam- bique, Burundi, Somalia, Rwanda, and the Democratic Republic of the Congo. These two languages are lingua francas, used for trade, business, and education among peoples with different mother tongues. Though they originated on different continents and come from different language families, Indonesian and Swahili share a substantial amount of vocabulary, thanks primarily to loans from Arabic, but also from English, Portuguese, and German/Dutch. While many of these loans are related to commonly-loaned domains such as technology, religion, or animals (compare the Swahili word for ‘lion,’ simba, with the Indonesian singga), some are for more everyday items such as ‘table’ (Swahili meza, Indonesian meja, from the Portuguese mesa). Be- low are three tasks related to identifying Indonesian and Swahili cognates, but be careful: not everything is as",
+  "corpus": {
+    "sourceLabel": "Playing the Cognate Game",
+    "targetLabel": "English / Gloss",
+    "entries": [
+      {
+        "id": "r-1",
+        "source": "YOUR NAME:",
+        "target": "REGISTRATION #"
+      },
+      {
+        "id": "r-2",
+        "source": "Swahili:",
+        "target": "Indonesian:"
+      },
+      {
+        "id": "r-3",
+        "source": "Aliniuza kitabu.",
+        "target": "A. Bawakan saya buku-tulisku."
+      },
+      {
+        "id": "r-4",
+        "source": "Dada wangu anajifunza kemia.",
+        "target": "B. Bawalah buku-buku ke sekolah."
+      },
+      {
+        "id": "r-5",
+        "source": "Hijabu ya dada wangu ni rangi ya bluu.",
+        "target": "C. Besok Anda ke Mesri."
+      },
+      {
+        "id": "r-6",
+        "source": "Jana nilisoma biblia.",
+        "target": "D. Di Bahasa Swahili Anda bisa berbicara apa kabar."
+      },
+      {
+        "id": "r-7",
+        "source": "Katika Kiswahili unaweza kusema habari gani.",
+        "target": "E. Dia menjual saya buku."
+      },
+      {
+        "id": "r-8",
+        "source": "Kesho utakwenda Misri.",
+        "target": "F. Hari ini hari kamis."
+      },
+      {
+        "id": "r-9",
+        "source": "Kitongoji hiki ni salama.",
+        "target": "G. Jilbab kakakku adalah biru."
+      },
+      {
+        "id": "r-10",
+        "source": "Leo ni alhamisi.",
+        "target": "H. Kakakku belajar kemia."
+      },
+      {
+        "id": "r-11",
+        "source": "11. Nina vitabu kuhusu Wayahudi.",
+        "target": "K. Ketika hari jumat saya berdoa."
+      },
+      {
+        "id": "r-12",
+        "source": "12. Ninajifunza biologia.",
+        "target": "L. Lingkungan ini selamat."
+      },
+      {
+        "id": "r-13",
+        "source": "13. Ninapenda bendera Kiholanzi.",
+        "target": "M. Menurut daftarnya Anda miskin."
+      },
+      {
+        "id": "r-14",
+        "source": "14. Ninasema Kiswahili.",
+        "target": "N. Saya belajar biologi."
+      },
+      {
+        "id": "r-15",
+        "source": "15. Orodha hii inasema kwa wewe ni meskini.",
+        "target": "O. Saya bisa berbahasa Swahili."
+      },
+      {
+        "id": "r-16",
+        "source": "16. Shati la kaka wangu ni rangi ya kijana.",
+        "target": "P. Saya membaca al-kitab kemarin."
+      },
+      {
+        "id": "r-17",
+        "source": "17. Shati lake ni juu ya paja lake.",
+        "target": "Q. Saya punya buku-buku tentang Yahudi-Yahudi."
+      },
+      {
+        "id": "r-18",
+        "source": "18. Siku za ijumaa ninaomba.",
+        "target": "R. Saya suka bendera Belanda."
+      },
+      {
+        "id": "r-19",
+        "source": "19. Sikuwa na wakati ijumaa.",
+        "target": "S. Saya tidak punya waktu hari jumat."
+      },
+      {
+        "id": "r-20",
+        "source": "20. Wilaya hizi ni salama.",
+        "target": "T. Wilayah-wilayahnya selamat."
+      },
+      {
+        "id": "r-21",
+        "source": "YOUR NAME:",
+        "target": "REGISTRATION #"
+      },
+      {
+        "id": "r-22",
+        "source": "English",
+        "target": "Swahili Indonesian"
+      },
+      {
+        "id": "r-23",
+        "source": "Swahili word",
+        "target": "English meaning of"
+      },
+      {
+        "id": "r-24",
+        "source": "Indonesian",
+        "target": "English meaning of Indonesian"
+      },
+      {
+        "id": "r-25",
+        "source": "YOUR NAME:",
+        "target": "REGISTRATION #"
+      },
+      {
+        "id": "r-26",
+        "source": "I speak Hebrew.",
+        "target": "S: ______________________________________________"
+      },
+      {
+        "id": "r-27",
+        "source": "I like my sister's shirt",
+        "target": "S: ______________________________________________"
+      },
+      {
+        "id": "r-28",
+        "source": "He sold me a flag.",
+        "target": "S: ______________________________________________"
+      },
+      {
+        "id": "r-29",
+        "source": "Egypt is safe.",
+        "target": "S: ______________________________________________"
+      },
+      {
+        "id": "r-30",
+        "source": "He sells me a headscarf.",
+        "target": "S: ______________________________________________"
+      },
+      {
+        "id": "r-31",
+        "source": "Today I am reading a book.",
+        "target": "S: ______________________________________________"
+      },
+      {
+        "id": "r-32",
+        "source": "7.",
+        "target": "In Swahili you can study the Bible. S: ______________________________________________"
+      },
+      {
+        "id": "r-33",
+        "source": "The Dutch are poor.",
+        "target": "S: ______________________________________________"
+      },
+      {
+        "id": "r-34",
+        "source": "On Thursdays I read books.",
+        "target": "S: ______________________________________________"
+      },
+      {
+        "id": "r-35",
+        "source": "10. My brother studies your book.",
+        "target": "S: ______________________________________________"
+      }
+    ]
+  },
+  "tasks": [
+    {
+      "id": "t1",
+      "label": "1",
+      "prompt": "Solve the tasks in the Official Problem PDF and record your rules and translations here."
+    }
+  ],
+  "pdf_url": "https://olimpicos.net/files/naclo/NACLO_2013_2_Q13.pdf",
+  "solution_pdf_url": "https://olimpicos.net/files/naclo/NACLO_2013_2_S13.pdf"
+}

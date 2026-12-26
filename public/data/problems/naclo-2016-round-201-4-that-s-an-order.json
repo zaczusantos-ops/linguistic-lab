@@ -1,0 +1,38 @@
+{
+  "id": "naclo-2016-round-201-4-that-s-an-order",
+  "title": "That's an Order",
+  "olympiad": "NACLO",
+  "year": 2016,
+  "language": "Cebuano",
+  "type": "rosetta",
+  "difficulty": "Intermediate",
+  "source_url": "https://olimpicos.net/naclo/#2016",
+  "round": "Problems",
+  "problem_number": "4",
+  "intro": "Cebuano is an Austronesian language spoken in the Philippines. The language was heavily influenced by Spanish during a period of colonialism from 1521 to 1898. Your task is to figure out what four women, Althea, Inday, Janelle, and Maria, had for lunch. Each person had a main dish as well as a dessert and a drink. No two people ordered the same main dish, no two people or- dered the same dessert, and no two people ordered the same drink. Each of them chose from the following Philippine menu : Main Dishes adobong baboy: Pork dish cooked in soy sauce, vinegar, and garlic. adobong sitaw: String beans cooked in the adobo style (with soy sauce and vinegar). asado: Beef dish cooked in a sauce with tomatoes, olives, onion, ketchup, red bell pepper, and potatoes. bulanglang: Boiled mixed vegetables, including malunggay leaves, squash and onions in rice washing. Desserts",
+  "corpus": {
+    "sourceLabel": "Cebuano",
+    "targetLabel": "English / Gloss",
+    "entries": [
+      {
+        "id": "r-1",
+        "source": "Althea",
+        "target": "Inday"
+      },
+      {
+        "id": "r-2",
+        "source": "Janelle",
+        "target": "Maria"
+      }
+    ]
+  },
+  "tasks": [
+    {
+      "id": "t1",
+      "label": "1",
+      "prompt": "Solve the tasks in the Official Problem PDF and record your rules and translations here."
+    }
+  ],
+  "pdf_url": "https://olimpicos.net/files/naclo/NACLO_2016_1_Q4.pdf",
+  "solution_pdf_url": "https://olimpicos.net/files/naclo/NACLO_2016_1_S4.pdf"
+}

@@ -1,0 +1,243 @@
+{
+  "id": "naclo-2024-round-202-11-i-know-a-szpot",
+  "title": "I Know a Szpőt",
+  "olympiad": "NACLO",
+  "year": 2024,
+  "language": "Hungarian",
+  "type": "phonology",
+  "difficulty": "Intermediate",
+  "source_url": "https://olimpicos.net/naclo/#2024",
+  "round": "Problems",
+  "problem_number": "11",
+  "intro": "petroleum.\n\nMake sure you record your answers in your Answer Sheets!\n\nWhile on vacation in Hungary, you decide to ask the locals where to go for a nice steaming bowl of marhapörkölt (beef stew). Unfortunately, no one seems to agree on an answer… K1. On your Answer Sheets, fill in the blanks (a) through (o) from the table on the next page, which lists all of the answers you received. K2. Explain your observations about the structure of Hungarian and how it produces locative forms. Notes about the language: Hungarian is a Uralic language spoken by approximately 17 million people. During both the medieval era of the Hungarian Kingdom (until 1526) and the modern era of the Austro-Hungarian Empire (until 1918),",
+  "corpus": {
+    "formALabel": "Form A",
+    "formBLabel": "Form B",
+    "entries": [
+      {
+        "id": "p-1",
+        "formA": "City name",
+        "formB": "Locative form",
+        "gloss": "English translation"
+      },
+      {
+        "id": "p-2",
+        "formA": "Munkács",
+        "formB": "Munkácsra",
+        "gloss": "to Mukachevo, Ukraine"
+      },
+      {
+        "id": "p-3",
+        "formA": "Harkány",
+        "formB": "Harkányba",
+        "gloss": "to Harkány, Hungary"
+      },
+      {
+        "id": "p-4",
+        "formA": "Budapest",
+        "formB": "Budapestre",
+        "gloss": "to Budapest, Hungary"
+      },
+      {
+        "id": "p-5",
+        "formA": "Banja Luka",
+        "formB": "Banja Lukába",
+        "gloss": "to Banja Luka, Bosnia & Herzegovina"
+      },
+      {
+        "id": "p-6",
+        "formA": "Hajdúböszörmény",
+        "formB": "Hajdúböszörménybe",
+        "gloss": "to Hajdúböszörmény, Hungary"
+      },
+      {
+        "id": "p-7",
+        "formA": "Szeged",
+        "formB": "Szegedre",
+        "gloss": "to Szeged, Hungary"
+      },
+      {
+        "id": "p-8",
+        "formA": "Poszony",
+        "formB": "Poszonyba",
+        "gloss": "to Bratislava, Slovakia"
+      },
+      {
+        "id": "p-9",
+        "formA": "Temesvár",
+        "formB": "Temesvárra",
+        "gloss": "to Timişoara, Romania"
+      },
+      {
+        "id": "p-10",
+        "formA": "Sopron",
+        "formB": "Sopronba",
+        "gloss": "to Sopron, Hungary"
+      },
+      {
+        "id": "p-11",
+        "formA": "Nyíregyháza",
+        "formB": "Nyíregyházára",
+        "gloss": "to Nyíregyháza, Hungary"
+      },
+      {
+        "id": "p-12",
+        "formA": "Csíkfalva",
+        "formB": "Csíkfalvára",
+        "gloss": "to Vărgata, Romania"
+      },
+      {
+        "id": "p-13",
+        "formA": "Nis",
+        "formB": "Nisbe",
+        "gloss": "to Niš, Serbia"
+      },
+      {
+        "id": "p-14",
+        "formA": "Ploiesti",
+        "formB": "Ploiestibe",
+        "gloss": "to Ploieşti, Romania"
+      },
+      {
+        "id": "p-15",
+        "formA": "Miami",
+        "formB": "Miamibe",
+        "gloss": "to Miami, USA"
+      },
+      {
+        "id": "p-16",
+        "formA": "Győr",
+        "formB": "Győrre",
+        "gloss": "to Győr, Hungary"
+      },
+      {
+        "id": "p-17",
+        "formA": "Elyüs",
+        "formB": "Elyüsre",
+        "gloss": "to Aleuş, Romania"
+      },
+      {
+        "id": "p-18",
+        "formA": "Szabadka",
+        "formB": "Szabadkára",
+        "gloss": "to Subotica, Serbia"
+      },
+      {
+        "id": "p-19",
+        "formA": "Nagybánya",
+        "formB": "Nagybányára",
+        "gloss": "to Baia Mare, Romania"
+      },
+      {
+        "id": "p-20",
+        "formA": "Nagyszombat",
+        "formB": "Nagyszombatra",
+        "gloss": "to Trnava, Slovakia"
+      },
+      {
+        "id": "p-21",
+        "formA": "Ottawa",
+        "formB": "Ottawába",
+        "gloss": "to Ottawa, Canada"
+      },
+      {
+        "id": "p-22",
+        "formA": "Kecskemét",
+        "formB": "(a)",
+        "gloss": "to Kecskemét, Hungary"
+      },
+      {
+        "id": "p-23",
+        "formA": "Kismarton",
+        "formB": "(b)",
+        "gloss": "to Eisenstadt, Austria"
+      },
+      {
+        "id": "p-24",
+        "formA": "Debrecen",
+        "formB": "(c)",
+        "gloss": "to Debrecen, Hungary"
+      },
+      {
+        "id": "p-25",
+        "formA": "Martfű",
+        "formB": "(d)",
+        "gloss": "to Martfű, Hungary"
+      },
+      {
+        "id": "p-26",
+        "formA": "Lviv",
+        "formB": "(e)",
+        "gloss": "to Lviv, Ukraine"
+      },
+      {
+        "id": "p-27",
+        "formA": "Roma",
+        "formB": "(f)",
+        "gloss": "to Rome, Italy"
+      },
+      {
+        "id": "p-28",
+        "formA": "Eperjes",
+        "formB": "(g)",
+        "gloss": "to Prešov, Slovakia"
+      },
+      {
+        "id": "p-29",
+        "formA": "Kragujevac",
+        "formB": "(h)",
+        "gloss": "to Kragujevac, Slovakia"
+      },
+      {
+        "id": "p-30",
+        "formA": "London",
+        "formB": "(i)",
+        "gloss": "to London, UK"
+      },
+      {
+        "id": "p-31",
+        "formA": "Kutyfalva",
+        "formB": "(j)",
+        "gloss": "to Cuci, Romania"
+      },
+      {
+        "id": "p-32",
+        "formA": "Braila",
+        "formB": "(k)",
+        "gloss": "to Brăila, Romania"
+      },
+      {
+        "id": "p-33",
+        "formA": "Búzaháza",
+        "formB": "(l)",
+        "gloss": "to Grâuşorul, Romania"
+      },
+      {
+        "id": "p-34",
+        "formA": "Galati",
+        "formB": "(m)",
+        "gloss": "to Galaţi, Romania"
+      },
+      {
+        "id": "p-35",
+        "formA": "Nyíregyháza",
+        "formB": "(n)",
+        "gloss": "to Nyíregyháza, Hungary"
+      },
+      {
+        "id": "p-36",
+        "formA": "Locsmánd",
+        "formB": "(o)",
+        "gloss": "to Lutzmannsburg, Austria"
+      }
+    ]
+  },
+  "tasks": [
+    {
+      "id": "t1",
+      "label": "1",
+      "prompt": "Solve the tasks in the Official Problem PDF and record your rules and translations here."
+    }
+  ],
+  "pdf_url": "https://olimpicos.net/files/naclo/NACLO_2024_2_Q9-18.pdf"
+}

@@ -1,0 +1,128 @@
+{
+  "id": "hklo-2019-2-czech",
+  "title": "Czech",
+  "olympiad": "HKLO",
+  "year": 2019,
+  "language": "Czech",
+  "type": "rosetta",
+  "difficulty": "Intermediate",
+  "source_url": "https://olimpicos.net/hklo/#2019",
+  "round": "Problems",
+  "problem_number": "2",
+  "intro": "Individual Contest Problems\n\nProblem 2 (15 points). Czech\n\nCzech language features rich morphology and a free word order which you will explore in this task. Study the sentences in Czech and their English translations:\n\n(1) Translate the following sentences into Czech. As the word order is free, several translations are acceptable, for your convenience though you might use the standard ‘English-like’ word order. (2) Translate the following sentences into English: Note: Czech language belongs to West Slavic family of Indo-European languages. It is spoken by over 10 million people.",
+  "corpus": {
+    "sourceLabel": "Czech",
+    "targetLabel": "English / Gloss",
+    "entries": [
+      {
+        "id": "r-1",
+        "source": "Czech",
+        "target": "English"
+      },
+      {
+        "id": "r-2",
+        "source": "Na hory Jana jela s Petrem.",
+        "target": "Jana went to the mountains with Petr."
+      },
+      {
+        "id": "r-3",
+        "source": "Jakub letěl s Maruškou k moři.",
+        "target": "Jakub flew with Maruška to the sea."
+      },
+      {
+        "id": "r-4",
+        "source": "Maruška nechce jet na hory s Jakubem.",
+        "target": "Maruška doesn’t want to go to the mountains with Jakub."
+      },
+      {
+        "id": "r-5",
+        "source": "Do Prahy Anna se mnou neletěla.",
+        "target": "Anna didn’t fly to Prague with me."
+      },
+      {
+        "id": "r-6",
+        "source": "5",
+        "target": "Rudolf letěl do Prahy aby tam potkal Janu. Rudolf went to Prague to meet Jana."
+      },
+      {
+        "id": "r-7",
+        "source": "Nejela jsem s Janou na hory.",
+        "target": "I didn’t go to the mountains with Jana"
+      },
+      {
+        "id": "r-8",
+        "source": "Jakub nechce letět se mnou k moři.",
+        "target": "Jakub doesn’t want to fly with me to the sea."
+      },
+      {
+        "id": "r-9",
+        "source": "S Janou v Praze žil Jakub.",
+        "target": "Jakub lived with Jana in Prague."
+      },
+      {
+        "id": "r-10",
+        "source": "Nejel jsem s ním do kina.",
+        "target": "I didn’t go to the cinema with him."
+      },
+      {
+        "id": "r-11",
+        "source": "10 Anna potkala Petra v Praze.",
+        "target": "Anna met Petr in Prague."
+      },
+      {
+        "id": "r-12",
+        "source": "11 Petr nechce abych žil s Janou v Praze.",
+        "target": "Petr doesn’t want me to live with Jana in Prague."
+      },
+      {
+        "id": "r-13",
+        "source": "1.",
+        "target": "Petr wants to fly with Jana."
+      },
+      {
+        "id": "r-14",
+        "source": "2.",
+        "target": "Maruška lived in Prague with Filip."
+      },
+      {
+        "id": "r-15",
+        "source": "3.",
+        "target": "I didn’t live with Jakub."
+      },
+      {
+        "id": "r-16",
+        "source": "4.",
+        "target": "Jakub went with Anna to the cinema."
+      },
+      {
+        "id": "r-17",
+        "source": "5.",
+        "target": "Neletěla jsem s Petrem k moři."
+      },
+      {
+        "id": "r-18",
+        "source": "6.",
+        "target": "Rudolf nechce abych letela do Prahy."
+      },
+      {
+        "id": "r-19",
+        "source": "7.",
+        "target": "Anna chce aby Petr žil v Praze s Janou."
+      },
+      {
+        "id": "r-20",
+        "source": "8.",
+        "target": "Potkal jsem Janu."
+      }
+    ]
+  },
+  "tasks": [
+    {
+      "id": "t1",
+      "label": "1",
+      "prompt": "Solve the tasks in the Official Problem PDF and record your rules and translations here."
+    }
+  ],
+  "pdf_url": "https://olimpicos.net/files/hklo/HKLO_2019_Q2.pdf",
+  "solution_pdf_url": "https://olimpicos.net/files/hklo/HKLO_2019_S2.pdf"
+}

@@ -1,0 +1,238 @@
+{
+  "id": "naclo-2015-round-201-2-delphi-has-the-answers",
+  "title": "Delphi has the Answers",
+  "olympiad": "NACLO",
+  "year": 2015,
+  "language": "Delphi has the Answers",
+  "type": "rosetta",
+  "difficulty": "Intermediate",
+  "source_url": "https://olimpicos.net/naclo/#2015",
+  "round": "Problems",
+  "problem_number": "2",
+  "intro": "Given are Greek toponyms (place names), written in the Greek alphabet (without marking stress), as well as their ancient and modernhpronunciations. Note: the middle columns are transcribed using the International Phonetic Alphabet (IPA). after a consonant denotes that it’s aspirated (pronounced with additional breath). x is the ch sound in Bach. ɣ is a voiced x; that is it is pronounced with the vocal cords vibrating (just like b is a voiced p). ç is the first consonant in the British pronunciation of hue; ʝ is a voiced ç. θ is the th in cloth; ð is a voiced θ as in the th in then. : after a vowel denotes length. ɔ is the vowel in caught. ɛ is the vowel in bet. B1. Your task is to fill in the blanks. h h Βαβυλωνια There was no Ancient Greek word for Moscow, but if there had been, it'd've been this. Note: the toponym for Romania in Greek actually refers to a region that initially constituted the kingdom of Romania.",
+  "corpus": {
+    "sourceLabel": "Delphi has the Answers",
+    "targetLabel": "English / Gloss",
+    "entries": [
+      {
+        "id": "r-1",
+        "source": "Αθως",
+        "target": "/athɔːs/"
+      },
+      {
+        "id": "r-2",
+        "source": "/aθos/",
+        "target": "Athos"
+      },
+      {
+        "id": "r-3",
+        "source": "Θουριοι",
+        "target": "/thourioi/"
+      },
+      {
+        "id": "r-4",
+        "source": "/θurii/",
+        "target": "Thurii"
+      },
+      {
+        "id": "r-5",
+        "source": "Αργος",
+        "target": "/argos/"
+      },
+      {
+        "id": "r-6",
+        "source": "/arɣos/",
+        "target": "Argos"
+      },
+      {
+        "id": "r-7",
+        "source": "Φρεγελλα",
+        "target": "/phregella/"
+      },
+      {
+        "id": "r-8",
+        "source": "/freʝella/",
+        "target": "Fregellae"
+      },
+      {
+        "id": "r-9",
+        "source": "Χρυση",
+        "target": "/khrusɛː/"
+      },
+      {
+        "id": "r-10",
+        "source": "/xrisi/",
+        "target": "Chryse"
+      },
+      {
+        "id": "r-11",
+        "source": "Γολγοθα",
+        "target": "/golgotha/"
+      },
+      {
+        "id": "r-12",
+        "source": "/ɣolɣoθa/",
+        "target": "Golgotha"
+      },
+      {
+        "id": "r-13",
+        "source": "Δελφοι",
+        "target": "/delphoi/"
+      },
+      {
+        "id": "r-14",
+        "source": "/ðelfi/",
+        "target": "Delphi"
+      },
+      {
+        "id": "r-15",
+        "source": "Εφεσος",
+        "target": "/ephesos/"
+      },
+      {
+        "id": "r-16",
+        "source": "/efesos/",
+        "target": "Ephesus"
+      },
+      {
+        "id": "r-17",
+        "source": "Θεοδωσια",
+        "target": "/t eodɔːsia/"
+      },
+      {
+        "id": "r-18",
+        "source": "/θeoðosia/",
+        "target": "Theodosia"
+      },
+      {
+        "id": "r-19",
+        "source": "Αιγινα",
+        "target": "/aigina/"
+      },
+      {
+        "id": "r-20",
+        "source": "/eʝina/",
+        "target": "Aegina"
+      },
+      {
+        "id": "r-21",
+        "source": "Καληδονια",
+        "target": "/kalɛːdonia/"
+      },
+      {
+        "id": "r-22",
+        "source": "/kaliðonia/",
+        "target": "Caledonia"
+      },
+      {
+        "id": "r-23",
+        "source": "Καδμεια",
+        "target": "/kadmeia/"
+      },
+      {
+        "id": "r-24",
+        "source": "/kaðmia/",
+        "target": "Cadmea"
+      },
+      {
+        "id": "r-25",
+        "source": "Σαρδεις",
+        "target": "/sardeis/"
+      },
+      {
+        "id": "r-26",
+        "source": "/sarðis/",
+        "target": "Sardis"
+      },
+      {
+        "id": "r-27",
+        "source": "Φθια",
+        "target": "/phthia/"
+      },
+      {
+        "id": "r-28",
+        "source": "/fθia/",
+        "target": "Phthia"
+      },
+      {
+        "id": "r-29",
+        "source": "Αχερων",
+        "target": "/akherɔːn/"
+      },
+      {
+        "id": "r-30",
+        "source": "/açeron/",
+        "target": "Acheron"
+      },
+      {
+        "id": "r-31",
+        "source": "Χιος",
+        "target": "/khios/"
+      },
+      {
+        "id": "r-32",
+        "source": "/çios/",
+        "target": "Chios"
+      },
+      {
+        "id": "r-33",
+        "source": "Θυμαινα",
+        "target": "/thumaina/"
+      },
+      {
+        "id": "r-34",
+        "source": "/θimena/",
+        "target": "Thymaina"
+      },
+      {
+        "id": "r-35",
+        "source": "Χαονια",
+        "target": "/khaonia/"
+      },
+      {
+        "id": "r-36",
+        "source": "/xaonia/",
+        "target": "Chaonia"
+      },
+      {
+        "id": "r-37",
+        "source": "Μοσχα",
+        "target": "/mosk a/1"
+      },
+      {
+        "id": "r-38",
+        "source": "/mosxa/",
+        "target": "Moscow"
+      },
+      {
+        "id": "r-39",
+        "source": "Βλαχια",
+        "target": "Romania2"
+      },
+      {
+        "id": "r-40",
+        "source": "Φλεγεθων",
+        "target": "Phlegethon"
+      },
+      {
+        "id": "r-41",
+        "source": "Βηρυτος",
+        "target": "Beirut"
+      },
+      {
+        "id": "r-42",
+        "source": "/friʝia/",
+        "target": "Phrygia"
+      }
+    ]
+  },
+  "tasks": [
+    {
+      "id": "t1",
+      "label": "1",
+      "prompt": "Solve the tasks in the Official Problem PDF and record your rules and translations here."
+    }
+  ],
+  "pdf_url": "https://olimpicos.net/files/naclo/NACLO_2015_1_Q2.pdf",
+  "solution_pdf_url": "https://olimpicos.net/files/naclo/NACLO_2015_1_S2.pdf"
+}

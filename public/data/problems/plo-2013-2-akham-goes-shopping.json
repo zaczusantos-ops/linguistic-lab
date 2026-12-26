@@ -1,0 +1,73 @@
+{
+  "id": "plo-2013-2-akham-goes-shopping",
+  "title": "Akham goes Shopping",
+  "olympiad": "PLO",
+  "year": 2013,
+  "language": "Tangkhul",
+  "type": "rosetta",
+  "difficulty": "Advanced",
+  "source_url": "https://olimpicos.net/plo/#2013",
+  "round": "Junior and Senior",
+  "problem_number": "2",
+  "intro": "Problem no 3. Tangkhul Verbs The following data is based on the verb forms in Tangkhul. Tangkhul is a language belonging to the Sino-Tibetan language family and is spoken by Tangkhul-Naga community in Manipur, India.\n\nLittle Akham, a Tangkhul-speaking girl, 5 years of age, is chatting with her grandfather who has come to stay with her after many days. Read their dialogue carefully, and fill in the blanks with appropriate forms of the Tangkhul verbs given in brackets. If the verbs are not given in the brackets, they must have occurred in the dialogue before. Find the verbs and fill in their appropriate forms.",
+  "corpus": {
+    "sourceLabel": "Tangkhul",
+    "targetLabel": "English / Gloss",
+    "entries": [
+      {
+        "id": "r-1",
+        "source": "Akham:",
+        "target": "Aavaa bazaarli vaa hayra (Father has gone to the market). Aavu aina i"
+      },
+      {
+        "id": "r-2",
+        "source": "I ice-cream",
+        "target": "(eat = sha) (I will eat ice-cream). I"
+      },
+      {
+        "id": "r-3",
+        "source": "hainathaiwi ice-cream",
+        "target": "(eat =sha) (I have eaten mango ice-"
+      },
+      {
+        "id": "r-4",
+        "source": "cream). I strawberrywi ice-cream",
+        "target": "(eat = sha) (I want to"
+      },
+      {
+        "id": "r-5",
+        "source": "aathaiyur",
+        "target": "(I want to buy fruits)."
+      },
+      {
+        "id": "r-6",
+        "source": "Akham:",
+        "target": "Kha kassariaping ice-cream mashashap mara (But, old people cannot"
+      },
+      {
+        "id": "r-7",
+        "source": "Grandfather: Chi-aina, i thangthangping",
+        "target": "(Then I will buy toys)."
+      },
+      {
+        "id": "r-8",
+        "source": "Akham:",
+        "target": "Kha, kassariaping mangaryao mana (But old people do not play). Na"
+      },
+      {
+        "id": "r-9",
+        "source": "ithumli bazaarli",
+        "target": "(You cannot come with us to the market)."
+      }
+    ]
+  },
+  "tasks": [
+    {
+      "id": "t1",
+      "label": "1",
+      "prompt": "Solve the tasks in the Official Problem PDF and record your rules and translations here."
+    }
+  ],
+  "pdf_url": "https://olimpicos.net/files/plo/PLO_2013_Q2.pdf",
+  "solution_pdf_url": "https://olimpicos.net/files/plo/PLO_2013_S2.pdf"
+}

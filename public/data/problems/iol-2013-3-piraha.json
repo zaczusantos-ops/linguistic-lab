@@ -1,0 +1,195 @@
+{
+  "id": "iol-2013-3-piraha",
+  "title": "Pirahã",
+  "olympiad": "IOL",
+  "year": 2013,
+  "language": "Pirahã",
+  "type": "phonology",
+  "difficulty": "Olympiad",
+  "source_url": "https://olimpicos.net/iol/#2013",
+  "round": "Individual Contest",
+  "problem_number": "3",
+  "intro": "Individual Contest Problems\n\nProblem #3 (20 points). Here are some words and phrases in Pirahã and simpliﬁed transcriptions of their pronunciation in normal speech: bahoigatoi baihiigi ba.2 hoi.ga.to.bai.1 hii.gi slow pig Write down how the following words and phrases are pronounced: △ is the only surviving member of the Mura language family. [P] is a consonant (known as the glottal stop). [h] = h in English hat. The mark “ . ” shows syllable boundaries. The mark “ 1 ” before a syllable indicates primary stress. The mark “ 2 ” Individual Contest Problems Problem #4 (20 points). Here are some sentences in Muna and their English translations:",
+  "corpus": {
+    "formALabel": "Form A",
+    "formBLabel": "Form B",
+    "entries": [
+      {
+        "id": "p-1",
+        "formA": "bagiai baabi",
+        "formB": "ba.gia.1 baa.bi",
+        "gloss": "bad thief"
+      },
+      {
+        "id": "p-2",
+        "formA": "giopai",
+        "formB": "gio.1 pai",
+        "gloss": "dog"
+      },
+      {
+        "id": "p-3",
+        "formA": "giopai hoigi",
+        "formB": "gio.pa.1 hoi.gi",
+        "gloss": "dirty dog"
+      },
+      {
+        "id": "p-4",
+        "formA": "giopai sabi",
+        "formB": "gio.pa.1 sa.bi",
+        "gloss": "angry dog"
+      },
+      {
+        "id": "p-5",
+        "formA": "hixi",
+        "formB": "hi.1 Pi",
+        "gloss": "rat"
+      },
+      {
+        "id": "p-6",
+        "formA": "kagahoaogii toio",
+        "formB": "ka.ga.ho.ao.gi.to.1 io",
+        "gloss": "old papaya"
+      },
+      {
+        "id": "p-7",
+        "formA": "kagaihiai",
+        "formB": "ka.1 gai.hi.ai",
+        "gloss": "jaguar"
+      },
+      {
+        "id": "p-8",
+        "formA": "kagaihiai xaibogi",
+        "formB": "ka.gai.2 hia.1 ai.bo.gi",
+        "gloss": "fast jaguar"
+      },
+      {
+        "id": "p-9",
+        "formA": "kahai baihiigi",
+        "formB": "ka.2 ha.bai.1 hii.gi",
+        "gloss": "slow arrow"
+      },
+      {
+        "id": "p-10",
+        "formA": "kaibai xogiai",
+        "formB": "kai.1 bao.gi.ai",
+        "gloss": "big monkey"
+      },
+      {
+        "id": "p-11",
+        "formA": "kao. ai.bo.gi",
+        "formB": "jungle spirit",
+        "gloss": "toucan"
+      },
+      {
+        "id": "p-12",
+        "formA": "kaoaibogi sabi",
+        "formB": "kao.ai.bo.gi.1 sa.bi",
+        "gloss": "angry jungle spirit"
+      },
+      {
+        "id": "p-13",
+        "formA": "koxopa",
+        "formB": "ko.Po.1 pa",
+        "gloss": "stomach"
+      },
+      {
+        "id": "p-14",
+        "formA": "poogaihiai",
+        "formB": "poo.1 gai.hi.ai",
+        "gloss": "banana"
+      },
+      {
+        "id": "p-15",
+        "formA": "xabagi",
+        "formB": "1 Pa.ba.gi",
+        "gloss": "toucan"
+      },
+      {
+        "id": "p-16",
+        "formA": "xabagi giisai",
+        "formB": "Pa.ba.gi.gii.1 sai",
+        "gloss": "this toucan"
+      },
+      {
+        "id": "p-17",
+        "formA": "xaogii",
+        "formB": "1 Pao.gii",
+        "gloss": "foreign woman"
+      },
+      {
+        "id": "p-18",
+        "formA": "xibogi",
+        "formB": "1 Pi.bo.gi",
+        "gloss": "milk"
+      },
+      {
+        "id": "p-19",
+        "formA": "xiga",
+        "formB": "1 Pi.ga",
+        "gloss": "hard"
+      },
+      {
+        "id": "p-20",
+        "formA": "xiiaapisi",
+        "formB": "Pii.1 aa.pi.si",
+        "gloss": "sleeve"
+      },
+      {
+        "id": "p-21",
+        "formA": "xisitai xagai",
+        "formB": "Pi.si.1 taa.gai",
+        "gloss": "crooked feather"
+      },
+      {
+        "id": "p-22",
+        "formA": "xisoobai",
+        "formB": "Pi.1 soo.bai",
+        "gloss": "otter"
+      }
+    ]
+  },
+  "tasks": [
+    {
+      "id": "t1",
+      "label": "a",
+      "prompt": "Translate into English:"
+    },
+    {
+      "id": "t2",
+      "label": "12",
+      "prompt": "andoandoke nogholi lagahiku."
+    },
+    {
+      "id": "t3",
+      "label": "13",
+      "prompt": "a dhinihi dasumuli we murindo robhinehi."
+    },
+    {
+      "id": "t4",
+      "label": "b",
+      "prompt": "Translate into Muna:"
+    },
+    {
+      "id": "t5",
+      "label": "14",
+      "prompt": "The Ant will climb the pupil’s stone."
+    },
+    {
+      "id": "t6",
+      "label": "15",
+      "prompt": "The ants are going to the Demon."
+    },
+    {
+      "id": "t7",
+      "label": "16",
+      "prompt": "My women’s monkeys will cut my bananas."
+    },
+    {
+      "id": "t8",
+      "label": "17",
+      "prompt": "The monkey’s mountains are far. △! The Muna language belongs to the Au"
+    }
+  ],
+  "pdf_url": "https://olimpicos.net/files/iol/IOL_2013_Q1-5.pdf",
+  "solution_pdf_url": "https://olimpicos.net/files/iol/IOL_2013_S1-5.pdf"
+}

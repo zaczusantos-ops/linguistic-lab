@@ -1,0 +1,173 @@
+{
+  "id": "uklo-2023-round-202-1-abawiri",
+  "title": "Abawiri",
+  "olympiad": "UKLO",
+  "year": 2023,
+  "language": "Abawiri",
+  "type": "rosetta",
+  "difficulty": "Intermediate",
+  "source_url": "https://olimpicos.net/uklo/#2023",
+  "round": "Problems",
+  "problem_number": "1",
+  "intro": "Problem 1. Abawiri (15 marks) Abawiri, sometimes also called Foau, is a Lakes Plain language spoken by several hundred people in Western New Guinea. Below are several Abawiri phrases and their English translations. Note that β is pronounced like b but with the lips only lightly touching; gʷ is a single consonant pronounced like gw; ɛ, ɔ are vowels. A mark above a vowel indicates its tone, i.e. the pitch it is pronounced at. Specifically, ` (e.g. à) indicates low tone, ˉ (e.g. ā) indicates mid tone, Q 1.1 Write the missing English translations (a)-(c). Below are some more phrases in Abawiri together with their English translations. However, each of the Abawiri phrases below contains one mistake. Q 1.2 Write the correct form of each of the Abawiri phrases on your answer sheets.",
+  "corpus": {
+    "sourceLabel": "Abawiri",
+    "targetLabel": "English / Gloss",
+    "entries": [
+      {
+        "id": "r-1",
+        "source": "Name:",
+        "target": "2023-Round 2"
+      },
+      {
+        "id": "r-2",
+        "source": "and ´ (e.g. á) indicates high tone.",
+        "target": "Mamberamo River, New Guinea"
+      },
+      {
+        "id": "r-3",
+        "source": "[dúkɛ́ sɔ̀ ɾì]",
+        "target": "the bird’s earth"
+      },
+      {
+        "id": "r-4",
+        "source": "[dɛ̀ βí wùtù]",
+        "target": "the child’s car"
+      },
+      {
+        "id": "r-5",
+        "source": "[dɛ̀ βí sɔ̀ ɾì]",
+        "target": "the child’s earth"
+      },
+      {
+        "id": "r-6",
+        "source": "[bɔ̀ gɛ̄ i dúkɛ̀ ]",
+        "target": "the frog’s bird"
+      },
+      {
+        "id": "r-7",
+        "source": "[sɔ̀ kɾɛ́ dɛ̀ βì]",
+        "target": "the rat’s child"
+      },
+      {
+        "id": "r-8",
+        "source": "[dɛ̀ βì sɔ̀ kɾɛ̀ ]",
+        "target": "the child’s rat"
+      },
+      {
+        "id": "r-9",
+        "source": "[bɔ́ ɾú gʷákù]",
+        "target": "the fish’s ear"
+      },
+      {
+        "id": "r-10",
+        "source": "[dɛ̀ βì gʷákù]",
+        "target": "the child’s ear"
+      },
+      {
+        "id": "r-11",
+        "source": "[sɔ̀ kɾɛ̄ gʷákù]",
+        "target": "the rat’s ear"
+      },
+      {
+        "id": "r-12",
+        "source": "[sɔ̀ ɾì βɔ́ ɾù]",
+        "target": "the earth’s fish"
+      },
+      {
+        "id": "r-13",
+        "source": "[àjá wùtù]",
+        "target": "the chicken’s car"
+      },
+      {
+        "id": "r-14",
+        "source": "[àjā βɔ́ ɾù]",
+        "target": "(a)"
+      },
+      {
+        "id": "r-15",
+        "source": "[dúkɛ́ sɔ̀ kɾɛ̀ ]",
+        "target": "(b)"
+      },
+      {
+        "id": "r-16",
+        "source": "[àjà βɔ̀ gɛ̀ i]",
+        "target": "(c)"
+      },
+      {
+        "id": "r-17",
+        "source": "[wùtù bɔ̀ gɛ̀ i]",
+        "target": "the car’s frog"
+      },
+      {
+        "id": "r-18",
+        "source": "[bɔ̀ gɛ́ i sɔ̀ kɾɛ̀ ]",
+        "target": "the frog’s rat"
+      },
+      {
+        "id": "r-19",
+        "source": "[bɔ́ ɾù dɛ̀ βì]",
+        "target": "the fish’s child"
+      },
+      {
+        "id": "r-20",
+        "source": "(a)",
+        "target": "the frog’s fish"
+      },
+      {
+        "id": "r-21",
+        "source": "(f)",
+        "target": "the ear’s ear"
+      },
+      {
+        "id": "r-22",
+        "source": "(b)",
+        "target": "the earth’s child"
+      },
+      {
+        "id": "r-23",
+        "source": "(g)",
+        "target": "the chicken’s earth"
+      },
+      {
+        "id": "r-24",
+        "source": "(c)",
+        "target": "the fish’s chicken"
+      },
+      {
+        "id": "r-25",
+        "source": "(h)",
+        "target": "the rat’s bird"
+      },
+      {
+        "id": "r-26",
+        "source": "(d)",
+        "target": "the earth’s rat"
+      },
+      {
+        "id": "r-27",
+        "source": "(i)",
+        "target": "the car’s bird"
+      },
+      {
+        "id": "r-28",
+        "source": "(e)",
+        "target": "the rat’s chicken"
+      },
+      {
+        "id": "r-29",
+        "source": "(j)",
+        "target": "the car’s child"
+      }
+    ]
+  },
+  "tasks": [
+    {
+      "id": "t1",
+      "label": "1",
+      "prompt": "Question 1 Page 1 of 1"
+    }
+  ],
+  "pdf_url": "https://olimpicos.net/files/uklo/UKLO_2023_2_Q1.pdf",
+  "solution_pdf_url": "https://olimpicos.net/files/uklo/UKLO_2023_2_S1.pdf"
+}

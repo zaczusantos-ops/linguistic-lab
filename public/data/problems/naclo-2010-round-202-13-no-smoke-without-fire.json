@@ -1,0 +1,48 @@
+{
+  "id": "naclo-2010-round-202-13-no-smoke-without-fire",
+  "title": "No smoke without fire",
+  "olympiad": "NACLO",
+  "year": 2010,
+  "language": "No smoke without fire",
+  "type": "rosetta",
+  "difficulty": "Intermediate",
+  "source_url": "https://olimpicos.net/naclo/#2010",
+  "round": "Problems",
+  "problem_number": "13",
+  "intro": "(10 points) Think about the meaning of the following sentence: (1) The 2010 Winter Olympics were in Canada. Assuming that we only know sentence 1 to be true, is sentence 2 necessarily true? (2) The 2010 Winter Olympics were in Vancouver. The answer is no. Assuming we only know sentence 1 to be true, the 2010 Winter Olympics could have taken place in any Canadian city, but not necessarily in Vancouver. Now examine the relationship between sentences 3 and 4. Assuming sentence 3 is true, is sentence 4 now necessarily true? (3) The 2010 Winter Olympics were in Vancouver. (4) The 2010 Winter Olympics were in Canada. Now the answer is yes. Since Vancouver is a Canadian city, any event which occurs in Vancouver necessarily",
+  "corpus": {
+    "sourceLabel": "No smoke without fire",
+    "targetLabel": "English / Gloss",
+    "entries": [
+      {
+        "id": "r-1",
+        "source": "YOUR NAME:",
+        "target": "REGISTRATION #:"
+      },
+      {
+        "id": "r-2",
+        "source": "YOUR NAME:",
+        "target": "REGISTRATION #:"
+      },
+      {
+        "id": "r-3",
+        "source": "YOUR NAME:",
+        "target": "REGISTRATION #:"
+      },
+      {
+        "id": "r-4",
+        "source": "M1.",
+        "target": "For any given pair of sentences, the entailment and presupposition relationships may or"
+      }
+    ]
+  },
+  "tasks": [
+    {
+      "id": "t1",
+      "label": "1",
+      "prompt": "Solve the tasks in the Official Problem PDF and record your rules and translations here."
+    }
+  ],
+  "pdf_url": "https://olimpicos.net/files/naclo/NACLO_2010_2_Q13.pdf",
+  "solution_pdf_url": "https://olimpicos.net/files/naclo/NACLO_2010_2_S13.pdf"
+}

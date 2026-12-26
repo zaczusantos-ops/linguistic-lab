@@ -1,0 +1,103 @@
+{
+  "id": "uklo-2018-round-202-5-mayangna",
+  "title": "Mayangna",
+  "olympiad": "UKLO",
+  "year": 2018,
+  "language": "Mayangna Mayangna",
+  "type": "rosetta",
+  "difficulty": "Intermediate",
+  "source_url": "https://olimpicos.net/uklo/#2018",
+  "round": "Problems",
+  "problem_number": "5",
+  "intro": "The UK Linguistics Olympiad 2018 Round 2 Problem 5 Mayangna Mayangna is a Misumalpan language spoken in Nicaragua and Honduras by around 8,700 speakers. A pipante is a small wooden boat rowed with shovels and a guapote is a type of edible freshwater fish, sometimes called a wolf cichlid. Here are some Mayangna sentences with their English translations: mikit yak. dakaasman. buiwi. dakakaawi palani kinit. dangkit yak. kastasman.",
+  "corpus": {
+    "sourceLabel": "Mayangna Mayangna",
+    "targetLabel": "English / Gloss",
+    "entries": [
+      {
+        "id": "r-1",
+        "source": "1. kuring man yaihmat yak yamtasyang.",
+        "target": "I do not make a pipante next to you."
+      },
+      {
+        "id": "r-2",
+        "source": "2. yang dakiwan ulamak balna kaswi yang",
+        "target": "My master eats clams above me."
+      },
+      {
+        "id": "r-3",
+        "source": "3. kubamhni balna mukus balna yayamwaski",
+        "target": "The owls do not make clouds in front of"
+      },
+      {
+        "id": "r-4",
+        "source": "witingna yaninamak taanit yak.",
+        "target": "their farm."
+      },
+      {
+        "id": "r-5",
+        "source": "4. yangna dikitna yak witing palani",
+        "target": "You do not hear his raft under us."
+      },
+      {
+        "id": "r-6",
+        "source": "5. man kammapani wainiku man mamat yak",
+        "target": "Your company shakes the moon above you."
+      },
+      {
+        "id": "r-7",
+        "source": "6. yang kuringki yaihnit yak wakurusni",
+        "target": "I open the scorpions’ book next to my"
+      },
+      {
+        "id": "r-8",
+        "source": "balna buknina kurahtayang.",
+        "target": "pipante."
+      },
+      {
+        "id": "r-9",
+        "source": "7. man walamabis yang pinkisil talwaski",
+        "target": "Your son does not see my pencil next to his"
+      },
+      {
+        "id": "r-10",
+        "source": "witing daniwan balna yaihnitna yak.",
+        "target": "masters."
+      },
+      {
+        "id": "r-11",
+        "source": "8. mukusni balna witing sunipai balna yak",
+        "target": "The clouds hear her spiders under the raft."
+      },
+      {
+        "id": "r-12",
+        "source": "9. man sumalu balna kisauri kakaswi yang",
+        "target": "Your dogs eat coriander behind me."
+      },
+      {
+        "id": "r-13",
+        "source": "10. man mumalalah yang yaihkit yak",
+        "target": "You do not eat your guapote next to me."
+      },
+      {
+        "id": "r-14",
+        "source": "11. was supai balna tânitna yak dakaaman.",
+        "target": "You hear water in front of spiders."
+      },
+      {
+        "id": "r-15",
+        "source": "12. yamak yak yang titinghki wakisa talwi.",
+        "target": "My grandmother sees a banana at a farm."
+      }
+    ]
+  },
+  "tasks": [
+    {
+      "id": "t1",
+      "label": "1",
+      "prompt": "Solve the tasks in the Official Problem PDF and record your rules and translations here."
+    }
+  ],
+  "pdf_url": "https://olimpicos.net/files/uklo/UKLO_2018_2_Q5.pdf",
+  "solution_pdf_url": "https://olimpicos.net/files/uklo/UKLO_2018_2_S5.pdf"
+}

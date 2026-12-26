@@ -1,0 +1,73 @@
+{
+  "id": "naclo-2023-round-201-4-for-the-sake-of-their-house",
+  "title": "For the Sake of Their House",
+  "olympiad": "NACLO",
+  "year": 2023,
+  "language": "For the Sake of Their House",
+  "type": "rosetta",
+  "difficulty": "Intermediate",
+  "source_url": "https://olimpicos.net/naclo/#2023",
+  "round": "Problems",
+  "problem_number": "4",
+  "intro": ";\u0018Ϳ\u0003&Žƌ\u0003ƚŚĞ\u0003^ĂŬĞ\u0003ŽĨ\u0003dŚĞŝƌ\u0003,ŽƵƐĞ\u0003;ϭͬϭͿ\u0003΀ϭϬ\u0003WŽŝŶƚƐ΁ dŚĞ\u0003WĞƌŵǇĂŬ\u0003ůĂŶŐƵĂŐĞ\u0003ŝƐ\u0003ƐƉŽŬĞŶ\u0003ďǇ\u0003ĂƌŽƵŶĚ\u0003ϲϬ͕ϬϬϬ\u0003ƉĞŽƉůĞ\u0003ŽŶ\u0003ƚŚĞ\u0003ǁĞƐƚĞƌŶ\u0003ƐůŽƉĞ\u0003ŽĨ\u0003ƚŚĞ\u0003hƌĂů\u0003DŽƵŶƚĂŝŶƐ\u0003ŝŶ\u0003 ZƵƐƐŝĂ͘\u0003/ƚ\u0003ďĞůŽŶŐƐ\u0003ƚŽ\u0003ƚŚĞ\u0003&ŝŶŶŽ-hŐƌŝĐ\u0003ůĂŶŐƵĂŐĞ\u0003ĨĂŵŝůǇ͕\u0003ĂůŽŶŐ\u0003ǁŝƚŚ\u0003&ŝŶŶŝƐŚ͕\u0003 ƐƚŽŶŝĂŶ͕\u0003,ƵŶŐĂƌŝĂŶ͕\u0003ĂŶĚ\u0003ŽƚŚĞƌ\u0003 ůĂŶŐƵĂŐĞƐ\u0003ƚŚĂƚ\u0003ĂƌĞ\u0003ŵŽƐƚůǇ\u0003ƐƉŽŬĞŶ\u0003ŝŶ\u0003ZƵƐƐŝĂ͘\n\nǆĂŵŝŶĞ\u0003ƚŚĞ\u0003ĨŽůůŽǁŝŶŐ\u0003ǁŽƌĚƐ\u0003ŝŶ\u0003WĞƌŵǇĂŬ\u0003ĂŶĚ\u0003ƚŚĞŝƌ\u0003ƚƌĂŶƐůĂƟŽŶƐ\u0003ŝŶ\u0003 ŶŐůŝƐŚ͗\n\nWĞƌŵǇĂŬ ŶŐůŝƐŚ ϭ͘    ĐĞƌŬƵůĂࡉ        ƚŽǁĂƌĚƐ\u0003ƚŚĞ\u0003ŚŽƵƐĞ                 ϳ͘   ƉƵƌƚ࠯ůĂ        ĨŽƌ\u0003ƚŚĞ\u0003ƐĂŬĞ\u0003ŽĨ\u0003ŵǇ\u0003ŬŶŝĨĞ",
+  "corpus": {
+    "sourceLabel": "For the Sake of Their House",
+    "targetLabel": "English / Gloss",
+    "entries": [
+      {
+        "id": "r-1",
+        "source": "ŶŐůŝƐŚ",
+        "target": "WĞƌŵǇĂŬ"
+      },
+      {
+        "id": "r-2",
+        "source": "Ă͘",
+        "target": "Ɖ࠾ǌĂŶ࠾Ɛůŝࠫ"
+      },
+      {
+        "id": "r-3",
+        "source": "ď͘",
+        "target": "ǀ࠯ƌƌĞǌů࠯Ŷ"
+      },
+      {
+        "id": "r-4",
+        "source": "Đ͘",
+        "target": "ƉŽŶŶ࠾ƚ"
+      },
+      {
+        "id": "r-5",
+        "source": "Ě͘",
+        "target": "ũƵࠫůĂ"
+      },
+      {
+        "id": "r-6",
+        "source": "Ă͘",
+        "target": "ŚŝƐ\u0003ŚĂŶĚƐ"
+      },
+      {
+        "id": "r-7",
+        "source": "ď͘",
+        "target": "ŵǇ\u0003ĚŽŐƐ"
+      },
+      {
+        "id": "r-8",
+        "source": "Đ͘",
+        "target": "ŽĨ\u0003ǇŽƵƌ\u0003;Ɖů͘Ϳ\u0003ĨĞĞƚ"
+      },
+      {
+        "id": "r-9",
+        "source": "Ě͘",
+        "target": "ĨŽƌ\u0003ƚŚĞ\u0003ƐĂŬĞ\u0003ŽĨ\u0003ƚŚĞŝƌ\u0003ŚŽƵƐĞ"
+      }
+    ]
+  },
+  "tasks": [
+    {
+      "id": "t1",
+      "label": "1",
+      "prompt": "Solve the tasks in the Official Problem PDF and record your rules and translations here."
+    }
+  ],
+  "pdf_url": "https://olimpicos.net/files/naclo/NACLO_2023_1_Q4.pdf",
+  "solution_pdf_url": "https://olimpicos.net/files/naclo/NACLO_2023_1_S4.pdf"
+}

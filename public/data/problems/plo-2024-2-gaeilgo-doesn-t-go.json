@@ -1,0 +1,145 @@
+{
+  "id": "plo-2024-2-gaeilgo-doesn-t-go",
+  "title": "GaeilGo Doesn't Go",
+  "olympiad": "PLO",
+  "year": 2024,
+  "language": "GaeilGo Doesn't Go",
+  "type": "numerals",
+  "difficulty": "Advanced",
+  "source_url": "https://olimpicos.net/plo/#2024",
+  "round": "Senior",
+  "problem_number": "2",
+  "intro": "Here are some arithmetic equations in Jowulu1 . All numbers are less than 200. fuulitḛen̰ a = fuuli ta̰abʒei",
+  "corpus": {
+    "kind": "equations",
+    "entries": [
+      {
+        "id": "n-1",
+        "expression": "fulpʊn × fulpʊn = yaa bʒei vapʃire"
+      },
+      {
+        "id": "n-2",
+        "expression": "tḛmpʊn × fuuli = bvʊnfulpʊn"
+      },
+      {
+        "id": "n-3",
+        "expression": "bvʊnfulpʊn + bʒei = kɔn vatḛe ̰"
+      },
+      {
+        "id": "n-4",
+        "expression": "bʒei × fuuli = tontḛe ̰"
+      },
+      {
+        "id": "n-5",
+        "expression": "pʃire + pʃire = fulpʊn"
+      },
+      {
+        "id": "n-6",
+        "expression": "bvʊntḛe ̰ × tḛmpʊn = yaa pʃire vabvʊntḛmpʊn"
+      }
+    ]
+  },
+  "tasks": [
+    {
+      "id": "t1",
+      "label": "1",
+      "prompt": "Assignment 1: (8 marks) Rewrite the equations above with regular (Hindu-Arabic) numerals (like “1 + 1 = 2”). Assignment 2: (6 marks) Write in Jowulu: (a) 78; (b) 185; (c) 25. Assignment 3: (3 marks) Write with regular (Hindu-Arabic) numerals:"
+    },
+    {
+      "id": "t2",
+      "label": "a",
+      "prompt": "yaa tontḛe ̰ vabvʊntḛmpʊn"
+    },
+    {
+      "id": "t3",
+      "label": "b",
+      "prompt": "yaa pʃire vata̰a̰ – Animikha Dutta Dhar Problem 2: GaeilGo Doesn’t Go                                                            (20 marks) Everybody and everything in Ireland warmly welcomes visitors. Well, almost everything, as Aalok finds out when he decides to visit; it seems impossible to figure out the pronunciation of Gaeilge2 words from their spelling! Aalok turns to his trusty pronunciation app called “GaeilGo” for help."
+    },
+    {
+      "id": "t4",
+      "label": "A",
+      "prompt": "lingitʼaaní                         i. around the outside of a house"
+    },
+    {
+      "id": "t5",
+      "label": "B",
+      "prompt": "daaká.hít                           ii. someone’s footprint"
+    },
+    {
+      "id": "t6",
+      "label": "C",
+      "prompt": "dáanaa sʼaatí                      iii. spring"
+    },
+    {
+      "id": "t7",
+      "label": "D",
+      "prompt": "dáanaa yéilaa                      iv. roofing paper"
+    },
+    {
+      "id": "t8",
+      "label": "E",
+      "prompt": "Gagaan Hít                          v. rich person"
+    },
+    {
+      "id": "t9",
+      "label": "F",
+      "prompt": "gagaan wakdáana                    vi. descendants of Raven"
+    },
+    {
+      "id": "t10",
+      "label": "G",
+      "prompt": "gagaan xʼus.eetí                  vii. sunglasses"
+    },
+    {
+      "id": "t11",
+      "label": "H",
+      "prompt": "hít sʼaatí                        viii. sunlight"
+    },
+    {
+      "id": "t12",
+      "label": "I",
+      "prompt": "héen xʼaká                        ix. clan leader"
+    },
+    {
+      "id": "t13",
+      "label": "J",
+      "prompt": "kaa sʼaatí                         x. Raven House"
+    },
+    {
+      "id": "t14",
+      "label": "K",
+      "prompt": "kaa xʼus.eetí                      xi. Milky Way"
+    },
+    {
+      "id": "t15",
+      "label": "L",
+      "prompt": "Lqlayaʼkʼ xʼus.eetí               xii. Sun House"
+    },
+    {
+      "id": "t16",
+      "label": "M",
+      "prompt": "Lqlayaʼkʼ.xʼahéeni                 xiii. Winter Village"
+    },
+    {
+      "id": "t17",
+      "label": "N",
+      "prompt": "tàakw.àani                         xiv. the world"
+    },
+    {
+      "id": "t18",
+      "label": "O",
+      "prompt": "tàakw.eeti                         xv. envelope"
+    },
+    {
+      "id": "t19",
+      "label": "P",
+      "prompt": "hít kaxʼúxʼu                      xvi. Lkʼayáakʼw’s saliva"
+    },
+    {
+      "id": "t20",
+      "label": "Q",
+      "prompt": "xʼa                               xvii. on the mouth of the water"
+    }
+  ],
+  "pdf_url": "https://olimpicos.net/files/plo/PLO_2024_Q2.pdf"
+}

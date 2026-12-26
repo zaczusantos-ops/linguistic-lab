@@ -1,0 +1,237 @@
+{
+  "id": "naclo-2022-round-202-11-a-tough-word-to-swallow",
+  "title": "A Tough Word to Swallow",
+  "olympiad": "NACLO",
+  "year": 2022,
+  "language": "A Tough Word to Swallow",
+  "type": "kibuzi",
+  "difficulty": "Intermediate",
+  "source_url": "https://olimpicos.net/naclo/#2022",
+  "round": "Problems",
+  "problem_number": "11",
+  "intro": "Wik-Mungkan (literally: \"to swallow one's words\") is a Paman language spoken in Queensland, Australia, by around 1,650 Wik-Mungkan people. On the left below are Wik-Mungkan words and phrases. On the right are their English translations, in a scrambled order. K1. Determine the correct correspondences. In each box, write the letter of the English word/phrase that corresponds to the Wik-Mungkan word/phrase of that number.",
+  "corpus": {
+    "sourceLabel": "A Tough Word to Swallow",
+    "targetLabel": "Translations (Scrambled)",
+    "sourceItems": [
+      {
+        "id": "s-1",
+        "text": "1. ma' ek"
+      },
+      {
+        "id": "s-2",
+        "text": "2. ma' puk pi'an"
+      },
+      {
+        "id": "s-3",
+        "text": "3. ma' puuy"
+      },
+      {
+        "id": "s-4",
+        "text": "4. ma' thayan"
+      },
+      {
+        "id": "s-5",
+        "text": "5. mee'"
+      },
+      {
+        "id": "s-6",
+        "text": "6. mee' thayan"
+      },
+      {
+        "id": "s-7",
+        "text": "7. mee' weep"
+      },
+      {
+        "id": "s-8",
+        "text": "8. min"
+      },
+      {
+        "id": "s-9",
+        "text": "9. ngak"
+      },
+      {
+        "id": "s-10",
+        "text": "10. ngak mee'"
+      },
+      {
+        "id": "s-11",
+        "text": "11. ngak min"
+      },
+      {
+        "id": "s-12",
+        "text": "12. ngak way"
+      },
+      {
+        "id": "s-13",
+        "text": "13. ngangk"
+      },
+      {
+        "id": "s-14",
+        "text": "14. ngangk ek"
+      },
+      {
+        "id": "s-15",
+        "text": "15. ngangk min"
+      },
+      {
+        "id": "s-16",
+        "text": "16. ngangk thayan"
+      },
+      {
+        "id": "s-17",
+        "text": "17. ngangk way"
+      },
+      {
+        "id": "s-18",
+        "text": "18. puuy"
+      },
+      {
+        "id": "s-19",
+        "text": "19. puuy ek"
+      },
+      {
+        "id": "s-20",
+        "text": "20. thayan"
+      },
+      {
+        "id": "s-21",
+        "text": "21. weep thayan"
+      },
+      {
+        "id": "s-22",
+        "text": "22. wik kiith"
+      },
+      {
+        "id": "s-23",
+        "text": "23. wik thayan"
+      }
+    ],
+    "targetItems": [
+      {
+        "id": "t-1",
+        "label": "A",
+        "text": "A. awake"
+      },
+      {
+        "id": "t-2",
+        "label": "B",
+        "text": "B. brave"
+      },
+      {
+        "id": "t-3",
+        "label": "C",
+        "text": "C. crab"
+      },
+      {
+        "id": "t-4",
+        "label": "D",
+        "text": "D. crab shell"
+      },
+      {
+        "id": "t-5",
+        "label": "E",
+        "text": "E. English language"
+      },
+      {
+        "id": "t-6",
+        "label": "F",
+        "text": "F. eye"
+      },
+      {
+        "id": "t-7",
+        "label": "G",
+        "text": "G. fingernail"
+      },
+      {
+        "id": "t-8",
+        "label": "H",
+        "text": "H. fresh water"
+      },
+      {
+        "id": "t-9",
+        "label": "I",
+        "text": "I. good"
+      },
+      {
+        "id": "t-10",
+        "label": "J",
+        "text": "J. handcuffs"
+      },
+      {
+        "id": "t-11",
+        "label": "K",
+        "text": "K. happy"
+      },
+      {
+        "id": "t-12",
+        "label": "L",
+        "text": "L. heart"
+      },
+      {
+        "id": "t-13",
+        "label": "M",
+        "text": "M. law"
+      },
+      {
+        "id": "t-14",
+        "label": "N",
+        "text": "N. sad"
+      },
+      {
+        "id": "t-15",
+        "label": "O",
+        "text": "O. shoulder blade"
+      },
+      {
+        "id": "t-16",
+        "label": "P",
+        "text": "P. sound asleep"
+      },
+      {
+        "id": "t-17",
+        "label": "Q",
+        "text": "Q. spring (water source)"
+      },
+      {
+        "id": "t-18",
+        "label": "R",
+        "text": "R. strong / firm"
+      },
+      {
+        "id": "t-19",
+        "label": "S",
+        "text": "S. thumb"
+      },
+      {
+        "id": "t-20",
+        "label": "T",
+        "text": "T. tired"
+      },
+      {
+        "id": "t-21",
+        "label": "U",
+        "text": "U. trustworthy (e.g., with belongings)"
+      },
+      {
+        "id": "t-22",
+        "label": "V",
+        "text": "V. undrinkable water"
+      },
+      {
+        "id": "t-23",
+        "label": "W",
+        "text": "W. water"
+      }
+    ]
+  },
+  "tasks": [
+    {
+      "id": "t1",
+      "label": "1",
+      "prompt": "Solve the tasks in the Official Problem PDF and record your rules and translations here."
+    }
+  ],
+  "pdf_url": "https://olimpicos.net/files/naclo/NACLO_2022_2_Q11.pdf",
+  "solution_pdf_url": "https://olimpicos.net/files/naclo/NACLO_2022_2_S11.pdf"
+}

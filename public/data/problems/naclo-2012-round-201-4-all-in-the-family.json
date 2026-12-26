@@ -1,0 +1,53 @@
+{
+  "id": "naclo-2012-round-201-4-all-in-the-family",
+  "title": "All in the Family",
+  "olympiad": "NACLO",
+  "year": 2012,
+  "language": "All in the Family",
+  "type": "rosetta",
+  "difficulty": "Intermediate",
+  "source_url": "https://olimpicos.net/naclo/#2012",
+  "round": "Problems",
+  "problem_number": "4",
+  "intro": "[10 points] Many languages are related to each other for historical reasons. They may have a common ancestor or they may have borrowed words from each other. Linguists group languages into families and branches, based on their common ancestry. Here is a list of translations of the first article of the Universal Declaration of Human Rights in 17 languages: and conscience and should act towards one another in a spirit of brotherhood. sunt, quibus inter se concordiae studio est agendum. vestjo in bi morali ravnati drug z drugim kakor bratje. reont bevañ an eil gant egile en ur spered a genvreudeuriezh. san agir tanter per in uin spiert da fraternità. conștiinţă și trebuie să se comporte unii faţă de altele în spiritul fraternităţii. chydwybod, a dylai pawb ymddwyn y naill at y llall mewn ysbryd cymodlon.",
+  "corpus": {
+    "sourceLabel": "All in the Family",
+    "targetLabel": "English / Gloss",
+    "entries": [
+      {
+        "id": "r-1",
+        "source": "YOUR NAME:",
+        "target": "REGISTRATION #"
+      },
+      {
+        "id": "r-2",
+        "source": "YOUR NAME:",
+        "target": "REGISTRATION #"
+      },
+      {
+        "id": "r-3",
+        "source": "YOUR NAME:",
+        "target": "REGISTRATION #"
+      },
+      {
+        "id": "r-4",
+        "source": "2",
+        "target": "B"
+      },
+      {
+        "id": "r-5",
+        "source": "7",
+        "target": "A"
+      }
+    ]
+  },
+  "tasks": [
+    {
+      "id": "t1",
+      "label": "1",
+      "prompt": "Solve the tasks in the Official Problem PDF and record your rules and translations here."
+    }
+  ],
+  "pdf_url": "https://olimpicos.net/files/naclo/NACLO_2012_1_Q4.pdf",
+  "solution_pdf_url": "https://olimpicos.net/files/naclo/NACLO_2012_1_S4.pdf"
+}

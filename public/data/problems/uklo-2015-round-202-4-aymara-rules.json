@@ -1,0 +1,38 @@
+{
+  "id": "uklo-2015-round-202-4-aymara-rules",
+  "title": "Aymara rules",
+  "olympiad": "UKLO",
+  "year": 2015,
+  "language": "Aymara rules",
+  "type": "rosetta",
+  "difficulty": "Intermediate",
+  "source_url": "https://olimpicos.net/uklo/#2015",
+  "round": "Problems",
+  "problem_number": "4",
+  "intro": "UKLO Round 2 March 2015\n\nAymara rules This problem concerns Aymara, an indigenous language spoken in Bolivia, but it also raises general questions about the kinds of rules that are possible for ‘phonotactics’ – for explaining how sounds should be put together to make words. Not just any combination of sounds can be a word; for instance, in English blid is a possible word (although it doesn’t actually exist), but bnid is impossible because it breaks the phonotactic rules of English. There are many types of rules one can write to describe sound patterns. In this problem we consider three rule types:\n\nType A: These constraints require that a certain sound occur either an even or odd number of times. We write Type A constraints as follows: either X=Even, meaning the sound X must occur an even number of times, or X=Odd, meaning the sound X must occur an odd number of times. For example, b=Even requires that there be an even number of b's in every word. Thus, b=Even rules out words like “bas” or “bisbanib” while allowing words like “tas” or “bistanib”. The rule b=Odd would do the exact opposite: allow “bas” and “bisbanib” but rule out “tas” and “bistanib”. Type B: These constraints prohibit a certain sound from occurring right before another sound. We write Type B constraints as follows: *XY, meaning that X must not occur right before Y. For example, *bn prohibits b from immediately preceding n. Thus, *bn rules out “abnik” as a possible word while allowing words like “atnik” or “anbik”. Type C: These constraints prohibit a certain sound from occurring before another sound at any point in the word. We write Type C constraints as follows: *[XY], meaning that X must not occur before Y, no matter what may or may not come in between. For example, *[bn] prohibits b from preceding n anywhere. Like *bn, *[bn] allows words like “atnik” or “anbik” and rules out “abnik”, but unlike *bn, *[bn] also rules out “abitnik”.\n\nIn this problem, you will write constraints in the forms just described in order to account for some of the phonotactics of Bolivian Aymara. The following tables list acceptable and unacceptable words in Aymara:\n\nAcceptable kawki      sipita         pisi        …",
+  "corpus": {
+    "sourceLabel": "Aymara rules",
+    "targetLabel": "English / Gloss",
+    "entries": [
+      {
+        "id": "r-1",
+        "source": "toqe",
+        "target": "nayra"
+      },
+      {
+        "id": "r-2",
+        "source": "tukjata",
+        "target": "tiwula"
+      }
+    ]
+  },
+  "tasks": [
+    {
+      "id": "t1",
+      "label": "1",
+      "prompt": "Solve the tasks in the Official Problem PDF and record your rules and translations here."
+    }
+  ],
+  "pdf_url": "https://olimpicos.net/files/uklo/UKLO_2015_2_Q4.pdf",
+  "solution_pdf_url": "https://olimpicos.net/files/uklo/UKLO_2015_2_S4.pdf"
+}

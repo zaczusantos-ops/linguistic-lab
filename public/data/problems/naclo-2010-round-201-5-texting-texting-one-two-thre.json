@@ -1,0 +1,113 @@
+{
+  "id": "naclo-2010-round-201-5-texting-texting-one-two-thre",
+  "title": "Texting, Texting, One Two Three",
+  "olympiad": "NACLO",
+  "year": 2010,
+  "language": "Texting, Texting, One Two Three",
+  "type": "rosetta",
+  "difficulty": "Intermediate",
+  "source_url": "https://olimpicos.net/naclo/#2010",
+  "round": "Problems",
+  "problem_number": "5",
+  "intro": "(25 points) The respected espionage-supply company Z Enterprises is about to release a new version of their Z1200 model wristwatch, popular among spies (and also among high-school students) for its ability to discreetly send text messages. Although the Z1200 had only four buttons in total, the user could input characters (letters, numbers, spaces, etc.) by pressing three-button sequences. For example, if we call the buttons 1, 2, 3, and 4, a was 112, A was 113, b was 114, SPACE was 111, the END sequence that finished the message was 444, etc. The Z1300 has the same button layout, and it was planned that it use the same text-input method. In the design stage, however, a new engineer proposes that he can significantly reduce the number of button presses needed for each message. Unfortunately, the manual had already been printed and the new Z1300 shipped without any information regarding how to use this new input method. Being a good spy and/or high school student, though, you can figure out how it works just from a few exam-",
+  "corpus": {
+    "sourceLabel": "Texting, Texting, One Two Three",
+    "targetLabel": "English / Gloss",
+    "entries": [
+      {
+        "id": "r-1",
+        "source": "YOUR NAME:",
+        "target": "REGISTRATION #:"
+      },
+      {
+        "id": "r-2",
+        "source": "YOUR NAME:",
+        "target": "REGISTRATION #:"
+      },
+      {
+        "id": "r-3",
+        "source": "a",
+        "target": "n"
+      },
+      {
+        "id": "r-4",
+        "source": "b",
+        "target": "o"
+      },
+      {
+        "id": "r-5",
+        "source": "c",
+        "target": "p"
+      },
+      {
+        "id": "r-6",
+        "source": "d",
+        "target": "q"
+      },
+      {
+        "id": "r-7",
+        "source": "e",
+        "target": "r"
+      },
+      {
+        "id": "r-8",
+        "source": "f",
+        "target": "s"
+      },
+      {
+        "id": "r-9",
+        "source": "g",
+        "target": "t"
+      },
+      {
+        "id": "r-10",
+        "source": "h",
+        "target": "u"
+      },
+      {
+        "id": "r-11",
+        "source": "i",
+        "target": "v"
+      },
+      {
+        "id": "r-12",
+        "source": "j",
+        "target": "w"
+      },
+      {
+        "id": "r-13",
+        "source": "k",
+        "target": "x"
+      },
+      {
+        "id": "r-14",
+        "source": "l",
+        "target": "y"
+      },
+      {
+        "id": "r-15",
+        "source": "m",
+        "target": "z"
+      },
+      {
+        "id": "r-16",
+        "source": "YOUR NAME:",
+        "target": "REGISTRATION #:"
+      },
+      {
+        "id": "r-17",
+        "source": "E2.",
+        "target": "With what sequences of button presses would you input the following messages? (5 points)"
+      }
+    ]
+  },
+  "tasks": [
+    {
+      "id": "t1",
+      "label": "1",
+      "prompt": "Solve the tasks in the Official Problem PDF and record your rules and translations here."
+    }
+  ],
+  "pdf_url": "https://olimpicos.net/files/naclo/NACLO_2010_1_Q5.pdf",
+  "solution_pdf_url": "https://olimpicos.net/files/naclo/NACLO_2010_1_S5.pdf"
+}

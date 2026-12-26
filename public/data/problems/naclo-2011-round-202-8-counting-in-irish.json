@@ -1,0 +1,188 @@
+{
+  "id": "naclo-2011-round-202-8-counting-in-irish",
+  "title": "Counting in Irish",
+  "olympiad": "NACLO",
+  "year": 2011,
+  "language": "Irish",
+  "type": "rosetta",
+  "difficulty": "Intermediate",
+  "source_url": "https://olimpicos.net/naclo/#2011",
+  "round": "Problems",
+  "problem_number": "8",
+  "intro": "(15 points) Irish, also known as Erse, Gaeilge, or Irish Gaelic, is spoken by approximately 260,000 people in Ireland. There are about 25,870 speakers in the USA, or about one in every 10,000 Americans. It is a Celtic language, distantly related to English. Below are some number phrases in Irish and their English equivalents, given in order: ______________ Original problem by M. O. Revinskij. Translation and adaptation by Tom Payne. English version Copyright © 2007, University of Oregon Department of Linguistics. following page.)",
+  "corpus": {
+    "sourceLabel": "Irish",
+    "targetLabel": "English / Gloss",
+    "entries": [
+      {
+        "id": "r-1",
+        "source": "YOUR NAME:",
+        "target": "REGISTRATION #:"
+      },
+      {
+        "id": "r-2",
+        "source": "garra amháin",
+        "target": "1 garden"
+      },
+      {
+        "id": "r-3",
+        "source": "gasúr déag",
+        "target": "11 boys"
+      },
+      {
+        "id": "r-4",
+        "source": "ocht mballa is dhá fichid",
+        "target": "48 walls"
+      },
+      {
+        "id": "r-5",
+        "source": "dhá gharra déag is ceithre fichid",
+        "target": "92 gardens"
+      },
+      {
+        "id": "r-6",
+        "source": "trí bhád",
+        "target": "3 boats"
+      },
+      {
+        "id": "r-7",
+        "source": "seacht ndoras déag",
+        "target": "17 doors"
+      },
+      {
+        "id": "r-8",
+        "source": "seacht mbád déag is dhá fichid",
+        "target": "57 boats"
+      },
+      {
+        "id": "r-9",
+        "source": "naoi nduine déag is fiche",
+        "target": "39 people"
+      },
+      {
+        "id": "r-10",
+        "source": "ceithre fichid doras",
+        "target": "80 doors"
+      },
+      {
+        "id": "r-11",
+        "source": "cúig bhalla",
+        "target": "5 walls"
+      },
+      {
+        "id": "r-12",
+        "source": "sé ghasúr is trí fichid",
+        "target": "66 boys"
+      },
+      {
+        "id": "r-13",
+        "source": "deich mbád",
+        "target": "10 boats"
+      },
+      {
+        "id": "r-14",
+        "source": "sé dhuine",
+        "target": "6 people"
+      },
+      {
+        "id": "r-15",
+        "source": "trí dhoras is dhá fichid",
+        "target": "43 doors"
+      },
+      {
+        "id": "r-16",
+        "source": "garra is ceithre fichid",
+        "target": "81 gardens"
+      },
+      {
+        "id": "r-17",
+        "source": "H1.",
+        "target": "Translate the following phrases into English:"
+      },
+      {
+        "id": "r-18",
+        "source": "a.",
+        "target": "naoi mbád déag is ceithre fichid"
+      },
+      {
+        "id": "r-19",
+        "source": "b.",
+        "target": "sé dhuine déag"
+      },
+      {
+        "id": "r-20",
+        "source": "c.",
+        "target": "naoi nduine"
+      },
+      {
+        "id": "r-21",
+        "source": "d.",
+        "target": "fiche gasúr"
+      },
+      {
+        "id": "r-22",
+        "source": "e.",
+        "target": "garra déag is fiche"
+      },
+      {
+        "id": "r-23",
+        "source": "YOUR NAME:",
+        "target": "REGISTRATION #:"
+      },
+      {
+        "id": "r-24",
+        "source": "H2.",
+        "target": "Translate the following phrases into Irish:"
+      },
+      {
+        "id": "r-25",
+        "source": "a.",
+        "target": "2 boys"
+      },
+      {
+        "id": "r-26",
+        "source": "b.",
+        "target": "38 walls"
+      },
+      {
+        "id": "r-27",
+        "source": "c.",
+        "target": "14 walls"
+      },
+      {
+        "id": "r-28",
+        "source": "d.",
+        "target": "71 doors"
+      },
+      {
+        "id": "r-29",
+        "source": "e.",
+        "target": "21 boats"
+      },
+      {
+        "id": "r-30",
+        "source": "f.",
+        "target": "90 people"
+      },
+      {
+        "id": "r-31",
+        "source": "H3.",
+        "target": "Explain how the counting system of Irish works. (You may continue your explanation on the"
+      },
+      {
+        "id": "r-32",
+        "source": "YOUR NAME:",
+        "target": "REGISTRATION #:"
+      }
+    ]
+  },
+  "tasks": [
+    {
+      "id": "t1",
+      "label": "1",
+      "prompt": "Solve the tasks in the Official Problem PDF and record your rules and translations here."
+    }
+  ],
+  "pdf_url": "https://olimpicos.net/files/naclo/NACLO_2011_2_Q8.pdf",
+  "solution_pdf_url": "https://olimpicos.net/files/naclo/NACLO_2011_2_S8.pdf"
+}

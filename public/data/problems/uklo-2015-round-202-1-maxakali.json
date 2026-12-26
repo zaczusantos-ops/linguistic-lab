@@ -1,0 +1,136 @@
+{
+  "id": "uklo-2015-round-202-1-maxakali",
+  "title": "Maxakalí",
+  "olympiad": "UKLO",
+  "year": 2015,
+  "language": "Maxakalí",
+  "type": "phonology",
+  "difficulty": "Intermediate",
+  "source_url": "https://olimpicos.net/uklo/#2015",
+  "round": "Problems",
+  "problem_number": "1",
+  "intro": "UKLO Round 2 March 2015\n\nData and questions\n\n[Please use a black pen so that we can scan your answer.]\n\nMaxakalí Maxakalí is spoken in the eastern Brazilian region of Minas Gerais by about 1200 people. In this problem your task is to match words and phrases to their English meanings, whose identifying letter (A, B, etc) you should write in the first column before the corresponding Maxakalí expression.",
+  "corpus": {
+    "formALabel": "Form A",
+    "formBLabel": "Form B",
+    "entries": [
+      {
+        "id": "p-1",
+        "formA": "ka’õgãhã",
+        "formB": "A.",
+        "gloss": "cover"
+      },
+      {
+        "id": "p-2",
+        "formA": "ka’ok",
+        "formB": "B.",
+        "gloss": "eye"
+      },
+      {
+        "id": "p-3",
+        "formA": "kuxa",
+        "formB": "C.",
+        "gloss": "eyelid"
+      },
+      {
+        "id": "p-4",
+        "formA": "kuxa ka’ok",
+        "formB": "D.",
+        "gloss": "foot"
+      },
+      {
+        "id": "p-5",
+        "formA": "mĩkax",
+        "formB": "E.",
+        "gloss": "go"
+      },
+      {
+        "id": "p-6",
+        "formA": "mĩkaxxax",
+        "formB": "F.",
+        "gloss": "hard"
+      },
+      {
+        "id": "p-7",
+        "formA": "mĩptut",
+        "formB": "G.",
+        "gloss": "harden"
+      },
+      {
+        "id": "p-8",
+        "formA": "mĩptut mõg",
+        "formB": "H.",
+        "gloss": "heart"
+      },
+      {
+        "id": "p-9",
+        "formA": "mĩptut mõg kuxa",
+        "formB": "I.",
+        "gloss": "house"
+      },
+      {
+        "id": "p-10",
+        "formA": "mĩptut mõg pata",
+        "formB": "J.",
+        "gloss": "knife"
+      },
+      {
+        "id": "p-11",
+        "formA": "mõg",
+        "formB": "K.",
+        "gloss": "knife sheath"
+      },
+      {
+        "id": "p-12",
+        "formA": "mõgãhã",
+        "formB": "L.",
+        "gloss": "lead"
+      },
+      {
+        "id": "p-13",
+        "formA": "pa",
+        "formB": "M.",
+        "gloss": "motor"
+      },
+      {
+        "id": "p-14",
+        "formA": "pa ka’ok",
+        "formB": "N.",
+        "gloss": "motor vehicle"
+      },
+      {
+        "id": "p-15",
+        "formA": "pata",
+        "formB": "O.",
+        "gloss": "shoe"
+      },
+      {
+        "id": "p-16",
+        "formA": "pataxax",
+        "formB": "P.",
+        "gloss": "stubborn"
+      },
+      {
+        "id": "p-17",
+        "formA": "paxax",
+        "formB": "Q.",
+        "gloss": "tire"
+      },
+      {
+        "id": "p-18",
+        "formA": "xax",
+        "formB": "R.",
+        "gloss": "wide awake"
+      }
+    ]
+  },
+  "tasks": [
+    {
+      "id": "t1",
+      "label": "1",
+      "prompt": "Solve the tasks in the Official Problem PDF and record your rules and translations here."
+    }
+  ],
+  "pdf_url": "https://olimpicos.net/files/uklo/UKLO_2015_2_Q1.pdf",
+  "solution_pdf_url": "https://olimpicos.net/files/uklo/UKLO_2015_2_S1.pdf"
+}

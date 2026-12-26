@@ -1,0 +1,163 @@
+{
+  "id": "iol-2011-6-sanskrit-poetry",
+  "title": "Sanskrit Poetry",
+  "olympiad": "IOL",
+  "year": 2011,
+  "language": "Sanskrit Poetry",
+  "type": "rosetta",
+  "difficulty": "Olympiad",
+  "source_url": "https://olimpicos.net/iol/#2011",
+  "round": "Team Contest",
+  "problem_number": "6",
+  "intro": "Pittsburgh (United States of America), 24–31 July 2011 Team Contest Problem\n\nThe following ten lines are incorrect examples of Sanskrit poetry. They were originally written correctly, but there have been five deleted macra, four added macra, three changed letters and two deleted words, so that only one line remained unchanged. No syllables have been added or lost (except in the deleted words). For instance, sentence 9 was originally syād indravajrā yadi tau jagau gah    . . We can restore the deleted macron over the a in syād for metrical reasons, but to purge the added macron over the second a in indravajrā requires knowing the word (or comparison with line 10). Fortunately, the poets wrote in such a way that it’s possible to correct all the changes except that one without any prior knowledge of Sanskrit. The mark “¯”, called a macron (pl. macra), denotes vowel length; bh , dh , gh , h . , j , ñ, n h . , ś, t and y are consonants. There is one more rule of transliteration relevant to the metre that you will have to discover. The translations correspond to the lines after the two words were deleted and the three letters changed, but before any macra were added or deleted.",
+  "corpus": {
+    "sourceLabel": "Sanskrit Poetry",
+    "targetLabel": "English / Gloss",
+    "entries": [
+      {
+        "id": "r-1",
+        "source": "bh ujanga-prayātam",
+        "target": "“The movement of the snake” consists of four gas."
+      },
+      {
+        "id": "r-2",
+        "source": "gurunidh anamānulagh ur",
+        "target": "In the case where a guru is at the end of 14 lagh us, it is said to"
+      },
+      {
+        "id": "r-3",
+        "source": "iha śāśikalā",
+        "target": "be “the ascending period of the moon”."
+      },
+      {
+        "id": "r-4",
+        "source": "jarau jarau tato jagau",
+        "target": "A ja-and-ra, a ja-and-ra and then a ja-and-ga is called “the fan"
+      },
+      {
+        "id": "r-5",
+        "source": "ca pañcacamaram vadet",
+        "target": "made of five yak tails”."
+      },
+      {
+        "id": "r-6",
+        "source": "mabh alagā gajagatih.",
+        "target": "“The gait of an elephant” is ma bh a la ga."
+      },
+      {
+        "id": "r-7",
+        "source": "mo go go go vidyunmālā",
+        "target": "A ma and a ga and a ga and a ga is “the garland of lightning”."
+      },
+      {
+        "id": "r-8",
+        "source": "nanagi madh umati",
+        "target": "Where there is na na ga, there is “(that which is) full of honey”."
+      },
+      {
+        "id": "r-9",
+        "source": "pramān. ikā padadvayam",
+        "target": "Two lines of “the little measure” they call “the fan made of five"
+      },
+      {
+        "id": "r-10",
+        "source": "vadanti pañcacāmaram",
+        "target": "yak tails”."
+      },
+      {
+        "id": "r-11",
+        "source": "syad indravājrā yadi",
+        "target": "If perchance there are a pair of tas, a ja-and-ga, and a ga, then it"
+      },
+      {
+        "id": "r-12",
+        "source": "ūpendravajrā prath ame",
+        "target": "“Upendra’s thunderbolt” is that (Indra’s thunderbolt) in which"
+      },
+      {
+        "id": "r-13",
+        "source": "lagh au sā",
+        "target": "the first is lagh u."
+      },
+      {
+        "id": "r-14",
+        "source": "(b)",
+        "target": "• Deleted words:"
+      },
+      {
+        "id": "r-15",
+        "source": ",",
+        "target": "."
+      },
+      {
+        "id": "r-16",
+        "source": "(b)",
+        "target": "• Deleted words:"
+      },
+      {
+        "id": "r-17",
+        "source": ",",
+        "target": "."
+      },
+      {
+        "id": "r-18",
+        "source": "(b)",
+        "target": "• Deleted words:"
+      },
+      {
+        "id": "r-19",
+        "source": ",",
+        "target": "."
+      },
+      {
+        "id": "r-20",
+        "source": "1. The last g in line 1 was originally",
+        "target": "."
+      },
+      {
+        "id": "r-21",
+        "source": "(b)",
+        "target": "• Deleted words:"
+      },
+      {
+        "id": "r-22",
+        "source": ",",
+        "target": "."
+      },
+      {
+        "id": "r-23",
+        "source": "1. The last g in line 1 was originally",
+        "target": "."
+      },
+      {
+        "id": "r-24",
+        "source": "(b)",
+        "target": "• Deleted words:"
+      },
+      {
+        "id": "r-25",
+        "source": ",",
+        "target": "."
+      },
+      {
+        "id": "r-26",
+        "source": "1. The last g in line 1 was originally",
+        "target": "."
+      },
+      {
+        "id": "r-27",
+        "source": "1. The last g in line 1 was originally",
+        "target": "."
+      }
+    ]
+  },
+  "tasks": [
+    {
+      "id": "t1",
+      "label": "1",
+      "prompt": "Solve the tasks in the Official Problem PDF and record your rules and translations here."
+    }
+  ],
+  "pdf_url": "https://olimpicos.net/files/iol/IOL_2011_Q6.pdf",
+  "solution_pdf_url": "https://olimpicos.net/files/iol/IOL_2011_S6.pdf"
+}

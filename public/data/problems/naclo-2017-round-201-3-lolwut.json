@@ -1,0 +1,58 @@
+{
+  "id": "naclo-2017-round-201-3-lolwut",
+  "title": "Lolwut",
+  "olympiad": "NACLO",
+  "year": 2017,
+  "language": "Lolwut",
+  "type": "rosetta",
+  "difficulty": "Intermediate",
+  "source_url": "https://olimpicos.net/naclo/#2017",
+  "round": "Problems",
+  "problem_number": "3",
+  "intro": "Recognizing words – like that the sequence of letters “c-a-t” represents the word “cat” – is the foundation to any technology that works on text… but it’s not always so easy, especially on the internet where writers so often vary their spelling to express emphasis, emotion, surprise, etc. How can you recognize the word “what” when it could appear as “whaaaat” or “whaaa” or “wat” or “waaat” or “whut” or “wut” or…? One way to recognize many variants at once is to use a regular expression (also called a “regex”) – a special sequence of symbols where you can indicate that a letter is optional, that it can occur many times, that one of several letters might occur, etc. For example, the regular expression wh?a+t* means that the “h” can occur exactly once or not at all, the “a” can occur one or more times, and the “t” can occur any number of times (including zero times). The symbols used in this regex are defined as follows (in this example, unit refers to single letters, but as you will see below, a unit can be larger): ? The previous unit can occur zero or one times",
+  "corpus": {
+    "sourceLabel": "Lolwut",
+    "targetLabel": "English / Gloss",
+    "entries": [
+      {
+        "id": "r-1",
+        "source": "LOL",
+        "target": "LOLOL"
+      },
+      {
+        "id": "r-2",
+        "source": "LOLOLOL",
+        "target": "LOLOLOLOL"
+      },
+      {
+        "id": "r-3",
+        "source": "H(EH)+",
+        "target": "ROT?FL"
+      },
+      {
+        "id": "r-4",
+        "source": "TE(HE+)+",
+        "target": "LAW*L"
+      },
+      {
+        "id": "r-5",
+        "source": "MWA(HA)+",
+        "target": "HE(HE)+"
+      },
+      {
+        "id": "r-6",
+        "source": "LO+L",
+        "target": "HAHA*"
+      }
+    ]
+  },
+  "tasks": [
+    {
+      "id": "t1",
+      "label": "1",
+      "prompt": "Solve the tasks in the Official Problem PDF and record your rules and translations here."
+    }
+  ],
+  "pdf_url": "https://olimpicos.net/files/naclo/NACLO_2017_1_Q3.pdf",
+  "solution_pdf_url": "https://olimpicos.net/files/naclo/NACLO_2017_1_S3.pdf"
+}

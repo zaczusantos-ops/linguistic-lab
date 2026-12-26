@@ -2,6 +2,7 @@ import { useMemo, useRef, useState } from 'react';
 import {
   BookOpen,
   CheckSquare,
+  ExternalLink,
   Eye,
   EyeOff,
   PenLine,
@@ -599,6 +600,36 @@ export function RightPanel({ problem, state, onUpdateState }: RightPanelProps) {
                 <div style={{ fontSize: 12.5, lineHeight: 1.5 }}>
                   {problem.solution.notes}
                 </div>
+              </div>
+            )}
+
+            {problem.solution_pdf_url && (
+              <div
+                style={{
+                  marginTop: 12,
+                  padding: '10px 12px',
+                  border: '1px solid var(--border-hairline)',
+                  borderRadius: 'var(--radius-sm)',
+                  background: 'var(--bg-white)',
+                  display: 'flex',
+                  alignItems: 'center',
+                  justifyContent: 'space-between',
+                  gap: 8,
+                }}
+              >
+                <span style={{ fontSize: 12, color: 'var(--ink-secondary)' }}>
+                  Official answer key (PDF)
+                </span>
+                <a
+                  href={problem.solution_pdf_url}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="btn btn-sm"
+                  style={{ textDecoration: 'none' }}
+                >
+                  Open Solution PDF
+                  <ExternalLink size={12} strokeWidth={1.5} />
+                </a>
               </div>
             )}
           </div>

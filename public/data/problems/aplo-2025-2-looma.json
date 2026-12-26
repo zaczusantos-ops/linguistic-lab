@@ -1,0 +1,73 @@
+{
+  "id": "aplo-2025-2-looma",
+  "title": "Looma",
+  "olympiad": "APLO",
+  "year": 2025,
+  "language": "Looma",
+  "type": "rosetta",
+  "difficulty": "Advanced",
+  "source_url": "https://olimpicos.net/aplo/#2025",
+  "round": "Problems",
+  "problem_number": "2",
+  "intro": "English translations: ɡa ɣila       our dog                   nà baka     my lesson                daala              tomato kilikamai     the cucumber              ta woli     their goat               ɡa laala           our tomato nà bulu       my bread                  dɔwɔi       the market               tɔwɔ               green bean nà koya       my monkey                 ta βɛlɛ     their house              pelei              the road ta woya       their monkey              dosoi       the hunter               ta ɣilikama     their cucumber nà pɛlɛ       my house                  ta loso     their hunter             ɡa wulu       [ our tree our bread",
+  "corpus": {
+    "sourceLabel": "Looma",
+    "targetLabel": "English / Notes",
+    "entries": [
+      {
+        "id": "r-1",
+        "source": "Problem 2 (20 points).              Here are some phrases in the Liberian dialect of Looma and their",
+        "target": ""
+      }
+    ]
+  },
+  "tasks": [
+    {
+      "id": "t1",
+      "label": "a",
+      "prompt": "Translate into English in all possible ways:"
+    },
+    {
+      "id": "t2",
+      "label": "1",
+      "prompt": "ta lɔwɔ               2.     ɡa βaka                 3.     boli              4.     nà ɡulu * *     * Below are some sentences in the Liberian dialect of Looma and their English translations: ɡà ɡutuzu       I shorten it.                         ɡilai ɣa βalazu            The dog grows. tɔ kàzu         It sees me.                           ta βele βaβɛ               Their road is good. ta tùlizu       They call me.                         nà pupu ɣa lɛzu            My ant climbs."
+    },
+    {
+      "id": "t3",
+      "label": "b",
+      "prompt": "Translate into English:                                (c) Translate into Looma:"
+    },
+    {
+      "id": "t4",
+      "label": "5",
+      "prompt": "paβɛ                                                       9.   I am big."
+    },
+    {
+      "id": "t5",
+      "label": "6",
+      "prompt": "ɡà balazu                                                 10.   They lay me down."
+    },
+    {
+      "id": "t6",
+      "label": "7",
+      "prompt": "ɡa ɡa lave ɣazu                                           11.   We are heavy."
+    },
+    {
+      "id": "t7",
+      "label": "8",
+      "prompt": "ta ta ɣila βaazu                                          12.   Our ant lies down."
+    },
+    {
+      "id": "t8",
+      "label": "13",
+      "prompt": "I kill them."
+    },
+    {
+      "id": "t9",
+      "label": "14",
+      "prompt": "It lifts their firewood. △ !    Looma belongs to the Mande family. It is spoken by approx. 560,000 people in Liberia and Guinea. w = w in English week. β and ɣ are similar to b and ɡ, respectively, but pronounced with a continuous airflow. ɔ and ɛ are pronounced like o and e, respectively, but with wider open mouth. Doubled vowels are pronounced long. Looma has two tones: the mark ̀ above the vowel denotes the low tone, while the high"
+    }
+  ],
+  "pdf_url": "https://olimpicos.net/files/aplo/APLO_2025_Q2.pdf",
+  "solution_pdf_url": "https://olimpicos.net/files/aplo/APLO_2025_S2.pdf"
+}

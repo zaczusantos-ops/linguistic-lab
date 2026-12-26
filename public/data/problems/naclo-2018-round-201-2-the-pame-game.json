@@ -1,0 +1,51 @@
+{
+  "id": "naclo-2018-round-201-2-the-pame-game",
+  "title": "The Pame Game",
+  "olympiad": "NACLO",
+  "year": 2018,
+  "language": "The Pame Game",
+  "type": "numerals",
+  "difficulty": "Intermediate",
+  "source_url": "https://olimpicos.net/naclo/#2018",
+  "round": "Problems",
+  "problem_number": "2",
+  "intro": "The languages Northern and Central Pame belong to the Oto-Pamean branch of the Oto-Manguean language family. They are spoken in separate states of Mexico by approximately 5620 and 4350 people, respectively. Like all languages belonging to the same family, they have preserved some features of the proto-language (the common ancestor language of the family) but have changed in other features, making the languages similar yet different from one another. These differences can be in both the structure of the grammar and in the pronunciation of words. To help you know how words in these languages are pronounced, the following key is given to the pronunciation of the symbols: Some numbers from Northern Pame are given below: 9 = kara tenhiuɲ sante 13 = kara tenhiuɲ gitʃ’aḭ 17 = kanuje tenhiuɲ sante 20 = kanuje tenhiuɲ giriuḭ",
+  "corpus": {
+    "kind": "equations",
+    "entries": [
+      {
+        "id": "n-1",
+        "expression": "(1)   nda ntsawʔ + seskaʔai nda ntsawʔ nda = nda lien tiliɲũhũɲ"
+      },
+      {
+        "id": "n-2",
+        "expression": "(2)   kiɲui + nda ntsawʔ = seskaʔai nui"
+      },
+      {
+        "id": "n-3",
+        "expression": "(4)   tiliɲũhũɲ + kik’ai = tilija ✕ nui"
+      },
+      {
+        "id": "n-4",
+        "expression": "(6)   seskaʔai kik’ai + kik’ai = nui ✕ seskaʔai"
+      },
+      {
+        "id": "n-5",
+        "expression": "(7)   kik’ai + ranhũʔ = nda ntsawʔ"
+      },
+      {
+        "id": "n-6",
+        "expression": "(8)   nda + nui = ranhũʔ"
+      }
+    ]
+  },
+  "tasks": [
+    {
+      "id": "t1",
+      "label": "1",
+      "prompt": "Solve the tasks in the Official Problem PDF and record your rules and translations here."
+    }
+  ],
+  "pdf_url": "https://olimpicos.net/files/naclo/NACLO_2018_1_Q2.pdf",
+  "solution_pdf_url": "https://olimpicos.net/files/naclo/NACLO_2018_1_S2.pdf"
+}

@@ -1,0 +1,68 @@
+{
+  "id": "uklo-2024-round-202-2-taa",
+  "title": "Taa",
+  "olympiad": "UKLO",
+  "year": 2024,
+  "language": "Taa",
+  "type": "rosetta",
+  "difficulty": "Intermediate",
+  "source_url": "https://olimpicos.net/uklo/#2024",
+  "round": "Problems",
+  "problem_number": "2",
+  "intro": "Problem 2. Taa (20 marks) The Taa language is spoken by around 2,500 people in Botswana and Namibia. Taa is famous for being the language with the largest number of distinct sounds in the world— according to some counts, it has over 160. It includes a wide variety of click consonants (like the sound of tsk or tut in English), marked by the letters !, |, ||, ǂ, and ’. For example, the name of the language, ǃXóõ has a click itself. Below are some sentences in Taa with their English translations. Note that buchu powder is a medicinal mix of herbs. ã, aã, a̰a, ae, ua, ṵã, ṵe, and uũ are vowels, and the symbols ◌́, ◌̀ , ◌̂, and ◌̄ mark tone.\n\nHis duck wants the buchu powder.",
+  "corpus": {
+    "sourceLabel": "Taa",
+    "targetLabel": "English / Gloss",
+    "entries": [
+      {
+        "id": "r-1",
+        "source": "1.",
+        "target": "èh |ã gāã ń káni kã dtsháã"
+      },
+      {
+        "id": "r-2",
+        "source": "2.",
+        "target": "èh à gùm kã èh |ã ǂàã tã dàã à |ná̰a kã"
+      },
+      {
+        "id": "r-3",
+        "source": "3.",
+        "target": "n̄ |ã dàã ||qṵã ń dt’kx’àba ke èh |e bòkòsè"
+      },
+      {
+        "id": "r-4",
+        "source": "4.",
+        "target": "|ã́ gāã ń ||qhúa káni ke bòkòsè !xae"
+      },
+      {
+        "id": "r-5",
+        "source": "5.",
+        "target": "n̄ à kùhm ke dàhbe te ń dt’kx’àba kã ǂàã ke"
+      },
+      {
+        "id": "r-6",
+        "source": "6.",
+        "target": "|é èh ń ||xûũ kã dtsháã"
+      },
+      {
+        "id": "r-7",
+        "source": "7.",
+        "target": "|é dàhbe ||qhae à ||qhúa kùhm kã ||xàã |ã ǂgúã"
+      },
+      {
+        "id": "r-8",
+        "source": "8.",
+        "target": "qáe ń ||qhúa káni kã ||gà’ã !xaã tã à kùhm ke dō’le ||qṵe kã"
+      }
+    ]
+  },
+  "tasks": [
+    {
+      "id": "t1",
+      "label": "1",
+      "prompt": "Solve the tasks in the Official Problem PDF and record your rules and translations here."
+    }
+  ],
+  "pdf_url": "https://olimpicos.net/files/uklo/UKLO_2024_2_Q2.pdf",
+  "solution_pdf_url": "https://olimpicos.net/files/uklo/UKLO_2024_2_S2.pdf"
+}

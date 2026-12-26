@@ -1,0 +1,148 @@
+{
+  "id": "aplo-2022-2-wayuu",
+  "title": "Wayuu",
+  "olympiad": "APLO",
+  "year": 2022,
+  "language": "Wayuu",
+  "type": "rosetta",
+  "difficulty": "Advanced",
+  "source_url": "https://olimpicos.net/aplo/#2022",
+  "round": "Problems",
+  "problem_number": "2",
+  "intro": "( ˈnoːʔuliwoʔu",
+  "corpus": {
+    "sourceLabel": "Wayuu",
+    "targetLabel": "English / Gloss",
+    "entries": [
+      {
+        "id": "r-1",
+        "source": "Problem 2 (20 points).",
+        "target": "Here are some words in Wayuu and their English translations:"
+      },
+      {
+        "id": "r-2",
+        "source": "weˈmia",
+        "target": "our food for the trip"
+      },
+      {
+        "id": "r-3",
+        "source": "naˈpaʔa",
+        "target": "their surface"
+      },
+      {
+        "id": "r-4",
+        "source": "hiˈhijou",
+        "target": "your (PL) visit"
+      },
+      {
+        "id": "r-5",
+        "source": "nɯˈsatʃiralɯ",
+        "target": "his cow"
+      },
+      {
+        "id": "r-6",
+        "source": "waˈhapkiː",
+        "target": "our puppet"
+      },
+      {
+        "id": "r-7",
+        "source": "noˈhujaːla",
+        "target": "their debt"
+      },
+      {
+        "id": "r-8",
+        "source": "ˈpeːʔiraka",
+        "target": "your (SG) substitute"
+      },
+      {
+        "id": "r-9",
+        "source": "ˈneijaːsɯ",
+        "target": "their stepmother"
+      },
+      {
+        "id": "r-10",
+        "source": "niˈpeʔe",
+        "target": "his left hand"
+      },
+      {
+        "id": "r-11",
+        "source": "pɯˈʃoʔo",
+        "target": "your (SG) knot"
+      },
+      {
+        "id": "r-12",
+        "source": "ˈnuːʃu",
+        "target": "his grandma"
+      },
+      {
+        "id": "r-13",
+        "source": "puˈtuhuna",
+        "target": "your (SG) beam"
+      },
+      {
+        "id": "r-14",
+        "source": "taʔɯˈnɯː",
+        "target": "my enemy"
+      },
+      {
+        "id": "r-15",
+        "source": "teʔiˈruku",
+        "target": "my meat"
+      },
+      {
+        "id": "r-16",
+        "source": "taˈʃunuː",
+        "target": "my younger sister"
+      },
+      {
+        "id": "r-17",
+        "source": "waˈsɯla",
+        "target": "our tendon"
+      }
+    ]
+  },
+  "tasks": [
+    {
+      "id": "t1",
+      "label": "a",
+      "prompt": "Mark the stress: nemeʔerainpala           their laughing stock        waseʔeruʔu            our half tososo                   my lung                     nepihana              their noise haʔalain                 your (PL) lie               pɯːliːhana            your (SG) necklace nɯmɯliala                his suffering               hɯʃeʔin               your (PL) cloth ( hɯtouta                  your (PL) skin                                    his tyre"
+    },
+    {
+      "id": "t2",
+      "label": "b",
+      "prompt": "Below are some additional words in Wayuu: pɯˈmaneː             your (SG) kindness           heheˈrɯ        your (PL) chord wɯˈsatʃiralɯ         our cow                      toˈnoʔu        my design Out of the four words above, two are correct and each of the other two contains a single mistake. Correct the mistakes."
+    },
+    {
+      "id": "t3",
+      "label": "c",
+      "prompt": "Translate into English:                     (d) Translate into Wayuu and mark the stress:"
+    },
+    {
+      "id": "t4",
+      "label": "1",
+      "prompt": "pimia                                        6. our substitute"
+    },
+    {
+      "id": "t5",
+      "label": "2",
+      "prompt": "hɯʃijaːʃi                                    7. their skin"
+    },
+    {
+      "id": "t6",
+      "label": "3",
+      "prompt": "touʃu                                        8. his stepmother"
+    },
+    {
+      "id": "t7",
+      "label": "4",
+      "prompt": "naʔalain                                     9. my left hand"
+    },
+    {
+      "id": "t8",
+      "label": "5",
+      "prompt": "namɯliala                                   10. my necklace One of the words 1–5 has two                      11. your (PL) younger sister possible translations. △ !     Wayuu belongs to the Arawakan family. It is spoken by approx. 420,000 people in Venezuela and Colombia. ʔ represents the glottal stop, it is similar to the sound in the middle of uh-oh. ɯ is pronounced similar to u, but with spread lips. The mark ˈ shows that the following syllable"
+    }
+  ],
+  "pdf_url": "https://olimpicos.net/files/aplo/APLO_2022_Q2.pdf",
+  "solution_pdf_url": "https://olimpicos.net/files/aplo/APLO_2022_S2.pdf"
+}

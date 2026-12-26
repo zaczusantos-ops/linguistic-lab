@@ -1,0 +1,48 @@
+{
+  "id": "naclo-2009-round-201-3-letters-for-cuzco",
+  "title": "Letters for Cuzco",
+  "olympiad": "NACLO",
+  "year": 2009,
+  "language": "Letters for Cuzco",
+  "type": "rosetta",
+  "difficulty": "Intermediate",
+  "source_url": "https://olimpicos.net/naclo/#2009",
+  "round": "Problems",
+  "problem_number": "3",
+  "intro": "(20 points) Orthography design is the process of developing an alphabet and spelling rules for a language. A good orthography has several features: * Given a spoken word, there’s no question of how to spell it. * Given a written word, there’s no question of how to pronounce it. * In the modern world, it’s increasingly important that it be reasonably easy to type! Quechua is spoken today by millions of people in Peru, Ecuador, and Bolivia, the de- scendents of the citizens of the Incan Empire. Quechua speakers are rapidly joining the Information Age, and both Google and Microsoft Windows now come in Quechua! Like in English, there are more sounds in Quechua than there are letters on a key- board, but there are ways around that. For example, we can assign one letter to multi-",
+  "corpus": {
+    "sourceLabel": "Letters for Cuzco",
+    "targetLabel": "English / Gloss",
+    "entries": [
+      {
+        "id": "r-1",
+        "source": "YOUR NAME:",
+        "target": "REGISTRATION #:"
+      },
+      {
+        "id": "r-2",
+        "source": "YOUR NAME:",
+        "target": "REGISTRATION #:"
+      },
+      {
+        "id": "r-3",
+        "source": "YOUR NAME:",
+        "target": "REGISTRATION #:"
+      },
+      {
+        "id": "r-4",
+        "source": "YOUR NAME:",
+        "target": "REGISTRATION #:"
+      }
+    ]
+  },
+  "tasks": [
+    {
+      "id": "t1",
+      "label": "1",
+      "prompt": "Solve the tasks in the Official Problem PDF and record your rules and translations here."
+    }
+  ],
+  "pdf_url": "https://olimpicos.net/files/naclo/NACLO_2009_1_Q3.pdf",
+  "solution_pdf_url": "https://olimpicos.net/files/naclo/NACLO_2009_1_S3.pdf"
+}

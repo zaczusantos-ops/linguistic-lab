@@ -1,0 +1,128 @@
+{
+  "id": "naclo-2016-round-202-17-a-cup-of-javanese",
+  "title": "A cup of Javanese",
+  "olympiad": "NACLO",
+  "year": 2016,
+  "language": "Javanese",
+  "type": "rosetta",
+  "difficulty": "Intermediate",
+  "source_url": "https://olimpicos.net/naclo/#2016",
+  "round": "Problems",
+  "problem_number": "17",
+  "intro": "Javanese is an Austronesian language spoken by nearly 100 million people in Indonesia and worldwide. An- swer these questions about its script. Q1. Here are some Javanese words in the Javanese script, Latin script, and their meanings. ‘ny’ and ‘ng’ are consonants. ‘é’ is a vowel. Write the missing words in Latin script. (continent) often letter / script to unload to examine to cancel Q2. Write these words in the Javanese script on the next page. a.",
+  "corpus": {
+    "sourceLabel": "Javanese",
+    "targetLabel": "English / Gloss",
+    "entries": [
+      {
+        "id": "r-1",
+        "source": "penyakit",
+        "target": "disease"
+      },
+      {
+        "id": "r-2",
+        "source": "Inggris",
+        "target": "England"
+      },
+      {
+        "id": "r-3",
+        "source": "traktor",
+        "target": "tractor"
+      },
+      {
+        "id": "r-4",
+        "source": "panyumbang",
+        "target": "donor"
+      },
+      {
+        "id": "r-5",
+        "source": "rembulan",
+        "target": "moon"
+      },
+      {
+        "id": "r-6",
+        "source": "tansah",
+        "target": "always"
+      },
+      {
+        "id": "r-7",
+        "source": "Amérika",
+        "target": "America"
+      },
+      {
+        "id": "r-8",
+        "source": "ngrebut",
+        "target": "to grab"
+      },
+      {
+        "id": "r-9",
+        "source": "ibukota",
+        "target": "capital"
+      },
+      {
+        "id": "r-10",
+        "source": "Argentina",
+        "target": "Argentina"
+      },
+      {
+        "id": "r-11",
+        "source": "srengéngé",
+        "target": "sun"
+      },
+      {
+        "id": "r-12",
+        "source": "palsu",
+        "target": "false"
+      },
+      {
+        "id": "r-13",
+        "source": "rerenggan",
+        "target": "decoration"
+      },
+      {
+        "id": "r-14",
+        "source": "angsal",
+        "target": "to acquire"
+      },
+      {
+        "id": "r-15",
+        "source": "inggih",
+        "target": "yes"
+      },
+      {
+        "id": "r-16",
+        "source": "Latin Script",
+        "target": "Meaning"
+      },
+      {
+        "id": "r-17",
+        "source": "a. nyolong",
+        "target": "to steal"
+      },
+      {
+        "id": "r-18",
+        "source": "b. sepalih",
+        "target": "half"
+      },
+      {
+        "id": "r-19",
+        "source": "d. Antartika",
+        "target": "Antarctica"
+      },
+      {
+        "id": "r-20",
+        "source": "e. Istanbul",
+        "target": "Istanbul"
+      }
+    ]
+  },
+  "tasks": [
+    {
+      "id": "t1",
+      "label": "1",
+      "prompt": "Solve the tasks in the Official Problem PDF and record your rules and translations here."
+    }
+  ],
+  "pdf_url": "https://olimpicos.net/files/naclo/NACLO_2016_2_Q17.pdf",
+  "solution_pdf_url": "https://olimpicos.net/files/naclo/NACLO_2016_2_S17.pdf"
+}

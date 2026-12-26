@@ -1,0 +1,163 @@
+{
+  "id": "naclo-2011-round-202-11-a-script-for-the-ndyuka",
+  "title": "A Script for the Ndyuka",
+  "olympiad": "NACLO",
+  "year": 2011,
+  "language": "A Script for the Ndyuka",
+  "type": "rosetta",
+  "difficulty": "Intermediate",
+  "source_url": "https://olimpicos.net/naclo/#2011",
+  "round": "Problems",
+  "problem_number": "11",
+  "intro": "(20 points) The Afaka script, named after its inventor Afáka Atumisi, was invented around 1910 to write the Ndyuka language of Suriname. The Ndyuka people trace their ancestry to communities of escaped South American slaves, and their language is a creole1 language with roots in both West African languages and in English. Although the grammatical structure of the language is more similar to other creole languages and to West African languages, you will find that many of the individual words are derived from English words. The following letter, probably written by Afáka himself in 1917, is one of the earliest surviving documents in this writing system. Oh my God, my Lord, I start with the words on the paper that you've given Afaka. But I'm deathly ill. How can I say it? I went to Paramaribo, Lands Hospital, two times. Because I have no money, they chased me away. They say I must first earn money before I go to the Hospital. Therefore I pray the Lord God that he will give me a hand with the medicine for my illness. But I will talk to Abena. He will bring this to the Priest of the Ndyuka. So as the Father",
+  "corpus": {
+    "sourceLabel": "A Script for the Ndyuka",
+    "targetLabel": "English / Gloss",
+    "entries": [
+      {
+        "id": "r-1",
+        "source": "YOUR NAME:",
+        "target": "REGISTRATION #:"
+      },
+      {
+        "id": "r-2",
+        "source": "YOUR NAME:",
+        "target": "REGISTRATION #:"
+      },
+      {
+        "id": "r-3",
+        "source": "a _____ kon tyali patili go na ndyuka",
+        "target": "ma mi de aga pe na ___________"
+      },
+      {
+        "id": "r-4",
+        "source": "A",
+        "target": "I"
+      },
+      {
+        "id": "r-5",
+        "source": "_____________ mi mu oloko moni fosi",
+        "target": "ke mi _________________"
+      },
+      {
+        "id": "r-6",
+        "source": "B",
+        "target": "J"
+      },
+      {
+        "id": "r-7",
+        "source": "a __________________",
+        "target": "eke fa patili taki a bun gi wi"
+      },
+      {
+        "id": "r-8",
+        "source": "__________________ na ati osu",
+        "target": "mi __________ na ini a ulotu"
+      },
+      {
+        "id": "r-9",
+        "source": "D",
+        "target": "K"
+      },
+      {
+        "id": "r-10",
+        "source": "fu a papila di yu be gi _____________",
+        "target": "oli ulotu"
+      },
+      {
+        "id": "r-11",
+        "source": "_________ bolo",
+        "target": "ma mi de aga __________________"
+      },
+      {
+        "id": "r-12",
+        "source": "F",
+        "target": "L"
+      },
+      {
+        "id": "r-13",
+        "source": "fa mi sa du",
+        "target": "mi masa"
+      },
+      {
+        "id": "r-14",
+        "source": "masa gadu fu ________________ ana",
+        "target": "di mi ná ____________________"
+      },
+      {
+        "id": "r-15",
+        "source": "G",
+        "target": "M"
+      },
+      {
+        "id": "r-16",
+        "source": "de yaki mi",
+        "target": "da na dati mi e begi"
+      },
+      {
+        "id": "r-17",
+        "source": "mi go na ____________ na lati ati oso",
+        "target": "_________ mi noso poli na ini"
+      },
+      {
+        "id": "r-18",
+        "source": "H",
+        "target": "N"
+      },
+      {
+        "id": "r-19",
+        "source": "da mi ná abi losutu ye",
+        "target": "____________________________"
+      },
+      {
+        "id": "r-20",
+        "source": "YOUR NAME:",
+        "target": "REGISTRATION #:"
+      },
+      {
+        "id": "r-21",
+        "source": "K2:",
+        "target": "Translate. What does each missing word or phrase mean in English?"
+      },
+      {
+        "id": "r-22",
+        "source": "C = _______________________________",
+        "target": "K = _______________________________"
+      },
+      {
+        "id": "r-23",
+        "source": "D = _______________________________",
+        "target": "L = _______________________________"
+      },
+      {
+        "id": "r-24",
+        "source": "E = _______________________________",
+        "target": "M = _______________________________"
+      },
+      {
+        "id": "r-25",
+        "source": "F = _______________________________",
+        "target": "N = _______________________________"
+      },
+      {
+        "id": "r-26",
+        "source": "G = _______________________________",
+        "target": "O = _______________________________"
+      },
+      {
+        "id": "r-27",
+        "source": "YOUR NAME:",
+        "target": "REGISTRATION #:"
+      }
+    ]
+  },
+  "tasks": [
+    {
+      "id": "t1",
+      "label": "1",
+      "prompt": "Solve the tasks in the Official Problem PDF and record your rules and translations here."
+    }
+  ],
+  "pdf_url": "https://olimpicos.net/files/naclo/NACLO_2011_2_Q11.pdf",
+  "solution_pdf_url": "https://olimpicos.net/files/naclo/NACLO_2011_2_S11.pdf"
+}

@@ -1,0 +1,210 @@
+{
+  "id": "naclo-2026-round-201-8-a-tale-of-three-scripts",
+  "title": "A Tale of Three Scripts",
+  "olympiad": "NACLO",
+  "year": 2026,
+  "language": "Albanian",
+  "type": "kibuzi",
+  "difficulty": "Intermediate",
+  "source_url": "https://olimpicos.net/naclo/#2026",
+  "round": "Problems",
+  "problem_number": "8",
+  "intro": "Albanian is a language spoken by around 7.5 million people, primarily in Albania and neighboring regions. The modern language is written in a standardized Latin‐based alphabet (using many of the same letters English does), but this was not always the case. Earlier writers used several different scripts, including scripts created for Alba‐ nian in the 18th century such as Elbasan, created for a single document known as the Elbasan Gospel Manuscript, and Todhri, invented by Albanian teacher Theodhor Haxhifilipi. Below are fifteen Albanian words. Each word appears exactly twice: once in the left column and once in the right column. The two instances of each word are in different scripts (Elbasan, Todhri, or the modern Albanian Latin script), and the columns are arranged in arbitrary order. H1. Write one capital letter (A–O) per box to match each Albanian word in the left column to its corresponding word in the right column: H3. Write the following words in the Elbasan script. Please write clearly! Use the dotted lines provided as a guide: the tops and/or bottoms of some symbols should touch the dotted line, and other symbols should have",
+  "corpus": {
+    "sourceLabel": "Albanian",
+    "targetLabel": "Translations (Scrambled)",
+    "sourceItems": [
+      {
+        "id": "s-1",
+        "text": "1. mbasi"
+      },
+      {
+        "id": "s-2",
+        "text": "2. 𐔁𐔟𐔚𐔀𐔠𐔇"
+      },
+      {
+        "id": "s-3",
+        "text": "3. njeriu"
+      },
+      {
+        "id": "s-4",
+        "text": "4. 𐔐𐔍𐔅𐔟𐔙"
+      },
+      {
+        "id": "s-5",
+        "text": "5. 𐗔𐗚𐗃𐗉𐗥𐗉"
+      },
+      {
+        "id": "s-6",
+        "text": "6. 𐗔𐗤𐗇𐗊𐗝"
+      },
+      {
+        "id": "s-7",
+        "text": "7. 𐗎𐗒𐗣𐗊"
+      },
+      {
+        "id": "s-8",
+        "text": "8. 𐔒𐔁𐔙𐔖𐔌𐔇𐔓"
+      },
+      {
+        "id": "s-9",
+        "text": "9. 𐗙𐗚𐗑𐗀"
+      },
+      {
+        "id": "s-10",
+        "text": "10. është"
+      },
+      {
+        "id": "s-11",
+        "text": "11. 𐗧𐗒𐗢𐗉𐗢"
+      },
+      {
+        "id": "s-12",
+        "text": "12. 𐗡𐗉𐗢𐗉𐗢"
+      },
+      {
+        "id": "s-13",
+        "text": "13. gëzojnë"
+      },
+      {
+        "id": "s-14",
+        "text": "14. kohën"
+      },
+      {
+        "id": "s-15",
+        "text": "15. përsa"
+      },
+      {
+        "id": "s-16",
+        "text": "H2. Write in the modern script: (a) 𐗎𐗒𐗇𐗉𐗢"
+      },
+      {
+        "id": "s-17",
+        "text": "(a)"
+      },
+      {
+        "id": "s-18",
+        "text": "(b)"
+      },
+      {
+        "id": "s-19",
+        "text": "(a)"
+      },
+      {
+        "id": "s-20",
+        "text": "(b)"
+      }
+    ],
+    "targetItems": [
+      {
+        "id": "t-1",
+        "label": "A",
+        "text": "A. njohja"
+      },
+      {
+        "id": "t-2",
+        "label": "B",
+        "text": "B. 𐔓𐔡𐔍𐔝𐔇𐔝"
+      },
+      {
+        "id": "t-3",
+        "label": "C",
+        "text": "C. lindur"
+      },
+      {
+        "id": "t-4",
+        "label": "D",
+        "text": "D. kundër"
+      },
+      {
+        "id": "t-5",
+        "label": "E",
+        "text": "E. shtetet"
+      },
+      {
+        "id": "t-6",
+        "label": "F",
+        "text": "F. 𐔕𐔇𐔙𐔍𐔟"
+      },
+      {
+        "id": "t-7",
+        "label": "G",
+        "text": "G. 𐔊𐔈𐔣𐔖𐔎𐔓𐔈"
+      },
+      {
+        "id": "t-8",
+        "label": "H",
+        "text": "H. 𐗃𐗁𐗒"
+      },
+      {
+        "id": "t-9",
+        "label": "I",
+        "text": "Ɪ. burrave"
+      },
+      {
+        "id": "t-10",
+        "label": "J",
+        "text": "J. 𐗃𐗝𐗚𐗐𐗉𐗘"
+      },
+      {
+        "id": "t-11",
+        "label": "K",
+        "text": "K. 𐗔𐗚𐗐𐗊𐗘"
+      },
+      {
+        "id": "t-12",
+        "label": "L",
+        "text": "L. gjithë"
+      },
+      {
+        "id": "t-13",
+        "label": "M",
+        "text": "M. 𐔏𐔖𐔒𐔁𐔇𐔠𐔇"
+      },
+      {
+        "id": "t-14",
+        "label": "N",
+        "text": "N. 𐗛𐗊𐗝𐗟𐗀"
+      },
+      {
+        "id": "t-15",
+        "label": "O",
+        "text": "O. 𐔈𐔜𐔝𐔈"
+      },
+      {
+        "id": "t-16",
+        "label": "P",
+        "text": "(b) 𐔀𐔚𐔍𐔎𐔓𐔈"
+      },
+      {
+        "id": "t-17",
+        "label": "Q",
+        "text": "kështu"
+      },
+      {
+        "id": "t-18",
+        "label": "R",
+        "text": "njerëzit"
+      },
+      {
+        "id": "t-19",
+        "label": "S",
+        "text": "gjatë"
+      },
+      {
+        "id": "t-20",
+        "label": "T",
+        "text": "nënshtrohet"
+      }
+    ]
+  },
+  "tasks": [
+    {
+      "id": "t1",
+      "label": "1",
+      "prompt": "Solve the tasks in the Official Problem PDF and record your rules and translations here."
+    }
+  ],
+  "pdf_url": "https://olimpicos.net/files/naclo/NACLO_2026_1_Q8.pdf",
+  "solution_pdf_url": "https://olimpicos.net/files/naclo/NACLO_2026_1_S8.pdf"
+}

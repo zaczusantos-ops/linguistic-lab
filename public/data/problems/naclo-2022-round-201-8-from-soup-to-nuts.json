@@ -1,0 +1,198 @@
+{
+  "id": "naclo-2022-round-201-8-from-soup-to-nuts",
+  "title": "From Soup to Nuts",
+  "olympiad": "NACLO",
+  "year": 2022,
+  "language": "Tseltal",
+  "type": "rosetta",
+  "difficulty": "Intermediate",
+  "source_url": "https://olimpicos.net/naclo/#2022",
+  "round": "Problems",
+  "problem_number": "8",
+  "intro": "Tseltal is a Mayan language spoken by about 590,000 people in the Mexican state of Chiapas. Below are some Tseltal sentences about what people ate, along with their loose English translations. Sg. and pl. are short for singular and plural. Note: A chicken comb is the crest on top of a chicken’s head. A gizzard is an organ that birds use for grinding up food. A tamale is a traditional Mesoamerican dish, made of dough that is steamed in a corn husk or banana leaf. An avocado is a fruit that has a large seed and green flesh with green to purple or black skin. As an avocado ripens, it becomes significantly softer; unlike other fruits, however, it does not become sweet. Panela is a block of unprocessed brown sugar. A tortilla is a thin, circular flatbread usually made from corn rather than wheat, as many other breads are. A radish is a crunchy vegetable with a sharp flavor often used in salads. Marrow is a fatty substance contained in bones, sometimes spread over bread or vegetables. Greens refers to green leafy vegetables that cook down into a mushy mass. H1. One of the foods above is an exception: the phrase(s) with this food do not follow the normal rules that",
+  "corpus": {
+    "sourceLabel": "Tseltal",
+    "targetLabel": "English / Gloss",
+    "entries": [
+      {
+        "id": "r-1",
+        "source": "Tseltal",
+        "target": "English"
+      },
+      {
+        "id": "r-2",
+        "source": "la jtiʔ te stsalub mute",
+        "target": "I ate the chicken comb."
+      },
+      {
+        "id": "r-3",
+        "source": "la jweʔ kaxlan waj",
+        "target": "I ate bread."
+      },
+      {
+        "id": "r-4",
+        "source": "la achik’ kaxlan waj ta kajpe",
+        "target": "You (sg.) ate bread soaked in coffee."
+      },
+      {
+        "id": "r-5",
+        "source": "la sloʔik chab",
+        "target": "They ate honey."
+      },
+      {
+        "id": "r-6",
+        "source": "la atiʔ ʔich",
+        "target": "You (sg.) ate chili peppers."
+      },
+      {
+        "id": "r-7",
+        "source": "la ak’ux kajan",
+        "target": "You (sg.) ate my corn."
+      },
+      {
+        "id": "r-8",
+        "source": "la jweʔtik jwajtik",
+        "target": "We ate our tortillas."
+      },
+      {
+        "id": "r-9",
+        "source": "la sk’ux chenek’",
+        "target": "She ate beans."
+      },
+      {
+        "id": "r-10",
+        "source": "la sloʔ manko",
+        "target": "She ate a ripe mango."
+      },
+      {
+        "id": "r-11",
+        "source": "la jk’ux te mankoe",
+        "target": "I ate the unripe mango."
+      },
+      {
+        "id": "r-12",
+        "source": "la sloʔik jloʔbaltik",
+        "target": "They ate our bananas."
+      },
+      {
+        "id": "r-13",
+        "source": "la atiʔ te xchaʔ mute",
+        "target": "You (sg.) ate the chicken gizzard."
+      },
+      {
+        "id": "r-14",
+        "source": "la ak’ux kalwanextik",
+        "target": "You (sg.) ate our radishes."
+      },
+      {
+        "id": "r-15",
+        "source": "la sweʔik te pats’e",
+        "target": "They ate the tamales."
+      },
+      {
+        "id": "r-16",
+        "source": "la sk’ux yaskal",
+        "target": "She ate her panela chunks."
+      },
+      {
+        "id": "r-17",
+        "source": "la jchik’tik yaʔlel tiʔbal",
+        "target": "We ate meat soup."
+      },
+      {
+        "id": "r-18",
+        "source": "la jk’uxtik awajanik",
+        "target": "We ate your (pl.) corn."
+      },
+      {
+        "id": "r-19",
+        "source": "la aweʔ te waje",
+        "target": "You (sg.) ate the tortillas."
+      },
+      {
+        "id": "r-20",
+        "source": "la sk’ux bok",
+        "target": "She ate raw greens."
+      },
+      {
+        "id": "r-21",
+        "source": "la jtiʔ awich",
+        "target": "I ate your (sg.) chili peppers."
+      },
+      {
+        "id": "r-22",
+        "source": "la jloʔ te ʔone",
+        "target": "I ate the avocados."
+      },
+      {
+        "id": "r-23",
+        "source": "la stiʔik te yoʔtan mute",
+        "target": "They ate the chicken heart."
+      },
+      {
+        "id": "r-24",
+        "source": "la sloʔ yonik",
+        "target": "She ate their avocados."
+      },
+      {
+        "id": "r-25",
+        "source": "la aloʔ achab",
+        "target": "You (sg.) ate your (sg.) honey."
+      },
+      {
+        "id": "r-26",
+        "source": "la stiʔ sejkub wakax",
+        "target": "She ate cow liver."
+      },
+      {
+        "id": "r-27",
+        "source": "la sk’ux sp’olik",
+        "target": "She ate their popcorn."
+      },
+      {
+        "id": "r-28",
+        "source": "a.",
+        "target": "We ate the peanuts."
+      },
+      {
+        "id": "r-29",
+        "source": "b.",
+        "target": "You (pl.) ate cow stomach."
+      },
+      {
+        "id": "r-30",
+        "source": "c.",
+        "target": "They ate meat."
+      },
+      {
+        "id": "r-31",
+        "source": "d.",
+        "target": "You (sg.) ate your (pl.) avocados."
+      },
+      {
+        "id": "r-32",
+        "source": "e.",
+        "target": "I ate my honey."
+      },
+      {
+        "id": "r-33",
+        "source": "f.",
+        "target": "She ate cooked greens."
+      },
+      {
+        "id": "r-34",
+        "source": "g.",
+        "target": "She ate bean soup."
+      }
+    ]
+  },
+  "tasks": [
+    {
+      "id": "t1",
+      "label": "1",
+      "prompt": "Solve the tasks in the Official Problem PDF and record your rules and translations here."
+    }
+  ],
+  "pdf_url": "https://olimpicos.net/files/naclo/NACLO_2022_1_Q8.pdf",
+  "solution_pdf_url": "https://olimpicos.net/files/naclo/NACLO_2022_1_S8.pdf"
+}

@@ -1,0 +1,68 @@
+{
+  "id": "naclo-2014-round-202-15-ccg",
+  "title": "Ccg",
+  "olympiad": "NACLO",
+  "year": 2014,
+  "language": "Ccg",
+  "type": "rosetta",
+  "difficulty": "Intermediate",
+  "source_url": "https://olimpicos.net/naclo/#2014",
+  "round": "Problems",
+  "problem_number": "15",
+  "intro": "One way for computers to understand language is by forming a structure that represents the relationships between words using a technique called Combinatorial Categorial Grammar (CCG). Computer scientists and linguists can use CCG to parse sentences (that is, try to figure out their structure) and then extract meaning from the structure. As the name suggests, Combinatorial Categorial Grammar parses sentences by combining categories. Each word in a sentence is assigned a particular category; note that / and \\ are two different symbols: These categories are then combined in systematic ways. We will not explain how, but we will give you two successful parses… I                sleep                        I             enjoy             books NP               S \\ NP                       NP          (S \\ NP) / NP         NP S ...and four unsuccessful parses…",
+  "corpus": {
+    "sourceLabel": "Ccg",
+    "targetLabel": "English / Gloss",
+    "entries": [
+      {
+        "id": "r-1",
+        "source": "YOUR NAME:",
+        "target": "REGISTRATION #"
+      },
+      {
+        "id": "r-2",
+        "source": "I",
+        "target": "NP"
+      },
+      {
+        "id": "r-3",
+        "source": "books",
+        "target": "NP"
+      },
+      {
+        "id": "r-4",
+        "source": "sleep",
+        "target": "S \\ NP"
+      },
+      {
+        "id": "r-5",
+        "source": "enjoy",
+        "target": "(S \\ NP) / NP"
+      },
+      {
+        "id": "r-6",
+        "source": "S",
+        "target": "S \\ NP"
+      },
+      {
+        "id": "r-7",
+        "source": "S \\ NP",
+        "target": "S"
+      },
+      {
+        "id": "r-8",
+        "source": "YOUR NAME:",
+        "target": "REGISTRATION #"
+      }
+    ]
+  },
+  "tasks": [
+    {
+      "id": "t1",
+      "label": "1",
+      "prompt": "Solve the tasks in the Official Problem PDF and record your rules and translations here."
+    }
+  ],
+  "pdf_url": "https://olimpicos.net/files/naclo/NACLO_2014_2_Q15.pdf",
+  "solution_pdf_url": "https://olimpicos.net/files/naclo/NACLO_2014_2_S15.pdf"
+}

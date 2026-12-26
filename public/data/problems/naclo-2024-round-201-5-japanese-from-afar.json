@@ -1,0 +1,233 @@
+{
+  "id": "naclo-2024-round-201-5-japanese-from-afar",
+  "title": "Japanese From Afar",
+  "olympiad": "NACLO",
+  "year": 2024,
+  "language": "Japanese From Afar",
+  "type": "rosetta",
+  "difficulty": "Intermediate",
+  "source_url": "https://olimpicos.net/naclo/#2024",
+  "round": "Problems",
+  "problem_number": "5",
+  "intro": "English, children often overgeneralize by producing words such as thinked or bringed.\n\nMake sure you record your answers in your Answer Sheets!\n\nFlag semaphore is a technique that uses flags to communicate, best known for enabling sailors to talk across long distances. Below are several Japanese words written in three different ways: in a standard Japanese script called katakana, in the Latin script (the same set of letters that are used to write English), and in the Japanese version of flag semaphore. Definitions are also provided, but they are not needed to solve the problem. Knowledge of Japanese is also not needed. that aitsu person",
+  "corpus": {
+    "sourceLabel": "Japanese From Afar",
+    "targetLabel": "English / Gloss",
+    "entries": [
+      {
+        "id": "r-1",
+        "source": "Katakana",
+        "target": "Latin Script"
+      },
+      {
+        "id": "r-2",
+        "source": "Japanese Flag Semaphore",
+        "target": "Definition"
+      },
+      {
+        "id": "r-3",
+        "source": "nomi",
+        "target": "flea"
+      },
+      {
+        "id": "r-4",
+        "source": "afurika",
+        "target": "Africa"
+      },
+      {
+        "id": "r-5",
+        "source": "komoro",
+        "target": "Comoros"
+      },
+      {
+        "id": "r-6",
+        "source": "naomi",
+        "target": "Naomi"
+      },
+      {
+        "id": "r-7",
+        "source": "A.",
+        "target": "B."
+      },
+      {
+        "id": "r-8",
+        "source": "C.",
+        "target": "D."
+      },
+      {
+        "id": "r-9",
+        "source": "E.",
+        "target": "F."
+      },
+      {
+        "id": "r-10",
+        "source": "G.",
+        "target": "H."
+      },
+      {
+        "id": "r-11",
+        "source": "Root Forms",
+        "target": "Progressive Forms"
+      },
+      {
+        "id": "r-12",
+        "source": "keman",
+        "target": "to eat"
+      },
+      {
+        "id": "r-13",
+        "source": "kemakan",
+        "target": "eating"
+      },
+      {
+        "id": "r-14",
+        "source": "ivu",
+        "target": "to talk"
+      },
+      {
+        "id": "r-15",
+        "source": "ivuivu",
+        "target": "talking"
+      },
+      {
+        "id": "r-16",
+        "source": "kivata",
+        "target": "to ask"
+      },
+      {
+        "id": "r-17",
+        "source": "kivatavata",
+        "target": "asking"
+      },
+      {
+        "id": "r-18",
+        "source": "lemumay",
+        "target": "to hit"
+      },
+      {
+        "id": "r-19",
+        "source": "lemumalumay",
+        "target": "hitting"
+      },
+      {
+        "id": "r-20",
+        "source": "temekel",
+        "target": "to drink"
+      },
+      {
+        "id": "r-21",
+        "source": "temeketekel",
+        "target": "drinking"
+      },
+      {
+        "id": "r-22",
+        "source": "kalidjikidj",
+        "target": "to flash"
+      },
+      {
+        "id": "r-23",
+        "source": "kalidjikidjikidj",
+        "target": "flashing"
+      },
+      {
+        "id": "r-24",
+        "source": "paderua",
+        "target": "to hiccup"
+      },
+      {
+        "id": "r-25",
+        "source": "paderuarua",
+        "target": "hiccupping"
+      },
+      {
+        "id": "r-26",
+        "source": "semutjiray",
+        "target": "to spit"
+      },
+      {
+        "id": "r-27",
+        "source": "semutjiratjiray",
+        "target": "spitting"
+      },
+      {
+        "id": "r-28",
+        "source": "kemesa",
+        "target": "to cook"
+      },
+      {
+        "id": "r-29",
+        "source": "kemesakesa",
+        "target": "cooking"
+      },
+      {
+        "id": "r-30",
+        "source": "temulu",
+        "target": "to teach"
+      },
+      {
+        "id": "r-31",
+        "source": "(a)",
+        "target": "teaching"
+      },
+      {
+        "id": "r-32",
+        "source": "djemavac",
+        "target": "to walk"
+      },
+      {
+        "id": "r-33",
+        "source": "(b)",
+        "target": "walking"
+      },
+      {
+        "id": "r-34",
+        "source": "lemenguaq",
+        "target": "to fix"
+      },
+      {
+        "id": "r-35",
+        "source": "(c)",
+        "target": "fixing"
+      },
+      {
+        "id": "r-36",
+        "source": "mikerekel",
+        "target": "to shake"
+      },
+      {
+        "id": "r-37",
+        "source": "(d)",
+        "target": "shaking"
+      },
+      {
+        "id": "r-38",
+        "source": "takalava",
+        "target": "to wait"
+      },
+      {
+        "id": "r-39",
+        "source": "(e)",
+        "target": "waiting"
+      },
+      {
+        "id": "r-40",
+        "source": "masasevalit",
+        "target": "to take a turn"
+      },
+      {
+        "id": "r-41",
+        "source": "(f)",
+        "target": "taking turns"
+      }
+    ]
+  },
+  "tasks": [
+    {
+      "id": "t1",
+      "label": "1",
+      "prompt": "Solve the tasks in the Official Problem PDF and record your rules and translations here."
+    }
+  ],
+  "pdf_url": "https://olimpicos.net/files/naclo/NACLO_2024_1_Q1-8.pdf",
+  "solution_pdf_url": "https://olimpicos.net/files/naclo/NACLO_2024_1_S1-8.pdf"
+}

@@ -9,7 +9,7 @@ from datetime import datetime, timezone
 from pathlib import Path
 from typing import Any
 
-VALID_OLYMPIADS = {"UKLO", "NACLO", "IOL", "APLO", "OnLing", "HKLO", "OBL"}
+VALID_OLYMPIADS = {"UKLO", "NACLO", "IOL", "APLO", "OnLing", "HKLO", "PLO", "OBL"}
 VALID_TYPES = {"rosetta", "kibuzi", "numerals", "phonology"}
 VALID_DIFFICULTIES = {"Foundation", "Intermediate", "Advanced", "Olympiad"}
 
@@ -38,6 +38,7 @@ def normalize_olympiad(raw: str | None, fallback: str = "UKLO") -> str:
         "aplo": "APLO",
         "onling": "OnLing",
         "hklo": "HKLO",
+        "plo": "PLO",
         "obl": "OBL",
     }
     for key, canonical in mapping.items():
@@ -155,7 +156,7 @@ def write_problem_and_update_catalog(
     if matched_idx is not None and not overwrite:
         return ("skipped_duplicate", target_path)
 
-    catalog_entry = {
+    catalog_entry: dict[str, Any] = {
         "id": problem["id"],
         "title": problem["title"],
         "olympiad": problem["olympiad"],
@@ -166,6 +167,9 @@ def write_problem_and_update_catalog(
         "source_url": problem.get("source_url", ""),
         "path": f"data/problems/{problem['id']}.json",
     }
+    for opt_key in ("round", "problem_number", "pdf_url", "solution_pdf_url"):
+        if problem.get(opt_key):
+            catalog_entry[opt_key] = problem[opt_key]
 
     action = "updated" if matched_idx is not None else "created"
 

@@ -1,0 +1,183 @@
+{
+  "id": "iol-2019-2-yurok",
+  "title": "Yurok",
+  "olympiad": "IOL",
+  "year": 2019,
+  "language": "Yurok",
+  "type": "rosetta",
+  "difficulty": "Olympiad",
+  "source_url": "https://olimpicos.net/iol/#2019",
+  "round": "Individual Contest",
+  "problem_number": "2",
+  "intro": "Problem 2 (20 points). Here are some word combinations in Yurok and their English translations in arbitrary order:",
+  "corpus": {
+    "sourceLabel": "Yurok",
+    "targetLabel": "English / Gloss",
+    "entries": [
+      {
+        "id": "r-1",
+        "source": "1. muencherh rohkuen",
+        "target": "A. brown dog"
+      },
+      {
+        "id": "r-2",
+        "source": "2. perkeryerh holeehl ʼwernerh",
+        "target": "B. black shoe"
+      },
+      {
+        "id": "r-3",
+        "source": "3. muencherh nerhpery",
+        "target": "C. black bear"
+      },
+      {
+        "id": "r-4",
+        "source": "4. sʼerkterʼery chʼeeshah",
+        "target": "D. white berry"
+      },
+      {
+        "id": "r-5",
+        "source": "5. muencharʼ pyaapʼ",
+        "target": "E. brown shoe"
+      },
+      {
+        "id": "r-6",
+        "source": "6. pekoyarʼ tepoo",
+        "target": "F. white dog"
+      },
+      {
+        "id": "r-7",
+        "source": "7. luuehlsonʼ nerhpery",
+        "target": "G. white ball"
+      },
+      {
+        "id": "r-8",
+        "source": "8. muenchey cheekʼwar",
+        "target": "H. white manzanita bush"
+      },
+      {
+        "id": "r-9",
+        "source": "9. muenterʼery chʼeeshah",
+        "target": "I. white chair"
+      },
+      {
+        "id": "r-10",
+        "source": "10. lerʼergery cherʼery",
+        "target": "J. orange bear"
+      },
+      {
+        "id": "r-11",
+        "source": "11. ʼerrwerhsonʼ slekwoh",
+        "target": "K. red tree"
+      },
+      {
+        "id": "r-12",
+        "source": "12. muenterʼery puuek",
+        "target": "L. grass-green shirt"
+      },
+      {
+        "id": "r-13",
+        "source": "13. loʼogey slekwoh",
+        "target": "M. red hazelnut"
+      },
+      {
+        "id": "r-14",
+        "source": "14. sʼoktoy noʼoy",
+        "target": "N. purple berry"
+      },
+      {
+        "id": "r-15",
+        "source": "15. ʼwerʼerrgerchsonʼ cherʼery",
+        "target": "O. black shirt"
+      },
+      {
+        "id": "r-16",
+        "source": "16. loʼogey noʼoy",
+        "target": "P. white deer"
+      },
+      {
+        "id": "r-17",
+        "source": "17. tegeeʼn nerhpery",
+        "target": "Q. blue ball"
+      },
+      {
+        "id": "r-18",
+        "source": "18. skoyon rohkuen",
+        "target": "R. yellow berry"
+      }
+    ]
+  },
+  "tasks": [
+    {
+      "id": "t1",
+      "label": "a",
+      "prompt": "Determine the correct correspondences."
+    },
+    {
+      "id": "t2",
+      "label": "b",
+      "prompt": "Determine the correct correspondences:"
+    },
+    {
+      "id": "t3",
+      "label": "19",
+      "prompt": "muencherhl                                   S. canary"
+    },
+    {
+      "id": "t4",
+      "label": "20",
+      "prompt": "ʼwerʼerrgerch                                T. coﬀee bean"
+    },
+    {
+      "id": "t5",
+      "label": "21",
+      "prompt": "luuehl                                       U. blood"
+    },
+    {
+      "id": "t6",
+      "label": "22",
+      "prompt": "lerʼergerh                                   V. milk"
+    },
+    {
+      "id": "t7",
+      "label": "23",
+      "prompt": "pekoyek                                      W. alder tree"
+    },
+    {
+      "id": "t8",
+      "label": "24",
+      "prompt": "skoyon                                       X. wild iris"
+    },
+    {
+      "id": "t9",
+      "label": "25",
+      "prompt": "tegeeʼn                                      Y. sky"
+    },
+    {
+      "id": "t10",
+      "label": "c",
+      "prompt": "Translate into English:                      (d) Translate into Yurok:"
+    },
+    {
+      "id": "t11",
+      "label": "26",
+      "prompt": "ʼerrwerh                                     30. purple deer"
+    },
+    {
+      "id": "t12",
+      "label": "27",
+      "prompt": "lerʼergerh rohkuen                           31. white shoe"
+    },
+    {
+      "id": "t13",
+      "label": "28",
+      "prompt": "perkeryerʼery chʼeeshah                      32. yellow ball"
+    },
+    {
+      "id": "t14",
+      "label": "29",
+      "prompt": "pyerrpʼtʼery chʼeeshah                       33. black tree (!) No additional explanation besides the answers is required, nor will be marked. △ !     Yurok belongs to the Algic family. It is spoken by 20–100 people in Northwestern Cali- fornia. ch, hl, sh, y, ʼ are consonants. ee, er, err, ue, uue are vowels. The bark from alder trees is sometimes used to make orange dye. Manzanita is a small tree or bush with reddish-brown bark found in Western North America. The wild iris is a"
+    }
+  ],
+  "pdf_url": "https://olimpicos.net/files/iol/IOL_2019_Q1-5.pdf",
+  "solution_pdf_url": "https://olimpicos.net/files/iol/IOL_2019_S1-5.pdf"
+}

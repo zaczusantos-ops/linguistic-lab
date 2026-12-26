@@ -1,0 +1,130 @@
+{
+  "id": "naclo-2025-round-202-10-nganasan-idol",
+  "title": "Nganasan Idol",
+  "olympiad": "NACLO",
+  "year": 2025,
+  "language": "Nganasan",
+  "type": "phonology",
+  "difficulty": "Intermediate",
+  "source_url": "https://olimpicos.net/naclo/#2025",
+  "round": "Problems",
+  "problem_number": "10",
+  "intro": "Nganasan is a Uralic language spoken by the Nganasan people. Traditionally they have been the northernmost people in Eurasia, living in the Taimyr Peninsula in Russia. Today approximately 470 Nganasan people live there, about 50 of whom speak the language. Below are some Nganasan words written in a phonetic transcription, with their English translations given in alphabetical order. Note that ð = th as in this, d' ≈ j as in judge, j = y as in yes; č, ń, ŋ, and ʔ are consonants; ə, ü, and ɨ are vowels. Traditional Nganasan mythology includes several ŋuəʔ or gods, such as bəndubtuə ŋuə and ńilɨtɨə ŋuə. The Nganasan people made small wooden idols (religious statues), some of which would be kept in family homes, and offered them gifts to help please the gods. J1. Determine the correct correspondences. Write one letter (A-P) per box: J2. Translate into English: J3. Translate into Nganasan: J4. Suggest a Nganasan translation of the phrase forest fire:",
+  "corpus": {
+    "formALabel": "Form A",
+    "formBLabel": "Form B",
+    "entries": [
+      {
+        "id": "p-1",
+        "formA": "bad'ačimi",
+        "formB": "A.",
+        "gloss": "airplane"
+      },
+      {
+        "id": "p-2",
+        "formA": "bad'aʔbəbə",
+        "formB": "B.",
+        "gloss": "boat"
+      },
+      {
+        "id": "p-3",
+        "formA": "čimiʔ",
+        "formB": "C.",
+        "gloss": "branches"
+      },
+      {
+        "id": "p-4",
+        "formA": "d'üðübad'aʔ",
+        "formB": "D.",
+        "gloss": "churches"
+      },
+      {
+        "id": "p-5",
+        "formA": "d'üəbəbə",
+        "formB": "E.",
+        "gloss": "earring"
+      },
+      {
+        "id": "p-6",
+        "formA": "d'ütü",
+        "formB": "F.",
+        "gloss": "fire"
+      },
+      {
+        "id": "p-7",
+        "formA": "huaad'ütüʔ",
+        "formB": "G.",
+        "gloss": "gunpowder sack"
+      },
+      {
+        "id": "p-8",
+        "formA": "kojkəʔ",
+        "formB": "H.",
+        "gloss": "hand"
+      },
+      {
+        "id": "p-9",
+        "formA": "kojküʔmaðəʔ",
+        "formB": "I.",
+        "gloss": "hook"
+      },
+      {
+        "id": "p-10",
+        "formA": "koubasa",
+        "formB": "J.",
+        "gloss": "idols"
+      },
+      {
+        "id": "p-11",
+        "formA": "maðəʔ",
+        "formB": "K.",
+        "gloss": "purse"
+      },
+      {
+        "id": "p-12",
+        "formA": "ŋənduj",
+        "formB": "L.",
+        "gloss": "rings (for your fingers)"
+      },
+      {
+        "id": "p-13",
+        "formA": "təiriəŋənduj",
+        "formB": "M.",
+        "gloss": "steamboats"
+      },
+      {
+        "id": "p-14",
+        "formA": "tuj",
+        "formB": "N.",
+        "gloss": "teeth"
+      },
+      {
+        "id": "p-15",
+        "formA": "tuubitiðəʔ",
+        "formB": "O.",
+        "gloss": "tents"
+      },
+      {
+        "id": "p-16",
+        "formA": "tuuŋəntuʔ",
+        "formB": "P.",
+        "gloss": "weapons"
+      },
+      {
+        "id": "p-17",
+        "formA": "17. bəbəʔ",
+        "formB": "18. kojkə",
+        "gloss": "19. kouʔ"
+      }
+    ]
+  },
+  "tasks": [
+    {
+      "id": "t1",
+      "label": "1",
+      "prompt": "Solve the tasks in the Official Problem PDF and record your rules and translations here."
+    }
+  ],
+  "pdf_url": "https://olimpicos.net/files/naclo/NACLO_2025_2_Q10.pdf",
+  "solution_pdf_url": "https://olimpicos.net/files/naclo/NACLO_2025_2_S10.pdf"
+}

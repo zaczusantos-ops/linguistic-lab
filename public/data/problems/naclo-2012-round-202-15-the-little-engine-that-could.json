@@ -1,0 +1,76 @@
+{
+  "id": "naclo-2012-round-202-15-the-little-engine-that-could",
+  "title": "The Little Engine that Could...Read",
+  "olympiad": "NACLO",
+  "year": 2012,
+  "language": "Linguistics Problem",
+  "type": "phonology",
+  "difficulty": "Intermediate",
+  "source_url": "https://olimpicos.net/naclo/#2012",
+  "round": "Problems",
+  "problem_number": "15",
+  "intro": "(5 points) O.The Little Engine that Could… Read (1/3) Professor Monotone’s “Astounding Linguistic Knowledge Engine for Making Inferences” (ALKEMI), when giv- en a list of true statements, can deduce further true statements from it. For example, if it knows that “Professor Monotone can read Russian”, it can deduce that “Professor Monotone can read”. We represent this as: Professor Monotone can read Russian Professor Monotone can read. This means that whenever the first statement is true, the second has to be true, too; there’s no way for the first to be true while the second is false. We call this a legitimate inference. The Professor’s machine can go through statements and, by making particular sorts of changes, generate fur- ther statements that follow from them. However, it’s not as easy as replacing “can read Russian” with “can",
+  "corpus": {
+    "formALabel": "Form A",
+    "formBLabel": "Form B",
+    "entries": [
+      {
+        "id": "p-1",
+        "formA": "Quantifier",
+        "formB": "Side",
+        "gloss": "Direction"
+      },
+      {
+        "id": "p-2",
+        "formA": "Quantifier",
+        "formB": "Side",
+        "gloss": "Direction"
+      },
+      {
+        "id": "p-3",
+        "formA": "G",
+        "formB": "At least three",
+        "gloss": "Left"
+      },
+      {
+        "id": "p-4",
+        "formA": "H",
+        "formB": "At least three",
+        "gloss": "Right"
+      },
+      {
+        "id": "p-5",
+        "formA": "I",
+        "formB": "At most three",
+        "gloss": "Left"
+      },
+      {
+        "id": "p-6",
+        "formA": "J",
+        "formB": "At most three",
+        "gloss": "Right"
+      },
+      {
+        "id": "p-7",
+        "formA": "K",
+        "formB": "Not all",
+        "gloss": "Left"
+      },
+      {
+        "id": "p-8",
+        "formA": "L",
+        "formB": "Not all",
+        "gloss": "Right"
+      }
+    ]
+  },
+  "tasks": [
+    {
+      "id": "t1",
+      "label": "1",
+      "prompt": "Solve the tasks in the Official Problem PDF and record your rules and translations here."
+    }
+  ],
+  "pdf_url": "https://olimpicos.net/files/naclo/NACLO_2012_2_Q15.pdf",
+  "solution_pdf_url": "https://olimpicos.net/files/naclo/NACLO_2012_2_S15.pdf"
+}

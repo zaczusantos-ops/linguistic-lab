@@ -1,0 +1,253 @@
+{
+  "id": "naclo-2018-round-201-7-by-the-same-token",
+  "title": "By the Same Token",
+  "olympiad": "NACLO",
+  "year": 2018,
+  "language": "By the Same Token",
+  "type": "rosetta",
+  "difficulty": "Intermediate",
+  "source_url": "https://olimpicos.net/naclo/#2018",
+  "round": "Problems",
+  "problem_number": "7",
+  "intro": "While sifting through some old papers in a computer science department, you come across a table of words and numbers. At first glance, it seemed as if these numbers were behaving completely...unpredictably. Here is what the table looked like: G1. Fill in possible values for the missing cells. For (e), (g), (h), (i), (j), and (k), you will receive more points for answers that are real English words than for ones that are not. g. h. i. j. k. G2. You find one more mysterious table amongst the papers. This table shows some words in Shilha, a Berber language spoken in Morocco that is also known as Tasusiyt, along with information about their types, tokens,",
+  "corpus": {
+    "sourceLabel": "By the Same Token",
+    "targetLabel": "English / Gloss",
+    "entries": [
+      {
+        "id": "r-1",
+        "source": "a.",
+        "target": "b."
+      },
+      {
+        "id": "r-2",
+        "source": "c.",
+        "target": "d."
+      },
+      {
+        "id": "r-3",
+        "source": "e.",
+        "target": "f."
+      },
+      {
+        "id": "r-4",
+        "source": "Shilha word [CORRUPTED]",
+        "target": "English translation"
+      },
+      {
+        "id": "r-5",
+        "source": "Shilha word",
+        "target": "Shilha word"
+      },
+      {
+        "id": "r-6",
+        "source": "LSFAFUALUSA",
+        "target": "5"
+      },
+      {
+        "id": "r-7",
+        "source": "6",
+        "target": "male chicken"
+      },
+      {
+        "id": "r-8",
+        "source": "ZPSIAFLULRUQSNTFS",
+        "target": "6"
+      },
+      {
+        "id": "r-9",
+        "source": "7",
+        "target": "male chickens"
+      },
+      {
+        "id": "r-10",
+        "source": "QZPTLSALFUALRUSTFS",
+        "target": "6"
+      },
+      {
+        "id": "r-11",
+        "source": "8",
+        "target": "female chicken"
+      },
+      {
+        "id": "r-12",
+        "source": "QZPSTAILFLUSLQRUSINTFS",
+        "target": "7"
+      },
+      {
+        "id": "r-13",
+        "source": "9",
+        "target": "female chickens"
+      },
+      {
+        "id": "r-14",
+        "source": "AAAATTBBBBIRRRRRR",
+        "target": "5"
+      },
+      {
+        "id": "r-15",
+        "source": "5",
+        "target": "male pigeon"
+      },
+      {
+        "id": "r-16",
+        "source": "IIITBIIRINIII",
+        "target": "5"
+      },
+      {
+        "id": "r-17",
+        "source": "6",
+        "target": "male pigeons"
+      },
+      {
+        "id": "r-18",
+        "source": "TATBIRT",
+        "target": "5"
+      },
+      {
+        "id": "r-19",
+        "source": "7",
+        "target": "female pigeon"
+      },
+      {
+        "id": "r-20",
+        "source": "IITITBIRINI",
+        "target": "5"
+      },
+      {
+        "id": "r-21",
+        "source": "8",
+        "target": "female pigeons"
+      },
+      {
+        "id": "r-22",
+        "source": "AMFGUQNARS",
+        "target": "5"
+      },
+      {
+        "id": "r-23",
+        "source": "6",
+        "target": "ox (male bovine)"
+      },
+      {
+        "id": "r-24",
+        "source": "IFUNASN",
+        "target": "6"
+      },
+      {
+        "id": "r-25",
+        "source": "7",
+        "target": "oxen (male bovines)"
+      },
+      {
+        "id": "r-26",
+        "source": "ZSPTACFHUXNAVSTLQF",
+        "target": "6"
+      },
+      {
+        "id": "r-27",
+        "source": "8",
+        "target": "cow (female bovine)"
+      },
+      {
+        "id": "r-28",
+        "source": "TIFUNASIN",
+        "target": "7"
+      },
+      {
+        "id": "r-29",
+        "source": "9",
+        "target": "cows (female bovines)"
+      },
+      {
+        "id": "r-30",
+        "source": "ASHLHIY",
+        "target": "6"
+      },
+      {
+        "id": "r-31",
+        "source": "7",
+        "target": "male speaker of Shilha"
+      },
+      {
+        "id": "r-32",
+        "source": "ISHLATRHIYN",
+        "target": "6"
+      },
+      {
+        "id": "r-33",
+        "source": "8",
+        "target": "male speakers of Shilha"
+      },
+      {
+        "id": "r-34",
+        "source": "TASHLHIYT",
+        "target": "7"
+      },
+      {
+        "id": "r-35",
+        "source": "9",
+        "target": "female speaker of Shilha"
+      },
+      {
+        "id": "r-36",
+        "source": "TISHLHIYIN",
+        "target": "7"
+      },
+      {
+        "id": "r-37",
+        "source": "10",
+        "target": "female speakers of Shilha"
+      },
+      {
+        "id": "r-38",
+        "source": "QPZFIATPNDTNRTLNARTRTNR",
+        "target": "3"
+      },
+      {
+        "id": "r-39",
+        "source": "5",
+        "target": "mountain (masculine)"
+      },
+      {
+        "id": "r-40",
+        "source": "QZPIBXDZWRPLANTSRLYXNFS",
+        "target": "5"
+      },
+      {
+        "id": "r-41",
+        "source": "6",
+        "target": "mountains (masculine)"
+      },
+      {
+        "id": "r-42",
+        "source": "QPZNTIIAIPNDNILRANRNITNFS",
+        "target": "4"
+      },
+      {
+        "id": "r-43",
+        "source": "7",
+        "target": "mountain (feminine)1"
+      },
+      {
+        "id": "r-44",
+        "source": "QPZTFMITPDNMRLTANFRSHILYNV",
+        "target": "6"
+      },
+      {
+        "id": "r-45",
+        "source": "8",
+        "target": "mountains (feminine)"
+      }
+    ]
+  },
+  "tasks": [
+    {
+      "id": "t1",
+      "label": "1",
+      "prompt": "Solve the tasks in the Official Problem PDF and record your rules and translations here."
+    }
+  ],
+  "pdf_url": "https://olimpicos.net/files/naclo/NACLO_2018_1_Q7.pdf",
+  "solution_pdf_url": "https://olimpicos.net/files/naclo/NACLO_2018_1_S7.pdf"
+}

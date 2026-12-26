@@ -1,0 +1,128 @@
+{
+  "id": "naclo-2014-round-202-13-come-to-istanbul",
+  "title": "Come to Istanbul",
+  "olympiad": "NACLO",
+  "year": 2014,
+  "language": "Turkish",
+  "type": "rosetta",
+  "difficulty": "Intermediate",
+  "source_url": "https://olimpicos.net/naclo/#2014",
+  "round": "Problems",
+  "problem_number": "13",
+  "intro": "Turkish is spoken by about 63 million people, of whom most live in Turkey but about 100,000 live in the UK. It is a non-Indo-European language, so it is unrelated to English but related to languages of Central Asia such as Azeri and Uzbek. Turkish words are built up by adding one or more endings to a root word; the vowels in most word endings vary depending on the vowels in the root word (\"vowel harmony\"), as you will see in the following examples. Here are some sentences in Turkish, with their English translations. Note:  The Turkish letters \"ş\", \"ç\" and \"ı\" are pronounced like English \"sh\", \"ch\" and the \"a\" in \"above\".  The letters i and ı represent different vowels.  The letter \"ğ\" is usually silent (like the \"gh\" in \"although\").  Square brackets [ ] enclose English words that are not directly translated. Babam \"Merhaba! Gel, arkadaşımız ol\", diyor My father says \"Hello! Come [and] be our friend\". M1. How would you translate the following into English?",
+  "corpus": {
+    "sourceLabel": "Turkish",
+    "targetLabel": "English / Gloss",
+    "entries": [
+      {
+        "id": "r-1",
+        "source": "YOUR NAME:",
+        "target": "REGISTRATION #"
+      },
+      {
+        "id": "r-2",
+        "source": "Arkadaşlarım şehirde mutlu",
+        "target": "My friends [are] happy in [the] city."
+      },
+      {
+        "id": "r-3",
+        "source": "Baban İstanbul'u seviyor mu?",
+        "target": "Does your father like Istanbul?"
+      },
+      {
+        "id": "r-4",
+        "source": "Fakirler Van'dan İstanbul'a gelmek istiyor",
+        "target": "Poor [people] want to come from [the city of] Van to Istanbul."
+      },
+      {
+        "id": "r-5",
+        "source": "İstanbul en büyük şehir",
+        "target": "Istanbul [is the] biggest city."
+      },
+      {
+        "id": "r-6",
+        "source": "Eve geliyorlar",
+        "target": "They come home."
+      },
+      {
+        "id": "r-7",
+        "source": "Evimizde büyük pencereler var",
+        "target": "There are big windows in our house."
+      },
+      {
+        "id": "r-8",
+        "source": "Pencereden atlıyoruz",
+        "target": "We jump from [the] window."
+      },
+      {
+        "id": "r-9",
+        "source": "Ev almak mı istiyorsun?",
+        "target": "Do you want to buy [a] house?"
+      },
+      {
+        "id": "r-10",
+        "source": "A.",
+        "target": "Baban mutlu mu?"
+      },
+      {
+        "id": "r-11",
+        "source": "B.",
+        "target": "\"Şehrimize gel\" diyoruz."
+      },
+      {
+        "id": "r-12",
+        "source": "C.",
+        "target": "Arkadaşım doktor olmak istiyor."
+      },
+      {
+        "id": "r-13",
+        "source": "D.",
+        "target": "Fakir evimi seviyorlar mı?"
+      },
+      {
+        "id": "r-14",
+        "source": "E.",
+        "target": "İstanbul'dan mı geliyorsun?"
+      },
+      {
+        "id": "r-15",
+        "source": "A.",
+        "target": "Geldiğimde \"merhaba\" diyorlar."
+      },
+      {
+        "id": "r-16",
+        "source": "B.",
+        "target": "Baban geldiğimizden mutlu mu?"
+      },
+      {
+        "id": "r-17",
+        "source": "C.",
+        "target": "Fakir olduğunu diyorlar."
+      },
+      {
+        "id": "r-18",
+        "source": "D.",
+        "target": "Aldığın ev büyük mü?"
+      },
+      {
+        "id": "r-19",
+        "source": "E.",
+        "target": "En mutlu olduğum şehir, Van."
+      },
+      {
+        "id": "r-20",
+        "source": "F.",
+        "target": "Fakir olduğumuz halde mutluyuz."
+      }
+    ]
+  },
+  "tasks": [
+    {
+      "id": "t1",
+      "label": "1",
+      "prompt": "Solve the tasks in the Official Problem PDF and record your rules and translations here."
+    }
+  ],
+  "pdf_url": "https://olimpicos.net/files/naclo/NACLO_2014_2_Q13.pdf",
+  "solution_pdf_url": "https://olimpicos.net/files/naclo/NACLO_2014_2_S13.pdf"
+}

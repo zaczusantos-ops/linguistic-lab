@@ -1,0 +1,163 @@
+{
+  "id": "iol-2013-5-telepathy",
+  "title": "Telepathy",
+  "olympiad": "IOL",
+  "year": 2013,
+  "language": "Telepathy",
+  "type": "rosetta",
+  "difficulty": "Olympiad",
+  "source_url": "https://olimpicos.net/iol/#2013",
+  "round": "Individual Contest",
+  "problem_number": "5",
+  "intro": "en Manchester (Great Britain), 22–26 July 2013 Individual Contest Problems\n\nDo not copy the statements of the problems. Write down your solution to each problem on a separate sheet or sheets. On each sheet indicate the number of the problem, the number of your seat and your surname. Otherwise your work may be mislaid or misattributed. Your answers must be well-argumented. Even a perfectly correct answer will be given a low score unless accompanied by an explanation.\n\nProblem #1 (20 points). Here are some words in Yidiny and their English translations: The mark “:” indicates that the preceding vowel is long.",
+  "corpus": {
+    "sourceLabel": "Telepathy",
+    "targetLabel": "English / Gloss",
+    "entries": [
+      {
+        "id": "r-1",
+        "source": "guda:ga",
+        "target": "dog"
+      },
+      {
+        "id": "r-2",
+        "source": "gudagabi",
+        "target": "another dog"
+      },
+      {
+        "id": "r-3",
+        "source": "buña",
+        "target": "woman"
+      },
+      {
+        "id": "r-4",
+        "source": "gaéagimba:m",
+        "target": "from a white man"
+      },
+      {
+        "id": "r-5",
+        "source": "wagu:éa",
+        "target": "man"
+      },
+      {
+        "id": "r-6",
+        "source": "biñéi:ngu",
+        "target": "for a hornet"
+      },
+      {
+        "id": "r-7",
+        "source": "muyubara",
+        "target": "stranger"
+      },
+      {
+        "id": "r-8",
+        "source": "bimbi:n",
+        "target": "of a father"
+      },
+      {
+        "id": "r-9",
+        "source": "gaéagimba:gu",
+        "target": "for a white man"
+      },
+      {
+        "id": "r-10",
+        "source": "muéam",
+        "target": "mother"
+      },
+      {
+        "id": "r-11",
+        "source": "bamagimbal",
+        "target": "without a person"
+      },
+      {
+        "id": "r-12",
+        "source": "biñéi:nmu",
+        "target": "from a hornet"
+      },
+      {
+        "id": "r-13",
+        "source": "bama:gu",
+        "target": "for a person"
+      },
+      {
+        "id": "r-14",
+        "source": "maéu:rbi",
+        "target": "another frog"
+      },
+      {
+        "id": "r-15",
+        "source": "bimbi:bi",
+        "target": "another father"
+      },
+      {
+        "id": "r-16",
+        "source": "buñagimbal",
+        "target": "without a woman"
+      },
+      {
+        "id": "r-17",
+        "source": "mularigu",
+        "target": "for an initiated man"
+      },
+      {
+        "id": "r-18",
+        "source": "baéigalni",
+        "target": "of a tortoise"
+      },
+      {
+        "id": "r-19",
+        "source": "mularini",
+        "target": "of an initiated man"
+      },
+      {
+        "id": "r-20",
+        "source": "éudu:lumuéay",
+        "target": "with a pigeon"
+      },
+      {
+        "id": "r-21",
+        "source": "buña:m",
+        "target": "from a woman"
+      },
+      {
+        "id": "r-22",
+        "source": "mugaóumu",
+        "target": "from a ﬁshing net"
+      }
+    ]
+  },
+  "tasks": [
+    {
+      "id": "t1",
+      "label": "a",
+      "prompt": "Mark the long vowels (if any): waNalgu        for a boomerang"
+    },
+    {
+      "id": "t2",
+      "label": "b",
+      "prompt": "Mark the long vowels (if any) and translate into English: baman, buñabi, maéurmuéay, muéamni."
+    },
+    {
+      "id": "t3",
+      "label": "c",
+      "prompt": "Translate into Yidiny: of a stranger, for a ﬁshing net, father, from a frog, without a man, of a pigeon, tortoise, without a boomerang. △ !   The Yidiny language belongs to the Pama–Nyungan family. It is spoken by approx. 150 people in the state of Queensland, Australia. é, N, ñ, ó are consonants. —Bozhidar Bozhanov, Ivan Derzhanski Individual Contest Problems Problem #2 (20 points). Here are some words in Tundra Yukaghir and their English"
+    },
+    {
+      "id": "t4",
+      "label": "a",
+      "prompt": "Determine the correct correspondences."
+    },
+    {
+      "id": "t5",
+      "label": "b",
+      "prompt": "The word ewce means ‘tip, point’. Translate into English: aarii, aariidoŋoj, ciremedawur, ile, johudewce, legul, saal, saannime, uo. Two of these words have the same meanings as two of the words in the data."
+    },
+    {
+      "id": "t6",
+      "label": "c",
+      "prompt": "The word cuo means ‘iron’. Translate into Yukaghir: iron bird, snoring, tip of knife’s blade, sack for provisions. If you aren’t sure how to translate some word, explain why. △ !    Tundra Yukaghir is the language of a small population in Northeast Siberia. It is only spoken by several dozen mostly aged people, as many Yukaghirs have abandoned it in favour of Russian or one of the languages of their more numerous neighbours, who are often bearers"
+    }
+  ],
+  "pdf_url": "https://olimpicos.net/files/iol/IOL_2013_Q1-5.pdf",
+  "solution_pdf_url": "https://olimpicos.net/files/iol/IOL_2013_S1-5.pdf"
+}

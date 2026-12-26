@@ -1,0 +1,43 @@
+{
+  "id": "naclo-2025-round-201-4-lets-pivot",
+  "title": "Let’s Pivot!",
+  "olympiad": "NACLO",
+  "year": 2025,
+  "language": "Let’s Pivot!",
+  "type": "rosetta",
+  "difficulty": "Intermediate",
+  "source_url": "https://olimpicos.net/naclo/#2025",
+  "round": "Problems",
+  "problem_number": "4",
+  "intro": "Languages and their speakers have many ways of describing colors. English has 11 “basic color terms”: white, gray, black, red, orange, yellow, green, blue, purple, pink, and brown. However, other languages can have as few as two or as many as 12. Below is a table showing eight objects and the basic color word that native speakers of 15 different languages might use to describe them. ripe         ripe       ripe          fresh        clear       deep         adult          fresh plum         strawberry banana        grass        sky         ocean        crow           snow Bassa        hui          ziza         ziza        hui          hui         hui          hui            ziza Bété       kp           zeli         zeli        kp           kp          kp           kp             fee Ejagham      ebi          ebi          ebi         enyaga       enyaga      enyaga       enyaga         ebare Karajá      iso          iso          tyre        tyre         tyre        tyre         ilyby          ura Matsés      piu          piu          piu         umu          umu         umu          chëshe        ushu",
+  "corpus": {
+    "sourceLabel": "Let’s Pivot!",
+    "targetLabel": "English / Gloss",
+    "entries": [
+      {
+        "id": "r-1",
+        "source": "1. piguig",
+        "target": "skuni"
+      },
+      {
+        "id": "r-2",
+        "source": "2. minuu",
+        "target": "tsa"
+      },
+      {
+        "id": "r-3",
+        "source": "3. kʔe'el",
+        "target": "taluk"
+      }
+    ]
+  },
+  "tasks": [
+    {
+      "id": "t1",
+      "label": "1",
+      "prompt": "Solve the tasks in the Official Problem PDF and record your rules and translations here."
+    }
+  ],
+  "pdf_url": "https://olimpicos.net/files/naclo/NACLO_2025_1_Q4.pdf",
+  "solution_pdf_url": "https://olimpicos.net/files/naclo/NACLO_2025_1_S4.pdf"
+}

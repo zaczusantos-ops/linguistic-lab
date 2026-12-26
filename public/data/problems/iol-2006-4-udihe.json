@@ -1,0 +1,178 @@
+{
+  "id": "iol-2006-4-udihe",
+  "title": "Udihe",
+  "olympiad": "IOL",
+  "year": 2006,
+  "language": "Udihe",
+  "type": "rosetta",
+  "difficulty": "Olympiad",
+  "source_url": "https://olimpicos.net/iol/#2006",
+  "round": "Individual Contest",
+  "problem_number": "4",
+  "intro": "Problem №4 (20 marks) Here you see phrases in the Southern (Bikin) dialect of the Udihe4 language in Roman transcription and their translations:",
+  "corpus": {
+    "sourceLabel": "Udihe",
+    "targetLabel": "English / Gloss",
+    "entries": [
+      {
+        "id": "r-1",
+        "source": "b’ata zä:ŋini",
+        "target": "the boy’s money"
+      },
+      {
+        "id": "r-2",
+        "source": "si bogdoloi",
+        "target": "thy shoulder"
+      },
+      {
+        "id": "r-3",
+        "source": "ja: xabani",
+        "target": "the cow’s udder"
+      },
+      {
+        "id": "r-4",
+        "source": "su zä:ŋiu",
+        "target": "your money"
+      },
+      {
+        "id": "r-5",
+        "source": "dili tekpuni",
+        "target": "the skin of the head"
+      },
+      {
+        "id": "r-6",
+        "source": "si ja:ŋi:",
+        "target": "thy cow"
+      },
+      {
+        "id": "r-7",
+        "source": "bi mo:ŋi:",
+        "target": "my tree"
+      },
+      {
+        "id": "r-8",
+        "source": "aziga bugdini",
+        "target": "the girl’s leg"
+      },
+      {
+        "id": "r-9",
+        "source": "bi nakta diliŋi:",
+        "target": "my boar head"
+      },
+      {
+        "id": "r-10",
+        "source": "nakta igini",
+        "target": "the boar’s tail"
+      },
+      {
+        "id": "r-11",
+        "source": "si b’ataŋi: bogdoloni",
+        "target": "thy son’s shoulder"
+      },
+      {
+        "id": "r-12",
+        "source": "teŋku bugdini",
+        "target": "the leg of the stool"
+      },
+      {
+        "id": "r-13",
+        "source": "su ja: wo:ŋiu",
+        "target": "your cow thigh"
+      },
+      {
+        "id": "r-14",
+        "source": "bi wo:i",
+        "target": "my thigh"
+      }
+    ]
+  },
+  "tasks": [
+    {
+      "id": "t1",
+      "label": "1",
+      "prompt": "Assignment 1. Translate into English: su b’ataŋiu zä:ŋini si teŋku bugdiŋi: si teŋkuŋi: bugdini Assignment 2. Translate into Udihe: the boy’s thigh our boar my daughter’s tree Assignment 3. Do you think the following phrases are possible in Udihe: bi xabai su b’ataŋiu bugdiŋini si igi If so, translate them. If not, explain why. Assignment 4. Translate the following phrases into English and explain how their meanings differ:"
+    },
+    {
+      "id": "t2",
+      "label": "1",
+      "prompt": "Kamau bought a farm for the women.                          Kamau aguli vadala mgunda."
+    },
+    {
+      "id": "t3",
+      "label": "2",
+      "prompt": "The grandmothers bought a hoe for the grandson.             Vabuya vaguli mjukulu ligela."
+    },
+    {
+      "id": "t4",
+      "label": "3",
+      "prompt": "The grandsons bought beer for the guest.                    Vajukulu vamguli mgeni ugimbi."
+    },
+    {
+      "id": "t5",
+      "label": "4",
+      "prompt": "The grandmother bought a knife for Kamau.                   Mbuya guli Kamau chipula."
+    },
+    {
+      "id": "t6",
+      "label": "5",
+      "prompt": "The guest bought a goat for the grandsons.                  Mgeni avaguli mene vajukulu."
+    },
+    {
+      "id": "t7",
+      "label": "6",
+      "prompt": "The grandson bought a farm for Zenda.                       Mjukulu amguli mgunda Zenda."
+    },
+    {
+      "id": "t8",
+      "label": "7",
+      "prompt": "Zenda bought a house for the grandmother.                   Zenda amguli mbuya nyumba."
+    },
+    {
+      "id": "t9",
+      "label": "8",
+      "prompt": "The guests bought a knife for the woman.                    Vageni vamguli chipula mdala."
+    },
+    {
+      "id": "t10",
+      "label": "9",
+      "prompt": "Mwangi bought a hoe for the guests.                         Mwangi avaguli vageni ligela."
+    },
+    {
+      "id": "t11",
+      "label": "10",
+      "prompt": "The women bought a house for Mwangi.                        Vadala guli Mwangi nyumba. Assignment. Each of the Ngoni sentences 11–16 contains an error. Translate these sentences into English, explain what the error is in each case, and then correct it, giving for each example four correct sentences in Ngoni that describe the same situation."
+    },
+    {
+      "id": "t12",
+      "label": "11",
+      "prompt": "Mdala guli ugimbi Mwangi."
+    },
+    {
+      "id": "t13",
+      "label": "12",
+      "prompt": "Mdala mguli Mwangi ugimbi."
+    },
+    {
+      "id": "t14",
+      "label": "13",
+      "prompt": "Mdala aguli ugimbi Mwangi."
+    },
+    {
+      "id": "t15",
+      "label": "14",
+      "prompt": "Kamau vamguli vabuya mene."
+    },
+    {
+      "id": "t16",
+      "label": "15",
+      "prompt": "Kamau guli mene vabuya."
+    },
+    {
+      "id": "t17",
+      "label": "16",
+      "prompt": "Kamau vaguli vabuya mene. Olga Fyodorova Editors: Alexander Berdichevsky (editor-in-chief), Svetlana Burlak, Ivan Derzhanski, Dmitry Gerasimov, Xenia Guiliarova, Stanislav Gurevich, Boris Iomdin, Axel Jagau, Elena Muravenko, Maria Rubinstein, Michiel de Vaan Translated by: Ivan Derzhanski Good luck! 5 Ngoni (Chingoni) is one of the many languages of Tanzania, spoken by approx. 200 thousand people   ."
+    }
+  ],
+  "pdf_url": "https://olimpicos.net/files/iol/IOL_2006_Q1-5.pdf",
+  "solution_pdf_url": "https://olimpicos.net/files/iol/IOL_2006_S1-5.pdf"
+}

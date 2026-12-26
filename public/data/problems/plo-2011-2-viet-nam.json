@@ -1,0 +1,27 @@
+{
+  "id": "plo-2011-2-viet-nam",
+  "title": "Viet Nam",
+  "olympiad": "PLO",
+  "year": 2011,
+  "language": "Viet Nam",
+  "type": "rosetta",
+  "difficulty": "Intermediate",
+  "source_url": "https://olimpicos.net/plo/#2011",
+  "round": "Problems",
+  "problem_number": "2",
+  "intro": "Problem No. 2 (10 Points): Vietnamese\n\nConsider the names of some European states written in Vietnamese and their unordered English translations:\n\nÁo, Ba Lan, Bỉ, Ðan Mạch, Hà Lan, Na Uy, Phần Lan, Thụy Ðiển, Thụy Sỹ, Ý.\n\nItaly, Austria, Denmark, Norway, Switzerland, Netherlands, Belgium, Sweden, Finland, Poland.",
+  "corpus": {
+    "sourceLabel": "Viet Nam",
+    "targetLabel": "English / Notes",
+    "entries": []
+  },
+  "tasks": [
+    {
+      "id": "t1",
+      "label": "1",
+      "prompt": "Assignment 1. Match the Vietnamese country names with the corresponding English translations. Assignment 2. What can you say about the origin of the name Hà Lan? Note. â and ê are pronounced as e, y is pronounced as i, đ is pronounced as d, ph is pronounced as f, ch is pronounced similarly to English k as in keep, uy is pronounced similarly to English we or French oui. The diacritic symbols ,́ ,̀ ,̉ ̃ mark specific ways of pronouncing the vowels (so called tones)."
+    }
+  ],
+  "pdf_url": "https://olimpicos.net/files/plo/PLO_2011_Q2.pdf",
+  "solution_pdf_url": "https://olimpicos.net/files/plo/PLO_2011_S2.pdf"
+}

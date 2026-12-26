@@ -1,0 +1,237 @@
+{
+  "id": "iol-2023-1-guazacapan-xinka",
+  "title": "Guazacapán Xinka",
+  "olympiad": "IOL",
+  "year": 2023,
+  "language": "Guazacapán Xinka",
+  "type": "phonology",
+  "difficulty": "Olympiad",
+  "source_url": "https://olimpicos.net/iol/#2023",
+  "round": "Individual Contest",
+  "problem_number": "1",
+  "intro": "Problem 1 (20 points). Here are two different forms of some verbs in Guazacapán Xinka and their English translations:\n\nbelieve",
+  "corpus": {
+    "formALabel": "Form A",
+    "formBLabel": "Form B",
+    "entries": [
+      {
+        "id": "p-1",
+        "formA": "Form 1",
+        "formB": "Form 2",
+        "gloss": "Translation"
+      },
+      {
+        "id": "p-2",
+        "formA": "piriyʼ",
+        "formB": "ɨmbirʼi",
+        "gloss": "see"
+      },
+      {
+        "id": "p-3",
+        "formA": "imʼay",
+        "formB": "ɨnimʼa",
+        "gloss": "say, tell"
+      },
+      {
+        "id": "p-4",
+        "formA": "aplayʼ",
+        "formB": "ɨnapalʼa",
+        "gloss": "open (it)"
+      },
+      {
+        "id": "p-5",
+        "formA": "kʼaniyʼ",
+        "formB": "ɨŋkʼanʼi",
+        "gloss": "trap"
+      },
+      {
+        "id": "p-6",
+        "formA": "ɬɨknɨyʼ",
+        "formB": "ɨnɬɨkɨnʼɨ",
+        "gloss": "obey,"
+      },
+      {
+        "id": "p-7",
+        "formA": "tundiyʼ",
+        "formB": "ɨndunatʼi",
+        "gloss": "play (an instrument)"
+      },
+      {
+        "id": "p-8",
+        "formA": "ʂakʂayʼ",
+        "formB": "ɨnʂakaʦʼa",
+        "gloss": "steal"
+      },
+      {
+        "id": "p-9",
+        "formA": "kiʂiyʼ",
+        "formB": "ɨŋɡiʦʼi",
+        "gloss": "roast"
+      },
+      {
+        "id": "p-10",
+        "formA": "hɨkʼay",
+        "formB": "ɨnhɨkʼa",
+        "gloss": "sew, weave"
+      },
+      {
+        "id": "p-11",
+        "formA": "hɨnɨyʼ",
+        "formB": "ɨnhɨnʼɨ",
+        "gloss": "learn, know"
+      },
+      {
+        "id": "p-12",
+        "formA": "yuɬmuyʼ",
+        "formB": "ɨnyuɬumʼu",
+        "gloss": "suck candy"
+      },
+      {
+        "id": "p-13",
+        "formA": "iplayʼ",
+        "formB": "ɨnipalʼa",
+        "gloss": "bathe (it)"
+      },
+      {
+        "id": "p-14",
+        "formA": "pʼahniyʼ",
+        "formB": "ɨmpʼahanʼi",
+        "gloss": "dig"
+      },
+      {
+        "id": "p-15",
+        "formA": "terʼoy",
+        "formB": "ɨnderʼo",
+        "gloss": "kill"
+      },
+      {
+        "id": "p-16",
+        "formA": "netkayʼ",
+        "formB": "?",
+        "gloss": "push"
+      },
+      {
+        "id": "p-17",
+        "formA": "kɨrɨyʼ",
+        "formB": "?",
+        "gloss": "pull"
+      },
+      {
+        "id": "p-18",
+        "formA": "pʼuhruyʼ",
+        "formB": "?",
+        "gloss": "make holes"
+      },
+      {
+        "id": "p-19",
+        "formA": "herʼoy",
+        "formB": "?",
+        "gloss": "smooth out"
+      }
+    ]
+  },
+  "tasks": [
+    {
+      "id": "t1",
+      "label": "a",
+      "prompt": "Fill in the gaps in rows 15–18. Individual Contest Problems Here are some more verb forms in Guazacapán Xinka and their English translations:"
+    },
+    {
+      "id": "t2",
+      "label": "19",
+      "prompt": "ɨmbiiriʔ      I was seen"
+    },
+    {
+      "id": "t3",
+      "label": "20",
+      "prompt": "hɨkʼaŋ        I sewed, wove (it)"
+    },
+    {
+      "id": "t4",
+      "label": "21",
+      "prompt": "ɨŋkʼataʔ      I lie down"
+    },
+    {
+      "id": "t5",
+      "label": "22",
+      "prompt": "kɨrɨnʼ        I pulled (it)"
+    },
+    {
+      "id": "t6",
+      "label": "23",
+      "prompt": "ɨnsiiruʔ      I hurried"
+    },
+    {
+      "id": "t7",
+      "label": "24",
+      "prompt": "ɨniʂapaʔ      I leave"
+    },
+    {
+      "id": "t8",
+      "label": "25",
+      "prompt": "ɨnimaʔ        I am being told // (it) is being said to me"
+    },
+    {
+      "id": "t9",
+      "label": "26",
+      "prompt": "ʂawʂanʼ       I planted (it)"
+    },
+    {
+      "id": "t10",
+      "label": "27",
+      "prompt": "ʂurʼuŋ        I chose (it)"
+    },
+    {
+      "id": "t11",
+      "label": "28",
+      "prompt": "ɨndeeroʔ      I was killed; I died"
+    },
+    {
+      "id": "t12",
+      "label": "29",
+      "prompt": "ɨmbiriʔ       I am being seen"
+    },
+    {
+      "id": "t13",
+      "label": "30",
+      "prompt": "heeroʔ        it was smoothed out"
+    },
+    {
+      "id": "t14",
+      "label": "31",
+      "prompt": "pʼɨhnaʔ       it leaped"
+    },
+    {
+      "id": "t15",
+      "label": "32",
+      "prompt": "ʂawʂaʔ        it was planted"
+    },
+    {
+      "id": "t16",
+      "label": "33",
+      "prompt": "akʼokamaʔ     it kneels"
+    },
+    {
+      "id": "t17",
+      "label": "34",
+      "prompt": "ateroʔ        it is being killed; it dies"
+    },
+    {
+      "id": "t18",
+      "label": "35",
+      "prompt": "kʼaataʔ       it lay down"
+    },
+    {
+      "id": "t19",
+      "label": "36",
+      "prompt": "asiruʔ        it hurries"
+    },
+    {
+      "id": "t20",
+      "label": "37",
+      "prompt": "iʂpaʔ         it left"
+    }
+  ],
+  "pdf_url": "https://olimpicos.net/files/iol/IOL_2023_Q1-5.pdf",
+  "solution_pdf_url": "https://olimpicos.net/files/iol/IOL_2023_S1-5.pdf"
+}

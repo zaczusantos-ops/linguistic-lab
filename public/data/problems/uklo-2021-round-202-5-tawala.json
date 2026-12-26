@@ -1,0 +1,123 @@
+{
+  "id": "uklo-2021-round-202-5-tawala",
+  "title": "Tawala",
+  "olympiad": "UKLO",
+  "year": 2021,
+  "language": "Tawala",
+  "type": "rosetta",
+  "difficulty": "Intermediate",
+  "source_url": "https://olimpicos.net/uklo/#2021",
+  "round": "Problems",
+  "problem_number": "5",
+  "intro": "Your name:\n\nThe UK Linguistics Olympiad 2021 Round 2\n\nProblem 5. Tawala (30 marks) Tawala is an Oceanic language spoken in Papua New Guinea by 10,000 people who live in hamlets and small villages on the East Cape peninsula.\n\nHere are some Tawala sentences and their translations. (Plural (pl) and singular (sg) are shown in the translation.)",
+  "corpus": {
+    "sourceLabel": "Tawala",
+    "targetLabel": "English / Gloss",
+    "entries": [
+      {
+        "id": "r-1",
+        "source": "Apo onadewadewa babana uhilage",
+        "target": "You (pl) will be good because you (sg) are dying."
+      },
+      {
+        "id": "r-2",
+        "source": "Apo onanae babana odaladala",
+        "target": "You (pl) will go because you (pl) are crawling."
+      },
+      {
+        "id": "r-3",
+        "source": "Baha anona ma lawa memehi",
+        "target": "The speech has substance but the people are"
+      },
+      {
+        "id": "r-4",
+        "source": "Ega Limi natuna babana Limi ega natuna",
+        "target": "That is not Limi’s child because Limi has no"
+      },
+      {
+        "id": "r-5",
+        "source": "Gala gobugobuhi babana tahaya bigabigana",
+        "target": "The clothes are stained because the path is"
+      },
+      {
+        "id": "r-6",
+        "source": "Hiduhuduhuna babana baha ega sigasigana",
+        "target": "They are sitting down because the speech has no"
+      },
+      {
+        "id": "r-7",
+        "source": "Hinam ginouli idanedanenehi ma ega",
+        "target": "Your (sg) mother is stealing things and is never"
+      },
+      {
+        "id": "r-8",
+        "source": "dewadewana",
+        "target": "good"
+      },
+      {
+        "id": "r-9",
+        "source": "Inapa ega unanenae nu tahaya apo",
+        "target": "If you (sg) aren’t going to the path, they will"
+      },
+      {
+        "id": "r-10",
+        "source": "hinapanim",
+        "target": "imprison you (sg)"
+      },
+      {
+        "id": "r-11",
+        "source": "Inapa unapeu apo unagobu",
+        "target": "If you (sg) fall, you (sg) will be dirty"
+      },
+      {
+        "id": "r-12",
+        "source": "10 Lawa pipeuna imae",
+        "target": "The falling person is staying"
+      },
+      {
+        "id": "r-13",
+        "source": "11 Motam daodaohi ega hilhilagehi",
+        "target": "Your (sg) long snakes are not dead"
+      },
+      {
+        "id": "r-14",
+        "source": "12 Natuhi ega lawa memena natuna",
+        "target": "Their child is not the settled person’s child"
+      },
+      {
+        "id": "r-15",
+        "source": "13 Ogaleya ma ega igalemi babana",
+        "target": "You (pl) see him but he does not see you (pl)"
+      },
+      {
+        "id": "r-16",
+        "source": "itowotowolo",
+        "target": "because he is standing"
+      },
+      {
+        "id": "r-17",
+        "source": "14 Tahaya ibigabiga ma apo mawa inadao",
+        "target": "The path is muddy (because it has rained) and"
+      },
+      {
+        "id": "r-18",
+        "source": "15 Tewela daladalana ogaleya ma gala higobu",
+        "target": "You (pl) see a crawling child and the clothes are"
+      },
+      {
+        "id": "r-19",
+        "source": "16 Tewela towotowolohi hipeu",
+        "target": "The standing children fall."
+      }
+    ]
+  },
+  "tasks": [
+    {
+      "id": "t1",
+      "label": "1",
+      "prompt": "Solve the tasks in the Official Problem PDF and record your rules and translations here."
+    }
+  ],
+  "pdf_url": "https://olimpicos.net/files/uklo/UKLO_2021_2_Q5.pdf",
+  "solution_pdf_url": "https://olimpicos.net/files/uklo/UKLO_2021_2_S5.pdf"
+}
