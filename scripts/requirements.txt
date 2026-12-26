@@ -1,0 +1,4 @@
+# Optional PDF extraction backends for scripts/ingest_olimpicos.py
+# Install at least one when ingesting PDF-only exams:
+pymupdf>=1.24.0
+pdfplumber>=0.11.0

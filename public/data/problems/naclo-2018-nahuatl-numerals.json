@@ -1,0 +1,71 @@
+{
+  "id": "naclo-2018-nahuatl-numerals",
+  "title": "Classical Nahuatl Vigesimal Arithmetic",
+  "olympiad": "NACLO",
+  "year": 2018,
+  "language": "Classical Nahuatl",
+  "type": "numerals",
+  "difficulty": "Intermediate",
+  "source_url": "https://olimpicos.net/linguistics/",
+  "intro": "Classical Nahuatl, the language of the Aztec Empire in central Mexico, uses a vigesimal (base-20) numeral system with internal sub-bases at 5, 10, and 15.\n\nOrthographic note: x = [ʃ], hu = [w], ll = [lː], cu = [kʷ]. Annotate each numeral term with its deduced arithmetic value and base/cycle markers (e.g., ×20, +15, +5) to crack the system.",
+  "corpus": {
+    "kind": "equations",
+    "entries": [
+      { "id": "nah-1", "expression": "ce + yei = nahui", "hint": "Addition" },
+      { "id": "nah-2", "expression": "ome × nahui = chicuei", "hint": "Multiplication" },
+      { "id": "nah-3", "expression": "macuilli + ome = chicome", "hint": "Sub-base 5" },
+      { "id": "nah-4", "expression": "chicuace + nahui = matlactli", "hint": "Reaches 10" },
+      { "id": "nah-5", "expression": "matlactli + macuilli = caxtolli", "hint": "Sub-base 15" },
+      { "id": "nah-6", "expression": "caxtolli once + nahui = cempohualli", "hint": "Primary base" },
+      { "id": "nah-7", "expression": "cempohualli + matlactli = cempohualli ommatlactli", "hint": "Compound" },
+      { "id": "nah-8", "expression": "cempohualli × ome = ompohualli", "hint": "Multiple of base" },
+      { "id": "nah-9", "expression": "ompohualli + caxtolli omome = ompohualli oncaxtolli omome", "hint": "Three-part compound" },
+      { "id": "nah-10", "expression": "yeipohualli − cempohualli = ompohualli", "hint": "Subtraction" },
+      { "id": "nah-11", "expression": "macuilpohualli ÷ macuilli = cempohualli", "hint": "Division" },
+      { "id": "nah-12", "expression": "chiucnahui × nahui = cempohualli oncaxtolli once", "hint": "Check compound" }
+    ]
+  },
+  "tasks": [
+    {
+      "id": "t1",
+      "label": "1a",
+      "prompt": "Write in Arabic numerals: yeipohualli ommatlactli onnahui"
+    },
+    {
+      "id": "t2",
+      "label": "1b",
+      "prompt": "Write in Arabic numerals: nahuipohualli oncaxtolli"
+    },
+    {
+      "id": "t3",
+      "label": "1c",
+      "prompt": "Write in Arabic numerals: ompohualli onchicome"
+    },
+    {
+      "id": "t4",
+      "label": "2a",
+      "prompt": "Write in Classical Nahuatl: 28"
+    },
+    {
+      "id": "t5",
+      "label": "2b",
+      "prompt": "Write in Classical Nahuatl: 65"
+    },
+    {
+      "id": "t6",
+      "label": "2c",
+      "prompt": "Write in Classical Nahuatl: 116"
+    }
+  ],
+  "solution": {
+    "notes": "Atoms: ce=1, ome=2, yei=3, nahui=4, macuilli=5. 6–9 add chicu(a)/chic/chiuc (5+) to 1–4: chicuace=6, chicome=7, chicuei=8, chiucnahui=9. Sub-bases: matlactli=10, caxtolli=15. Multiples of 20 use -pohualli: cempohualli=20 (1×20), ompohualli=40 (2×20), yeipohualli=60 (3×20), nahuipohualli=80 (4×20), macuilpohualli=100 (5×20). Additive linker is on-, assimilating to om- before labial m or o (ommatlactli, omome, ommacuilli).",
+    "answers": {
+      "t1": "74 (3×20 + 10 + 4)",
+      "t2": "95 (4×20 + 15)",
+      "t3": "47 (2×20 + 7)",
+      "t4": "cempohualli onchicuei (20 + 8)",
+      "t5": "yeipohualli ommacuilli (60 + 5)",
+      "t6": "macuilpohualli oncaxtolli once (100 + 15 + 1)"
+    }
+  }
+}

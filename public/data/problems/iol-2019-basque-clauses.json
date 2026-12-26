@@ -1,0 +1,66 @@
+{
+  "id": "iol-2019-basque-clauses",
+  "title": "Basque Ergative & Spatial Clauses",
+  "olympiad": "IOL",
+  "year": 2019,
+  "language": "Basque (Euskara)",
+  "type": "kibuzi",
+  "difficulty": "Intermediate",
+  "source_url": "https://olimpicos.net/linguistics/",
+  "intro": "Basque (Euskara) is a language isolate spoken in the Basque Country of northern Spain and southwestern France. It exhibits ergative-absolutive alignment: the subject of a transitive verb carries the ergative suffix, while the object of a transitive verb and the subject of an intransitive verb share the unmarked absolutive form.\n\nPhonetic note: tx = [tʃ], z = [s̻], rr = [r]. Below are eight Basque sentences and their eight English translations in scrambled order. Drag cards together to match each Basque sentence with its English meaning.",
+  "corpus": {
+    "sourceLabel": "Basque (Euskara)",
+    "targetLabel": "English Translations (Scrambled)",
+    "sourceItems": [
+      { "id": "eu-1", "text": "Gizonak liburua etxean irakurtzen du." },
+      { "id": "eu-2", "text": "Emakumeak txakurra basoan ikusten du." },
+      { "id": "eu-3", "text": "Haurrak txakurra etxean maite du." },
+      { "id": "eu-4", "text": "Emakumeak liburua basoan irakurtzen du." },
+      { "id": "eu-5", "text": "Txakurra etxetik basora doa." },
+      { "id": "eu-6", "text": "Gizona basotik etxera dator." },
+      { "id": "eu-7", "text": "Haurrak emakumea basoan ikusten du." },
+      { "id": "eu-8", "text": "Gizonak haurra etxean ikusten du." }
+    ],
+    "targetItems": [
+      { "id": "en-a", "label": "A", "text": "The woman reads the book in the forest." },
+      { "id": "en-b", "label": "B", "text": "The dog goes from the house to the forest." },
+      { "id": "en-c", "label": "C", "text": "The man sees the child in the house." },
+      { "id": "en-d", "label": "D", "text": "The child loves the dog in the house." },
+      { "id": "en-e", "label": "E", "text": "The man reads the book in the house." },
+      { "id": "en-f", "label": "F", "text": "The child sees the woman in the forest." },
+      { "id": "en-g", "label": "G", "text": "The man comes from the forest to the house." },
+      { "id": "en-h", "label": "H", "text": "The woman sees the dog in the forest." }
+    ]
+  },
+  "tasks": [
+    {
+      "id": "t1",
+      "label": "1",
+      "prompt": "Determine the exact 1-to-1 correspondence between sentences 1–8 and translations A–H."
+    },
+    {
+      "id": "t2",
+      "label": "2a",
+      "prompt": "Translate into Basque: The woman loves the child in the forest."
+    },
+    {
+      "id": "t3",
+      "label": "2b",
+      "prompt": "Translate into Basque: The child goes from the forest to the house."
+    },
+    {
+      "id": "t4",
+      "label": "3",
+      "prompt": "Why does 'the man' appear as Gizonak in sentence 1, but as Gizona in sentence 6?"
+    }
+  ],
+  "solution": {
+    "notes": "Correct matches: 1–E, 2–H, 3–D, 4–A, 5–B, 6–G, 7–F, 8–C. Definite singular nouns end in -a; transitive subjects take ergative -k (Gizonak, Emakumeak, Haurrak). Spatial cases: -an (inessive 'in'), -tik (ablative 'from'), -ra (allative 'to'). Word order is strictly SOV.",
+    "answers": {
+      "t1": "1-E, 2-H, 3-D, 4-A, 5-B, 6-G, 7-F, 8-C",
+      "t2": "Emakumeak haurra basoan maite du.",
+      "t3": "Haurra basotik etxera doa.",
+      "t4": "Basque is ergative-absolutive: Gizonak takes the ergative suffix -k as subject of a transitive verb ('reads'), while Gizona stays in the unmarked absolutive as subject of an intransitive verb ('comes')."
+    }
+  }
+}

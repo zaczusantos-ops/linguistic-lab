@@ -1,0 +1,80 @@
+{
+  "id": "obl-2022-turkish-alternations",
+  "title": "Turkish Final Devoicing & High Vowel Harmony",
+  "olympiad": "OBL",
+  "year": 2022,
+  "language": "Turkish (Türkçe)",
+  "type": "phonology",
+  "difficulty": "Intermediate",
+  "source_url": "https://obling.org/",
+  "intro": "In Turkish, nouns undergo systematic phonological alternations when suffixed with the 3rd-person singular possessive suffix ('his/her/its X'). Compare the unsuffixed Nominative Singular form (Column A) with the suffixed Possessive form (Column B).\n\nPhonetic note (IPA): c = [dʒ], ç = [tʃ], ı = [ɯ] (high back unrounded), ö = [ø], ü = [y], ğ = [ː] (lengthens the preceding vowel). Inspect the highlighted character differences to determine both the consonant alternation rule and the 4-way vowel harmony pattern.",
+  "corpus": {
+    "formALabel": "Nominative Singular",
+    "formBLabel": "3SG Possessive ('his/her/its')",
+    "entries": [
+      { "id": "tr-1", "formA": "kitap", "formB": "kitabı", "gloss": "book" },
+      { "id": "tr-2", "formA": "ip", "formB": "ipi", "gloss": "rope" },
+      { "id": "tr-3", "formA": "kanat", "formB": "kanadı", "gloss": "wing" },
+      { "id": "tr-4", "formA": "at", "formB": "atı", "gloss": "horse" },
+      { "id": "tr-5", "formA": "ağaç", "formB": "ağacı", "gloss": "tree" },
+      { "id": "tr-6", "formA": "saç", "formB": "saçı", "gloss": "hair" },
+      { "id": "tr-7", "formA": "renk", "formB": "rengi", "gloss": "color" },
+      { "id": "tr-8", "formA": "göz", "formB": "gözü", "gloss": "eye" },
+      { "id": "tr-9", "formA": "gül", "formB": "gülü", "gloss": "rose" },
+      { "id": "tr-10", "formA": "yol", "formB": "yolu", "gloss": "road" },
+      { "id": "tr-11", "formA": "kurt", "formB": "kurdu", "gloss": "wolf" },
+      { "id": "tr-12", "formA": "sebep", "formB": "sebebi", "gloss": "reason" },
+      { "id": "tr-13", "formA": "kap", "formB": "kabı", "gloss": "container" },
+      { "id": "tr-14", "formA": "kök", "formB": "kökü", "gloss": "root" }
+    ]
+  },
+  "tasks": [
+    {
+      "id": "t1",
+      "label": "1a",
+      "prompt": "Predict the 3SG possessive of: ev ('house')"
+    },
+    {
+      "id": "t2",
+      "label": "1b",
+      "prompt": "Predict the 3SG possessive of: kol ('arm')"
+    },
+    {
+      "id": "t3",
+      "label": "1c",
+      "prompt": "Predict the 3SG possessive of: yüz ('face')"
+    },
+    {
+      "id": "t4",
+      "label": "1d",
+      "prompt": "Predict the 3SG possessive of: kız ('girl')"
+    },
+    {
+      "id": "t5",
+      "label": "2a",
+      "prompt": "Reconstruct the Nominative Singular from 3SG possessive: şarabı ('his wine')"
+    },
+    {
+      "id": "t6",
+      "label": "2b",
+      "prompt": "Reconstruct the Nominative Singular from 3SG possessive: kılıcı ('his sword')"
+    },
+    {
+      "id": "t7",
+      "label": "3",
+      "prompt": "Write formal phonological rules for (a) the consonant alternation (accounting for kitap~kitabı vs ip~ipi) and (b) the 4-way high vowel harmony of the suffix."
+    }
+  ],
+  "solution": {
+    "notes": "Two independent rules apply: (1) Word-Final Obstruent Devoicing: underlying voiced stops/affricates (/b, d, dʒ, g/) devoice to [p, t, tʃ, k] word-finally (kitab → kitap), whereas underlying voiceless stops (/ip/, /at/, /satʃ/) remain voiceless everywhere. (2) 4-Way High Vowel Harmony: the suffix vowel agrees with the last stem vowel in [±back] and [±round]: e/i → -i; a/ı → -ı; ö/ü → -ü; o/u → -u.",
+    "answers": {
+      "t1": "evi",
+      "t2": "kolu",
+      "t3": "yüzü",
+      "t4": "kızı",
+      "t5": "şarap (underlying /ʃarab/)",
+      "t6": "kılıç (underlying /kɯlɯdʒ/)",
+      "t7": "(a) [-son, -cont] → [-voice] / _ # (underlying /kitab/ vs /ip/); (b) +high suffix vowel agrees in [±back, ±round] with final stem vowel: {e,i}→i, {a,ı}→ı, {ö,ü}→ü, {o,u}→u."
+    }
+  }
+}

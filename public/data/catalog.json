@@ -1,0 +1,50 @@
+{
+  "version": "1.0.0",
+  "updated_at": "2026-12-26T00:00:00Z",
+  "problems": [
+    {
+      "id": "uklo-2021-swahili-verbs",
+      "title": "Swahili Verbal Morphology & Applicative Harmony",
+      "olympiad": "UKLO",
+      "year": 2021,
+      "language": "Swahili (Kiswahili)",
+      "type": "rosetta",
+      "difficulty": "Intermediate",
+      "source_url": "https://olimpicos.net/linguistics/",
+      "path": "data/problems/uklo-2021-swahili-verbs.json"
+    },
+    {
+      "id": "iol-2019-basque-clauses",
+      "title": "Basque Ergative & Spatial Clauses",
+      "olympiad": "IOL",
+      "year": 2019,
+      "language": "Basque (Euskara)",
+      "type": "kibuzi",
+      "difficulty": "Intermediate",
+      "source_url": "https://olimpicos.net/linguistics/",
+      "path": "data/problems/iol-2019-basque-clauses.json"
+    },
+    {
+      "id": "naclo-2018-nahuatl-numerals",
+      "title": "Classical Nahuatl Vigesimal Arithmetic",
+      "olympiad": "NACLO",
+      "year": 2018,
+      "language": "Classical Nahuatl",
+      "type": "numerals",
+      "difficulty": "Intermediate",
+      "source_url": "https://olimpicos.net/linguistics/",
+      "path": "data/problems/naclo-2018-nahuatl-numerals.json"
+    },
+    {
+      "id": "obl-2022-turkish-alternations",
+      "title": "Turkish Final Devoicing & High Vowel Harmony",
+      "olympiad": "OBL",
+      "year": 2022,
+      "language": "Turkish (Türkçe)",
+      "type": "phonology",
+      "difficulty": "Intermediate",
+      "source_url": "https://obling.org/",
+      "path": "data/problems/obl-2022-turkish-alternations.json"
+    }
+  ]
+}

@@ -1,0 +1,80 @@
+{
+  "id": "uklo-2021-swahili-verbs",
+  "title": "Swahili Verbal Morphology & Applicative Harmony",
+  "olympiad": "UKLO",
+  "year": 2021,
+  "language": "Swahili (Kiswahili)",
+  "type": "rosetta",
+  "difficulty": "Intermediate",
+  "source_url": "https://olimpicos.net/linguistics/",
+  "intro": "Swahili is a Bantu language spoken across East Africa. A single Swahili verb can encode the subject, tense/aspect, object, lexical root, and benefactive ('for someone') valence in one agglutinative word.\n\nOrthographic note: Standard Swahili spelling is largely phonemic. The vowels a, e, i, o, u have their IPA values [a, ɛ, i, ɔ, u]. Use the click-slicer to segment morpheme boundaries and sort in reverse alphabetical order to inspect suffix harmony.",
+  "corpus": {
+    "sourceLabel": "Swahili",
+    "targetLabel": "English",
+    "entries": [
+      { "id": "sw-1", "source": "ninakuona", "target": "I see you (sg.)" },
+      { "id": "sw-2", "source": "ulinipenda", "target": "you (sg.) loved me" },
+      { "id": "sw-3", "source": "atawasaidia", "target": "he/she will help them" },
+      { "id": "sw-4", "source": "walituona", "target": "they saw us" },
+      { "id": "sw-5", "source": "tunampenda", "target": "we love him/her" },
+      { "id": "sw-6", "source": "ulimsaidia", "target": "you (sg.) helped him/her" },
+      { "id": "sw-7", "source": "tutapika", "target": "we will cook" },
+      { "id": "sw-8", "source": "wananisomea", "target": "they read for me" },
+      { "id": "sw-9", "source": "alituletea", "target": "he/she brought [it] for us" },
+      { "id": "sw-10", "source": "nitakupikia", "target": "I will cook for you (sg.)" },
+      { "id": "sw-11", "source": "unasoma", "target": "you (sg.) read" },
+      { "id": "sw-12", "source": "walinipikia", "target": "they cooked for me" },
+      { "id": "sw-13", "source": "analeta", "target": "he/she brings [it]" },
+      { "id": "sw-14", "source": "tutawasomea", "target": "we will read for them" }
+    ]
+  },
+  "tasks": [
+    {
+      "id": "t1",
+      "label": "1a",
+      "prompt": "Translate into English: ataniona"
+    },
+    {
+      "id": "t2",
+      "label": "1b",
+      "prompt": "Translate into English: tuliwapikia"
+    },
+    {
+      "id": "t3",
+      "label": "1c",
+      "prompt": "Translate into English: unamletea"
+    },
+    {
+      "id": "t4",
+      "label": "2a",
+      "prompt": "Translate into Swahili: I loved them"
+    },
+    {
+      "id": "t5",
+      "label": "2b",
+      "prompt": "Translate into Swahili: they will help us"
+    },
+    {
+      "id": "t6",
+      "label": "2c",
+      "prompt": "Translate into Swahili: he/she read for you (sg.)"
+    },
+    {
+      "id": "t7",
+      "label": "3",
+      "prompt": "State the phonological rule governing the choice between the benefactive suffixes -ia and -ea."
+    }
+  ],
+  "solution": {
+    "notes": "Template: SUBJECT (ni- 1SG, u- 2SG, a- 3SG, tu- 1PL, wa- 3PL) + TAM (na- PRES, li- PAST, ta- FUT) + [OBJECT (ni- 1SG, ku- 2SG, m- 3SG, tu- 1PL, wa- 3PL)] + ROOT (on 'see', pend 'love', saidi 'help', pik 'cook', som 'read', let 'bring') + [APPL (-i- / -e-)] + FV (-a). Mid-vowel harmony triggers -e- after root vowels e or o (som-ea, let-ea), and -i- after i, a, u (pik-ia).",
+    "answers": {
+      "t1": "he/she will see me (a-ta-ni-on-a)",
+      "t2": "we cooked for them (tu-li-wa-pik-i-a)",
+      "t3": "you (sg.) bring [it] for him/her (u-na-m-let-e-a)",
+      "t4": "niliwapenda (ni-li-wa-pend-a)",
+      "t5": "watatusaidia (wa-ta-tu-saidi-a)",
+      "t6": "alikusomea (a-li-ku-som-e-a)",
+      "t7": "-ea appears when the root vowel is a mid vowel (e or o: let-ea, som-ea); -ia appears otherwise (after i, a, or u: pik-ia)."
+    }
+  }
+}
