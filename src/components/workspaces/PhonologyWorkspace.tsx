@@ -19,6 +19,7 @@ type PhonoView = 'diff' | 'slice';
 interface PhonologyWorkspaceProps {
   problem: PhonologyProblem;
   state: ProblemWorkspaceState;
+  onGrabText?: (text: string, opts?: { insert?: boolean; copy?: boolean }) => void;
   onUpdateState: (
     updater: (prev: ProblemWorkspaceState) => ProblemWorkspaceState
   ) => void;
@@ -27,6 +28,7 @@ interface PhonologyWorkspaceProps {
 export function PhonologyWorkspace({
   problem,
   state,
+  onGrabText,
   onUpdateState,
 }: PhonologyWorkspaceProps) {
   const [sortMode, setSortMode] = useState<PhonoSort>('original');
@@ -261,7 +263,22 @@ export function PhonologyWorkspace({
             return (
               <tr key={entry.id}>
                 <td className="corpus-index">{originalIndex}</td>
-                <td className="mono" style={{ fontSize: 15 }}>
+                <td
+                  className="mono"
+                  style={{ fontSize: 15, cursor: 'grab' }}
+                  draggable
+                  onDragStart={(e) => {
+                    e.dataTransfer.setData('text/plain', entry.formA);
+                    e.dataTransfer.effectAllowed = 'copy';
+                  }}
+                  onClick={(e) => {
+                    if (e.altKey && onGrabText) {
+                      e.preventDefault();
+                      onGrabText(entry.formA, { insert: true, copy: true });
+                    }
+                  }}
+                  title="Alt+Click or drag onto answer box to insert"
+                >
                   {viewMode === 'diff'
                     ? diff.left.map((c, i) => (
                         <span key={i} className={`diff-char ${c.kind}`}>
@@ -270,7 +287,22 @@ export function PhonologyWorkspace({
                       ))
                     : renderSliceWord(`${entry.id}:A`, entry.formA)}
                 </td>
-                <td className="mono" style={{ fontSize: 15 }}>
+                <td
+                  className="mono"
+                  style={{ fontSize: 15, cursor: 'grab' }}
+                  draggable
+                  onDragStart={(e) => {
+                    e.dataTransfer.setData('text/plain', entry.formB);
+                    e.dataTransfer.effectAllowed = 'copy';
+                  }}
+                  onClick={(e) => {
+                    if (e.altKey && onGrabText) {
+                      e.preventDefault();
+                      onGrabText(entry.formB, { insert: true, copy: true });
+                    }
+                  }}
+                  title="Alt+Click or drag onto answer box to insert"
+                >
                   {viewMode === 'diff'
                     ? diff.right.map((c, i) => (
                         <span key={i} className={`diff-char ${c.kind}`}>

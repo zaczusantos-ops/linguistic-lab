@@ -1,5 +1,5 @@
 import { useMemo, useState } from 'react';
-import { FileUp, Search, Trash2 } from 'lucide-react';
+import { ChevronLeft, FileUp, Search, Trash2 } from 'lucide-react';
 import type {
   CatalogEntry,
   OlympiadCode,
@@ -15,6 +15,7 @@ interface LibrarySidebarProps {
   onSelectProblem: (id: string) => void;
   onDeleteCustom: (id: string) => void;
   onOpenImport: () => void;
+  onCollapse?: () => void;
 }
 
 export function LibrarySidebar({
@@ -24,6 +25,7 @@ export function LibrarySidebar({
   onSelectProblem,
   onDeleteCustom,
   onOpenImport,
+  onCollapse,
 }: LibrarySidebarProps) {
   const [olympiadFilter, setOlympiadFilter] = useState<'All' | OlympiadCode>('All');
   const [typeFilter, setTypeFilter] = useState<'all' | ProblemType>('all');
@@ -59,6 +61,21 @@ export function LibrarySidebar({
 
   return (
     <aside className="sidebar-left" aria-label="Problem Library">
+      <div className="sidebar-collapse-bar">
+        <span className="sidebar-collapse-title">Library</span>
+        {onCollapse && (
+          <button
+            type="button"
+            className="btn btn-icon btn-ghost"
+            style={{ width: 24, height: 24 }}
+            onClick={onCollapse}
+            title="Collapse Library panel (Alt+[)"
+            aria-label="Collapse library panel"
+          >
+            <ChevronLeft size={14} strokeWidth={1.5} />
+          </button>
+        )}
+      </div>
       <div className="sidebar-section">
         <div className="sidebar-heading">
           <span>Olympiad</span>

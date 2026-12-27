@@ -7,6 +7,7 @@ import { NUMERAL_BASE_PRESETS } from '../../data/constants';
 interface NumeralsWorkspaceProps {
   problem: NumeralsProblem;
   state: ProblemWorkspaceState;
+  onGrabText?: (text: string, opts?: { insert?: boolean; copy?: boolean }) => void;
   onUpdateState: (
     updater: (prev: ProblemWorkspaceState) => ProblemWorkspaceState
   ) => void;
@@ -30,6 +31,7 @@ function tokenizeExpression(expr: string): ExpressionToken[] {
 export function NumeralsWorkspace({
   problem,
   state,
+  onGrabText,
   onUpdateState,
 }: NumeralsWorkspaceProps) {
   const [selectedTerm, setSelectedTerm] = useState<string | null>(null);
@@ -224,11 +226,22 @@ export function NumeralsWorkspace({
                       <button
                         type="button"
                         className={`numeral-word-btn ${isActive ? 'active' : ''}`}
-                        onClick={() =>
+                        draggable
+                        onDragStart={(e) => {
+                          e.dataTransfer.setData('text/plain', tok.text);
+                          e.dataTransfer.effectAllowed = 'copy';
+                        }}
+                        onClick={(e) => {
+                          if (e.altKey && onGrabText) {
+                            e.preventDefault();
+                            onGrabText(tok.text, { insert: true, copy: true });
+                            return;
+                          }
                           setSelectedTerm((prev) =>
                             prev?.toLowerCase() === key ? null : tok.text
-                          )
-                        }
+                          );
+                        }}
+                        title="Click to annotate · Alt+Click or drag onto answer box"
                       >
                         {tok.text}
                       </button>

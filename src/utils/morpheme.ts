@@ -206,3 +206,62 @@ export function buildGlossaryRows(
 export function reverseString(input: string): string {
   return Array.from(input.toLowerCase()).reverse().join('');
 }
+
+/**
+ * Extracts unique non-ASCII / IPA / diacritic characters (including combining marks
+ * grouped with their base letter when relevant) present in a problem's source corpus,
+ * so students can insert hard-to-type symbols with a single click.
+ */
+export function extractProblemSpecialChars(
+  problem: Problem,
+  rosettaEntriesOverride?: RosettaEntry[],
+  limit = 24
+): string[] {
+  const chunks: string[] = [];
+  if (problem.type === 'rosetta') {
+    const entries = rosettaEntriesOverride ?? problem.corpus.entries;
+    entries.forEach((e) => chunks.push(e.source));
+  } else if (problem.type === 'kibuzi') {
+    problem.corpus.sourceItems.forEach((i) => chunks.push(i.text));
+  } else if (problem.type === 'numerals') {
+    problem.corpus.entries.forEach((e) => chunks.push(e.expression));
+  } else if (problem.type === 'phonology') {
+    problem.corpus.entries.forEach((e) => {
+      chunks.push(e.formA);
+      chunks.push(e.formB);
+    });
+  }
+
+  const text = chunks.join(' ');
+  const seen = new Set<string>();
+  const result: string[] = [];
+
+  // Use Intl.Segmenter when available so base + combining diacritics stay together (e.g. "á̰")
+  const graphemes: string[] =
+    typeof Intl !== 'undefined' && 'Segmenter' in Intl
+      ? Array.from(
+          new (Intl as unknown as {
+            Segmenter: new (
+              locale?: string,
+              opts?: { granularity: string }
+            ) => { segment: (s: string) => Iterable<{ segment: string }> };
+          }).Segmenter(undefined, { granularity: 'grapheme' }).segment(text),
+          (s) => s.segment
+        )
+      : Array.from(text);
+
+  for (const g of graphemes) {
+    if (!g || /^\s+$/.test(g)) continue;
+    // Skip plain printable ASCII letters, digits, and standard punctuation
+    if (/^[\x20-\x7E]$/.test(g)) continue;
+    // Skip common typographic punctuation that isn't linguistic orthography/IPA
+    if (/^[—–•·‘’“”„…×÷−+]+$/.test(g)) continue;
+    if (!seen.has(g)) {
+      seen.add(g);
+      result.push(g);
+      if (result.length >= limit) break;
+    }
+  }
+
+  return result;
+}

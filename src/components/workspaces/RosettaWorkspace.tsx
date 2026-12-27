@@ -6,6 +6,8 @@ import {
   ArrowLeftRight,
   ArrowUpAZ,
   Check,
+  Copy,
+  CornerDownLeft,
   Eraser,
   ListOrdered,
   Plus,
@@ -37,6 +39,7 @@ interface RosettaWorkspaceProps {
   state: ProblemWorkspaceState;
   editMode: boolean;
   onSetEditMode: (next: boolean) => void;
+  onGrabText?: (text: string, opts?: { insert?: boolean; copy?: boolean }) => void;
   onUpdateState: (
     updater: (prev: ProblemWorkspaceState) => ProblemWorkspaceState
   ) => void;
@@ -95,6 +98,7 @@ export function RosettaWorkspace({
   state,
   editMode,
   onSetEditMode,
+  onGrabText,
   onUpdateState,
 }: RosettaWorkspaceProps) {
   const [sortMode, setSortMode] = useState<SortMode>('original');
@@ -645,6 +649,32 @@ export function RosettaWorkspace({
           </div>
 
           <div className="toolbar-group">
+            {onGrabText && (
+              <>
+                <button
+                  type="button"
+                  className="btn btn-sm"
+                  onClick={() =>
+                    onGrabText(selectedMorpheme, { insert: true, copy: true })
+                  }
+                  title="Insert into active answer box and copy (or Alt+Click)"
+                >
+                  <CornerDownLeft size={13} strokeWidth={1.5} />
+                  Insert → Answer
+                </button>
+                <button
+                  type="button"
+                  className="btn btn-sm btn-ghost"
+                  onClick={() =>
+                    onGrabText(selectedMorpheme, { insert: false, copy: true })
+                  }
+                  title="Copy morpheme and pin to Grabbed tray"
+                >
+                  <Copy size={13} strokeWidth={1.5} />
+                  Copy
+                </button>
+              </>
+            )}
             {selectedTag && (
               <>
                 <input
@@ -825,7 +855,20 @@ export function RosettaWorkspace({
                                         }
                                       : undefined
                                   }
-                                  onClick={() => {
+                                  draggable
+                                  onDragStart={(e) => {
+                                    e.dataTransfer.setData('text/plain', seg.text);
+                                    e.dataTransfer.effectAllowed = 'copy';
+                                  }}
+                                  onClick={(e) => {
+                                    if (e.altKey && onGrabText) {
+                                      e.preventDefault();
+                                      onGrabText(seg.text, {
+                                        insert: true,
+                                        copy: true,
+                                      });
+                                      return;
+                                    }
                                     setSelectedMorpheme(seg.text);
                                     setCustomLabelInput(
                                       state.morphemeTags[segKey]?.customLabel || ''
@@ -833,8 +876,8 @@ export function RosettaWorkspace({
                                   }}
                                   title={
                                     directTag
-                                      ? `${CATEGORY_BY_ID[directTag.category].label}${directTag.gloss ? `: ${directTag.gloss}` : ''}`
-                                      : 'Click to select & tag; click between letters to slice'
+                                      ? `${CATEGORY_BY_ID[directTag.category].label}${directTag.gloss ? `: ${directTag.gloss}` : ''} · Alt+Click or drag to insert`
+                                      : 'Click to tag · Alt+Click or drag onto answer box to insert'
                                   }
                                 >
                                   {directTag
