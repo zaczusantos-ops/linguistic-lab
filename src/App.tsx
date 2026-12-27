@@ -1,16 +1,21 @@
 import { useCallback, useEffect, useMemo, useRef, useState } from 'react';
-import { ChevronLeft, ChevronRight } from 'lucide-react';
+import { ChevronLeft, ChevronRight, PictureInPicture2 } from 'lucide-react';
 import { Header } from './components/Header';
 import { HomeView } from './components/HomeView';
 import { LibrarySidebar } from './components/LibrarySidebar';
 import { ProblemIntro } from './components/ProblemIntro';
 import { RightPanel } from './components/RightPanel';
+import { FloatingQuickInsert } from './components/QuickInsertPanel';
 import { ImportModal } from './components/ImportModal';
 import { RosettaWorkspace } from './components/workspaces/RosettaWorkspace';
 import { KibuziWorkspace } from './components/workspaces/KibuziWorkspace';
 import { NumeralsWorkspace } from './components/workspaces/NumeralsWorkspace';
 import { PhonologyWorkspace } from './components/workspaces/PhonologyWorkspace';
 import { useWorkspaceStore } from './hooks/useWorkspaceStore';
+import {
+  buildGlossaryRows,
+  extractProblemSpecialChars,
+} from './utils/morpheme';
 import {
   downloadMarkdown,
   exportWorkspaceToMarkdown,
@@ -65,11 +70,43 @@ export function App() {
   // Grab & Insert state
   const [grabbedSnippets, setGrabbedSnippets] = useState<string[]>([]);
   const [quickChips, setQuickChips] = useState<string[]>([]);
+  const [floatingQuickInsert, setFloatingQuickInsert] = useState(false);
+  const [activeTargetLabel, setActiveTargetLabel] = useState('Task 1');
   const [grabToast, setGrabToast] = useState<string | null>(null);
   const toastTimerRef = useRef<number | null>(null);
   const insertHandlerRef = useRef<
     ((text: string) => { label: string } | null) | null
   >(null);
+
+  const floatingGlossaryRows = useMemo(
+    () =>
+      activeProblem
+        ? buildGlossaryRows(
+            activeProblem,
+            activeState.cuts,
+            activeState.morphemeTags,
+            activeState.rosettaEntriesOverride
+          )
+        : [],
+    [
+      activeProblem,
+      activeState.cuts,
+      activeState.morphemeTags,
+      activeState.rosettaEntriesOverride,
+    ]
+  );
+
+  const floatingSpecialChars = useMemo(
+    () =>
+      activeProblem
+        ? extractProblemSpecialChars(
+            activeProblem,
+            activeState.rosettaEntriesOverride,
+            24
+          )
+        : [],
+    [activeProblem, activeState.rosettaEntriesOverride]
+  );
 
   useEffect(() => {
     try {
@@ -166,6 +203,12 @@ export function App() {
       }
 
       const lower = e.key.toLowerCase();
+
+      if (lower === 'q') {
+        e.preventDefault();
+        setFloatingQuickInsert((v) => !v);
+        return;
+      }
 
       if (lower === 'g') {
         const sel = window.getSelection()?.toString().trim() || '';
@@ -384,22 +427,52 @@ export function App() {
                 onClearGrabbed={() => setGrabbedSnippets([])}
                 onRegisterInsertHandler={handleRegisterInsertHandler}
                 onRegisterQuickChips={setQuickChips}
+                floatingQuickInsert={floatingQuickInsert}
+                onSetFloatingQuickInsert={setFloatingQuickInsert}
+                onTargetLabelChange={setActiveTargetLabel}
                 onCollapse={() => setRightOpen(false)}
                 onUpdateState={updateActiveState}
               />
             ) : (
-              <button
-                type="button"
-                className="edge-rail edge-rail-right"
-                onClick={() => setRightOpen(true)}
-                title="Expand Analysis & Tasks panel (Alt+])"
-                aria-label="Expand right panel"
-              >
-                <ChevronLeft size={14} strokeWidth={1.5} />
-                <span className="edge-rail-label">Tasks &amp; Glossary</span>
-              </button>
+              <div className="edge-rail-right-wrap">
+                <button
+                  type="button"
+                  className="edge-rail edge-rail-right"
+                  onClick={() => setRightOpen(true)}
+                  title="Expand Analysis & Tasks panel (Alt+])"
+                  aria-label="Expand right panel"
+                >
+                  <ChevronLeft size={14} strokeWidth={1.5} />
+                  <span className="edge-rail-label">Tasks &amp; Glossary</span>
+                </button>
+                <button
+                  type="button"
+                  className={`edge-rail-float-btn ${floatingQuickInsert ? 'active' : ''}`}
+                  onClick={() => setFloatingQuickInsert((v) => !v)}
+                  title="Toggle Floating Quick Insert (Alt+Q)"
+                  aria-label="Toggle Floating Quick Insert"
+                >
+                  <PictureInPicture2 size={13} strokeWidth={1.5} />
+                </button>
+              </div>
             ))}
         </div>
+      )}
+
+      {view === 'workbench' && activeProblem && floatingQuickInsert && (
+        <FloatingQuickInsert
+          targetLabel={activeTargetLabel}
+          grabbedSnippets={grabbedSnippets}
+          glossaryRows={floatingGlossaryRows}
+          specialChars={floatingSpecialChars}
+          onInsert={(text) => handleGrabText(text, { insert: true, copy: false })}
+          onClearGrabbed={() => setGrabbedSnippets([])}
+          onDock={() => {
+            setFloatingQuickInsert(false);
+            setRightOpen(true);
+          }}
+          onClose={() => setFloatingQuickInsert(false)}
+        />
       )}
 
       {grabToast && (

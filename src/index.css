@@ -1846,3 +1846,116 @@ textarea:focus-visible {
     min-width: 24px;
   }
 }
+
+/* ==================== Floating Quick Insert Panel ==================== */
+
+.collapsible-box-header-row {
+  display: flex;
+  align-items: stretch;
+  background: var(--bg-surface);
+}
+
+.qi-float-btn {
+  width: 32px;
+  height: auto;
+  border-radius: 0;
+  border-left: 1px solid var(--border-hairline);
+  flex-shrink: 0;
+}
+
+.quick-insert-docked-notice {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  padding: 7px 10px;
+  background: var(--bg-surface);
+}
+
+.edge-rail-right-wrap {
+  display: flex;
+  flex-direction: column;
+  background: var(--bg-surface);
+  border-left: 1px solid var(--border-hairline);
+}
+
+.edge-rail-right-wrap .edge-rail-right {
+  flex: 1;
+  border-left: none;
+}
+
+.edge-rail-float-btn {
+  width: 28px;
+  height: 34px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border: none;
+  border-top: 1px solid var(--border-hairline);
+  background: var(--bg-surface);
+  color: var(--ink-secondary);
+  transition: background-color var(--transition), color var(--transition);
+}
+
+.edge-rail-float-btn:hover {
+  background: var(--bg-surface-hover);
+  color: var(--ink-primary);
+}
+
+.edge-rail-float-btn.active {
+  background: var(--accent-terracotta-tint);
+  color: var(--accent-terracotta);
+}
+
+.floating-qi-panel {
+  position: fixed;
+  width: 316px;
+  max-width: calc(100vw - 24px);
+  max-height: 70vh;
+  display: flex;
+  flex-direction: column;
+  background: var(--bg-paper);
+  border: 1px solid var(--ink-primary);
+  border-radius: var(--radius-md);
+  z-index: 45;
+  overflow: hidden;
+}
+
+.floating-qi-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  padding: 6px 8px;
+  background: var(--bg-surface);
+  border-bottom: 1px solid var(--border-hairline);
+  cursor: move;
+  user-select: none;
+  touch-action: none;
+}
+
+.floating-qi-title-group {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  min-width: 0;
+}
+
+.floating-qi-actions {
+  display: flex;
+  align-items: center;
+  gap: 2px;
+  flex-shrink: 0;
+}
+
+.floating-qi-body {
+  padding: 10px;
+  overflow-y: auto;
+  background: var(--bg-white);
+}
+
+@media (max-width: 960px) {
+  .edge-rail-float-btn {
+    width: 24px;
+  }
+}

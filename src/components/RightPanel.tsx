@@ -9,10 +9,12 @@ import {
   Eye,
   EyeOff,
   PenLine,
+  PictureInPicture2,
+  Pin,
   Plus,
   Trash2,
-  X,
 } from 'lucide-react';
+import { QuickInsertContent } from './QuickInsertPanel';
 import type { Problem } from '../types/problem';
 import type {
   MorphemeCategory,
@@ -44,6 +46,9 @@ interface RightPanelProps {
     fn: ((text: string) => { label: string } | null) | null
   ) => void;
   onRegisterQuickChips: (chips: string[]) => void;
+  floatingQuickInsert: boolean;
+  onSetFloatingQuickInsert: (next: boolean) => void;
+  onTargetLabelChange?: (label: string) => void;
   onCollapse?: () => void;
   onUpdateState: (
     updater: (prev: ProblemWorkspaceState) => ProblemWorkspaceState
@@ -57,6 +62,9 @@ export function RightPanel({
   onClearGrabbed,
   onRegisterInsertHandler,
   onRegisterQuickChips,
+  floatingQuickInsert,
+  onSetFloatingQuickInsert,
+  onTargetLabelChange,
   onCollapse,
   onUpdateState,
 }: RightPanelProps) {
@@ -333,6 +341,10 @@ export function RightPanel({
       : activeTarget?.kind === 'rule'
         ? 'Rule'
         : 'Scratchpad';
+
+  useEffect(() => {
+    onTargetLabelChange?.(activeTargetLabel);
+  }, [activeTargetLabel, onTargetLabelChange]);
 
   return (
     <aside className="sidebar-right" aria-label="Live Analysis Panel">
@@ -726,141 +738,69 @@ export function RightPanel({
           <div>
             {/* Quick Grab & Insert Palette */}
             <div className="quick-insert-box">
-              <button
-                type="button"
-                className="collapsible-box-header"
-                onClick={() => setQuickInsertOpen((v) => !v)}
-              >
-                <span className="sidebar-heading" style={{ margin: 0, gap: 6 }}>
-                  <span>Quick Insert</span>
-                  <span className="tag" style={{ fontSize: 10 }}>
-                    → {activeTargetLabel}
+              {floatingQuickInsert ? (
+                <div className="quick-insert-docked-notice">
+                  <span style={{ fontSize: 12, color: 'var(--ink-secondary)' }}>
+                    Quick Insert is floating
                   </span>
-                </span>
-                {quickInsertOpen ? (
-                  <ChevronDown size={13} strokeWidth={1.5} />
-                ) : (
-                  <ChevronRight size={13} strokeWidth={1.5} />
-                )}
-              </button>
-
-              {quickInsertOpen && (
-                <div className="collapsible-box-body">
-                  <div className="shortcut-hint mono">
-                    <span><kbd>Alt+G</kbd> grab selection</span>
-                    <span><kbd>Alt+V</kbd> paste last</span>
-                    <span><kbd>Alt+1–9</kbd> insert chip</span>
-                    <span><kbd>Alt+Click</kbd> word</span>
+                  <button
+                    type="button"
+                    className="btn btn-sm"
+                    style={{ height: 24, fontSize: 11.5 }}
+                    onClick={() => onSetFloatingQuickInsert(false)}
+                    title="Dock Quick Insert back into the Tasks panel"
+                  >
+                    <Pin size={12} strokeWidth={1.5} />
+                    Dock here
+                  </button>
+                </div>
+              ) : (
+                <>
+                  <div className="collapsible-box-header-row">
+                    <button
+                      type="button"
+                      className="collapsible-box-header"
+                      style={{ flex: 1 }}
+                      onClick={() => setQuickInsertOpen((v) => !v)}
+                    >
+                      <span
+                        className="sidebar-heading"
+                        style={{ margin: 0, gap: 6 }}
+                      >
+                        <span>Quick Insert</span>
+                        <span className="tag" style={{ fontSize: 10 }}>
+                          → {activeTargetLabel}
+                        </span>
+                      </span>
+                      {quickInsertOpen ? (
+                        <ChevronDown size={13} strokeWidth={1.5} />
+                      ) : (
+                        <ChevronRight size={13} strokeWidth={1.5} />
+                      )}
+                    </button>
+                    <button
+                      type="button"
+                      className="btn btn-icon btn-ghost qi-float-btn"
+                      onClick={() => onSetFloatingQuickInsert(true)}
+                      title="Pop out Quick Insert as a floating panel (Alt+Q)"
+                      aria-label="Pop out Quick Insert as floating panel"
+                    >
+                      <PictureInPicture2 size={13} strokeWidth={1.5} />
+                    </button>
                   </div>
 
-                  {/* Grabbed Snippets */}
-                  {grabbedSnippets.length > 0 && (
-                    <div className="quick-insert-group">
-                      <div className="quick-insert-label">
-                        <span>Grabbed</span>
-                        <button
-                          type="button"
-                          className="quick-insert-clear"
-                          onClick={onClearGrabbed}
-                          title="Clear grabbed snippets"
-                        >
-                          <X size={11} strokeWidth={1.5} />
-                          Clear
-                        </button>
-                      </div>
-                      <div className="quick-chip-row">
-                        {grabbedSnippets.map((snippet, idx) => (
-                          <button
-                            key={`g-${snippet}`}
-                            type="button"
-                            className="grab-chip mono"
-                            draggable
-                            onDragStart={(e) => handleChipDragStart(e, snippet)}
-                            onMouseDown={(e) => e.preventDefault()}
-                            onClick={() => insertIntoTarget(snippet)}
-                            title={`Click or drag onto answer box${idx < 9 ? ` (Alt+${idx + 1})` : ''}`}
-                          >
-                            {idx < 9 && (
-                              <span className="grab-chip-idx">{idx + 1}</span>
-                            )}
-                            <span>{snippet}</span>
-                          </button>
-                        ))}
-                      </div>
+                  {quickInsertOpen && (
+                    <div className="collapsible-box-body">
+                      <QuickInsertContent
+                        grabbedSnippets={grabbedSnippets}
+                        glossaryRows={glossaryRows}
+                        specialChars={specialChars}
+                        onInsert={(txt) => insertIntoTarget(txt)}
+                        onClearGrabbed={onClearGrabbed}
+                      />
                     </div>
                   )}
-
-                  {/* Glossary Morphemes */}
-                  {glossaryRows.length > 0 && (
-                    <div className="quick-insert-group">
-                      <div className="quick-insert-label">
-                        <span>Morphemes (click or drag)</span>
-                      </div>
-                      <div className="quick-chip-row">
-                        {glossaryRows.map((row) => {
-                          const style = CATEGORY_BY_ID[row.category];
-                          return (
-                            <button
-                              key={`m-${row.morpheme}`}
-                              type="button"
-                              className="grab-chip mono"
-                              style={{
-                                background: style.tint,
-                                borderColor: style.border,
-                                color: style.color,
-                              }}
-                              draggable
-                              onDragStart={(e) =>
-                                handleChipDragStart(e, row.morpheme)
-                              }
-                              onMouseDown={(e) => e.preventDefault()}
-                              onClick={() => insertIntoTarget(row.morpheme)}
-                              title={`Insert "${row.morpheme}"${row.gloss ? ` (${row.gloss})` : ''}`}
-                            >
-                              {row.morpheme}
-                            </button>
-                          );
-                        })}
-                      </div>
-                    </div>
-                  )}
-
-                  {/* Auto-Extracted Special Characters from Problem */}
-                  {specialChars.length > 0 && (
-                    <div className="quick-insert-group">
-                      <div className="quick-insert-label">
-                        <span>Characters in This Problem</span>
-                      </div>
-                      <div className="quick-chip-row">
-                        {specialChars.map((ch) => (
-                          <button
-                            key={`c-${ch}`}
-                            type="button"
-                            className="ipa-btn"
-                            style={{ minWidth: 26, height: 24, padding: '0 5px', fontSize: 12.5 }}
-                            draggable
-                            onDragStart={(e) => handleChipDragStart(e, ch)}
-                            onMouseDown={(e) => e.preventDefault()}
-                            onClick={() => insertIntoTarget(ch)}
-                            title={`Insert "${ch}"`}
-                          >
-                            {ch}
-                          </button>
-                        ))}
-                      </div>
-                    </div>
-                  )}
-
-                  {grabbedSnippets.length === 0 &&
-                    glossaryRows.length === 0 &&
-                    specialChars.length === 0 && (
-                      <div style={{ fontSize: 11.5, color: 'var(--ink-muted)' }}>
-                        Select any word in the corpus and press{' '}
-                        <code className="mono">Alt+G</code>, or drag a morpheme
-                        directly into an answer box below.
-                      </div>
-                    )}
-                </div>
+                </>
               )}
             </div>
 
